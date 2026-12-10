@@ -1,0 +1,97 @@
+{
+ "sourceId": "ef6b31297a32e719779d",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.2,
+ "notes": "Dymek napisał wstęp i prowadzi rozmowę z Urszulą Łobodzińską. Własny scenariusz zatrudnienia cudzoziemców przedstawia po wzmiance o rządowym planie. Marsz opisuje jako zaplanowane wydarzenie.",
+ "statements": [
+  {
+   "quote": "Bo wiedzą, że za chwilę trudno będzie prowadzić biznes, gdy załatwienie czegos w urzędzie czy sądzie stanie się większą niż kiedykolwiek udręką, a sprawy w sądach leżeć będą odłogiem latami.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Wkrótce rosnące trudności z załatwianiem spraw w urzędach i sądach, w tym wieloletnie przestoje w sądach, utrudnią prowadzenie firm w Polsce.",
+   "topic": "polska-zatory-administracja-biznes",
+   "type": "ostrzezenie",
+   "horizon": "za chwilę",
+   "certainty": "wysoka",
+   "certaintyWords": "za chwilę trudno będzie; leżeć będą odłogiem latami",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wpływ przewlekłości postępowań na działalność firm w Polsce."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Czas bezczynności sądu jest mierzalny, ale nie wskazano skali utrudnień dla firm."
+    ],
+    "termin": [
+     false,
+     "Określenie czasu jest nieprecyzyjne."
+    ],
+    "kierunek": [
+     true,
+     "Sformułowanie wskazuje jeden kierunek."
+    ]
+   }
+  },
+  {
+   "quote": "Więc może po prostu skutek będzie taki, że sfera budżetowa będzie dalej protestować, a wakaty zostaną uzupełnione przez Gruzinów, Ukraińców i Białorusinów.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Możliwe, że pracownicy polskiej budżetówki będą dalej protestować, a wolne etaty zostaną obsadzone przez obywateli Gruzji, Ukrainy i Białorusi.",
+   "topic": "budzetowka-protesty-zatrudnienie-cudzoziemcow",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "może po prostu skutek będzie taki",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Kontynuacja protestów i obsadzanie wakatów w sferze budżetowej."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można ustalić, czy protesty trwają i kogo zatrudniono na wolne etaty."
+    ],
+    "termin": [
+     false,
+     "Brak okna czasowego."
+    ],
+    "kierunek": [
+     false,
+     "To jedna z możliwych reakcji na protesty."
+    ]
+   }
+  },
+  {
+   "quote": "...to znaczy, że już tak wielu pracowników sfery budżetowej zarabia tak mało, że płaca minimalna po podwyżce będzie wyższa niż ich zarobki i trzeba im to wyrównać? I na to idzie blisko połowa „podwyżki”?!",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Po podniesieniu płacy minimalnej blisko połowę zapowiedzianej podwyżki w budżetówce trzeba będzie przeznaczyć na wyrównanie płac do nowego minimum.",
+   "topic": "budzetowka-wyrownanie-placy-minimalnej",
+   "type": "prognoza",
+   "horizon": "przy najbliższej podwyżce płacy minimalnej",
+   "certainty": "srednia",
+   "certaintyWords": "trzeba im to wyrównać? I na to idzie blisko połowa",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Podział środków na podwyżki płac w budżetówce."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można ustalić, jaka część środków pokryła wyrównania do minimum."
+    ],
+    "termin": [
+     true,
+     "Punktem odniesienia jest wdrożenie omawianej podwyżki."
+    ],
+    "kierunek": [
+     true,
+     "Sformułowanie wskazuje jeden kierunek."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

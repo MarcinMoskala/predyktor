@@ -1,0 +1,126 @@
+{
+ "sourceId": "45c2dd74b6dbe00bf799",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.98,
+ "notes": "Komentarz napisany przed ogłoszeniem wyników pierwszej tury. Dymek przywołuje sondaże i na ich podstawie ocenia szanse kandydatów.",
+ "statements": [
+  {
+   "quote": "a wyniki exit poll powiedzą nam, kto okazał się jej (przynajmniej pierwszej tury) zwycięzcą.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Exit poll wskaże zwycięzcę pierwszej tury polskich wyborów prezydenckich w 2025 r.",
+   "topic": "wybory-pl-2025-exit-poll",
+   "type": "prognoza",
+   "horizon": "Po zakończeniu głosowania w pierwszej turze w 2025 r.",
+   "certainty": "wysoka",
+   "certaintyWords": "wyniki exit poll powiedzą nam",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Exit poll i zwycięzca pierwszej tury."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można porównać lidera exit poll ze zwycięzcą głosowania."
+    ],
+    "termin": [
+     true,
+     "Po zakończeniu głosowania w pierwszej turze w 2025 r."
+    ],
+    "kierunek": [
+     true,
+     "Wynik sondażu ma dać rozstrzygnięcie."
+    ]
+   }
+  },
+  {
+   "quote": "Bo ten zrytualizowany konflikt gwarantował, że tak długo jak trwa - a ogień płonie - tak długo jego uczestnicy będą wymieniać się władzą.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Dopóki utrzyma się konflikt polityczny między PO i PiS, oba ugrupowania będą wymieniać się władzą w Polsce.",
+   "topic": "polska-po-pis-zmiany-wladzy",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "tak długo jego uczestnicy będą wymieniać się władzą",
+   "clarity": {
+    "podmiot": [
+     true,
+     "PO i PiS oraz obsada rządu."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Skład kolejnych rządów pozwala ustalić, kto przejmuje władzę."
+    ],
+    "termin": [
+     false,
+     "Brak określonego terminu."
+    ],
+    "kierunek": [
+     true,
+     "Trwanie konfliktu ma zapewniać wymianę władzy."
+    ]
+   }
+  },
+  {
+   "quote": "Sondażowe wyniki przed ciszą wskazywały, że kandydaci będą musieli podzielić się między sobą liczbą głosów odpowiadającą 57% ważnych głosów, w porównaniu z 73,96% w pierwszej turze wyborów prezydenckich 2020 roku i 68,51% w 2015.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Rafał Trzaskowski i Karol Nawrocki uzyskają łącznie około 57% ważnych głosów w pierwszej turze wyborów prezydenckich w 2025 r.",
+   "topic": "wybory-pl-2025-poparcie-po-pis",
+   "type": "prognoza",
+   "horizon": "Pierwsza tura wyborów prezydenckich 2025",
+   "certainty": "srednia",
+   "certaintyWords": "Sondażowe wyniki przed ciszą wskazywały",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Łączny wynik kandydatów PO i PiS."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można zsumować oficjalne wyniki obu kandydatów."
+    ],
+    "termin": [
+     true,
+     "Pierwsza tura wyborów prezydenckich 2025"
+    ],
+    "kierunek": [
+     true,
+     "Konkretne oszacowanie poparte sondażami."
+    ]
+   }
+  },
+  {
+   "quote": "i licytacja na to, to kto skuteczniej ukróci “pisowskie rozdawnictwo”, “socjał” i “złodziejskie skutki polskiego ładu” naprawdę zadziałała. Dziś może być nieco inaczej, bo…",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W wyborach prezydenckich w 2025 r. przejmowanie haseł Konfederacji przez inne komitety może okazać się mniej skutecznym sposobem pozyskania jej wyborców niż w 2023 r.",
+   "topic": "wybory-pl-2025-glosy-konfederacji",
+   "type": "prognoza",
+   "horizon": "Wybory prezydenckie 2025",
+   "certainty": "niska",
+   "certaintyWords": "Dziś może być nieco inaczej",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Pozyskiwanie wyborców Konfederacji przez konkurentów."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Trudno wyizolować wpływ przejmowania haseł na przepływy głosów."
+    ],
+    "termin": [
+     true,
+     "Wybory prezydenckie 2025"
+    ],
+    "kierunek": [
+     false,
+     "Możliwa różnica względem 2023 r., bez jednoznacznego przesądzenia."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

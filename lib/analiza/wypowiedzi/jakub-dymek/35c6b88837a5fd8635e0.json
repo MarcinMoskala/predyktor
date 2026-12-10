@@ -1,0 +1,126 @@
+{
+ "sourceId": "35c6b88837a5fd8635e0",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.96,
+ "notes": "Felieton Dymka zawiera krótkie cytaty z polityków, publicystów i mediów społecznościowych.",
+ "statements": [
+  {
+   "quote": "Z tamtych dni świat zapamięta przede wszystkim demoniczny śmiech Hillary Clinton na wieść o śmierci Kaddafiego seniora.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W zbiorowej pamięci o śmierci Muammara Kaddafiego utrwali się przede wszystkim śmiech Hillary Clinton na wiadomość o jego śmierci.",
+   "topic": "libia-kaddafi-pamiec",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "świat zapamięta przede wszystkim",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano wydarzenie i reakcję Clinton."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak miary tego, które wspomnienie przeważy na świecie."
+    ],
+    "termin": [
+     false,
+     "Brak daty oceny."
+    ],
+    "kierunek": [
+     true,
+     "Autor jednoznacznie wskazuje dominujące wspomnienie."
+    ]
+   }
+  },
+  {
+   "quote": "w odpowiedzi przesłanej Oko.Press nazwał ZAE „najbardziej liberalnym państwem na Bliskim Wschodzie”, co mimo wszystko choćby na przykład Izraelczycy mogą odebrać jako afront",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Izraelczycy mogą odebrać jako afront nazwanie przez Radosława Sikorskiego Zjednoczonych Emiratów Arabskich najbardziej liberalnym państwem Bliskiego Wschodu.",
+   "topic": "sikorski-zea-reakcja-izraela",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "mogą odebrać jako afront",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Określono odbiorców i wypowiedź, na którą mogą zareagować."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie wiadomo, czy chodzi o reakcję publiczną ani ilu osób miałaby dotyczyć."
+    ],
+    "termin": [
+     false,
+     "Brak terminu reakcji."
+    ],
+    "kierunek": [
+     false,
+     "Reakcja jest przedstawiona jako możliwość."
+    ]
+   }
+  },
+  {
+   "quote": "Nie jest on ubogim człowiekiem i gdyby zrzekł się honorarium od Emiratów na czas pełnienia mandatu europosła, nie groziłaby mu nędza na starość.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Gdyby Radosław Sikorski zrezygnował z honorarium od Emiratów na czas sprawowania mandatu europosła, nie groziłoby mu ubóstwo na starość.",
+   "topic": "sikorski-honorarium-zea",
+   "type": "warunkowa",
+   "horizon": "na starość",
+   "certainty": "wysoka",
+   "certaintyWords": "gdyby zrzekł się honorarium od Emiratów na czas pełnienia mandatu europosła, nie groziłaby mu nędza na starość",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano polityka, źródło dochodów i skutek rezygnacji."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono progu nędzy ani sposobu oceny ryzyka."
+    ],
+    "termin": [
+     true,
+     "Podano etap życia, którego dotyczy skutek."
+    ],
+    "kierunek": [
+     true,
+     "Po spełnieniu warunku autor wyklucza nędzę."
+    ]
+   }
+  },
+  {
+   "quote": "Nawet przy rosnących cenach opału stać go będzie, jak sądzę, na ogrzanie swojego dworku.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Nawet przy wzroście cen opału Radosława Sikorskiego prawdopodobnie będzie stać na ogrzewanie dworku w Chobielinie.",
+   "topic": "sikorski-koszt-ogrzewania",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "stać go będzie, jak sądzę",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano właściciela, nieruchomość i rodzaj wydatku."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można zestawić koszt ogrzewania z dostępnymi środkami."
+    ],
+    "termin": [
+     false,
+     "Nie wskazano sezonu ani roku."
+    ],
+    "kierunek": [
+     true,
+     "Mimo zastrzeżenia autor przewiduje utrzymanie zdolności do pokrycia kosztów."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

@@ -1,0 +1,126 @@
+{
+ "sourceId": "81930328ccc6a168c130",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.92,
+ "notes": "Autorski newsletter zawiera również omówienia cudzych argumentów, wypowiedzi Katarzyny Dudy i cytat z NPR.",
+ "statements": [
+  {
+   "quote": "Sędziowie w większości nominowani przez republikanów, w tym trójka przez prezydenta Trumpa, skłaniają się ku temu, by obalić słynne rozstrzygnięcie Roe v. Wade sprzed 50 lat, które gwarantowało dostęp do aborcji na poziomie federalnym – a mówiąc precyzyjniej: zabraniało aborcji zabraniać.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W nadchodzącym rozstrzygnięciu Sąd Najwyższy USA może uchylić precedens Roe v. Wade chroniący dostęp do aborcji na poziomie federalnym.",
+   "topic": "usa-aborcja-roe-v-wade",
+   "type": "scenariusz",
+   "horizon": "nadchodzące orzeczenie Sądu Najwyższego USA",
+   "certainty": "srednia",
+   "certaintyWords": "skłaniają się ku temu, by obalić",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Określono sąd i konkretny precedens."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Treść orzeczenia rozstrzyga wynik."
+    ],
+    "termin": [
+     true,
+     "Horyzont wyznacza rozpatrywana sprawa."
+    ],
+    "kierunek": [
+     true,
+     "Opisano kierunek, ku któremu skłaniają się sędziowie."
+    ]
+   }
+  },
+  {
+   "quote": "Ewentualne całkowite obalenie Roe v. Wade doprowadzi więc nie tyle do federalnego zakazu aborcji, ale przywróci decyzje stanom: kilkanaście konserwatywnych pójdzie drogą możliwie najostrzejszego zakazu, inne przeciwnie.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli Sąd Najwyższy USA uchyli Roe v. Wade, o legalności aborcji znów będą decydować poszczególne stany.",
+   "topic": "usa-aborcja-kompetencje-stanow",
+   "type": "warunkowa",
+   "horizon": "po ewentualnym uchyleniu Roe v. Wade",
+   "certainty": "wysoka",
+   "certaintyWords": "przywróci decyzje stanom",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano podmiot decydujący o prawie aborcyjnym w USA."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Skutek prawny można sprawdzić w treści wyroku."
+    ],
+    "termin": [
+     true,
+     "Moment zmiany wyznacza ewentualne uchylenie precedensu."
+    ],
+    "kierunek": [
+     true,
+     "Przekazanie decyzji stanom opisano jednoznacznie."
+    ]
+   }
+  },
+  {
+   "quote": "Ewentualne całkowite obalenie Roe v. Wade doprowadzi więc nie tyle do federalnego zakazu aborcji, ale przywróci decyzje stanom: kilkanaście konserwatywnych pójdzie drogą możliwie najostrzejszego zakazu, inne przeciwnie.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Po ewentualnym uchyleniu Roe v. Wade kilkanaście konserwatywnych stanów USA będzie dążyć do możliwie najostrzejszych zakazów aborcji, a inne stany wybiorą przeciwny kierunek.",
+   "topic": "usa-aborcja-zakazy-stanowe",
+   "type": "warunkowa",
+   "horizon": "po ewentualnym uchyleniu Roe v. Wade",
+   "certainty": "wysoka",
+   "certaintyWords": "kilkanaście konserwatywnych pójdzie drogą możliwie najostrzejszego zakazu",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano stany USA i ich regulacje aborcyjne."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można policzyć stany wprowadzające surowe zakazy i porównać zmiany przepisów."
+    ],
+    "termin": [
+     false,
+     "Warunek określa początek, ale nie czas na zmianę przepisów."
+    ],
+    "kierunek": [
+     true,
+     "Podano kierunek zmian dla dwóch grup stanów."
+    ]
+   }
+  },
+  {
+   "quote": "Ale z tego, że te miejsca do Polski przeniesiono, wynika też drugi paradoks. Łatwo będzie je stąd zabrać. Gdy okaże się, że gdzieś indziej jest taniej albo z politycznych powodów (patrz znowu: Le Pen, Brexitowcy, Trump) trzeba będzie odwrócić proces mirgacji tych miejsc pracy, to znikną one szybciej niż ktokolwiek zdąży wymówić „Fabryka Fiata w Tychach”.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Miejsca pracy przeniesione przez zagraniczne firmy do Polski szybko znikną, jeśli tańsza okaże się inna lokalizacja lub pojawi się polityczna konieczność przeniesienia ich z powrotem.",
+   "topic": "polska-relokacja-miejsc-pracy",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "Gdy okaże się […] to znikną one szybciej",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano miejsca pracy przeniesione do Polski przez zagraniczne firmy."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Przeniesienie stanowisk można stwierdzić na podstawie decyzji firm."
+    ],
+    "termin": [
+     false,
+     "Nie określono, kiedy wystąpi przesłanka ani ile potrwa przenoszenie."
+    ],
+    "kierunek": [
+     true,
+     "Szybkie zniknięcie stanowisk po spełnieniu warunku zapowiedziano wprost."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

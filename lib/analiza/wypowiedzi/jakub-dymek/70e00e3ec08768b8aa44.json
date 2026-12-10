@@ -1,0 +1,97 @@
+{
+ "sourceId": "70e00e3ec08768b8aa44",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.2,
+ "notes": "Dymek napisał wstęp i prowadzi wywiad. Większość słów, w tym cytat we wstępie, należy do Vana Jacksona. W pytaniu o zawieszenie wsparcia dla Izraela Dymek przedstawia hipotetyczny przebieg wydarzeń.",
+ "statements": [
+  {
+   "quote": "Ktoś w Polsce zaprotestuje natychmiast: a co z Ukrainą? „Przecież administracja Bidena zachowała się jak trzeba, w zgodzie z wartościami i racjonalnie odpowiadając na zagrożenie” - usłyszysz.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W Polsce krytyka polityki zagranicznej Bidena spotka się z kontrargumentem, że jego administracja właściwie zareagowała na zagrożenie dla Ukrainy.",
+   "topic": "polska-ocena-bidena-ukraina",
+   "type": "prognoza",
+   "horizon": "w reakcji na krytykę polityki Bidena",
+   "certainty": "wysoka",
+   "certaintyWords": "Ktoś w Polsce zaprotestuje natychmiast […] usłyszysz",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Polski uczestnik debaty i treść spodziewanego sprzeciwu."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można rozpoznać wypowiedź zawierającą taki argument."
+    ],
+    "termin": [
+     false,
+     "Podano kolejność reakcji bez daty."
+    ],
+    "kierunek": [
+     true,
+     "Stanowcza zapowiedź konkretnego sprzeciwu."
+    ]
+   }
+  },
+  {
+   "quote": "Powiedzmy, że Biden zawiesza wsparcie dla Izraela, to wywołuje wściekłą reakcję mediów w USA i republikańskiej opozycji",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Gdyby Biden zawiesił wsparcie USA dla Izraela, amerykańskie media i republikańska opozycja mogłyby ostro zaprotestować.",
+   "topic": "usa-izrael-reakcja-na-zawieszenie-wsparcia",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "Powiedzmy, że […] to wywołuje wściekłą reakcję",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Amerykańskie media i republikańska opozycja po zmianie polityki Bidena."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić, czy ukazałyby się publiczne protesty obu środowisk."
+    ],
+    "termin": [
+     false,
+     "Brak określonego terminu."
+    ],
+    "kierunek": [
+     false,
+     "Rozmówcy rozpatrują hipotetyczny wariant."
+    ]
+   }
+  },
+  {
+   "quote": "Powiedzmy, że Biden zawiesza wsparcie dla Izraela, to wywołuje wściekłą reakcję mediów w USA i republikańskiej opozycji, Biden przegrywa wybory i do władzy dochodzą republikanie, którym bynajmniej pokój i dobro Palestyńczyków nie leży na sercu.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W scenariuszu, w którym Biden zawiesza wsparcie dla Izraela i wywołuje tym ostry sprzeciw w USA, może przegrać wybory prezydenckie z republikanami.",
+   "topic": "usa-wybory-2024",
+   "type": "warunkowa",
+   "horizon": "wybory prezydenckie w 2024 roku",
+   "certainty": "niska",
+   "certaintyWords": "Powiedzmy, że […] Biden przegrywa wybory",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Biden i republikanie w wyborach prezydenckich."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Wynik wyborów byłby jednoznaczny."
+    ],
+    "termin": [
+     true,
+     "Okres wynika z kontekstu: wybory prezydenckie w 2024 roku."
+    ],
+    "kierunek": [
+     false,
+     "To scenariusz poddany pod dyskusję."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

@@ -1,0 +1,416 @@
+{
+ "sourceId": "0c3216bed112dcad31d9",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.95,
+ "notes": "Artykuł autorski z cytatami ze scenariusza, wiadomości prasowej, raportu branżowego i wiersza generatywnego. Dymek rozważa także własne scenariusze zastosowań algorytmów.",
+ "statements": [
+  {
+   "quote": "W tym wypadku udało się jedno: napisać scenariusz potencjalnej paniki wywołanej przez błąd algorytmu sterującego wiadomościami.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Błąd algorytmu publikującego wiadomości o trzęsieniach ziemi może wywołać panikę.",
+   "topic": "automatyzacja-wiadomosci-panika",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "potencjalnej paniki",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Chodzi o błędną wiadomość wygenerowaną przez program taki jak Quakebot."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, jaka reakcja odbiorców stanowiłaby panikę."
+    ],
+    "termin": [
+     false,
+     "Brak terminu."
+    ],
+    "kierunek": [
+     false,
+     "To możliwy skutek błędu."
+    ]
+   }
+  },
+  {
+   "quote": "A gdyby tak wygenerować i zgłosić tysiąc manuskryptów? Może choć jeden dostałby się do finału?",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Gdyby zgłoszono do konkursu literackiego tysiąc manuskryptów wygenerowanych komputerowo, przynajmniej jeden mógłby trafić do finału.",
+   "topic": "algorytmy-konkurs-literacki",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "Może choć jeden",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Określono liczbę zgłoszeń i osiągnięcie finału."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Listę finalistów można porównać ze zgłoszonymi manuskryptami."
+    ],
+    "termin": [
+     false,
+     "To hipotetyczna edycja konkursu bez daty."
+    ],
+    "kierunek": [
+     false,
+     "Pytanie wskazuje możliwość bez przesądzenia wyniku."
+    ]
+   }
+  },
+  {
+   "quote": "Co więc naprawdę zrobi za nas – dziennikarki, pisarzy, projektantki, scenarzystów i reporterki – algorytm? Nie tak dużo.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Algorytmy wykonają tylko niewielką część pracy dziennikarzy, pisarzy, projektantów i scenarzystów.",
+   "topic": "automatyzacja-pracy-kreatywnej",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "Nie tak dużo",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano zawody kreatywne i zakres zastąpienia twórców."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, jaka część pracy oznaczałaby „nie tak dużo”."
+    ],
+    "termin": [
+     false,
+     "Brak terminu."
+    ],
+    "kierunek": [
+     true,
+     "Dymek wyraźnie ogranicza przewidywany zakres zastąpienia twórców."
+    ]
+   }
+  },
+  {
+   "quote": "Jest szansa, że Benjamin (i jego kuzyni) nigdy nie napiszą wspaniałej powieści, porywającego scenariusza czy otwierającego oczy reportażu.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Benjamin i podobne algorytmy mogą nigdy nie stworzyć wybitnej powieści, scenariusza ani reportażu.",
+   "topic": "algorytmy-wybitne-utwory",
+   "type": "prognoza",
+   "horizon": "nigdy",
+   "certainty": "niska",
+   "certaintyWords": "Jest szansa",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano grupę programów i trzy rodzaje utworów."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Jakość wybitnego utworu podlega ocenie."
+    ],
+    "termin": [
+     false,
+     "Słowo „nigdy” nie wyznacza końca obserwacji."
+    ],
+    "kierunek": [
+     true,
+     "Wskazano możliwość trwałego ograniczenia twórczości algorytmów."
+    ]
+   }
+  },
+  {
+   "quote": "Ale karmione coraz to większym i większym zasobem informacji, czegoś się jednak nauczą.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli Benjamin i podobne algorytmy otrzymają coraz więcej danych, nabędą nowych umiejętności.",
+   "topic": "algorytmy-uczenie-na-danych",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "czegoś się jednak nauczą",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano algorytmy uczone na rosnącym zasobie informacji."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, czego mają się nauczyć."
+    ],
+    "termin": [
+     false,
+     "Brak terminu."
+    ],
+    "kierunek": [
+     true,
+     "Większej ilości danych przypisano pozytywny efekt uczenia."
+    ]
+   }
+  },
+  {
+   "quote": "Możliwość precyzyjnego przeskanowania całego korpusu czyjegoś dzieła czy scenariuszy filmowych z danej epoki prędzej przyniesie korzyści historyczkom sztuki i badaczom kultury – software „nauczony” kilku reguł i poprowadzony w świadomy sposób byłby w stanie zasugerować nieoczekiwane powiązania albo podpowiedzieć stylistyczne podobieństwa między tekstami kultury tam, gdzie się ich nie spodziewaliśmy.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Odpowiednio zaprogramowane algorytmy mogą pomóc historykom sztuki i badaczom kultury odkrywać nieznane powiązania i podobieństwa stylistyczne między utworami.",
+   "topic": "algorytmy-badania-kultury",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "byłby w stanie",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano badaczy, rodzaj programu i zadanie analityczne."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić, czy program wskazał wcześniej nieodnotowane powiązanie między utworami."
+    ],
+    "termin": [
+     false,
+     "Brak terminu."
+    ],
+    "kierunek": [
+     true,
+     "Opisano konkretną korzyść pod warunkiem właściwego pokierowania programem."
+    ]
+   }
+  },
+  {
+   "quote": "Jestem w stanie wyobrazić sobie wtyczkę, która na żywo przestrzega przed nieuświadomionymi plagiatami, wskazuje miejsca wymagające fact-checkingu czy podpowiada przydatne w pracy źródła i odniesienia na podstawie analizy baz danych oraz mediów społecznościowych.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Może powstać wtyczka dziennikarska, która podczas pisania ostrzeże przed plagiatem, wskaże informacje do weryfikacji i podsunie źródła.",
+   "topic": "algorytmy-asystent-dziennikarski",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "Jestem w stanie wyobrazić sobie",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano narzędzie i trzy funkcje."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić funkcje działającej wtyczki."
+    ],
+    "termin": [
+     false,
+     "Brak terminu."
+    ],
+    "kierunek": [
+     false,
+     "To wyobrażony produkt."
+    ]
+   }
+  },
+  {
+   "quote": "Gra dziś toczy się raczej o to, kto z internetowych gigantów pierwszy zgromadzi taki ogrom danych i taką moc obliczeniową, która da strategiczną przewagę przy tworzeniu faktycznie kreatywnych algorytmów przyszłości, mogących świadczyć usługi, zarabiać i zbierać jeszcze więcej danych autonomicznie.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Firma internetowa, która pierwsza zgromadzi odpowiednio duże zasoby danych i mocy obliczeniowej, uzyska przewagę w tworzeniu kreatywnych algorytmów.",
+   "topic": "algorytmy-przewaga-firm-internetowych",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "da strategiczną przewagę",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano firmy internetowe i zasoby potrzebne do uzyskania przewagi."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak miary przewagi i progu ilości danych."
+    ],
+    "termin": [
+     false,
+     "Brak terminu."
+    ],
+    "kierunek": [
+     true,
+     "Pierwszeństwu w zgromadzeniu zasobów przypisano przewagę."
+    ]
+   }
+  },
+  {
+   "quote": "przy tworzeniu faktycznie kreatywnych algorytmów przyszłości, mogących świadczyć usługi, zarabiać i zbierać jeszcze więcej danych autonomicznie.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Przyszłe kreatywne algorytmy będą mogły samodzielnie świadczyć usługi, zarabiać i zbierać kolejne dane.",
+   "topic": "algorytmy-autonomiczne-uslugi",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "mogących",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano algorytmy i rodzaje autonomicznego działania."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić, czy program sam świadczy usługę, uzyskuje przychód i pozyskuje dane."
+    ],
+    "termin": [
+     false,
+     "Brak terminu."
+    ],
+    "kierunek": [
+     true,
+     "Przewidywanie dotyczy zdolności do samodzielnego działania."
+    ]
+   }
+  },
+  {
+   "quote": "Na razie jednak wciąż przed nami jest stworzenie bardziej prozaicznych usług, które wygenerują rysunek na życzenie albo napiszą list motywacyjny czy ogłoszenie.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Powstaną usługi generujące na zamówienie rysunki, listy motywacyjne lub ogłoszenia.",
+   "topic": "algorytmy-generowanie-na-zamowienie",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "przed nami jest stworzenie",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Określono przykłady usług i ich rezultatów."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić, czy istnieją usługi wykonujące te zadania."
+    ],
+    "termin": [
+     false,
+     "Brak terminu."
+    ],
+    "kierunek": [
+     true,
+     "Powstanie usług przedstawiono jako spodziewany etap rozwoju."
+    ]
+   }
+  },
+  {
+   "quote": "Skutki dla rynku pracy w polu kreatywnym odczujemy pewnie znacznie później, jeśli w ogóle się zmaterializują.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli automatyzacja twórczości wpłynie odczuwalnie na rynek pracy w zawodach kreatywnych, nastąpi to zapewne dopiero znacznie później.",
+   "topic": "automatyzacja-zatrudnienie-tworcow",
+   "type": "warunkowa",
+   "horizon": "znacznie później",
+   "certainty": "niska",
+   "certaintyWords": "pewnie znacznie później, jeśli w ogóle",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano rynek pracy w zawodach kreatywnych."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono rodzaju ani skali odczuwalnych skutków."
+    ],
+    "termin": [
+     false,
+     "„Znacznie później” nie wyznacza okresu."
+    ],
+    "kierunek": [
+     false,
+     "Autor dopuszcza zarówno opóźnienie skutków, jak i ich brak."
+    ]
+   }
+  },
+  {
+   "quote": "Pewne jest natomiast to, że już wkrótce zaczniemy inaczej myśleć o procesach tworzenia, a w słowniku pejoratywnych recenzji pojawi się określenie, że coś sprawia wrażenie, jakby napisał to algorytm.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Wkrótce zmieni się sposób myślenia o procesie twórczym.",
+   "topic": "algorytmy-rozumienie-tworczosci",
+   "type": "prognoza",
+   "horizon": "już wkrótce",
+   "certainty": "wysoka",
+   "certaintyWords": "Pewne jest",
+   "clarity": {
+    "podmiot": [
+     false,
+     "Nie wskazano, czyje poglądy i jaka ich zmiana są przewidywane."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak kryterium zmiany sposobu myślenia."
+    ],
+    "termin": [
+     false,
+     "„Już wkrótce” nie określa długości okresu."
+    ],
+    "kierunek": [
+     true,
+     "Autor deklaruje pewność, że zmiana nastąpi."
+    ]
+   }
+  },
+  {
+   "quote": "Pewne jest natomiast to, że już wkrótce zaczniemy inaczej myśleć o procesach tworzenia, a w słowniku pejoratywnych recenzji pojawi się określenie, że coś sprawia wrażenie, jakby napisał to algorytm.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Wkrótce w negatywnych recenzjach pojawi się porównanie utworu do tekstu napisanego przez algorytm.",
+   "topic": "algorytmy-jezyk-recenzji",
+   "type": "prognoza",
+   "horizon": "już wkrótce",
+   "certainty": "wysoka",
+   "certaintyWords": "Pewne jest",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano konkretne porównanie i kontekst jego użycia."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można wskazać opublikowaną recenzję zawierającą takie porównanie."
+    ],
+    "termin": [
+     false,
+     "„Już wkrótce” nie wyznacza daty."
+    ],
+    "kierunek": [
+     true,
+     "Pojawienie się porównania zapowiedziano z pewnością."
+    ]
+   }
+  },
+  {
+   "quote": "Niewykluczone, że w przyszłości sztuka będzie się definiowała przez odniesienia do możliwości algorytmów, na zasadzie odwróconego testu Turinga: że sztuką jest to, czego komputer nie wymyśli.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W przyszłości za sztukę może uchodzić to, czego komputer nie potrafi wymyślić.",
+   "topic": "algorytmy-definicja-sztuki",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "Niewykluczone",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Określono możliwe kryterium uznania dzieła za sztukę."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, jak powszechne musi być przyjęcie takiej definicji."
+    ],
+    "termin": [
+     false,
+     "Brak terminu."
+    ],
+    "kierunek": [
+     false,
+     "Autor dopuszcza taką definicję jako jedną z możliwości."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

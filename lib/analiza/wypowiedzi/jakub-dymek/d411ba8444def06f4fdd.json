@@ -1,0 +1,126 @@
+{
+ "sourceId": "d411ba8444def06f4fdd",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.95,
+ "notes": "Artykuł autorski. Dymek polemizuje z wypowiedziami Sławomira Mentzena i innych internetowych komentatorów o emeryturach.",
+ "statements": [
+  {
+   "quote": "Oczywiście ZUS nie jest piramidą i się nie rozpadnie.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Polski publiczny system emerytalny nie upadnie.",
+   "topic": "zus-upadek",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "Oczywiście; się nie rozpadnie",
+   "clarity": {
+    "podmiot": [
+     true,
+     "ZUS i dalsze funkcjonowanie publicznego systemu emerytalnego."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Upadek systemu i zaprzestanie wypłat byłyby obserwowalne."
+    ],
+    "termin": [
+     false,
+     "Brak końcowej daty prognozy."
+    ],
+    "kierunek": [
+     true,
+     "Jednoznaczne wykluczenie upadku."
+    ]
+   }
+  },
+  {
+   "quote": "Logika ta podpowiada, że być może, jeśli zniechęcimy do płacenia ZUS wystarczająco dużo osób, to system naprawdę trzeba będzie jakoś rozczłonkować albo wypatroszyć?",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli dostatecznie wiele osób zrezygnuje z opłacania składek ZUS, może to wymusić podział lub ograniczenie publicznego systemu emerytalnego.",
+   "topic": "zus-ograniczenie-systemu",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "być może, jeśli; trzeba będzie jakoś",
+   "clarity": {
+    "podmiot": [
+     true,
+     "ZUS i zmiany w systemie przy masowym niepłaceniu składek."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak progu liczby osób i definicji zakresu zmian."
+    ],
+    "termin": [
+     false,
+     "Bez terminu zmian."
+    ],
+    "kierunek": [
+     false,
+     "Możliwość sformułowana jako pytanie."
+    ]
+   }
+  },
+  {
+   "quote": "Musimy wszak pamiętać, że obniżanie czy dobrowolność składek to transfer pieniędzy do biznesu kosztem przyszłych emerytów – zgadzając się na obniżanie składek dziś, radykalnie zmniejszamy tort do podziału jutro.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Obniżenie składek emerytalnych lub nadanie im dobrowolnego charakteru ograniczy środki na wypłaty dla przyszłych emerytów.",
+   "topic": "zus-skladki-przyszle-emerytury",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "radykalnie zmniejszamy tort do podziału jutro",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Składki ZUS i zasób środków na przyszłe emerytury."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Wpływy ze składek i środki dostępne na świadczenia są mierzalne."
+    ],
+    "termin": [
+     false,
+     "Brak konkretnego okresu emerytalnego."
+    ],
+    "kierunek": [
+     true,
+     "Jednoznacznie przewiduje spadek dostępnych środków."
+    ]
+   }
+  },
+  {
+   "quote": "Ale internetowi naciągacze tym bardziej zmuszeni są podważać sens publicznej emerytury i zachęcać ludzi do szukania alternatyw – choćby po to, żeby samemu opchnąć naiwniakom swoje kryptowaluty albo certyfikaty NFT, zanim te jeszcze bardziej stracą na wartości.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Kryptowaluty i certyfikaty NFT oferowane jako alternatywa dla oszczędzania na emeryturę będą dalej traciły na wartości.",
+   "topic": "kryptowaluty-nft-spadek-wartosci",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "zanim te jeszcze bardziej stracą na wartości",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Promowane kryptowaluty i NFT oraz ich wycena."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie wskazano konkretnych aktywów ani koszyka do porównania cen."
+    ],
+    "termin": [
+     false,
+     "Bez terminu dalszego spadku."
+    ],
+    "kierunek": [
+     true,
+     "Dalszy spadek jest założeniem wywodu."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

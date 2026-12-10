@@ -1,0 +1,97 @@
+{
+ "sourceId": "0dd1244a7ba9d87ed001",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.98,
+ "notes": "Autorski esej. Dawne obawy wyborców i przytoczone stanowiska polityków odnoszą się do opisywanej epoki.",
+ "statements": [
+  {
+   "quote": "Praca w magazynie Amazona dziś jest, ale nie wiadomo, czy za moment nie przejmą jej roboty, drony, zautomatyzowani kurierzy i paczkomaty.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W niedalekiej przyszłości automatyzacja może zastąpić pracę ludzi w magazynach Amazona.",
+   "topic": "amazon-automatyzacja-pracy",
+   "type": "scenariusz",
+   "horizon": "za moment",
+   "certainty": "niska",
+   "certaintyWords": "nie wiadomo, czy za moment nie przejmą jej",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano pracę w magazynach Amazona."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić, czy maszyny przejęły zadania pracowników."
+    ],
+    "termin": [
+     false,
+     "„Za moment” nie wyznacza terminu."
+    ],
+    "kierunek": [
+     false,
+     "Autor dopuszcza zastąpienie ludzi jako możliwość."
+    ]
+   }
+  },
+  {
+   "quote": "Nawet jeśli uważamy za słuszne ideały wolnego handlu oraz zglobalizowanej gospodarki opartej na swobodzie przenoszenia produkcji i miejsc pracy, to i tak okoliczności mogą wymusić na nas błyskawiczny powrót do gospodarek narodowych i regionalnych.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Pandemia i wojna w Ukrainie mogą wymusić szybki powrót gospodarek Zachodu do organizowania produkcji i handlu w skali krajowej lub regionalnej.",
+   "topic": "zachod-regionalizacja-gospodarki",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "okoliczności mogą wymusić",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano zmianę organizacji gospodarek Zachodu."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, jaka część działalności musi powrócić do kraju lub regionu."
+    ],
+    "termin": [
+     false,
+     "„Błyskawiczny” opisuje tempo zmiany, nie jej datę."
+    ],
+    "kierunek": [
+     false,
+     "Powrót jest przedstawiony jako możliwość."
+    ]
+   }
+  },
+  {
+   "quote": "Zachód widzi też dziś jasno, że oddanie w cudze ręce przemysłu i energetyki jest na dłuższą metę nie do utrzymania.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W długiej perspektywie kraje Zachodu nie będą mogły utrzymać zależności przemysłu i energetyki od dostawców zagranicznych w dotychczasowej formie.",
+   "topic": "zachod-zaleznosc-przemysl-energetyka",
+   "type": "prognoza",
+   "horizon": "na dłuższą metę",
+   "certainty": "wysoka",
+   "certaintyWords": "jest na dłuższą metę nie do utrzymania",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano zachodni przemysł i energetykę zależne od zagranicy."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie podano poziomu zależności, który oznaczałby zmianę modelu."
+    ],
+    "termin": [
+     false,
+     "„Na dłuższą metę” nie określa daty."
+    ],
+    "kierunek": [
+     true,
+     "Autor wyklucza trwałość dotychczasowego modelu."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

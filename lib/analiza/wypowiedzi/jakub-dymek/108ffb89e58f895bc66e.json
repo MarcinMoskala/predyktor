@@ -1,0 +1,126 @@
+{
+ "sourceId": "108ffb89e58f895bc66e",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.86,
+ "notes": "Komentarz autorski. W tekście są cytaty m.in. z Ryszarda Szarfenberga, Izabeli Leszczyny i Tomasza Lisa oraz omówienie wcześniejszych prognoz Andrzeja Rzońcy.",
+ "statements": [
+  {
+   "quote": "Tym bardziej uderzająca dla wyborcy dzisiejszej opozycji będzie informacja, że nasze instytucje dokonały korzystnej restrukturyzacji tego długu względem poprzednich kadencji.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Informacja o korzystnej restrukturyzacji polskiego długu publicznego będzie zaskoczeniem dla wyborców ówczesnej opozycji.",
+   "topic": "polska-dlug-opinia-wyborcow",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "uderzająca dla wyborcy dzisiejszej opozycji będzie informacja",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Chodzi o reakcję wyborców opozycji na informację o restrukturyzacji długu."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak kryterium zaskoczenia lub oczekiwanego odsetka takich reakcji."
+    ],
+    "termin": [
+     false,
+     "Nie wskazano terminu."
+    ],
+    "kierunek": [
+     true,
+     "Autor wskazuje spodziewaną reakcję."
+    ]
+   }
+  },
+  {
+   "quote": "W najbliższych latach urośnie istotnie koszt jego odsetek, ale… sięgnie on poziomu znanego z lat 2008-2012, czyli czasów, kiedy rzekomo mieliśmy doskonałą sytuację finansową i odpowiedzialny fiskalnie rząd.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W najbliższych latach koszt odsetek od polskiego długu publicznego w relacji do PKB wyraźnie wzrośnie i sięgnie poziomu z lat 2008–2012.",
+   "topic": "polska-koszty-obslugi-dlugu",
+   "type": "prognoza",
+   "horizon": "w najbliższych latach po 2022 r.",
+   "certainty": "wysoka",
+   "certaintyWords": "urośnie istotnie koszt jego odsetek",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano koszt odsetek od polskiego długu i historyczny punkt odniesienia."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Relację odsetek do PKB można porównać z danymi za lata 2008–2012."
+    ],
+    "termin": [
+     true,
+     "Autor wskazuje najbliższe lata od publikacji."
+    ],
+    "kierunek": [
+     true,
+     "Autor zapowiada zarówno wzrost, jak i poziom docelowy."
+    ]
+   }
+  },
+  {
+   "quote": "Bo – czego także nie dowiedzą się wyborcy PO – koszt ratowania gospodarki, firm i miejsc pracy w czasie COVID-19 był większy niż cała kadencja programu 500+, a cały koszt tarcz był większy niż wszystkie programy socjalne PiS (razem z trzynastkami, piórnikowym i tak dalej…) razem wzięte.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Do wyborców PO nie dotrze informacja, że koszt pandemicznych tarcz przewyższył łączny koszt programów socjalnych PiS.",
+   "topic": "polska-wyborcy-po-koszt-tarcz",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "nie dowiedzą się wyborcy PO",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano wyborców PO i konkretną informację o kosztach tarcz."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak progu znajomości informacji w tej grupie."
+    ],
+    "termin": [
+     false,
+     "Brak terminu."
+    ],
+    "kierunek": [
+     true,
+     "Autor wprost przewiduje brak wiedzy wyborców."
+    ]
+   }
+  },
+  {
+   "quote": "Przecież gdy oni przejmą władze, będą równie (albo bardziej) bezradni.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli polska opozycja przejmie władzę, będzie radziła sobie z kryzysem inflacyjnym i energetycznym co najwyżej równie skutecznie jak dotychczasowi rządzący.",
+   "topic": "polska-opozycja-zarzadzanie-kryzysem",
+   "type": "warunkowa",
+   "horizon": "po ewentualnym przejęciu władzy",
+   "certainty": "wysoka",
+   "certaintyWords": "będą równie (albo bardziej) bezradni",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Chodzi o zdolność ówczesnej polskiej opozycji do opanowania kryzysu po zmianie rządu."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak wskaźnika skuteczności, na którym miałoby opierać się porównanie."
+    ],
+    "termin": [
+     false,
+     "Przejęcie władzy jest warunkiem, bez terminu oceny rządu."
+    ],
+    "kierunek": [
+     true,
+     "Autor wyklucza lepszy wynik opozycji."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

@@ -1,0 +1,155 @@
+{
+ "sourceId": "6f8b0933ea1659a75c03",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.87,
+ "notes": "Artykuł autorski z obszernymi cytatami z Edwarda Snowdena i Jewgienija Morozowa. Ostrzeżenie o parapaństwach Facebooka i Google należy do Morozowa.",
+ "statements": [
+  {
+   "quote": "Może i dlatego też nie pozwoliły na przekucie dyskursu prywatności w narzędzie drapieżniejsze niż dotychczas? A to możliwe, trzeba jednak nieco zmienić język.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Zmiana języka debaty o prywatności może zwiększyć jej polityczną skuteczność.",
+   "topic": "prywatnosc-jezyk-debaty",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "A to możliwe",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano debatę o prywatności i warunek zmiany jej roli."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak kryterium skuteczności debaty."
+    ],
+    "termin": [
+     false,
+     "Nie podano terminu."
+    ],
+    "kierunek": [
+     false,
+     "Zmiana języka otwiera możliwość uzyskania efektu."
+    ]
+   }
+  },
+  {
+   "quote": "Aplikacje dla biegaczek czy rowerzystów to sama przyjemność, a możliwość monitoringu swojego stanu zdrowia – choć nigdy nie zastąpi sprawnych publicznych szpitali – może okazać się pożyteczna.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Samodzielne monitorowanie stanu zdrowia za pomocą aplikacji nigdy nie zastąpi sprawnych szpitali publicznych.",
+   "topic": "monitorowanie-zdrowia-szpitale",
+   "type": "prognoza",
+   "horizon": "nigdy",
+   "certainty": "wysoka",
+   "certaintyWords": "nigdy nie zastąpi",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano monitoring zdrowia i szpitale publiczne."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Zastąpienie opieki szpitalnej monitorowaniem zdrowia byłoby obserwowalne."
+    ],
+    "termin": [
+     false,
+     "Słowo „nigdy” nie wyznacza końcowej daty oceny."
+    ],
+    "kierunek": [
+     true,
+     "Zastąpienie szpitali wykluczono kategorycznie."
+    ]
+   }
+  },
+  {
+   "quote": "możliwość monitoringu swojego stanu zdrowia – choć nigdy nie zastąpi sprawnych publicznych szpitali – może okazać się pożyteczna.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Monitorowanie własnego zdrowia za pomocą aplikacji może przynieść użytkownikom korzyści.",
+   "topic": "monitorowanie-zdrowia-korzysci",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "może okazać się pożyteczna",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Mowa o użytkownikach aplikacji monitorujących zdrowie."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie wskazano konkretnej korzyści ani miary jej wystąpienia."
+    ],
+    "termin": [
+     false,
+     "Nie podano terminu."
+    ],
+    "kierunek": [
+     false,
+     "Korzyść została przedstawiona jako możliwość."
+    ]
+   }
+  },
+  {
+   "quote": "Nie jest przecież skończonym science fiction pomyśleć, że informacje dotyczące nas samych – choćby miały być używane publicznie – przebywają w bezpiecznym i wybranym przez nas miejscu.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Możliwy jest model usług sieciowych, w którym użytkownicy wybierają bezpieczne miejsce przechowywania swoich danych, również tych udostępnianych publicznie.",
+   "topic": "prywatnosc-miejsce-przechowywania-danych",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "Nie jest przecież skończonym science fiction",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano użytkowników i wybór miejsca przechowywania danych."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić, czy usługa umożliwia taki wybór także przy publicznym udostępnianiu danych."
+    ],
+    "termin": [
+     false,
+     "Nie wskazano czasu wdrożenia."
+    ],
+    "kierunek": [
+     false,
+     "To dopuszczona możliwość, bez zapowiedzi jej realizacji."
+    ]
+   }
+  },
+  {
+   "quote": "W końcu – to rząd amerykański wydaje się być bardziej skłonny do ustąpienia z części praktyk NSA niż Google do rezygnacji ze swojego modelu biznesowego.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Ustępstwa rządu USA w sprawie części praktyk NSA są bardziej prawdopodobne niż rezygnacja Google z modelu biznesowego opartego na danych.",
+   "topic": "nadzor-usa-google-ustepstwa",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "wydaje się być bardziej skłonny",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano rząd USA, praktyki NSA i model biznesowy Google."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Można obserwować decyzje obu stron, ale nie porównać wprost ich gotowości do ustępstw."
+    ],
+    "termin": [
+     false,
+     "Brak terminu dla obu decyzji."
+    ],
+    "kierunek": [
+     true,
+     "Mimo zastrzeżenia wyraźnie wskazano, która strona jest bardziej skłonna ustąpić."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

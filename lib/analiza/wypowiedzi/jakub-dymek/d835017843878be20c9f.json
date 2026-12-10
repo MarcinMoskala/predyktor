@@ -1,0 +1,39 @@
+{
+ "sourceId": "d835017843878be20c9f",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.94,
+ "notes": "Recenzja powieści Williama Gibsona. Dymek przytacza też dialogi postaci. Zdarzenia z przyszłości Flynne i Wilfa należą do fabuły.",
+ "statements": [
+  {
+   "quote": "To do 2015 roku miał zawitać Marty McFly z „Powrotu do przyszłości”. Gdybyście o tym nie pamiętali, przypomni o tym Facebook, na którym kolejna osoba karmi algorytm newsem o tym, że gdyby Marty naprawdę miał do nas wpaść, to lewitujące w powietrzu deskorolki już na niego czekają.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Czytelnikom, którzy zapomnieli o filmowej podróży Marty’ego McFlya do 2015 roku, przypomną o niej wpisy na Facebooku.",
+   "topic": "facebook-powrot-do-przyszlosci",
+   "type": "warunkowa",
+   "horizon": "2015",
+   "certainty": "wysoka",
+   "certaintyWords": "przypomni o tym Facebook",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano Facebook, treść przypomnienia i jego odbiorców."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić publikacje i ustalić z odbiorcami, czy przypomniały im o filmowej dacie."
+    ],
+    "termin": [
+     true,
+     "Kontekstem jest rok wyznaczony w filmie na podróż w przyszłość."
+    ],
+    "kierunek": [
+     true,
+     "Po spełnieniu warunku zapowiedziano przypomnienie bez zastrzeżeń."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

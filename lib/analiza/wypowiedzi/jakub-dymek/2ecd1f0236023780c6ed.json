@@ -1,0 +1,126 @@
+{
+ "sourceId": "2ecd1f0236023780c6ed",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.24,
+ "notes": "Dymek napisał wstęp i zadaje pytania. Większość tekstu stanowią odpowiedzi ekonomisty Jakuba Sawulskiego, także przytoczone we wstępie.",
+ "statements": [
+  {
+   "quote": "Ryzykujemy, że za wszystkie „wakacje od ZUS” i kwoty wolne zapłacimy pod postacią gorszej ochrony zdrowia, edukacji i usług publicznych.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Ulgi w składkach ZUS i zmiany kwoty wolnej od podatku grożą pogorszeniem jakości ochrony zdrowia, edukacji i innych usług publicznych w Polsce.",
+   "topic": "polska-ulgi-uslugi-publiczne",
+   "type": "ostrzezenie",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "Ryzykujemy, że",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano polskie ulgi i zagrożone usługi publiczne."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono wskaźników pogorszenia usług."
+    ],
+    "termin": [
+     false,
+     "Bez terminu wystąpienia skutków."
+    ],
+    "kierunek": [
+     true,
+     "Ryzyko dotyczy pogorszenia usług."
+    ]
+   }
+  },
+  {
+   "quote": "a dużymi krokami zbliża się premiera jego kolejnej książki „Nierówności po polsku” (wraz z Pawłem Bukowskim i Michałem Brzezińskim).",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Wkrótce ukaże się książka „Nierówności po polsku” Jakuba Sawulskiego, Pawła Bukowskiego i Michała Brzezińskiego.",
+   "topic": "nierownosci-po-polsku-premiera",
+   "type": "prognoza",
+   "horizon": "wkrótce",
+   "certainty": "wysoka",
+   "certaintyWords": "dużymi krokami zbliża się premiera",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano książkę i autorów."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Premierę można potwierdzić datą wydania."
+    ],
+    "termin": [
+     false,
+     "Bliskość premiery nie wyznacza konkretnego terminu."
+    ],
+    "kierunek": [
+     true,
+     "Premiera została przedstawiona jako przesądzona."
+    ]
+   }
+  },
+  {
+   "quote": "Ale czy zakupy w Korei czy USA sfinansujemy krajowymi środkami czy wzrost zadłużenia zagranicznego jest nieuchronny? W złotówkach za to przecież nie zapłacimy.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Polska zapłaci za zakupy uzbrojenia w Korei lub USA w walucie innej niż złoty.",
+   "topic": "polska-zakupy-uzbrojenia-waluta",
+   "type": "prognoza",
+   "horizon": "przy płatności za omawiane zakupy",
+   "certainty": "wysoka",
+   "certaintyWords": "W złotówkach za to przecież nie zapłacimy.",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano polskie zakupy uzbrojenia w Korei lub USA."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Walutę zapłaty można ustalić na podstawie rozliczeń."
+    ],
+    "termin": [
+     true,
+     "Okno wyznacza rozliczenie omawianych zakupów."
+    ],
+    "kierunek": [
+     true,
+     "Jednoznacznie wykluczono zapłatę w złotych."
+    ]
+   }
+  },
+  {
+   "quote": "Słyszymy od ministra finansów, że kwota wolna 60 tysięcy dalej jest w planach. Podobnie, jak inne ze „stu konkretów”, które docelowo obniżą wpływy podatkowe.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Realizacja obietnic ze „stu konkretów”, w tym podniesienie kwoty wolnej do 60 tysięcy złotych, zmniejszy wpływy podatkowe w Polsce.",
+   "topic": "polska-sto-konkretow-wplywy-podatkowe",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "docelowo obniżą wpływy podatkowe",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Chodzi o wpływy podatkowe po wdrożeniu propozycji KO."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Skutek dla dochodów można oszacować względem dotychczasowych przepisów."
+    ],
+    "termin": [
+     false,
+     "„Docelowo” nie wskazuje okresu rozliczeniowego."
+    ],
+    "kierunek": [
+     true,
+     "Przesądzono kierunek skutku wdrożenia obietnic."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

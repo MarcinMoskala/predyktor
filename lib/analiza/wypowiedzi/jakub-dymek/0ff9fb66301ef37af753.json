@@ -1,0 +1,68 @@
+{
+ "sourceId": "0ff9fb66301ef37af753",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.96,
+ "notes": "Artykuł autorski, w tym cytat z wcześniejszego tekstu samego Dymka. Autor przytacza również reklamę FTX, obietnice Elisabeth Holmes i poglądy innych osób.",
+ "statements": [
+  {
+   "quote": "Musk, który cieszył się przez lata opinią geniusza i arcyzdolnego enfant terrible internetu, może jeszcze się z tego wywinąć – bo czemu nie?",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Elon Musk może wyjść z kryzysu związanego z przejęciem i zarządzaniem Twitterem.",
+   "topic": "musk-twitter-kryzys",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "może jeszcze się z tego wywinąć",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano Muska oraz kryzys wokół zarządzania Twitterem."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak kryterium wyjścia z kryzysu."
+    ],
+    "termin": [
+     false,
+     "Nie podano terminu."
+    ],
+    "kierunek": [
+     false,
+     "Autor dopuszcza pomyślny wynik bez wskazania, że go oczekuje."
+    ]
+   }
+  },
+  {
+   "quote": "może jeszcze się z tego wywinąć – bo czemu nie? – ale nikogo raczej nie przekona, że to dzięki nadzwyczajnym zdolnościom menadżerskim lub zrozumieniu platform cyfrowych.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Nawet jeśli Musk wyjdzie z kryzysu wokół Twittera, prawdopodobnie nie przekona obserwatorów, że zawdzięcza to wyjątkowym zdolnościom zarządzania lub znajomości platform cyfrowych.",
+   "topic": "musk-twitter-reputacja",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "nikogo raczej nie przekona",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Chodzi o odbiór ewentualnego sukcesu Muska w zarządzaniu Twitterem."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono grupy obserwatorów ani miary zmiany opinii."
+    ],
+    "termin": [
+     false,
+     "Brak terminu oceny reakcji."
+    ],
+    "kierunek": [
+     true,
+     "Autor za bardziej prawdopodobny uznaje brak uznania dla kompetencji Muska."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}
