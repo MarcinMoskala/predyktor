@@ -1,0 +1,97 @@
+{
+ "sourceId": "3c7fb8afbaf838f8169e",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.87,
+ "notes": "Dymek omawia protesty w Polsce, USA i Białorusi. Przytacza m.in. wypowiedzi Andrew Sullivana, Władisława Inoziemcowa i Witolda Jurasza.",
+ "statements": [
+  {
+   "quote": "Od Warszawy przez Moskwę po Pekin nie brakuje nam dziś przykładów na słuszność jego obaw. Prawdziwa próba wzniecenia rewolucji mogłaby zostać zdławiona w zarodku, zanim niedoszli spiskowcy wysłaliby pierwszego tweeta.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Dzięki inwigilacji cyfrowej władze mogłyby udaremnić próbę wzniecenia rewolucji jeszcze przed pierwszym publicznym wpisem jej organizatorów.",
+   "topic": "inwigilacja-stlumienie-protestu",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "mogłaby zostać zdławiona",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Władze i organizatorzy hipotetycznego zrywu."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "W konkretnym przypadku można ustalić kolejność interwencji i publicznych wpisów."
+    ],
+    "termin": [
+     false,
+     "Brak terminu takiej próby."
+    ],
+    "kierunek": [
+     false,
+     "Opisano możliwy przebieg bez oceny prawdopodobieństwa."
+    ]
+   }
+  },
+  {
+   "quote": "Skądinąd niedawny skandal z Pegasusem w Polsce pokazuje to, o czym Morozow ostrzegał 10 lat temu – władza dysponująca narzędziami cyfrowej inwigilacji tym sprawniej poradzi sobie z opozycją, jeśli ta komunikuje się w sieci i polega na tych samych cyfrowych narzędziach, które najłatwiej zinfiltrować i podsłuchać.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli opozycja będzie się porozumiewać przez podatne na inwigilację narzędzia internetowe, polskim władzom łatwiej będzie przeciwdziałać jej działaniom.",
+   "topic": "polska-inwigilacja-opozycji",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "tym sprawniej poradzi sobie z opozycją",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Polskie władze i opozycja korzystająca z komunikacji internetowej."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak miary skuteczności działań przeciw opozycji."
+    ],
+    "termin": [
+     false,
+     "Brak horyzontu czasowego."
+    ],
+    "kierunek": [
+     true,
+     "Warunek ma zwiększyć skuteczność władz."
+    ]
+   }
+  },
+  {
+   "quote": "Jeśli możesz, kliknij w poniższy guzik i zapisz się na płatną opcję – pomoże mi to pisać i udostępniać kolejne teksty.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Płatne subskrypcje ułatwią pisanie i udostępnianie kolejnych tekstów w newsletterze.",
+   "topic": "substack-dymka-publikacje",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "pomoże mi to",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Płatni subskrybenci i kolejne publikacje newslettera."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Sama publikacja nie rozstrzyga, w jakim stopniu pomogła subskrypcja."
+    ],
+    "termin": [
+     false,
+     "Nie podano dat kolejnych publikacji."
+    ],
+    "kierunek": [
+     true,
+     "Wsparcie ma ułatwić publikowanie."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

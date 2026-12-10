@@ -1,0 +1,68 @@
+{
+ "sourceId": "85725c7b0399af9cc317",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.24,
+ "notes": "Dymek napisał wstęp i prowadzi wywiad. Większość tekstu stanowią odpowiedzi Davida Osta, w tym przewidywania dotyczące następcy Trumpa.",
+ "statements": [
+  {
+   "quote": "O wyniku może zadecydować choćby kilkaset tysięcy białych mężczyzn w stanie Pennsylvania – jeśli ruszą się, pójdą na wybory i przeważą szalę na korzyść jednego z kandydatów.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeżeli kilkaset tysięcy białych mężczyzn w Pensylwanii pójdzie na wybory i przechyli wynik stanu na korzyść jednego z kandydatów, ich głosy mogą rozstrzygnąć wybory prezydenckie w USA w 2020 r.",
+   "topic": "wybory-usa-2020-pensylwania",
+   "type": "warunkowa",
+   "horizon": "wybory prezydenckie w USA w 2020 r.",
+   "certainty": "niska",
+   "certaintyWords": "może zadecydować; jeśli",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano stan, grupę wyborców i możliwy skutek ich głosowania."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Wynik stanu jest jawny, ale wkład grupy demograficznej wymaga oszacowania."
+    ],
+    "termin": [
+     true,
+     "Chodzi o wybory następnego dnia."
+    ],
+    "kierunek": [
+     false,
+     "Dopuszczono rozstrzygający wpływ tej grupy bez oceny jego prawdopodobieństwa."
+    ]
+   }
+  },
+  {
+   "quote": "Ewentualna przegrana Trumpa nie zakończy jednak fali prawicowego populizmu.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Nawet jeśli Donald Trump przegra wybory prezydenckie w 2020 r., fala prawicowego populizmu w USA będzie trwać.",
+   "topic": "usa-trwalosc-prawicowego-populizmu",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "nie zakończy",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Przegrana Trumpa i dalsze trwanie prawicowego populizmu."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak kryterium końca fali politycznej."
+    ],
+    "termin": [
+     false,
+     "Nie określono, jak długo po wyborach utrzyma się ten nurt."
+    ],
+    "kierunek": [
+     true,
+     "Jednoznaczne odrzucenie końca fali w razie porażki."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

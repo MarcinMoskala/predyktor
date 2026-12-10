@@ -1,0 +1,68 @@
+{
+ "sourceId": "8395ce2dbfc00a1da207",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.83,
+ "notes": "Artykuł autorski. Dymek obszernie cytuje ustalenia dziennikarzy ICIJ i przytacza wypowiedzi europejskich polityków.",
+ "statements": [
+  {
+   "quote": "Za błędy można odpokutować (choć nawet tego przewodniczący zrobić nie chce), łatka hipokryty zostaje na zawsze.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Po aferze LuxLeaks do Jean-Claude’a Junckera trwale przylgnie opinia hipokryty.",
+   "topic": "juncker-luxleaks-reputacja",
+   "type": "prognoza",
+   "horizon": "na zawsze",
+   "certainty": "wysoka",
+   "certaintyWords": "łatka hipokryty zostaje na zawsze",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Chodzi o reputację Junckera po aferze podatkowej."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak kryterium trwałego przypisania komuś takiej opinii."
+    ],
+    "termin": [
+     false,
+     "„Na zawsze” nie wskazuje momentu rozliczenia prognozy."
+    ],
+    "kierunek": [
+     true,
+     "Sformułowanie kategorycznie zapowiada trwałość opinii."
+    ]
+   }
+  },
+  {
+   "quote": "Jeszcze trochę tej podwójnej gry z obywatelami i Nigel Farage albo Marine Le Pen jako kandydaci na najwyższe unijne urzędy przestaną wydawać się tacy straszni.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli władze unijne nadal będą stosować podwójne standardy w sprawach podatkowych, kandydatury Nigela Farage’a lub Marine Le Pen na najwyższe stanowiska w UE zaczną budzić mniej obaw.",
+   "topic": "ue-populisci-poparcie",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "Jeszcze trochę tej podwójnej gry z obywatelami i […] przestaną wydawać się tacy straszni",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wymieniono dwoje polityków i zmianę nastawienia do ich kandydatur."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie wskazano grupy ani miary obaw."
+    ],
+    "termin": [
+     false,
+     "„Jeszcze trochę” nie określa terminu."
+    ],
+    "kierunek": [
+     true,
+     "Po spełnieniu warunku obawy mają zmaleć."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

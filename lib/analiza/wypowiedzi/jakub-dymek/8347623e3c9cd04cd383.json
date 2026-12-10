@@ -1,0 +1,68 @@
+{
+ "sourceId": "8347623e3c9cd04cd383",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.24,
+ "notes": "Jakub Dymek napisał wstęp i prowadzi rozmowę. Większość tekstu to odpowiedzi Jamiego Metzla.",
+ "statements": [
+  {
+   "quote": "Tekst powstał dla magazynu „Aspen Review Central Europe” i ukaże się w języku angielskim w najbliższym numerze pisma.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Angielska wersja wywiadu z Jamiem Metzlem ukaże się w najbliższym numerze „Aspen Review Central Europe”.",
+   "topic": "aspen-review-wywiad-metzl",
+   "type": "prognoza",
+   "horizon": "najbliższy numer pisma",
+   "certainty": "wysoka",
+   "certaintyWords": "ukaże się",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano wywiad i czasopismo."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić zawartość numeru."
+    ],
+    "termin": [
+     true,
+     "Termin wyznacza najbliższy numer magazynu."
+    ],
+    "kierunek": [
+     true,
+     "Publikację zapowiedziano kategorycznie."
+    ]
+   }
+  },
+  {
+   "quote": "Obawiam się – i mam wielu ekspertów zdrowia psychicznego po swojej stronie – że to przenoszenie kolejnych dziedzin życia do sfery on-line wiąże się z postępującym kryzysem zdrowia psychicznego: lękiem, depresją, samobójstwami.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Przenoszenie kolejnych dziedzin życia do internetu grozi pogłębieniem kryzysu zdrowia psychicznego, w tym nasileniem lęku, depresji i samobójstw.",
+   "topic": "cyfryzacja-zdrowie-psychiczne",
+   "type": "ostrzezenie",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "Obawiam się; postępującym kryzysem",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano cyfryzację życia i konkretne problemy zdrowotne."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak określonej populacji i miary pozwalającej przypisać zmianę cyfryzacji."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     true,
+     "Obawa dotyczy pogorszenia zdrowia psychicznego."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

@@ -1,0 +1,68 @@
+{
+ "sourceId": "32ac0f9ffa9c084db25e",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.98,
+ "notes": "Komentarz autorski. Dymek omawia przypadki publikacji fałszywych informacji i przytacza krótkie cytaty z mediów.",
+ "statements": [
+  {
+   "quote": "Płynie z tego wniosek, że mówimy o różnicy skali, nie różnicy jakościowej między obiema stronami sporu – tego jednak w kolejnych podsumowaniach fenomenu „postprawdy” i fake news nie przeczytamy tak często.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W kolejnych omówieniach fałszywych wiadomości rzadko pojawi się wniosek, że prawicę i jej przeciwników różni skala rozpowszechniania fałszu.",
+   "topic": "media-omowienia-fake-news",
+   "type": "prognoza",
+   "horizon": "kolejne podsumowania zjawiska fake news",
+   "certainty": "wysoka",
+   "certaintyWords": "nie przeczytamy tak często",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Publikacje podsumowujące zjawisko fałszywych wiadomości."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, jaka częstotliwość ani jaka próba publikacji rozstrzyga tezę."
+    ],
+    "termin": [
+     true,
+     "kolejne podsumowania zjawiska fake news"
+    ],
+    "kierunek": [
+     true,
+     "Autor przewiduje rzadką obecność tego wniosku."
+    ]
+   }
+  },
+  {
+   "quote": "jeden taki wypadek może podważyć wiarygodność mediów mocniej niż sto pamfletów populistów, którzy pomstują na zmowę elit.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Publikacja niesprawdzonej informacji, takiej jak doniesienie o Wojciechu Mannie, może bardziej podważyć wiarygodność mediów niż liczne ataki populistów.",
+   "topic": "media-zaufanie-niesprawdzona-informacja",
+   "type": "ostrzezenie",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "jeden taki wypadek może podważyć",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wiarygodność mediów po publikacji niesprawdzonej informacji."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono sposobu porównania skutków błędu i ataków populistów."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     false,
+     "Autor wskazuje ryzyko utraty wiarygodności."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

@@ -1,0 +1,68 @@
+{
+ "sourceId": "0a97cb52658486a6654b",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.94,
+ "notes": "Autorski komentarz Dymka o Russia Today. Tekst przytacza też wypowiedzi Aleksandra Dugina, Marka Lipovetsky’ego i slogany stacji.",
+ "statements": [
+  {
+   "quote": "Za głośnymi nagłówkami kryła się dość nudna i zawiła historia o tym, jak z powodu kłopotów z koncesją, częstotliwością i fuzją kilku nadawców nie będzie można odbierać RT w kablówce i na satelicie w regionie Dystryktu Kolumbii, czyli właśnie w Waszyngtonie.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W rejonie Waszyngtonu odbiorcy stracą dostęp do Russia Today przez telewizję kablową i satelitarną z przyczyn związanych z koncesją, częstotliwością i fuzją nadawców.",
+   "topic": "rt-waszyngton-dystrybucja",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "nie będzie można odbierać RT",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Odbiór RT przez kablówkę i satelitę w rejonie Waszyngtonu."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Oferty operatorów pozwalają sprawdzić dostępność stacji."
+    ],
+    "termin": [
+     false,
+     "Brak terminu."
+    ],
+    "kierunek": [
+     true,
+     "Utratę dostępu tymi kanałami opisano jako przesądzoną."
+    ]
+   }
+  },
+  {
+   "quote": "To interesujące, bo nawet gdyby – co wcale nie jest takie oczywiste – administracja Trumpa lub Kongres znalazły i postanowiły wprowadzić w życie jakiś pomysł na ograniczenie, zablokowanie czy ocenzurowanie Russia Today w Ameryce, niewiele by to zmieniło. Choćby zniknęła ze wszystkich amerykańskich telewizorów, paradoksalnie tylko wzmocniłoby to jej przekaz.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Nawet całkowite usunięcie Russia Today z amerykańskiej telewizji wzmocniłoby przekaz stacji.",
+   "topic": "usa-ograniczenia-russia-today",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "tylko wzmocniłoby to jej przekaz",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wpływ wycofania RT z amerykańskiej telewizji na siłę jej przekazu."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak miary siły przekazu."
+    ],
+    "termin": [
+     false,
+     "Brak terminu."
+    ],
+    "kierunek": [
+     true,
+     "Skutkiem blokady miałoby być wzmocnienie przekazu."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

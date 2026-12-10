@@ -1,0 +1,68 @@
+{
+ "sourceId": "c0d2f12526e4ebd6e570",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 1.0,
+ "notes": "Komentarz autorski. W zdaniu o wyborcach brak słowa „nie” przed „mają zamiaru”. Sens negatywny wynika ze słów „w żaden sposób” oraz z poprzedzającej wzmianki o obojętności wyborców.",
+ "statements": [
+  {
+   "quote": "Ku obojętności wyborców i większości amerykańskiego społeczeństwa, zresztą, bo wygląda na to, że Amerykanie mają zamiaru w żaden sposób wynagrodzić demokratom ich traumatycznych przeżyć tamtego dnia przy wyborczej urnie.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Reakcja demokratów na atak na Kapitol nie przyniesie im dodatkowego poparcia w wyborach w USA.",
+   "topic": "usa-kapitol-poparcie-demokratow",
+   "type": "prognoza",
+   "horizon": "przy kolejnych wyborach w USA",
+   "certainty": "srednia",
+   "certaintyWords": "wygląda na to",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Amerykańscy wyborcy i poparcie dla demokratów."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Sam wynik wyborów nie pokazuje wpływu jednego wydarzenia."
+    ],
+    "termin": [
+     true,
+     "Głosowanie wyznacza moment oceny."
+    ],
+    "kierunek": [
+     true,
+     "Mimo zastrzeżenia autor spodziewa się braku premii wyborczej."
+    ]
+   }
+  },
+  {
+   "quote": "Spór o język nie przysłoni oczywiście faktów: doszło do przemocy i kilka osób straciło tego dnia życie, zaatakowano budynek publicznej administracji i jego funkcjonariuszy, politycy obu partii musieli być ewakuowani lub chowali się w panice i strachu o swoje życie – nierzadko, jak na ironię, przed ludźmi którzy sami na nich oddali głosy.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Spór o nazwę ataku na Kapitol nie przesłoni faktu, że doszło do przemocy wobec instytucji publicznej i jej funkcjonariuszy.",
+   "topic": "usa-kapitol-debata",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "nie przysłoni oczywiście",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Publiczna dyskusja o ataku na Kapitol."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak kryterium przesłonięcia faktów przez spór."
+    ],
+    "termin": [
+     false,
+     "Brak terminu."
+    ],
+    "kierunek": [
+     true,
+     "Autor stanowczo wyklucza taki skutek sporu."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

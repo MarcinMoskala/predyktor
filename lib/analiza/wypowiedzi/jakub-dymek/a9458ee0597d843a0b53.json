@@ -1,0 +1,126 @@
+{
+ "sourceId": "a9458ee0597d843a0b53",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.96,
+ "notes": "Tekst autorski dla WP Opinii, z redakcyjnym wprowadzeniem i cytatami. Zdanie o reakcji czytelników pochodzi z przytoczonej we wprowadzeniu wypowiedzi Dymka.",
+ "statements": [
+  {
+   "quote": "Obrona podatków to niepopularny temat i na pewno część z czytelniczek i czytelników tego tekstu nieraz się skrzywi.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Część czytelników artykułu kilkakrotnie zareaguje niechęcią na obronę podatków.",
+   "topic": "polska-podatki-reakcja-czytelnikow",
+   "type": "prognoza",
+   "horizon": "podczas lektury artykułu",
+   "certainty": "wysoka",
+   "certaintyWords": "na pewno […] nieraz się skrzywi",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Czytelnicy tego tekstu i ich reakcja na argumentację."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Niechęć opisana jako skrzywienie się nie ma określonej miary."
+    ],
+    "termin": [
+     true,
+     "Chodzi o czas lektury konkretnego tekstu."
+    ],
+    "kierunek": [
+     true,
+     "Jednoznacznie przewiduje niechętną reakcję części odbiorców."
+    ]
+   }
+  },
+  {
+   "quote": "To wiąże ręce tak rządom już zadłużonym albo z deficytem, jak i tym, które będą musiały wydać pieniądze na potrzebujących (500+ w Polsce, halo?) i w efekcie zmuszone będą do kosztownego zadłużania się, a więc nowych wydatków, na których nikt, również podatnicy, nie oszczędzi.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Przy podatku liniowym finansowanie wydatków takich jak polski program 500+ zmusi rządy do kosztownego zadłużania się.",
+   "topic": "podatek-liniowy-finansowanie-swiadczen",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "w efekcie zmuszone będą do kosztownego zadłużania się",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Rządy finansujące świadczenia przy podatku liniowym, z polskim 500+ jako przykładem."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można ustalić, czy wydatki na świadczenia wymagają zaciągnięcia długu i jakie są koszty jego obsługi."
+    ],
+    "termin": [
+     false,
+     "Brak określonego terminu."
+    ],
+    "kierunek": [
+     true,
+     "W tym wariancie uznaje zaciągnięcie długu za konieczne."
+    ]
+   }
+  },
+  {
+   "quote": "Jednolity podatek, ale odmienny dla różnych grup dochodu i progresywny, może być podporą.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Proponowany w Polsce jednolity podatek ze stawkami zależnymi od dochodu może dać oparcie polskiemu systemowi podatkowemu.",
+   "topic": "polska-podatki-jednolity-podatek",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "może być podporą",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Jednolity podatek progresywny proponowany w Polsce."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Metafora podpory nie wyznacza mierzalnego skutku reformy."
+    ],
+    "termin": [
+     false,
+     "Brak określonego terminu."
+    ],
+    "kierunek": [
+     false,
+     "Wskazano możliwość korzystnego działania bez oceny prawdopodobieństwa."
+    ]
+   }
+  },
+  {
+   "quote": "osoba zarabiająca minimalne wynagrodzenie płaci we wszystkich podatkach taką samą proporcję swojego wynagrodzenia, co ktoś zarabiający nawet ponad 25 tysięcy brutto – policzyli to niedawno eksperci i ekspertki z „Polityki INSIGHT”. Coś tu jest nie tak – i do ładu tę sytuację może przywrócić tylko reforma idąca w kierunku większej progresji.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W Polsce skorygowanie sytuacji, w której osoby na płacy minimalnej i osoby zarabiające ponad 25 tys. zł brutto oddają w podatkach ten sam odsetek wynagrodzenia, będzie możliwe tylko dzięki zwiększeniu progresji.",
+   "topic": "polska-podatki-progresja",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "może przywrócić tylko reforma idąca w kierunku większej progresji",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Łączne obciążenie podatkowe dwóch wskazanych grup dochodowych w Polsce."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można porównać obciążenia obu grup oraz kierunek reformy, która zmieni ich relację."
+    ],
+    "termin": [
+     false,
+     "Brak określonego terminu."
+    ],
+    "kierunek": [
+     true,
+     "Większa progresja jest określona jako warunek konieczny."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

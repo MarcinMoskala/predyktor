@@ -1,0 +1,39 @@
+{
+ "sourceId": "4b5ab30976caf870b7d2",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.85,
+ "notes": "Dymek omawia reportaż Elizabeth Dunn. Liczbowa prognoza udziału dostaw w zamówieniach pochodzi z raportu Morgan Stanley cytowanego przez Dunn.",
+ "statements": [
+  {
+   "quote": "Czy sympatyczny kurier, który rowerem lub skuterem dostarcza zamówione przez aplikację jedzenie z twojej ulubionej knajpki, właśnie tę restaurację zabija? Są – jak na razie anegdotyczne – dowody, że tak.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Korzystanie z aplikacji do zamawiania jedzenia z dowozem może zagrozić przetrwaniu restauracji, która realizuje te zamówienia.",
+   "topic": "dostawy-przetrwanie-restauracji",
+   "type": "ostrzezenie",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "jak na razie anegdotyczne",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Restauracje sprzedające posiłki za pośrednictwem aplikacji z dostawą."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie wskazano konkretnego lokalu ani sposobu przypisania jego upadku dostawom."
+    ],
+    "termin": [
+     false,
+     "Brak terminu."
+    ],
+    "kierunek": [
+     true,
+     "Odpowiedź na pytanie wskazuje zagrożenie dla lokalu."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

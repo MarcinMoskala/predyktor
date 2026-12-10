@@ -1,0 +1,39 @@
+{
+ "sourceId": "300f2f4734f8159489c3",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.1,
+ "notes": "Jakub Dymek prowadzi anglojęzyczny wywiad. Javier Blas odpowiada między innymi na pytania o skutki embarga, ryzyko recesji i sytuację zimą. Materiał zawiera również dwukrotnie przytoczony wpis Stuarta Wallace’a.",
+ "statements": [
+  {
+   "quote": "Not buying from Russia equals buying even more from Saudi Arabia, which is not a paragon of democracy either.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli kraje zachodnie zrezygnują z zakupów ropy z Rosji, będą kupować więcej ropy z Arabii Saudyjskiej.",
+   "topic": "ropa-embargo-rosja-import-z-arabii-saudyjskiej",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "equals buying even more",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano zachodnich nabywców i zmianę źródła dostaw ropy."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można porównać wolumen zakupów z Arabii Saudyjskiej przed ograniczeniem importu z Rosji i po nim."
+    ],
+    "termin": [
+     false,
+     "Nie określono, kiedy nastąpi zmiana zakupów."
+    ],
+    "kierunek": [
+     true,
+     "Wzrost zakupów przedstawiono jako bezpośrednią konsekwencję rezygnacji z rosyjskiej ropy."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

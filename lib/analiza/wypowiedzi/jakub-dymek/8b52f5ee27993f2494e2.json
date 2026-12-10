@@ -1,0 +1,97 @@
+{
+ "sourceId": "8b52f5ee27993f2494e2",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.23,
+ "notes": "Dymek prowadzi rozmowę z Nickiem Srnickiem w angielskiej wersji wywiadu. Większość wypowiedzi o przyszłości pracy pada w odpowiedziach Srnicka.",
+ "statements": [
+  {
+   "quote": "Even if every government wanted to have universal basic income, they wouldn’t necessarily have a way of doing it.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Nawet jeśli rząd zdecyduje się wprowadzić powszechny dochód podstawowy, może zabraknąć mu środków na realizację programu.",
+   "topic": "dochod-podstawowy-finansowanie",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "wouldn’t necessarily have a way of doing it",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Warunkiem jest decyzja rządu o wprowadzeniu dochodu podstawowego."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak wskazania konkretnego budżetu i wysokości świadczenia."
+    ],
+    "termin": [
+     false,
+     "Nie wyznaczono terminu wdrożenia."
+    ],
+    "kierunek": [
+     false,
+     "Brak środków opisano jako możliwość."
+    ]
+   }
+  },
+  {
+   "quote": "The irony is that people mining minerals for these robots – in China, Kongo or Ukraine – work in despicable conditions in order to supply the process leading to them eventually being laid-off.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Automatyzacja doprowadzi do zwolnień wśród osób wydobywających surowce do produkcji robotów w Chinach, Kongu i Ukrainie.",
+   "topic": "automatyzacja-zwolnienia-gornikow",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "leading to them eventually being laid-off",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Górnicy wydobywający surowce do produkcji robotów w trzech wskazanych krajach."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można ustalić, czy automatyzacja doprowadzi do zwolnień w tych kopalniach."
+    ],
+    "termin": [
+     false,
+     "Nie określono, kiedy nastąpią zwolnienia."
+    ],
+    "kierunek": [
+     true,
+     "Zwolnienia przedstawiono jako skutek procesu."
+    ]
+   }
+  },
+  {
+   "quote": "The question of 1.3 billion people getting a retirement or some form of benefit, or not getting them at all, might weight on the future more than whatever happens to the length of the workweek in Europe.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "To, czy mieszkańcy Chin otrzymają emerytury lub zasiłki, może mieć większe znaczenie dla przyszłości światowej gospodarki niż długość tygodnia pracy w Europie.",
+   "topic": "chiny-swiadczenia-znaczenie",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "might weight on the future more",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Zestawiono chińskie świadczenia społeczne z długością tygodnia pracy w Europie."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak wspólnej miary znaczenia obu zmian."
+    ],
+    "termin": [
+     false,
+     "Nie wskazano okresu porównania."
+    ],
+    "kierunek": [
+     false,
+     "Przewaga znaczenia chińskich świadczeń jest tylko możliwością."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

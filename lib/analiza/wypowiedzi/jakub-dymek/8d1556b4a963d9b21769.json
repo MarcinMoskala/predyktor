@@ -1,0 +1,68 @@
+{
+ "sourceId": "8d1556b4a963d9b21769",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.96,
+ "notes": "Felieton Dymka o relacjach z inauguracji. Autor cytuje amerykańskich dziennikarzy i omawia oceny redakcji.",
+ "statements": [
+  {
+   "quote": "To nie jest atmosfera, w której można oczekiwać rzetelnej krytyki nowej władzy.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Na początku prezydentury Bidena trudno oczekiwać od amerykańskich mediów rzetelnej krytyki jego administracji.",
+   "topic": "usa-media-krytyka-bidena",
+   "type": "prognoza",
+   "horizon": "początek kadencji Bidena",
+   "certainty": "wysoka",
+   "certaintyWords": "To nie jest atmosfera, w której można oczekiwać",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano amerykańskie media i nową administrację."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak miary rzetelności krytyki."
+    ],
+    "termin": [
+     true,
+     "Tekst dotyczy początku kadencji po inauguracji."
+    ],
+    "kierunek": [
+     true,
+     "Autor wyraźnie podważa perspektywę rzetelnej krytyki."
+    ]
+   }
+  },
+  {
+   "quote": "Amerykańskie redakcje wchodzą dziś do tej samej rzeki, odtwarzają toksyczny i bezmyślny mechanizm, który już raz sprowadził na nich bolesną i dotkliwą karę.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Sprzyjanie Bidenowi przez amerykańskie redakcje grozi powtórzeniem politycznej reakcji wyborców, która wcześniej pomogła Trumpowi wygrać wybory.",
+   "topic": "usa-media-reakcja-wyborcow",
+   "type": "ostrzezenie",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "wchodzą dziś do tej samej rzeki",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Przedmiotem ostrzeżenia są praktyki redakcji i reakcja amerykańskich wyborców."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Autor nie wskazuje konkretnego przyszłego wyniku wyborów ani miary reakcji."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     true,
+     "Ostrzeżenie dotyczy powrotu wcześniejszego mechanizmu."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

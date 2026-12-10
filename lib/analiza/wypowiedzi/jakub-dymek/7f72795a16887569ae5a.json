@@ -1,0 +1,68 @@
+{
+ "sourceId": "7f72795a16887569ae5a",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.95,
+ "notes": "Artykuł autorski. Krótsze fragmenty przytaczają m.in. wypowiedzi ministra obrony, europejskiej prasy i Bartosza Kuźniarza.",
+ "statements": [
+  {
+   "quote": "Puszcza białowieska jest gęsta, dzika i potrafi dosłownie połknąć człowieka nawet w czasie letniego turystycznego spaceru. Dla pozbawionych pomocy, poruszających się w zimne noce i nie znających europejskiej przyrody i klimatu przybyszów z Syrii, Iraku czy Kongo może być śmiertelną pułapką.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Migranci z Syrii, Iraku i Konga, którzy nocą przemierzają Puszczę Białowieską bez pomocy, mogą tam zginąć.",
+   "topic": "granica-polska-bialorus-zgony",
+   "type": "ostrzezenie",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "może być śmiertelną pułapką",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano grupę migrantów, miejsce i warunki zagrożenia."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można udokumentować zgony migrantów w puszczy w opisanych warunkach."
+    ],
+    "termin": [
+     false,
+     "Zimne noce opisują warunki, bez dat granicznych."
+    ],
+    "kierunek": [
+     false,
+     "Tekst sygnalizuje ryzyko, bez oceny prawdopodobieństwa zgonu."
+    ]
+   }
+  },
+  {
+   "quote": "Im więcej osób zdecyduje się wesprzeć mnie choćby najskromniejszą kwotą – tym więcej tekstów dostępnych dla wszystkich ukaże się na tej platformie.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli więcej osób opłaci subskrypcję tego newslettera, więcej artykułów ukaże się w nim w otwartym dostępie.",
+   "topic": "substack-liczba-otwartych-tekstow",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "Im więcej osób zdecyduje się wesprzeć mnie choćby najskromniejszą kwotą – tym więcej tekstów",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano płatnych subskrybentów newslettera i artykuły dostępne dla wszystkich."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Liczbę subskrybentów i otwartych publikacji można zliczyć."
+    ],
+    "termin": [
+     false,
+     "Brak okresu porównania."
+    ],
+    "kierunek": [
+     true,
+     "Wzrostowi liczby wspierających ma towarzyszyć wzrost liczby otwartych publikacji."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

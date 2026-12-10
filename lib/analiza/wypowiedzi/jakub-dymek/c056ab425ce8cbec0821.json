@@ -1,0 +1,97 @@
+{
+ "sourceId": "c056ab425ce8cbec0821",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.23,
+ "notes": "Dymek prowadzi rozmowę z Barbarą Nowacką. Nocne głosowanie podaje jako scenariusz w pytaniu. Prognozy o wyborczych skutkach protestu i podziale UE wypowiada Nowacka.",
+ "statements": [
+  {
+   "quote": "Co będzie, kiedy większość parlamentarna Prawa i Sprawiedliwości w opatentowanym już nocnym trybie przegłosuje jednak zaostrzenie prawa aborcyjnego?",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Możliwy jest scenariusz, w którym większość parlamentarna PiS przegłosuje zaostrzenie prawa aborcyjnego podczas nocnego posiedzenia.",
+   "topic": "polska-aborcja-nocne-glosowanie",
+   "type": "scenariusz",
+   "horizon": "w kadencji Sejmu z większością PiS",
+   "certainty": "brak",
+   "certaintyWords": "Co będzie, kiedy […] przegłosuje jednak",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Większość parlamentarna PiS i nocne głosowanie za zaostrzeniem prawa aborcyjnego."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można ustalić datę, godzinę, wynik i przedmiot głosowania."
+    ],
+    "termin": [
+     true,
+     "Pytanie dotyczy urzędującej większości parlamentarnej."
+    ],
+    "kierunek": [
+     false,
+     "Pytanie zakłada scenariusz, lecz nie ocenia jego prawdopodobieństwa."
+    ]
+   }
+  },
+  {
+   "quote": "Wybory są jednak za trzy lata, najwcześniej. Jaka siła ma zebrać plon protestu?",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Najbliższe wybory parlamentarne w Polsce odbędą się najwcześniej za trzy lata, czyli w 2019 roku.",
+   "topic": "wybory-pl-2019-termin",
+   "type": "prognoza",
+   "horizon": "najwcześniej za trzy lata od października 2016 r.",
+   "certainty": "wysoka",
+   "certaintyWords": "za trzy lata, najwcześniej",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Termin najbliższych polskich wyborów parlamentarnych."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Datę wyborów można porównać z podaną dolną granicą."
+    ],
+    "termin": [
+     true,
+     "Wprost wskazuje trzyletnią dolną granicę."
+    ],
+    "kierunek": [
+     true,
+     "Wyklucza wybory we wcześniejszym terminie."
+    ]
+   }
+  },
+  {
+   "quote": "Sądzę, że wyborcy po lekturze takiego stanowiska mogą mieć jeszcze więcej problemów z umiejscowieniem tego w realiach.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Po przeczytaniu deklaracji Inicjatywy Polskiej wyborcom może być jeszcze trudniej zrozumieć, jaką rolę polityczną chce ona odgrywać.",
+   "topic": "inicjatywa-polska-odbior-wyborcow",
+   "type": "prognoza",
+   "horizon": "po lekturze stanowiska Inicjatywy Polskiej",
+   "certainty": "niska",
+   "certaintyWords": "Sądzę, że […] mogą mieć jeszcze więcej problemów",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wyborcy zapoznający się ze stanowiskiem Inicjatywy Polskiej."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, jak mierzyć zrozumienie roli stowarzyszenia."
+    ],
+    "termin": [
+     true,
+     "Reakcja ma nastąpić po lekturze konkretnej deklaracji."
+    ],
+    "kierunek": [
+     false,
+     "Wskazuje jedynie możliwą reakcję wyborców."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

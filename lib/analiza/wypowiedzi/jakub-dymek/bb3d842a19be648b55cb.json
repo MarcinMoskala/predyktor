@@ -1,0 +1,126 @@
+{
+ "sourceId": "bb3d842a19be648b55cb",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.97,
+ "notes": "Autorski komentarz o debacie szczepionkowej z przytoczoną odpowiedzią rzecznika Facebooka.",
+ "statements": [
+  {
+   "quote": "To samo stosuje się do Polski, gdzie choćby tygodnik „Do Rzeczy” dwoił się i troił, by podważyć „ideologię sanitaryzmu”, to w skali roku dotrze do maksymalnie kilkuset tysięcy czytelników.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Roczny zasięg tygodnika „Do Rzeczy” wyniesie najwyżej kilkaset tysięcy czytelników.",
+   "topic": "do-rzeczy-zasieg",
+   "type": "prognoza",
+   "horizon": "w skali roku",
+   "certainty": "wysoka",
+   "certaintyWords": "dotrze do maksymalnie",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Roczna liczba czytelników tygodnika."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Roczne czytelnictwo można oszacować w badaniach zasięgu."
+    ],
+    "termin": [
+     true,
+     "w skali roku"
+    ],
+    "kierunek": [
+     true,
+     "Wyznaczono górny rząd wielkości."
+    ]
+   }
+  },
+  {
+   "quote": "Gdyby jednak założył kanał w social-mediach i zaczął uderzać szerzej niż tylko do klientów podlaskiej kolei regionalnej, znalazłby prędzej czy później fanów, a może i pieniądze.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli spotkany w Kuźnicy Białostockiej przeciwnik szczepień założy kanał w mediach społecznościowych i zwróci się do szerszej publiczności, zdobędzie fanów.",
+   "topic": "antyszczepionkowy-kanal-publicznosc",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "znalazłby prędzej czy później fanów",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Konkretny rozmówca i odbiorcy jego hipotetycznego kanału."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Po założeniu kanału można sprawdzić, czy zyska zwolenników."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     true,
+     "Zdobycie fanów po spełnieniu warunku uznano za pewne."
+    ]
+   }
+  },
+  {
+   "quote": "Gdyby jednak założył kanał w social-mediach i zaczął uderzać szerzej niż tylko do klientów podlaskiej kolei regionalnej, znalazłby prędzej czy później fanów, a może i pieniądze.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli spotkany w Kuźnicy Białostockiej przeciwnik szczepień założy kanał w mediach społecznościowych i poszerzy grono odbiorców, może na tym zarobić.",
+   "topic": "antyszczepionkowy-kanal-zarobki",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "a może i pieniądze",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Zarobki konkretnego rozmówcy z ewentualnego kanału."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Po uruchomieniu kanału można ustalić, czy przyniósł przychody."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     false,
+     "Zarobek jest tylko możliwością."
+    ]
+   }
+  },
+  {
+   "quote": "Prawda jest jednak taka, że problem nie dotyczy wyłącznie Facebooka, ani nie rozwiąże go cenzura post-factum – nawet gdyby w jakiś magiczny sposób udało się za jednym zamachem usunąć wszystkie nieprawdziwe, zmanipulowane treści.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Nawet jednorazowe usunięcie wszystkich fałszywych treści z platform społecznościowych nie rozwiąże problemu dezinformacji o szczepieniach.",
+   "topic": "dezinformacja-szczepionkowa-moderacja",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "nie rozwiąże go; nawet gdyby",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Usuwanie dezinformacji szczepionkowej z platform."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić, czy po usunięciu treści pojawiają się nowe."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     true,
+     "Kategorycznie wykluczono skuteczność takiego rozwiązania."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

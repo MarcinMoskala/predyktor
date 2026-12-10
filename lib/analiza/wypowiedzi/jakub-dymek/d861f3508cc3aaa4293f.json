@@ -1,0 +1,68 @@
+{
+ "sourceId": "d861f3508cc3aaa4293f",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.18,
+ "notes": "Jakub Dymek napisał wprowadzenie i zadaje pytania Annie Alboth. Jego uwaga o możliwej odmowie przekroczenia granicy („…i mogą was po prostu nie wpuścić.”) liczy siedem słów. Po obu stronach tej uwagi mówi Alboth.",
+ "statements": [
+  {
+   "quote": "Marsz do celu może potrwać nawet cztery miesiące",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Marsz dla Aleppo może potrzebować nawet czterech miesięcy na dotarcie do celu.",
+   "topic": "marsz-dla-aleppo-czas-trwania",
+   "type": "prognoza",
+   "horizon": "do czterech miesięcy od wyruszenia",
+   "certainty": "niska",
+   "certaintyWords": "może potrwać nawet cztery miesiące",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Podano marsz i czas potrzebny na jego przejście."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Czas między wyruszeniem a dotarciem do celu można zmierzyć."
+    ],
+    "termin": [
+     true,
+     "Wskazano cztery miesiące jako możliwy czas marszu."
+    ],
+    "kierunek": [
+     false,
+     "To możliwa długość marszu, bez stanowczej prognozy czasu."
+    ]
+   }
+  },
+  {
+   "quote": "kampanii informacyjnej, która ma zwrócić uwagę na to, co dzieje się i będzie dalej dziać w Syrii.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Podczas Marszu dla Aleppo sytuacja cywilów w Syrii nadal będzie wymagała uwagi opinii publicznej.",
+   "topic": "syria-kryzys-humanitarny",
+   "type": "prognoza",
+   "horizon": "podczas kampanii związanej z marszem",
+   "certainty": "srednia",
+   "certaintyWords": "co dzieje się i będzie dalej dziać w Syrii",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Kontekst dotyczy cywilów dotkniętych wojną w Syrii."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie wskazano konkretnego przyszłego wydarzenia ani miary potrzeb cywilów."
+    ],
+    "termin": [
+     true,
+     "Okres wynika z opisu kampanii towarzyszącej marszowi."
+    ],
+    "kierunek": [
+     true,
+     "Sformułowanie zakłada dalszy ciąg wydarzeń, na które kampania zwraca uwagę."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}
