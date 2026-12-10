@@ -4,6 +4,8 @@
 
 Predyktor zbiera prognozy analityków z artykułów i filmów, rozlicza je faktami i sprawdza, czy trafiają częściej, niż można było oczekiwać w dniu, w którym je postawili. Trafienie oczywistości jest warte mało. Trafienie tezy, w którą mało kto wierzył, bardzo dużo.
 
+[![Strona](https://github.com/MarcinMoskala/predyktor/actions/workflows/pages.yml/badge.svg)](https://marcinmoskala.com/predyktor/) [![Licencja: MIT](https://img.shields.io/badge/kod-MIT-087e79)](LICENSE) [![Dane: CC BY 4.0](https://img.shields.io/badge/dane-CC%20BY%204.0-087e79)](LICENSE-DANE.md)
+
 ### → [Zobacz ranking](https://marcinmoskala.com/predyktor/)
 
 To publiczny projekt otwartoźródłowy. Kod, dane, zasady i uzasadnienie każdej oceny są w tym repozytorium.
