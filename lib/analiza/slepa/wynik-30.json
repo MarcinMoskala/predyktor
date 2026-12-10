@@ -1,0 +1,370 @@
+{
+ "P0871": {
+  "thesis": "Po zmianie pokoleniowej w polityce poziom debaty może nie poprawić się, a nawet spaść.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Ocena/postulat lub teza warunkowa bez rozstrzygnięcia; nie da się zweryfikować.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ },
+ "P0872": {
+  "thesis": "Nadchodzą niespokojne czasy, do których szykują się reformatorzy armii.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Pełnoskalowa inwazja Rosji na Ukrainę (2022) i dalsza eskalacja bezpieczeństwa w Europie potwierdziły ogólny kierunek; teza mglista.",
+  "evidence": [],
+  "outcomeDate": "2022",
+  "prior": 0.8,
+  "priorConfidence": "niska",
+  "priorContext": "W październiku 2021 r. narastał kryzys na granicy z Białorusią i koncentracja wojsk rosyjskich; napięcie było widoczne, ale ogólnikowa teza łatwo się spełnia.",
+  "priorReference": []
+ },
+ "P0873": {
+  "thesis": "Nowa epoka tworzenia treści w internecie dopiero przed nami, a ekonomia uwagi będzie się zmieniać.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Rozwój krótkich form wideo i generatywnej AI po 2022 r. istotnie zmienił tworzenie treści i ekonomię uwagi; teza ogólnikowa.",
+  "evidence": [],
+  "outcomeDate": "2023",
+  "prior": 0.8,
+  "priorConfidence": "niska",
+  "priorContext": "W 2021 r. trwał boom twórców (YouTube, TikTok, podcasty); kontynuacja zmian była oczywistym oczekiwaniem.",
+  "priorReference": []
+ },
+ "P0874": {
+  "thesis": "Amunicja krążąca będzie używana po namierzeniu celu przez dron rozpoznawczy.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "W wojnie w Ukrainie od 2022 r. amunicja krążąca (np. Lancet) jest kierowana po wykryciu celu przez drony zwiadowcze (Orlan-10 itp.), podobnie jak w Górskim Karabachu 2020.",
+  "evidence": [],
+  "outcomeDate": "2022",
+  "prior": 0.7,
+  "priorConfidence": "srednia",
+  "priorContext": "Po Górskim Karabachu 2020 powszechnie omawiano zestaw dron zwiadowczy plus amunicja krążąca jako nowy model walki.",
+  "priorReference": []
+ },
+ "P0875": {
+  "thesis": "Turcja prawdopodobnie wyjdzie z NATO (w następnej dekadzie), m.in. z powodu kwestii kurdyjskiej i sporów z USA.",
+  "outcome": "kierunek-niezgodny",
+  "outcomeNote": "Turcja pozostaje w NATO; w lipcu 2026 gościła szczyt NATO w Ankarze, a rozmowy z USA dotyczą zniesienia sankcji CAATSA i powrotu do programu F-35. PKK ogłosiła rozwiązanie w maju 2025. Horyzont 2029 formalnie nie minął, ale trend jest przeciwny.",
+  "evidence": [
+   {
+    "title": "Turkey (Türkiye): Major Issues and U.S. Relations (CRS)",
+    "url": "https://www.everycrsreport.com/files/2026-08-20_R44000_5fd5c825150eed9e0d2b7493f99332cfe285fdd5.html"
+   },
+   {
+    "title": "Erdogan's NATO triumph (Al-Monitor)",
+    "url": "https://www.al-monitor.com/newsletter/2026-07-10/erdogans-nato-triumph"
+   }
+  ],
+  "outcomeDate": "2026",
+  "prior": 0.05,
+  "priorConfidence": "wysoka",
+  "priorContext": "W 2019 r. spór o S-400 i F-35 oraz Syria wywoływały dyskusje o wyjściu, ale żaden mechanizm wyjścia nie istniał, a Turcja nigdy nie złożyła takiego wniosku; bazowa częstość wyjść z NATO to zero.",
+  "priorReference": []
+ },
+ "P0876": {
+  "thesis": "Kraj, który pierwszy podniesie się z kryzysu pandemicznego, zyska i wzmocni się względem innych.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Ocena/postulat lub teza warunkowa bez rozstrzygnięcia; nie da się zweryfikować.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ },
+ "P0877": {
+  "thesis": "Rosja na uruchomieniu mas lądowych Eurazji może zyskać, ale może też wiele stracić.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Ocena/postulat lub teza warunkowa bez rozstrzygnięcia; nie da się zweryfikować.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ },
+ "P0878": {
+  "thesis": "Niemcy czeka ostra konfrontacja i złamanie kontraktu społecznego gospodarki, bo nie dostrzegają zmian w świecie.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Niemiecka gospodarka stagnuje (dwa lata recesji), rozpadła się koalicja (2024), a od 2025 r. trwają ostre spory o emerytury i państwo opiekuńcze; w lipcu 2026 koalicja uzgodniła duży pakiet reform. Brak jednak jednoznacznego momentu 'złamania' kontraktu.",
+  "evidence": [
+   {
+    "title": "German coalition agrees on sweeping reform package (Al Jazeera)",
+    "url": "https://www.aljazeera.com/economy/2026/7/2/german-coalition-agrees-on-sweeping-reform-package-in-key-breakthrough"
+   }
+  ],
+  "outcomeDate": "2026",
+  "prior": 0.5,
+  "priorConfidence": "niska",
+  "priorContext": "W listopadzie 2022 r. kryzys energetyczny po utracie rosyjskiego gazu budził obawy o deindustrializację, ale rząd łagodził skutki pakietami pomocowymi.",
+  "priorReference": []
+ },
+ "P0879": {
+  "thesis": "Wkrótce Japończycy pojawią się w Zatoce Perskiej jako sojusznicy USA.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "27 XII 2019 r. rząd Japonii zatwierdził misję SDF (niszczyciel, P-3C) na Zatoce Omańskiej i Morzu Arabskim, ale odrębną od koalicji USA i poza Cieśniną Ormuz; zgodność tylko częściowa.",
+  "evidence": [
+   {
+    "title": "Information Gathering Activities by the SDF in the Middle East (MOD Japan)",
+    "url": "https://www.mod.go.jp/en/d_architecture/m_east/index.html"
+   }
+  ],
+  "outcomeDate": "2019-12-27",
+  "prior": 0.35,
+  "priorConfidence": "srednia",
+  "priorContext": "W sierpniu 2019 r. USA budowały koalicję morską w Zatoce, a Tokio rozważało udział, lecz dbało o relacje z Iranem i ograniczenia konstytucyjne.",
+  "priorReference": []
+ },
+ "P0880": {
+  "thesis": "Upolitycznienie nominowania sędziów w Polsce nie rozwiąże problemu powiązań sędziów z patronami.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Po reformie KRS z 2018 r. kwestia powiązań i statusu sędziów nominowanych przez upolitycznioną KRS pozostaje otwartym, głęboko spornym problemem; brak twardego terminu.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": 0.7,
+  "priorConfidence": "niska",
+  "priorContext": "W styczniu 2022 r. trwał spór UE–Polska o KRS i Izbę Dyscyplinarną, a rząd PiS bronił reform jako walki z 'kastą'.",
+  "priorReference": []
+ },
+ "P0881": {
+  "thesis": "Streaming z pola walki i wojna informacyjna mogą wywołać kaskadowy spadek morale.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Ocena/postulat lub teza warunkowa bez rozstrzygnięcia; nie da się zweryfikować.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ },
+ "P0882": {
+  "thesis": "Użycie broni jądrowej przez Rosję pogorszyłoby sytuację Chin, więc Chiny nie chcą eskalacji.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Ocena motywacji Chin; Rosja nie użyła broni jądrowej, więc brak testu.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ },
+ "P0883": {
+  "thesis": "Francja i Niemcy będą konsolidować rdzeń Europy, a polskie społeczeństwo się podzieli.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Ocena/postulat lub teza warunkowa bez rozstrzygnięcia; nie da się zweryfikować.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ },
+ "P0884": {
+  "thesis": "Wyborcy Trumpa pozostaną w głębokim konflikcie kulturowym z resztą USA.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Polaryzacja utrzymała się: Trump wrócił do władzy w 2024 r., a konflikt kulturowy nadal dominuje; teza bez terminu.",
+  "evidence": [],
+  "outcomeDate": "2024",
+  "prior": 0.9,
+  "priorConfidence": "wysoka",
+  "priorContext": "W listopadzie 2020 r. po wyborach z 71 mln głosów na Trumpa polaryzacja była rekordowa i nic nie wskazywało na jej szybkie wygaśnięcie.",
+  "priorReference": []
+ },
+ "P0885": {
+  "thesis": "Brak ujęcia zagrożeń poniżej art. 5 w koncepcji NATO pogłębi niejasność granic wojny i pokoju.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza oceniająca; koncepcja z Madrytu 2022 uwzględniła zagrożenia hybrydowe, brak jasnego kryterium rozstrzygnięcia.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ },
+ "P0886": {
+  "thesis": "Armia Nowego Wzoru odstraszy Rosję lub pokona ją w wojnie z Polską.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunek (utworzenie Armii Nowego Wzoru) niespełniony; Rosja nie zaatakowała Polski, ale brak testu tezy.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ },
+ "P0887": {
+  "thesis": "Nowy wyścig kosmiczny będzie dużo bardziej stabilny niż ten z czasów zimnej wojny.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Ocena/postulat lub teza warunkowa bez rozstrzygnięcia; nie da się zweryfikować.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ },
+ "P0888": {
+  "thesis": "W dużej wojnie na Bałtyku nie będzie konwojowania gazowców.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza warunkowa; wielka wojna na Bałtyku nie wybuchła.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ },
+ "P0889": {
+  "thesis": "Chinom zbudowanie klasy średniej i rynku wewnętrznego zajmie co najmniej 10 lat.",
+  "outcome": "otwarta",
+  "outcomeNote": "Horyzont (ok. 2029) nie minął; konsumpcja w Chinach pozostaje słaba, ale kryterium 'zbudowania rynku' jest mgliste.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": 0.65,
+  "priorConfidence": "niska",
+  "priorContext": "W 2019 r. Chiny deklarowały zwrot ku konsumpcji wewnętrznej w warunkach wojny handlowej z USA; konsumpcja stanowiła ok. 55% PKB.",
+  "priorReference": []
+ },
+ "P0890": {
+  "thesis": "W 2022 r. Polska stanie przed kwestią pomocy wojskowej dla Ukrainy.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Po inwazji 24 II 2022 Polska od razu dostarczała Ukrainie broń i amunicję, stając się jednym z głównych dostawców.",
+  "evidence": [],
+  "outcomeDate": "2022-02-24",
+  "prior": 0.6,
+  "priorConfidence": "srednia",
+  "priorContext": "W grudniu 2021 r. Rosja koncentrowała wojska przy Ukrainie i stawiała ultimatum NATO; część analityków uznawała inwazję za możliwą, ale nie dominującą opcję.",
+  "priorReference": []
+ },
+ "P0891": {
+  "thesis": "Od ok. 2022 r. zacznie się regularny spadek wydobycia ropy w Rosji, sięgający połowy w ciągu 14 lat.",
+  "outcome": "otwarta",
+  "outcomeNote": "Wydobycie spadło umiarkowanie po 2022 r. (głównie przez cięcia OPEC+ i sankcje: ok. 9,57 mb/d ropy w 2023 do ok. 9,13 mb/d w 2025), bez spadku o połowę; horyzont do ok. 2036 nie minął.",
+  "evidence": [
+   {
+    "title": "Russian Crude Production Stable Through 2025, OPEC Data Shows",
+    "url": "https://www.binance.com/cs/square/post/289768986138481"
+   },
+   {
+    "title": "Russia eyes return to 10.8 million b/d oil output (S&P Global)",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/051225-russia-eyes-return-to-108-million-bd-oil-output-on-a-sustained-basis-novak"
+   }
+  ],
+  "outcomeDate": "2025",
+  "prior": 0.3,
+  "priorConfidence": "niska",
+  "priorContext": "W marcu 2020 r. wydobycie Rosji było bliskie rekordu (ok. 11,3 mb/d z kondensatem), a spadek prognozowano głównie z powodu wyczerpywania złóż, ale rząd planował utrzymanie poziomu.",
+  "priorReference": []
+ },
+ "P0892": {
+  "thesis": "Po resecie USA–Rosja lub porażce USA Polska znajdzie się w bardzo słabej pozycji.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza warunkowa; warunek (pełny reset lub porażka USA kosztem Polski) nie zaszedł jednoznacznie.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ },
+ "P0893": {
+  "thesis": "Polska może zmarnować szanse wynikające z wojny na Ukrainie.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Ostrzeżenie warunkowe/oceniające; wojna trwa, brak rozstrzygnięcia.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ },
+ "P0894": {
+  "thesis": "Ktoś z obecnej opozycji (po zmianie władzy) powie, że pieniędzy nie ma, bo poprzednicy je rozkradli, by usprawiedliwić brak działań; stan finansów posłuży do uzasadnienia oszczędności.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Po 2023 r. rząd Tuska wskazywał na dziedzictwo PiS (deficyt 2024 r. 6,5-6,6% PKB), lecz nie znalazłem potwierdzenia dosłownego użycia frazy ani cięć będących 'zemstą'; PiS oskarża rząd o 'dziurę Tuska'.",
+  "evidence": [
+   {
+    "title": "Polska pod coraz większą presją fiskalną (Parkiet)",
+    "url": "https://www.parkiet.com/gospodarka-krajowa/art43211631-polska-pod-coraz-wieksza-presja-fiskalna-gus-podal-dane-o-deficycie-i-dlugu"
+   }
+  ],
+  "outcomeDate": "2024",
+  "prior": 0.8,
+  "priorConfidence": "niska",
+  "priorContext": "W październiku 2023 r. opozycja szykowała się do przejęcia władzy po wyborach, a wypowiedzi o 'rozkradzionym państwie' i trudnym stanie finansów były częste w kampanii.",
+  "priorReference": []
+ },
+ "P0895": {
+  "thesis": "Ukraińcy będą walczyć dalej nawet po rosyjskim uderzeniu nuklearnym.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza warunkowa; Rosja nie użyła broni jądrowej.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ },
+ "P0896": {
+  "thesis": "Zablokowanie amerykańskich systemów kosmicznych przetnie C4 i odbierze USA zdolność projekcji siły.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza warunkowa, niespełniony warunek.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ },
+ "P0897": {
+  "thesis": "Jeśli Rosja mocno nie przegra na Ukrainie, będzie dalej napierać na Polskę.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Rosja nie poniosła klęski; w 2025 r. nasiliły się wobec Polski sabotaże i incydenty (wlot rosyjskich dronów we wrześniu 2025, dywersje na kolei), a Polska ponawia apele o zestrzeliwanie pocisków nad Ukrainą.",
+  "evidence": [
+   {
+    "title": "War in Ukraine coverage (Le Temps)",
+    "url": "https://www.letemps.ch/en/world/war-against-ukraine-our-coverage-from-30-november-to-2-december-2026"
+   }
+  ],
+  "outcomeDate": "2025-09",
+  "prior": 0.8,
+  "priorConfidence": "srednia",
+  "priorContext": "We wrześniu 2022 r. Ukraina prowadziła kontrofensywę w Charkowszczyźnie, a Rosja używała wobec Polski głównie presji energetycznej i propagandowej.",
+  "priorReference": []
+ },
+ "P0898": {
+  "thesis": "Kwestię bezpieczeństwa na wschodzie rozstrzygnie siła polskiego wojska, jak w 1918-21.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Ocena/postulat lub teza warunkowa bez rozstrzygnięcia; nie da się zweryfikować.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ },
+ "P0899": {
+  "thesis": "Niepodległy Kurdystan doprowadziłby do prób odrywania części Turcji.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza warunkowa; niepodległy Kurdystan nie powstał.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ },
+ "P0900": {
+  "thesis": "USA będą powstrzymywać Warszawę przed twardymi krokami wobec Białorusi.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza warunkowa, brak ustalenia, by sytuacja zaszła.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Teza zbyt ogólna lub warunkowa, by oszacować prawdopodobieństwo.",
+  "priorReference": []
+ }
+}

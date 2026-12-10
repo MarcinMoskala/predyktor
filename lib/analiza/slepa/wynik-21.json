@@ -1,0 +1,451 @@
+{
+ "P0601": {
+  "thesis": "NATO bez Polski nie poradziłoby sobie z obroną państw bałtyckich w wojnie z Rosją.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Hipotetyczna, kontrfaktyczna ocena militarna; niesprawdzalna.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania; teza warunkowa lub zbyt ogólna.",
+  "priorReference": []
+ },
+ "P0602": {
+  "thesis": "Administracja Bidena będzie najmłodsza lub druga najmłodsza w historii USA.",
+  "outcome": "chybiona",
+  "outcomeNote": "Gabinet Bidena miał średnią wieku ok. 58-59 lat, starszą niż u Obamy i Trumpa (56-57) i Clintona (51); sam Biden był najstarszym prezydentem. Teza o rekordowo niskiej średniej się nie sprawdziła.",
+  "evidence": [
+   {
+    "title": "Brookings: Just how diverse is President Biden's prospective Cabinet",
+    "url": "https://www.brookings.edu/articles/just-how-diverse-is-presidents-biden-prospective-cabinet/"
+   }
+  ],
+  "outcomeDate": 2021,
+  "prior": 0.1,
+  "priorConfidence": "srednia",
+  "priorContext": "W grudniu 2020 r. Biden zapowiadał gabinet złożony głównie z doświadczonych weteranów z ery Obamy; sam miał 78 lat, a media pisały raczej o starszym gabinecie.",
+  "priorReference": [
+   {
+    "title": "Brookings: Just how diverse is President Biden's prospective Cabinet",
+    "url": "https://www.brookings.edu/articles/just-how-diverse-is-presidents-biden-prospective-cabinet/",
+    "date": "2021-01-13"
+   }
+  ]
+ },
+ "P0603": {
+  "thesis": "Jeśli rząd ustąpi Żydom lub USA, PiS straci poparcie.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa i nieostra (brak jasnego kryterium 'ustąpienia'); nierozstrzygalna.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania; teza warunkowa lub zbyt ogólna.",
+  "priorReference": []
+ },
+ "P0604": {
+  "thesis": "USA nie zawrócą z rozbudowy sił kosmicznych i będą ich potrzebować do utrzymania supremacji.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Space Force (utworzone 2019) przetrwały zmianę administracji i rosły; rozbudowa kosmicznego komponentu obrony trwała też w latach 2025-26. Brak twardego terminu.",
+  "evidence": [
+   {
+    "title": "United States Space Force (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_States_Space_Force"
+   }
+  ],
+  "outcomeDate": 2025,
+  "prior": 0.85,
+  "priorConfidence": "srednia",
+  "priorContext": "We wrześniu 2021 r. Space Force były nową formacją, a administracja Bidena je utrzymała; konsensus obu partii popierał rozwój zdolności kosmicznych.",
+  "priorReference": []
+ },
+ "P0605": {
+  "thesis": "Po lockdownie nastąpią masowe zwolnienia, zamknięcia firm i wzrost bezrobocia.",
+  "outcome": "kierunek-niezgodny",
+  "outcomeNote": "W Polsce bezrobocie rejestrowane wzrosło tylko do ok. 6,1-6,2% pod koniec 2020 r. dzięki tarczom antykryzysowym; rządowe dane mówią o uniknięciu fali upadłości. Globalnie (USA) skok bezrobocia był realny, lecz krótkotrwały.",
+  "evidence": [
+   {
+    "title": "gov.pl: Decreased unemployment rate for the second month in a row",
+    "url": "https://www.gov.pl/web/family/decreased-unemployment-rate-for-the-second-month-in-a-row"
+   },
+   {
+    "title": "gov.pl: Support for entrepreneurs during the pandemic",
+    "url": "https://www.gov.pl/web/family/support-for-entrepreneurs-during-the-pandemic-and-its-effects-at-the-ministry-of-family-labour-and-social-policy"
+   }
+  ],
+  "outcomeDate": 2020,
+  "prior": 0.55,
+  "priorConfidence": "srednia",
+  "priorContext": "Pod koniec marca 2020 r. prognozy zakładały silną recesję i wzrost bezrobocia; nie było jeszcze wiadomo, jak działać będą tarcze i rozmrożenie gospodarki.",
+  "priorReference": []
+ },
+ "P0606": {
+  "thesis": "Świat zmierza ku kaskadowemu łamaniu ładu międzynarodowego jak w latach 30.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Od 2022 r. pełnoskalowa inwazja Rosji na Ukrainę, kolejne wojny (Bliski Wschód, wojna z Iranem 2026) i erozja norm wskazują na przewidywany kierunek; teza jest jednak ogólna.",
+  "evidence": [
+   {
+    "title": "Russo-Ukrainian war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war"
+   }
+  ],
+  "outcomeDate": 2022,
+  "prior": 0.6,
+  "priorConfidence": "niska",
+  "priorContext": "W grudniu 2021 r. narastała koncentracja wojsk rosyjskich przy Ukrainie i ultimatum wobec NATO; teza ogólna, trudna do ilościowej oceny.",
+  "priorReference": []
+ },
+ "P0607": {
+  "thesis": "Czasowe zwolnienia z sankcji na import irańskiej ropy wkrótce się skończą.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "USA nie przedłużyły wyłączeń (waivers), które wygasły 2 maja 2019 r.; zapowiedź padła 22 kwietnia 2019 r.",
+  "evidence": [
+   {
+    "title": "Iran sanctions (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_States_sanctions_against_Iran"
+   }
+  ],
+  "outcomeDate": "2019-05-02",
+  "prior": 0.9,
+  "priorConfidence": "srednia",
+  "priorContext": "Na początku maja 2019 r. administracja Trumpa ogłosiła już, że zwolnienia nie zostaną odnowione, a termin wygaśnięcia był znany.",
+  "priorReference": []
+ },
+ "P0608": {
+  "thesis": "Jeśli Iran osiągnie technologię jądrową, pójdą za nim Arabia Saudyjska i Turcja.",
+  "outcome": "otwarta",
+  "outcomeNote": "Iran nie zbudował broni jądrowej (ataki USA/Izraela w 2025 r.), więc warunek nie zaszedł; Arabia Saudyjska deklarowała gotowość do podążenia, ale bez rozstrzygnięcia.",
+  "evidence": [
+   {
+    "title": "Iran and weapons of mass destruction (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Iran_and_weapons_of_mass_destruction"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.5,
+  "priorConfidence": "niska",
+  "priorContext": "W marcu 2020 r. Iran gromadził wzbogacony uran po upadku porozumienia JCPOA; MBS w 2018 r. zapowiadał symetryczną odpowiedź.",
+  "priorReference": []
+ },
+ "P0609": {
+  "thesis": "Gdyby Ukraina stanęła na nogach, zmieniłaby układ sił na korzyść Polski.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Czysto kontrfaktyczna, warunkowa ocena.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania; teza warunkowa lub zbyt ogólna.",
+  "priorReference": []
+ },
+ "P0610": {
+  "thesis": "Około 2024 r. Polska uzyska całkowitą niezależność od rosyjskiego gazu.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Gazprom wstrzymał dostawy w kwietniu 2022 r., Polska wypowiedziała umowę jamalską w maju 2022 r., a Baltic Pipe ruszył w październiku 2022 r.; niezależność nastąpiła nawet wcześniej niż 2024.",
+  "evidence": [
+   {
+    "title": "gov.pl: Poland terminated the gas agreement on the Yamal pipeline",
+    "url": "https://www.gov.pl/web/climate/poland-terminated-the-gas-agreement-on-the-yamal-gas-pipeline"
+   },
+   {
+    "title": "Baltic Pipe (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Baltic_Pipe"
+   }
+  ],
+  "outcomeDate": 2022,
+  "prior": 0.8,
+  "priorConfidence": "wysoka",
+  "priorContext": "PGNiG zapowiedział w 2019 r. niewznawianie kontraktu jamalskiego po 2022 r., a Baltic Pipe i gazoport miały zastąpić import.",
+  "priorReference": [
+   {
+    "title": "Poland to end major Russian gas contract by 2022",
+    "url": "https://www.business-standard.com/article/pti-stories/poland-to-end-major-russian-gas-contract-by-2022-119111501577_1.html",
+    "date": "2019-11-15"
+   }
+  ]
+ },
+ "P0611": {
+  "thesis": "Wpływ Doliny Krzemowej na politykę utrudni uregulowanie i demokratyczną kontrolę gigantów cyfrowych w USA.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Mimo pozwów antymonopolowych wobec Google, Meta i innych, kompleksowa ustawa regulująca Big Tech w Kongresie nie przeszła, a w 2025 r. wielkie firmy technologiczne zbliżyły się do administracji Trumpa.",
+  "evidence": [
+   {
+    "title": "United States v. Google LLC (2020) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_States_v._Google_LLC_(2020)"
+   }
+  ],
+  "outcomeDate": 2025,
+  "prior": 0.8,
+  "priorConfidence": "srednia",
+  "priorContext": "W styczniu 2021 r. Kongres od lat nie uchwalił istotnej regulacji, choć rosła dwupartyjna krytyka Big Tech.",
+  "priorReference": []
+ },
+ "P0612": {
+  "thesis": "W razie wojny chińsko-amerykańskiej Chiny wygrają pierwszego dnia, niszcząc bazy USA rakietami.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Hipotetyczna wojna, która nie wybuchła; nie do sprawdzenia.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania; teza warunkowa lub zbyt ogólna.",
+  "priorReference": []
+ },
+ "P0613": {
+  "thesis": "Wyjście USA z Afganistanu wyjdzie na zdrowie USA i Polsce, o ile Amerykanie zadbają o wiarygodność.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Ocena wartościująca i warunkowa; brak jasnego kryterium.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania; teza warunkowa lub zbyt ogólna.",
+  "priorReference": []
+ },
+ "P0614": {
+  "thesis": "W 2021 r. USA zaczną finansować bojowników destabilizujących Syrię.",
+  "outcome": "chybiona",
+  "outcomeNote": "Brak doniesień o nowym finansowaniu bojowników przez administrację Bidena w 2021 r.; polityka wobec Syrii pozostała w trybie sankcji i ograniczonej obecności wojskowej.",
+  "evidence": [
+   {
+    "title": "Syrian civil war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Syrian_civil_war"
+   }
+  ],
+  "outcomeDate": 2021,
+  "prior": 0.1,
+  "priorConfidence": "srednia",
+  "priorContext": "Biden w lutym 2021 r. nie zapowiadał zwiększenia wsparcia dla rebeliantów; program CIA Timber Sycamore zakończono w 2017 r.",
+  "priorReference": []
+ },
+ "P0615": {
+  "thesis": "Zachód może gorzej funkcjonować w gospodarce cyfrowej niż Chiny.",
+  "outcome": "otwarta",
+  "outcomeNote": "Wyścig w AI i technologii cyfrowej trwa; USA prowadzą w modelach AI, Chiny w wielu zastosowaniach (np. EV, płatności) – brak rozstrzygnięcia.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": 0.35,
+  "priorConfidence": "niska",
+  "priorContext": "W grudniu 2022 r. dominowała narracja o przewadze USA w AI (ChatGPT wystartował w listopadzie 2022 r.), przy chińskiej sile w zastosowaniach.",
+  "priorReference": []
+ },
+ "P0616": {
+  "thesis": "W najbliższej przyszłości wybuchnie wojna domowa w Libanie.",
+  "outcome": "kierunek-niezgodny",
+  "outcomeNote": "Od 2018 r. Liban przeżył kryzys finansowy, wybuch w porcie (2020) i wojnę Izraela z Hezbollahem (2024), ale nie nową wojnę domową.",
+  "evidence": [
+   {
+    "title": "Lebanon (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lebanon"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.1,
+  "priorConfidence": "srednia",
+  "priorContext": "W maju 2018 r. Liban miał niestabilne, ale funkcjonujące porozumienie polityczne; wojnę domową zwykle uznawano za mało prawdopodobną.",
+  "priorReference": []
+ },
+ "P0617": {
+  "thesis": "Wyrok w aferze podkarpackiej, gdy zapadnie, nie przybliży opinii publicznej do zrozumienia sprawy.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Ocena subiektywna; wyroki w różnych wątkach zapadały, ale kryterium 'zrozumienia' jest niesprawdzalne.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania; teza warunkowa lub zbyt ogólna.",
+  "priorReference": []
+ },
+ "P0618": {
+  "thesis": "Brexit nastąpi w latach 2019-2020.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Wielka Brytania formalnie opuściła UE 31 stycznia 2020 r., a okres przejściowy zakończył się 31 grudnia 2020 r.",
+  "evidence": [
+   {
+    "title": "Brexit (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Brexit"
+   }
+  ],
+  "outcomeDate": "2020-01-31",
+  "prior": 0.8,
+  "priorConfidence": "srednia",
+  "priorContext": "W październiku 2017 r. trwały negocjacje po art. 50 z terminem wyjścia w marcu 2019 r.; ryzyko opóźnień istniało, ale oczekiwano wyjścia w 2019 r.",
+  "priorReference": []
+ },
+ "P0619": {
+  "thesis": "Dalsze łamanie ładu przez Niemcy i Francję może doprowadzić do dezintegracji wspólnych celów polityki europejskiej.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa, modalna ('może') i nieprecyzyjna.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania; teza warunkowa lub zbyt ogólna.",
+  "priorReference": []
+ },
+ "P0620": {
+  "thesis": "Za kilka lat nastąpi dogrywka wojny z Rosją, w której Polska prawdopodobnie weźmie udział.",
+  "outcome": "otwarta",
+  "outcomeNote": "Do grudnia 2026 r. Polska nie uczestniczy w bezpośrednim konflikcie z Rosją; 'kilka lat' od listopada 2022 r. nie minęło w pełni.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": 0.12,
+  "priorConfidence": "srednia",
+  "priorContext": "W listopadzie 2022 r. po wybuchu rakiety w Przewodowie NATO unikało eskalacji; bezpośrednia wojna Polski z Rosją była uznawana za mało prawdopodobną.",
+  "priorReference": []
+ },
+ "P0621": {
+  "thesis": "Całkowite otwarcie rynku na chińskie produkty zrujnowałoby polskich producentów.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Kontrfaktyczna, warunkowa.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania; teza warunkowa lub zbyt ogólna.",
+  "priorReference": []
+ },
+ "P0622": {
+  "thesis": "Mimo Nord Stream 2 Rosja będzie musiała dogadać się z Ukrainą w sprawie tranzytu gazu.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Pod koniec grudnia 2019 r. Rosja i Ukraina podpisały pięcioletni kontrakt tranzytowy (od 2020 r.), więc doszło do porozumienia; wygasł on dopiero 1 stycznia 2025 r.",
+  "evidence": [
+   {
+    "title": "Russia-Ukraine gas disputes (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Russia%E2%80%93Ukraine_gas_disputes"
+   }
+  ],
+  "outcomeDate": "2019-12-30",
+  "prior": 0.65,
+  "priorConfidence": "srednia",
+  "priorContext": "W listopadzie 2019 r. trwały trudne negocjacje, a umowa tranzytowa wygasała 31 grudnia 2019 r.; UE naciskała na porozumienie, jednak groziło wstrzymanie tranzytu.",
+  "priorReference": []
+ },
+ "P0623": {
+  "thesis": "Izraelskie ataki na Liban i Irak mogą w przyszłości przysporzyć problemów Izraelowi i USA.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Modalna, ogólna teza bez kryteriów.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania; teza warunkowa lub zbyt ogólna.",
+  "priorReference": []
+ },
+ "P0624": {
+  "thesis": "USA ograniczą zaangażowanie w Europie i przestaną gwarantować bezpieczeństwo Polsce.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "W latach 2025-26 USA w strategiach NSS/NDS przerzucają ciężar obrony Europy na sojuszników, wstrzymano rotację 4 tys. żołnierzy do Polski i ogłoszono redukcję w Niemczech; wycofanie gwarancji nie nastąpiło formalnie, a część decyzji cofnięto.",
+  "evidence": [
+   {
+    "title": "Pentagon halts deployments to Poland and Germany (AP via WTOP)",
+    "url": "https://wtop.com/europe/2026/05/pentagon-halts-deployments-to-poland-and-germany-to-cut-troop-numbers-in-europe-ap-sources-say/"
+   },
+   {
+    "title": "Poland welcomes U.S. statements that troop reduction is temporary",
+    "url": "https://wtop.com/europe/2026/05/poland-welcomes-u-s-statements-that-troop-reduction-there-is-temporary/"
+   }
+  ],
+  "outcomeDate": 2026,
+  "prior": 0.2,
+  "priorConfidence": "srednia",
+  "priorContext": "W 2013-2016 r. USA wzmacniały obecność w Europie po aneksji Krymu; ostrzeżenie przed wycofaniem było mniejszościowym poglądem, a konsensus zakładał trwałość gwarancji NATO.",
+  "priorReference": []
+ },
+ "P0625": {
+  "thesis": "Jeśli rosyjski system się rozpadnie (lub Rosja przegra wojnę), nastąpi chaos na peryferiach i upadek systemu.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunek (rozpad systemu / przegrana wojna z utratą Krymu) nie zaszedł do grudnia 2026 r.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania; teza warunkowa lub zbyt ogólna.",
+  "priorReference": []
+ },
+ "P0626": {
+  "thesis": "Trump pojedzie do Chin późną jesienią 2017 r.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Trump odwiedził Pekin w dniach 8-10 listopada 2017 r. w ramach azjatyckiej podróży.",
+  "evidence": [
+   {
+    "title": "Presidency of Donald Trump: Foreign policy (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Donald_Trump%E2%80%93Xi_Jinping_meetings"
+   }
+  ],
+  "outcomeDate": "2017-11-08",
+  "prior": 0.85,
+  "priorConfidence": "srednia",
+  "priorContext": "We wrześniu 2017 r. wizyta w Azji była już planowana, a Pekin potwierdzał zaproszenie.",
+  "priorReference": []
+ },
+ "P0627": {
+  "thesis": "Budowa Nord Stream 2 opóźni się o co najmniej rok.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Allseas wstrzymał prace w grudniu 2019 r.; układanie wznowiono w grudniu 2020 r., a budowę ukończono we wrześniu 2021 r., ponad dwa lata po pierwotnym terminie.",
+  "evidence": [
+   {
+    "title": "OSW: Russia's costly success - Nord Stream 2 construction complete",
+    "url": "https://www.osw.waw.pl/en/publikacje/analyses/2021-09-09/russias-costly-success-nord-stream-2-construction-complete"
+   },
+   {
+    "title": "Nord Stream 2 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nord_Stream_2"
+   }
+  ],
+  "outcomeDate": "2021-09-10",
+  "prior": 0.75,
+  "priorConfidence": "srednia",
+  "priorContext": "W styczniu 2020 r. po wycofaniu się Allseas Rosja zapowiadała dokończenie własnymi jednostkami, ale eksperci spodziewali się opóźnienia rzędu roku lub więcej.",
+  "priorReference": [
+   {
+    "title": "S&P Global: So close - Nord Stream 2 completion trips at last hurdle",
+    "url": "https://www.spglobal.com/commodityinsights/en/market-insights/blogs/natural-gas/010720-so-close-nord-stream-2-gas-link-completion-trips-at-last-hurdle",
+    "date": "2020-01-07"
+   }
+  ]
+ },
+ "P0628": {
+  "thesis": "Polska jest bezpieczna, a zwycięzca gry mocarstw weźmie ją do swojego koszyka.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Ogólna ocena, bez sprawdzalnych kryteriów.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania; teza warunkowa lub zbyt ogólna.",
+  "priorReference": []
+ },
+ "P0629": {
+  "thesis": "Biden będzie unikał osobistego i militarnego zaangażowania USA w wojnie w Ukrainie.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Mimo ogromnej pomocy wojskowej administracja Bidena odrzuciła bezpośrednią interwencję, strefę zakazu lotów i wysłanie wojsk do Ukrainy.",
+  "evidence": [
+   {
+    "title": "United States support for Ukraine in the Russo-Ukrainian war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Military_aid_to_Ukraine_during_the_Russo-Ukrainian_war"
+   }
+  ],
+  "outcomeDate": 2025,
+  "prior": 0.88,
+  "priorConfidence": "wysoka",
+  "priorContext": "W marcu 2022 r. Biden publicznie wykluczał wysłanie wojsk i strefę zakazu lotów, obawiając się III wojny światowej.",
+  "priorReference": []
+ },
+ "P0630": {
+  "thesis": "Duże miasta (Warszawa, Wrocław, Trójmiasto, Poznań) nie zaczną masowo głosować na PiS.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "W wyborach 2023, samorządowych 2024 i prezydenckich 2025 duże miasta nadal wyraźnie głosowały przeciw PiS lub jego kandydatom.",
+  "evidence": [
+   {
+    "title": "2023 Polish parliamentary election (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2023_Polish_parliamentary_election"
+   }
+  ],
+  "outcomeDate": 2025,
+  "prior": 0.9,
+  "priorConfidence": "wysoka",
+  "priorContext": "W kwietniu 2021 r. duże miasta od lat były bastionami opozycji liberalnej; trend w całym świecie Zachodu wskazywał na podział miasto-wieś.",
+  "priorReference": []
+ }
+}

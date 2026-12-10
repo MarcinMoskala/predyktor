@@ -1,0 +1,15 @@
+name: Błędna ocena
+description: Predykcja jest oceniona niezgodnie z faktami
+title: "Ocena: "
+labels: [ocena]
+body:
+  - type: input
+    id: adres
+    attributes: { label: Adres predykcji na stronie }
+    validations: { required: true }
+  - type: textarea
+    id: fakt
+    attributes:
+      label: Jaki fakt rozlicza tezę inaczej?
+      description: Zdarzenie z datą, dokument albo oficjalna liczba, z linkiem. Opinie nie rozstrzygają ocen.
+    validations: { required: true }

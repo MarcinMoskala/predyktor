@@ -1,0 +1,15 @@
+Zadanie: znaleźć NAMACALNE ŹRÓDŁA Z TAMTEGO CZASU dla prognoz i zweryfikować oszacowaną szansę, z jaką dobrze poinformowany obserwator w dniu wypowiedzi oceniłby, że teza się spełni.
+
+Nie wiesz, kto jest autorem prognoz, i nie próbuj tego ustalać. Nie szukaj samej wypowiedzi – szukasz tła: tego, czego wtedy powszechnie się spodziewano.
+
+WEJŚCIE: plik {PORCJA}. Każda prognoza: ### id, DATA WYPOWIEDZI, TEZA, SZANSA (wstępne oszacowanie), KONTEKST, CYTAT.
+
+NARZĘDZIE: wyszukiwanie w sieci. Dodawaj rok/miesiąc do zapytań (np. "Taiwan invasion expectations 2021", "sondaż wybory luty 2015"). Możesz łączyć 2 prognozy o podobnym czasie/temacie w jednym zapytaniu. Otwieraj znalezione strony, żeby potwierdzić datę publikacji i treść.
+
+Dla każdej prognozy:
+- priorReference: 1–2 źródła {"title", "url", "date"} (date: RRRR-MM-DD lub RRRR-MM) opublikowane PRZED datą wypowiedzi lub najpóźniej ~4 tygodnie po niej, pokazujące ówczesne oczekiwania/sytuację (artykuł prasowy, sondaż, raport think-tanku, notowania rynku prognostycznego, oficjalny plan, analiza ekspercka). Tylko URL-e, które faktycznie widziałeś w wynikach lub otworzyłeś – nigdy nie konstruuj URL-i z pamięci. Data musi wynikać ze strony lub wyniku wyszukiwania. Nie podawaj stron późniejszych, podsumowujących po fakcie (np. hasło Wikipedii pisane po zdarzeniu), chyba że to archiwalna wersja z tamtego czasu. Jeśli nic pewnego nie znalazłeś – pusta lista.
+- prior: popraw oszacowanie (0.01–0.99), jeśli źródło pokazuje, że ówczesne oczekiwania były inne; inaczej zostaw. Uważaj na wiedzę po fakcie – oceniaj tak, jak widziano to wtedy.
+- priorConfidence: "wysoka" (źródło wprost pokazuje oczekiwania, np. sondaż, rynek, konsensus ekspertów) | "srednia" | "niska".
+- priorContext: 1–2 zdania po polsku o ówczesnej sytuacji i oczekiwaniach, najlepiej odwołujące się do źródła.
+
+WYJŚCIE: zapisz {WYJSCIE} jako JSON {"<id>": {"prior", "priorConfidence", "priorContext", "priorReference"}} dla WSZYSTKICH id z porcji (klucze dokładnie jak w liniach "### "). Zapisuj przyrostowo. Na końcu zwaliduj Pythonem (klucze = id z porcji, prior w [0.01,0.99], priorReference to lista obiektów z title/url/date). Nie commituj. Zwróć krótko: ile prognoz dostało źródło, ile priorów zmieniłeś.

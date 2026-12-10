@@ -1,0 +1,74 @@
+import Link from "next/link";
+import { criteria, metricInfo, type MetricKey } from "@/lib/dane";
+
+const Frac = ({ top, bottom }: { top: React.ReactNode; bottom: React.ReactNode }) => (
+  <span className="pk-frac"><span>{top}</span><span>{bottom}</span></span>
+);
+
+export function Formula({ k }: { k: MetricKey }) {
+  if (k === "jakosc")
+    return (
+      <div className="pk-formula mono" role="math">
+        Przewaga = trafność faktyczna − trafność oczekiwana = <Frac top="Σ waga · (wynik − szansa)" bottom="Σ waga" /> × 100 pp
+      </div>
+    );
+  if (k === "jasnosc")
+    return <div className="pk-formula mono" role="math">Jasność = średnia z wypowiedzi, a dla wypowiedzi: <Frac top="spełnione kryteria (0–4)" bottom="4" /> × 100</div>;
+  return (
+    <div className="pk-formula mono" role="math">
+      Śmiałość = <Frac top="Σ (1 − szansa tezy w dniu wypowiedzi)" bottom="słowa analityka" /> × 100 000
+    </div>
+  );
+}
+
+/** Opis „Jak liczymy ten parametr” dla laika. `own` – opcjonalnie liczby konkretnego analityka. */
+export function Explain({ k, own }: { k: MetricKey; own?: React.ReactNode }) {
+  return (
+    <div className="pk-explain">
+      <Formula k={k} />
+      {k === "jakosc" && (
+        <>
+          <p>
+            Sam odsetek trafień nagradza mówienie rzeczy oczywistych: kto zapowiada, że „Putin wygra wybory”, trafia zawsze. Dlatego każdą tezę porównujemy
+            z tym, <b>na ile była prawdopodobna w dniu, w którym padła</b>.
+          </p>
+          <ul className="pk-defs">
+            <li><b>Szansa</b> (0–100%) – z jakim prawdopodobieństwem dobrze poinformowany obserwator oceniłby tezę w dniu pierwszej wypowiedzi: na podstawie ówczesnego konsensusu ekspertów, sondaży, rynków prognostycznych, oficjalnych planów i bazowej częstości podobnych zdarzeń – a nie tego, co wiemy dziś. Na stronie każdej predykcji pokazujemy ten kontekst i, gdzie się udało, źródło z tamtego czasu.</li>
+            <li><b>Wynik</b> – 1, gdy teza się sprawdziła, 0, gdy chybiła. <b>Główna liczba obejmuje tylko takie twarde rozstrzygnięcia.</b> Trendy (kierunek zgodny / niezgodny – bez ostatecznego rozstrzygnięcia) są uznaniowe i łatwo je dopasować po fakcie, dlatego wchodzą tylko do pomocniczego wyniku „z trendami”, z wagą ½.</li>
+            <li><b>Tezy niesprawdzalne</b> – nie dają ani plusa, ani minusa, ale pokazujemy ich odsetek obok wyniku. Analityk, który mówi ogólnikami, jest oceniany tylko na nielicznych sprawdzalnych tezach – trzeba to widzieć.</li>
+            <li><b>Scenariusze</b> – jeśli kilka predykcji to szczegóły jednej wizji (np. przebieg tej samej wojny), łącznie ważą tyle, co jedna prognoza. Bez tego jeden trafny lub chybiony scenariusz liczyłby się wielokrotnie.</li>
+            <li><b>Przedział niepewności</b> – liczony metodą bootstrap (4000 losowań z powtórzeniami spośród ocenionych jednostek), 90%. Gdy przedziały dwóch analityków się nakładają, różnicy między nimi nie uznajemy za rozstrzygniętą.</li>
+          </ul>
+          <p><b>Jak czytać wynik.</b> 0 pp – analityk trafia dokładnie tak często, jak można było oczekiwać. Wynik dodatni – trafia częściej, niż wynikało z ówczesnej wiedzy, czyli jego analiza wnosi informację. Ujemny – częściej się myli, niż wskazywałby zdrowy rozsądek.</p>
+          <p className="pk-example"><b>Przykład.</b> Teza z szansą 20%, która się sprawdziła: +80 pp. Teza z szansą 95%, która się sprawdziła: +5 pp. Teza z szansą 90%, która chybiła: −90 pp. Średnia ważona tych różnic to przewaga analityka.</p>
+          <p><b>Ślepa ocena.</b> Rozstrzygnięcia i szanse ustalał oceniający, który nie wiedział, kto jest autorem tezy: prognozy wszystkich analityków były przemieszane, a nazwiska usunięte. Otwarte i nierozstrzygalne predykcje nie wchodzą do wyniku.</p>
+          <p><b>Tylko fakty.</b> O wyniku decydują zdarzenia z datą, oficjalne dane, dokumenty i wartości wskaźników. Opinie, komentarze i konsensus ekspertów, nawet powszechne, niczego nie rozstrzygają. Gdy brakuje faktu, który rozlicza tezę, zostaje ona otwarta albo nierozstrzygalna. Oceniający sprawdza też najmocniejszy argument faktyczny na rzecz tezy, ale bez wiedzy, czyja to teza.</p>
+        </>
+      )}
+      {k === "jasnosc" && (
+        <>
+          <p>Każdą wypowiedź prognostyczną sprawdzamy czterema pytaniami. Za każde „tak” jest ćwierć punktu, czyli 25 na 100. Jasność analityka to średnia ze wszystkich jego ocenionych wypowiedzi.</p>
+          <ol className="pk-crit">
+            {criteria.map(c => <li key={c.key}><b>{c.label}.</b> {c.question}</li>)}
+          </ol>
+          <p className="pk-example"><b>Przykład.</b> Wypowiedź „Do końca 2027 r. Rosja zaatakuje państwo NATO”: wiadomo kto i co (tak), da się sprawdzić (tak), jest termin (tak), kierunek jest jednoznaczny (tak) – 4 z 4, czyli 100. Wypowiedź „Chiny mogą kiedyś wzmocnić pozycję” spełnia najwyżej jedno kryterium – 25.</p>
+        </>
+      )}
+      {k === "czestotliwosc" && (
+        <>
+          <p>Mierzymy, jak często analityk stawia <b>nieoczywiste, sprawdzalne tezy</b>. Zapowiedź czegoś, czego wszyscy się spodziewali, prawie nic nie wnosi; odważna, konkretna teza – dużo.</p>
+          <ul className="pk-defs">
+            <li>Każda sprawdzalna predykcja dostaje <b>punkty śmiałości = 1 − szansa</b>, jaką miała w dniu wypowiedzi. Teza z szansą 20% daje 0,8 pkt, teza z szansą 95% – 0,05 pkt. Predykcje nierozstrzygalne (mgliste, bez sprawdzalnego skutku) dają 0.</li>
+            <li>Szczegóły jednego scenariusza dzielą punkty między siebie, żeby rozpisanie jednej wizji na wiele zdań nie podbijało wyniku.</li>
+            <li>Sumę punktów dzielimy przez liczbę słów analityka i mnożymy przez 100 000. Liczymy <b>tylko materiały przeczytane w całości</b> (transkrypcje filmów, pełne artykuły). W filmach słowa analityka = słowa transkrypcji × szacowany udział analityka w rozmowie.</li>
+            <li>Śmiałość nie mówi, czy tezy się sprawdziły – od tego jest <Link href="/jak-oceniamy#jakosc">trafność</Link>. Razem pokazują, czy analityk mówi coś nieoczywistego i czy ma przy tym rację.</li>
+          </ul>
+          <p className="pk-example"><b>Przykład.</b> W 200 000 słów analityk postawił 3 śmiałe tezy (szanse 10%, 20%, 30%) i 20 oczywistych (po 90%). Punkty: 0,9 + 0,8 + 0,7 + 20 × 0,1 = 4,4. Wynik: 4,4 / 200 000 × 100 000 = <b>2,2</b>.</p>
+        </>
+      )}
+      {own}
+    </div>
+  );
+}
+
+export const metricTitle = (k: MetricKey) => metricInfo[k].label;

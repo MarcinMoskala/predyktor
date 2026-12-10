@@ -1,0 +1,126 @@
+{
+ "sourceId": "e48bdc84679207bc8fb9",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.87,
+ "notes": "Publikacja z 5 listopada 2015 r. przedrukowuje artykuł z 12 stycznia 2014 r. Prognozy pochodzą z pierwotnego tekstu o pierwszej kadencji Kshamy Sawant. Wstęp do przedruku informuje o jej reelekcji. Dymek cytuje też samą radną.",
+ "statements": [
+  {
+   "quote": "Sawant jest jest jedną z organizatorek walki o podwyżkę płacy minimalnej w mieście do 15 dolarów za godzinę. Jeśli się uda, a są na to spore szanse, to będzie to nie tylko jedna z najwyższych minimalnych stawek w kraju, ale i krok na drodze do reformy federalnej.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Seattle ma spore szanse na podniesienie płacy minimalnej do 15 dolarów za godzinę.",
+   "topic": "seattle-placa-minimalna",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "są na to spore szanse",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano miasto, płacę minimalną i stawkę godzinową."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić, czy miasto przyjęło podwyżkę do 15 dolarów za godzinę."
+    ],
+    "termin": [
+     false,
+     "W pierwotnym tekście nie wskazano terminu przyjęcia podwyżki."
+    ],
+    "kierunek": [
+     true,
+     "Powodzenie inicjatywy oceniono jako mające spore szanse."
+    ]
+   }
+  },
+  {
+   "quote": "Jeśli się uda, a są na to spore szanse, to będzie to nie tylko jedna z najwyższych minimalnych stawek w kraju, ale i krok na drodze do reformy federalnej.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli Seattle podniesie płacę minimalną do 15 dolarów za godzinę, znajdzie się ona wśród najwyższych stawek minimalnych w USA.",
+   "topic": "seattle-placa-minimalna-ranking",
+   "type": "warunkowa",
+   "horizon": "w chwili podwyżki",
+   "certainty": "wysoka",
+   "certaintyWords": "Jeśli się uda […] to będzie to […] jedna z najwyższych minimalnych stawek w kraju",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Określono stawkę minimalną w Seattle oraz porównanie z resztą USA."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Stawki można porównać, ale nie określono, ile miejsc obejmuje grupa najwyższych."
+    ],
+    "termin": [
+     true,
+     "Porównanie dotyczy momentu podwyżki."
+    ],
+    "kierunek": [
+     true,
+     "Po spełnieniu warunku zapowiedziano wysoką pozycję stawki."
+    ]
+   }
+  },
+  {
+   "quote": "Jeśli się uda, a są na to spore szanse, to będzie to nie tylko jedna z najwyższych minimalnych stawek w kraju, ale i krok na drodze do reformy federalnej.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli Seattle podniesie płacę minimalną do 15 dolarów za godzinę, przybliży to reformę płacy minimalnej na szczeblu federalnym.",
+   "topic": "usa-federalna-placa-minimalna",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "Jeśli się uda […] to będzie to […] krok na drodze do reformy federalnej",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano wpływ decyzji Seattle na politykę federalną."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, jaki konkretny krok federalny potwierdzałby postęp."
+    ],
+    "termin": [
+     false,
+     "Nie wskazano terminu dla postępu reformy federalnej."
+    ],
+    "kierunek": [
+     true,
+     "Po spełnieniu warunku zapowiedziano postęp ku reformie."
+    ]
+   }
+  },
+  {
+   "quote": "Kolejny gospodarczy bój toczyć się będzie w sprawie Boinga, który dostał największe ulgi podatkowe w historii stanu, a mimo to – w obliczu związkowego protestu – straszy likwidacją miejsc pracy.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Kolejny spór gospodarczy w stanie Waszyngton będzie dotyczył miejsc pracy w Boeingu, który mimo ulg podatkowych grozi ich likwidacją.",
+   "topic": "boeing-waszyngton-miejsca-pracy",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "Kolejny gospodarczy bój toczyć się będzie",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano Boeinga, zatrudnienie i spór ze związkowcami."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić, czy miejsca pracy w firmie staną się przedmiotem kolejnego sporu."
+    ],
+    "termin": [
+     false,
+     "Podano kolejność sporów, ale nie datę."
+    ],
+    "kierunek": [
+     true,
+     "Spór o Boeinga przedstawiono jako nadchodzący."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

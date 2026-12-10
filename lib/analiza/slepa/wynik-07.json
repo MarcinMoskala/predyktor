@@ -1,0 +1,473 @@
+{
+ "P0181": {
+  "thesis": "Wysokie ceny gazu ograniczą produkcję nawozów w Europie i wywołają niedobory żywności w Europie.",
+  "outcome": "chybiona",
+  "outcomeNote": "Produkcja nawozów faktycznie została poważnie ograniczona (Yara, BASF, Grupa Azoty, 2021-2022), ale poważnych niedoborów żywności w Europie nie było – wzrosły ceny, nie zabrakło towaru. Człon końcowy tezy się nie sprawdził.",
+  "evidence": [
+   {
+    "title": "Food Costs Risk Surging as Europe Cuts Fertilizer Output (Bloomberg)",
+    "url": "https://www.bloomberg.com/news/articles/2022-03-09/yara-reduces-output-at-two-european-plants-as-gas-prices-surge"
+   },
+   {
+    "title": "Europe's Widening Fertilizer Crisis Threatens Food Supplies (Bloomberg)",
+    "url": "https://www.bloomberg.com/news/articles/2022-08-25/yara-to-further-cut-european-ammonia-production-due-to-gas-spike"
+   }
+  ],
+  "outcomeDate": "2022",
+  "prior": 0.2,
+  "priorConfidence": "srednia",
+  "priorContext": "Na początku 2022 r. ceny gazu były rekordowe, a Yara już od września 2021 ograniczała ok. 40% mocy amoniaku w Europie, więc cięcia nawozów były niemal pewne; niedobory żywności w Europie (w odróżnieniu od wzrostu cen) uchodziły za mało prawdopodobne.",
+  "priorReference": [
+   {
+    "title": "Energy crisis hits fertilizers in another threat to food supply",
+    "url": "https://www.pressreader.com/canada/montreal-gazette/20210918/283631058165422",
+    "date": "2021-09-18"
+   }
+  ]
+ },
+ "P0182": {
+  "thesis": "USA i Chiny nie zdołają się dogadać i wspólnie zmienić ładu światowego.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Rywalizacja USA-Chiny (wojny celne, spór o Tajwan, technologie) trwa do 2026 r.; żadnego wspólnego przebudowania ładu nie było, choć brak terminu uniemożliwia twarde rozstrzygnięcie.",
+  "evidence": [
+   {
+    "title": "Biden-Xi Bali meeting takeaways (NPR)",
+    "url": "https://www.npr.org/2022/11/14/1136459450/biden-xi-meeting"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.9,
+  "priorConfidence": "srednia",
+  "priorContext": "W styczniu 2020 r. trwała wojna celna, tuż przed fazą 1 umowy handlowej; wspólna zmiana ładu światowego przez USA i Chiny (idea G2) była koncepcją marginalną.",
+  "priorReference": []
+ },
+ "P0183": {
+  "thesis": "W nadchodzących latach AI zasadniczo zmieni pętlę decyzyjną na polu walki i da użytkownikom dużą przewagę w przetwarzaniu danych.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Wojna w Ukrainie i konflikty po 2022 r. przyspieszyły użycie AI w rozpoznaniu, wskazywaniu celów i dronach; kierunek zgodny z tezą, choć 'zlanie się' faz OODA nie jest jednoznacznie rozstrzygnięte.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": 0.85,
+  "priorConfidence": "srednia",
+  "priorContext": "W 2019-2021 wojskowe zastosowania AI (Project Maven, systemy C2) były szeroko omawiane jako trend; ogólny kierunek był konsensusem ekspertów, szczegóły niepewne.",
+  "priorReference": []
+ },
+ "P0184": {
+  "thesis": "Jeśli Ukraina przetrwa zimę, od wiosny 2023 rozpocznie się nowa, inna wojna.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza jest zbyt mglista ('nowa, inna wojna' nie ma kryteriów); wojna po wiośnie 2023 trwała jako ciągła wojna na wyczerpanie z ukraińską kontrofensywą.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Wrzesień 2022: trwała ukraińska kontrofensywa pod Charkowem i Chersoniem.",
+  "priorReference": []
+ },
+ "P0185": {
+  "thesis": "Sytuacja w dostawach ropy i relacjach Białoruś-Rosja pozostaje niepewna.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Stwierdzenie bieżącego stanu rzeczy bez horyzontu i kryteriów; nie da się rozstrzygnąć.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Styczeń 2020: spór o ceny ropy i integrację Rosja-Białoruś.",
+  "priorReference": []
+ },
+ "P0186": {
+  "thesis": "Po Brexicie Polska straci potencjalnego sojusznika i sama będzie musiała tworzyć balans polityczny w UE.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza ocenna, bez mierzalnych kryteriów ani terminu.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Styczeń 2020: Brexit tuż przed wyjściem Wielkiej Brytanii z UE.",
+  "priorReference": []
+ },
+ "P0187": {
+  "thesis": "W ewentualnej wojnie w Europie USA wejdą do walki dopiero z dystansu, a Polska może zostać sama na lądzie.",
+  "outcome": "otwarta",
+  "outcomeNote": "Teza dotyczy ewentualnej wojny NATO-Rosja, która nie wybuchła. W wojnie w Ukrainie USA nie weszły bezpośrednio, ale to nie testuje tezy o Polsce; brak rozstrzygnięcia.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": 0.2,
+  "priorConfidence": "niska",
+  "priorContext": "W sierpniu 2020 r. wojna Rosji z NATO była uważana za bardzo mało prawdopodobną; prawdopodobieństwo skutku dotyczy scenariusza warunkowego i było niskie.",
+  "priorReference": []
+ },
+ "P0188": {
+  "thesis": "Jeśli rząd Morawieckiego nie uzyska wotum zaufania, PiS obarczy winą innych i przejdzie do totalnej opozycji.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Rząd Morawieckiego stracił wotum zaufania 11 grudnia 2023 (190-266), warunek się spełnił; PiS przeszedł do ostrej opozycji wobec rządu Tuska. Brak szczegółowego źródła na retorykę PiS w wyszukiwaniu – ocena oparta na ogólnie znanym przebiegu.",
+  "evidence": [
+   {
+    "title": "PM Morawiecki loses vote of confidence (Notes from Poland)",
+    "url": "https://notesfrompoland.com/2023/12/11/pm-morawiecki-loses-vote-of-confidence-paving-way-for-new-tusk-government-in-poland/"
+   },
+   {
+    "title": "Third Morawiecki cabinet",
+    "url": "https://en.wikipedia.org/wiki/Third_Morawiecki_cabinet"
+   }
+  ],
+  "outcomeDate": "2023-12-11",
+  "prior": 0.85,
+  "priorConfidence": "srednia",
+  "priorContext": "Pod koniec listopada 2023 PiS nie miał większości, a rząd Morawieckiego był powszechnie postrzegany jako skazany na porażkę; przy spełnionym warunku przejście do twardej opozycji było naturalnym ruchem.",
+  "priorReference": [
+   {
+    "title": "PM Morawiecki loses vote of confidence (Notes from Poland)",
+    "url": "https://notesfrompoland.com/2023/12/11/pm-morawiecki-loses-vote-of-confidence-paving-way-for-new-tusk-government-in-poland/",
+    "date": "2023-12-11"
+   }
+  ]
+ },
+ "P0189": {
+  "thesis": "Państwa Azji Środkowej nie przetrwają w obecnych granicach i jako względnie niezależne podmioty w świecie wielobiegunowym.",
+  "outcome": "otwarta",
+  "outcomeNote": "Do grudnia 2026 r. granice i niepodległość pięciu państw bez zmian; rosną wpływy Chin i Rosji, ale państwa prowadzą politykę wielowektorową. Teza bez terminu, nie rozstrzygnięta.",
+  "evidence": [
+   {
+    "title": "Xi meets Central Asian leaders: Why their summit matters (Al Jazeera)",
+    "url": "https://www.aljazeera.com/news/2025/6/16/chinas-xi-jinping-meets-central-asian-leaders-why-their-summit-matters"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.05,
+  "priorConfidence": "srednia",
+  "priorContext": "W 2019 r. granice poradzieckie były stabilne, a rozpad czy podział państw regionu uchodził za scenariusz bardzo mało prawdopodobny.",
+  "priorReference": []
+ },
+ "P0190": {
+  "thesis": "Chinom nie uda się trwale zjednoczyć państw Azji Środkowej wokół swoich projektów.",
+  "outcome": "otwarta",
+  "outcomeNote": "Chiny zacieśniają relacje (szczyty 2023 i 2025 w Astanie, traktat), ale region pozostaje wielowektorowy i nie jest 'zjednoczony'; teza bez terminu.",
+  "evidence": [
+   {
+    "title": "China-Central Asia summit 2025 (Al Jazeera)",
+    "url": "https://www.aljazeera.com/news/2025/6/16/chinas-xi-jinping-meets-central-asian-leaders-why-their-summit-matters"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.8,
+  "priorConfidence": "niska",
+  "priorContext": "W 2019 r. Chiny rozwijały BRI w regionie, ale zjednoczenie państw wokół chińskich projektów nie było celem ani oczekiwaniem.",
+  "priorReference": []
+ },
+ "P0191": {
+  "thesis": "Rosja nie odpuści, a wojna będzie się nasilać zimą i wiosną 2023.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Zimą 2022/23 Rosja prowadziła intensywną ofensywę (Bakhmut, Soledar), walki trwały bez zawieszenia; wiosną Ukraina przygotowywała kontrofensywę. Rosja nie zrezygnowała z celów.",
+  "evidence": [
+   {
+    "title": "Battle of Bakhmut",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Bakhmut"
+   },
+   {
+    "title": "Russia tries to encircle Bakhmut (Al Jazeera)",
+    "url": "https://www.aljazeera.com/news/2023/2/27/russia-tries-to-close-ring-around-bakhmut-in-donetsk"
+   }
+  ],
+  "outcomeDate": "2023",
+  "prior": 0.9,
+  "priorConfidence": "wysoka",
+  "priorContext": "W grudniu 2022 r. nikt nie oczekiwał rozejmu; Rosja mobilizowała i zapowiadano jej zimową ofensywę.",
+  "priorReference": []
+ },
+ "P0192": {
+  "thesis": "Demografia i polityka migracyjna będą miały bardzo duży wpływ na wydarzenia w państwach.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza ogólna, bez mierzalnych kryteriów.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Sierpień 2021: kryzys migracyjny na granicy białoruskiej.",
+  "priorReference": []
+ },
+ "P0193": {
+  "thesis": "Za dekadę (ok. 2031) Rosja zostanie tak w tyle technologicznie, że będzie bezbronna wobec Chin.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Termin nie minął; trend zależności rośnie: Chiny dostarczały ok. 90% sankcjonowanych technologii importowanych do Rosji w 2025 r. Sformułowanie 'bezbronna' jest mocne i niespełnione, więc tylko kierunek.",
+  "evidence": [
+   {
+    "title": "China now supplies 90% of Russia's sanctioned tech imports (Moscow Times)",
+    "url": "https://themoscowtimes.com/2026/05/01/china-now-supplies-90-of-russias-sanctioned-tech-imports-bloomberg-a92662"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.3,
+  "priorConfidence": "niska",
+  "priorContext": "W grudniu 2021 r. Rosja była oceniana jako mocarstwo wojskowe z zacofaną gospodarką, ale bezbronność wobec Chin za 10 lat była tezą mniejszościową.",
+  "priorReference": []
+ },
+ "P0194": {
+  "thesis": "W razie wojny Niemcy nie pomogą Polsce, a art. 5 nie zostanie uruchomiony, dopóki Wojsko Polskie nie pokaże kompetencji.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa, dotyczy wojny z Polską, która nie wystąpiła; nie można sprawdzić.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Listopad 2022: przypadek rakiety w Przewodowie.",
+  "priorReference": []
+ },
+ "P0195": {
+  "thesis": "Biden nie ustąpi Korei Północnej w sprawie sankcji (nie zgodzi się, by USA ustąpiły pierwsze).",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Administracja Bidena utrzymała sankcje przez całą kadencję i nie złagodziła ich; KRLD odrzucała rozmowy, bez porozumienia do stycznia 2025.",
+  "evidence": [
+   {
+    "title": "US says no 'grand bargain' as Biden changes approach to N Korea (Al Jazeera)",
+    "url": "https://www.aljazeera.com/news/2021/5/1/us-says-no-grand-bargain-as-biden-changes-approach-to-n-korea"
+   },
+   {
+    "title": "After review, White House sees limits to North Korea diplomacy (PBS)",
+    "url": "https://www.pbs.org/newshour/politics/after-review-white-house-sees-limits-to-north-korea-diplomacy"
+   }
+  ],
+  "outcomeDate": "2025-01-20",
+  "prior": 0.93,
+  "priorConfidence": "wysoka",
+  "priorContext": "W lutym 2021 r. nowy rząd USA deklarował zasadę ostrożnej dyplomacji; Trump nie zniósł sankcji mimo szczytów, więc ustępstwa Bidena były bardzo mało prawdopodobne.",
+  "priorReference": []
+ },
+ "P0196": {
+  "thesis": "Wyrzucanie Rosji z ciał międzynarodowych w średniej i długiej perspektywie uniemożliwi jej zabezpieczanie interesów.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza warunkowa i ocenna, bez mierzalnych kryteriów.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Marzec 2022: po inwazji Rosję wykluczano z organizacji międzynarodowych.",
+  "priorReference": []
+ },
+ "P0197": {
+  "thesis": "Jeśli USA wygrają z Rosją, nastąpi rozpad UE i kryzys wielu jej państw.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunek (zwycięstwo USA nad Rosją, upadek Rosji) nie nastąpił.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Kwiecień 2019: rywalizacja USA-Rosja bez zbliżającego się rozstrzygnięcia.",
+  "priorReference": []
+ },
+ "P0198": {
+  "thesis": "Reforma sądownictwa przygotowana przez Pałac Prezydencki może utknąć przez obstrukcję Solidarnej Polski.",
+  "outcome": "chybiona",
+  "outcomeNote": "Ustawa znosząca Izbę Dyscyplinarną została uchwalona i podpisana przez prezydenta w czerwcu 2022 r., nie utknęła (choć UE uznała ją za niewystarczającą). Teza miała niską pewność ('może').",
+  "evidence": [
+   {
+    "title": "Polish leader OKs judiciary law changes deemed insufficient (Courthouse News)",
+    "url": "https://www.courthousenews.com/polish-leader-oks-judiciary-law-changes-deemed-insufficient/"
+   }
+  ],
+  "outcomeDate": "2022-06",
+  "prior": 0.4,
+  "priorConfidence": "niska",
+  "priorContext": "W kwietniu 2022 r. Solidarna Polska Ziobry sprzeciwiała się kompromisom z Brukselą, ale PiS i prezydent mieli interes w odblokowaniu funduszy KPO; ryzyko impasu było realne, lecz niewiele większe niż szansa uchwalenia.",
+  "priorReference": []
+ },
+ "P0199": {
+  "thesis": "USA będą mieć bardzo duży problem, jeśli Rosja przejmie Białoruś, a zagrożenie ze strony Chin będzie rosnąć.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunek (przejęcie Białorusi przez Rosję) formalnie nie nastąpił; teza ocenna.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Styczeń 2020: rozmowy o pogłębieniu integracji Rosja-Białoruś.",
+  "priorReference": []
+ },
+ "P0200": {
+  "thesis": "Po 2-3 tygodniach przesycenia wiadomościami z wojny wiele osób wróci do mediów społecznościowych bez wojennych treści.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Zachowanie mediów społecznościowych nie jest mierzalne w opisanym sensie; teza zbyt mglista.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Marzec 2022: początek inwazji na Ukrainę.",
+  "priorReference": []
+ },
+ "P0201": {
+  "thesis": "W latach 2021-2023 napięcie w relacjach USA-Chiny będzie rosło (eskalacja, bez zwrotów akcji).",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Napięcie wzrosło: wizyta Pelosi na Tajwanie (sierpień 2022), chińskie manewry, kontrole eksportu półprzewodników, w 2022 r. relacje na najniższym poziomie od dekad. Spotkanie w Bali (listopad 2022) tylko częściowo złagodziło ton.",
+  "evidence": [
+   {
+    "title": "Biden-Xi summit takeaways (NPR)",
+    "url": "https://www.npr.org/2022/11/14/1136459450/biden-xi-meeting"
+   },
+   {
+    "title": "Three Key Takeaways from the Biden-Xi Summit (USIP)",
+    "url": "https://www.usip.org/node/150366"
+   }
+  ],
+  "outcomeDate": "2022-08",
+  "prior": 0.8,
+  "priorConfidence": "srednia",
+  "priorContext": "W lutym 2021 r. nowy rząd Bidena zapowiadał kontynuację twardej linii wobec Chin; konsensus ekspertów wskazywał na dalszą rywalizację, choć możliwe były okresy odprężenia.",
+  "priorReference": []
+ },
+ "P0202": {
+  "thesis": "W razie wojny Chiny zniszczą lub zakłócą amerykańskie systemy satelitarne i GPS.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa: wojna USA-Chiny nie wybuchła.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Marzec 2021: rosnące napięcia wokół Tajwanu.",
+  "priorReference": []
+ },
+ "P0203": {
+  "thesis": "Jeśli władze Katalonii rozpoczną blokadę, Madryt odpowie siłowo.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunek (blokada przez władze Katalonii) nie nastąpił w opisanej formie.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Luty 2019: początek procesu liderów separatystów.",
+  "priorReference": []
+ },
+ "P0204": {
+  "thesis": "Rosja będzie mocno przeciwna udziałowi Polski w formacie transformacji Białorusi.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Rosyjskie media i oficjele przedstawiały Polskę jako sponsora protestów, a Moskwa wspierała Łukaszenkę; żaden format z udziałem Polski nie powstał.",
+  "evidence": [
+   {
+    "title": "Moscow claims Poland is the lead sponsor of Belarusian protests (Kyiv Post)",
+    "url": "https://archive.kyivpost.com/article/opinion/op-ed/george-barros-moscow-caims-poland-is-the-lead-sponsor-of-belarusian-protests.html"
+   },
+   {
+    "title": "Polish Envoy, Regional Experts Eye Russia's Options in Belarus (VOA)",
+    "url": "https://www.globalsecurity.org/wmd/library/news/belarus/belarus-200826-voa02.htm"
+   }
+  ],
+  "outcomeDate": "2020",
+  "prior": 0.85,
+  "priorConfidence": "srednia",
+  "priorContext": "W sierpniu 2020 r. Rosja otwarcie wspierała Łukaszenkę i oskarżała Zachód o inspirowanie protestów, więc sprzeciw wobec roli Polski był oczekiwany.",
+  "priorReference": [
+   {
+    "title": "Polish Envoy, Regional Experts Eye Russia's Options in Belarus (VOA)",
+    "url": "https://www.globalsecurity.org/wmd/library/news/belarus/belarus-200826-voa02.htm",
+    "date": "2020-08-26"
+   }
+  ]
+ },
+ "P0205": {
+  "thesis": "Zima 2022/23 rozstrzygnie, czy Rosjanie i Ukraińcy dadzą radę dalej prowadzić wojnę.",
+  "outcome": "chybiona",
+  "outcomeNote": "Zima niczego nie rozstrzygnęła: obie strony kontynuowały wojnę przez 2023 r. i dalej do końca 2026 r.",
+  "evidence": [
+   {
+    "title": "Battle of Bakhmut",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Bakhmut"
+   },
+   {
+    "title": "Russia takes stock after winter offensive fails to deliver gains (Moscow Times)",
+    "url": "https://www.themoscowtimes.com/2023/04/08/russia-takes-stock-after-winter-offensive-fails-to-deliver-gains-a80762/pdf"
+   }
+  ],
+  "outcomeDate": "2023",
+  "prior": 0.3,
+  "priorConfidence": "niska",
+  "priorContext": "We wrześniu 2022 r. dyskutowano o atakach na ukraińską energetykę i kryzysie gazowym w Europie, ale oczekiwano raczej kontynuacji wojny niż jej zakończenia.",
+  "priorReference": []
+ },
+ "P0206": {
+  "thesis": "Wkrótce w Polsce trzeba będzie dopłacać do ogrzewania i znacjonalizować spółki energetyczne.",
+  "outcome": "chybiona",
+  "outcomeNote": "Dopłaty do ogrzewania wprowadzono (m.in. 'Ogrzewanie z rekompensatą', dodatki), ale spółek energetycznych nie znacjonalizowano (państwo już kontrolowało większość); część tezy o nacjonalizacji się nie sprawdziła.",
+  "evidence": [
+   {
+    "title": "'Heat with compensation' programme (IEA)",
+    "url": "https://www.iea.org/policies/16211-heat-with-compensation-programme"
+   },
+   {
+    "title": "Energy firms should have close to zero profits next year (Notes from Poland)",
+    "url": "https://notesfrompoland.com/2022/11/08/energy-firms-should-have-close-to-zero-profits-next-year-says-polands-pm"
+   }
+  ],
+  "outcomeDate": "2022-10",
+  "prior": 0.3,
+  "priorConfidence": "srednia",
+  "priorContext": "W lipcu 2022 r. dopłaty do ogrzewania były bardzo prawdopodobne, ale nacjonalizacja spółek (głównie już państwowych) była mało prawdopodobna.",
+  "priorReference": [
+   {
+    "title": "Energy companies must shoulder most of rising costs (Notes from Poland)",
+    "url": "https://notesfrompoland.com/2022/08/03/energy-companies-must-shoulder-most-of-rising-costs-to-protect-polish-families-says-pm/",
+    "date": "2022-08-03"
+   }
+  ]
+ },
+ "P0207": {
+  "thesis": "Program Narew Polska zrealizuje samodzielnie, prawdopodobnie na podstawie licencji lub transferu know-how.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Narew realizowany jest przez konsorcjum PGZ-Narew z MBDA na bazie CAMM, z umową wykonawczą i transferem technologii (2023); pełna samodzielność nie, ale model licencyjny zgodny z tezą. Program trwa, brak pełnego rozstrzygnięcia.",
+  "evidence": [
+   {
+    "title": "MBDA, PGZ finalise Narew deal (ESD)",
+    "url": "https://euro-sd.com/2023/11/news/35000/mbda-pgz-finalise-narew-deal/"
+   },
+   {
+    "title": "MBDA and Poland sign landmark NAREW project (EDR)",
+    "url": "https://www.edrmagazine.eu/%e2%96%ba-mbda-and-poland-sign-landmark-narew-project"
+   }
+  ],
+  "outcomeDate": "2023-11",
+  "prior": 0.6,
+  "priorConfidence": "srednia",
+  "priorContext": "W październiku 2021 r. Polska zmierzała do wyboru brytyjskiego CAMM z udziałem polskiego przemysłu; formuła współpracy była dopiero negocjowana.",
+  "priorReference": [
+   {
+    "title": "Poland and UK intend to co-operate on Narew (Janes)",
+    "url": "https://www.janes.com/defence-news/news-detail/poland-and-uk-intend-to-co-operate-on-narew-air-defence-programme",
+    "date": "2021-11-19"
+   }
+  ]
+ },
+ "P0208": {
+  "thesis": "Jeśli nie będzie wielkiej wojny handlowej ani globalnej wojny z Chinami, Eurazja stanie się jedną skomunikowaną przestrzenią gospodarczą.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunek niespełniony (wojny handlowe USA-Chiny po 2018 r.).",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Wrzesień 2017: rozwój BRI.",
+  "priorReference": []
+ },
+ "P0209": {
+  "thesis": "Dalszy rozwój miast zwiększy w nich nierówności.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza ogólna, bez mierzalnych kryteriów ani terminu.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Kwiecień 2021: dyskusja o rozwoju miast po pandemii.",
+  "priorReference": []
+ },
+ "P0210": {
+  "thesis": "Realizacja koncepcji międzymorza z Polską i Ukrainą rozstrzygnie się w latach 2020-2030.",
+  "outcome": "otwarta",
+  "outcomeNote": "Termin nie minął; Ukraina ma status stowarzyszony w Inicjatywie Trójmorza (2023) i dąży do pełnego członkostwa, ale koncepcja nie jest rozstrzygnięta.",
+  "evidence": [
+   {
+    "title": "Three Seas Initiative Holds 10th Summit (PISM)",
+    "url": "https://www.pism.pl/publications/three-seas-initiative-holds-10th-summit"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.35,
+  "priorConfidence": "niska",
+  "priorContext": "W kwietniu 2021 r. Trójmorze było platformą projektów infrastrukturalnych, bez Ukrainy jako uczestnika; 'rozstrzygnięcie' jest nieostre.",
+  "priorReference": []
+ }
+}

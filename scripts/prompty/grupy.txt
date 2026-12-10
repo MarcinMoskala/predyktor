@@ -1,0 +1,8 @@
+Plik wypowiedzi.txt zawiera wypowiedzi jednego analityka, po jednej w linii: id | data | topic | typ | pewność | TEZA | HORYZONT | CYTAT.
+
+1. Połącz w PREDYKCJĘ wypowiedzi wyrażające tę samą tezę o przyszłości (to samo zdarzenie lub trend), także z różnych lat. Nie łącz tez tylko podobnych tematycznie. Każda wypowiedź trafia do dokładnie jednej predykcji; większość predykcji ma jedną wypowiedź.
+2. Połącz w SCENARIUSZE predykcje, które są szczegółami jednej wizji z tego samego okresu (do ok. 6 miesięcy) i logicznie od siebie zależą: będą ważyć łącznie tyle, co jedna prognoza. Bądź ostrożny: większość predykcji zostaje pojedyncza.
+
+Zapisz wynik.json:
+{"predykcje": [{"id": "krotki-slug-ascii", "title": "rozstrzygalne pytanie po polsku?", "claim": "teza jednym zdaniem, bez nazwiska autora", "topic": "…", "horizon": "…" | null, "statementIds": ["…"], "stances": {"<id wypowiedzi>": {"stance": "pierwsza|podtrzymuje|wzmacnia|łagodzi|zmienia zdanie|uszczegóławia", "interpretation": "jedno zdanie: jak odczytujemy tę wypowiedź"}}}],
+ "scenariusze": [{"id": "krotki-slug", "opis": "jedno zdanie", "predykcje": ["slug1", "slug2"]}]}

@@ -1,0 +1,68 @@
+{
+ "sourceId": "870d9407291689a62ade",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.26,
+ "notes": "Dymek prowadzi wywiad. Większość odpowiedzi i ocen bojkotu pochodzi od Mateusza Mirysa z Młodych Socjalistów.",
+ "statements": [
+  {
+   "quote": "Bojkot konsumencki może uderzyć w firmę i zmusić ją do przemyślenia swoich działań",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Bojkot konsumencki może zaszkodzić LPP na tyle, że firma ponownie rozważy swoją politykę podatkową.",
+   "topic": "lpp-bojkot-zmiana-polityki-podatkowej",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "może uderzyć w firmę i zmusić ją do przemyślenia",
+   "clarity": {
+    "podmiot": [
+     true,
+     "LPP i ponowne rozważenie praktyk podatkowych pod wpływem bojkotu."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Samo ponowne przemyślenie sprawy przez firmę jest trudne do potwierdzenia."
+    ],
+    "termin": [
+     false,
+     "Nie podano terminu reakcji firmy."
+    ],
+    "kierunek": [
+     false,
+     "To pierwszy z dwóch wariantów, bez wskazania bardziej prawdopodobnego."
+    ]
+   }
+  },
+  {
+   "quote": "ale może też być tak, że wprawdzie temat pojawi się w mediach, ale podatki i tak już nigdy do Polski nie wrócą.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Bojkot może przynieść rozgłos praktykom podatkowym LPP, podczas gdy firma nadal będzie rozliczać wyprowadzone podatki poza Polską.",
+   "topic": "lpp-bojkot-podatki-poza-polska",
+   "type": "scenariusz",
+   "horizon": "już nigdy",
+   "certainty": "niska",
+   "certaintyWords": "może też być tak",
+   "clarity": {
+    "podmiot": [
+     true,
+     "LPP, medialny rozgłos i dalsze rozliczanie podatków poza Polską."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Powrót podatków do Polski obaliłby ten wariant."
+    ],
+    "termin": [
+     false,
+     "„Nigdy” nie wyznacza końca obserwacji."
+    ],
+    "kierunek": [
+     false,
+     "To drugi wariant, bez wskazania bardziej prawdopodobnego."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

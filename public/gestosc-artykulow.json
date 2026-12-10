@@ -1,0 +1,320 @@
+{
+  "pilot": {
+    "available": true,
+    "sample": "Dwa artykuły zakodowane przez obu recenzentów w trzeciej próbie. Jednostką jest karta z rejestru tej próby po ścisłym dopasowaniu, gdy mowa o części wspólnej.",
+    "method": {
+      "tokenRegex": "[^\\W_]+(?:[-‑’'][^\\W_]+)*",
+      "preprocessing": "Użyto plików W.txt i B.txt przekazanych recenzentom. Pominięto cztery linie nagłówka pliku (tytuł, datę, adres i pustą linię). Z każdej pozostałej linii usunięto identyfikator akapitu. Pominięto całe akapity i oznaczone fragmenty o podanych identyfikatorach.",
+      "tokenization": "Liczenie przez Python re.findall bez dodatkowych flag. Token zawiera litery lub cyfry. Łączniki i apostrofy wewnątrz tokenu nie dzielą go. Liczby pozostają w liczeniu, jeśli są częścią tekstu autora. Terminologię w cudzysłowie oraz parafrazy sformułowane przez autora pozostawiono. W B02 usunięto niemal dosłowne przytoczenie trzech zadań Ismaya.",
+      "formula": "10000 × licznik kart / liczba słów własnych w akapitach po wyłączeniach. Zaokrąglenie do jednego miejsca jest konwencją zapisu.",
+      "inputs": [
+        "work/proba3/A.json",
+        "work/proba3/B.json",
+        "work/proba3/pary.json",
+        "work/proba3/A2.json",
+        "work/proba3/B2.json",
+        "outputs/Trzecia próba – samodzielne wykrywanie prognoz.md"
+      ]
+    },
+    "articles": {
+      "W": {
+        "sourceId": "87a4c842fa53e272cf5b",
+        "excludedBlocks": {
+          "W04": "śródtytuł",
+          "W06": "śródtytuł",
+          "W09": "podpis ilustracji",
+          "W11": "podpis ilustracji",
+          "W13": "znacznik ilustracji",
+          "W15": "śródtytuł",
+          "W18": "znacznik ilustracji",
+          "W20": "znacznik ilustracji",
+          "W22": "śródtytuł",
+          "W27": "śródtytuł",
+          "W34": "śródtytuł",
+          "W36": "podpis autora",
+          "W37": "opis bloga",
+          "W38": "etykieta wykazu źródeł",
+          "W39": "adresy źródeł"
+        },
+        "excludedSpans": {},
+        "title": "Zerwane negocjacje z Katalonią to kolejny krok do rozpadu Hiszpanii? [Komentarz]",
+        "url": "https://www.krzysztofwojczal.pl/geopolityka/zerwane-negocjacje-z-katalonia-to-kolejny-krok-do-rozpadu-hiszpanii-komentarz/",
+        "packet": "work/proba3/W.txt",
+        "packetSha256": "674e43f3d7ff9a46b1738bbbe6438d3bee8a581be60d52ef33015df66fd14f5c",
+        "wordsByBlock": {
+          "W01": 57,
+          "W02": 108,
+          "W03": 45,
+          "W05": 207,
+          "W07": 140,
+          "W08": 36,
+          "W10": 12,
+          "W12": 51,
+          "W14": 351,
+          "W16": 143,
+          "W17": 21,
+          "W19": 45,
+          "W21": 214,
+          "W23": 78,
+          "W24": 137,
+          "W25": 59,
+          "W26": 177,
+          "W28": 114,
+          "W29": 51,
+          "W30": 68,
+          "W31": 49,
+          "W32": 47,
+          "W33": 15,
+          "W35": 121
+        },
+        "authorWords": 2346,
+        "counts": {
+          "coderA": 20,
+          "coderB": 25,
+          "strictIntersection": 18,
+          "codersAgreedResolvable": 3,
+          "actuallyResolved": 2,
+          "strictUnion": 27
+        },
+        "per10000Words": {
+          "coderA": 85.3,
+          "coderB": 106.6,
+          "strictIntersection": 76.7,
+          "codersAgreedResolvable": 12.8,
+          "actuallyResolved": 8.5,
+          "strictUnion": 115.1
+        }
+      },
+      "B": {
+        "sourceId": "3bcf120af3d3c4a08019",
+        "excludedBlocks": {
+          "B01": "wyróżniony wstęp streszczający tekst, główną tezę powtarza B06",
+          "B03": "śródtytuł",
+          "B05": "powtórzenie fragmentu B09 wyróżnione w układzie artykułu",
+          "B08": "śródtytuł",
+          "B10": "śródtytuł",
+          "B12": "powtórzenie fragmentu B15 wyróżnione w układzie artykułu",
+          "B14": "śródtytuł"
+        },
+        "excludedSpans": {
+          "B02": [
+            "Rosjan trzymać z daleka, Amerykanów przy sobie, a Niemców pod kontrolą"
+          ],
+          "B04": [
+            "Aktu Założycielskiego o Wzajemnych Stosunkach, Współpracy i Bezpieczeństwie"
+          ],
+          "B13": [
+            "symbolicznymi paradami czołgów"
+          ]
+        },
+        "title": "NATO na krawędzi",
+        "url": "https://nowakonfederacja.pl/nato-na-krawedzi/",
+        "packet": "work/proba3/B.txt",
+        "packetSha256": "69506b3e38a692e5362a943fc02fd7284a0df2034ad77a503b3973c0fdc05d75",
+        "wordsByBlock": {
+          "B02": 96,
+          "B04": 63,
+          "B06": 103,
+          "B07": 87,
+          "B09": 226,
+          "B11": 98,
+          "B13": 142,
+          "B15": 111
+        },
+        "authorWords": 926,
+        "counts": {
+          "coderA": 6,
+          "coderB": 8,
+          "strictIntersection": 6,
+          "codersAgreedResolvable": 0,
+          "actuallyResolved": 0,
+          "strictUnion": 8
+        },
+        "per10000Words": {
+          "coderA": 64.8,
+          "coderB": 86.4,
+          "strictIntersection": 64.8,
+          "codersAgreedResolvable": 0.0,
+          "actuallyResolved": 0.0,
+          "strictUnion": 86.4
+        }
+      }
+    },
+    "caveat": "Dobór celowy, różne tematy i dwa teksty na całą próbę. Rozbieżność koderów wynika m.in. z różnych decyzji o podziale tych samych zdań. Wynik opisuje artykuły i warianty kodowania. Nie stanowi porównawczej oceny autorów ani szacunku częstości prognoz w całym korpusie. Istotności dla decyzji nie kodowano w sposób konieczny do obliczenia tej dodatkowej gęstości."
+  },
+  "kontrolaDymek": {
+    "available": true,
+    "sample": "Dwa wybrane artykuły kontrolne Jakuba Dymka. Pomiar opisuje tę próbę i nie jest estymatorem gęstości w całym korpusie.",
+    "method": {
+      "tokenRegex": "[^\\W_]+(?:[-‑’'][^\\W_]+)*",
+      "preprocessing": "Odczytaj sourceFile w UTF-8, usuń zewnętrzne białe znaki i rozdziel tekst przez dwa znaki nowej linii. Ponumeruj akapity od 1. Pomiń excludedBlocks. W pozostałych zastąp przedziały znakowe excludedSpans spacją, od końca akapitu. Współrzędne są zerowane, koniec jest wyłączny. Tytuły publikacji nie występują w liczonych plikach. Pozostaw autorskie parafrazy i terminologię w cudzysłowie.",
+      "tokenization": "Python re.findall bez dodatkowych flag. Tak jak w pomiarze Wojczala i Bartosiaka, liczby w tekście autora wchodzą do mianownika.",
+      "coding": "Jeden pomiar kodujący. Licznik obejmuje odrębne własne oczekiwania o przyszłości, również kierunkowe i warunkowe. Same możliwości, cudze prognozy, satyrę oraz publicznie znane już zapowiedzi pominięto.",
+      "formula": "10000 × licznik / liczba słów własnych po wyłączeniach. Zaokrąglenie do jednego miejsca."
+    },
+    "articles": [
+      {
+        "sourceId": "03703302bed9e93e75ca",
+        "title": "Ratusz brzydzi się krytyką. Rasizm i przemoc ujdą",
+        "url": "https://krytykapolityczna.pl/kraj/ratusz-brzydzi-sie-krytyka-rasizm-i-przemoc-ujda/",
+        "sourceFile": "outputs/predyktor/korpus/dymek/krytyka-polityczna/2015-11-09_ratusz-brzydzi-sie-krytyka-rasizm-i-przemoc-ujda_6aed491e.txt",
+        "sourceSha256": "53411c527e9a8b5cf759a35ebd8222debcde89daf4a55a5067c8be8f2169cba3",
+        "excludedBlocks": {
+          "1": "Lead przed tekstem. Pochodzenie redakcyjne lub autorskie nie jest oznaczone."
+        },
+        "excludedSpans": {
+          "2": [
+            {
+              "start": 295,
+              "endExclusive": 385,
+              "startAnchor": "„w imieniu tych",
+              "endAnchor": "niezdrowa i niebezpieczna”",
+              "reason": "Dosłowny cytat z Katarzyny Wiśniewskiej."
+            }
+          ],
+          "4": [
+            {
+              "start": 330,
+              "endExclusive": 876,
+              "startAnchor": "„Kiedy Aleksander",
+              "endAnchor": "nazwiska na tej liście nie znajduję”",
+              "reason": "Dosłowny cytat ze Zbigniewa Morawskiego."
+            }
+          ],
+          "5": [
+            {
+              "start": 387,
+              "endExclusive": 399,
+              "startAnchor": "„biała siła”",
+              "endAnchor": "„biała siła”",
+              "reason": "Napis na tramwaju przytoczony dosłownie."
+            }
+          ]
+        },
+        "wordsByBlock": {
+          "2": 88,
+          "3": 55,
+          "4": 44,
+          "5": 86,
+          "6": 16,
+          "7": 42,
+          "8": 40,
+          "9": 43,
+          "10": 10
+        },
+        "authorWords": 424,
+        "numerator": 0,
+        "forecasts": [],
+        "counts": {
+          "ownForecasts": 0,
+          "resolvable": 0
+        },
+        "per10000Words": {
+          "ownForecasts": 0.0,
+          "resolvable": 0.0
+        },
+        "excludedCandidates": [
+          {
+            "paragraph": 2,
+            "reason": "Ostrzeżenie o zagrożeniu 11 listopada pochodzi od IBM."
+          },
+          {
+            "paragraph": 6,
+            "reason": "Termin marszu jest znany z zapowiedzi."
+          },
+          {
+            "paragraph": 7,
+            "reason": "Przyszła szkoda wizerunkowa pojawia się w ironicznie odtworzonej motywacji władz."
+          },
+          {
+            "paragraph": 9,
+            "reason": "Propozycje skierowane do władz są zaleceniami."
+          }
+        ]
+      },
+      {
+        "sourceId": "782f2fe7386f6ef8c18e",
+        "title": "Dymek: Hamburgery kontra płaca minimalna",
+        "url": "https://krytykapolityczna.pl/swiat/dymek-hamburgery-kontra-placa-minimalna/",
+        "sourceFile": "outputs/predyktor/korpus/dymek/krytyka-polityczna/2013-09-17_dymek-hamburgery-kontra-placa-minimalna_e881d8e0.txt",
+        "sourceSha256": "9fdbcbf728376db787a5865c6738c0e101f4a9634a645a5c962c1646c034ca35",
+        "excludedBlocks": {
+          "1": "Lead przed tekstem. Pochodzenie redakcyjne lub autorskie nie jest oznaczone.",
+          "12": "Nota promująca numer 33 Krytyki Politycznej."
+        },
+        "excludedSpans": {
+          "2": [
+            {
+              "start": 217,
+              "endExclusive": 585,
+              "startAnchor": "„Sieci restauracji",
+              "endAnchor": "swoim ulubionym fast foodem”",
+              "reason": "Dosłownie przytoczony argument przeciwników podnoszenia płacy minimalnej."
+            }
+          ]
+        },
+        "wordsByBlock": {
+          "2": 30,
+          "3": 81,
+          "4": 55,
+          "5": 115,
+          "6": 111,
+          "7": 84,
+          "8": 125,
+          "9": 84,
+          "10": 106,
+          "11": 49
+        },
+        "authorWords": 840,
+        "numerator": 3,
+        "forecasts": [
+          {
+            "id": "utrzymanie-oporu",
+            "paragraph": 10,
+            "topic": "Jeśli sieci nadal utrwalają obraz gastronomii jako przystanku dla studentów i pracowników sezonowych, opór wobec podniesienia płacy minimalnej w USA się nie zmieni.",
+            "resolvable": false,
+            "reason": "Brak miary oporu, progu utrzymywania się wizerunku i granicy czasu."
+          },
+          {
+            "id": "antagonizmy-miedzy-branzami",
+            "paragraph": 10,
+            "topic": "Debata o podniesieniu płacy minimalnej nasili antagonizmy między nisko opłacanymi pracownikami różnych branż. Brak ich solidarności z pracownikami gastronomii jest przykładem tego samego skutku.",
+            "resolvable": false,
+            "reason": "Brak listy zachowań świadczących o nasileniu antagonizmu oraz końca obserwacji."
+          },
+          {
+            "id": "powazna-debata",
+            "paragraph": 11,
+            "topic": "Bez zakwestionowania stereotypów pracy w fast foodach nie rozpocznie się poważna debata o płacy minimalnej w USA.",
+            "resolvable": false,
+            "reason": "Autor nie podaje kryterium poważnej debaty, progu zakwestionowania stereotypu ani daty końcowej. Teza dotyczy jakości debaty, która może się zmienić niezależnie od poparcia dla podwyżki lub solidarności między branżami."
+          }
+        ],
+        "counts": {
+          "ownForecasts": 3,
+          "resolvable": 0
+        },
+        "per10000Words": {
+          "ownForecasts": 35.7,
+          "resolvable": 0.0
+        },
+        "excludedCandidates": [
+          {
+            "paragraph": 2,
+            "reason": "Zwolnienia i większa liczba odbiorców pomocy społecznej po podniesieniu płacy padają w cudzym cytacie."
+          },
+          {
+            "paragraph": 3,
+            "reason": "Rekord przychodów gastronomii w 2013 r. pojawia się jako możliwość („ma szanse”), bez wskazania oczekiwanego wyniku ani progu szansy."
+          }
+        ]
+      }
+    ],
+    "total": {
+      "authorWords": 1264,
+      "numerator": 3,
+      "resolvable": 0,
+      "per10000Words": 23.7
+    }
+  }
+}

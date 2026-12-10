@@ -1,0 +1,17 @@
+Ustalasz, co dany analityk mówi dziś o tezie, którą kiedyś postawił. Stan na 10 grudnia 2026 r.
+
+WEJŚCIE: plik {PORCJA}. W nagłówku nazwisko analityka. Każda teza: ### id, TEZA (data pierwszej wypowiedzi), CYTAT, OBECNA OCENA i lista PÓŹNIEJSZYCH WYPOWIEDZI tej samej osoby z naszego archiwum ([identyfikator] data | streszczenie | cytat), dobranych automatycznie – część jest nie na temat. Przeczytaj CAŁY plik.
+
+DLA KAŻDEJ TEZY ustal:
+
+1. dzis – stanowisko wynikające WYŁĄCZNIE z podanych późniejszych wypowiedzi, które naprawdę dotyczą tej samej tezy:
+   stan: podtrzymuje | precyzuje (zawęża, dodaje warunek, przesuwa termin) | zmienil | przyznaje-blad | brak (żadna wypowiedź nie dotyczy tej tezy);
+   opis: 1–2 zdania: co powiedział później i kiedy. Trzymaj się cytatów, nic nie dopowiadaj. Dla „brak” pusty tekst;
+   wypowiedzi: 1–3 identyfikatory z listy, najnowsze najpierw. Dla „brak” pusta lista.
+   Samo podobieństwo tematu nie wystarcza. W razie wątpliwości „brak”.
+
+2. argument – najmocniejszy argument FAKTYCZNY, który autor tezy mógłby dziś podnieść w obronie jej trafności albo przeciw obecnej ocenie: konkretne zdarzenia, dane, daty, ewentualnie wskazanie, że ocena źle odczytała tezę, termin lub warunek. Możesz użyć wyszukiwarki, żeby znaleźć fakty. To nie ma być opinia ani odwołanie do tego, co „powszechnie wiadomo”. Argument trafi do oceniającego, który NIE MOŻE wiedzieć, kto jest autorem: pisz bezosobowo, bez nazwiska, kanału, książek, instytucji i stylu autora, 1–3 zdania. Jeśli uczciwie nie ma żadnego faktycznego argumentu (np. obecna ocena jest dla tezy korzystna i poprawna), wpisz null.
+
+Traktuj wszystkie tezy tak samo starannie, nie bądź adwokatem ponad fakty.
+
+WYJŚCIE: zapisz {WYJSCIE} jako obiekt JSON {"G0001": {"dzis": {"stan": "...", "opis": "...", "wypowiedzi": ["..."]}, "argument": "..." | null}, ...} dla WSZYSTKICH tez z porcji. Na koniec sprawdź Pythonem: plik się parsuje, klucze = dokładnie id z linii „### ”, stan z listy, identyfikatory wypowiedzi występują przy tej tezie, w polu argument nie ma nazwiska analityka. Zwróć krótko rozkład stanów.

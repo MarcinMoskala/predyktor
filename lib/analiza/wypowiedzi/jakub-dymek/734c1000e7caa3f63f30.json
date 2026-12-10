@@ -1,0 +1,68 @@
+{
+ "sourceId": "734c1000e7caa3f63f30",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.93,
+ "notes": "Felieton Dymka. Pytanie o deportacje w leadzie otrzymuje odpowiedź warunkową. W tekście są też wypowiedzi Theresy May, Nigela Farage’a i cytat z „Daily Mail”.",
+ "statements": [
+  {
+   "quote": "Czy rząd Wielkiej Brytanii deportuje Polaków? Gdyby miał doradców w rządzie Beaty Szydło, nawet by się nie zastanawiał",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Gdyby brytyjskiemu rządowi doradzali przedstawiciele rządu Beaty Szydło, zdecydowałby się bez wahania na deportację Polaków.",
+   "topic": "wielka-brytania-deportacje-polakow",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "Gdyby miał doradców w rządzie Beaty Szydło, nawet by się nie zastanawiał",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Brytyjski rząd i deportacja Polaków."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Hipotetyczny skład doradców utrudnia sprawdzenie decyzji i jej motywacji."
+    ],
+    "termin": [
+     false,
+     "Nie wskazano terminu."
+    ],
+    "kierunek": [
+     true,
+     "Ironiczna, jednoznaczna odpowiedź pod wskazanym warunkiem."
+    ]
+   }
+  },
+  {
+   "quote": "Polacy, którzy już mieszkają w Wielkiej Brytanii mają je co prawda zachować, ale kolejni nie mają już na co liczyć.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Polacy już mieszkający w Wielkiej Brytanii mają zachować dostęp do świadczeń objętych negocjacjami Camerona, a kolejni imigranci z Polski ich nie otrzymają.",
+   "topic": "wielka-brytania-polacy-swiadczenia",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "mają je co prawda zachować, ale kolejni nie mają już na co liczyć",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Dostęp dwóch grup imigrantów z Polski do świadczeń."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Uprawnienia można porównać według daty przyjazdu."
+    ],
+    "termin": [
+     false,
+     "Brak daty wejścia w życie ograniczeń."
+    ],
+    "kierunek": [
+     true,
+     "Wprost przeciwstawiono sytuację obu grup."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

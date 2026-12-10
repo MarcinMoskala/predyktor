@@ -1,0 +1,97 @@
+{
+ "sourceId": "ea23b54f0dd70530ce2f",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.89,
+ "notes": "Autorski komentarz Dymka o uchwalonej podwyżce w Seattle. Tekst przytacza też wypowiedzi kandydatów i przewidywania przeciwników podwyżki.",
+ "statements": [
+  {
+   "quote": "Oto amerykańskie pracownice i pracownicy, związkowcy i aktywistki odnieśli historyczny sukces – płaca minimalna w stolicy stanu Waszyngton, Seattle, zostanie podniesiona do 15 dolarów za godzinę.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Płaca minimalna w Seattle wzrośnie do 15 dolarów za godzinę.",
+   "topic": "seattle-placa-minimalna",
+   "type": "prognoza",
+   "horizon": "stopniowo, w ciągu kilku lat",
+   "certainty": "wysoka",
+   "certaintyWords": "zostanie podniesiona",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Ustawowa minimalna stawka godzinowa w Seattle."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić, czy stawka osiągnie 15 dolarów."
+    ],
+    "termin": [
+     true,
+     "W dalszej części tekstu mowa o wieloletnim wdrażaniu uchwały."
+    ],
+    "kierunek": [
+     true,
+     "Podwyżkę przedstawiono jako przesądzony skutek głosowania."
+    ]
+   }
+  },
+  {
+   "quote": "twarde dane mówiące, że Seattle niedługo przegoni Nowy Jork w kosztach życia",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W niedługim czasie koszty życia w Seattle przewyższą koszty życia w Nowym Jorku.",
+   "topic": "seattle-nowy-jork-koszty-zycia",
+   "type": "prognoza",
+   "horizon": "niedługo",
+   "certainty": "wysoka",
+   "certaintyWords": "niedługo przegoni",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Koszty życia w dwóch wskazanych miastach."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można porównać koszty tego samego koszyka w obu miastach."
+    ],
+    "termin": [
+     false,
+     "„Niedługo” nie określa długości okresu."
+    ],
+    "kierunek": [
+     true,
+     "Wyprzedzenie Nowego Jorku przedstawiono jako wniosek z danych."
+    ]
+   }
+  },
+  {
+   "quote": "I tak do 2025 minimalne wynagrodzenie wszystkich zatrudnionych w Seattle może wynosić nawet ok. 18 dolarów, czyli prawie dwa razy więcej niż dzisiejsze minimum.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Do 2025 roku minimalna stawka godzinowa wszystkich zatrudnionych w Seattle może sięgnąć około 18 dolarów.",
+   "topic": "seattle-placa-minimalna",
+   "type": "prognoza",
+   "horizon": "do 2025 roku",
+   "certainty": "niska",
+   "certaintyWords": "może wynosić nawet ok. 18 dolarów",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Minimalne wynagrodzenie godzinowe w Seattle dla wszystkich zatrudnionych."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Wysokość stawki można odczytać z obowiązujących przepisów."
+    ],
+    "termin": [
+     true,
+     "Wskazano rok 2025."
+    ],
+    "kierunek": [
+     false,
+     "18 dolarów to możliwa wysokość stawki."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

@@ -1,0 +1,97 @@
+{
+ "sourceId": "3bfbbf9f3626ebab550d",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.24,
+ "notes": "Dymek prowadzi wywiad i formułuje własne tezy w pytaniach. Większość tekstu stanowią odpowiedzi Michała Boniego.",
+ "statements": [
+  {
+   "quote": "Komisja LIBE pod przewodnictwem Claude’a Moraesa, członka socjalistów w PE, będzie kontynuować prace z ubiegłej kadencji.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W kadencji rozpoczętej w 2014 r. komisja LIBE będzie kontynuować prace nad ochroną prywatności prowadzone w poprzedniej kadencji.",
+   "topic": "ue-libe-ochrona-prywatnosci",
+   "type": "prognoza",
+   "horizon": "kadencja Parlamentu Europejskiego rozpoczęta w 2014 r.",
+   "certainty": "wysoka",
+   "certaintyWords": "będzie kontynuować",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano komisję LIBE i przedmiot jej prac."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Porządki obrad i dokumenty komisji pokażą, czy wróciła do tych prac."
+    ],
+    "termin": [
+     true,
+     "Mowa o bieżącej kadencji Parlamentu Europejskiego."
+    ],
+    "kierunek": [
+     true,
+     "Kontynuację prac przedstawiono jako pewną."
+    ]
+   }
+  },
+  {
+   "quote": "Jeżeli dane Europejczyków są procesowane poza europejską jurysdykcją, to jest to problem, który domaga się natychmiastowej odpowiedzi. A ona siłą rzeczy będzie konfrontacją z biznesem.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Reakcja władz europejskich na przetwarzanie danych Europejczyków poza europejską jurysdykcją doprowadzi do konfrontacji z biznesem.",
+   "topic": "ue-ochrona-danych-spor-z-biznesem",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "siłą rzeczy będzie",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano przyczynę i strony spodziewanego sporu."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak kryterium odróżniającego konfrontację od zwykłych różnic zdań."
+    ],
+    "termin": [
+     false,
+     "Potrzeba natychmiastowej reakcji nie wyznacza daty sporu."
+    ],
+    "kierunek": [
+     true,
+     "Konfrontację przedstawiono jako nieuniknioną."
+    ]
+   }
+  },
+  {
+   "quote": "Jeśli przyszłe wybory parlamentarne wygrają panowie Macierewicz i Waszczykowski, to nie będzie łatwiej.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli najbliższe wybory parlamentarne w Polsce wygra obóz Macierewicza i Waszczykowskiego, przyjęcie przez polski rząd propozycji LIBE dotyczących szyfrowania i obywatelskiej kontroli nad służbami nie stanie się łatwiejsze.",
+   "topic": "polska-wybory-ochrona-prywatnosci",
+   "type": "warunkowa",
+   "horizon": "po najbliższych wyborach parlamentarnych",
+   "certainty": "wysoka",
+   "certaintyWords": "to nie będzie łatwiej",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano obóz polityczny i omawiane propozycje LIBE."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, jak porównać trudność uzyskania zgody rządu."
+    ],
+    "termin": [
+     true,
+     "Punktem odniesienia jest rząd wyłoniony po najbliższych wyborach."
+    ],
+    "kierunek": [
+     true,
+     "Po spełnieniu warunku wykluczono poprawę szans na akceptację."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

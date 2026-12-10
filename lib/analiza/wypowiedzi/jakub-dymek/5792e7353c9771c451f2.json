@@ -1,0 +1,97 @@
+{
+ "sourceId": "5792e7353c9771c451f2",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.19,
+ "notes": "Dymek rozmawia z Piotrem Dudą. Replika Dymka o rosnących kosztach oparcia energetyki na węglu („Coraz droższą przyszłością.”) ma tylko trzy słowa i graniczy z wypowiedziami Dudy.",
+ "statements": [
+  {
+   "quote": "Patrząc na to, jak dziś wygląda redystrybucja dochodów przez państwo, to niemożliwe .",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli w przyszłości pracować będzie mogło tylko 20% ludzi, dotychczasowy sposób redystrybucji dochodów nie zapewni utrzymania pozostałym 80%.",
+   "topic": "automatyzacja-redystrybucja-dochodow",
+   "type": "warunkowa",
+   "horizon": "w perspektywie 40 lat omawianej w rozmowie",
+   "certainty": "wysoka",
+   "certaintyWords": "to niemożliwe",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Osoby pozbawione pracy w rozważanym scenariuszu automatyzacji."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono poziomu dochodu koniecznego do utrzymania."
+    ],
+    "termin": [
+     true,
+     "Pytanie rozmówcy osadza scenariusz w perspektywie 40 lat."
+    ],
+    "kierunek": [
+     true,
+     "Dymek wyklucza taki wynik przy obecnej redystrybucji."
+    ]
+   }
+  },
+  {
+   "quote": "W Polsce mało się o nim mówi, ale otwarcie granic dla nieograniczonego importu towarów z USA i zniesienie barier dla inwestorów, a także regulacji prawa pracy, jest zagrożeniem dla interesów pracowników.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Otwarcie rynku UE na nieograniczony import z USA i zniesienie barier dla inwestorów oraz regulacji prawa pracy w ramach TTIP zagrozi interesom pracowników.",
+   "topic": "ttip-prawa-pracownicze",
+   "type": "ostrzezenie",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "jest zagrożeniem dla interesów pracowników",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Pracownicy objęci skutkami TTIP."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak kryterium oceny szkody dla pracowników."
+    ],
+    "termin": [
+     false,
+     "Brak terminu."
+    ],
+    "kierunek": [
+     true,
+     "Skutki liberalizacji jednoznacznie oceniono jako zagrożenie."
+    ]
+   }
+  },
+  {
+   "quote": "Węgiel się kiedyś skończy. Może warto zadbać o bezpieczny transfer pracowników kopalni na zielone miejsca pracy, póki jest czas?",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Zasoby węgla wykorzystywane przez polskie górnictwo w przyszłości się wyczerpią.",
+   "topic": "polska-wyczerpanie-wegla",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "Węgiel się kiedyś skończy",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Zasoby węgla w kontekście pracy polskich górników."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można ustalić wyczerpanie zasobów dostępnych do wydobycia."
+    ],
+    "termin": [
+     false,
+     "Określenie „kiedyś” nie wyznacza terminu."
+    ],
+    "kierunek": [
+     true,
+     "Wyczerpanie zasobów przedstawiono jako pewne."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

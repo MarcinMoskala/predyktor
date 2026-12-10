@@ -1,0 +1,3691 @@
+{
+  "badanie": "Trzecia próba Predyktora, 30.11.2026",
+  "zrodla": {
+    "W": "https://www.krzysztofwojczal.pl/geopolityka/zerwane-negocjacje-z-katalonia-to-kolejny-krok-do-rozpadu-hiszpanii-komentarz/",
+    "B": "https://nowakonfederacja.pl/nato-na-krawedzi/"
+  },
+  "reguly": "### Reguły obowiązujące od trzeciej próby · 30 listopada 2026\n\n1. **Wykrycie.** Dwoje recenzentów czyta niezależnie te same pełne materiały od początku do końca. Zapisują własne listy bez tematów, limitu liczby prognoz i dostępu do wyników. Do głównej listy trafia każde twierdzenie istotne dla decyzji publicznej, w którym autor osobiście przewiduje przyszły kierunek lub skutek pod warunkiem. Brak terminu lub liczbowego prawdopodobieństwa nie wyklucza z listy. Same możliwości, rekomendacje, pytania, opis stanu obecnego, cudze oczekiwania i plany mają odrębny rejestr przypadków granicznych. Przy wariancie „może” sprawdź, czy otoczenie wskazuje preferowany kierunek. Wypowiedź przytoczona z przeszłości dostaje datę nowego materiału tylko wtedy, gdy autor ponownie podejmuje zobowiązanie. Zachowaj odsyłacz do pierwotnej wypowiedzi.\n2. **Jednostka.** Przed przyznaniem punktów zapisz oddzielnie zdarzenie omawiane przez autora oraz najwęższy sąd, za którym opowiedział się osobiście. Wskaż mówiącego i lokalizację. Rozdziel następstwa, które mogłyby mieć różne wyniki, gdy każde ma osobne oparcie w tekście. „A lub B” zostaje jedną alternatywą, jeżeli autor nie wybiera między A i B. Powtórzenia grupuj, a ogniwom jednego rozumowania nadaj wspólną rodzinę. Przy warunku zaznacz, kto go wprowadził, jak rozpoznać aktywację i czy autor przewidział samo jego wystąpienie.\n3. **Czas i siła.** Przechowuj sformułowanie, źródło odczytu (wprost, kontekst albo brak), początek i koniec okresu oraz to, czego termin dotyczy (zdarzenie, warunek, termin decyzji). „Szybko” informuje o pilności. „Po wyborach” ustala początek. Punkt K3 wymaga zamkniętego horyzontu zdarzenia lub jednoznacznie identyfikowalnej okazji, np. najbliższego głosowania. K4 wymaga, by autor wskazał kierunek, zakres lub liczbowo określił szansę. Samo dopuszczenie możliwości bez opowiedzenia się za wynikiem nie daje punktu K4. Zapisuj określenia słowne dosłownie w polu siły. Brier autora wymaga prawdopodobieństwa podanego przez niego.\n4. **Dowód za punkt.** Stosuj K1–K5 i U1–U4 z tabeli miar. Dla każdego pola wskaż podstawę w tekście i powód. K5 dotyczy każdego warunku potrzebnego do ocenianego zobowiązania. Wyłącz je z mianownika tylko przy tezie bezwarunkowej. U1 wymaga identyfikowalnej, sprawdzalnej przesłanki. Analogia spełnia U1 tylko wtedy, gdy autor wskazuje fakt i wiąże go z daną przesłanką. U2 wymaga wyjaśnienia przejścia od przesłanki do skutku przez autora. Zapisz wskazane przez niego ogniwo lub zależność. Odróżnij punkt 0 (pełny materiał nie zawiera wymaganej treści), „nie dotyczy” (poza mianownikiem K) i „brak kontekstu” (wstrzymanie sumy danej rubryki). Powód rozstrzygalności zapisz osobno od K, U i od trafności.\n5. **Porównanie przed uzgodnieniem.** Utrwal pierwotne formularze. Osoba porównująca paruje karty jeden do jednego według tego samego autora, zdarzenia, skutku i zakresu warunku. Różne odczyty siły, daty lub oceny na tym samym zobowiązaniu oznacza jako spór o interpretację. Wspólny temat lub akapit nie wystarcza do połączenia kart. Rozbieżności „jedna szeroka karta kontra kilka węższych” opisuje oddzielnie. W ścisłym rachunku dopasuj tylko równoważny skutek. Podaj liczbę kart A, B, par M, obie listy jednostronne i zgodność wykrycia J = M/(A+B−M). Jeśli brak prognoz w obu zestawach, pokaż puste listy i brak wartości J. Osobno porównaj typ, warunek, rozstrzygalność, składowe K i U oraz p na parach. Mianowniki ogranicz do porównywalnych ocen. Spory rozstrzyga redakcja na podstawie pełnego źródła. Dopiero po zamrożeniu interpretacji można weryfikować zdarzenia. W rejestrze zachowujemy pierwotne i uzgodnione odczytania.\n",
+  "wspolna_instrukcja": "Przeczytaj w całości work/proba3/W.txt i B.txt oraz work/proba3/protokol.md i sekcję o czterech miarach w outputs/Jak oceniać prognozy geopolityczne.md. Samodzielnie znajdź wszystkie istotne osobiste przewidywania autorów tych dwóch pełnych artykułów. Zakres decyzji to polityka zagraniczna, instytucje publiczne, gospodarka i stosunki międzynarodowe. Bez sieci, bez wyników, bez innych formularzy lub komunikacji między koderami. Nie otwieraj innych plików w proba3. Używaj tylko parafraz, oprócz pojedynczych wyrażeń siły i czasu. Zapisz własny JSON {karty:[], graniczne:[]} w pliku wskazanym w zleceniu. Każda karta zawiera pola id (W1, W2 itd. lub B1, B2...), loc (numery akapitów z materiału), zdarzenie, zobowiazanie, rodzina, typ (bezwarunkowa/warunkowa), warunek, czas (obiekt: wyrazenie, zrodlo, poczatek, koniec, dotyczy), sila, p (liczba lub null), rozliczalna (boolean), test (warunek rozstrzygnięcia lub przyczyna jego braku), K (pięć bitów lub null dla K5 n/d), U (cztery bity), K_dowody oraz U_dowody (krótkie tablice z lokalizacją i powodem przy każdym polu). Dla nieznanego kontekstu użyj wartości \"brak kontekstu\" w składowej. W graniczne zapisz istotne odrzucenia, ich lokalizacje i powody. Nie rejestruj banalnych faktów. Oceń wszystkie samodzielnie wykryte karty na pierwszym przebiegu, sprawdź strukturę i zgłoś zakończenie. Nie uzgadniaj list i nie edytuj po zgłoszeniu.\n",
+  "instrukcja_weryfikacji": "Po zamrożeniu listy. Przeczytaj TYLKO własny pierwotny formularz i wspólny plik work/proba3/evidence.json. Nie dodawaj, nie dziel i nie usuwaj kart. Dla każdej własnej karty oznaczonej rozliczalna=true zapisz osobny werdykt \"zgodny\", \"przeciwny\" lub \"brak rozstrzygnięcia\" wraz z krótkim powodem i nazwą dokumentu. Jeśli o niektórych kartach nie ma wystarczających dowodów, wstrzymaj werdykt. Zachowaj rozróżnienie objęcia władzy, większości oraz wygrania wyborów. Werdykt dla kierunku nie wyznacza liczbowego błędu. Do pliku wpisz tablicę obiektów {id, werdykt, powod, dowod}. Bez sieci, bez wglądu w wyniki drugiego recenzenta.\n",
+  "sha256": {
+    "W.html": "7fece47fdc3e7e00a2d9ec90e0837595edf81f2f1196e27c8fcdc554db2d14db",
+    "B.html": "168e44b71ed483295113d9f1499da993882e148bafe8ef0871e3deaf07a4ef74",
+    "W.txt": "674e43f3d7ff9a46b1738bbbe6438d3bee8a581be60d52ef33015df66fd14f5c",
+    "B.txt": "69506b3e38a692e5362a943fc02fd7284a0df2034ad77a503b3973c0fdc05d75",
+    "protokol.md": "aa3eef0af8ce7ed23738211f565f59b9ea5a4d26cc9006ba5b6ad337a6e9eea1",
+    "polecenie.txt": "6dac3c40f72d72649cfd89a0db0c995a0f8c9064948b191394b997f6a10dde0a",
+    "faza2.txt": "47e30a407ccd8128ad9769e720a75a1b7134ac978216d6691fb5dc5ced020959",
+    "evidence.json": "5c41c4fcca1cf2d45e530d878c4e7e8082891bc6f70dea266667f14adbadc29a",
+    "A.json": "9f3d9d6d9ac305a5b6a9dc2c12f00db93abf910ffc6f87ae4dc8b803b6df8726",
+    "B.json": "e78d57f0347ac78d6714764dae6895cccd5114ca835df5cdedca62419a7a56f1",
+    "A2.json": "a305b11e10724f60e4fce19c0d218cc2b77f0bd8d7ab1d101b743fc9aaec2e37",
+    "B2.json": "adf7cff89a15ac5431fbec8310ceaa7cf6a5cccae203bb2fb60a1c9938e21c79",
+    "W_arch.html": "80dd244f9b9b96102e1238cd0324e47aa53f814c6eb687467c55850ac3ea7e7b",
+    "B_arch.html": "3ea785409cd8f0ec5c354e28eb63380ee5d2b8758a9950edd3956e5a56a7c68d"
+  },
+  "formularze_pierwotne": {
+    "A": {
+      "karty": [
+        {
+          "id": "W1",
+          "loc": [
+            "W05",
+            "W04"
+          ],
+          "zdarzenie": "Przedterminowe wybory parlamentarne w Hiszpanii",
+          "zobowiazanie": "Wojczal uważa za prawdopodobne rozpisanie wyborów przed końcem bieżącej kadencji.",
+          "rodzina": "Budżet i wybory",
+          "typ": "bezwarunkowa",
+          "warunek": null,
+          "czas": {
+            "wyrazenie": "przedterminowe",
+            "zrodlo": "kontekst",
+            "poczatek": "2019-02-11",
+            "koniec": "zwykły termin wyborów tej kadencji",
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "prawdopodobnie",
+          "p": null,
+          "rozliczalna": true,
+          "test": "Czy w tej kadencji ogłoszono przyspieszone wybory parlamentarne?",
+          "K": [
+            1,
+            1,
+            1,
+            1,
+            null
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "K_dowody": [
+            "W05: wskazany rząd i wybory do krajowego parlamentu",
+            "W05: akt zarządzenia wyborów można sprawdzić",
+            "W05: granicą jest koniec aktualnej kadencji",
+            "W05: autor uważa ten wynik za prawdopodobny",
+            "W05: teza bezwarunkowa"
+          ],
+          "U_dowody": [
+            "W05: rząd nie dysponuje większością, budżet czeka na uchwalenie",
+            "W05: brak katalońskiego poparcia pozbawia budżet większości i stwarza potrzebę wyborów",
+            "W05: autor rozważa porozumienie budżetowe z ugrupowaniami katalońskimi",
+            "W05: autor wskazuje uzyskanie katalońskiego poparcia dla budżetu jako drogę uniknięcia wyborów"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W2",
+          "loc": [
+            "W05",
+            "W04",
+            "W07"
+          ],
+          "zdarzenie": "Zmiana większości rządzącej w wyniku przyspieszonych wyborów",
+          "zobowiazanie": "Autor uznaje przejęcie rządów przez centroprawicę za wysoce prawdopodobny wynik przyspieszonych wyborów.",
+          "rodzina": "Budżet i wybory",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "Dojdzie do przyspieszonych wyborów.",
+            "aktywacja": "ogłoszenie i przeprowadzenie wyborów przedterminowych",
+            "przewidziany": "tak, jako prawdopodobne"
+          },
+          "czas": {
+            "wyrazenie": "w przedterminowych wyborach",
+            "zrodlo": "kontekst",
+            "poczatek": "pierwsze wybory przedterminowe w obecnej kadencji",
+            "koniec": "utworzenie rządu na podstawie wyników tych wyborów",
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "duże prawdopodobieństwo",
+          "p": null,
+          "rozliczalna": true,
+          "test": "W razie przedterminowych wyborów sprawdzić, kto utworzył pierwszy powyborczy rząd.",
+          "K": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "K_dowody": [
+            "W05: Hiszpania i obóz centroprawicowy",
+            "W05: wynik ustanawia skład pierwszego gabinetu",
+            "W05: jedna wskazana okazja wyborcza",
+            "W05: ocena szans na podstawie sondaży",
+            "W05: wybory przed terminem ustawowym"
+          ],
+          "U_dowody": [
+            "W05: autor powołuje się na sondaże i na wynik analogu w Andaluzji",
+            "W05: możliwość zbudowania większości z trzech partii wyjaśnia drogę do rządu",
+            "W05: regionalna zmiana większości jest analogią krajowej",
+            "W05: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W3",
+          "loc": [
+            "W14"
+          ],
+          "zdarzenie": "Żądania baskijskie wobec hiszpańskiego rządu",
+          "zobowiazanie": "Przy katalońskiej blokadzie Baskowie będą chcieli uzyskać ustępstwa od władz centralnych.",
+          "rodzina": "Blokady i reakcje władz",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "Barcelona blokuje przepływ towarów i transport z pozostałej Hiszpanii.",
+            "aktywacja": "ustanowienie takiej blokady przez stronę katalońską",
+            "przewidziany": "nie"
+          },
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "po ustanowieniu blokady",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "niewątpliwie",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Tekst przewiduje chęć użycia przewagi negocjacyjnej. Brak zewnętrznego testu intencji i końca okresu.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W14: Baskowie i rząd hiszpański",
+            "W14: intencja strony baskijskiej nie ma kryterium obserwacji",
+            "W14: autor nie zamyka okresu oceny",
+            "W14: autor deklaruje pewność",
+            "W14: blokada może być zaobserwowana"
+          ],
+          "U_dowody": [
+            "W14: wskazano dwie trasy lądowe i ich różną przepustowość",
+            "W14: wzrost znaczenia pozostałej trasy zwiększa siłę przetargową Basków",
+            "W14: brak rozważonej alternatywy dla tego skutku",
+            "W14: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W4",
+          "loc": [
+            "W14",
+            "W30"
+          ],
+          "zdarzenie": "Stanowisko władz Hiszpanii wobec Katalonii",
+          "zobowiazanie": "Niezależnie od wyniku wyborów Madryt zostanie zmuszony do ostrzejszej reakcji na działania strony katalońskiej.",
+          "rodzina": "Blokady i reakcje władz",
+          "typ": "bezwarunkowa",
+          "warunek": null,
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "brak",
+            "poczatek": null,
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "będzie musiał",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brakuje progu ostrzejszej reakcji i daty porównania.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            null
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "K_dowody": [
+            "W14: rząd centralny i Katalonia",
+            "W14: brak progu zaostrzenia względem stanu bieżącego",
+            "W14: autor nie zamyka okresu oceny",
+            "W14: autor wskazuje zaostrzenie",
+            "W14: teza bezwarunkowa"
+          ],
+          "U_dowody": [
+            "W14: udokumentowane w narracji blokady i trasy hiszpańskiego transportu",
+            "W14: dotkliwość gospodarcza protestów i presja społeczna zmuszają rząd do działania",
+            "W30: rozważa również rząd bez partii prawicowych",
+            "W14: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W5",
+          "loc": [
+            "W16",
+            "W14"
+          ],
+          "zdarzenie": "Nasilenie konfliktu społecznego po wejściu Vox do władzy",
+          "zobowiazanie": "Udział Abascala i Vox w rządach znacząco zwiększy ryzyko pogłębienia podziałów.",
+          "rodzina": "Polaryzacja w Hiszpanii",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "Abascal i Vox obejmują władzę.",
+            "aktywacja": "udział partii i jej lidera we władzy krajowej",
+            "przewidziany": "dopuszczony wariant, nie osobna stanowcza prognoza wejścia Vox"
+          },
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "po dojściu Vox i jego lidera do władzy",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "znacznie zwiększy",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Dotyczy ryzyka antagonizmów bez miary ryzyka i końca okresu.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W16: Vox i katalońskie władze oraz społeczeństwo",
+            "W16: brak miary zmiany ryzyka",
+            "W16: autor nie zamyka okresu oceny",
+            "W16: autor przewiduje wzrost ryzyka",
+            "W16: można ustalić wejście do rządu"
+          ],
+          "U_dowody": [
+            "W14: wskazano stanowisko polityczne Abascala wobec autonomii",
+            "W16: konflikt dwóch usztywnionych stanowisk ma sprzyjać polaryzacji",
+            "W16: brak rozważonej alternatywy dla tego skutku",
+            "W16: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W6",
+          "loc": [
+            "W16"
+          ],
+          "zdarzenie": "Reakcja na blokadę transportu w Katalonii",
+          "zobowiazanie": "W razie użycia blokad transportowych przez katalońskie władze państwo użyje siły, aby ponownie udostępnić szlaki.",
+          "rodzina": "Blokady i reakcje władz",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "Władze autonomii użyją blokad szlaków w sporze z Madrytem.",
+            "aktywacja": "blokada drogowa lub kolejowa jako narzędzie władz Katalonii",
+            "przewidziany": "nie"
+          },
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "po rozpoczęciu blokady",
+            "koniec": "zakończenie rozpatrywanej blokady",
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "będą musieli",
+          "p": null,
+          "rozliczalna": true,
+          "test": "Podczas konkretnej kwalifikującej się blokady ustalić, czy państwo sięgnęło po przymus w celu jej usunięcia.",
+          "K": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W16: rząd Hiszpanii wobec blokujących trasy",
+            "W16: użycie siły dla otwarcia trasy podlega obserwacji",
+            "W16: skutek przypisano do epizodu przywracania ruchu",
+            "W16: deklaracja konieczności",
+            "W16: identyfikowalna blokada podjęta przez władze autonomii"
+          ],
+          "U_dowody": [
+            "W07/W14: wcześniejsze blokady i ograniczone możliwości objazdu",
+            "W16: konieczność utrzymania dostępu do szlaków ma wymusić użycie siły",
+            "W16: brak rozważonej alternatywy dla tego skutku",
+            "W16: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W7",
+          "loc": [
+            "W19"
+          ],
+          "zdarzenie": "Dostęp pozostałej Hiszpanii do Morza Śródziemnego",
+          "zobowiazanie": "Dołączenie Walencji do buntu pozbawiłoby Madryt dużej części dostępu do Morza Śródziemnego.",
+          "rodzina": "Geograficzne następstwa buntu",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "Walencja dołącza do zbuntowanych regionów.",
+            "aktywacja": "brak kryterium stopnia wystąpienia przeciw Madrytowi lub przejęcia wybrzeża",
+            "przewidziany": "nie"
+          },
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "po akcesie Walencji do buntu",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "niezwykle ograniczony",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak progu kontroli terytorium, zakresu ograniczenia i końca oceny.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W19: Walencja, Hiszpania i Morze Śródziemne",
+            "W19: brak miary istotnego ograniczenia",
+            "W19: autor nie zamyka okresu oceny",
+            "W19: przewiduje silny spadek dostępności",
+            "W19: nie określono, co politycznie i terytorialnie oznacza przyłączenie się do buntu"
+          ],
+          "U_dowody": [
+            "W19: położenie Walencji na wybrzeżu jest sprawdzalne",
+            "W19: utrata kontroli nad regionami nadmorskimi skraca dostęp do morza",
+            "W19: brak rozważonej alternatywy dla tego skutku",
+            "W19: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W8",
+          "loc": [
+            "W19"
+          ],
+          "zdarzenie": "Dostęp Madrytu do Zatoki Biskajskiej",
+          "zobowiazanie": "Po rozszerzeniu buntu na oba wskazane regiony północne centrum utraci dostęp do zatoki.",
+          "rodzina": "Geograficzne następstwa buntu",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "W ramach wcześniejszego buntu Galicja i Asturia wypowiadają posłuszeństwo Madrytowi.",
+            "aktywacja": "brak progu kontroli terytorialnej buntowników",
+            "przewidziany": "nie"
+          },
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "po rozszerzeniu buntu",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "utraciliby",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Skutek jest kategoryczny, ale nie sprecyzowano aktywacji ani momentu oceny utraty dostępu.",
+          "K": [
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W19: Madryt i wskazany akwen",
+            "W19: deklarowana całkowita utrata dostępu",
+            "W19: autor nie zamyka okresu oceny",
+            "W19: określono kierunek i skalę",
+            "W19: polityczne wypowiedzenie posłuszeństwa bez operacyjnej granicy"
+          ],
+          "U_dowody": [
+            "W19: sprawdzalne położenie regionów północnych",
+            "W19: rozszerzenie buntu na wybrzeże pozbawia centrum kontroli dostępu do zatoki",
+            "W19: brak rozważonej alternatywy dla tego skutku",
+            "W19: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W9",
+          "loc": [
+            "W19"
+          ],
+          "zdarzenie": "Pozostałe zewnętrzne szlaki dostępu Madrytu",
+          "zobowiazanie": "W łącznym scenariuszu utraty wskazanych regionów jedyne wyjście dla Madrytu zapewni Andaluzja.",
+          "rodzina": "Geograficzne następstwa buntu",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "Łącznie rozszerza się bunt na wschodzie i północy.",
+            "aktywacja": "zakres utraty kontroli w zbuntowanych regionach nieokreślony",
+            "przewidziany": "nie"
+          },
+          "czas": {
+            "wyrazenie": "wówczas",
+            "zrodlo": "kontekst",
+            "poczatek": "po spełnieniu łącznie warunków terytorialnych",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "jedynym",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Pojęcie wyjścia nie rozróżnia dostępu morskiego, lądowego i do państw trzecich. Brak ścisłej aktywacji.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W19: Madryt i pozostały region zapewniający dostęp",
+            "W19: niejasny zakres rozważanych szlaków",
+            "W19: autor nie zamyka okresu oceny",
+            "W19: wyłączność Andaluzji",
+            "W19: brak miary kontroli w całym scenariuszu"
+          ],
+          "U_dowody": [
+            "W19: autor wskazuje geograficzne położenie kolejnych regionów",
+            "W19: skumulowanie strat dostępu na północy i wschodzie pozostawia południe",
+            "W19: brak rozważonej alternatywy dla tego skutku",
+            "W19: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W10",
+          "loc": [
+            "W21"
+          ],
+          "zdarzenie": "Finanse pozostałych autonomii Hiszpanii",
+          "zobowiazanie": "Utrata wpływów z Katalonii i Kraju Basków pogorszy położenie finansowe pozostałych autonomii.",
+          "rodzina": "Finanse i separatyzm",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "Budżet krajowy traci wpływy z obu regionów.",
+            "aktywacja": "stwierdzona utrata odpowiednich dochodów budżetu",
+            "przewidziany": "nie"
+          },
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "po utracie wpływów",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "ucierpiałaby",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak definicji straty netto i okresu porównania.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W21: budżet krajowy i inne wspólnoty autonomiczne",
+            "W21: brak konkretnego miernika szkody finansowej",
+            "W21: autor nie zamyka okresu oceny",
+            "W21: wyraźny kierunek pogorszenia",
+            "W21: utrata wpływów z określonych regionów jest sprawdzalna"
+          ],
+          "U_dowody": [
+            "W21: regionalne dochody zasilają centralny budżet",
+            "W21: redystrybucja wiąże sytuację beneficjentów z dochodami płatników",
+            "W21: brak rozważonej alternatywy dla tego skutku",
+            "W21: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W11",
+          "loc": [
+            "W21"
+          ],
+          "zdarzenie": "Stanowisko Francji w razie powstania separatystycznego w Hiszpanii",
+          "zobowiazanie": "W razie powstania władze francuskie raczej nie będą chciały wspierać Madrytu w jego tłumieniu.",
+          "rodzina": "Reakcja Francji",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "W Hiszpanii wybucha powstanie separatystyczne.",
+            "aktywacja": "zorganizowany bunt przeciw władzom centralnym wymagający tłumienia",
+            "przewidziany": "nie"
+          },
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "wybuch powstania",
+            "koniec": "okres tłumienia tego powstania",
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "raczej nie",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Odmowa konkretnej prośby byłaby dowodem, ale przedmiotem deklaracji jest skłonność do pomocy, bez kryterium przejawienia tej postawy.",
+          "K": [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W21: rządy Francji i Hiszpanii",
+            "W21: brak zewnętrznego testu samej skłonności",
+            "W21: prognoza dotyczy reakcji na określone powstanie",
+            "W21: wskazano niechęć",
+            "W21: faktyczne powstanie jest rozpoznawalne"
+          ],
+          "U_dowody": [
+            "W21: francuskie inwestycje w obu regionach i położenie przejść granicznych",
+            "W21: interesy majątkowe i utrudnienia terenowe zwiększają koszt wsparcia",
+            "W21: brak rozważonej alternatywy dla tego skutku",
+            "W21: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W12",
+          "loc": [
+            "W21"
+          ],
+          "zdarzenie": "Sytuacja wewnętrzna Francji",
+          "zobowiazanie": "Nasilą się wewnętrzne trudności Francji.",
+          "rodzina": "Reakcja Francji",
+          "typ": "bezwarunkowa",
+          "warunek": null,
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "brak",
+            "poczatek": null,
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "zapewne",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Nie podano, których problemów ani jakiego okresu dotyczy wzrost.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            null
+          ],
+          "U": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W21: Francja i jej sytuacja wewnętrzna",
+            "W21: nie wskazano obserwowalnej zmiennej",
+            "W21: autor nie zamyka okresu oceny",
+            "W21: wskazany wzrost",
+            "W21: teza bezwarunkowa"
+          ],
+          "U_dowody": [
+            "W21: problemy ogólnie zasygnalizowane bez konkretnego już obserwowanego przykładu",
+            "W21: brak mechanizmu narastania problemów francuskich",
+            "W21: brak rozważonej alternatywy dla tego skutku",
+            "W21: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W13",
+          "loc": [
+            "W23",
+            "W24"
+          ],
+          "zdarzenie": "Dezintegracja Hiszpanii",
+          "zobowiazanie": "Autor odnawia wcześniejszą ocenę dalszej dezintegracji Hiszpanii, dopuszczając wolniejsze tempo.",
+          "rodzina": "Finanse i separatyzm",
+          "typ": "bezwarunkowa",
+          "warunek": null,
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "brak",
+            "poczatek": null,
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "wciąż są one aktualne",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak daty oraz wskaźnika dezintegracji. Odsyłacz źródłowy w W23 do analiz z września 2017 r., adresów nie ma w przekazanym tekście.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            null
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "K_dowody": [
+            "W23: państwo hiszpańskie i jego spójność",
+            "W23: brak progu dezintegracji",
+            "W23: autor nie zamyka okresu oceny",
+            "W23: autor podtrzymuje kierunek wcześniejszej oceny",
+            "W23: teza bezwarunkowa"
+          ],
+          "U_dowody": [
+            "W03/W07: zerwanie negocjacji i blokowanie tras",
+            "W24: malejąca zdolność transferowania środków tworzy bodziec do oddzielania się autonomii",
+            "W24: uwzględnia spajające działanie UE",
+            "W23: autor rewiduje tempo wcześniejszego procesu, ale nie określa sygnału do rewizji obecnej tezy"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W14",
+          "loc": [
+            "W24"
+          ],
+          "zdarzenie": "Kryzys finansowo-gospodarczy w Unii Europejskiej i pierwsze dotknięte państwa",
+          "zobowiazanie": "Wojczal podtrzymuje przewidywanie kryzysu w UE, zaliczając Włochy, Grecję, Portugalię i Hiszpanię do pierwszej grupy ofiar bez porządkowania jej członków.",
+          "rodzina": "Finanse i separatyzm",
+          "typ": "bezwarunkowa",
+          "warunek": null,
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "brak",
+            "poczatek": null,
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "będą",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak terminu i definicji wejścia państwa w kryzys. Odsyłacz w W24 do własnych wcześniejszych analiz, adres niedostępny w dostarczonym materiale.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            null
+          ],
+          "U": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W24: UE oraz cztery wskazane państwa",
+            "W24: brak definicji kryzysu dla ustalenia kolejności",
+            "W24: autor nie zamyka okresu oceny",
+            "W24: określona pierwsza grupa",
+            "W24: teza bezwarunkowa"
+          ],
+          "U_dowody": [
+            "W24: ogólna ocena kondycji UE i odsyłacz bez przywołania sprawdzalnego faktu o pierwszeństwie tych krajów",
+            "W24: brak wyjaśnienia, dlaczego właśnie ta czwórka ma być pierwsza",
+            "W24: zastrzeżenie kolejności wewnątrz grupy nie proponuje alternatywnego składu",
+            "W24: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W15",
+          "loc": [
+            "W24"
+          ],
+          "zdarzenie": "Procesy dezintegracji w Hiszpanii w razie kryzysu",
+          "zobowiazanie": "Kryzys unijny połączony z gospodarczym załamaniem Hiszpanii wzmocni tendencje odśrodkowe w tym kraju.",
+          "rodzina": "Finanse i separatyzm",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "Unia przeżywa kryzys, a Hiszpania ponownie doświadcza załamania podobnego do okresu po 2008 r.",
+            "aktywacja": "autor nie wyznacza progu kryzysu UE ani polityczno-gospodarczej równoważności załamań",
+            "przewidziany": "tak, ogólnie przewiduje kryzys i zalicza do pierwszych ofiar Hiszpanię"
+          },
+          "czas": {
+            "wyrazenie": "w momencie gdy",
+            "zrodlo": "kontekst",
+            "poczatek": "od załamania gospodarczego UE i Hiszpanii",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "zyskają na sile",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Nie określono stopnia kryzysu ani miary siły zmian separatystycznych.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "K_dowody": [
+            "W24: Hiszpania i jej procesy dezintegracyjne",
+            "W24: brak wskaźnika nasilenia",
+            "W24: autor nie zamyka okresu oceny",
+            "W24: deklaracja wzrostu",
+            "W24: nie określono jednoznacznej aktywacji obu przesłanek"
+          ],
+          "U_dowody": [
+            "W21: dochody regionów i ich redystrybucja wiążą państwo z regionami",
+            "W24: słabsze finanse osłabią zdolność utrzymania lojalności autonomii",
+            "W24: stabilizacja gospodarcza podtrzymywana przez UE działa w kierunku przeciwnym",
+            "W24: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W16",
+          "loc": [
+            "W26"
+          ],
+          "zdarzenie": "Stanowisko nowego rządu względem autonomii",
+          "zobowiazanie": "Jeśli wygra centroprawica, zmieni się dotychczasowy układ i rząd stanie się bardziej skłonny do wywierania presji na separatystów.",
+          "rodzina": "Polaryzacja w Hiszpanii",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "Centroprawica przejmuje władzę krajową.",
+            "aktywacja": "utworzenie przez nią rządu",
+            "przewidziany": "tak, w związku z możliwością przyspieszonych wyborów w W05"
+          },
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "po przejęciu władzy przez centroprawicę",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "prawdopodobnie",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Zmiana skłonności do wywierania presji nie ma kryterium sukcesu ani końca oceny.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "K_dowody": [
+            "W26: nowe władze krajowe i separatyści",
+            "W26: niedookreślony próg polityki surowszej",
+            "W26: autor nie zamyka okresu oceny",
+            "W26: kierunek zaostrzenia",
+            "W26: skład nowego gabinetu jest jawny"
+          ],
+          "U_dowody": [
+            "W07/W14: stanowiska partii dotyczące praw autonomii",
+            "W26: partie o poglądach centralistycznych mają je przełożyć na własną politykę po wyborach",
+            "W30: uwzględnia inny wynik wyborów i jego konsekwencje",
+            "W26: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W17",
+          "loc": [
+            "W26"
+          ],
+          "zdarzenie": "Liczba mieszkańców koalicji regionalnej wobec pozostałej Hiszpanii",
+          "zobowiazanie": "Populacja hipotetycznej koalicji regionów byłaby bliska populacji jej przeciwnika.",
+          "rodzina": "Geograficzne następstwa buntu",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "Powstanie koalicja regionów ze scenariusza autora.",
+            "aktywacja": "faktyczne powstanie koalicji w omawianym składzie",
+            "przewidziany": "nie"
+          },
+          "czas": {
+            "wyrazenie": "gdyby powstała",
+            "zrodlo": "kontekst",
+            "poczatek": "powstanie koalicji",
+            "koniec": "moment jej utworzenia",
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "niemal",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Populacje można ustalić na dzień utworzenia koalicji, lecz autor nie określa tolerancji dla bliskości.",
+          "K": [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "U": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W26: koalicja autonomii i reszta Hiszpanii",
+            "W26: brak tolerancji względnej równowagi",
+            "W26: porównanie w chwili utworzenia koalicji",
+            "W26: oszacowanie blisko równości",
+            "W26: porozumienie regionów może zostać stwierdzone"
+          ],
+          "U_dowody": [
+            "W26: brak informacji o populacji składników koalicji, z której wynikałaby prognoza.",
+            "W26: zestawienie szerszej koalicji sumuje jej potencjał wobec centrum",
+            "W26: brak rozważonej alternatywy dla tego skutku",
+            "W26: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W18",
+          "loc": [
+            "W26"
+          ],
+          "zdarzenie": "Siła gospodarki koalicji regionalnej wobec pozostałej Hiszpanii",
+          "zobowiazanie": "Gospodarczo hipotetyczna koalicja regionów byłaby bliska sile pozostałej Hiszpanii.",
+          "rodzina": "Geograficzne następstwa buntu",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "Powstanie koalicja regionów ze scenariusza autora.",
+            "aktywacja": "faktyczne powstanie koalicji w omawianym składzie",
+            "przewidziany": "nie"
+          },
+          "czas": {
+            "wyrazenie": "gdyby powstała",
+            "zrodlo": "kontekst",
+            "poczatek": "powstanie koalicji",
+            "koniec": "moment jej utworzenia",
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "niemal",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Autor nie określa miernika siły ekonomicznej ani tolerancji dla przybliżonej równowagi.",
+          "K": [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W26: koalicja autonomii i reszta Hiszpanii",
+            "W26: brak tolerancji względnej równowagi",
+            "W26: porównanie w chwili utworzenia koalicji",
+            "W26: oszacowanie blisko równości",
+            "W26: porozumienie regionów może zostać stwierdzone"
+          ],
+          "U_dowody": [
+            "W17/W19: autor wskazuje regiony w scenariuszu i zamożność największych uczestników",
+            "W26: zestawienie szerszej koalicji sumuje jej potencjał wobec centrum",
+            "W26: brak rozważonej alternatywy dla tego skutku",
+            "W26: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W19",
+          "loc": [
+            "W26"
+          ],
+          "zdarzenie": "Stabilność Hiszpanii przy przekonaniu separatystów o równowadze sił",
+          "zobowiazanie": "Jeśli separatyści uświadomią sobie możliwość dorównania centrum, nie będzie to czynnikiem stabilizującym.",
+          "rodzina": "Polaryzacja w Hiszpanii",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "Separatyści zdają sobie sprawę z możliwej równowagi z Madrytem.",
+            "aktywacja": "przekonanie zbiorowe bez jawnego kryterium",
+            "przewidziany": "nie"
+          },
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "brak",
+            "poczatek": null,
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "z pewnością",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brakuje miernika świadomości i sposobu przypisania jej zmiany stabilności.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W26: separatyści i stabilność Hiszpanii",
+            "W26: brak progu skutku",
+            "W26: autor nie zamyka okresu oceny",
+            "W26: autor kategorycznie wyklucza efekt stabilizujący",
+            "W26: próg świadomości nieokreślony"
+          ],
+          "U_dowody": [
+            "W17/W26: podział kompetencji siłowych i zamożne regiony",
+            "W26: ocena możliwości zrównoważenia centrum ma ograniczyć stabilizującą przewagę Madrytu",
+            "W26: brak rozważonej alternatywy dla tego skutku",
+            "W26: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "W20",
+          "loc": [
+            "W33"
+          ],
+          "zdarzenie": "Spójność Hiszpanii w obliczu wspólnego zagrożenia",
+          "zobowiazanie": "Zewnętrzny względem sporu czynnik zagrażający obu stronom miałby je jednoczyć.",
+          "rodzina": "Polaryzacja w Hiszpanii",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "Madryt i Barcelona mają wspólne zagrożenie.",
+            "aktywacja": "brak wskazania rzeczywistego źródła i sposobu identyfikacji zagrożenia",
+            "przewidziany": "nie"
+          },
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "brak",
+            "poczatek": null,
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "z pewnością",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Nieokreślone zarówno zagrożenie, jak i przejaw jednoczenia stron.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W33: Madryt i Barcelona",
+            "W33: brak wskaźnika większej jedności",
+            "W33: autor nie zamyka okresu oceny",
+            "W33: pewność co do kierunku",
+            "W33: źródło zagrożenia niesprecyzowane"
+          ],
+          "U_dowody": [
+            "W33: nie wskazano konkretnej przesłanki empirycznej",
+            "W33: wspólnota zagrożenia jest warunkiem, brak ogniwa wyjaśniającego",
+            "W33: brak rozważonej alternatywy dla tego skutku",
+            "W33: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Krzysztof Wojczal"
+        },
+        {
+          "id": "B1",
+          "loc": [
+            "B01",
+            "B06",
+            "B09"
+          ],
+          "zdarzenie": "Skutki decyzji warszawskiego szczytu NATO dla pozycji Polski",
+          "zobowiazanie": "Bartosiak ocenia, że decyzje szczytu nie pociągną zasadniczej zmiany strategicznego położenia Polski w Europie.",
+          "rodzina": "Warszawski szczyt NATO",
+          "typ": "bezwarunkowa",
+          "warunek": null,
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "ustalenia warszawskiego szczytu NATO",
+            "koniec": null,
+            "dotyczy": "zdarzenie; szczyt określa początek oceny skutków"
+          },
+          "sila": "nie zmienią",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Znana jest okazja podjęcia decyzji, lecz brak progu zmiany położenia strategicznego oraz czasu oddziaływania.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            null
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "K_dowody": [
+            "B01: Polska i decyzje sojuszu",
+            "B06: ograniczenie do zmiany zasadniczej bez progu",
+            "B01: brak terminu dla skutków szczytu",
+            "B06: określony kierunek utrzymania stanu",
+            "B01: teza bezwarunkowa"
+          ],
+          "U_dowody": [
+            "B04/B06: utrzymane ograniczenia stacjonowania i model rotacyjny",
+            "B06/B09: ruchomość i mała skala kontyngentu ograniczają wpływ na strategiczną sytuację",
+            "B06/B09: przyznaje ograniczoną poprawę i rozważa interpretację obecności jako powrotu USA",
+            "B01: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Jacek Bartosiak"
+        },
+        {
+          "id": "B2",
+          "loc": [
+            "B09"
+          ],
+          "zdarzenie": "Skuteczność odstraszania przez nieliczne bataliony NATO",
+          "zobowiazanie": "W warunkach konwencjonalnego konfliktu nieliczne bataliony nie zapewnią realnego odstraszania Rosji.",
+          "rodzina": "Warszawski szczyt NATO",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "Zachodzi scenariusz wojny konwencjonalnej, przy obecności jedynie kilku batalionów.",
+            "aktywacja": "rodzaj konfliktu i rozmieszczenie sił zasadniczo obserwowalne",
+            "przewidziany": "nie"
+          },
+          "czas": {
+            "wyrazenie": "w przypadku wojny konwencjonalnej",
+            "zrodlo": "wprost",
+            "poczatek": "w scenariuszu wojny",
+            "koniec": null,
+            "dotyczy": "warunek"
+          },
+          "sila": "zupełnie nie wystarczy",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak progu dla realnego odstraszenia i kontrfaktycznego testu znaczenia tych konkretnych sił.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "B09: sojusznicze bataliony i Rosja",
+            "B09: odstraszanie bez wskaźnika rozstrzygającego",
+            "B09: ogólny scenariusz bez zidentyfikowanej wojny i daty testu odstraszania",
+            "B09: autor wyklucza wystarczalność",
+            "B09: warunek obejmuje rodzaj konfliktu i obecność ocenianych sił"
+          ],
+          "U_dowody": [
+            "B06/B09: wielkość i rotacyjny charakter kontyngentu",
+            "B09: ograniczona obecność pozwala USA wycofać siły i ogranicza ich zdolność wiązania strategicznego",
+            "B09: brak rozważonej alternatywy dla tego skutku",
+            "B09: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Jacek Bartosiak"
+        },
+        {
+          "id": "B3",
+          "loc": [
+            "B13",
+            "B09"
+          ],
+          "zdarzenie": "Charakter obecności wojskowej USA w Europie",
+          "zobowiazanie": "Autor zakłada utrzymanie się braku silnego wojskowego zaangażowania USA w Europie.",
+          "rodzina": "Amerykańska obecność i polityka Niemiec",
+          "typ": "bezwarunkowa",
+          "warunek": null,
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "brak",
+            "poczatek": null,
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "nie będą miały",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Nie ustalono miary wystarczająco silnej obecności ani końca prognozy.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            null
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "K_dowody": [
+            "B13: USA i europejska obecność wojskowa",
+            "B13: brak progu dla trwałości lub wielkości sił",
+            "B13: autor nie zamyka okresu oceny",
+            "B13: opis przyszłej nieobecności danego rodzaju",
+            "B13: teza bezwarunkowa"
+          ],
+          "U_dowody": [
+            "B06/B09: rotacyjność kontyngentu oraz zaangażowanie w innych regionach",
+            "B09: ruchomość sił redukuje koszty i zobowiązania przy rozproszonych priorytetach USA",
+            "B09: autor omawia i odrzuca pogląd o powrocie USA do Europy",
+            "B13: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Jacek Bartosiak"
+        },
+        {
+          "id": "B4",
+          "loc": [
+            "B13"
+          ],
+          "zdarzenie": "Niemiecka polityka europejska po Brexicie",
+          "zobowiazanie": "Po Brexicie Niemcy będą prowadzić coraz bardziej samodzielną politykę kontynentalną.",
+          "rodzina": "Amerykańska obecność i polityka Niemiec",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "Brexit; autor dodatkowo zakłada brak silnej obecności USA na kontynencie jako czynnik wzmacniający.",
+            "aktywacja": "wyjście Wielkiej Brytanii z UE; brak ostrego kryterium dla czynnika wzmacniającego, który nie warunkuje podstawowej tezy",
+            "przewidziany": "wyjście traktuje jako przesądzone, słabą obecność USA również zakłada"
+          },
+          "czas": {
+            "wyrazenie": "po Brexicie",
+            "zrodlo": "wprost",
+            "poczatek": "po Brexicie",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "będą",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak testu kontynentalnego charakteru polityki i końca oceny.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "B13: Niemcy i ich polityka na kontynencie",
+            "B13: brak definicji samodzielności polityki",
+            "B13: Brexit wyznacza początek, nie koniec prognozy",
+            "B13: wskazuje kierunek polityki Berlina",
+            "B13: wyjście Wielkiej Brytanii jest identyfikowalne"
+          ],
+          "U_dowody": [
+            "B13: odwołanie do wypowiedzi szefa dyplomacji o manewrach oraz do pozycji USA",
+            "B13: słabnąca przeciwwaga zwiększa swobodę Berlina; znaczenie Rosji dla równowagi i rynków nadaje jej kierunek",
+            "B13: brak rozważonej alternatywy dla tego skutku",
+            "B13: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Jacek Bartosiak"
+        },
+        {
+          "id": "B5",
+          "loc": [
+            "B15"
+          ],
+          "zdarzenie": "Bezpieczeństwo Polski w razie utraty prymatu USA",
+          "zobowiazanie": "Utrata przez USA pozycji dominującej zwiększyłaby ryzyko dla Polski przez powrót układu wielkich mocarstw lub rywalizację o nową równowagę.",
+          "rodzina": "Porządek po prymacie USA",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "USA tracą dominującą pozycję.",
+            "aktywacja": "brak wskazanego progu utraty pozycji",
+            "przewidziany": "B09 sugeruje, że porządek jednobiegunowy już minął; tu użyto warunku"
+          },
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "po utracie prymatu USA",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "byłby niebezpieczny",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Nie ma kryterium aktywacji ani rozstrzygalnej miary wzrostu ryzyka dla Polski.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "K_dowody": [
+            "B15: USA, Polska i jej bezpieczeństwo",
+            "B15: ryzyko bez miernika",
+            "B15: autor nie zamyka okresu oceny",
+            "B15: wyraźny kierunek wzrostu zagrożenia",
+            "B15: brak jednoznacznego testu końca dominacji USA"
+          ],
+          "U_dowody": [
+            "B09: wymienione ograniczenia zobowiązania USA i inne angażujące je regiony",
+            "B15: przebudowa równowagi mocarstw ma stwarzać zagrożenia dla Polski",
+            "B15: dwa możliwe sposoby ustalania równowagi sił",
+            "B15: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Jacek Bartosiak"
+        },
+        {
+          "id": "B6",
+          "loc": [
+            "B15"
+          ],
+          "zdarzenie": "Warunki utrzymania niezależności Polski w porządku po upadku prymatu USA",
+          "zobowiazanie": "W zarysowanym układzie Polska będzie albo dostatecznie silna, by móc przewyższyć Rosję, albo zabraknie warunków do zachowania jej niepodległości.",
+          "rodzina": "Porządek po prymacie USA",
+          "typ": "warunkowa",
+          "warunek": {
+            "autor": "autor artykułu",
+            "tresc": "Upada dominacja USA i kształtuje się opisany wcześniej układ rywalizujących mocarstw.",
+            "aktywacja": "brak progów końca dominacji i powstania nowego układu",
+            "przewidziany": "nie"
+          },
+          "czas": {
+            "wyrazenie": "wówczas",
+            "zrodlo": "kontekst",
+            "poczatek": "po opisywanej zmianie ładu",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "albo",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Alternatywa jest wspólna. Ani potencjalna zdolność przewyższenia Rosji, ani przestrzeń dla niepodległości nie mają miary lub terminu.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "B15: Polska, Rosja i możliwość niepodległości",
+            "B15: autor nie podaje testu obydwu elementów alternatywy",
+            "B15: autor nie zamyka okresu oceny",
+            "B15: ogranicza wyniki do dwóch możliwości",
+            "B15: warunek bez progu rozpoznania"
+          ],
+          "U_dowody": [
+            "B15: brak konkretnego faktu uzasadniającego tak zawężony zakres możliwości",
+            "B15: powrót układu mocarstw uzależnia zachowanie niezależności od własnego potencjału",
+            "B15: dwa człony tworzą samą prognozę; brak alternatywy wobec niej",
+            "B15: autor nie podaje sygnału do zmiany oceny"
+          ],
+          "autor": "Jacek Bartosiak"
+        }
+      ],
+      "graniczne": [
+        {
+          "loc": [
+            "W01",
+            "W15",
+            "W23"
+          ],
+          "zdarzenie": "Rozpad Hiszpanii w określonym czasie",
+          "powod": "Pytanie lub opis przeszłej nietrafionej daty. Podtrzymany kierunek procesu ma osobną kartę."
+        },
+        {
+          "loc": [
+            "W02"
+          ],
+          "zdarzenie": "Nasilanie dezintegracji na całym świecie",
+          "powod": "Autor przedstawia diagnozę bieżącego trendu i własny zamiar publikacyjny."
+        },
+        {
+          "loc": [
+            "W05"
+          ],
+          "zdarzenie": "Konkretna większość PP, Ciudadanos i Vox oraz przejście PSOE do opozycji",
+          "powod": "Autor dopuszcza powtórkę dokładnej konfiguracji andaluzyjskiej. Mocniejsze sformułowanie dotyczy tylko przejęcia rządów przez centroprawicę."
+        },
+        {
+          "loc": [
+            "W07"
+          ],
+          "zdarzenie": "Ponowne protesty podobne do grudniowych",
+          "powod": "Poprzednia blokada i jej znaczenie uzasadniają możliwość, lecz autor nie określa powrotu jako oczekiwanego."
+        },
+        {
+          "loc": [
+            "W14"
+          ],
+          "zdarzenie": "Powrót baskijskich niepokojów i wejście Abascala do władzy",
+          "powod": "To dwa wyobrażalne scenariusze; przypisanie Baskom zamiaru negocjacji jest mocniejsze i ma kartę."
+        },
+        {
+          "loc": [
+            "W16"
+          ],
+          "zdarzenie": "Rozszerzenie buntu na inne regiony i wyjątkowe trudności Madrytu po przyłączeniu Basków",
+          "powod": "Opis możliwości rozprzestrzeniania buntu bez wyboru tego rozwoju wydarzeń."
+        },
+        {
+          "loc": [
+            "W21"
+          ],
+          "zdarzenie": "Poparcie sąsiednich regionów dla separatystów w zamian za dostęp do tras",
+          "powod": "Autor opisuje potencjalną dźwignię negocjacyjną bez przejścia od możliwości do oczekiwanego poparcia."
+        },
+        {
+          "loc": [
+            "W24"
+          ],
+          "zdarzenie": "Ostateczna secesja regionów po ustaniu transferów krajowych",
+          "powod": "Autor dopuszcza samodzielne działania regionów, lecz nie przewiduje faktycznej secesji."
+        },
+        {
+          "loc": [
+            "W26",
+            "W30"
+          ],
+          "zdarzenie": "Wojna domowa i dalsza eskalacja w nieokreślonej formie",
+          "powod": "Wojna jako skrajna możliwość. Inne następstwa niewskazane; nie ma dodatkowej prognozy ich wystąpienia."
+        },
+        {
+          "loc": [
+            "W29"
+          ],
+          "zdarzenie": "Utrata poparcia jako motyw władz katalońskich",
+          "powod": "Pytanie o obecny stan przekonań polityków."
+        },
+        {
+          "loc": [
+            "W31",
+            "W32"
+          ],
+          "zdarzenie": "Plan zakończenia sporu przez umowy z lokalnymi władzami lub nacisk Francji i UE",
+          "powod": "Propozycje i jedynie możliwy efekt nacisków. Trudność kompromitacji władz oraz ograniczona trwałość gwarancji to ocena proponowanych środków bez określonego realnego planu ich użycia."
+        },
+        {
+          "loc": [
+            "B02",
+            "B06"
+          ],
+          "zdarzenie": "Oczekiwane gwarancje, rotacje batalionów i rozlokowanie wyposażenia brygady",
+          "powod": "Autor referuje plany władz i sojuszu. Własny wniosek dotyczy ich znaczenia dla Polski."
+        },
+        {
+          "loc": [
+            "B07"
+          ],
+          "zdarzenie": "Cofnięcie zobowiązań NATO po wyborach w USA",
+          "powod": "Wątpliwość co do trwałości, bez pozytywnego wyboru scenariusza ich cofnięcia."
+        },
+        {
+          "loc": [
+            "B09"
+          ],
+          "zdarzenie": "Wpływ stałej amerykańskiej bazy na decyzje Polski",
+          "powod": "Opis możliwej okazji do powiązania bezpieczeństwa żołnierzy z polską polityką, nie przewidywanie, że z okazji ktoś skorzysta."
+        },
+        {
+          "loc": [
+            "B11"
+          ],
+          "zdarzenie": "Brak pomocy USA i Wielkiej Brytanii dla Polski",
+          "powod": "Autor wskazuje ryzyko jako przesłankę zalecenia, bez oczekiwania odmowy lub niemożności pomocy."
+        },
+        {
+          "loc": [
+            "B13"
+          ],
+          "zdarzenie": "Potrzeba pozyskania Rosji przez Stany Zjednoczone",
+          "powod": "Niedookreślona przyszła możliwość bez wskazania, że jest oczekiwana."
+        },
+        {
+          "loc": [
+            "B15"
+          ],
+          "zdarzenie": "Niewystarczalność retoryki",
+          "powod": "Uzasadnienie normatywnego zalecenia opracowania strategii; brak skutku, do którego sama retoryka miałaby nie doprowadzić."
+        },
+        {
+          "loc": [
+            "B15"
+          ],
+          "zdarzenie": "Wojna w razie załamania ładu zdominowanego przez USA",
+          "powod": "Wariant dopuszczony jako ryzyko, poza ocenianym twierdzeniem warunkowym o zagrożeniu dla Polski."
+        }
+      ]
+    },
+    "B": {
+      "karty": [
+        {
+          "id": "W1",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W04",
+            "W05"
+          ],
+          "zdarzenie": "Zarządzenie wyborów przed końcem kadencji",
+          "zobowiazanie": "Wojczal uznaje wcześniejsze rozpisanie wyborów do parlamentu Hiszpanii za prawdopodobne.",
+          "rodzina": "Hiszpańskie wybory",
+          "typ": "bezwarunkowa",
+          "warunek": null,
+          "czas": {
+            "wyrazenie": "przedterminowe",
+            "zrodlo": "kontekst",
+            "poczatek": "2019-02-11",
+            "koniec": "zwykły koniec aktualnej kadencji",
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "prawdopodobnie",
+          "p": null,
+          "rozliczalna": true,
+          "test": "Sprawdzić, czy przed zwykłym końcem kadencji zarządzono wybory przedterminowe.",
+          "K": [
+            1,
+            1,
+            1,
+            1,
+            null
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "K_dowody": [
+            "W04/W05 · Hiszpański parlament i władze zarządzające wybory",
+            "W04/W05 · Formalne zarządzenie wyborów",
+            "W04/W05 · Bieżąca kadencja wyznacza granicę",
+            "W04/W05 · Preferuje wcześniejsze wybory",
+            "W04/W05 · Bez warunku, fiasko rozmów opisane jako fakt"
+          ],
+          "U_dowody": [
+            "W04/W05 · Brak większości i impas budżetowy",
+            "W04/W05 · Bez głosów Katalończyków gabinet nie może zapewnić uchwalenia budżetu",
+            "W04/W05 · Rozważa porozumienie budżetowe",
+            "W04/W05 · Uzyskanie poparcia Katalończyków dla budżetu osłabia wniosek"
+          ]
+        },
+        {
+          "id": "W2",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W04",
+            "W05"
+          ],
+          "zdarzenie": "Objęcie władzy przez centroprawicę",
+          "zobowiazanie": "Przy wyborach przedterminowych autor przypisuje dużą szansę przejęciu władzy przez centroprawicę.",
+          "rodzina": "Hiszpańskie wybory",
+          "typ": "warunkowa",
+          "warunek": "Autor zakłada wybory przedterminowe i osobno przewiduje ich zarządzenie.",
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "najbliższe przyspieszone wybory",
+            "koniec": "ukonstytuowanie rządu po tych wyborach",
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "duże prawdopodobieństwo",
+          "p": null,
+          "rozliczalna": true,
+          "test": "Po spełnieniu warunku ustalić, czy centroprawica utworzyła następny rząd.",
+          "K": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "K_dowody": [
+            "W04/W05 · Hiszpańska centroprawica i rząd krajowy",
+            "W04/W05 · Objęcie rządu",
+            "W04/W05 · Jedna okazja utworzenia następnego rządu",
+            "W04/W05 · Wysoka szansa",
+            "W04/W05 · Wybory w trybie przedterminowym są identyfikowalne"
+          ],
+          "U_dowody": [
+            "W04/W05 · Wskazuje sondaże i wynik w Andaluzji",
+            "W04/W05 · Większość ugrupowań prawicy daje drogę do objęcia rządu",
+            "W04/W05 · Przywołuje sprawdzalny przypadek z Andaluzji",
+            "W04/W05 · Nie wskazuje sygnału rewizji prognozy o zwycięzcy"
+          ]
+        },
+        {
+          "id": "W3",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W14"
+          ],
+          "zdarzenie": "Oczekiwana postawa separatystów baskijskich przy katalońskiej blokadzie",
+          "zobowiazanie": "Autor jest przekonany, że Baskowie zechcą wówczas wysunąć własne żądania wobec Madrytu.",
+          "rodzina": "Nacisk regionów",
+          "typ": "warunkowa",
+          "warunek": "Autor rozważa wprowadzenie przez Katalonię blokady przewozów z reszty kraju, bez prognozy jej wprowadzenia.",
+          "czas": {
+            "wyrazenie": "wówczas",
+            "zrodlo": "kontekst",
+            "poczatek": "początek blokady",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "niewątpliwie",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Zamiar nie wymaga publicznego postawienia żądań. Brakuje terminu.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W14 · Baskowie i Madryt",
+            "W14 · Mowa o chęci, brak progu",
+            "W14 · Nie podaje końca",
+            "W14 · Kategorycznie przypisuje zamiar",
+            "W14 · Blokada transportu rozpoznawalna"
+          ],
+          "U_dowody": [
+            "W14 · Dwie trasy przez Pireneje mają różną przepustowość",
+            "W14 · Spadek przepustowości drugiej drogi zwiększa przetargową wartość trasy baskijskiej",
+            "W14 · Nie przeciwstawia innej reakcji Basków",
+            "W14 · Nie wskazuje sygnału rewizji"
+          ]
+        },
+        {
+          "id": "W4",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W14",
+            "W30"
+          ],
+          "zdarzenie": "Zaostrzenie polityki władz Hiszpanii wobec Katalonii",
+          "zobowiazanie": "Madryt zaostrzy reakcję na działania Katalonii niezależnie od tego, czy prawica utworzy rząd.",
+          "rodzina": "Nacisk regionów",
+          "typ": "bezwarunkowa",
+          "warunek": null,
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "brak",
+            "poczatek": null,
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "będzie musiał",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak granicy czasu i kryterium odróżniającego stanowczość przyszłą od dotychczasowej.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            null
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "K_dowody": [
+            "W14/W30 · Władze centralne i Katalonia",
+            "W14/W30 · Brak definicji stanowczości",
+            "W14/W30 · Brak granicy czasu",
+            "W14/W30 · Konieczność zaostrzenia",
+            "W14/W30 · Odnosi się do opisanej już presji"
+          ],
+          "U_dowody": [
+            "W14/W30 · Przywołuje blokadę i zerwane rozmowy",
+            "W14/W30 · Koszty gospodarcze i niezadowolenie w innych regionach naciskają na rząd",
+            "W14/W30 · Rozważa brak zwycięstwa prawicy",
+            "W14/W30 · Nie określa sygnału zmiany"
+          ]
+        },
+        {
+          "id": "W5",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W14",
+            "W16"
+          ],
+          "zdarzenie": "Postawa nowych władz wobec stanowiska Katalonii",
+          "zobowiazanie": "W razie dojścia Vox do władzy władze katalońskie napotkają równie nieustępliwego partnera.",
+          "rodzina": "Vox a Katalonia",
+          "typ": "warunkowa",
+          "warunek": "Autor zakłada objęcie władzy przez Vox i jej lidera. Przewiduje szanse centroprawicy, nie przesądza udziału Vox.",
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "objęcie władzy przez Vox",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "będzie oznaczać",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak zdefiniowanego progu nieustępliwości i terminu oceny.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W14/W16 · Vox i rząd Katalonii",
+            "W14/W16 · Subiektywne porównanie",
+            "W14/W16 · Początek bez końca",
+            "W14/W16 · Stwierdza nieustępliwość",
+            "W14/W16 · Udział we władzy możliwy do rozpoznania"
+          ],
+          "U_dowody": [
+            "W14/W16 · Wskazuje dotychczasową działalność i poglądy Abascala",
+            "W14/W16 · Przenosi sprzeciw wobec ustępstw na postawę polityka we władzy",
+            "W14/W16 · Nie ocenia konkurencyjnej postawy Vox",
+            "W14/W16 · Bez sygnału rewizji"
+          ]
+        },
+        {
+          "id": "W6",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W14",
+            "W16"
+          ],
+          "zdarzenie": "Ryzyko zaostrzenia konfliktów wewnątrz Hiszpanii",
+          "zobowiazanie": "Po dojściu Vox do władzy wzrośnie ryzyko antagonizmów w Hiszpanii.",
+          "rodzina": "Vox a Katalonia",
+          "typ": "warunkowa",
+          "warunek": "Autor zakłada objęcie władzy przez Vox i jej lidera. Przewiduje szanse centroprawicy, nie przesądza udziału Vox.",
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "objęcie władzy przez Vox",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "znacznie zwiększy ryzyko",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Nie podano miary ryzyka, poziomu wyjściowego ani końca okresu.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W14/W16 · Społeczeństwo Hiszpanii i politycy stron",
+            "W14/W16 · Brak miernika ryzyka",
+            "W14/W16 · Brak granicy końcowej",
+            "W14/W16 · Wyraźny wzrost ryzyka",
+            "W14/W16 · Można ustalić skład rządu"
+          ],
+          "U_dowody": [
+            "W14/W16 · Wskazuje różnice programowe Vox i katalońskich władz",
+            "W14/W16 · Nieustępliwość obu stron utrudnia porozumienie",
+            "W14/W16 · Nie analizuje alternatywnego skutku takiej konfrontacji",
+            "W14/W16 · Brak sygnału korekty"
+          ]
+        },
+        {
+          "id": "W7",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W14",
+            "W16"
+          ],
+          "zdarzenie": "Reakcja władz na zablokowanie transportu przez Katalonię",
+          "zobowiazanie": "Autor przewiduje użycie siły przez władze centralne w celu udrożnienia połączeń zablokowanych w sporze.",
+          "rodzina": "Nacisk regionów",
+          "typ": "warunkowa",
+          "warunek": "Autor rozpatruje sięgnięcie przez władze katalońskie po przymus, w szczególności blokadę połączeń. Nie prognozuje samej blokady.",
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "rozpoczęcie blokady",
+            "koniec": "koniec tej blokady",
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "będą musieli",
+          "p": null,
+          "rozliczalna": true,
+          "test": "Przy wskazanej blokadzie sprawdzić, czy Madryt użył siły, aby ją usunąć.",
+          "K": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W14/W16 · Władze Hiszpanii i zablokowane połączenia",
+            "W14/W16 · Interwencja siłowa to działanie",
+            "W14/W16 · Reakcja ma odblokować konkretne połączenia w tym epizodzie",
+            "W14/W16 · Uważa reakcję za konieczną",
+            "W14/W16 · Rzeczywistą blokadę da się odnotować"
+          ],
+          "U_dowody": [
+            "W14/W16 · Położenie tras i wcześniejsza blokada",
+            "W14/W16 · Znaczenie tras dla gospodarki tworzy presję na przywrócenie przewozów",
+            "W14/W16 · Nie rozważa innego sposobu udrożnienia tras po blokadzie",
+            "W14/W16 · Brak jawnego sygnału rewizji"
+          ]
+        },
+        {
+          "id": "W8",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W16",
+            "W17",
+            "W19"
+          ],
+          "zdarzenie": "Dostęp Madrytu do Morza Śródziemnego przy buncie Walencji",
+          "zobowiazanie": "Dołączenie Walencji poważnie ograniczyłoby śródziemnomorski dostęp reszty Hiszpanii.",
+          "rodzina": "Dostęp Hiszpanii do wybrzeża",
+          "typ": "warunkowa",
+          "warunek": "Rozpatrywany przez autora bunt regionów katalońskiego i baskijskiego. Autor nie przewiduje jego wystąpienia. Warunkiem dodatkowym jest przyłączenie się Walencji.",
+          "czas": {
+            "wyrazenie": "wówczas",
+            "zrodlo": "kontekst",
+            "poczatek": "dołączenie Walencji",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "niezwykle ograniczony",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Niedookreślone są forma buntu i granica poważnego ograniczenia.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W16/W17/W19 · Madryt, Walencja i Morze Śródziemne",
+            "W16/W17/W19 · Stopień ograniczenia bez progu",
+            "W16/W17/W19 · Bez końca",
+            "W16/W17/W19 · Wyraźny spadek",
+            "W16/W17/W19 · Brak kryterium buntu lub utraty kontroli"
+          ],
+          "U_dowody": [
+            "W16/W17/W19 · Podaje położenie regionów i rozmieszczenie wybrzeży",
+            "W16/W17/W19 · Ubytek obszaru zmniejsza dostęp do wybrzeża",
+            "W16/W17/W19 · Nie porównuje z innym mechanizmem dostępu",
+            "W16/W17/W19 · Bez sygnału rewizji"
+          ]
+        },
+        {
+          "id": "W9",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W16",
+            "W17",
+            "W19"
+          ],
+          "zdarzenie": "Utrata dostępu Madrytu do Zatoki Biskajskiej",
+          "zobowiazanie": "Rozszerzenie buntu na Galicję i Asturię odcięłoby resztę kraju od zatoki.",
+          "rodzina": "Dostęp Hiszpanii do wybrzeża",
+          "typ": "warunkowa",
+          "warunek": "Rozpatrywany przez autora bunt regionów katalońskiego i baskijskiego. Autor nie przewiduje jego wystąpienia. Galicja i Asturia musiałyby wypowiedzieć posłuszeństwo.",
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "przyłączenie się obu regionów",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "utraciliby",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Niewskazany poziom kontroli nad regionami potrzebny do aktywacji, bez terminu.",
+          "K": [
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W16/W17/W19 · Władze Hiszpanii i zatoka",
+            "W16/W17/W19 · Pełna utrata dostępu",
+            "W16/W17/W19 · Brak terminu",
+            "W16/W17/W19 · Przewiduje utratę",
+            "W16/W17/W19 · Nie określa na czym polega wypowiedzenie posłuszeństwa"
+          ],
+          "U_dowody": [
+            "W16/W17/W19 · Podaje geograficzne usytuowanie regionów",
+            "W16/W17/W19 · Utrata kontroli nad pasem wybrzeża oznacza brak dostępu od lądu",
+            "W16/W17/W19 · Bez rozpatrzenia innego skutku",
+            "W16/W17/W19 · Bez testu rewizji"
+          ]
+        },
+        {
+          "id": "W10",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W16",
+            "W17",
+            "W19"
+          ],
+          "zdarzenie": "Pozostałe połączenie Hiszpanii z zagranicą",
+          "zobowiazanie": "Przy łącznym buncie opisanych regionów Madryt zachowałby tylko drogę przez Andaluzję.",
+          "rodzina": "Dostęp Hiszpanii do wybrzeża",
+          "typ": "warunkowa",
+          "warunek": "Rozpatrywany przez autora bunt regionów katalońskiego i baskijskiego. Autor nie przewiduje jego wystąpienia. Autor dodatkowo zakłada przyłączenie się Walencji, Galicji i Asturii.",
+          "czas": {
+            "wyrazenie": "wówczas",
+            "zrodlo": "kontekst",
+            "poczatek": "przyłączenie się wszystkich regionów",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "jedynym",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Niejasne, które rodzaje dostępu zagranicznego autor wlicza i jak identyfikuje bunt.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W16/W17/W19 · Madryt i Andaluzja",
+            "W16/W17/W19 · Metafora połączenia bez wskazania rodzaju transportu",
+            "W16/W17/W19 · Brak końca",
+            "W16/W17/W19 · Jedna pozostała droga",
+            "W16/W17/W19 · Brak obiektywnego kryterium buntu"
+          ],
+          "U_dowody": [
+            "W16/W17/W19 · Podaje geograficzny rozkład regionów",
+            "W16/W17/W19 · Wcześniejsze odcięcie dwóch kierunków pozostawia południe",
+            "W16/W17/W19 · Innej drogi nie rozważa",
+            "W16/W17/W19 · Nie podaje testu korekty"
+          ]
+        },
+        {
+          "id": "W11",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W21"
+          ],
+          "zdarzenie": "Konsekwencje utraty dochodów z Katalonii i Kraju Basków dla pozostałych regionów",
+          "zobowiazanie": "Odcięcie wpływów z obu regionów pogorszyłoby sytuację finansową reszty autonomii.",
+          "rodzina": "Finanse autonomii",
+          "typ": "warunkowa",
+          "warunek": "Autor zakłada, że hiszpański budżet utraci wpływy z obu regionów, bez prognozy tego warunku.",
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "utrata wpływów",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "ucierpiałaby",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak jednoznacznego miernika finansów pozostałych autonomii oraz okresu rozliczenia.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W21 · Hiszpańskie autonomie i ich finanse",
+            "W21 · Brak wskazania zmiennej finansowej",
+            "W21 · Nie ma końca okresu",
+            "W21 · Pogorszenie",
+            "W21 · Brak wpływów z obu regionów można zaobserwować"
+          ],
+          "U_dowody": [
+            "W21 · Identyfikuje źródła dochodu i transfery",
+            "W21 · Mniejsze wpływy oznaczają mniej środków do podziału",
+            "W21 · Nie analizuje innych wpływów lub rekompensat",
+            "W21 · Bez sygnału rewizji"
+          ]
+        },
+        {
+          "id": "W12",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W21"
+          ],
+          "zdarzenie": "Francuska pomoc Madrytowi podczas konfliktu",
+          "zobowiazanie": "W razie powstania Francja raczej nie będzie chętna pomagać w jego stłumieniu.",
+          "rodzina": "Francja wobec Hiszpanii",
+          "typ": "warunkowa",
+          "warunek": "Powstanie w Hiszpanii to hipoteza autora, niewskazana jako preferowany wynik.",
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "początek powstania",
+            "koniec": "koniec danego powstania",
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "raczej nie będą skore",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak kryterium gotowości. Zaniechanie pomocy może mieć dodatkowe przyczyny.",
+          "K": [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W21 · Francja, rząd Hiszpanii i powstanie",
+            "W21 · Intencja bez jawnego progu",
+            "W21 · Autor wiąże gotowość z określonym powstaniem",
+            "W21 · Preferuje małą skłonność",
+            "W21 · Wystąpienie powstania rozpoznawalne"
+          ],
+          "U_dowody": [
+            "W21 · Wskazuje inwestycje francuskie i położenie Pirenejów",
+            "W21 · Lokalne interesy i bariery geograficzne zniechęcają do interwencji",
+            "W21 · Nie analizuje czynników skłaniających do pomocy",
+            "W21 · Bez sygnału zmiany"
+          ]
+        },
+        {
+          "id": "W13",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W12",
+            "W21"
+          ],
+          "zdarzenie": "Trudność przejścia przez Pireneje przez siły wspierające Madryt",
+          "zobowiazanie": "W razie próby sforsowania przejść między Francją a Hiszpanią operacja byłaby bardzo trudna.",
+          "rodzina": "Francja wobec Hiszpanii",
+          "typ": "warunkowa",
+          "warunek": "Autor rozpatruje konflikt i próbę przekroczenia w nim przejść przez siły francuskie. Nie przewiduje tej próby.",
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "podjęcie próby",
+            "koniec": "zakończenie próby",
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "niezwykle trudne",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Nie podaje progu trudności.",
+          "K": [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W12/W21 · Francja i przejścia graniczne",
+            "W12/W21 · Brak miary trudności",
+            "W12/W21 · Dotyczy konkretnej operacji",
+            "W12/W21 · Jednoznaczna ocena trudności",
+            "W12/W21 · Konflikt i próbę przejścia da się rozpoznać"
+          ],
+          "U_dowody": [
+            "W12/W21 · Opisuje koncentrację szlaków w górzystym terenie",
+            "W12/W21 · Zwężenia terenowe utrudniają przemieszczanie się",
+            "W12/W21 · Nie porównuje innych sposobów interwencji",
+            "W12/W21 · Brak sygnału rewizji"
+          ]
+        },
+        {
+          "id": "W14",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W21"
+          ],
+          "zdarzenie": "Przyszła skala trudności wewnętrznych we Francji",
+          "zobowiazanie": "Wojczal oczekuje pogłębienia problemów wewnętrznych Francji.",
+          "rodzina": "Problemy wewnętrzne Francji",
+          "typ": "bezwarunkowa",
+          "warunek": null,
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "brak",
+            "poczatek": null,
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "zapewne",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Autor nie identyfikuje problemu ani terminu.",
+          "K": [
+            0,
+            0,
+            0,
+            1,
+            null
+          ],
+          "U": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W21 · Kraj wskazany, obiekt ogólnikowy",
+            "W21 · Brak progu",
+            "W21 · Bez czasu",
+            "W21 · Wskazuje nasilenie",
+            "W21 · Bez warunku"
+          ],
+          "U_dowody": [
+            "W21 · Nie nazywa sprawdzalnej przesłanki dla tego trendu",
+            "W21 · Nie wyjaśnia źródła nasilenia",
+            "W21 · Brak alternatywy",
+            "W21 · Bez sygnału rewizji"
+          ]
+        },
+        {
+          "id": "W15",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W02",
+            "W23",
+            "W24"
+          ],
+          "zdarzenie": "Dalszy proces dezintegracji Hiszpanii",
+          "zobowiazanie": "Autor ponawia ocenę, że Hiszpania dalej będzie stopniowo ulegać rozkładowi. Nie ponawia pierwotnego terminu.",
+          "rodzina": "Dezintegracja Hiszpanii",
+          "typ": "bezwarunkowa",
+          "warunek": null,
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "brak",
+            "poczatek": null,
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "wciąż są one aktualne",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Nie definiuje stopnia dezintegracji ani nowej daty oceny. Odsyłacz opisowy w W23 do analiz z września 2017 r.; w dostarczonym materiale brak ich adresów.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            null
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "K_dowody": [
+            "W02/W23/W24 · Hiszpania i jej spójność polityczna",
+            "W02/W23/W24 · Bez miernika",
+            "W02/W23/W24 · Wycofał poprzednie datowanie",
+            "W02/W23/W24 · Podtrzymuje kierunek",
+            "W02/W23/W24 · Ocena procesu jako takiego bez warunku"
+          ],
+          "U_dowody": [
+            "W02/W23/W24 · Opisuje impas polityczny i blokady",
+            "W02/W23/W24 · Utrata zaufania wzmacnia separatystów, zakłócenia transportu sprzyjają zaostrzeniu odpowiedzi",
+            "W02/W23/W24 · W24 rozpatruje stabilizujący wpływ UE",
+            "W02/W23/W24 · W23 wyraźnie koryguje wcześniejszą ocenę tempa z powodu przebiegu procesu"
+          ]
+        },
+        {
+          "id": "W16",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W24"
+          ],
+          "zdarzenie": "Kryzys finansowo-gospodarczy w Unii",
+          "zobowiazanie": "Autor oczekuje kryzysu finansowo-gospodarczego UE.",
+          "rodzina": "Kryzys gospodarczy UE",
+          "typ": "bezwarunkowa",
+          "warunek": null,
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "brak",
+            "poczatek": null,
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "w momencie gdy",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Nie podaje miary kryzysu i daty. W24 odwołuje się do poprzednich analiz bez identyfikowalnych adresów w materiale.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            null
+          ],
+          "U": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W24 · UE i gospodarka",
+            "W24 · Kryzys bez operacyjnego progu",
+            "W24 · Nie ma daty",
+            "W24 · Traktuje kryzys jako oczekiwany",
+            "W24 · Bez warunku dla samego kryzysu"
+          ],
+          "U_dowody": [
+            "W24 · Brak wskazanego wskaźnika załamania",
+            "W24 · Odsyła do innych tekstów bez mechanizmu tutaj",
+            "W24 · Bez alternatywy",
+            "W24 · Bez sygnału rewizji"
+          ]
+        },
+        {
+          "id": "W17",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W24"
+          ],
+          "zdarzenie": "Pierwsze państwa szczególnie dotknięte kryzysem w UE",
+          "zobowiazanie": "Włochy, Grecja, Portugalia i Hiszpania mają znaleźć się w pierwszej grupie państw dotkniętych załamaniem. Autor nie szereguje ich wewnątrz grupy.",
+          "rodzina": "Kryzys gospodarczy UE",
+          "typ": "bezwarunkowa",
+          "warunek": null,
+          "czas": {
+            "wyrazenie": "pierwszymi",
+            "zrodlo": "kontekst",
+            "poczatek": "początek przewidywanego kryzysu UE",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "pierwszymi",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Nie wskazuje progu kryzysu ani definicji pierwszej grupy. W24 odsyła do dawnych analiz bez adresów w transkrypcji.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            null
+          ],
+          "U": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W24 · Wskazuje cztery kraje UE i kryzys",
+            "W24 · Brak porównywalnej miary początku załamania",
+            "W24 · Względna kolejność bez końca",
+            "W24 · Wskazuje pierwszą grupę",
+            "W24 · Kryzys przedstawia jako oczekiwany"
+          ],
+          "U_dowody": [
+            "W24 · Brak danych o tych państwach jako grupie",
+            "W24 · Bez wyjaśnienia dlaczego ta czwórka",
+            "W24 · Nie omawia innych kandydatów do pierwszej grupy",
+            "W24 · Bez sygnału rewizji"
+          ]
+        },
+        {
+          "id": "W18",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W21",
+            "W24"
+          ],
+          "zdarzenie": "Wpływ kryzysu na dezintegrację Hiszpanii",
+          "zobowiazanie": "Przy kryzysie UE i spadku gospodarki Hiszpanii jak po 2008 r. tendencje do rozpadu kraju przyspieszą.",
+          "rodzina": "Dezintegracja Hiszpanii",
+          "typ": "warunkowa",
+          "warunek": "Autor zakłada łącznie kryzys w UE i załamanie w Hiszpanii na wzór okresu po 2008 r. Oczekuje obu. Próg skali nie jest zdefiniowany.",
+          "czas": {
+            "wyrazenie": "w momencie gdy",
+            "zrodlo": "wprost",
+            "poczatek": "spełnienie obu przesłanek",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "zyskają na sile",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak kryteriów progów obu kryzysów i skali zmian dezintegracyjnych.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "K_dowody": [
+            "W21/W24 · Hiszpania i separatyzm",
+            "W21/W24 · Bez jednego miernika",
+            "W21/W24 · Bez zamkniętego okna",
+            "W21/W24 · Wyraźne nasilenie",
+            "W21/W24 · Przywołany wzorzec nie identyfikuje miary kryzysu"
+          ],
+          "U_dowody": [
+            "W21/W24 · Wskazuje redystrybucję z dochodów regionów",
+            "W21/W24 · Ubytek środków osłabia wpływ Madrytu na autonomie",
+            "W21/W24 · Rozważa stabilizujące członkostwo w UE w warunkach stabilności",
+            "W21/W24 · Bez kryterium rewizji"
+          ]
+        },
+        {
+          "id": "W19",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W05",
+            "W07",
+            "W26"
+          ],
+          "zdarzenie": "Trwałość dotychczasowych relacji Madrytu z autonomiami",
+          "zobowiazanie": "Po przejęciu władzy przez centroprawicę dotychczasowa równowaga prawdopodobnie się skończy.",
+          "rodzina": "Centroprawica a autonomie",
+          "typ": "warunkowa",
+          "warunek": "Autor zakłada przejęcie rządu Hiszpanii przez centroprawicę. W05 sam przypisuje temu dużą szansę pod warunkiem wcześniejszych wyborów.",
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "objęcie rządu przez centroprawicę",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "prawdopodobnie",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak granicy między kontynuacją i odejściem od dotychczasowych relacji oraz końcowej daty oceny.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W05/W07/W26 · Rząd Hiszpanii i autonomie",
+            "W05/W07/W26 · Dotychczasowy układ bez definicji",
+            "W05/W07/W26 · Brak terminu",
+            "W05/W07/W26 · Oczekuje zmiany",
+            "W05/W07/W26 · Można ustalić kto tworzy rząd"
+          ],
+          "U_dowody": [
+            "W05/W07/W26 · Opisuje programy ugrupowań",
+            "W05/W07/W26 · Preferencje na rzecz centralizacji mają zmienić sposób traktowania regionów",
+            "W05/W07/W26 · Nie rozpatruje utrzymania dawnej polityki przez nową prawicę",
+            "W05/W07/W26 · Bez sygnału rewizji"
+          ]
+        },
+        {
+          "id": "W20",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W07",
+            "W14",
+            "W26"
+          ],
+          "zdarzenie": "Gotowość nowego rządu prawicy do surowszych środków",
+          "zobowiazanie": "Rząd centroprawicy będzie bardziej skłonny dyscyplinować separatystów surowszymi środkami.",
+          "rodzina": "Centroprawica a autonomie",
+          "typ": "warunkowa",
+          "warunek": "Autor zakłada przejęcie rządu Hiszpanii przez centroprawicę. W05 sam przypisuje temu dużą szansę pod warunkiem wcześniejszych wyborów.",
+          "czas": {
+            "wyrazenie": "wówczas",
+            "zrodlo": "kontekst",
+            "poczatek": "objęcie rządu przez centroprawicę",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "będą wówczas skłonne",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Dyspozycja bez określonej demonstracji ani terminu.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W07/W14/W26 · Rząd i separatyści",
+            "W07/W14/W26 · Intencja bez progu",
+            "W07/W14/W26 · Brak zamkniętego okna",
+            "W07/W14/W26 · Podaje kierunek",
+            "W07/W14/W26 · Skład gabinetu rozpoznawalny"
+          ],
+          "U_dowody": [
+            "W07/W14/W26 · Omawia program centralizacji",
+            "W07/W14/W26 · Łączy sprzeciw wobec ustępstw z gotowością do represji",
+            "W07/W14/W26 · Nie bada przeciwnego zachowania tego gabinetu",
+            "W07/W14/W26 · Nie podaje sygnału korekty"
+          ]
+        },
+        {
+          "id": "W21",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W16",
+            "W17",
+            "W19",
+            "W26"
+          ],
+          "zdarzenie": "Potencjał demograficzny regionalnej koalicji",
+          "zobowiazanie": "Przy utworzeniu szerokiej koalicji regionów ich łączna populacja prawie dorównałaby populacji przeciwnej strony.",
+          "rodzina": "Potencjał koalicji separatystycznej",
+          "typ": "warunkowa",
+          "warunek": "Autor zakłada powstanie koalicji separatystów z regionów wymienionych w W16–W19. Nie stwierdza, że powstanie.",
+          "czas": {
+            "wyrazenie": "gdyby",
+            "zrodlo": "kontekst",
+            "poczatek": "chwila utworzenia koalicji",
+            "koniec": "chwila utworzenia koalicji",
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "niemal zrównaliby się",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Nie określa, jak duża względna różnica nadal oznacza bliskość parytetu.",
+          "K": [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W16/W17/W19/W26 · Regiony koalicji i pozostali Hiszpanie",
+            "W16/W17/W19/W26 · Populację można policzyć, ale brak progu bliskości",
+            "W16/W17/W19/W26 · Konkretny moment utworzenia koalicji",
+            "W16/W17/W19/W26 · Zapowiada bliskość parytetu",
+            "W16/W17/W19/W26 · Można ustalić utworzenie oraz skład koalicji"
+          ],
+          "U_dowody": [
+            "W16/W17/W19/W26 · Podaje listę regionów, której rozkład ludności można sprawdzić",
+            "W16/W17/W19/W26 · Sumuje potencjały po połączeniu regionów",
+            "W16/W17/W19/W26 · Bez innej konfiguracji do porównania",
+            "W16/W17/W19/W26 · Brak kryterium korekty"
+          ]
+        },
+        {
+          "id": "W22",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W16",
+            "W17",
+            "W19",
+            "W26"
+          ],
+          "zdarzenie": "Potencjał gospodarczy regionalnej koalicji",
+          "zobowiazanie": "Przy utworzeniu szerokiej koalicji jej gospodarka byłaby prawie równie silna jak gospodarka pozostałej Hiszpanii.",
+          "rodzina": "Potencjał koalicji separatystycznej",
+          "typ": "warunkowa",
+          "warunek": "Autor zakłada powstanie koalicji separatystów z regionów wymienionych w W16–W19. Nie stwierdza, że powstanie.",
+          "czas": {
+            "wyrazenie": "gdyby",
+            "zrodlo": "kontekst",
+            "poczatek": "chwila utworzenia koalicji",
+            "koniec": "chwila utworzenia koalicji",
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "niemal zrównaliby się",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Nie podaje miary siły gospodarczej ani dopuszczalnego odchylenia.",
+          "K": [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W16/W17/W19/W26 · Regiony koalicji i reszta kraju",
+            "W16/W17/W19/W26 · Nie precyzuje jak mierzyć podobną siłę",
+            "W16/W17/W19/W26 · Konkretna okazja powstania koalicji",
+            "W16/W17/W19/W26 · Bliskość parytetu",
+            "W16/W17/W19/W26 · Utworzenie i skład koalicji można stwierdzić"
+          ],
+          "U_dowody": [
+            "W16/W17/W19/W26 · Wskazuje zamożność dwóch regionów i skład koalicji",
+            "W16/W17/W19/W26 · Współdziałanie łączy potencjał gospodarczy kilku regionów",
+            "W16/W17/W19/W26 · Brak rozważenia innych rozkładów sił",
+            "W16/W17/W19/W26 · Bez kryterium korekty"
+          ]
+        },
+        {
+          "id": "W23",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W26"
+          ],
+          "zdarzenie": "Wpływ postrzeganego parytetu sił na stabilność Hiszpanii",
+          "zobowiazanie": "Świadomość możliwości zrównoważenia siły Madrytu nie będzie sprzyjać stabilności kraju.",
+          "rodzina": "Potencjał koalicji separatystycznej",
+          "typ": "warunkowa",
+          "warunek": "Autor zakłada świadomość separatystów, że mogą dorównać Madrytowi. Nie przewiduje odrębnie, kiedy rozpoznają tę możliwość.",
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "uświadomienie sobie możliwości parytetu",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "z pewnością",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Nie można wyodrębnić efektu tej świadomości, brak miary i terminu.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W26 · Separatyści i stabilność państwa",
+            "W26 · Stabilność bez miernika",
+            "W26 · Bez zamknięcia",
+            "W26 · Wyklucza skutek stabilizujący",
+            "W26 · Stan świadomości bez wskaźnika"
+          ],
+          "U_dowody": [
+            "W26 · Wymienia regiony i rozkład zasobów, odrębne podporządkowanie służb",
+            "W26 · Perspektywa dorównania stronie przeciwnej ośmiela separatystów",
+            "W26 · Brak alternatywnego efektu parytetu",
+            "W26 · Bez sygnału rewizji"
+          ]
+        },
+        {
+          "id": "W24",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W31"
+          ],
+          "zdarzenie": "Trwałość rozwiązania zakładającego ochronę katalońskich polityków przed ściganiem",
+          "zobowiazanie": "Gwarancja ochrony karnej dla regionalnych władz pomogłaby prawdopodobnie tylko na krótko.",
+          "rodzina": "Środki łagodzenia konfliktu",
+          "typ": "warunkowa",
+          "warunek": "Autor rozważa udzielenie gwarancji. Zaleca rozważenie tego wariantu, bez prognozy jego wdrożenia.",
+          "czas": {
+            "wyrazenie": "krótkoterminowym",
+            "zrodlo": "wprost",
+            "poczatek": "udzielenie gwarancji",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "raczej",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Nie wskazuje czasu obowiązywania oceny ani wskaźnika skuteczności rozwiązania.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "U": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W31 · Władze lokalne i uspokojenie sporu",
+            "W31 · Nie definiuje skuteczności",
+            "W31 · Krótki okres bez granicy",
+            "W31 · Preferuje ograniczoną trwałość",
+            "W31 · Formalna gwarancja byłaby rozpoznawalna"
+          ],
+          "U_dowody": [
+            "W31 · Brak konkretnej przesłanki dotyczącej trwałości",
+            "W31 · Nie wyjaśnia, dlaczego efekt miałby wygasnąć",
+            "W31 · Dyskredytacja władz to inny instrument, a nie alternatywna ocena trwałości gwarancji",
+            "W31 · Bez testu korekty"
+          ]
+        },
+        {
+          "id": "W25",
+          "autor": "Krzysztof Wojczal",
+          "loc": [
+            "W33"
+          ],
+          "zdarzenie": "Wpływ wspólnego zagrożenia na Madryt i Barcelonę",
+          "zobowiazanie": "Obie strony zbliżyłyby się do siebie, gdyby stanęły wobec wspólnego zagrożenia.",
+          "rodzina": "Środki łagodzenia konfliktu",
+          "typ": "warunkowa",
+          "warunek": "Autor rozważa pojawienie się wspólnego zagrożenia, nie identyfikuje go ani nie przewiduje wystąpienia.",
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "brak",
+            "poczatek": null,
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "z pewnością",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak definicji zagrożenia, miernika zbliżenia i terminu.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "W33 · Madryt i Barcelona",
+            "W33 · Nie definiuje zbliżenia",
+            "W33 · Nie podaje czasu",
+            "W33 · Deklaruje zbliżenie",
+            "W33 · Brak wskazania zagrożenia"
+          ],
+          "U_dowody": [
+            "W33 · Brak odwołania do weryfikowalnej przesłanki w tym wniosku",
+            "W33 · Nie podaje pośredniego ogniwa",
+            "W33 · Nie rozważa odmiennej odpowiedzi",
+            "W33 · Brak sygnału rewizji"
+          ]
+        },
+        {
+          "id": "B1",
+          "autor": "Jacek Bartosiak",
+          "loc": [
+            "B01",
+            "B04",
+            "B06",
+            "B09"
+          ],
+          "zdarzenie": "Zmiana sytuacji strategicznej Polski wskutek decyzji szczytu NATO w Warszawie",
+          "zobowiazanie": "Bartosiak uważa, że zapowiadane ustalenia nie spowodują zasadniczej zmiany sytuacji strategicznej Polski.",
+          "rodzina": "Warszawski szczyt NATO",
+          "typ": "bezwarunkowa",
+          "warunek": null,
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "ustalenia warszawskiego szczytu",
+            "koniec": null,
+            "dotyczy": "termin decyzji"
+          },
+          "sila": "nie zmieni to zasadniczo",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Rozpoznawalny termin szczytu, lecz brak określenia jakościowej zmiany sytuacji i końca obserwacji efektów.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            null
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "K_dowody": [
+            "B01/B04/B06/B09 · Polska i ustalenia NATO",
+            "B01/B04/B06/B09 · Zasadnicza zmiana bez progu",
+            "B01/B04/B06/B09 · Szczyt datuje decyzje, nie koniec ich wpływu",
+            "B01/B04/B06/B09 · Przewiduje brak zasadniczej zmiany",
+            "B01/B04/B06/B09 · Teza o nadchodzącym szczycie bez warunku"
+          ],
+          "U_dowody": [
+            "B01/B04/B06/B09 · Wskazuje rotacyjny i ograniczony charakter rozlokowania oraz poprzednie ustalenia",
+            "B01/B04/B06/B09 · Rotacyjność umożliwia wycofanie i ogranicza wartość odstraszania",
+            "B01/B04/B06/B09 · Rozpatruje większe zaangażowanie i dawną ciężką obecność",
+            "B01/B04/B06/B09 · Bez jawnego testu cofnięcia tej prognozy"
+          ]
+        },
+        {
+          "id": "B2",
+          "autor": "Jacek Bartosiak",
+          "loc": [
+            "B06",
+            "B09"
+          ],
+          "zdarzenie": "Zdolność kilku batalionów do odstraszenia Rosji",
+          "zobowiazanie": "W scenariuszu wojny konwencjonalnej autor uznaje potencjał odstraszania tych sił za niewystarczający.",
+          "rodzina": "Warszawski szczyt NATO",
+          "typ": "warunkowa",
+          "warunek": "Autor ocenia scenariusz z rozmieszczonymi batalionami i zagrożeniem wojną konwencjonalną. Nie stwierdza, że wojna nastąpi.",
+          "czas": {
+            "wyrazenie": "w przypadku wojny konwencjonalnej",
+            "zrodlo": "wprost",
+            "poczatek": "rozpatrywana konfrontacja",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "zupełnie nie wystarczy",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak kryterium odróżniającego odstraszenie przez te siły od skutku innych czynników.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "K_dowody": [
+            "B06/B09 · Bataliony sojuszu i Rosja",
+            "B06/B09 · Nieobserwowalna odrębna wystarczalność odstraszania",
+            "B06/B09 · Nie ma terminu",
+            "B06/B09 · Neguje wystarczalność",
+            "B06/B09 · Rozlokowanie batalionów i wojna konwencjonalna jako scenariusz są identyfikowalne"
+          ],
+          "U_dowody": [
+            "B06/B09 · Skala i rotacyjność sił oraz dawny skład w Europie",
+            "B06/B09 · Ograniczona obecność pozwala USA uniknąć trwałego uwikłania",
+            "B06/B09 · Porównanie z obecnością ciężkich sił w czasie zimnej wojny",
+            "B06/B09 · Brak zadeklarowanej przesłanki rewizji"
+          ]
+        },
+        {
+          "id": "B3",
+          "autor": "Jacek Bartosiak",
+          "loc": [
+            "B06",
+            "B09",
+            "B13"
+          ],
+          "zdarzenie": "Trwałość ograniczonej obecności USA w Europie",
+          "zobowiazanie": "Autor zakłada dalszy brak silnej obecności USA w Europie.",
+          "rodzina": "Amerykańska obecność w Europie",
+          "typ": "bezwarunkowa",
+          "warunek": null,
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "brak",
+            "poczatek": null,
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "nie będą miały",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak kryterium silnej obecności i daty pomiaru.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            null
+          ],
+          "U": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "K_dowody": [
+            "B06/B09/B13 · USA i Europa",
+            "B06/B09/B13 · Brak progu siły obecności",
+            "B06/B09/B13 · Nie ma zamkniętego terminu",
+            "B06/B09/B13 · Przewiduje brak silnej obecności",
+            "B06/B09/B13 · Wprowadza jako przesłankę, którą osobiście przyjmuje"
+          ],
+          "U_dowody": [
+            "B06/B09/B13 · Przytacza rodzaj rotacji oraz konkurencyjne zobowiązania USA",
+            "B06/B09/B13 · Uwaga skupiona na innych regionach i oszczędność zachęcają do elastyczności",
+            "B06/B09/B13 · Rozpatruje interpretację o powrocie USA i dawną ciężką obecność",
+            "B06/B09/B13 · Bez jawnego testu rewizji"
+          ]
+        },
+        {
+          "id": "B4",
+          "autor": "Jacek Bartosiak",
+          "loc": [
+            "B13"
+          ],
+          "zdarzenie": "Kierunek niemieckiej polityki po Brexicie",
+          "zobowiazanie": "Po Brexicie Niemcy będą w coraz większym stopniu orientować swoją politykę na układ sił na kontynencie.",
+          "rodzina": "Niemcy po Brexicie",
+          "typ": "warunkowa",
+          "warunek": "Autor wskazuje Brexit jako punkt wyjścia oczekiwanej tendencji. Traktuje go jako przesądzony, ograniczoną obecność USA jako dodatkowy czynnik.",
+          "czas": {
+            "wyrazenie": "po Brexicie",
+            "zrodlo": "wprost",
+            "poczatek": "Brexit",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "będą",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak miary orientacji kontynentalnej i terminu oceny.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "B13 · Berlin i polityka w Europie",
+            "B13 · Brak kryterium kontynentalności",
+            "B13 · Po Brexicie podaje początek",
+            "B13 · Wyraźne nasilenie",
+            "B13 · Brexit jest identyfikowalny"
+          ],
+          "U_dowody": [
+            "B13 · Wymienia stanowisko szefa dyplomacji i rolę USA",
+            "B13 · Interesy na wschodnich rynkach i potrzeba równoważenia sił z udziałem Rosji sprzyjają polityce kontynentalnej",
+            "B13 · Nie rozważa alternatywnego kierunku polityki Niemiec",
+            "B13 · Bez sygnału korekty"
+          ]
+        },
+        {
+          "id": "B5",
+          "autor": "Jacek Bartosiak",
+          "loc": [
+            "B09",
+            "B13"
+          ],
+          "zdarzenie": "Wpływ Brexitu i ograniczonej obecności USA na swobodę Berlina",
+          "zobowiazanie": "Brexit w połączeniu z brakiem zdecydowanej obecności USA doda Niemcom odwagi do prowadzenia samodzielnej polityki.",
+          "rodzina": "Niemcy po Brexicie",
+          "typ": "warunkowa",
+          "warunek": "Autor przyjmuje wystąpienie obu czynników: Brexitu i ograniczonej obecności USA w Europie. To drugie przewiduje również osobno.",
+          "czas": {
+            "wyrazenie": "po Brexicie",
+            "zrodlo": "kontekst",
+            "poczatek": "Brexit przy ograniczonej obecności USA",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "jeszcze ośmieli",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak progu ograniczonej obecności i oznaki pozwalającej zidentyfikować dodatkową śmiałość polityki.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "B09/B13 · Niemcy i ich samodzielna polityka",
+            "B09/B13 · Brak kryterium ośmielenia",
+            "B09/B13 · Początek bez końca",
+            "B09/B13 · Dodatni wpływ na swobodę Berlina",
+            "B09/B13 · Brexit rozpoznawalny, silna obecność USA bez granicy"
+          ],
+          "U_dowody": [
+            "B09/B13 · Wskazuje ograniczoną obecność i sceptyczne wypowiedzi szefa dyplomacji Niemiec",
+            "B09/B13 · Słabnięcie wpływów USA tworzy dla Berlina przestrzeń na własne działania",
+            "B09/B13 · Brak alternatywnej reakcji Niemiec na oba czynniki",
+            "B09/B13 · Bez sygnału rewizji"
+          ]
+        },
+        {
+          "id": "B6",
+          "autor": "Jacek Bartosiak",
+          "loc": [
+            "B15"
+          ],
+          "zdarzenie": "Długookresowa wystarczalność deklaracji politycznych w sprawach rosyjskich",
+          "zobowiazanie": "Autor twierdzi, że długofalowo Polsce nie wystarczą same deklaracje wobec Rosji.",
+          "rodzina": "Polska a Rosja",
+          "typ": "bezwarunkowa",
+          "warunek": null,
+          "czas": {
+            "wyrazenie": "na długo",
+            "zrodlo": "wprost",
+            "poczatek": null,
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "nie wystarczy",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Nie określa celu pozwalającego uznać retorykę za wystarczającą i końca horyzontu.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            null
+          ],
+          "U": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "B15 · Polska i polityka wobec Rosji",
+            "B15 · Brak mierzalnego celu",
+            "B15 · Czas bez granicy",
+            "B15 · Neguje trwałą wystarczalność deklaracji",
+            "B15 · Brak postawionego warunku"
+          ],
+          "U_dowody": [
+            "B15 · Nie wskazuje sprawdzalnej przesłanki dotyczącej skutków samych deklaracji",
+            "B15 · Brak wyjaśnienia ich malejącej skuteczności",
+            "B15 · Brak porównania alternatywnych skutków",
+            "B15 · Brak sygnału rewizji"
+          ]
+        },
+        {
+          "id": "B7",
+          "autor": "Jacek Bartosiak",
+          "loc": [
+            "B09",
+            "B15"
+          ],
+          "zdarzenie": "Bezpieczeństwo Polski po utracie prymatu przez USA",
+          "zobowiazanie": "Upadek amerykańskiej przewagi stwarzałby dla Polski zagrożenie.",
+          "rodzina": "Porządek po utracie prymatu USA",
+          "typ": "warunkowa",
+          "warunek": "Autor w B15 zakłada upadek prymatu USA. W B09 diagnozuje schyłek jednobiegunowości, bez wskazania uchwytnej chwili utraty prymatu.",
+          "czas": {
+            "wyrazenie": null,
+            "zrodlo": "kontekst",
+            "poczatek": "utrata prymatu przez USA",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "byłby niebezpieczny",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak definicji progu utraty przewagi i wielkości niebezpieczeństwa dla Polski.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "B09/B15 · Polska i porządek mocarstwowy",
+            "B09/B15 · Brak progu zagrożenia",
+            "B09/B15 · Brak końcowej daty",
+            "B09/B15 · Ocena jednoznacznie negatywna",
+            "B09/B15 · Brak testu utraty prymatu"
+          ],
+          "U_dowody": [
+            "B09/B15 · Przywołuje wzrost Chin i działania Rosji",
+            "B09/B15 · Po utracie gwaranta inne mocarstwa mogą uzgadniać porządek lub niestabilnie się równoważyć",
+            "B09/B15 · Dwa różne mechanizmy obustronnie wspierają wniosek o zagrożeniu, bez przeciwstawienia mu innego wyniku",
+            "B09/B15 · Bez sygnału rewizji"
+          ]
+        },
+        {
+          "id": "B8",
+          "autor": "Jacek Bartosiak",
+          "loc": [
+            "B15"
+          ],
+          "zdarzenie": "Pozycja Polski w nowym układzie sił",
+          "zobowiazanie": "W opisanej sytuacji autor widzi dwie możliwości łącznie: Polskę zdolną przewyższyć Rosję albo brak miejsca dla polskiej niepodległości.",
+          "rodzina": "Porządek po utracie prymatu USA",
+          "typ": "warunkowa",
+          "warunek": "Autor rozważa upadek prymatu USA i wynikającą z niego przebudowę układu mocarstw. Nie przesądza, która postać porządku wystąpi.",
+          "czas": {
+            "wyrazenie": "wówczas",
+            "zrodlo": "kontekst",
+            "poczatek": "powstanie nowego układu po upadku prymatu USA",
+            "koniec": null,
+            "dotyczy": "zdarzenie"
+          },
+          "sila": "albo",
+          "p": null,
+          "rozliczalna": false,
+          "test": "Brak miary zdolności przewyższenia Rosji, kryterium przestrzeni dla niepodległości i granic czasu.",
+          "K": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "U": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "K_dowody": [
+            "B15 · Polska i Rosja w nowym układzie",
+            "B15 · Niewyznaczona siła i możliwość niepodległości",
+            "B15 · Brak końca",
+            "B15 · Ogranicza wynik do alternatywy i nie rozstrzyga między jej członami",
+            "B15 · Brak progu upadku prymatu i powstania nowego układu"
+          ],
+          "U_dowody": [
+            "B15 · Brak sprawdzalnej przesłanki dla wyczerpującej alternatywy",
+            "B15 · Negocjacje mocarstw lub ich rywalizacja ograniczają pole samodzielnego działania Polski",
+            "B15 · Nie analizuje alternatywy spoza zaproponowanej pary",
+            "B15 · Brak kryterium rewizji"
+          ]
+        }
+      ],
+      "graniczne": [
+        {
+          "loc": [
+            "W02",
+            "W03"
+          ],
+          "zdarzenie": "Powszechna dezintegracja instytucji i możliwy powrót do tematu",
+          "powod": "Diagnoza dotychczasowego trendu i ewentualny osobisty plan publikacji."
+        },
+        {
+          "loc": [
+            "W05",
+            "W14"
+          ],
+          "zdarzenie": "Dokładny skład przyszłej większości oraz objęcie władzy przez Abascala",
+          "powod": "Ocena dużej szansy dotyczy centroprawicy. Dla konkretnego składu gabinetu lub udziału Abascala autor tylko dopuszcza możliwość."
+        },
+        {
+          "loc": [
+            "W07"
+          ],
+          "zdarzenie": "Powrót protestów drogowych",
+          "powod": "Autor opisuje możliwość opartą na wcześniejszej taktyce, bez uznania powrotu protestów za oczekiwany."
+        },
+        {
+          "loc": [
+            "W14"
+          ],
+          "zdarzenie": "Odrodzenie wcześniejszych niepokojów w Kraju Basków",
+          "powod": "Autor podkreśla wyobrażalność scenariusza."
+        },
+        {
+          "loc": [
+            "W16",
+            "W21"
+          ],
+          "zdarzenie": "Rozlanie się buntu i przyłączenie kolejnych regionów pod presją",
+          "powod": "Wskazuje potencjalne rozszerzenie ruchu i możliwość pozyskania kolejnych uczestników bez prognozy tego wyniku."
+        },
+        {
+          "loc": [
+            "W15",
+            "W23",
+            "W24",
+            "W26"
+          ],
+          "zdarzenie": "Natychmiastowy rozpad Hiszpanii albo druga wojna domowa",
+          "powod": "Pytanie tytułowe, odwołanie wcześniejszego terminu oraz skrajny wariant nie zawierają aktualnego zobowiązania do tych zdarzeń."
+        },
+        {
+          "loc": [
+            "W24"
+          ],
+          "zdarzenie": "Szukanie samodzielności przez regiony po utracie transferów",
+          "powod": "Autor opisuje taką możliwość. Kierunek ogólniejszego procesu w warunkach kryzysu ma osobną kartę."
+        },
+        {
+          "loc": [
+            "W25",
+            "W28",
+            "W29"
+          ],
+          "zdarzenie": "Motywy działania przywódców Katalonii i wpływ obaw wyborczych",
+          "powod": "Wnioski oraz pytania dotyczą motywacji obecnej lub przeszłej."
+        },
+        {
+          "loc": [
+            "W30",
+            "W31",
+            "W32"
+          ],
+          "zdarzenie": "Seria niekorzystnych zdarzeń, dyskredytowanie elit i pomoc UE oraz Francji",
+          "powod": "Niedookreślony możliwy ciąg zdarzeń, możliwa trudność realizacji środków i hipotetyczne korzyści z nacisku. Autor proponuje działania, nie przewiduje ich zastosowania lub sukcesu."
+        },
+        {
+          "loc": [
+            "B02",
+            "B06"
+          ],
+          "zdarzenie": "Decyzje warszawskiego szczytu, rozmieszczenie sprzętu i cykl rotacji",
+          "powod": "Opis planów NATO i USA stanowi podstawę autorskiego wniosku o ich znaczeniu. Autor nie stawia oddzielnej prognozy wykonania planu."
+        },
+        {
+          "loc": [
+            "B07"
+          ],
+          "zdarzenie": "Wycofanie ustaleń NATO po wyborach prezydenckich w USA",
+          "powod": "Autor uzasadnia wątpliwość co do trwałości, nie przesądza ani nie preferuje ich cofnięcia."
+        },
+        {
+          "loc": [
+            "B09"
+          ],
+          "zdarzenie": "Stała baza i uwikłanie amerykańskich żołnierzy w politykę Polski",
+          "powod": "Autor mówi o możliwości uwikłania, bez wskazania że zostałaby wykorzystana."
+        },
+        {
+          "loc": [
+            "B11",
+            "B12"
+          ],
+          "zdarzenie": "Budowa niezależnych zdolności Polski, brak pomocy sojuszniczej",
+          "powod": "Rekomendacja i ryzyko niedostępności pomocy, bez preferowanej prognozy reakcji sojuszników."
+        },
+        {
+          "loc": [
+            "B13"
+          ],
+          "zdarzenie": "Potrzeba rosyjskiego wsparcia dla USA",
+          "powod": "Autor wskazuje taką możliwość, bez kierunkowego zobowiązania."
+        },
+        {
+          "loc": [
+            "B15"
+          ],
+          "zdarzenie": "Konkretna postać nowego porządku oraz wojna",
+          "powod": "Opisuje ryzyko koncertu mocarstw lub chaotycznego równoważenia sił oraz szansę eskalacji, nie wybiera konkretnych zdarzeń jako oczekiwanych."
+        }
+      ]
+    }
+  },
+  "niezalezne_werdykty": {
+    "A": [
+      {
+        "id": "W1",
+        "werdykt": "zgodny",
+        "powod": "Premier zapowiedział wybory przedterminowe 15 lutego 2019 r. Dekret z 4 marca formalnie wyznaczył głosowanie na 28 kwietnia.",
+        "dowod": "Konferencja premiera Hiszpanii z 15 lutego 2019 r. i Real Decreto 129/2019 z 4 marca."
+      },
+      {
+        "id": "W2",
+        "werdykt": "przeciwny",
+        "powod": "Przyspieszone wybory się odbyły. W XIII kadencji centroprawica nie przejęła rządów. Werdykt dotyczy obsady rządu po kwietniowych wyborach.",
+        "dowod": "La Moncloa, wykaz rządu w XIII kadencji. Congreso de los Diputados, Parlamento fragmentado y forma de Gobierno."
+      },
+      {
+        "id": "W6",
+        "werdykt": "brak rozstrzygnięcia",
+        "powod": "W pakiecie brak dokumentacji zastosowania przez władze Katalonii blokady szlaków oraz późniejszej reakcji państwa hiszpańskiego.",
+        "dowod": "Brak dokumentu o blokadzie w udostępnionym pakiecie evidence.json."
+      }
+    ],
+    "B": [
+      {
+        "id": "W1",
+        "werdykt": "zgodny",
+        "powod": "Premier ogłosił przedterminowe wybory 15 lutego 2019 r. Dekret z 4 marca formalnie zarządził głosowanie na 28 kwietnia.",
+        "dowod": "La Moncloa, wystąpienie premiera z 15 lutego 2019 r.; Real Decreto 129/2019 z 4 marca, BOE."
+      },
+      {
+        "id": "W2",
+        "werdykt": "przeciwny",
+        "powod": "Odbyły się wskazane wybory przedterminowe. Po głosowaniu kwietniowym centroprawica nie utworzyła rządu. Werdykt dotyczy obsady rządu.",
+        "dowod": "La Moncloa, wykaz rządu w XIII kadencji; Congreso de los Diputados, Parlamento fragmentado y forma de Gobierno (materiały zestawione w evidence.json, W_wiekszosc)."
+      },
+      {
+        "id": "W7",
+        "werdykt": "brak rozstrzygnięcia",
+        "powod": "Materiały nie dokumentują ani blokady przeprowadzonej przez władze katalońskie po publikacji, ani reakcji władz centralnych w takim epizodzie.",
+        "dowod": "evidence.json — brak dokumentu o blokadzie i interwencji."
+      }
+    ]
+  },
+  "dowody": {
+    "W_wybory": {
+      "publikacja": "2019-02-11",
+      "fakt": "15 lutego 2019 r. premier ogłosił przedterminowe wybory. Dekret z 4 marca wyznaczył głosowanie na 28 kwietnia.",
+      "zrodla": [
+        "https://www.lamoncloa.gob.es/lang/en/presidente/intervenciones/Paginas/2019/20190215sanchezconference.aspx",
+        "https://www.boe.es/eli/es/rd/2019/03/04/129"
+      ]
+    },
+    "W_wiekszosc": {
+      "fakt": "W kwietniu PP otrzymała 66 mandatów, Ciudadanos 57, a Vox 24. Łącznie 147 mandatów w 350-osobowym Kongresie. Centroprawica nie objęła rządu po tych wyborach. Brak samodzielnej większości i brak objęcia rządu są oddzielnymi wynikami.",
+      "zrodla": [
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8070",
+        "https://www.congreso.es/webpublica/estudios/Parlamento_fragmentado_y_forma_Gobierno.pdf",
+        "https://www.lamoncloa.gob.es/lang/en/gobierno/bylegislature/Paginas/20190521_xiii_legislature.aspx"
+      ]
+    },
+    "B_szczyt": {
+      "fakt": "4 lipca 2016 r. sekretarz generalny NATO zapowiedział decyzję. Bartosiak opublikował tekst 5 lipca. Komunikat z 9 lipca potwierdził decyzję w pkt 40. Można rozstrzygnąć ogłoszenie decyzji, ale dokument nie rozstrzyga szerokiego sądu o zmianie sytuacji strategicznej Polski.",
+      "zrodla": [
+        "https://www.nato.int/en/news-and-events/events/transcripts/2016/07/04/pre-summit-press-conference",
+        "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2016/07/09/warsaw-summit-communique"
+      ]
+    }
+  },
+  "dopasowanie_redakcyjne": [
+    {
+      "A": "W1",
+      "B": "W1",
+      "temat": "Rozpisanie przedterminowych wyborów w Hiszpanii",
+      "miejsce": "W05"
+    },
+    {
+      "A": "W2",
+      "B": "W2",
+      "temat": "Objęcie rządów przez centroprawicę po przedterminowych wyborach",
+      "miejsce": "W05"
+    },
+    {
+      "A": "W3",
+      "B": "W3",
+      "temat": "W razie katalońskiej blokady Baskowie zechcą postawić własne żądania",
+      "miejsce": "W14"
+    },
+    {
+      "A": "W4",
+      "B": "W4",
+      "temat": "Madryt zaostrzy reakcję niezależnie od wyniku wyborów",
+      "miejsce": "W14, W30"
+    },
+    {
+      "A": "W5",
+      "B": "W6",
+      "temat": "Udział Vox we władzy zwiększy ryzyko podziałów w Hiszpanii",
+      "miejsce": "W16"
+    },
+    {
+      "A": "W6",
+      "B": "W7",
+      "temat": "Reakcja władz centralnych na blokadę podjętą przez władze Katalonii",
+      "miejsce": "W16"
+    },
+    {
+      "A": "W7",
+      "B": "W8",
+      "temat": "Ograniczenie dostępu do Morza Śródziemnego po przyłączeniu się Walencji do buntu",
+      "miejsce": "W19"
+    },
+    {
+      "A": "W8",
+      "B": "W9",
+      "temat": "Utrata dostępu do Zatoki Biskajskiej po przyłączeniu się Galicji i Asturii",
+      "miejsce": "W19"
+    },
+    {
+      "A": "W9",
+      "B": "W10",
+      "temat": "Pozostanie jednego wyjścia przez Andaluzję w scenariuszu łącznym",
+      "miejsce": "W19"
+    },
+    {
+      "A": "W10",
+      "B": "W11",
+      "temat": "Uszczerbek finansowy innych autonomii po utracie wpływów z dwóch regionów",
+      "miejsce": "W21"
+    },
+    {
+      "A": "W11",
+      "B": "W12",
+      "temat": "Francja będzie niechętna wsparciu Madrytu w razie powstania",
+      "miejsce": "W21"
+    },
+    {
+      "A": "W12",
+      "B": "W14",
+      "temat": "Nasilenie problemów wewnętrznych Francji",
+      "miejsce": "W21"
+    },
+    {
+      "A": "W13",
+      "B": "W15",
+      "temat": "Dalsza dezintegracja Hiszpanii, z korektą wcześniejszego tempa",
+      "miejsce": "W23, W24"
+    },
+    {
+      "A": "W15",
+      "B": "W18",
+      "temat": "Głębsza dezintegracja Hiszpanii w razie kryzysu unijnego i krajowego",
+      "miejsce": "W24"
+    },
+    {
+      "A": "W17",
+      "B": "W21",
+      "temat": "Warunkowe zbliżenie liczby ludności koalicji regionów do liczby ludności reszty kraju",
+      "miejsce": "W26"
+    },
+    {
+      "A": "W18",
+      "B": "W22",
+      "temat": "Warunkowe zbliżenie siły gospodarczej koalicji regionów do siły reszty kraju",
+      "miejsce": "W26"
+    },
+    {
+      "A": "W19",
+      "B": "W23",
+      "temat": "Świadomość możliwości dorównania Madrytowi osłabi stabilność kraju",
+      "miejsce": "W26"
+    },
+    {
+      "A": "W20",
+      "B": "W25",
+      "temat": "Wspólne zagrożenie zbliżyłoby Madryt i Barcelonę",
+      "miejsce": "W33"
+    },
+    {
+      "A": "B1",
+      "B": "B1",
+      "temat": "Decyzje szczytu nie zmienią zasadniczo położenia Polski",
+      "miejsce": "B01, B06"
+    },
+    {
+      "A": "B2",
+      "B": "B2",
+      "temat": "Ocena skuteczności odstraszania w warunkach konwencjonalnego konfliktu",
+      "miejsce": "B09"
+    },
+    {
+      "A": "B3",
+      "B": "B3",
+      "temat": "Dalszy brak silnej obecności USA w Europie",
+      "miejsce": "B09, B13"
+    },
+    {
+      "A": "B4",
+      "B": "B4",
+      "temat": "Rosnąca kontynentalna orientacja polityki Niemiec po Brexicie",
+      "miejsce": "B13"
+    },
+    {
+      "A": "B5",
+      "B": "B7",
+      "temat": "Większe zagrożenie dla Polski po utracie prymatu przez USA",
+      "miejsce": "B15"
+    },
+    {
+      "A": "B6",
+      "B": "B8",
+      "temat": "Alternatywa dotycząca pozycji Polski lub możliwości zachowania niepodległości po utracie prymatu USA",
+      "miejsce": "B15"
+    },
+    {
+      "A": "W14",
+      "B": null,
+      "temat": "Jedna karta na kryzys UE i grupę czterech państw dotkniętych w pierwszej kolejności",
+      "miejsce": "W24"
+    },
+    {
+      "A": null,
+      "B": "W16",
+      "temat": "Wystąpienie kryzysu gospodarczego i finansowego UE",
+      "miejsce": "W24"
+    },
+    {
+      "A": null,
+      "B": "W17",
+      "temat": "Skład grupy państw dotkniętych załamaniem w pierwszej kolejności",
+      "miejsce": "W24"
+    },
+    {
+      "A": "W16",
+      "B": null,
+      "temat": "Jedna karta na zmianę dotychczasowego układu i większą skłonność rządu prawicy do nacisku",
+      "miejsce": "W26"
+    },
+    {
+      "A": null,
+      "B": "W19",
+      "temat": "Koniec dotychczasowej równowagi po objęciu władzy przez centroprawicę",
+      "miejsce": "W26"
+    },
+    {
+      "A": null,
+      "B": "W20",
+      "temat": "Większa skłonność rządu centroprawicy do dyscyplinowania separatystów",
+      "miejsce": "W26"
+    },
+    {
+      "A": null,
+      "B": "W5",
+      "temat": "Konfrontacja dwóch nieustępliwych stron po wejściu Vox do rządu",
+      "miejsce": "W16"
+    },
+    {
+      "A": null,
+      "B": "W13",
+      "temat": "Trudność ewentualnego przekroczenia granicy w scenariuszu omawianym przez autora",
+      "miejsce": "W21"
+    },
+    {
+      "A": null,
+      "B": "W24",
+      "temat": "Krótkotrwałość efektu gwarancji nietykalności dla władz regionalnych",
+      "miejsce": "W31"
+    },
+    {
+      "A": null,
+      "B": "B5",
+      "temat": "Dodatkowy wpływ ograniczonej obecności USA i Brexitu na samodzielność Berlina",
+      "miejsce": "B13"
+    },
+    {
+      "A": null,
+      "B": "B6",
+      "temat": "Długookresowa niewystarczalność samej retoryki wobec Rosji",
+      "miejsce": "B15"
+    }
+  ],
+  "statystyki": {
+    "W": {
+      "A": 20,
+      "B": 25,
+      "pary": 18,
+      "tylko_A": 2,
+      "tylko_B": 7,
+      "suma_zbiorow": 27,
+      "J": 0.6666666666666666
+    },
+    "B": {
+      "A": 6,
+      "B": 8,
+      "pary": 6,
+      "tylko_A": 0,
+      "tylko_B": 2,
+      "suma_zbiorow": 8,
+      "J": 0.75
+    },
+    "razem": {
+      "A": 26,
+      "B": 33,
+      "pary": 24,
+      "tylko_A": 2,
+      "tylko_B": 9,
+      "suma_zbiorow": 35,
+      "J": 0.6857142857142857
+    }
+  },
+  "zgodnosc_na_parach": {
+    "K": {
+      "n": 24,
+      "identyczny_wynik": 23,
+      "identyczne_skladowe": 23,
+      "srednia_roznica_bezwzgledna": 1.0416666666666667,
+      "zgodne_pola": [
+        23,
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "U": {
+      "n": 24,
+      "identyczny_wynik": 20,
+      "identyczne_skladowe": 20,
+      "srednia_roznica_bezwzgledna": 4.166666666666667,
+      "zgodne_pola": [
+        23,
+        24,
+        22,
+        23
+      ]
+    },
+    "typ": 24,
+    "rozliczalna": 24,
+    "p": 24,
+    "czas_zrodlo": 22
+  },
+  "analiza_wrazliwosci": {
+    "scalenia": [
+      {
+        "A": [
+          "W14"
+        ],
+        "B": [
+          "W16",
+          "W17"
+        ]
+      },
+      {
+        "A": [
+          "W16"
+        ],
+        "B": [
+          "W19",
+          "W20"
+        ]
+      }
+    ],
+    "po_dwóch_scaleniach": {
+      "A": 26,
+      "B": 31,
+      "pary": 26,
+      "tylko_A": 0,
+      "tylko_B": 5,
+      "J": 0.8387096774193549
+    }
+  },
+  "granice_dostepu": "Pełne teksty publikacji. Bez komentarzy, samych obrazów i adresów osadzonych w odnośnikach. Numery z zerem wiodącym lub powyżej 9 w polu loc odnoszą się do kolejnych bloków pakietu. Identyfikatory kart w obrębie recenzenta są oddzielne.",
+  "archiwum": {
+    "W": "https://web.archive.org/web/20190818030743/https://www.krzysztofwojczal.pl/geopolityka/zerwane-negocjacje-z-katalonia-to-kolejny-krok-do-rozpadu-hiszpanii-komentarz/",
+    "B": "https://web.archive.org/web/20170310165359/http://www.nowakonfederacja.pl/nato-na-krawedzi/"
+  }
+}

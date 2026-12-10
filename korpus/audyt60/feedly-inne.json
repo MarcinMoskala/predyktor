@@ -1,0 +1,74 @@
+[
+  {
+    "id": "wojczal-hiszpania-centroprawica",
+    "found": true,
+    "verdict": "nie",
+    "detail": "W RSS pobranym 11.02.2019 o 09:55:59.644 UTC występuje dosłowny cytat o prawdopodobnym przejęciu władzy przez centroprawicę w przedterminowych wyborach. Autor wskazuje koalicję PP, Ciudadanos i Vox jako możliwy wariant. Po wyborach 28.04.2019 centroprawica nie przejęła rządu w XIII kadencji. Rozstrzygnięcie odnosi się do objęcia stanowisk rządowych po kwietniowych wyborach, nie wyłącznie do liczby mandatów lub dalszego wzrostu prawicy. Podane prawdopodobieństwo jest jakościowe. Ten wpis i karta zarządzenia wyborów należą do jednego zdarzenia wyborczego. Początek wersji RSS i korpusowej jest zgodny (grudniowe protesty i negocjacje Sáncheza). Obie kończą się podpisem autora i tymi samymi trzema odsyłaczami, po których tylko RSS dodaje stopkę wskazującą źródło. Datowanie opiera się na odczytanym dzisiaj rekordzie agregatora i jego opisanym sposobie oznaczania aktualizacji. Brak pola recrawled oznacza brak zarejestrowanej aktualizacji. Feedly nie dostarcza podpisanego archiwum wszystkich dawnych wersji.",
+    "sources": [
+      {
+        "url": "https://cloud.feedly.com/v3/entries/zPO4cucc4M4ZpMoF6OnU4taRkgkOgCPpARzadIb3ppw%3D_168dbfc1e1c%3A15ea5ee%3A3a104d3b",
+        "note": "Publiczny GET dla niezmiennego identyfikatora. Jedyny element odpowiedzi zawiera tekst w content.content. crawled 2019-02-11T09:55:59.644Z, brak pól recrawled, updateCount i updated. Oryginalne bajty w feedly-1171.json. SHA-256 be284e7b1db6d54cc56fce5b64564ac23d003507d67a0b865192318ebd1c398c."
+      },
+      {
+        "url": "https://docs.feedly.com/reference/entries-api",
+        "note": "Specyfikacja wskazuje, że crawled jest niezmiennym czasem przetworzenia przez agregator, recrawled śladem późniejszego przetworzenia i aktualizacji przez Feedly, a published i updated datami pochodzącymi z kanału wydawcy."
+      },
+      {
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2019-8070",
+        "note": "Wyniki wyborów z 28.04.2019."
+      },
+      {
+        "url": "https://www.lamoncloa.gob.es/lang/en/gobierno/bylegislature/Paginas/20190521_xiii_legislature.aspx",
+        "note": "Oficjalny skład rządu pełniącego obowiązki w XIII kadencji od 21.05.2019, kierowanego przez Pedra Sáncheza."
+      }
+    ]
+  },
+  {
+    "id": "wojczal-indie-pakistan-2019-eskalacja",
+    "found": true,
+    "verdict": "nie",
+    "detail": "Pełny RSS zawiera dokładne zdanie z karty. Pole updateCount ma wartość 3, a data recrawled to 27.02.2019 godz. 10:06:00.775 UTC. To ostatni zarejestrowany czas aktualizacji. Taką datę należy przypisać dostępnej wersji, mimo że pierwsze pobranie było o godz. 07:33:39.020 UTC. Obie daty poprzedzają 1 marca, gdy Pakistan uwolnił indyjskiego pilota. W ocenie OHCHR bezpośrednie napięcie następnie osłabło, a ostrzał graniczny trwał. Słowa autora dotyczą przejścia tego epizodu w pełnoskalową wojnę, dopuszczają ograniczone starcia w Kaszmirze i nie określają ostatecznego dnia oceny. Zdarzenie opisane pytaniem nie nastąpiło, więc prognoza autora o braku wojny była kierunkowo trafna. Ten sam kanał Feedly rzeczywiście rejestrował aktualizacje w epoce obu wpisów.",
+    "sources": [
+      {
+        "url": "https://cloud.feedly.com/v3/entries/zPO4cucc4M4ZpMoF6OnU4taRkgkOgCPpARzadIb3ppw%3D_1692ddf8c4c%3Acf93e3%3Aad2b6584",
+        "note": "Publiczny GET dla niezmiennego identyfikatora. Jedyny element odpowiedzi zawiera tekst w content.content. crawled 2019-02-27T07:33:39.020Z, recrawled 2019-02-27T10:06:00.775Z, updateCount 3. Oryginalne bajty w feedly-1213.json. SHA-256 1d57406db8cb354c307b74150f130fc55dcb7f5f30aeec2c9a00c08e2d366a1f."
+      },
+      {
+        "url": "https://docs.feedly.com/reference/entries-api",
+        "note": "Specyfikacja wskazuje, że crawled jest niezmiennym czasem przetworzenia przez agregator, recrawled śladem późniejszego przetworzenia i aktualizacji przez Feedly, a published i updated datami pochodzącymi z kanału wydawcy."
+      },
+      {
+        "url": "https://cloud.feedly.com/v3/streams/contents?streamId=feed%2Fhttp%3A%2F%2Fwww.krzysztofwojczal.pl%2Ffeed%2F&ranked=oldest&count=3&newerThan=1551049200000",
+        "note": "W historycznym kanale HTTP odszukaj wpis o originId kończącym się ?p=1213, następnie pobierz jego id przez Entries API."
+      },
+      {
+        "url": "https://public-api.wordpress.com/wp/v2/sites/krzysztofwojczal.pl/posts/1213?_fields=id,date,modified,link",
+        "note": "Datowanie wpisu przez WordPress, niezależne od niego oznaczenie pobrania jest w Feedly."
+      },
+      {
+        "url": "https://www.ohchr.org/Documents/Countries/PK/KashmirUpdateReport_8July2019.pdf#page=13",
+        "note": "Raport OHCHR z 8 lipca 2019, pkt 60, omawia zwolnienie pilota i późniejszą deeskalację bez przerwania wszystkich incydentów."
+      },
+      {
+        "url": "https://mofa.gov.pk/storage/files/1/65427bb638385.pdf#page=13",
+        "note": "Kopia raportu OHCHR na stronie MSZ Pakistanu."
+      }
+    ]
+  },
+  {
+    "id": "wojczal-katalonia-reakcja-madrytu",
+    "found": true,
+    "verdict": "warunkowa",
+    "detail": "Dodatkowy cytat w tej samej wersji artykułu z 11.02.2019. Zdanie „Będą musieli podjąć siłowe kroki” widnieje w pełnym RSS. W otoczeniu autor uzależnia działanie Madrytu od blokady infrastruktury podjętej przez władze katalońskie. Karta pozostaje bez wyniku do porównania, ponieważ nie ma ustalonego spełnienia warunku ani terminu końcowego. Można potwierdzić datę tekstu.",
+    "sources": [
+      {
+        "url": "https://cloud.feedly.com/v3/entries/zPO4cucc4M4ZpMoF6OnU4taRkgkOgCPpARzadIb3ppw%3D_168dbfc1e1c%3A15ea5ee%3A3a104d3b",
+        "note": "Publiczny GET dla niezmiennego identyfikatora. Jedyny element odpowiedzi zawiera tekst w content.content. crawled 2019-02-11T09:55:59.644Z, brak pól recrawled, updateCount i updated. Oryginalne bajty w feedly-1171.json. SHA-256 be284e7b1db6d54cc56fce5b64564ac23d003507d67a0b865192318ebd1c398c."
+      },
+      {
+        "url": "https://docs.feedly.com/reference/entries-api",
+        "note": "Specyfikacja wskazuje, że crawled jest niezmiennym czasem przetworzenia przez agregator, recrawled śladem późniejszego przetworzenia i aktualizacji przez Feedly, a published i updated datami pochodzącymi z kanału wydawcy."
+      }
+    ]
+  }
+]

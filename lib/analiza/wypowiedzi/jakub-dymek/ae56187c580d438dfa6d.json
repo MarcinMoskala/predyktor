@@ -1,0 +1,68 @@
+{
+ "sourceId": "ae56187c580d438dfa6d",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.96,
+ "notes": "Komentarz Dymka o prawyborach w USA. Przytoczone postulaty Sandersa i tekst spotu wyborczego pochodzą od innych osób.",
+ "statements": [
+  {
+   "quote": "A za chwilę kolejne prawybory, i jeszcze cztery debaty, o które prosiła sama Clinton,",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W trakcie prawyborów Partii Demokratycznej w 2016 roku odbędą się jeszcze cztery debaty.",
+   "topic": "usa-prawybory-demokratow-2016",
+   "type": "prognoza",
+   "horizon": "dalsza część prawyborów w 2016 roku",
+   "certainty": "wysoka",
+   "certaintyWords": "jeszcze cztery debaty",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano debaty kandydatów Partii Demokratycznej."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można policzyć debaty przeprowadzone po publikacji."
+    ],
+    "termin": [
+     true,
+     "Kontekst wyznacza koniec prawyborów."
+    ],
+    "kierunek": [
+     true,
+     "Liczbę debat podano bez zastrzeżeń."
+    ]
+   }
+  },
+  {
+   "quote": "A za chwilę kolejne prawybory, i jeszcze cztery debaty, o które prosiła sama Clinton, choć jej sztab przyznaje, że przegrywa walkę o młodych ludzi, którzy mogą być w tej kampanii decydujący.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Młodzi wyborcy mogą przesądzić o wyniku rywalizacji Hillary Clinton z Berniem Sandersem w prawyborach w 2016 roku.",
+   "topic": "usa-prawybory-demokratow-2016",
+   "type": "prognoza",
+   "horizon": "prawybory w 2016 roku",
+   "certainty": "niska",
+   "certaintyWords": "mogą być",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Określono grupę wyborców i rywalizację kandydatów."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie wskazano, po czym poznać decydujący wpływ młodych wyborców."
+    ],
+    "termin": [
+     true,
+     "Chodzi o trwającą kampanię prawyborczą."
+    ],
+    "kierunek": [
+     false,
+     "Rozstrzygający wpływ młodych przedstawiono jako możliwość."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

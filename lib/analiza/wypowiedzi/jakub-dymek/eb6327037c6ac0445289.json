@@ -1,0 +1,97 @@
+{
+ "sourceId": "eb6327037c6ac0445289",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.88,
+ "notes": "Dymek recenzuje biografię Donalda Trumpa. Przytacza fragmenty książki Michaela D’Antonia i wypowiedzi polityków. Część narracji w czasie przyszłym dotyczy wydarzeń sprzed publikacji.",
+ "statements": [
+  {
+   "quote": "Kandydatem na prezydenta – to się jeszcze okaże, ale jest to coraz bardziej możliwe.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Rośnie prawdopodobieństwo, że Donald Trump uzyska nominację Partii Republikańskiej w wyborach prezydenckich w 2016 roku.",
+   "topic": "usa-trump-nominacja-2016",
+   "type": "prognoza",
+   "horizon": "republikańskie prawybory w 2016 roku",
+   "certainty": "niska",
+   "certaintyWords": "to się jeszcze okaże, ale jest to coraz bardziej możliwe",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Trump i nominacja republikanów."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Wynik nominacji jest publiczny."
+    ],
+    "termin": [
+     true,
+     "Kontekstem są trwające prawybory."
+    ],
+    "kierunek": [
+     false,
+     "Wskazano wzrost szans, ale pozostawiono wynik otwarty."
+    ]
+   }
+  },
+  {
+   "quote": "to znaczy, nie muszą ponosić osobistej odpowiedzialności za to, co robią. Ale tego Trumpowi udało się skutecznie unikać przez całe dekady. I tym razem Trump będzie chciał spróbować tej sztuczki – już, jak niegdyś biznesowym konkurentom, zapowiedział Partii Republikańskiej rozłam, gdyby go nie wybrali.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W kampanii o nominację republikanów Trump będzie próbował uniknąć osobistej odpowiedzialności za swoje działania.",
+   "topic": "usa-trump-odpowiedzialnosc",
+   "type": "prognoza",
+   "horizon": "kampania o nominację w 2016 roku",
+   "certainty": "srednia",
+   "certaintyWords": "I tym razem Trump będzie chciał spróbować tej sztuczki",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano Trumpa i unikanie osobistej odpowiedzialności."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, jakie zachowanie świadczyłoby o takiej próbie."
+    ],
+    "termin": [
+     true,
+     "Wypowiedź dotyczy trwającej kampanii."
+    ],
+    "kierunek": [
+     true,
+     "Przewidziano podjęcie próby."
+    ]
+   }
+  },
+  {
+   "quote": "Będzie skłonny zniszczyć wszystkich w tym interesie, licząc, że jak zawsze jemu oberwie się najmniej.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W sporze o nominację prezydencką Trump będzie gotów zaszkodzić wszystkim pozostałym uczestnikom, licząc na to, że sam poniesie najmniejsze straty.",
+   "topic": "usa-trump-spor-o-nominacje",
+   "type": "prognoza",
+   "horizon": "walka o nominację republikanów w 2016 roku",
+   "certainty": "wysoka",
+   "certaintyWords": "Będzie skłonny zniszczyć wszystkich w tym interesie",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano Trumpa i uczestników sporu o nominację."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Gotowość do zaszkodzenia innym trudno zmierzyć niezależnie od działań."
+    ],
+    "termin": [
+     true,
+     "Kontekstem są prawybory w 2016 roku."
+    ],
+    "kierunek": [
+     true,
+     "Jednoznacznie przewidziano gotowość do eskalacji."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

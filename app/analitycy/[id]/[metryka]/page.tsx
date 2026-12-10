@@ -1,0 +1,260 @@
+import Link from "next/link";
+import { Komentuj } from "@/components/Komentarze";
+import { dk } from "@/lib/komentarz-cel";
+import { notFound } from "next/navigation";
+import {
+  analyst, analysts, boldness, criteria, dateLabel, metricInfo, palette, pct, predictionsOf, signed, sources, statements, statementUrl, predictionUrl,
+  type Analyst, type MetricKey, type Outcome, type Prediction,
+} from "@/lib/dane";
+import { Avatar, Badge, ciLabel, Crumbs, KindIcon, Meter, fmt, metricKeys, metricMissing, metricValue, SnapshotDate } from "@/components/Widok";
+import { Explain } from "@/components/Wzory";
+import { shorten } from "@/lib/tekst";
+
+const slugs: MetricKey[] = ["jakosc", "jasnosc", "czestotliwosc"];
+type Props = { params: Promise<{ id: string; metryka: string }> };
+export const generateStaticParams = () => analysts.flatMap(a => slugs.map(metryka => ({ id: a.id, metryka })));
+export const dynamicParams = false;
+export async function generateMetadata({ params }: Props) {
+  const { id, metryka } = await params;
+  const a = analyst(id);
+  return { title: a && slugs.includes(metryka as MetricKey) ? `${metricInfo[metryka as MetricKey].label} – ${a.name}` : "Ocena" };
+}
+
+const OUTCOME_Y: Partial<Record<Outcome, [number, number]>> = {
+  sprawdzona: [1, 1], chybiona: [0, 1], "kierunek-zgodny": [1, 0.5], "kierunek-niezgodny": [0, 0.5],
+};
+
+function PredRow({ p }: { p: Prediction }) {
+  const b = boldness(p.prior), y = OUTCOME_Y[p.outcome];
+  const pts = y && p.prior != null ? Math.round(100 * (y[0] - p.prior)) : null;
+  return (
+    <tr>
+      <td><Link href={predictionUrl(p.id)}>{p.thesis ?? p.title}</Link><small>{dateLabel(p.firstDate)}{p.scenario ? ` · scenariusz (${p.scenario.size})` : ""}</small></td>
+      <td className="r mono">{pct(p.prior ?? null)}{b && <small><span className={"pk-chip tone-" + b.tone}>{b.label}</span></small>}</td>
+      <td><Badge outcome={p.outcome} /></td>
+      <td className="r mono">{pts == null ? "—" : signed(pts)}{y && y[1] < 1 && <small>waga ½</small>}</td>
+    </tr>
+  );
+}
+
+function PredTable({ list }: { list: Prediction[] }) {
+  return (
+    <div className="pk-scroll">
+      <table className="pk-table pk-ptable">
+        <thead><tr><th>Teza</th><th className="r">Szansa w dniu wypowiedzi</th><th>Wynik</th><th className="r">Wynik − szansa</th></tr></thead>
+        <tbody>{list.map(p => <PredRow key={p.id} p={p} />)}</tbody>
+      </table>
+    </div>
+  );
+}
+
+function Quality({ a }: { a: Analyst }) {
+  const q = a.metrics.quality, c = q.counts;
+  const preds = predictionsOf(a.id);
+  const scored = preds.filter(p => OUTCOME_Y[p.outcome] && p.prior != null);
+  const hardScored = scored.filter(p => OUTCOME_Y[p.outcome]![1] === 1);
+  const wd = q.withDirection, uv = q.unverifiable;
+  const gain = (p: Prediction) => OUTCOME_Y[p.outcome]![0] - p.prior!;
+  const best = [...hardScored].filter(p => gain(p) > 0).sort((x, y) => gain(y) - gain(x)).slice(0, 8);
+  const worst = [...hardScored].filter(p => gain(p) < 0).sort((x, y) => gain(x) - gain(y)).slice(0, 8);
+  const others = analysts.filter(o => o.id !== a.id);
+  const overlaps = others.filter(o => {
+    const [l1, h1] = q.ci, [l2, h2] = o.metrics.quality.ci;
+    return l1 != null && l2 != null && h1! >= l2 && h2! >= l1;
+  });
+  return (
+    <>
+      <div className="pk-facts">
+        <div><small>Przewaga nad oczekiwaniami</small><strong className="mono">{signed(q.score)} pp</strong><em>{ciLabel(a)}</em></div>
+        <div><small>Trafność faktyczna</small><strong className="mono">{q.hitRate}%</strong></div>
+        <div><small>Trafność oczekiwana (średnia szansa tez)</small><strong className="mono">{q.expectedRate}%</strong></div>
+        <div><small>Twardo rozstrzygniętych predykcji / jednostek</small><strong className="mono">{q.n} / {q.units}</strong><em>scenariusz = 1 jednostka</em></div>
+      </div>
+      <div className="pk-facts">
+        <div><small>Z trendami (kierunek zgodny / niezgodny, waga ½)</small><strong className="mono">{signed(wd.score)} pp</strong><em>90% przedział: {signed(wd.ci[0])} … {signed(wd.ci[1])} · n={wd.n}</em></div>
+        <div><small>Tezy niesprawdzalne</small><strong className="mono">{uv.share}%</strong><em>{uv.n} z {uv.of} ocenionych – nie dają ani plusa, ani minusa</em></div>
+      </div>
+      <p className="pk-calc">
+        {a.name}: tezy, które twardo się rozstrzygnęły (sprawdziły się albo chybiły), miały w dniu wypowiedzi przeciętnie <b>{q.expectedRate}%</b> szans. Sprawdziło się <b>{q.hitRate}%</b>.
+        Różnica <b className="mono">{q.hitRate} − {q.expectedRate} ≈ {signed(q.score)} pp</b> to przewaga nad tym, czego można się było spodziewać bez analityka.
+        {q.bold.n > 0 && <> Śmiałe tezy (szansa ≤ 35%): sprawdziło się {q.bold.hits} z {q.bold.n}.</>}
+      </p>
+      {overlaps.length > 0 && (
+        <p className="pk-fine">
+          Przedział niepewności nakłada się z: {overlaps.map(o => `${o.name} (${signed(o.metrics.quality.score)} pp)`).join(", ")}. Różnicy w trafności między nimi nie da się uznać za rozstrzygniętą.
+        </p>
+      )}
+      <table className="pk-table">
+        <thead><tr><th>Wynik predykcji</th><th className="r">Liczba</th><th>Jak się liczy</th></tr></thead>
+        <tbody>
+          {(["sprawdzona", "chybiona", "kierunek-zgodny", "kierunek-niezgodny"] as Outcome[]).map(o => (
+            <tr key={o}><td><Badge outcome={o} /></td><td className="r mono">{c[o]}</td><td>{o === "sprawdzona" ? "1 − szansa (zysk tym większy, im mniej oczywista teza)" : o === "chybiona" ? "0 − szansa (strata tym większa, im bardziej oczywista teza)" : o === "kierunek-zgodny" ? "tylko w wyniku „z trendami”: jak sprawdzona, waga ½" : "tylko w wyniku „z trendami”: jak chybiona, waga ½"}</td></tr>
+          ))}
+          {(["otwarta", "nierozstrzygalna"] as Outcome[]).map(o => (
+            <tr key={o} className="dim"><td><Badge outcome={o} /></td><td className="r mono">{c[o]}</td><td>{o === "nierozstrzygalna" ? "nie wchodzi do wyniku – pokazujemy osobno jako odsetek tez niesprawdzalnych" : "nie wchodzi do wyniku"}</td></tr>
+          ))}
+        </tbody>
+      </table>
+      {preds.some(p => OUTCOME_Y[p.outcome] && p.prior == null) && (
+        <p className="pk-fine">
+          {preds.filter(p => OUTCOME_Y[p.outcome] && p.prior == null).length} rozstrzygniętych predykcji czeka jeszcze na ślepą ocenę tła i nie wchodzi do wyniku.
+        </p>
+      )}
+      <p className="pk-fine">Dla porównania: wynik według poprzedniej metody (odsetek trafień z wygładzeniem, bez uwzględnienia oczywistości tez) wynosiłby {fmt(q.legacy)} / 100.</p>
+      {best.length > 0 && <><h3 className="pk-h3">Najcenniejsze trafienia – najmniej oczywiste tezy, które się sprawdziły</h3><PredTable list={best} /></>}
+      {worst.length > 0 && <><h3 className="pk-h3">Najdroższe pudła – tezy, które wydawały się pewne, a się nie sprawdziły</h3><PredTable list={worst} /></>}
+      <details className="pk-fold">
+        <summary>Predykcje wliczone do głównego wyniku <span className="mono">{hardScored.length}</span></summary>
+        <PredTable list={[...hardScored].sort((x, y) => (x.firstDate ?? "").localeCompare(y.firstDate ?? ""))} />
+      </details>
+      <details className="pk-fold">
+        <summary>Trendy (wliczone tylko do wyniku „z trendami”) <span className="mono">{scored.length - hardScored.length}</span></summary>
+        <PredTable list={scored.filter(p => OUTCOME_Y[p.outcome]![1] < 1).sort((x, y) => (x.firstDate ?? "").localeCompare(y.firstDate ?? ""))} />
+      </details>
+    </>
+  );
+}
+
+function Clarity({ a }: { a: Analyst }) {
+  const m = a.metrics.clarity;
+  const scored = Object.values(statements).filter(s => s.person === a.id && s.clarityScore != null);
+  const byDate = (x: { date: string | null }) => x.date ?? "";
+  const best = [...scored].sort((x, y) => (y.clarityScore! - x.clarityScore!) || byDate(y).localeCompare(byDate(x))).slice(0, 3);
+  const worst = [...scored].sort((x, y) => (x.clarityScore! - y.clarityScore!) || byDate(y).localeCompare(byDate(x))).slice(0, 3);
+  const color = palette[a.id]?.color ?? "#385d9a";
+  const Ex = ({ list, title }: { list: typeof best; title: string }) => (
+    <div>
+      <h3 className="pk-h3">{title}</h3>
+      <ul className="pk-examples">
+        {list.map(s => (
+          <li key={s.id}>
+            <Link href={statementUrl(s.id)}>
+              <span className="mono pk-score">{s.clarityScore}</span>
+              <q>{shorten(s.quote, 200)}</q>
+              <small>{dateLabel(s.date)}</small>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+  return (
+    <>
+      <div className="pk-facts">
+        <div><small>Wynik</small><strong className="mono">{fmt(m.score)}</strong></div>
+        <div><small>Ocenionych wypowiedzi</small><strong className="mono">{m.statements}</strong></div>
+      </div>
+      <h3 className="pk-h3">Ile wypowiedzi spełnia każde kryterium</h3>
+      <ul className="pk-bars">
+        {criteria.map(c => (
+          <li key={c.key}>
+            <span>{c.label}<small>{c.question}</small></span>
+            <b className="mono">{m.criteria[c.key] == null ? "—" : m.criteria[c.key] + "%"}</b>
+            <Meter value={m.criteria[c.key]} color={color} />
+          </li>
+        ))}
+      </ul>
+      {scored.length > 0 && <div className="pk-two"><Ex list={best} title="Najjaśniejsze wypowiedzi" /><Ex list={worst} title="Najmglistsze wypowiedzi" /></div>}
+    </>
+  );
+}
+
+function Frequency({ a }: { a: Analyst }) {
+  const f = a.metrics.frequency;
+  const own = Object.values(sources).filter(s => s.person === a.id && s.fullyRead);
+  const rows = own.map(s => {
+    const share = s.kind === "video" ? s.speakerShare ?? null : 1;
+    return {
+      s, share, words: share == null ? null : Math.round(s.words * share),
+      n: s.statementCount ?? Object.values(statements).filter(x => x.sourceId === s.id).length,
+    };
+  }).sort((x, y) => (y.s.date ?? "").localeCompare(x.s.date ?? ""));
+  if (!rows.length && f.score == null)
+    return (
+      <div className="pk-null"><strong>brak danych</strong><p>{metricMissing(a, "czestotliwosc")}</p></div>
+    );
+  return (
+    <>
+      <div className="pk-facts">
+        <div><small>Wynik</small><strong className="mono">{fmt(f.score, 1)}</strong><em>pkt śmiałości na 100 tys. słów</em></div>
+        <div><small>Suma punktów śmiałości</small><strong className="mono">{fmt(f.boldSum, 1)}</strong></div>
+        <div><small>Słowa analityka</small><strong className="mono">{fmt(f.analystWords)}</strong></div>
+        <div><small>Wszystkie wypowiedzi prognostyczne</small><strong className="mono">{f.statements}</strong><em>{fmt(f.allPer100k, 1)} na 100 tys. słów</em></div>
+      </div>
+      <table className="pk-table">
+        <thead><tr><th>Rodzaj tezy (predykcje z materiałów czytanych w całości)</th><th className="r">Liczba</th><th>Punkty</th></tr></thead>
+        <tbody>
+          <tr><td><span className="pk-chip tone-good">śmiała</span> szansa w dniu wypowiedzi ≤ 35%</td><td className="r mono">{f.classes.smiala}</td><td>1 − szansa, czyli 0,65–0,99</td></tr>
+          <tr><td><span className="pk-chip tone-neutral">umiarkowana</span> szansa 36–79%</td><td className="r mono">{f.classes.umiarkowana}</td><td>0,21–0,64</td></tr>
+          <tr><td><span className="pk-chip tone-muted">oczywista</span> szansa ≥ 80%</td><td className="r mono">{f.classes.oczywista}</td><td>0,01–0,20</td></tr>
+          <tr className="dim"><td>niesprawdzalna (nierozstrzygalna)</td><td className="r mono">{f.classes.niesprawdzalna}</td><td>0</td></tr>
+          {f.classes.nieoceniona > 0 && <tr className="dim"><td>jeszcze bez oszacowania tła</td><td className="r mono">{f.classes.nieoceniona}</td><td>0 (do uzupełnienia)</td></tr>}
+        </tbody>
+      </table>
+      <h3 className="pk-h3">Najśmielsze tezy</h3>
+      <PredTable list={predictionsOf(a.id).filter(p => p.prior != null && p.outcome !== "nierozstrzygalna").sort((x, y) => x.prior! - y.prior!).slice(0, 10)} />
+      <h3 className="pk-h3">Wideo i artykuły</h3>
+      <table className="pk-table">
+        <thead><tr><th>Rodzaj</th><th className="r">Źródła</th><th className="r">Słowa analityka</th><th className="r">Wypowiedzi</th><th className="r">Na 100 tys. słów</th></tr></thead>
+        <tbody>
+          {(["video", "article"] as const).map(k => (
+            <tr key={k}><td><KindIcon kind={k} /></td><td className="r mono">{f.byKind[k].sources}</td><td className="r mono">{fmt(f.byKind[k].analystWords)}</td><td className="r mono">{f.byKind[k].statements}</td><td className="r mono">{f.byKind[k].per100k == null ? "—" : fmt(f.byKind[k].per100k, 1)}</td></tr>
+          ))}
+        </tbody>
+      </table>
+      <h3 className="pk-h3">Materiały przeczytane w całości ({rows.length})</h3>
+      <div className="pk-scroll">
+        <table className="pk-table">
+          <thead><tr><th>Źródło</th><th>Data</th><th className="r">Słowa analityka</th><th className="r">Wypowiedzi</th></tr></thead>
+          <tbody>
+            {rows.map(({ s, share, words, n }) => (
+              <tr key={s.id}>
+                <td><KindIcon kind={s.kind} label={false} /> <a href={s.url} target="_blank" rel="noreferrer">{s.title}</a><small className="pk-sub">{s.publisher}{s.kind === "video" && share != null ? ` · udział analityka ${Math.round(share * 100)}%` : ""}</small></td>
+                <td className="nowrap">{dateLabel(s.date)}</td>
+                <td className="r mono">{words == null ? "—" : fmt(words)}</td>
+                <td className="r mono">{n}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  );
+}
+
+export default async function Page({ params }: Props) {
+  const { id, metryka } = await params;
+  const a = analyst(id) ?? notFound();
+  if (!slugs.includes(metryka as MetricKey)) notFound();
+  const k = metryka as MetricKey, info = metricInfo[k], v = metricValue(a, k);
+  const cel = { label: `${info.label} – ${a.name}`, entity: { type: "metric", key: `${a.id}/${k}`, parentKey: a.id }, path: "scripts/zbuduj.py", kind: "dispute" as const };
+  const metoda = { label: `Jak liczymy: ${info.label}`, entity: { type: "method", key: k }, path: "components/Wzory.tsx", kind: "question" as const };
+  return (
+    <div className="pk-page">
+      <Crumbs items={[{ href: "/", label: "Ranking" }, { href: "/analitycy/" + a.id, label: a.name }, { label: info.label }]} />
+      <header className="pk-profile">
+        <Avatar id={a.id} size={52} />
+        <div>
+          <h1>{info.label}</h1>
+          <p>{a.name} · {info.question}</p>
+          <div className="pk-actions"><Komentuj cel={cel} /><Komentuj cel={{ ...cel, kind: "question" }} label="Zadaj pytanie" /></div>
+        </div>
+        <SnapshotDate />
+      </header>
+      <nav className="pk-tabs" aria-label="Oceny">
+        {metricKeys.map(m => <Link key={m} href={`/analitycy/${a.id}/${m}`} aria-current={m === k ? "page" : undefined}>{metricInfo[m].short}</Link>)}
+      </nav>
+      <section className="pk-section" {...dk(cel)}>
+        <div className="pk-h-row"><h2 className="pk-h2">Dlaczego taki wynik u tego analityka</h2><Komentuj cel={cel} ikona /></div>
+        {v == null && k !== "czestotliwosc" ? <div className="pk-null"><strong>brak danych</strong><p>{metricMissing(a, k)}</p></div> : null}
+        {k === "jakosc" && v != null && <Quality a={a} />}
+        {k === "jasnosc" && v != null && <Clarity a={a} />}
+        {k === "czestotliwosc" && <Frequency a={a} />}
+      </section>
+      <section className="pk-section" {...dk(metoda)}>
+        <div className="pk-h-row"><h2 className="pk-h2">Jak liczymy ten parametr</h2><Komentuj cel={metoda} ikona /></div>
+        <Explain k={k} />
+      </section>
+    </div>
+  );
+}

@@ -1,0 +1,97 @@
+{
+ "sourceId": "114b4c72b2e32312656d",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.25,
+ "notes": "Dymek prowadzi rozmowę z wiceministrem gospodarki Arkadiuszem Bąkiem. Większość prognoz o konkretnych inwestycjach pada w odpowiedziach ministra.",
+ "statements": [
+  {
+   "quote": "Mamy kilka mocnych branż i spółek, od eksportu nieprzetworzonej żywności i mebli po węgiel, ale trudno byłoby powiedzieć, że są to branże przyszłości. Nie do końca też można liczyć na kreowanie dobrych miejsc pracy, napędzanie boomu edukacyjnego i kapitału społecznego przez taki przemysł.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Trudno liczyć na to, że polskie branże eksportujące nieprzetworzoną żywność, meble i węgiel zapewnią dobre miejsca pracy, pobudzą rozwój edukacji i przyczynią się do wzrostu kapitału społecznego.",
+   "topic": "polska-przemysl-tradycyjny-rozwoj",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "Nie do końca też można liczyć",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wymienione polskie branże eksportowe i ich efekty społeczne."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie podano kryteriów jakości miejsc pracy, boomu edukacyjnego ani wzrostu kapitału społecznego."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     true,
+     "Wyrażono sceptycyzm wobec spodziewanych korzyści."
+    ]
+   }
+  },
+  {
+   "quote": "Jest ryzyko, że nigdy nie będzie. Tańsza praca w Chinach i Indiach wygrywa z tanią polską pracą, a biotechnologie trafiają do nas co najwyżej jako import.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Polski rynek biotechnologii może nigdy nie osiągnąć popytu wystarczającego, aby firmom opłacało się inwestować w produkcję w Polsce.",
+   "topic": "polska-biotechnologia-popyt",
+   "type": "ostrzezenie",
+   "horizon": "nigdy",
+   "certainty": "niska",
+   "certaintyWords": "Jest ryzyko, że nigdy nie będzie",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Popyt na polskim rynku biotechnologii i opłacalność inwestycji."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak progu opłacalnego popytu i końcowej daty obserwacji."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     false,
+     "Trwały brak popytu jest przedstawiony jako ryzyko."
+    ]
+   }
+  },
+  {
+   "quote": "Z biednego pracownika nie będzie zamożnego konsumenta, a więc nie powstanie rynek wewnętrzny. I napotykamy znów tę barierę, o której pan mówił: w Polsce nie ma popytu; jest montownia.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli płace polskich pracowników montowni pozostaną niskie, w Polsce nie rozwinie się rynek wewnętrzny na wytwarzany przez nich sprzęt.",
+   "topic": "polska-place-popyt-wewnetrzny",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "nie powstanie rynek wewnętrzny",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Polscy pracownicy montowni i krajowy popyt na ich wyroby."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, jaka wielkość popytu oznacza powstanie rynku."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     true,
+     "Przy niskich płacach rozwój rynku został wykluczony."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

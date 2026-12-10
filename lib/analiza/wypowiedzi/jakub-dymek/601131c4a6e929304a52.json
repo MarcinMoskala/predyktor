@@ -1,0 +1,68 @@
+{
+ "sourceId": "601131c4a6e929304a52",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.85,
+ "notes": "Reportaż Dymka z protestu opiekunów. W narrację wplecione są wypowiedzi uczestników, polityków i komunikaty ministerstwa.",
+ "statements": [
+  {
+   "quote": "Nie pierwszy przecież i nie ostatni to protest.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Osoby z niepełnosprawnościami i ich opiekunowie będą ponownie protestować.",
+   "topic": "polska-protesty-opiekunow",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "nie ostatni to protest",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Osoby z niepełnosprawnościami i ich opiekunowie oraz kolejne protesty."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Kolejną demonstrację można udokumentować."
+    ],
+    "termin": [
+     false,
+     "Nie wskazano daty następnego protestu."
+    ],
+    "kierunek": [
+     true,
+     "Kolejny protest zapowiedziano bez zastrzeżeń."
+    ]
+   }
+  },
+  {
+   "quote": "Chwali się też przegłosowanym przez PO i PSL podwyżkami świadczeń i waloryzacją, która wejdzie w życie od 2017 roku.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W 2017 r. wejdzie w życie uchwalona za rządów PO i PSL waloryzacja świadczeń omawianych w kontekście opieki nad osobami z niepełnosprawnościami.",
+   "topic": "polska-waloryzacja-swiadczen-opiekunow",
+   "type": "prognoza",
+   "horizon": "2017",
+   "certainty": "wysoka",
+   "certaintyWords": "wejdzie w życie od 2017 roku",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wejście w życie waloryzacji świadczeń."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić termin stosowania przepisów."
+    ],
+    "termin": [
+     true,
+     "Wprost wskazano rok 2017."
+    ],
+    "kierunek": [
+     true,
+     "Wprowadzenie uchwalonej waloryzacji stwierdzono bez zastrzeżeń."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

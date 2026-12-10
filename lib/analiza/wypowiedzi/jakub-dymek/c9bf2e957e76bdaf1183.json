@@ -1,0 +1,97 @@
+{
+ "sourceId": "c9bf2e957e76bdaf1183",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.88,
+ "notes": "Komentarz Dymka do wyroku Trybunału Konstytucyjnego zawiera cytaty z przepisów i stanowiska Komitetu Bioetyki PAN. Wzmianka o koszu słodyczy jest żartem.",
+ "statements": [
+  {
+   "quote": "Teraz sumienie będzie chronione naprawdę. Pacjenci i pacjentki, łamacze lekarskich sumień, miejcie się na baczności.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Po wyroku Trybunału Konstytucyjnego lekarze będą skuteczniej chronieni, gdy odmówią świadczenia ze względu na przekonania.",
+   "topic": "polska-klauzula-sumienia-ochrona-lekarzy",
+   "type": "prognoza",
+   "horizon": "od wyroku Trybunału Konstytucyjnego",
+   "certainty": "wysoka",
+   "certaintyWords": "Teraz sumienie będzie chronione naprawdę",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Ochrona lekarzy korzystających z klauzuli sumienia."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, jak mierzyć skuteczność ochrony w praktyce."
+    ],
+    "termin": [
+     true,
+     "Określenie „teraz” odnosi się do czasu bezpośrednio po orzeczeniu."
+    ],
+    "kierunek": [
+     true,
+     "Sformułowanie „Teraz sumienie będzie chronione naprawdę” wskazuje jeden kierunek."
+    ]
+   }
+  },
+  {
+   "quote": "Jeśli odmówi się pacjentce wystarczająco późno i nie wskaże innego lekarza lub placówki, zabieg stanie się już nielegalny.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli pacjentka spotka się z późną odmową aborcji i nie dostanie informacji o innej placówce lub lekarzu, minie ustawowy termin na legalny zabieg.",
+   "topic": "polska-klauzula-sumienia-dostep-do-aborcji",
+   "type": "warunkowa",
+   "horizon": "do upływu ustawowego terminu na zabieg, w omawianym przypadku do 12. tygodnia ciąży",
+   "certainty": "wysoka",
+   "certaintyWords": "Jeśli odmówi się pacjentce wystarczająco późno i nie wskaże innego lekarza lub placówki, zabieg stanie się już nielegalny",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Pacjentka, której odmówiono aborcji ciąży z gwałtu lub kazirodztwa, i termin zabiegu."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można ustalić datę odmowy, skierowanie do innego lekarza i upływ ustawowego terminu."
+    ],
+    "termin": [
+     true,
+     "W poprzednim akapicie wskazano granicę 12. tygodnia."
+    ],
+    "kierunek": [
+     true,
+     "Sformułowanie „Jeśli odmówi się pacjentce wystarczająco późno i nie wskaże innego lekarza lub placówki, zabieg stanie się już nielegalny” wskazuje jeden kierunek po spełnieniu warunku."
+    ]
+   }
+  },
+  {
+   "quote": "Bo liczba aborcji wykonywanych poza szpitalami dzięki tak stosowanej „klauzuli sumienia” raczej nie zmaleje.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Po wyroku dotyczącym klauzuli sumienia liczba aborcji wykonywanych w Polsce poza szpitalami prawdopodobnie nie spadnie.",
+   "topic": "polska-aborcje-poza-szpitalami",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "raczej nie zmaleje",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Liczba aborcji wykonywanych w Polsce poza szpitalami."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Teza określa kierunek zmiany liczby zabiegów, choć dla podziemia dostępne mogą być tylko szacunki."
+    ],
+    "termin": [
+     false,
+     "Nie określono przedziału czasu."
+    ],
+    "kierunek": [
+     true,
+     "Sformułowanie „raczej nie zmaleje” wskazuje jeden kierunek."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

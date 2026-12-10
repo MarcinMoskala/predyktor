@@ -1,0 +1,126 @@
+{
+ "sourceId": "f706b7b9d7831d161d93",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.85,
+ "notes": "Felieton polemiczny. Dymek cytuje Tomasza Wróblewskiego, wskazuje, z czym się zgadza, i ironicznie opisuje koszty reform.",
+ "statements": [
+  {
+   "quote": "Zgoda też, że to, co może czekać Ukrainę, to „puszczenie tego bez tych wszystkich regulacji, bez tego socjalu”.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Ukrainę może czekać liberalizacja rynku połączona z ograniczeniem regulacji i osłon socjalnych.",
+   "topic": "ukraina-liberalizacja-rynku",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "Zgoda też, że to, co może czekać Ukrainę",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Mowa o ukraińskim rynku i polityce socjalnej."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Zmiany regulacji i świadczeń można ustalić na podstawie przyjętych reform."
+    ],
+    "termin": [
+     false,
+     "Nie podano terminu reform."
+    ],
+    "kierunek": [
+     false,
+     "Liberalizacja jest jedynie dopuszczoną możliwością."
+    ]
+   }
+  },
+  {
+   "quote": "Międzynarodowy Fundusz Walutowy pospieszy z zasugerowaniem kilku, reszta zasugeruje się sama.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Międzynarodowy Fundusz Walutowy wkrótce zaleci Ukrainie działania wymagające wyrzeczeń.",
+   "topic": "ukraina-zalecenia-mfw",
+   "type": "prognoza",
+   "horizon": "wkrótce",
+   "certainty": "wysoka",
+   "certaintyWords": "pospieszy z zasugerowaniem kilku",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Fundusz ma przedstawić Ukrainie zalecenia."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić, czy zalecenia Funduszu obejmą środki oszczędnościowe."
+    ],
+    "termin": [
+     false,
+     "„Pospieszy” sugeruje bliskość, bez określenia daty."
+    ],
+    "kierunek": [
+     true,
+     "Zalecenia są przedstawione jako spodziewane działanie Funduszu."
+    ]
+   }
+  },
+  {
+   "quote": "Im dłużej potrwa ukraińska destabilizacja, tym szybciej uwolni się ukraiński rynek.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Im dłużej utrzyma się destabilizacja Ukrainy, tym szybciej będzie liberalizowany jej rynek.",
+   "topic": "ukraina-liberalizacja-rynku",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "Im dłużej potrwa ukraińska destabilizacja, tym szybciej",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Długość kryzysu na Ukrainie i tempo liberalizacji jej rynku."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak miary tempa liberalizacji oraz punktu porównania."
+    ],
+    "termin": [
+     false,
+     "Nie określono długości kryzysu."
+    ],
+    "kierunek": [
+     true,
+     "Felieton wskazuje jeden kierunek zależności."
+    ]
+   }
+  },
+  {
+   "quote": "Trochę szkoda, że Ukraina uwolni się przy tym od balastu Krymu i kilku innych rzeczy.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W toku destabilizacji i liberalizacji rynku Ukraina poniesie dalsze straty poza utratą Krymu.",
+   "topic": "ukraina-straty-kryzys",
+   "type": "ostrzezenie",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "uwolni się przy tym od balastu Krymu i kilku innych rzeczy",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Podmiotem jest Ukraina, ale dalszych strat nie nazwano."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie sprecyzowano, co jeszcze Ukraina utraci."
+    ],
+    "termin": [
+     false,
+     "Nie podano terminu dalszych strat."
+    ],
+    "kierunek": [
+     true,
+     "Ironia służy wyrażeniu oczekiwania dalszych strat."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

@@ -1,0 +1,118 @@
+[
+  {
+    "id": "wojczal-referendum-kurdystan-2017",
+    "found": true,
+    "verdict": "tak",
+    "detail": "Pełny RSS pobrany 18.09.2017 o 00:23:02.981 UTC zawiera dosłowną prognozę z karty. Autor przechodzi od zapowiedzianego terminu i odrzucenia próśb o odroczenie do własnej oceny, że referendum prawdopodobnie odbędzie się we wrześniu. Potwierdzeniem jest przeprowadzenie głosowania 25 września. Karta nie dotyczy ogłoszenia niepodległości. Wstęp o sytuacji po walkach z ISIS oraz wykaz trzech źródeł na końcu zgadzają się z wersją korpusową. W dzisiejszym tekście między podpisem a wykazem źródeł pojawia się apel o skomentowanie i udostępnienie, którego nie ma w RSS. Datowanie opiera się na odczytanym dzisiaj rekordzie agregatora i jego opisanym sposobie oznaczania aktualizacji. Brak pola recrawled oznacza brak zarejestrowanej aktualizacji. Feedly nie dostarcza podpisanego archiwum wszystkich dawnych wersji.",
+    "sources": [
+      {
+        "url": "https://cloud.feedly.com/v3/entries/zPO4cucc4M4ZpMoF6OnU4taRkgkOgCPpARzadIb3ppw%3D_15e925dee45%3A1c5f10d%3A64bea9a6",
+        "note": "Publiczny GET dla niezmiennego identyfikatora. Jedyny element odpowiedzi zawiera tekst w content.content. crawled 2017-09-18T00:23:02.981Z, brak pól recrawled, updateCount i updated. Oryginalne bajty w feedly-285.json. SHA-256 c5983d93619fe0c87acf0bcd9f50335633c76cd15a09eef5231b33eb7d773e8d."
+      },
+      {
+        "url": "https://docs.feedly.com/reference/entries-api",
+        "note": "Specyfikacja wskazuje, że crawled jest niezmiennym czasem przetworzenia przez agregator, recrawled śladem późniejszego przetworzenia i aktualizacji przez Feedly, a published i updated datami pochodzącymi z kanału wydawcy."
+      },
+      {
+        "url": "https://cloud.feedly.com/v3/streams/contents?streamId=feed%2Fhttp%3A%2F%2Fwww.krzysztofwojczal.pl%2Ffeed%2F&ranked=oldest&count=3&newerThan=1505516400000",
+        "note": "W historycznym kanale HTTP odszukaj wpis o originId kończącym się ?p=285, następnie pobierz jego id przez Entries API."
+      },
+      {
+        "url": "https://public-api.wordpress.com/wp/v2/sites/krzysztofwojczal.pl/posts/285?_fields=id,date,modified,link",
+        "note": "Datowanie wpisu przez WordPress, niezależne od niego oznaczenie pobrania jest w Feedly."
+      },
+      {
+        "url": "https://niepoprawni.pl/blog/krzysztof-wojczal/kurdowie-chca-niepodleglosci-juz",
+        "note": "Odsyłacz autora z 18 września potwierdza wczesny obieg artykułu."
+      },
+      {
+        "url": "https://web.archive.org/web/20170924000121/http://www.krzysztofwojczal.pl:80/polityka/swiatowa/hiszpania/katalonia-vs-hiszpania-wojna-niemozliwa-wygrania-dla-zadnej-ze-stron-analiza/",
+        "note": "Kopia innej strony bloga z 24 września zawiera tytuł i odnośnik, bez badanego zdania."
+      },
+      {
+        "url": "https://iraq.un.org/en/214587-briefing-security-council-srsg-iraq-j%C3%A1n-kubi%C5%A1-new-york-22-november-2017-prepared",
+        "note": "Przedstawiciel ONZ potwierdza referendum z 25 września 2017 r."
+      }
+    ]
+  },
+  {
+    "id": "wojczal-hiszpania-wczesniejsze-wybory",
+    "found": true,
+    "verdict": "tak",
+    "detail": "Pełny RSS z 11.02.2019, 09:55:59.644 UTC, zawiera dosłowne zdanie o prawdopodobnej konieczności przyspieszonych wyborów. Autor wskazuje impas przy budżecie na 2019 r. i możliwość uzyskania poparcia ugrupowań katalońskich. Wyraźny kontekst wyznacza cykl polityczny, mimo że zdanie nie zawiera dnia ani miesiąca. Premier ogłosił wybory 15 lutego, następnie ukazał się dekret. Początek wersji RSS i korpusowej jest zgodny (grudniowe protesty i negocjacje Sáncheza). Obie kończą się podpisem autora i tymi samymi trzema odsyłaczami, po których tylko RSS dodaje stopkę wskazującą źródło. Datowanie opiera się na odczytanym dzisiaj rekordzie agregatora i jego opisanym sposobie oznaczania aktualizacji. Brak pola recrawled oznacza brak zarejestrowanej aktualizacji. Feedly nie dostarcza podpisanego archiwum wszystkich dawnych wersji.",
+    "sources": [
+      {
+        "url": "https://cloud.feedly.com/v3/entries/zPO4cucc4M4ZpMoF6OnU4taRkgkOgCPpARzadIb3ppw%3D_168dbfc1e1c%3A15ea5ee%3A3a104d3b",
+        "note": "Publiczny GET dla niezmiennego identyfikatora. Jedyny element odpowiedzi zawiera tekst w content.content. crawled 2019-02-11T09:55:59.644Z, brak pól recrawled, updateCount i updated. Oryginalne bajty w feedly-1171.json. SHA-256 be284e7b1db6d54cc56fce5b64564ac23d003507d67a0b865192318ebd1c398c."
+      },
+      {
+        "url": "https://docs.feedly.com/reference/entries-api",
+        "note": "Specyfikacja wskazuje, że crawled jest niezmiennym czasem przetworzenia przez agregator, recrawled śladem późniejszego przetworzenia i aktualizacji przez Feedly, a published i updated datami pochodzącymi z kanału wydawcy."
+      },
+      {
+        "url": "https://cloud.feedly.com/v3/streams/contents?streamId=feed%2Fhttp%3A%2F%2Fwww.krzysztofwojczal.pl%2Ffeed%2F&ranked=oldest&count=3&newerThan=1549670400000",
+        "note": "W historycznym kanale HTTP odszukaj wpis o originId kończącym się ?p=1171, następnie pobierz jego id przez Entries API."
+      },
+      {
+        "url": "https://public-api.wordpress.com/wp/v2/sites/krzysztofwojczal.pl/posts/1171?_fields=id,date,modified,link",
+        "note": "Datowanie wpisu przez WordPress, niezależne od niego oznaczenie pobrania jest w Feedly."
+      },
+      {
+        "url": "https://www.lamoncloa.gob.es/lang/en/presidente/intervenciones/Paginas/2019/20190215sanchezconference.aspx",
+        "note": "Ogłoszenie przez premiera terminu wyborów 15 lutego 2019 r."
+      },
+      {
+        "url": "https://www.boe.es/eli/es/rd/2019/03/04/129",
+        "note": "Dekret z 4 marca 2019 r., opublikowany 5 marca. Art. 1 rozwiązuje obie izby, art. 2 zarządza wybory na 28 kwietnia."
+      }
+    ]
+  },
+  {
+    "id": "dymek-pensylwania-usa-2020",
+    "found": false,
+    "verdict": "brak potwierdzenia cytatu sprzed wyniku",
+    "detail": "W Interii znajduje się podpisany, datowany 28.10.2020 o 13:06:53 +01:00 pełny przedruk. W odpowiednim akapicie autor nazywa Pensylwanię kluczową i pisze, że tam „może się rozstrzygnąć wynik”. Nie ma w nim zdania, które uznaje wygraną w kraju przez zwycięzcę stanu za prawdopodobną, ani danych modelu 84%/96%. To istotnie słabsza teza. Substack oznacza późniejszy tekst jako rozszerzoną i zaktualizowaną wersję. Ścisłe zdanie jest w obecnym artykule. API podaje post_date 01.11.2020 07:00:11.835 UTC i updated_at 26.01.2023 11:20:00.215 UTC, bez wykazu zmian badanego akapitu. Wayback z 06.11.2020 ma tytuł i odsyłacz, a pobrany kod nie zawiera akapitu o Pensylwanii. Pod bezpośrednim adresem wpisu zapytanie do CDX z filtrem 200 zwróciło pustą tablicę. Historyczny katalog Feedly dla HTTPS zwraca jako najstarszy wpis wydanie z marca 2022 r. Sprawdzono indeksy Common Crawl CC-MAIN-2020-45 i 2020-50 dla dymek.substack.com oraz Arquivo.pt dla adresu wpisu, bez trafień. Wynik wyborczy jest zgodny z rozszerzonym zdaniem, ale datowania tej wersji przed głosowaniem nie udało się potwierdzić.",
+    "sources": [
+      {
+        "url": "https://dymek.substack.com/p/trump-biden-wybory-usa-robotnicy",
+        "note": "Aktualna wersja z cytatem i autorskim oznaczeniem rozszerzenia pierwodruku."
+      },
+      {
+        "url": "https://dymek.substack.com/api/v1/posts/trump-biden-wybory-usa-robotnicy",
+        "note": "Publiczne metadane Substack z datą publikacji oraz późniejszą datą aktualizacji."
+      },
+      {
+        "url": "https://wydarzenia.interia.pl/zagranica/news-co-sie-stalo-z-partia-ludu,nId,4820720",
+        "note": "Datowany przedruk podpisany przez Jakuba Dymka. Różnicę widać w akapicie po wyjaśnieniu, jak upadają zakłady pracy w miasteczkach."
+      },
+      {
+        "url": "https://www.tygodnikprzeglad.pl/wp-content/uploads/2020/10/e-przeglad-44-2020-s-1-19.pdf#page=4",
+        "note": "Publiczna próbka wydawcy datuje nr 44 na 26.10–01.11.2020, w spisie wskazuje początek artykułu na s. 28. Próbka kończy się przed artykułem."
+      },
+      {
+        "url": "https://www.tygodnikprzeglad.pl/wydanie/2020/43-2020/",
+        "note": "Spis nr 43 ma inny tekst Dymka o ówczesnej kampanii. W spisach 42 i 43 brak tytułu z nr 44."
+      },
+      {
+        "url": "https://www.tygodnikprzeglad.pl/wydanie/2020/42-2020/",
+        "note": "Spis wcześniejszego numeru 42."
+      },
+      {
+        "url": "https://web.archive.org/web/20201106153105id_/https://dymek.substack.com/archive",
+        "note": "Archiwum publikacji z 6 listopada o 15:31:05 UTC zachowuje tytuł i URL. To zapis po zamknięciu lokali 3 listopada."
+      },
+      {
+        "url": "https://web.archive.org/cdx/search/cdx?url=dymek.substack.com%2Fp%2Ftrump-biden-wybory-usa-robotnicy&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&limit=4",
+        "note": "Zapytanie o pełny adres artykułu."
+      },
+      {
+        "url": "https://cloud.feedly.com/v3/streams/contents?streamId=feed%2Fhttps%3A%2F%2Fdymek.substack.com%2Ffeed&ranked=oldest&count=1",
+        "note": "Najstarszy rekord dostępny w publicznym kanale autora w Feedly."
+      },
+      {
+        "url": "https://www.archives.gov/electoral-college/2020",
+        "note": "Wynik Kolegium Elektorów 306–232 dla Bidena i 20 elektorów Pensylwanii dla Bidena."
+      }
+    ]
+  }
+]

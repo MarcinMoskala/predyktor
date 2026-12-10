@@ -1,0 +1,27 @@
+# Krzysztof Wojczal — pokrycie archiwum
+
+Na 1 grudnia 2026 r. indeks obejmuje 338 adresów i 233 pliki tekstowe. Najstarsza zapisana publikacja pochodzi z 26 marca 2017 r., najnowsza z 26 stycznia 2026 r. Status `public_text` ma 231 pozycji, `partial` mają 2, `metadata` ma 9, a `excluded` ma 96. Każdy rekord z plikiem zawiera jego ścieżkę i sumę SHA-256.
+
+| Źródło i zakres | Co znaleziono |
+| --- | --- |
+| [Blog autorski — mapa wpisów](https://www.krzysztofwojczal.pl/post-sitemap.xml) i [publiczny katalog WordPress.com](https://public-api.wordpress.com/wp/v2/sites/krzysztofwojczal.pl/posts?per_page=1) | Zbiory 262 adresów wpisów z mapy i z dziewięciu stron API są identyczne po odrzuceniu strony głównej z mapy. Pobrano 187 pełnych artykułów, angielski przekład jednego z nich i część jednego artykułu. Zarejestrowano też 60 nagrań z opisem, 6 wpisów książkowych, organizacyjnych lub beletrystycznych, 3 teksty gości oraz 4 odsyłacze do BitHub. |
+| [Strony statyczne bloga](https://public-api.wordpress.com/wp/v2/sites/krzysztofwojczal.pl/pages?per_page=30) i poprzednie wersje serwisu | Przejrzano tytuły i funkcję 21 stron statycznych. Zachowano dwa komentarze autora do lektur, o Władysławie Studnickim i książce Davida E. Murphy’ego. Poza obecną mapą znaleziono dwa dawne wpisy w kategorii wideo, potwierdzone kopiami z 2022 r. Ich adresy archiwalne podano w indeksie. |
+| [Profil Niepoprawni.pl](http://niepoprawni.pl/blogi/krzysztof-wojczal) | Sprawdzono dwie strony profilu, podpis i datę na każdej z 35 publikacji. Pobrano wszystkie 35. Spośród nich 16 ma potwierdzoną równoległą wersję na blogu, 17 to krótkie autorskie komentarze z odsyłaczami, a 2 to osobne wpisy bez rozpoznanego odpowiednika. Przypisania równoległych wydań oparto na pokryciu tekstu i wskazaniach autora. |
+| [BitHub](https://bithub.pl/author/krzysztof-wojczal/) i [Nowy Ład](https://nlad.pl/author/krzysztof-wojczal/) | Profile wydawców wykazały odpowiednio 3 i 1 podpisany artykuł. Pobrano wszystkie cztery. Wpisy na blogu zapowiadające artykuły BitHub odsyłają w indeksie do właściwych tekstów. Wywiad BitHub podpisał Albert Kiciński. |
+| [BiznesAlert](https://biznesalert.pl/author/kwojczal/) i [Instytut Spraw Obywatelskich](https://instytutsprawobywatelskich.pl/ludzie/krzysztof-wojczal/) | Zachowano oznaczony jako fragment przedruk odezwy, której pełny tekst jest na blogu, oraz dwa pisemne wywiady przypisane przez wydawców także Wojczalowi. Wywiady znajdują się w katalogu `rozmowy`, a rekordy podają nazwiska prowadzących. Podcast opisano osobno. |
+| Prawica.net | W pięciu artykułach Wojczal podał wcześniejszą datę publikacji oraz adres w dawnym serwisie. Te wydania figurują jako metadane z odesłaniem do zachowanej wersji blogowej. Domena zmieniła przeznaczenie. Cztery wskazane przez Wayback kopie adresów numerycznych wyświetlają informację o wygaśnięciu domeny. Dla piątego adresu usługa dostępności nie zwróciła kopii. |
+| [Autorski wykaz wystąpień w mediach](https://www.krzysztofwojczal.pl/w-mediach/) i [raport Instytutu Nowej Europy](https://ine.org.pl/rok-obaw-i-nadziei-co-czeka-europe-w-2023-raport/) | W osobnych rekordach odnotowano zweryfikowane odsyłacze do materiałów innych redakcji, w których Wojczal był rozmówcą lub cytowanym ekspertem. Tekst rozmowy w raporcie INE obejmuje strony 38–41, pytania zadaje Michał Banasiak. |
+
+## Jak czytać pliki
+
+Pliki UTF-8 zawierają tekst, nagłówki, listy i tekstowe podpisy publikacji. Indeks podaje tytuł, podpis, datę wydania i adres. Pliki przedstawiają dostępną wersję treści. Tam, gdzie wydawca udostępnia datę ostatniej modyfikacji, pole `modified` odróżnia ją od daty publikacji. Dla oceny prognozy sformułowanej przed wydarzeniem warto niezależnie ustalić brzmienie ówczesnego wydania. Wykresy, mapy, grafiki i pliki dźwiękowe pozostają u wydawców.
+
+Przy liczeniu niezależnych prognoz pomocne są pola `parallel_publication`, `translation_of`, `excerpt_of` i `related_url` lub `related_urls`. Pola `author_role` oraz `speaker` rozróżniają wypowiedź rozmówcy i autorstwo redakcyjne. W blogowym wpisie przypisanym przez CMS Wojczalowi właściwego autora, Jarosława Wolskiego, wskazuje wstęp. Dwie kolejne gościnne analizy podpisał Bolesław Wójtowicz.
+
+Dwa zapisy są częściowe. BiznesAlert wydrukował fragment odezwy i odesłał do pełnej wersji na blogu. W artykule blogowym opublikowanym 25 lutego 2022 r., z wyrażeniem „Poradnik-krok po kroku” w tytule, plik zachowuje analizę polityczną i podsumowanie, a pominięcie sekwencji proponowanych działań zbrojnych oznaczono w tekście.
+
+## Kontrola i granice zakresu
+
+Sprawdzono unikalność adresów, obecność każdego pliku wskazanego w indeksie, kompletność numerów stron API, kodowanie UTF-8 i sumy kontrolne. Dla pełnych tekstów bloga użyto osobnego pola treści publikacji udostępnianego przez wydawcę. Na stronach HTML wybrano treść wpisu z pominięciem komentarzy czytelników. W plikach z Niepoprawni.pl zachowano oryginalną długość danego wpisu, także gdy autor zamieścił krótką zapowiedź i link do obszerniejszej analizy.
+
+Kompletność można potwierdzić dla dwóch profili blogowych i wymienionych katalogów autorskich wydawców. Zakres poza tymi katalogami opiera się na odsyłaczach autora, przypisaniach wydawców i wyszukiwaniu. Niewskazane teksty prasowe, usunięte publikacje bez dostępnej kopii, wszystkie wtórne przedruki oraz całość wystąpień medialnych pozostają poza potwierdzonym obszarem pokrycia.

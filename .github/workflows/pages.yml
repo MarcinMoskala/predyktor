@@ -1,0 +1,39 @@
+# Po każdym pushu na main buduje statyczną kopię strony i publikuje ją na gałęzi gh-pages
+# (GitHub Pages: Settings → Pages → Deploy from a branch → gh-pages / root).
+name: Strona na GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Dane strony (obejmuje analityków dodanych w pull requestach)
+        run: python3 scripts/zbuduj.py
+      - name: Eksport statyczny
+        run: scripts/eksport_statyczny.sh out-pages
+      - name: Publikacja na gh-pages
+        run: |
+          cd out-pages
+          git init -q -b gh-pages
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -qm "Strona statyczna (eksport z main ${GITHUB_SHA::7})"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages

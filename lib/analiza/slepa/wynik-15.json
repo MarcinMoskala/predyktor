@@ -1,0 +1,425 @@
+{
+ "P0421": {
+  "thesis": "Krzysztof Bosak prędzej czy później pojawi się w podcaście Dwie lewe ręce.",
+  "outcome": "otwarta",
+  "outcomeNote": "Wyszukiwanie nie wykazało odcinka z Bosakiem; podcast jest lewicowy (Dymek, Giełzak), brak terminu, więc rozstrzygnięcie otwarte.",
+  "evidence": [
+   {
+    "title": "Mają dwie lewe ręce, ale im się udało (Spider's Web)",
+    "url": "https://spidersweb.pl/plus/2024/05/dwie-lewe-rece-fenomen-lewicowego-podcastu"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.25,
+  "priorConfidence": "niska",
+  "priorContext": "W lipcu 2023 hosta zapowiadali Bosaka jako możliwego gościa, ale nie było zaproszenia ani zapowiedzi; podcast lewicowy, goście z prawicy rzadcy.",
+  "priorReference": []
+ },
+ "P0422": {
+  "thesis": "Problemy pielęgniarek i systemu zdrowia będą się zaostrzać wraz ze starzeniem się społeczeństwa i spadkiem liczby pielęgniarek.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Starzenie się Polski i luka kadrowa pielęgniarek utrzymują się jako znany trend; nie sprawdzano szczegółowych danych w tej sesji (limit wyszukiwań).",
+  "evidence": [
+   {
+    "title": "Demografia Polski (Wikipedia)",
+    "url": "https://pl.wikipedia.org/wiki/Demografia_Polski"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.85,
+  "priorConfidence": "niska",
+  "priorContext": "W 2016 r. prognozy demograficzne GUS i dane o średniej wieku pielęgniarek (ok. 50 lat) wskazywały na pogłębiającą się lukę kadrową.",
+  "priorReference": []
+ },
+ "P0423": {
+  "thesis": "Epidemia COVID-19 uderzy szczególnie mocno w gospodarki południa UE.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "W 2020 r. Włochy, Hiszpania, Grecja i Portugalia odnotowały jedne z największych spadków PKB w UE (Hiszpania ok. -10-11%, Włochy ok. -9%), powyżej średniej UE (ok. -6%). Z pamięci, bez nowego wyszukiwania.",
+  "evidence": [
+   {
+    "title": "COVID-19 recession (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/COVID-19_recession"
+   }
+  ],
+  "outcomeDate": "2020",
+  "prior": 0.8,
+  "priorConfidence": "srednia",
+  "priorContext": "W marcu 2020 r. epidemia właśnie uderzała w Włochy, a komentatorzy wskazywali na podatność gospodarek południa (turystyka, zadłużenie, słabe bufory fiskalne).",
+  "priorReference": []
+ },
+ "P0424": {
+  "thesis": "Realna zmiana kulturowa i polityczna wymaga perspektywy ok. 10 lat.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Ogólna, nieweryfikowalna uwaga o tempie zmian.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Zbyt mgliste lub warunkowe z niespełnionym warunkiem; brak tła do oszacowania.",
+  "priorReference": []
+ },
+ "P0425": {
+  "thesis": "Debata o akceptacji rozwoju zależnego dopiero przed Polską.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Nieostre sformułowanie o debacie, brak mierzalnego zdarzenia.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Zbyt mgliste lub warunkowe z niespełnionym warunkiem; brak tła do oszacowania.",
+  "priorReference": []
+ },
+ "P0426": {
+  "thesis": "Rosja może dokonać pełnoskalowej inwazji na Ukrainę na przełomie 2021/2022 (strategiczne rozwinięcie, uderzenie najpóźniej do wiosny 2022).",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Rosja rozpoczęła pełnoskalową inwazję 24 lutego 2022 r., czyli w oknie podanym w wypowiedziach (do wiosny 2022).",
+  "evidence": [
+   {
+    "title": "Russian invasion of Ukraine (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine"
+   }
+  ],
+  "outcomeDate": "2022-02-24",
+  "prior": 0.3,
+  "priorConfidence": "srednia",
+  "priorContext": "W listopadzie 2021 r. USA ostrzegały przed koncentracją wojsk rosyjskich przy Ukrainie, ale większość ekspertów uważała pełną inwazję za mniej prawdopodobną niż presję lub ograniczone działania.",
+  "priorReference": []
+ },
+ "P0427": {
+  "thesis": "USA będą wywierać nacisk na Niemcy i zmuszą je do ustępstw.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "USA wywierały presję w sprawie Nord Stream 2 (sankcje, porozumienie z lipca 2021 z gwarancjami dla Ukrainy), a po inwazji w 2022 r. Niemcy wstrzymały certyfikację gazociągu i zmieniły politykę wobec Rosji. Teza bez terminu i mierzalnego kryterium.",
+  "evidence": [
+   {
+    "title": "OSW: Deal between Germany and US on Nord Stream 2",
+    "url": "https://www.osw.waw.pl/en/publikacje/analyses/2021-07-22/deal-between-germany-and-us-nord-stream-2?page=1"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.6,
+  "priorConfidence": "niska",
+  "priorContext": "Na początku 2021 r. administracja Bidena krytykowała Nord Stream 2, ale unikała sankcji wobec Niemiec; oczekiwano kompromisu.",
+  "priorReference": [
+   {
+    "title": "OSW: Deal between Germany and US on Nord Stream 2",
+    "url": "https://www.osw.waw.pl/en/publikacje/analyses/2021-07-22/deal-between-germany-and-us-nord-stream-2?page=1",
+    "date": "2021-07-22"
+   }
+  ]
+ },
+ "P0428": {
+  "thesis": "Zachodnie państwa mogą wprowadzić restrykcje wobec imigrantów, które zmuszą część polskich emigrantów do powrotu.",
+  "outcome": "kierunek-niezgodny",
+  "outcomeNote": "Nie stwierdzono masowych przymusowych powrotów Polaków; po Brexicie większość uzyskała status osiedlenia, powroty miały głównie charakter dobrowolny. Brak własnego wyszukiwania w tej sprawie.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": 0.08,
+  "priorConfidence": "niska",
+  "priorContext": "W 2021 r. Polacy w UE mieli swobodę przepływu, a w Wielkiej Brytanii program EU Settlement Scheme; restrykcyjny scenariusz był mało prawdopodobny.",
+  "priorReference": []
+ },
+ "P0429": {
+  "thesis": "W 2027 r. UE będzie wyglądać zupełnie inaczej albo przestanie istnieć.",
+  "outcome": "otwarta",
+  "outcomeNote": "Rok 2027 jeszcze nie nadszedł (stan: grudzień 2026); UE istnieje, rozszerza się i przechodzi zmiany (m.in. po zmianie władzy na Węgrzech w kwietniu 2026), ale brak jasnego kryterium „zupełnie inaczej”.",
+  "evidence": [
+   {
+    "title": "Hungarian PM Orbán ousted (PBS)",
+    "url": "https://www.pbs.org/newshour/world/hungarian-prime-minister-viktor-orban-ousted"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.2,
+  "priorConfidence": "niska",
+  "priorContext": "W 2017 r. po Brexicie i kryzysach UE część komentatorów mówiła o rozpadzie, lecz konsensus ekspertów był, że UE przetrwa w zmienionej formie.",
+  "priorReference": []
+ },
+ "P0430": {
+  "thesis": "Amy Coney Barrett, jeśli dożyje, zasiądzie w Sądzie Najwyższym jeszcze 48-50 lat.",
+  "outcome": "otwarta",
+  "outcomeNote": "Barrett nadal zasiada w Sądzie Najwyższym (stan na koniec 2026); horyzont 48-50 lat daleko poza datą oceny.",
+  "evidence": [
+   {
+    "title": "Amy Coney Barrett (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Amy_Coney_Barrett"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.8,
+  "priorConfidence": "srednia",
+  "priorContext": "W grudniu 2020 r. Barrett (ur. 1972) była świeżo zatwierdzona na dożywotnią kadencję; sędziowie zwykle służą do późnego wieku, choć 48-50 lat byłoby wyjątkowo długo.",
+  "priorReference": []
+ },
+ "P0431": {
+  "thesis": "Inicjatywa Trójmorza może być używana przez USA do równoważenia Niemiec i kontrowania Rosji, a w przyszłości Chin.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "USA angażują się w Trójmorze przez projekty energetyczne (szczyt w Dubrowniku, kwiecień 2026, 'Trump Peace Pipelines Framework', eksport LNG), co służy ograniczeniu wpływu Rosji; teza modalna, bez terminu.",
+  "evidence": [
+   {
+    "title": "Secretary Wright Signs Agreements To Grow American LNG Exports (DOE)",
+    "url": "https://www.energy.gov/articles/secretary-wright-signs-agreements-grow-american-lng-exports-advances-trump-peace-pipelines"
+   }
+  ],
+  "outcomeDate": "2026-04",
+  "prior": 0.55,
+  "priorConfidence": "niska",
+  "priorContext": "W 2019 r. USA (Pompeo, Perry) wspierały Trójmorze deklaracjami i LNG, lecz zaangażowanie miało charakter symboliczny.",
+  "priorReference": []
+ },
+ "P0432": {
+  "thesis": "Ograniczenie się do polskich agencji i rzetelnych portali zwiększy odporność na dezinformację.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa ocena/postulat, nieweryfikowalna.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Zbyt mgliste lub warunkowe z niespełnionym warunkiem; brak tła do oszacowania.",
+  "priorReference": []
+ },
+ "P0433": {
+  "thesis": "Wojna na Ukrainie zapoczątkuje długi okres destabilizacji (ceny surowców, protekcjonizm, rywalizacja o energię i żywność).",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Po 2022 r. nastąpiły kryzys energetyczny, rosnący protekcjonizm i cła, napięcia wokół Hormuzu w 2026 r., dyskusja o petroyuanie i fragmentacja ładu; trend zgodny z tezą, choć bez twardego terminu.",
+  "evidence": [
+   {
+    "title": "What is petrodollar/petroyuan (Fortune, 2026)",
+    "url": "https://fortune.com/2026/04/07/what-is-petrodollar-petroyuan-saudi-china-dollar-strength/"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.65,
+  "priorConfidence": "srednia",
+  "priorContext": "W kwietniu 2022 r. ceny energii i żywności gwałtownie rosły, a analitycy ostrzegali przed deglobalizacją, choć nie było pewne, czy będzie to trwały trend.",
+  "priorReference": []
+ },
+ "P0434": {
+  "thesis": "Polska zmieni zasady finansowania samorządów lub zwiększy ich wsparcie finansowe.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Ustawa z 1 października 2024 r. o dochodach JST weszła w życie 25 października 2024 r. (reforma od 2025 r.), a nowelizacja na 2026 r. gwarantuje wzrost dochodów samorządów o 4-10 proc.",
+  "evidence": [
+   {
+    "title": "Reforma dochodów JST z pozytywną opinią samorządów (prawo.pl)",
+    "url": "https://www.prawo.pl/samorzad/reforma-dochodow-jst-z-pozytywna-opinia-samorzadow,528665.html"
+   },
+   {
+    "title": "Samorządy z historyczną nadwyżką (Bankier)",
+    "url": "https://www.bankier.pl/wiadomosc/Samorzady-z-historyczna-nadwyzka-Reforma-przyniosla-1-8-mld-zl-9140489.html"
+   }
+  ],
+  "outcomeDate": "2024-10-25",
+  "prior": 0.75,
+  "priorConfidence": "srednia",
+  "priorContext": "W marcu 2024 r. rząd Tuska zapowiadał reformę finansów JST, a samorządy naciskały na zmiany po Polskim Ładzie.",
+  "priorReference": []
+ },
+ "P0435": {
+  "thesis": "Jeśli Węgry opuszczą UE lub zostaną wyrzucone, stracą przewagi swojego projektu transportowego.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunek (wyjście Węgier z UE) nie zaszedł.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Zbyt mgliste lub warunkowe z niespełnionym warunkiem; brak tła do oszacowania.",
+  "priorReference": []
+ },
+ "P0436": {
+  "thesis": "Gdyby powstała oś Paryż-Berlin-Moskwa, hegemonia USA by się rozpadła.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunek (oś Paryż-Berlin-Moskwa) nie zaszedł.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Zbyt mgliste lub warunkowe z niespełnionym warunkiem; brak tła do oszacowania.",
+  "priorReference": []
+ },
+ "P0437": {
+  "thesis": "Nowy Jedwabny Szlak przez Azję Środkową wzmocni gospodarczo i politycznie państwa regionu.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Zbyt ogólne, brak kryterium i terminu; nie weryfikowano.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Zbyt mgliste lub warunkowe z niespełnionym warunkiem; brak tła do oszacowania.",
+  "priorReference": []
+ },
+ "P0438": {
+  "thesis": "Polska w ciągu 25 lat (do ok. 2044 r.) powinna mieć zdolność zbudowania najsilniejszej armii Europy kontynentalnej.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Polska wydaje ok. 4,5-4,8% PKB na obronę (najwięcej w NATO), armia liczy ok. 215-225 tys. żołnierzy, a rząd deklaruje, że do 2030 r. będzie największa w Europie; termin 2044 jeszcze nie minął.",
+  "evidence": [
+   {
+    "title": "Polish Army Set to be Largest in Europe (Jamestown)",
+    "url": "https://jamestown.org/polish-army-set-to-be-largest-in-europe/"
+   },
+   {
+    "title": "European defence spending: Poland spends larger share of GDP than US (Euronews)",
+    "url": "https://www.euronews.com/business/2026/06/17/european-defence-spending-poland-spends-larger-share-of-gdp-than-us"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.25,
+  "priorConfidence": "srednia",
+  "priorContext": "W 2019 r. Polska wydawała ok. 2% PKB, a armia liczyła ok. 120 tys.; Niemcy i Francja miały większe potencjały, ambicja Polski była odległa.",
+  "priorReference": []
+ },
+ "P0439": {
+  "thesis": "Wyrzutnie Grom/Piorun posłużą do wystrzeliwania pocisków z elektroniką neutralizującą amunicję krążącą.",
+  "outcome": "otwarta",
+  "outcomeNote": "Nie znaleziono informacji o takim zastosowaniu; brak terminu.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": 0.08,
+  "priorConfidence": "niska",
+  "priorContext": "W 2021 r. Piorun był przeciwlotniczym zestawem rakietowym; koncepcja pocisków walki elektronicznej była spekulacją.",
+  "priorReference": []
+ },
+ "P0440": {
+  "thesis": "Jeśli szlak jedwabny pójdzie przez Azję Środkową, kapitał popłynie tam kosztem Syberii.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Nieweryfikowalna warunkowa teza makroekonomiczna.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Zbyt mgliste lub warunkowe z niespełnionym warunkiem; brak tła do oszacowania.",
+  "priorReference": []
+ },
+ "P0441": {
+  "thesis": "Modernizacja Leopardów do 2PL potrwa tak długo, że Wilk powstanie szybciej (w 10-15 lat).",
+  "outcome": "kierunek-niezgodny",
+  "outcomeNote": "Program Leopard 2PL spóźniony, ale ma się zakończyć w 2027 r. (ok. 6 lat po terminie), czyli znacznie szybciej niż 10-15 lat; nie znaleziono dowodu, że Wilk powstał, a Polska kupiła K2 i Abramsy.",
+  "evidence": [
+   {
+    "title": "Leopard 2PL (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Leopard_2PL"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.15,
+  "priorConfidence": "niska",
+  "priorContext": "W 2021 r. program 2PL miał opóźnienia, a Wilk istniał tylko jako koncepcja w planie modernizacji technicznej.",
+  "priorReference": []
+ },
+ "P0442": {
+  "thesis": "Arabia Saudyjska może porzucić dolara i rozliczać ropę w juanie lub złocie, co wywoła efekt domina.",
+  "outcome": "kierunek-niezgodny",
+  "outcomeNote": "Ropa saudyjska nadal rozliczana głównie w dolarach; S&P wskazuje na niewielki postęp juana, choć rozwija się infrastruktura (swap 2023, mBridge). Brak efektu domina.",
+  "evidence": [
+   {
+    "title": "Saudi China ties and renminbi-based oil trade (S&P Global)",
+    "url": "https://www.spglobal.com/en/research-insights/special-reports/saudi-china-ties-and-renminbi-based-oil-trade"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.07,
+  "priorConfidence": "srednia",
+  "priorContext": "W 2019 r. Arabia Saudyjska pozostawała ściśle związana z USA, a dolar dominował w rozliczeniach ropy.",
+  "priorReference": []
+ },
+ "P0443": {
+  "thesis": "Jeśli reżim Asada upadnie, Iran będzie musiał bronić się przed Zachodem na własnym terytorium.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Asad upadł 8 grudnia 2024 r.; w czerwcu 2025 r. Izrael i USA zaatakowały irańskie terytorium (wojna 12-dniowa), a w 2026 r. doszło do kolejnych uderzeń USA. Związek przyczynowy luźny, ale warunek i skutek zaszły.",
+  "evidence": [
+   {
+    "title": "One year since the fall of Bashar al-Assad (Al Jazeera)",
+    "url": "https://www.aljazeera.com/news/2025/12/8/one-year-since-the-fall-of-bashar-al-assad-a-timeline"
+   },
+   {
+    "title": "Twelve-Day War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Twelve-Day_War"
+   }
+  ],
+  "outcomeDate": "2025-06-13",
+  "prior": 0.4,
+  "priorConfidence": "niska",
+  "priorContext": "W 2019 r. Asad wygrywał wojnę domową przy wsparciu Rosji i Iranu; jego upadek był mało prawdopodobny, a skutek dla Iranu niepewny.",
+  "priorReference": []
+ },
+ "P0444": {
+  "thesis": "Jeśli Polska nie przeprowadzi głębokiej reformy wojska, będzie za późno.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Postulat/ostrzeżenie bez terminu i kryterium.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Zbyt mgliste lub warunkowe z niespełnionym warunkiem; brak tła do oszacowania.",
+  "priorReference": []
+ },
+ "P0445": {
+  "thesis": "Dolar i gospodarka USA przejdą „weryfikację” (kryzys zadłużenia).",
+  "outcome": "otwarta",
+  "outcomeNote": "Dług USA wzrósł powyżej 36 bln USD, ale nie doszło do kryzysu zadłużenia ani utraty roli dolara; brak terminu.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": 0.2,
+  "priorConfidence": "niska",
+  "priorContext": "W 2019 r. dług publiczny USA rósł, lecz dolar był silny, a rynki nie sygnalizowały kryzysu.",
+  "priorReference": []
+ },
+ "P0446": {
+  "thesis": "Ani USA, ani UE nie zastąpią Polski w grze o obszary buforowe między Polską a Rosją.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Zbyt ogólne, brak kryterium.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Zbyt mgliste lub warunkowe z niespełnionym warunkiem; brak tła do oszacowania.",
+  "priorReference": []
+ },
+ "P0447": {
+  "thesis": "Możliwy jest podział świata na dwa światy cyfrowe, chiński i proamerykański.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Od 2022 r. narasta rozdzielenie technologiczne (kontrole eksportu półprzewodników, spór o TikTok/Huawei), choć pełny podział nie nastąpił; teza modalna.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": 0.4,
+  "priorConfidence": "niska",
+  "priorContext": "W grudniu 2022 r. USA wprowadziły szerokie kontrole eksportu chipów do Chin, co wzmacniało scenariusz decouplingu.",
+  "priorReference": []
+ },
+ "P0448": {
+  "thesis": "Nawet jeśli USA stracą pomost bałtycko-czarnomorski, Rosja nie zdominuje kontynentu.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunek (utrata pomostu) nie zaszedł.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Zbyt mgliste lub warunkowe z niespełnionym warunkiem; brak tła do oszacowania.",
+  "priorReference": []
+ },
+ "P0449": {
+  "thesis": "W najbliższych latach w Afganistanie i Pakistanie będzie się dużo działo.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "W październiku 2025 r. doszło do starć na granicy, a w lutym 2026 r. Pakistan bombardował Kabul i inne miasta; minister obrony mówił o „otwartej wojnie”.",
+  "evidence": [
+   {
+    "title": "Open war: Pakistan and Afghanistan's Taliban claim major casualties (Al Jazeera)",
+    "url": "https://www.aljazeera.com/news/2026/2/27/pakistan-warplanes-bomb-kabul-as-clashes-with-afghanistan-intensify"
+   }
+  ],
+  "outcomeDate": "2026-02-27",
+  "prior": 0.9,
+  "priorConfidence": "srednia",
+  "priorContext": "W sierpniu 2021 r. talibowie przejęli Kabul; region wyglądał na niestabilny.",
+  "priorReference": []
+ },
+ "P0450": {
+  "thesis": "Gdyby kobiety zostawały w domu dzięki wolnym niedzielom i świadczeniom, nikt by nie ucierpiał.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa ocena społeczna, nieweryfikowalna.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Zbyt mgliste lub warunkowe z niespełnionym warunkiem; brak tła do oszacowania.",
+  "priorReference": []
+ }
+}

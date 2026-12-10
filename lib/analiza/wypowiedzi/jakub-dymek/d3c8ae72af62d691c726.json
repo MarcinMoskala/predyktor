@@ -1,0 +1,68 @@
+{
+ "sourceId": "d3c8ae72af62d691c726",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.24,
+ "notes": "Jakub Dymek zadaje pytania i formułuje własne uwagi. Większość prognoz o technologii i rynku mediów pochodzi z odpowiedzi Glyna Moody’ego.",
+ "statements": [
+  {
+   "quote": "Firma krytykowana za monopolizację danych inwestuje grube pieniądze w nowe niezależne publikacje, zgadzające się na korzystanie z modelu przez nią narzuconego. Szczególnie w Europie Wschodniej, gdzie trudno znaleźć inwestora, oferta Google może być kusząca.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Oferta grantów Google może przyciągać nowe niezależne media w Europie Wschodniej, gdzie trudno o innego inwestora.",
+   "topic": "google-granty-media-europa-wschodnia",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "oferta Google może być kusząca",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano ofertę Google i wydawców w Europie Wschodniej."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono skali zainteresowania ani liczby zgłoszeń."
+    ],
+    "termin": [
+     false,
+     "Brak terminu oceny zainteresowania."
+    ],
+    "kierunek": [
+     false,
+     "Atrakcyjność oferty to przypuszczenie."
+    ]
+   }
+  },
+  {
+   "quote": "Gazety takie jak „Guardian” znajdują się w wygodnym położeniu też z uwagi na popularność języka angielskiego na świecie. Nawet najznakomitsza inicjatywa medialna podjęta na przykład w Słowenii jest pozbawiona perspektyw już na starcie.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Nawet bardzo dobre słoweńskie przedsięwzięcie medialne ma niewielkie szanse uzyskać międzynarodowy zasięg porównywalny z anglojęzycznym „Guardianem”.",
+   "topic": "slowenia-media-zasieg",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "Nawet najznakomitsza; jest pozbawiona perspektyw już na starcie",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano hipotetyczną słoweńską inicjatywę i punkt odniesienia."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak progu poczytności lub innego miernika perspektyw."
+    ],
+    "termin": [
+     false,
+     "Brak okresu, w jakim inicjatywa miałaby zdobyć odbiorców."
+    ],
+    "kierunek": [
+     true,
+     "Małe szanse przedstawiono kategorycznie."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

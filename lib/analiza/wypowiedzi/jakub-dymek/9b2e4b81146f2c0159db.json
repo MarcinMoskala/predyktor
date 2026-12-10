@@ -1,0 +1,97 @@
+{
+ "sourceId": "9b2e4b81146f2c0159db",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.59,
+ "notes": "Dymek opisuje skutki cięć w Grecji. Wypowiedzi Harrisa, udziałowca spółdzielni, oznaczono myślnikami.",
+ "statements": [
+  {
+   "quote": "Lekarze i pacjentki sami odejdą z sektora publicznego lub zostaną zmuszeni, by przenieść się do prywatnego biznesu opieki zdrowotnej.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Cięcia w greckiej publicznej ochronie zdrowia spowodują przejście lekarzy i pacjentek do sektora prywatnego.",
+   "topic": "grecja-prywatna-opieka-zdrowotna",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "sami odejdą z sektora publicznego lub zostaną zmuszeni",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano osoby opuszczające grecką publiczną ochronę zdrowia."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Zmianę można obserwować w danych o zatrudnieniu i korzystaniu z opieki."
+    ],
+    "termin": [
+     false,
+     "Brak okresu obserwacji."
+    ],
+    "kierunek": [
+     true,
+     "Oba warianty prowadzą do przejścia do sektora prywatnego."
+    ]
+   }
+  },
+  {
+   "quote": "A potem te wszystkie drogie i skomplikowane zabiegi, których nie wykona już publiczny szpital, zrobi komercyjna klinika, a jej właściciel na tym zarobi.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W Grecji prywatne kliniki przejmą drogie, skomplikowane zabiegi, których publiczne szpitale przestaną udzielać, a właściciele klinik na tym zarobią.",
+   "topic": "grecja-prywatne-kliniki-zabiegi",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "zrobi komercyjna klinika, a jej właściciel na tym zarobi",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Chodzi o przeniesienie zabiegów i zysk właścicieli prywatnych klinik."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można porównać wykonywane procedury i przychody z nich w obu sektorach."
+    ],
+    "termin": [
+     false,
+     "Określono kolejność bez terminu."
+    ],
+    "kierunek": [
+     true,
+     "Przejęcie zabiegów i korzyść właścicieli przedstawiono jako spodziewany skutek."
+    ]
+   }
+  },
+  {
+   "quote": "Błyskawicznie redukowano zatrudnienie w sektorze publicznym, generując nowy typ bezrobocia: ludzi, którzy nie znajdą pracy, bo skasowano właściwie całą branżę, choćby nauczycieli języków w publicznych szkołach.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Część pracowników zwolnionych z greckiego sektora publicznego, w tym nauczyciele języków, nie znajdzie pracy ze względu na likwidację niemal całej ich branży.",
+   "topic": "grecja-bezrobocie-sektor-publiczny",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "ludzi, którzy nie znajdą pracy",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano bezrobotnych z likwidowanych branż sektora publicznego."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, po jakim czasie bez pracy należy ocenić wynik."
+    ],
+    "termin": [
+     false,
+     "Brak terminu znalezienia pracy."
+    ],
+    "kierunek": [
+     true,
+     "Brak zatrudnienia opisano kategorycznie."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

@@ -1,0 +1,29 @@
+node_modules/
+.next/
+*.tsbuildinfo
+.predyktor-local/
+out-pages/
+
+# logi i pliki zleceń Codex CLI
+lib/analiza/codex*.log.jsonl
+lib/analiza/codex-zlecenia/
+korpus/youtube/kolejka.log
+
+# Pełne teksty artykułów i transkrypcje to cudze utwory: zostają na dysku, nigdy nie trafiają do repozytorium
+korpus/**/*.txt
+!korpus/youtube/kolejka-*.txt
+!korpus/youtube/*/*-lista.txt
+korpus/youtube/*/*.json
+!korpus/youtube/*/index.json
+!korpus/youtube/*/wybor*.json
+korpus/*/materialy.json
+korpus/audyt60/wersje-nowych/
+korpus/audyt60/feedly-1171.json
+korpus/audyt60/feedly-1213.json
+korpus/audyt60/feedly-285.json
+
+__pycache__/
+.env*
+
+# porcje audytu odtwarza scripts/audyt.py; wyniki i mapy są w repozytorium
+lib/analiza/audyt*/porcja-*.txt

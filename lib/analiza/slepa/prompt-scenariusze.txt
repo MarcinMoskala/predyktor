@@ -1,0 +1,10 @@
+Zadanie: grupowanie predykcji jednego analityka w SCENARIUSZE.
+
+Plik {WEJSCIE} zawiera wszystkie predykcje jednego analityka, po jednej w linii:
+id | data pierwszej wypowiedzi | wynik | temat | tytuł | teza
+
+Problem: analityk opisujący jeden spójny scenariusz (np. „Rosja napadnie na Ukrainę: najpierw uderzy z Białorusi, potem zajmie Kijów, Zachód nałoży sankcje”) bywa rozbity na kilka osobnych predykcji. Wtedy jeden trafny lub chybiony scenariusz liczy się wielokrotnie. Chcemy, by każdy scenariusz ważył tyle co jedna prognoza.
+
+Połącz w jeden scenariusz TYLKO predykcje, które są elementami tej samej, jednej wizji przyszłości wypowiedzianej w tym samym okresie (zwykle ten sam temat i daty pierwszych wypowiedzi w odstępie do ~6 miesięcy) i które logicznie od siebie zależą (szczegóły, etapy, konsekwencje tego samego zdarzenia). NIE łącz: niezależnych prognoz na ten sam ogólny temat (np. dwie różne prognozy o Chinach z różnych lat), prognoz z różnych okresów, prognoz o różnych zdarzeniach. Większość predykcji zostanie pojedyncza – to w porządku. Bądź konserwatywny.
+
+Wyjście: zapisz {WYJSCIE} jako JSON: {"scenariusze": [{"id": "krótki-slug", "opis": "jedno zdanie: jaki to scenariusz", "predykcje": ["id1","id2",...]}]} – tylko grupy z co najmniej 2 predykcjami. Każde id może wystąpić najwyżej w jednej grupie, id muszą istnieć w pliku. Zwaliduj Pythonem. Nie używaj wyszukiwarki. Zwróć: liczbę grup i liczbę zgrupowanych predykcji.

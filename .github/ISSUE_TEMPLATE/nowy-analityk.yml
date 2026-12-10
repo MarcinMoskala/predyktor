@@ -1,0 +1,21 @@
+name: Propozycja analityka
+description: Kogo warto dodać do rankingu?
+title: "Analityk: "
+labels: [analityk]
+body:
+  - type: input
+    id: osoba
+    attributes: { label: Imię i nazwisko }
+    validations: { required: true }
+  - type: textarea
+    id: materialy
+    attributes:
+      label: Gdzie publikuje prognozy?
+      description: Linki do bloga, kanału lub redakcji. Najlepsze są materiały sprzed co najmniej roku.
+    validations: { required: true }
+  - type: checkboxes
+    id: pomoc
+    attributes:
+      label: Pomoc
+      options:
+        - label: Mogę uruchomić skrypt na swojej subskrypcji Claude lub ChatGPT

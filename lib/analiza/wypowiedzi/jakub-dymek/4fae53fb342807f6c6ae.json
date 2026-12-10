@@ -1,0 +1,126 @@
+{
+ "sourceId": "4fae53fb342807f6c6ae",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.94,
+ "notes": "Komentarz autorski po decyzji ławy przysięgłych w sprawie Michaela Browna. Dymek przytacza też fragment prawa Missouri.",
+ "statements": [
+  {
+   "quote": "Rodzice Michaela Browna, zastrzelonego przez policjanta nastolatka z Ferguson w stanie Missouri, nie dowiedzą się od sądu, czy ich syn został zamordowany. Choć sześć dziur po kulach w jego ciele mówi o tym dość jasno, sąd nie potwierdzi, nie zaprzeczy. Sąd nic nie powie, bo nie postawi zarzutów.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Po decyzji ławy przysięgłych w Missouri rodzice Michaela Browna nie uzyskają sądowego rozstrzygnięcia, czy policjant zamordował ich syna.",
+   "topic": "ferguson-michael-brown-proces",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "sąd nie potwierdzi, nie zaprzeczy",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano sąd i konkretną sprawę karną."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można ustalić, czy sprawa zakończyła się sądowym rozstrzygnięciem o winie."
+    ],
+    "termin": [
+     false,
+     "Nie podano daty granicznej."
+    ],
+    "kierunek": [
+     true,
+     "Kategorycznie wykluczono rozstrzygnięcie sprawy przez sąd."
+    ]
+   }
+  },
+  {
+   "quote": "Czy to zgodne z prawem? Być może orzeknie to jakiś sąd, kiedyś, w przyszłości.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Sąd może w przyszłości rozstrzygnąć, czy ogłoszenie stanu wyjątkowego w Missouri było zgodne z prawem.",
+   "topic": "missouri-stan-wyjatkowy-legalnosc",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "Być może orzeknie",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano sądową ocenę legalności stanu wyjątkowego w Missouri."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić, czy zapadło takie orzeczenie."
+    ],
+    "termin": [
+     false,
+     "Słowo „kiedyś” pozostawia termin otwarty."
+    ],
+    "kierunek": [
+     false,
+     "Rozstrzygnięcie sądowe przedstawiono jako jedną z możliwości."
+    ]
+   }
+  },
+  {
+   "quote": "Bo amerykański wymiar sprawiedliwości czeka w najbliższych miesiącach kolejny test. Ława przysięgłych w stanie Ohio będzie musiała wypowiedzieć się w sprawie policjantów, którzy zastrzelili Tamira Rice’a.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W najbliższych miesiącach ława przysięgłych w Ohio wypowie się w sprawie policjantów, którzy zastrzelili Tamira Rice’a.",
+   "topic": "ohio-tamir-rice-lawa-przysieglych",
+   "type": "prognoza",
+   "horizon": "najbliższe miesiące od listopada 2014 r.",
+   "certainty": "wysoka",
+   "certaintyWords": "będzie musiała wypowiedzieć się",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano ławę przysięgłych w Ohio i sprawę śmierci Tamira Rice’a."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można ustalić, czy i kiedy ława zajęła stanowisko."
+    ],
+    "termin": [
+     true,
+     "Okno czasowe to najbliższe miesiące po publikacji."
+    ],
+    "kierunek": [
+     true,
+     "Wypowiedzenie się ławy przedstawiono jako pewne."
+    ]
+   }
+  },
+  {
+   "quote": "Czy mieli racjonalny powód, by obawiać się o swoje życie? Tego dowiemy się od ławy przysięgłych. Może nawet zadecyduje o tym sąd.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Sprawa zastrzelenia Tamira Rice’a przez policjantów może trafić do rozstrzygnięcia przed sądem.",
+   "topic": "ohio-tamir-rice-proces",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "Może nawet zadecyduje o tym sąd",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano sąd i sprawę użycia broni wobec Tamira Rice’a."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić, czy sąd rozstrzygnął sprawę policjantów."
+    ],
+    "termin": [
+     false,
+     "Termin dotyczący ławy przysięgłych nie określa daty ewentualnego procesu."
+    ],
+    "kierunek": [
+     false,
+     "Orzeczenie sądu jest jedną z dopuszczonych możliwości."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

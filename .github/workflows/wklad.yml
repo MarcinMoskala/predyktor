@@ -1,0 +1,30 @@
+# Kontrola pull requestów: poprawność wkładu, brak pełnych cudzych tekstów, budowanie danych i strony.
+name: Kontrola zmian
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  kontrola:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Wkłady analityków
+        run: python3 scripts/nowy_analityk.py --sprawdz
+      - name: Dane strony
+        run: python3 scripts/zbuduj.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build

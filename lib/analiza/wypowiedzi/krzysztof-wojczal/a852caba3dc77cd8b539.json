@@ -1,0 +1,97 @@
+{
+ "sourceId": "a852caba3dc77cd8b539",
+ "kind": "article",
+ "person": "krzysztof-wojczal",
+ "speakerShare": 1.0,
+ "notes": "Autorska relacja o wydawaniu „Trzeciej Dekady”. Przykładowe wyliczenia kosztów dotyczą hipotetycznych nakładów.",
+ "statements": [
+  {
+   "quote": "Zakładam, że moment premiery zamknie dwuletni okres pełny wyrzeczeń, zarywania wieczorów, rezygnacji z odpoczynku w weekendy, a także nieustannego myślenia o tworzonej treści.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Premiera „Trzeciej Dekady” nastąpi po około dwóch latach pracy nad książką.",
+   "topic": "trzecia-dekada-premiera",
+   "type": "prognoza",
+   "horizon": "około dwóch lat od rozpoczęcia prac",
+   "certainty": "srednia",
+   "certaintyWords": "Zakładam, że",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Premiera książki „Trzecia Dekada”."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Datę premiery można zestawić z początkiem prac."
+    ],
+    "termin": [
+     true,
+     "około dwóch lat od rozpoczęcia prac"
+    ],
+    "kierunek": [
+     true,
+     "Podano oczekiwany czas do premiery."
+    ]
+   }
+  },
+  {
+   "quote": "W chwili obecnej trwają prace nad składem oraz ponowną korektą tekstu. Po ich zakończeniu książka będzie gotowa w wersji cyfrowej (ebook) i będzie można zlecić druk.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Po zakończeniu składu i ponownej korekty „Trzecia Dekada” będzie gotowa jako e-book i będzie można zlecić jej druk.",
+   "topic": "trzecia-dekada-wydanie",
+   "type": "prognoza",
+   "horizon": "po zakończeniu składu i ponownej korekty",
+   "certainty": "wysoka",
+   "certaintyWords": "będzie gotowa",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Cyfrowa wersja książki i gotowość do druku."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można ustalić, czy po korekcie i składzie powstał plik gotowy do wydania."
+    ],
+    "termin": [
+     true,
+     "po zakończeniu składu i ponownej korekty"
+    ],
+    "kierunek": [
+     true,
+     "Gotowość książki zapowiedziano wprost."
+    ]
+   }
+  },
+  {
+   "quote": "Podobnie sprawa wyglądać będzie z wysyłką – tu również potrzeba będzie umowa z operatorem.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Obsługa wysyłki „Trzeciej Dekady” będzie wymagała zawarcia umowy z operatorem.",
+   "topic": "trzecia-dekada-wysylka",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "potrzeba będzie umowa",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wysyłka książki ze sklepu autora."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić, czy obsługę wysyłki powierzono operatorowi na podstawie umowy."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     true,
+     "Autor uznaje umowę za konieczną."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

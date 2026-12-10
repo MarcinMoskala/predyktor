@@ -1,0 +1,68 @@
+{
+ "sourceId": "38564cc24d79b1e0cdc7",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.96,
+ "notes": "Komentarz autorski o kampanii Zjednoczonej Lewicy. Dymek przytacza też wypowiedzi kandydatów i liderów koalicji.",
+ "statements": [
+  {
+   "quote": "Na ostatniej konferencji poświęconej gospodarce Miller i Palikot wygłosili alfabet słusznych ogólników – Polska nie Bangladesz, konkurencja tanią pracą się kończy, pracować trzeba krócej, a pensje powinny być wyższe. Wszystko prawda.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W Polsce dobiegnie końca konkurowanie niskimi kosztami pracy.",
+   "topic": "polska-konkurencja-kosztami-pracy",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "konkurencja tanią pracą się kończy",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Polska gospodarka i sposób konkurowania za pomocą niskich kosztów pracy."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, po czym poznać koniec tego sposobu konkurowania."
+    ],
+    "termin": [
+     false,
+     "Nie określono przedziału czasu."
+    ],
+    "kierunek": [
+     true,
+     "Sformułowanie „konkurencja tanią pracą się kończy” wskazuje jeden kierunek."
+    ]
+   }
+  },
+  {
+   "quote": "Jeśli tak dalej pójdzie, karmione występami w mediach ego Millera i Palikota będzie syte – tylko lewicowi wyborcy pozostaną głodni.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli Miller i Palikot nadal będą zabiegać o występy w mediach, zaspokoją własne ambicje, a oczekiwania lewicowych wyborców pozostaną niespełnione.",
+   "topic": "zjednoczona-lewica-kampania-2015",
+   "type": "warunkowa",
+   "horizon": "kampania przed wyborami parlamentarnymi w 2015 r.",
+   "certainty": "wysoka",
+   "certaintyWords": "Jeśli tak dalej pójdzie, karmione występami w mediach ego Millera i Palikota będzie syte",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Miller, Palikot i oczekiwania wyborców lewicy wobec kampanii."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie wskazano miary zaspokojenia ambicji liderów ani oczekiwań wyborców."
+    ],
+    "termin": [
+     true,
+     "Wypowiedź dotyczy trwającej kampanii parlamentarnej."
+    ],
+    "kierunek": [
+     true,
+     "Sformułowanie „Jeśli tak dalej pójdzie, karmione występami w mediach ego Millera i Palikota będzie syte” wskazuje jeden kierunek po spełnieniu warunku."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

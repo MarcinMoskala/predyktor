@@ -1,0 +1,126 @@
+{
+ "sourceId": "51b397c05b0fbbf0f572",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.82,
+ "notes": "Dymek relacjonuje sprawę i przytacza m.in. słowa Gökoglu, jego przyjaciół, prokurator i organizacji praw człowieka. Rozstrzygnięcie o areszcie było przyszłe w pierwotnym tekście, a jego wynik opisano w aktualizacji.",
+ "statements": [
+  {
+   "quote": "W innym przypadku może dojść do sytuacji, w której osoba uzyskująca azyl z powodu ryzyka niehumanitarnego lub niesprawiedliwego traktowania w ojczyźnie, jest tam odsyłana – o ile dwa kraje mają umowę o ekstradycji, jeden wyda list gończy, a sąd (w obliczu poważnych zarzutów, jak terroryzm) się zgodzi.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli status uchodźcy nie będzie samodzielną podstawą odmowy ekstradycji, polski sąd może zgodzić się na odesłanie uchodźcy do kraju, przed którym uzyskał ochronę, gdy obowiązuje umowa ekstradycyjna i wystawiono list gończy.",
+   "topic": "polska-ekstradycja-uchodzcow",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "może dojść do sytuacji",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Ekstradycja uchodźcy do kraju pochodzenia na mocy decyzji sądu."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można ustalić status wydanej osoby, podstawę i kierunek ekstradycji."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     false,
+     "Wskazano ryzyko, bez oceny prawdopodobieństwa konkretnej decyzji."
+    ]
+   }
+  },
+  {
+   "quote": "Na problemy prawne i niezgodność ewentualnej decyzji ekstradycyjnej z międzynarodowymi zobowiązaniami Polski uwagę zwraca także Amnesty International – w swojej opinii skierowanej do sądu podkreśla m.in. zbyt szeroką definicję terroryzmu w tureckim prawie i warunki w tureckich więzieniach, gdzie niewątpliwie znajdzie się Gökoglu, jeśli Polska wyda go tureckim władzom.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli Polska wyda Erdala Gökoglu Turcji, trafi on do tureckiego więzienia.",
+   "topic": "gokoglu-wiezienie-w-turcji",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "niewątpliwie znajdzie się",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Erdal Gökoglu i jego osadzenie po ekstradycji."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Po wydaniu można sprawdzić, czy został osadzony."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     true,
+     "Osadzenie po ekstradycji przedstawiono jako pewne."
+    ]
+   }
+  },
+  {
+   "quote": "Najpierw w środę sąd apelacyjny w Szczecinie zdecyduje, czy Erdal Gökoglu może opuścić areszt i na wolności doczekać, aż 6 kwietnia Polska uzna go albo za terrorystę, albo uchodźcę.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "23 marca 2016 r. sąd apelacyjny w Szczecinie zdecyduje, czy Erdal Gökoglu będzie mógł opuścić areszt przed rozprawą ekstradycyjną.",
+   "topic": "gokoglu-decyzja-o-areszcie",
+   "type": "prognoza",
+   "horizon": "23 marca 2016 r.",
+   "certainty": "wysoka",
+   "certaintyWords": "w środę sąd apelacyjny w Szczecinie zdecyduje",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Decyzja sądu apelacyjnego dotycząca aresztu Gökoglu."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można potwierdzić datę i przedmiot orzeczenia."
+    ],
+    "termin": [
+     true,
+     "23 marca 2016 r."
+    ],
+    "kierunek": [
+     true,
+     "Zapowiedziano samą decyzję bez przesądzania jej treści."
+    ]
+   }
+  },
+  {
+   "quote": "O ewentualnej ekstradycji zdecyduje sąd okręgowy, II wydz. karny w Gorzowie podczas rozprawy 6 kwietnia.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "6 kwietnia 2016 r. Sąd Okręgowy w Gorzowie rozstrzygnie sprawę ekstradycji Erdala Gökoglu.",
+   "topic": "gokoglu-orzeczenie-ekstradycyjne",
+   "type": "prognoza",
+   "horizon": "6 kwietnia 2016 r.",
+   "certainty": "wysoka",
+   "certaintyWords": "zdecyduje sąd okręgowy",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Rozstrzygnięcie sprawy ekstradycji przez sąd w Gorzowie."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić, czy podczas tej rozprawy sąd wydał orzeczenie."
+    ],
+    "termin": [
+     true,
+     "6 kwietnia 2016 r."
+    ],
+    "kierunek": [
+     true,
+     "Data i fakt wydania decyzji zostały wskazane wprost."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

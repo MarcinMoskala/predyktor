@@ -1,0 +1,97 @@
+{
+ "sourceId": "4c6d159c46276d39d391",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.97,
+ "notes": "Artykuł autorski Dymka o raporcie Senatu USA. Autor omawia zeznania funkcjonariuszy i przytacza krótkie wypowiedzi innych osób.",
+ "statements": [
+  {
+   "quote": "prawdopodobnie większości z prawie siedmiu tysięcy stron zgormadzonych depesz, stenogramów i relacji nie przeczytamy nigdy (to jest: dopóki nie stracą klauzuli tajności lub nie opublikuje ich WikiLeaks)",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Większość z niemal siedmiu tysięcy stron materiałów o programie tortur CIA prawdopodobnie pozostanie niedostępna publicznie, chyba że zostaną odtajnione lub opublikuje je WikiLeaks.",
+   "topic": "cia-ujawnienie-materialow-o-torturach",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "prawdopodobnie",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Publiczna dostępność większości stron depesz, stenogramów i relacji."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można ustalić zakres publikacji i sposób ujawnienia materiałów."
+    ],
+    "termin": [
+     false,
+     "Odtajnienie lub publikacja nie mają wskazanego terminu."
+    ],
+    "kierunek": [
+     true,
+     "Brak dostępu uznano za prawdopodobny i wskazano wyjątki."
+    ]
+   }
+  },
+  {
+   "quote": "Dalsze postępowanie polskiego rządu i instytucji europejskich wobec Abu Zubajdy będzie miało dalekosiężne konsekwencje, włącznie z wciąż odraczaną decyzją o zamknięciu Guantanamo.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Dalsze działania polskiego rządu i instytucji europejskich wobec Abu Zubajdy wpłyną na decyzję w sprawie zamknięcia Guantanamo.",
+   "topic": "abu-zubajda-zamkniecie-guantanamo",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "będzie miało dalekosiężne konsekwencje",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Działania wobec Abu Zubajdy i decyzja o Guantanamo."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Brak kryterium pozwalającego ocenić wpływ tych działań."
+    ],
+    "termin": [
+     false,
+     "Brak terminu decyzji."
+    ],
+    "kierunek": [
+     false,
+     "Wpływ zapowiedziano stanowczo, ale nie wskazano, jak zmieni decyzję."
+    ]
+   }
+  },
+  {
+   "quote": "Do czego posłużyły pieniądze, a co było tradycyjną polską gościnnością? Nie dowiemy się, jeśli nie będziemy pytać.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli nikt nie będzie pytał o pieniądze przekazane Polsce w związku z tajnym ośrodkiem CIA, ich przeznaczenie pozostanie nieznane opinii publicznej.",
+   "topic": "cia-polska-wyjasnienie-wydatkow",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "Nie dowiemy się, jeśli nie będziemy pytać",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Publiczne wyjaśnienie sposobu wydania pieniędzy za współpracę z CIA."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można sprawdzić, czy ujawniono przeznaczenie pieniędzy."
+    ],
+    "termin": [
+     false,
+     "Brak terminu ujawnienia."
+    ],
+    "kierunek": [
+     true,
+     "Brak pytań ma skutkować dalszym brakiem wiedzy."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

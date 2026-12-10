@@ -1,0 +1,34 @@
+Jesteś niezależnym oceniającym prognoz geopolitycznych i politycznych. Stan wiedzy: {DZIS}. Ocena jest ŚLEPA: nie wiesz, kto jest autorem prognoz (w tekście „[analityk]”), prognozy różnych autorów są przemieszane. Oceniaj każdą wyłącznie po treści.
+
+NARZĘDZIA: WebSearch jest odroczony – najpierw wywołaj ToolSearch z query "select:WebSearch", potem używaj WebSearch. Każda prognoza wymaga sprawdzenia w wyszukiwarce: (a) co się wydarzyło, (b) jak wyglądała sytuacja i oczekiwania w dniu wypowiedzi. Twoja pamięć o latach 2024–2026 jest zawodna. Możesz łączyć podobne tematy w jednym wyszukiwaniu.
+
+WEJŚCIE: plik {PORCJA}. Każda prognoza: ### id, PYTANIE, HORYZONT, wypowiedzi (data | pewność | typ | teza | cytat). Przeczytaj CAŁY plik.
+
+DLA KAŻDEJ PROGNOZY ustal:
+
+1. thesis – teza autora jednym zdaniem, z wyraźnym kierunkiem („X nastąpi do 2022 r.” / „X nie nastąpi”). Uwaga: PYTANIE bywa sformułowane odwrotnie niż teza – kieruj się wypowiedziami. Gdy wypowiedzi różnią się siłą, weź brzmienie najmocniejsze/najczęstsze.
+
+2. outcome – jedno z:
+   sprawdzona – zdarzenie zaszło zgodnie z tezą w podanym lub rozsądnie wynikającym z kontekstu terminie;
+   chybiona – zaszło przeciwnie, albo termin minął bez zdarzenia;
+   kierunek-zgodny / kierunek-niezgodny – teza bez twardego rozstrzygnięcia (trend, brak terminu), ale wydarzenia WYRAŹNIE poszły w przewidywaną / przeciwną stronę;
+   otwarta – termin nie minął, kierunek niejasny. Teza „X (nie) nastąpi” bez terminu, gdy X dotąd nie zaszło → zwykle otwarta (w obu kierunkach), chyba że trend jest wyraźny;
+   nierozstrzygalna – zbyt mgliste, by cokolwiek sprawdzić; czysta ocena/postulat; warunkowa z niespełnionym warunkiem.
+   Bądź symetryczny i surowy: nie naciągaj terminów w żadną stronę; „sprawdzona” tylko gdy zdarzenie faktycznie zaszło.
+   TYLKO FAKTY: tezę rozliczają wyłącznie fakty i twarde dane (zdarzenia z datą, oficjalne statystyki, dokumenty, wyniki wyborów, umowy, wartości wskaźników). Opinie, komentarze, oceny ekspertów, konsensus i to, co „powszechnie się uważa”, nie rozliczają tezy, choćby były zgodne. Sondaż jest daną tylko dla tez o poglądach ludzi. kierunek-* wymaga wskaźnika „przed” i „po” albo co najmniej dwóch datowanych zdarzeń; bez tego: otwarta (teza sprawdzalna) albo nierozstrzygalna (teza ocenna). Każda sprawdzona, chybiona i kierunek-* musi mieć w evidence źródło faktu (nie felieton ani komentarz).
+   GRANICE KATEGORII (stosuj ściśle):
+   – sprawdzona/chybiona tylko wtedy, gdy teza wskazuje konkretne, jednoznacznie sprawdzalne zdarzenie lub wartość (i termin, jeśli bez niego teza nic nie mówi). Tezy ogólne, stopniowalne lub mgliste („przełom”, „napięcie będzie rosło”, „rząd będzie próbował się zbliżyć”, „pojawi się dyskusja”, „X się wzmocni”) to co najwyżej kierunek-zgodny / kierunek-niezgodny, a gdy są trywialne lub niemierzalne – nierozstrzygalna.
+   – Gdy wahasz się między sprawdzona a kierunek-zgodny, wybierz kierunek-zgodny; między chybiona a kierunek-niezgodny – kierunek-niezgodny. Pojedynczy przykład zdarzenia nie rozstrzyga tezy o trendzie.
+   – otwarta = teza konkretna i sprawdzalna, ale termin nie minął albo zdarzenie jeszcze nie zaszło i nie widać wyraźnego trendu; nierozstrzygalna = teza tak mglista, że nawet z czasem nie da się jej rozliczyć.
+   outcomeNote: 1–3 zdania – co się stało i kiedy, dlaczego taki wynik. outcomeDate: YYYY-MM-DD / YYYY / null.
+   evidence: 1–3 źródła rozstrzygnięcia {title, url} – tylko URL-e widziane w wynikach wyszukiwania albo pewne strony Wikipedii.
+
+3. Tło w dniu wypowiedzi (dla outcome innego niż nierozstrzygalna):
+   prior – liczba 0.01–0.99: z jakim prawdopodobieństwem dobrze poinformowany obserwator W DNIU PIERWSZEJ WYPOWIEDZI oceniłby, że teza się spełni (w podanym horyzoncie). Opieraj się na tym, co wtedy było wiadomo i oczekiwane (konsensus ekspertów, sondaże, rynki prognostyczne, oficjalne plany, bazowa częstość podobnych zdarzeń) – NIE na tym, co wiesz dziś. Przykłady: „Putin wygra wybory 2018” → 0.98; „Rosja dokona pełnoskalowej inwazji na Ukrainę do 2022” mówione w 2019 → ok. 0.1–0.2; „Rząd X przetrwa do końca kadencji” → zależnie od sytuacji. Dla tezy warunkowej: prawdopodobieństwo skutku przy spełnionym warunku.
+   priorConfidence: wysoka | srednia | niska – na ile pewne jest to oszacowanie.
+   priorContext: 1–3 zdania konkretnie: jaka była sytuacja i dominujące oczekiwania w dniu wypowiedzi (np. „W maju 2019 r. USA wysłały lotniskowiec w rejon Zatoki, ale większość komentatorów uważała otwartą wojnę za mało prawdopodobną”).
+   priorReference: 1–2 namacalne źródła z TAMTEGO czasu {title, url, date} – artykuł prasowy, sondaż, raport, notowania rynku prognostycznego, oficjalny dokument – opublikowane przed dniem wypowiedzi lub najpóźniej kilka tygodni po nim, pokazujące ówczesny kontekst/oczekiwania. Szukaj ich wyszukiwarką (np. z datą/rokiem w zapytaniu). Tylko URL-e widziane w wynikach. Jeśli nie znajdziesz – pusta lista i priorConfidence „niska”.
+
+WYJŚCIE: zapisz {WYJSCIE} jako obiekt JSON {"P0001": {"thesis","outcome","outcomeNote","evidence","outcomeDate","prior","priorConfidence","priorContext","priorReference"}, ...} dla WSZYSTKICH prognoz z porcji (dla nierozstrzygalnych prior=null, priorContext może być krótkie, priorReference []). Zapisuj przyrostowo (co ~5 prognoz), żeby nie stracić pracy.
+Walidacja Pythonem na koniec: plik się parsuje; klucze = dokładnie id z porcji (linie "### "); outcome z listy; prior liczba w [0.01,0.99] lub null tylko dla nierozstrzygalnej; outcomeNote i thesis niepuste.
+Nie commituj. Zwróć krótko: rozkład outcome, ile prognoz ma priorReference, ile wyszukiwań wykonałeś.

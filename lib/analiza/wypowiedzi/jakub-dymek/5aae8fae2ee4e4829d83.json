@@ -1,0 +1,68 @@
+{
+ "sourceId": "5aae8fae2ee4e4829d83",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.21,
+ "notes": "Dymek prowadzi wywiad. Większość tekstu, w tym przewidywania dotyczące trwałości klas społecznych i siły negocjacyjnej pracowników, stanowią odpowiedzi Guya Standinga.",
+ "statements": [
+  {
+   "quote": "Mamy więc ludzi, którzy nie chcą stracić dotychczasowego statusu. Ale i ten salariat, któremu grozi osunięcie się niżej, i prekariat reagują bardzo konswerwatywnie – jedni i drudzy krzyczą „precz z państwem, ZUS-em, podatkami” i dogmatycznie powtarzają, że „prywatne zawsze działa lepiej niż publiczne”.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Osobom utrzymującym się ze stabilnej pracy najemnej grozi utrata dotychczasowej pozycji społecznej.",
+   "topic": "salariat-utrata-statusu",
+   "type": "ostrzezenie",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "grozi osunięcie się niżej",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano salariat i ryzyko degradacji społecznej."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono skali degradacji ani tego, jakiej części grupy ma dotyczyć."
+    ],
+    "termin": [
+     false,
+     "Nie podano terminu."
+    ],
+    "kierunek": [
+     true,
+     "Wskazano ryzyko spadku pozycji społecznej."
+    ]
+   }
+  },
+  {
+   "quote": "Tylko że gdy podkreśla się, że takie usługi oznaczają faktycznie oszczędzanie na pracowniku, brak ubezpieczenia, stabilności i całkowitą zależność od klienta i pośrednika, trzeba się zderzyć z liberalną opowieścią, że „oni sami tego chcieli, nikt ich nie zmusił”.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Krytyka braku zabezpieczeń dla osób wykonujących mikropracę za pośrednictwem aplikacji spotka się z argumentem, że pracownicy sami wybrali takie warunki.",
+   "topic": "praca-platformowa-spor-o-warunki",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "trzeba się zderzyć",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano krytyków warunków mikropracy i treść spodziewanego kontrargumentu."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "W debacie o takich usługach można rozpoznać wskazany kontrargument."
+    ],
+    "termin": [
+     false,
+     "Nie określono terminu ani konkretnej przyszłej debaty."
+    ],
+    "kierunek": [
+     true,
+     "Taką reakcję przedstawiono jako nieuniknioną."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

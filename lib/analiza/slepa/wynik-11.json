@@ -1,0 +1,477 @@
+{
+ "P0301": {
+  "thesis": "Pojawi się rywalizacja o narrację sukcesu i państwowe wsparcie dla narodowych czempionów.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Po 2019 r. nastąpił wyraźny zwrot ku polityce przemysłowej (m.in. CHIPS Act, subsydia, kontrola eksportu), ale teza jest mglista i bez terminu.",
+  "evidence": [
+   {
+    "title": "CHIPS and Science Act",
+    "url": "https://en.wikipedia.org/wiki/CHIPS_and_Science_Act"
+   }
+  ],
+  "outcomeDate": "2022",
+  "prior": 0.7,
+  "priorConfidence": "niska",
+  "priorContext": "W 2019 r. trwała wojna handlowa USA-Chiny, a polityka przemysłowa wracała do debaty, lecz dominował jeszcze paradygmat wolnego rynku.",
+  "priorReference": []
+ },
+ "P0302": {
+  "thesis": "Nie dojdzie do lądowej inwazji na Iran.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "W czerwcu 2025 Izrael i USA przeprowadziły wyłącznie ataki lotnicze i rakietowe (Midnight Hammer); lądowej inwazji nie było. Brak terminu, więc nie 'sprawdzona'.",
+  "evidence": [
+   {
+    "title": "Operation Midnight Hammer",
+    "url": "https://en.wikipedia.org/wiki/Operation_Midnight_Hammer"
+   },
+   {
+    "title": "U.S. strikes 3 nuclear sites in Iran (NPR)",
+    "url": "https://npr.org/2025/06/21/nx-s1-5441127/iran-us-strike-nuclear-trump"
+   }
+  ],
+  "outcomeDate": "2025-06-24",
+  "prior": 0.97,
+  "priorConfidence": "wysoka",
+  "priorContext": "W maju 2019 r. USA wzmacniały obecność w Zatoce, ale lądowa inwazja na Iran (kraj 80 mln, górzysty) była oceniana jako skrajnie nieprawdopodobna.",
+  "priorReference": []
+ },
+ "P0303": {
+  "thesis": "Kim Dzong Un wróci do rozwoju broni jądrowej i rakiet i będzie wymuszał zniesienie sankcji.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Od września 2021 KRLD wznowiła testy rakiet po półrocznej przerwie, a w 2022 r. przeprowadziła rekordową liczbę prób; analitycy łączyli to z naciskiem na ulgę sankcyjną.",
+  "evidence": [
+   {
+    "title": "N Korea says it fired anti-aircraft missile, 4th recent test (NPR)",
+    "url": "https://www.npr.org/2021/10/02/1042658393/n-korea-says-it-fired-anti-aircraft-missile-4th-recent-test"
+   },
+   {
+    "title": "North Korean Missiles, Gestures Toward Seoul Seen as Latest Bid for Sanctions Relief (RFA)",
+    "url": "https://rfa.org/english/news/korea/hypersonic-09292021205541.html"
+   }
+  ],
+  "outcomeDate": "2021-09",
+  "prior": 0.8,
+  "priorConfidence": "srednia",
+  "priorContext": "Po VIII zjeździe partii w styczniu 2021 Kim zapowiedział rozbudowę arsenału, rozmowy z USA stały w miejscu od Hanoi 2019.",
+  "priorReference": [
+   {
+    "title": "North Korea's test-fire of ballistic missiles is a test for Biden (CSMonitor)",
+    "url": "https://www.csmonitor.com/World/2021/0325/North-Korea-s-test-fire-of-ballistic-missiles-is-a-test-for-Biden?icid=rss",
+    "date": "2021-03-25"
+   }
+  ]
+ },
+ "P0304": {
+  "thesis": "Jeśli Rosja zaatakuje Ukrainę, będzie to błyskawiczna operacja (blitzkrieg).",
+  "outcome": "chybiona",
+  "outcomeNote": "Warunek spełniony (inwazja 24.02.2022), ale zamierzony blitzkrieg zawiódł; Kijów nie padł, a wojna trwa od lat.",
+  "evidence": [
+   {
+    "title": "Russian invasion of Ukraine",
+    "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine"
+   }
+  ],
+  "outcomeDate": "2022-02-24",
+  "prior": 0.6,
+  "priorConfidence": "niska",
+  "priorContext": "W kwietniu 2021 Rosja koncentrowała wojska przy granicy; zakładano, że ewentualna operacja byłaby szybka, bo Rosja nie utrzymałaby długiej wojny i okupacji.",
+  "priorReference": []
+ },
+ "P0305": {
+  "thesis": "USA będą mocniej motywować sojuszników (Niemcy, Japonia) do większego zaangażowania.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Administracje Bidena i Trumpa naciskały sojuszników na wydatki obronne i przejmowanie ciężarów (NATO 5%, Japonia, Niemcy); trend wyraźny.",
+  "evidence": [
+   {
+    "title": "NATO",
+    "url": "https://en.wikipedia.org/wiki/NATO"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.85,
+  "priorConfidence": "srednia",
+  "priorContext": "W styczniu 2021 nowa administracja Bidena deklarowała powrót do sojuszy, ale burden-sharing pozostawał stałym postulatem USA.",
+  "priorReference": []
+ },
+ "P0306": {
+  "thesis": "Izrael będzie chciał uderzyć na Iran (naloty).",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Izrael atakował Iran w kwietniu i październiku 2024 oraz w 12-dniowej wojnie od 13 czerwca 2025 (nuklearne i wojskowe cele).",
+  "evidence": [
+   {
+    "title": "Iran-Israel war",
+    "url": "https://en.wikipedia.org/wiki/Iran%E2%80%93Israel_war"
+   },
+   {
+    "title": "Israel and U.S. Strike Iran's Nuclear Program (Arms Control Association)",
+    "url": "https://armscontrol.org/act/2025-07/news/israel-and-us-strike-irans-nuclear-program"
+   }
+  ],
+  "outcomeDate": "2025-06-13",
+  "prior": 0.45,
+  "priorConfidence": "niska",
+  "priorContext": "W maju 2019 r. Izrael atakował cele irańskie w Syrii, ale bezpośredni atak na Iran uchodził za mało prawdopodobny; brak horyzontu.",
+  "priorReference": []
+ },
+ "P0307": {
+  "thesis": "Jeśli Polska nie wyśle sił, Amerykanie nie obronią Ukrainy (niejednoznaczne).",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Treść jest niejednoznaczna (autor zaznacza niepewność odczytu), a warunek jest kontrfaktyczny.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": null,
+  "priorContext": "Teza niejednoznaczna.",
+  "priorReference": []
+ },
+ "P0308": {
+  "thesis": "Na kierunkach mniej strategicznych USA wrócą do dyplomacji i zaangażowania.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Zbyt mgliste ('kierunki mniej strategiczne'); wyniki mieszane (JCPOA bez przełomu, wycofanie z Afganistanu).",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": null,
+  "priorContext": "Teza zbyt ogólna.",
+  "priorReference": []
+ },
+ "P0309": {
+  "thesis": "Paryż i Berlin będą sprawować w UE polityczny dyktat.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Pojęcie 'dyktatu' nieoperacjonalne; wpływ osi Paryż-Berlin zmienny, sformułowanie 'może' w 2020.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": null,
+  "priorContext": "Ocena ogólna.",
+  "priorReference": []
+ },
+ "P0310": {
+  "thesis": "Frakcja antychińska stopniowo wygrywa spór o strategię USA.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Od 2018 r. USA utrzymują i rozszerzają cła, kontrolę eksportu i politykę rywalizacji z Chinami ponad podziałami partyjnymi.",
+  "evidence": [
+   {
+    "title": "China-United States trade war",
+    "url": "https://en.wikipedia.org/wiki/China%E2%80%93United_States_trade_war"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.8,
+  "priorConfidence": "srednia",
+  "priorContext": "W październiku 2019 r. trwała wojna handlowa, a w Waszyngtonie narastał konsensus antychiński, ale część elit nadal chciała zaangażowania.",
+  "priorReference": []
+ },
+ "P0311": {
+  "thesis": "Sojusz niepodległościowy Basków i Katalończyków jest bardzo prawdopodobny, wręcz nieunikniony.",
+  "outcome": "kierunek-niezgodny",
+  "outcomeNote": "Brak formalnego sojuszu; baskijskie PNV i ruch katalońska preferują autonomię, a po 2017 r. dążenia katalońskie osłabły (amnestia, rząd PSC).",
+  "evidence": [
+   {
+    "title": "Basque independence",
+    "url": "https://en.wikipedia.org/wiki/Basque_nationalism"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.08,
+  "priorConfidence": "srednia",
+  "priorContext": "We wrz. 2017 r., tuż przed referendum katalońskim, Baskowie okazywali sympatię, lecz ostrożnie, preferując większą autonomię niż niepodległość.",
+  "priorReference": [
+   {
+    "title": "A tale of changing destinies: why the Catalans are pushing for independence rather than the Basques (LSE)",
+    "url": "https://blogs.lse.ac.uk/europpblog/2017/11/06/a-tale-of-changing-destinies-why-the-catalans-are-pushing-for-independence-rather-than-the-basques/",
+    "date": "2017-11-06"
+   }
+  ]
+ },
+ "P0312": {
+  "thesis": "Chiny będą mieć poważne problemy, jeśli nie będą tworzyć ok. 15 mln miejsc pracy rocznie.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa, o nieostrych kryteriach.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": null,
+  "priorContext": "Teza warunkowa i ogólna.",
+  "priorReference": []
+ },
+ "P0313": {
+  "thesis": "Turcja w najbliższym czasie nie podporządkuje sobie Armenii i nie zyska przełożenia na Azję Środkową.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Mimo zwycięstwa Azerbejdżanu (2020, 2023) i umowy pokojowej z sierpnia 2025 Turcja nie podporządkowała Armenii; normalizacja trwa, granica zamknięta.",
+  "evidence": [
+   {
+    "title": "Armenia-Azerbaijan peace process and Turkey (Stockholm Univ.)",
+    "url": "https://www.su.se/english/divisions/institute-for-turkish-studies/about-the-institute/the-armenia-azerbaijan-peace-process-and-the-role-of-turkey"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.9,
+  "priorConfidence": "srednia",
+  "priorContext": "W 2019 r. Turcja nie miała z Armenią stosunków dyplomatycznych, a Armenia była członkiem EAUG pod rosyjską osłoną.",
+  "priorReference": []
+ },
+ "P0314": {
+  "thesis": "Jeśli Ukraina wejdzie do UE i NATO bez poczucia zasługi Polski, będzie konkurentem, a nie sojusznikiem.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunek (członkostwo Ukrainy w UE i NATO) nie został spełniony.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": null,
+  "priorContext": "Warunek niespełniony.",
+  "priorReference": []
+ },
+ "P0315": {
+  "thesis": "Rosyjskie zwycięstwo w wojnie jest realnym scenariuszem; przyszłość Ukrainy wygląda źle.",
+  "outcome": "otwarta",
+  "outcomeNote": "Wojna nadal trwa, rozmowy pokojowe bez przełomu; ani rosyjskie zwycięstwo, ani porażka nie zostały przesądzone.",
+  "evidence": [
+   {
+    "title": "Where things stand in the talks to end Russia's war in Ukraine",
+    "url": "https://www.yahoo.com/news/articles/where-things-stand-peace-talks-131422088.html"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.2,
+  "priorConfidence": "niska",
+  "priorContext": "We wrześniu 2022 Ukraina prowadziła kontrofensywę (Charków, Chersoń), więc zwycięstwo Rosji oceniano jako mało prawdopodobne.",
+  "priorReference": []
+ },
+ "P0316": {
+  "thesis": "Lex TVN zaszkodzi polskiej scenie medialnej i relacjom ze Stanami Zjednoczonymi.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Prezydent Duda zawetował ustawę 27.12.2021, więc nie weszła w życie; teza o skutkach pozostała kontrfaktyczna.",
+  "evidence": [
+   {
+    "title": "Lex TVN",
+    "url": "https://en.wikipedia.org/wiki/Lex_TVN"
+   },
+   {
+    "title": "Polish president vetoes media law (PAP)",
+    "url": "https://pap.pl/en/news/news%2C1037730%2Cpolish-president-vetoes-media-law.html"
+   }
+  ],
+  "outcomeDate": "2021-12-27",
+  "prior": null,
+  "priorConfidence": null,
+  "priorContext": "Teza o skutkach ustawy, która nie weszła w życie.",
+  "priorReference": []
+ },
+ "P0317": {
+  "thesis": "Jeśli NS2 nie ruszy, a popyt spadnie, Putin może być zmuszony do wywołania wojny w Europie Wschodniej.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Bardzo słaba teza modalna ('może'), związek przyczynowy nieweryfikowalny; wojna wybuchła w lutym 2022, ale nie jako skutek tego warunku.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": null,
+  "priorContext": "Teza modalna.",
+  "priorReference": []
+ },
+ "P0318": {
+  "thesis": "Izrael czeka trudny okres samodzielności strategicznej.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza zbyt ogólna; USA pozostały blisko Izraela w wojnie po 2023 r.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": null,
+  "priorContext": "Ocena ogólna.",
+  "priorReference": []
+ },
+ "P0319": {
+  "thesis": "W gabinecie Bidena będą bardzo młodzi politycy i pierwsza przedstawicielka rdzennych Amerykanów.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Deb Haaland została zatwierdzona na sekretarz spraw wewnętrznych 15.03.2021 jako pierwsza Rdzenna Amerykanka w gabinecie; Pete Buttigieg (39 l.) został sekretarzem transportu.",
+  "evidence": [
+   {
+    "title": "Deb Haaland Confirmed As 1st Native American Interior Secretary (NPR)",
+    "url": "https://www.npr.org/2021/03/15/977558590/deb-haaland-confirmed-as-first-native-american-interior-secretary"
+   }
+  ],
+  "outcomeDate": "2021-03-15",
+  "prior": 0.9,
+  "priorConfidence": "wysoka",
+  "priorContext": "Haaland została wskazana przez Bidena w grudniu 2020 jako kandydatka na sekretarza spraw wewnętrznych, wejście do gabinetu było bardzo prawdopodobne.",
+  "priorReference": []
+ },
+ "P0320": {
+  "thesis": "W Polsce będzie coraz starszy elektorat, a młodych wyborców coraz mniej.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Demografia Polski (starzenie się, niski TFR) jednoznacznie wskazuje ten trend.",
+  "evidence": [
+   {
+    "title": "Demographics of Poland",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Poland"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.97,
+  "priorConfidence": "wysoka",
+  "priorContext": "Prognozy GUS już w 2023 r. wskazywały na szybkie starzenie się populacji.",
+  "priorReference": []
+ },
+ "P0321": {
+  "thesis": "Rosja nie osiągnie potencjału porównywalnego z Chinami w najbliższych dekadach.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "W 2025 PKB Chin był ok. 7,6 razy większy od rosyjskiego; Rosja dodatkowo osłabła demograficznie i gospodarczo po 2022 r.",
+  "evidence": [
+   {
+    "title": "China vs Russia Economy",
+    "url": "https://worldstats.io/economy/china-vs-russia"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.92,
+  "priorConfidence": "wysoka",
+  "priorContext": "Rosyjska gospodarka była wielokrotnie mniejsza od chińskiej, wzrost chiński szybszy.",
+  "priorReference": []
+ },
+ "P0322": {
+  "thesis": "Nawet po wznowieniu gospodarki państwo przez kilka miesięcy będzie finansować się kredytami lub dodrukiem.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "W 2020-21 deficyty i luzowanie ilościowe banków centralnych trwały długo po zniesieniu lockdownów.",
+  "evidence": [
+   {
+    "title": "COVID-19 recession",
+    "url": "https://en.wikipedia.org/wiki/COVID-19_recession"
+   }
+  ],
+  "outcomeDate": "2020",
+  "prior": 0.9,
+  "priorConfidence": "srednia",
+  "priorContext": "W marcu 2020 rządy i banki centralne ogłaszały szerokie pakiety stymulacyjne.",
+  "priorReference": []
+ },
+ "P0323": {
+  "thesis": "Trump i Republikanie będą utrudniać i opóźniać przekazanie władzy.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "GSA wstrzymywała start transicji do 23.11.2020; Trump nie uznał wyniku, kontestował go w sądach do głosowania elektorów 14.12.2020 i dalej.",
+  "evidence": [
+   {
+    "title": "Refusing to concede, Trump blocks cooperation on transition",
+    "url": "https://www.ktvu.com/news/refusing-to-concede-trump-blocks-cooperation-on-transition-1"
+   }
+  ],
+  "outcomeDate": "2020-11-23",
+  "prior": 0.85,
+  "priorConfidence": "wysoka",
+  "priorContext": "10 listopada 2020 Trump odmawiał uznania wyniku, a GSA wstrzymywała formalne rozpoczęcie przekazania.",
+  "priorReference": [
+   {
+    "title": "Refusing to concede, Trump blocks cooperation on transition (AP)",
+    "url": "https://www.ktvu.com/news/refusing-to-concede-trump-blocks-cooperation-on-transition-1",
+    "date": "2020-11-10"
+   }
+  ]
+ },
+ "P0324": {
+  "thesis": "Po 2022 r. Europa Środkowo-Wschodnia (może z Ukrainą) będzie niezależna od rosyjskiego gazu.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Tranzyt przez Ukrainę zakończył się 1.01.2025, UE przyjęła zakaz rosyjskiego gazu do 2027; jednak Węgry i Słowacja nadal zależą od rosyjskich dostaw.",
+  "evidence": [
+   {
+    "title": "EU strikes deal to ban all Russian gas imports by 2027 (Moscow Times)",
+    "url": "https://www.themoscowtimes.com/2025/12/03/eu-strikes-deal-to-ban-all-russian-gas-imports-by-2027-a91318"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.4,
+  "priorConfidence": "niska",
+  "priorContext": "W 2020 r. Polska planowała wygaszenie kontraktu jamalskiego w 2022, ale dywersyfikacja całego regionu była niepewna.",
+  "priorReference": []
+ },
+ "P0325": {
+  "thesis": "Po listopadowych wyborach 2020 USA bardzo mocno wrócą do wszystkich regionów.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Administracja Bidena głosiła 'America is back', wzmocniła NATO i Indo-Pacyfik, choć wycofanie z Afganistanu i późniejszy zwrot Trumpa wprowadzają niejednoznaczność.",
+  "evidence": [
+   {
+    "title": "Presidency of Joe Biden",
+    "url": "https://en.wikipedia.org/wiki/Presidency_of_Joe_Biden"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.6,
+  "priorConfidence": "niska",
+  "priorContext": "W lipcu 2020 Biden prowadził w sondażach, a jego zespół zapowiadał powrót do multilateralizmu.",
+  "priorReference": []
+ },
+ "P0326": {
+  "thesis": "Wejście Chin do Europy lądem byłoby dla Niemiec dużym problemem gospodarczym.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa i nieostra.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": null,
+  "priorContext": "Teza warunkowa.",
+  "priorReference": []
+ },
+ "P0327": {
+  "thesis": "W razie ataku powietrznego na Iran Izrael stałby się celem irańskiego odwetu.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Po izraelskich i amerykańskich atakach (czerwiec 2025) Iran odpowiedział rakietowo i dronami na Izrael.",
+  "evidence": [
+   {
+    "title": "Iran-Israel war",
+    "url": "https://en.wikipedia.org/wiki/Iran%E2%80%93Israel_war"
+   }
+  ],
+  "outcomeDate": "2025-06-13",
+  "prior": 0.8,
+  "priorConfidence": "srednia",
+  "priorContext": "We wrześniu 2019, po ataku na Abkaik, Iran grożył odwetem wobec regionalnych sojuszników USA, w tym Izraela.",
+  "priorReference": []
+ },
+ "P0328": {
+  "thesis": "Polscy politycy nie zdecydują się wprost na współpracę z Chinami (Nowy Jedwabny Szlak), chyba że USA osłabną.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Polska nie przystąpiła do inicjatywy w istotny sposób i zacieśniła sojusz z USA; USA nie osłabły w stopniu wskazanym przez autora.",
+  "evidence": [
+   {
+    "title": "Belt and Road Initiative",
+    "url": "https://en.wikipedia.org/wiki/Belt_and_Road_Initiative"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.85,
+  "priorConfidence": "srednia",
+  "priorContext": "W 2021 r. Polska utrzymywała dobre stosunki z Chinami, ale priorytetem był sojusz z USA.",
+  "priorReference": [
+   {
+    "title": "Relaunching Polish-U.S. Relations in the Biden Era (PISM)",
+    "url": "https://pism.pl/publications/relaunching-polish-us-relations-in-the-biden-era",
+    "date": "2021"
+   }
+  ]
+ },
+ "P0329": {
+  "thesis": "Chiny nie będą zdesperowane, by bronić bezpieczeństwa Polski.",
+  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Chiny nie angażują się w bezpieczeństwo Polski; zbliżenie z Rosją.",
+  "evidence": [
+   {
+    "title": "China-Russia relations",
+    "url": "https://en.wikipedia.org/wiki/China%E2%80%93Russia_relations"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.97,
+  "priorConfidence": "wysoka",
+  "priorContext": "Brak jakichkolwiek zobowiązań Chin wobec Polski.",
+  "priorReference": []
+ },
+ "P0330": {
+  "thesis": "Autokefalia Cerkwi na Ukrainie może zwiastować trwałą utratę wpływów Kremla.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza modalna ('może'), trudna do rozstrzygnięcia.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": null,
+  "priorContext": "Teza modalna.",
+  "priorReference": []
+ }
+}

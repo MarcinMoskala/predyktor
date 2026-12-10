@@ -1,0 +1,16 @@
+Zadanie: przypisz każdą tezę prognostyczną do JEDNEJ dziedziny. Nie wiesz, kto jest autorem tez, i nie próbuj tego ustalać. Nie oceniasz trafności – tylko temat.
+
+WEJŚCIE: plik {PORCJA}; każda linia: "<id> | <teza>".
+DZIEDZINY (klucz – opis):
+- rosja-ukraina – Rosja, Ukraina, Białoruś, wojna rosyjsko-ukraińska, polityka Kremla, Kaukaz i Azja Środkowa w kontekście Rosji
+- usa – polityka wewnętrzna i zagraniczna USA, wybory w USA, strategia amerykańska (o ile teza nie dotyczy głównie innego regionu)
+- chiny-azja – Chiny, Tajwan, Indo-Pacyfik, Korea, Japonia, Indie, rywalizacja USA–Chiny
+- bliski-wschod – Bliski Wschód, Iran, Izrael, Turcja, Syria, Afryka
+- europa – UE, NATO jako sojusz, państwa Europy Zachodniej i Środkowej poza Polską (Niemcy, Francja, Węgry, Wlk. Brytania itd.)
+- polska-polityka – polska polityka wewnętrzna: partie, wybory, rząd, prawo, społeczeństwo, polityka krajowa
+- polska-bezpieczenstwo – bezpieczeństwo, wojsko i sojusze Polski, zagrożenia dla Polski, polska polityka zagraniczna
+- gospodarka – gospodarka, finanse, inflacja, budżety, energia i surowce, rynki (także dotyczące konkretnego państwa, jeśli teza jest głównie ekonomiczna)
+- inne – technologia, AI, klimat, demografia, kultura i wszystko poza powyższym
+Jeśli teza pasuje do kilku dziedzin, wybierz tę, której dotyczy jej sedno (co trzeba sprawdzić, by ją rozliczyć).
+
+WYJŚCIE: zapisz {WYJSCIE} jako JSON {"<id>": "<klucz>", ...} dla WSZYSTKICH id z porcji, klucze dokładnie z listy. Zwaliduj Pythonem (komplet id, dozwolone klucze). Nie commituj. Zwróć rozkład kluczy.

@@ -1,0 +1,886 @@
+{
+  "badanie": "Predyktor, druga próba podwójnego kodowania",
+  "stan_na": "2026-11-30",
+  "dobor": "12 wskazanych tematów z 6 publikacji. Dobór celowy, dwoje recenzentów AI. Identyczne materiały i osobne formularze w każdej fazie.",
+  "instrukcja_interpretacji": "Oceń niezależnie dokładnie 12 jednostek z packet.json według scalonego raportu outputs/Jak oceniać prognozy geopolityczne.md (instrukcja redakcyjna i addendum 30 XI). W każdej jednostce oceniasz wyróżniony temat (topic) w target_ix, reszta jest kontekstem. Dopuszczasz pozostałe interpretacje, lecz oznaczasz główny rodzaj dla celów porównania. Nie używaj sieci, wyników zdarzeń, innych kodowań ani poprzednich czatów. Dopuszczalna jest lektura zamrożonego pliku HTML odpowiedniego źródła w work/proba2 (dla pełnego uzasadnienia). Nie kontaktuj się z drugim koderem. Źródła są historyczne i mogą być rozpoznawalne. Nie próbuj ukrywać niepewności.\nWynik to JSON array 12 rekordów: id; typ (wybierz prognoza / prognoza_warunkowa / scenariusz / rekomendacja / plan / wstrzymanie / inne); horyzont (jawny / kontekst / brak, dotyczy tylko ocenianego zobowiązania; dopisz horyzont_opis); p (liczba 0–1 albo null, wyłącznie deklaracja autora); rozliczalny (bool: czy sam komunikat i jego ówczesny kontekst pozwalają na jedno rozstrzygnięcie trafności kierunku w określonym horyzoncie, bez arbitralnych dopisków, pomimo ewentualnego braku p); K (tablica 5 bitów 1/0 lub null dla niemającego zastosowania, zgodnie z pięcioma kryteriami rubryki; dla całkowicie poza rubryką można dać null zamiast tablicy); U (tablica 4 bitów lub null gdy n/d/brak kontekstu); sens, modalnosc, warunek, dlaczego (krótkie po polsku); test (co mogłoby potwierdzić/obalić tezę lub dlaczego niedookreślona). Nie dopisuj sobie wartości liczbowych p, nie traktuj roku publikacji ani daty bliskiego zdarzenia jak automatycznego terminu. Nie staraj się upodobnić do innego recenzenta. Zapisz nijak niezmieniany później JSON we wskazanej ścieżce. Wyślij krótkie powiadomienie. Faza 1 dotyczy interpretacji przed sprawdzeniem rezultatów. Krótka faza 2 nastąpi na osobnej kopii.",
+  "instrukcja_i_dowody_weryfikacji": [
+    "Faza druga, stan na 30 XI 2026. Wspólny, ograniczony zbiór dowodów. Każdy koder odczytuje jedynie własny zamrożony formularz i ten plik. Każde z 12 id ma otrzymać osobny rekord {id, werdykt, uwaga}; werdykt: zgodny / przeciwny / bez_rozstrzygniecia. Przy wyłącznie warunkowej zgodności z dopisaną definicją: bez_rozstrzygniecia, a obserwację opisz w uwadze. Bez zmieniania I fazy, odzyskiwania brakującego terminu z wyniku i bez przeszukiwania internetu. Odróżnij fizyczne fakty od jakości zobowiązania prognostycznego. Nie zakładaj, że każde zdanie ma odpowiednik w tym rejestrze faktów.",
+    "15 I 2019 Izba Gmin odrzuciła wniosek zatwierdzający umowę o wystąpieniu i deklarację polityczną 432 głosami przeciw 202 za. https://commonslibrary.parliament.uk/research-briefings/cdp-2019-0034/",
+    "24 V 2019 May ogłosiła, że odejdzie z kierownictwa partii i pozostanie premierem do wyboru następcy; mówiła też o braku poparcia posłów dla umowy. https://www.gov.uk/government/speeches/prime-ministers-statement-in-downing-street-24-may-2019",
+    "12 X 2021 Departament Stanu USA potwierdził, że wysoka delegacja USA prowadziła w weekend w Dosze spotkania z talibami m.in. o wyjazdach, pomocy humanitarnej i prawach człowieka. https://2021-2025.state.gov/briefings/department-press-briefing-october-12-2021-2/",
+    "5 V 2020 rozpoczęcie rozmów UK–USA o FTA; 8 V 2025 uzgodniono ogólne warunki EPD. https://www.gov.uk/government/news/uk-and-us-start-trade-negotiations oraz https://www.gov.uk/government/publications/us-uk-economic-prosperity-deal-epd",
+    "Przesył Baltic Pipe od 1 X 2022, pełna przepustowość 30 XI 2022. W IV 2024 podpisano czarter FSRU; operator planuje eksploatację na przełom 2027/28. https://www.gaz-system.pl/pl/dla-mediow/komunikaty-prasowe/2022/listopad/30-11-2022-gazociag-baltic-pipe-osiagnal-pelna-przepustowosc.html oraz https://www.gaz-system.pl/pl/dla-mediow/komunikaty-prasowe/2024/kwiecen/25-04-2024-gaz-system-podpisal-umowe-czarteru-pierwszej-w-polsce-jednostki-fsru.html oraz https://www.gaz-system.pl/pl/terminale-lng/terminal-fsru/pytania-i-odpowiedzi.html",
+    "Rząd zaplanował uruchomienie pierwszego etapu portu i kolei do 2032. Stan na dzień badania: koniec roku 2027 jeszcze nie nastąpił. https://www.gov.pl/web/priorytety/p32",
+    "31 III 2021 specjalny wysłannik USA Zalmay Khalilzad spotkał się w Dosze z negocjatorami talibów, by omówić propozycję pokojową USA. Raport inspektorów generalnych dla Kongresu: https://www.oversight.gov/sites/default/files/documents/reports/2021-05/LEAD-INSPECTOR-GENERAL-OPERATION-FREEDOMS-SENTINEL.PDF"
+  ],
+  "sha256": {
+    "packet.json": "7cf1ec2f8a8b40185efb78a27d5d1e562b0a4dfb5cb4e76719345735510a6d28",
+    "instrukcja.txt": "e922f37b9dafc2df011cdf4b1be27bd2fe6746ce8819e36a54aa70d4314e0a39",
+    "dowody.txt": "71bf2a1d63f4c2ffb530872f2a130d864a2f8ec25740cd76cfe484578363b8d8",
+    "A.json": "fee5ac47f3a4ff52e60c13b30cfbe1f7dabccda5367dcd3452cddfdccb6f805c",
+    "B.json": "9d0e00b54ab94ddd74a2238ae67733f04c1ee69d6371cb0a66c511d547343292",
+    "A2.json": "4a300ed38cf033728867439ae1fcff5b15014e219effec61fac3425e450b4caf",
+    "B2.json": "1656eb7ec61bc5647c498a85c6d13737b4859f9ad58374c99f0df6e6622b2f9c"
+  },
+  "kolejnosc_skladowych": {
+    "K": [
+      "aktor i obiekt",
+      "obserwowalny wynik",
+      "termin",
+      "kierunek lub siła",
+      "warunek aktywacji, jeśli dotyczy"
+    ],
+    "U": [
+      "weryfikowalna przesłanka",
+      "mechanizm",
+      "alternatywa lub klasa odniesienia",
+      "sygnał do rewizji"
+    ]
+  },
+  "karty": [
+    {
+      "id": "W1",
+      "autor": "Krzysztof Wojczal",
+      "data_publikacji": "2018-11-15",
+      "publikacja": "\"BREXIT\" czy też \"May Leave\"? - Londyn wyjdzie z Unii, czy premier z Londynu? [Komentarz] - Krzysztof Wojczal blog geopolityczny",
+      "url": "https://www.krzysztofwojczal.pl/polityka/swiatowa/wielka-brytania/brexit-czy-tez-may-leave-londyn-wyjdzie-z-unii-czy-premier-z-londynu-komentarz/",
+      "temat": "poparcie obecnej wersji umowy przez brytyjską większość parlamentarną",
+      "indeks_akapitu_w_pakiecie": 13,
+      "kontekst_indeksy": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "interpretacja_A": {
+        "id": "W1",
+        "typ": "wstrzymanie",
+        "horyzont": "brak",
+        "horyzont_opis": "Przybliżony kwiecień 2019 odnosi się do zawarcia porozumienia. Brak terminu własnej prognozy o większości.",
+        "p": null,
+        "rozliczalny": false,
+        "K": null,
+        "U": null,
+        "sens": "Autor ma wątpliwości, czy May przekona większość do tej wersji umowy.",
+        "modalnosc": "Wyraźne zawieszenie sądu. Malejąca pewność sukcesu nie przesądza oczekiwania porażki.",
+        "warunek": "Brak prognozy warunkowej.",
+        "dlaczego": "Autor wskazuje sprzeciw ministrów i potrzebę przekonania koalicjanta, ale pozostawia odpowiedź na pytanie otwartą.",
+        "test": "Głosowanie nad konkretnym tekstem rozstrzygnęłoby kwestię polityczną. Żaden wynik nie stanowi trafienia ani chybienia autora."
+      },
+      "interpretacja_B": {
+        "id": "W1",
+        "typ": "wstrzymanie",
+        "horyzont": "brak",
+        "horyzont_opis": "Kwiecień 2019 to przybliżony termin zawarcia porozumienia. Autor wstrzymuje się od przewidywania, czy May zdobędzie większość.",
+        "p": null,
+        "rozliczalny": false,
+        "K": null,
+        "U": null,
+        "sens": "Autor kwestionuje przekonanie, że projekt ma już większość, i pozostawia poparcie parlamentu otwarte.",
+        "modalnosc": "Nie wiadomo, czy.",
+        "warunek": "Brak.",
+        "dlaczego": "Odejścia ministrów i potrzeba przekonania koalicjanta uzasadniają niepewność. Autor nie opowiada się za wynikiem głosowania.",
+        "test": "Protokół głosowania nad dokładnie tą wersją odpowie na pytanie o poparcie. Żaden wynik nie obali samego wstrzymania sądu."
+      },
+      "werdykt_A": {
+        "id": "W1",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Izba Gmin odrzuciła wniosek 15 stycznia 2019 r. Autor pozostawił pytanie o większość otwarte."
+      },
+      "werdykt_B": {
+        "id": "W1",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Głosowanie z 15 stycznia 2019 r. zakończyło się odrzuceniem wniosku. Autor pozostawił kwestię większości otwartą."
+      }
+    },
+    {
+      "id": "W2",
+      "autor": "Krzysztof Wojczal",
+      "data_publikacji": "2018-11-15",
+      "publikacja": "\"BREXIT\" czy też \"May Leave\"? - Londyn wyjdzie z Unii, czy premier z Londynu? [Komentarz] - Krzysztof Wojczal blog geopolityczny",
+      "url": "https://www.krzysztofwojczal.pl/polityka/swiatowa/wielka-brytania/brexit-czy-tez-may-leave-londyn-wyjdzie-z-unii-czy-premier-z-londynu-komentarz/",
+      "temat": "przyszłość premier May",
+      "indeks_akapitu_w_pakiecie": 15,
+      "kontekst_indeksy": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "interpretacja_A": {
+        "id": "W2",
+        "typ": "scenariusz",
+        "horyzont": "brak",
+        "horyzont_opis": "Kolejne tygodnie dotyczą spodziewanych ciekawych wydarzeń, bez datowania odejścia May.",
+        "p": null,
+        "rozliczalny": false,
+        "K": [
+          1,
+          0,
+          0,
+          1,
+          null
+        ],
+        "U": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "sens": "Niezadowolenie z umowy może otworzyć drogę do odejścia premier May.",
+        "modalnosc": "Warunkowa możliwość sformułowana pytaniem i grą słów.",
+        "warunek": "Niezadowolenie większości politycznej z umowy.",
+        "dlaczego": "Sygnałem ma być już pojawienie się opcji zmiany premiera. Nie pada zapowiedź dymisji. Opisane dymisje w rządzie i przypadek Camerona wyjaśniają obawę.",
+        "test": "Utrata stanowiska jest obserwowalna, ale autor mówi słabiej o zagrożeniu pozycji. Nie określa okresu ani miary tego zagrożenia."
+      },
+      "interpretacja_B": {
+        "id": "W2",
+        "typ": "scenariusz",
+        "horyzont": "brak",
+        "horyzont_opis": "Kolejne tygodnie odnoszą się do ciekawych wydarzeń, bez terminu odejścia May.",
+        "p": null,
+        "rozliczalny": false,
+        "K": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "U": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "sens": "Niezadowolenie większości z porozumienia może zagrozić stanowisku May, łącznie z odejściem premier.",
+        "modalnosc": "Pytanie retoryczne o możliwy wariant.",
+        "warunek": "Jeśli porozumienie nie zadowoli brytyjskiej większości politycznej.",
+        "dlaczego": "Gra słów i określenie „inna opcja” wskazują rozwój sytuacji, który trzeba brać pod uwagę. Sprzeciw ministrów pomaga zrozumieć zagrożenie.",
+        "test": "Odejście można potwierdzić zmianą szefa rządu. Brak daty oraz kryterium niezadowolenia większości. Dalsze urzędowanie nie wyklucza możliwości odejścia."
+      },
+      "werdykt_A": {
+        "id": "W2",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "W maju 2019 r. May zapowiedziała odejście z kierownictwa partii i wskazała brak poparcia dla umowy. Jest to zgodne z rozważaną możliwością, której autor nie przypisał jednoznacznego oczekiwania ani terminu."
+      },
+      "werdykt_B": {
+        "id": "W2",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "May zapowiedziała rezygnację z funkcji liderki partii i pozostanie premierem do wyboru następcy. Wskazała problem poparcia dla umowy. To obserwacje zgodne z rozważaną możliwością, której autor nie przypisał terminu ani pierwszeństwa."
+      }
+    },
+    {
+      "id": "W3",
+      "autor": "Krzysztof Wojczal",
+      "data_publikacji": "2021-02-12",
+      "publikacja": "Rok 2021 – kierunki w polityce międzynarodowej.  Joe Biden jako gamechanger? - Krzysztof Wojczal blog geopolityczny",
+      "url": "https://www.krzysztofwojczal.pl/geopolityka/ameryka-polnocna/usa-ameryka-polnocna/rok-2021-kierunki-w-polityce-miedzynarodowej-joe-biden-jako-gamechanger/",
+      "temat": "termin punktu kulminacyjnego relacji USA–Chiny",
+      "indeks_akapitu_w_pakiecie": 16,
+      "kontekst_indeksy": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "interpretacja_A": {
+        "id": "W3",
+        "typ": "wstrzymanie",
+        "horyzont": "brak",
+        "horyzont_opis": "Rok 2021 jest jawnym horyzontem postawionego pytania. Autor odmawia zajęcia stanowiska co do daty.",
+        "p": null,
+        "rozliczalny": false,
+        "K": null,
+        "U": null,
+        "sens": "Autor wyznacza kierunek eskalacji, a co do osiągnięcia kulminacji już w 2021 r. wstrzymuje się od odpowiedzi.",
+        "modalnosc": "Jawne zastrzeżenie dotyczące niemożności przewidzenia tempa.",
+        "warunek": "Brak.",
+        "dlaczego": "Poprzednie akapity zawierają mocniejsze tezy kierunkowe, które nie rozstrzygają pytania o rok kulminacji.",
+        "test": "Ustalenie momentu demonstracji siły nie rozlicza autora z datowania kulminacji."
+      },
+      "interpretacja_B": {
+        "id": "W3",
+        "typ": "wstrzymanie",
+        "horyzont": "brak",
+        "horyzont_opis": "Rok 2021 pada w pytaniu, na które autor odmawia odpowiedzi kierunkowej.",
+        "p": null,
+        "rozliczalny": false,
+        "K": null,
+        "U": null,
+        "sens": "Wojczal oczekuje konfrontacyjnych demonstracji militarnych, ale odmawia przewidzenia, czy kulminacja przypadnie na 2021 r.",
+        "modalnosc": "Jawne wstrzymanie się od oceny tempa.",
+        "warunek": "Brak dla pytania o rok.",
+        "dlaczego": "Założenia o Tajwanie i Korei Północnej dotyczą przewidywanego kierunku. Nie uzasadniają przypisania daty.",
+        "test": "Chronologia demonstracji mogłaby opisać rozwój sytuacji. W odniesieniu do 2021 r. nie padła odpowiedź, której trafność można sprawdzić."
+      },
+      "werdykt_A": {
+        "id": "W3",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Autor odmówił datowania kulminacji. Brak kierunkowej deklaracji dotyczącej 2021 r."
+      },
+      "werdykt_B": {
+        "id": "W3",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Autor wstrzymał się od datowania kulminacji, mimo że sam zapytał o 2021 r."
+      }
+    },
+    {
+      "id": "W4",
+      "autor": "Krzysztof Wojczal",
+      "data_publikacji": "2021-02-12",
+      "publikacja": "Rok 2021 – kierunki w polityce międzynarodowej.  Joe Biden jako gamechanger? - Krzysztof Wojczal blog geopolityczny",
+      "url": "https://www.krzysztofwojczal.pl/geopolityka/ameryka-polnocna/usa-ameryka-polnocna/rok-2021-kierunki-w-polityce-miedzynarodowej-joe-biden-jako-gamechanger/",
+      "temat": "powrót administracji Bidena do dialogu z talibami",
+      "indeks_akapitu_w_pakiecie": 22,
+      "kontekst_indeksy": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "interpretacja_A": {
+        "id": "W4",
+        "typ": "prognoza",
+        "horyzont": "kontekst",
+        "horyzont_opis": "Rok 2021 wynika z tytułu i charakteru corocznego przeglądu. W samym akapicie zakres jest związany z nową administracją.",
+        "p": null,
+        "rozliczalny": true,
+        "K": [
+          1,
+          1,
+          1,
+          1,
+          null
+        ],
+        "U": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "sens": "Administracja Bidena prawdopodobnie nie powróci do rozmów politycznych z talibami.",
+        "modalnosc": "Raczej nie. Autor opowiada się po jednej stronie.",
+        "warunek": "Brak.",
+        "dlaczego": "Opozycja między gotowością administracji Trumpa do rozmów o wycofaniu a przewidywaną postawą następcy określa przedmiot. Uzasadnieniem jest wcześniejsza praktyka administracji Demokratów, w której Biden był wiceprezydentem.",
+        "test": "Oficjalnie potwierdzone podjęcie przez administrację Bidena rozmów politycznych z talibami do końca 2021 r. obala kierunek. Brak takich rozmów w tym okresie go wspiera. Sama logistyka lub doniesienia o kontakcie bez treści politycznej byłyby słabszym świadectwem."
+      },
+      "interpretacja_B": {
+        "id": "W4",
+        "typ": "prognoza",
+        "horyzont": "kontekst",
+        "horyzont_opis": "Rok 2021 wynika z tytułu autorskiej analizy rocznej. Szerszy odczyt obejmuje politykę prezydentury Bidena.",
+        "p": null,
+        "rozliczalny": true,
+        "K": [
+          1,
+          1,
+          1,
+          1,
+          null
+        ],
+        "U": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "sens": "Administracja Bidena prawdopodobnie nie wznowi politycznych rozmów z talibami.",
+        "modalnosc": "Raczej nie wróci.",
+        "warunek": "Brak. Następstwa odmowy rozmów to osobne warianty.",
+        "dlaczego": "Autor ocenia prawdopodobny kierunek, zestawiając dyplomację Trumpa z zachowaniem wcześniejszej administracji demokratów, w której pracował Biden.",
+        "test": "Udokumentowane wznowienie bezpośrednich rozmów politycznych administracji USA z przedstawicielami talibów po publikacji w 2021 r. przemawiałoby przeciw tezie. Sam kontakt techniczny ma węższe znaczenie."
+      },
+      "werdykt_A": {
+        "id": "W4",
+        "werdykt": "przeciwny",
+        "uwaga": "31 marca 2021 r. wysłannik USA omówił z negocjatorami talibów propozycję pokojową USA. Rozmowy spełniają zapisany wcześniej test politycznego dialogu w 2021 r. Październikowe spotkanie stanowi dodatkowy dowód kontaktów."
+      },
+      "werdykt_B": {
+        "id": "W4",
+        "werdykt": "przeciwny",
+        "uwaga": "31 marca 2021 r. specjalny wysłannik USA spotkał się z negocjatorami talibów w sprawie amerykańskiej propozycji pokojowej. To bezpośredni dialog polityczny administracji Bidena w zakodowanym wcześniej okresie. Spotkania październikowe dostarczają dalszego przykładu. Werdykt dotyczy kierunku wyrażonego słowem „raczej”."
+      }
+    },
+    {
+      "id": "W5",
+      "autor": "Krzysztof Wojczal",
+      "data_publikacji": "2020-02-05",
+      "publikacja": "UE zostanie wasalem USA - co nas czeka po roku wyborczym 2020? [Komentarz] - Krzysztof Wojczal blog geopolityczny",
+      "url": "https://www.krzysztofwojczal.pl/geopolityka/ameryka-polnocna/usa-ameryka-polnocna/ue-zostanie-wasalem-usa-po-wyborach-amerykanie-zagraja-ostro-komentarz/",
+      "temat": "amerykańska propozycja handlowa dla Brytyjczyków",
+      "indeks_akapitu_w_pakiecie": 8,
+      "kontekst_indeksy": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "interpretacja_A": {
+        "id": "W5",
+        "typ": "prognoza",
+        "horyzont": "kontekst",
+        "horyzont_opis": "Poprzedni akapit orientacyjnie wskazuje przełom 2020 i 2021 r. dla zaostrzenia sytuacji. Brak końca okresu dla oferty.",
+        "p": null,
+        "rozliczalny": false,
+        "K": [
+          1,
+          0,
+          0,
+          1,
+          null
+        ],
+        "U": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "sens": "Waszyngton prawdopodobnie zaoferuje korzystne warunki handlowe Londynowi, chcąc pozyskać politycznego sojusznika.",
+        "modalnosc": "Prawdopodobna propozycja. Odrębnie autor przypisuje USA określony cel.",
+        "warunek": "Brak.",
+        "dlaczego": "Propozycja i zawarcie traktatu mają osobne znaczenia. Autor łączy interes USA z pozycją Wielkiej Brytanii, lecz nie określa kryterium dobrej oferty ani końcowego terminu.",
+        "test": "Datowana oferta Waszyngtonu dla Londynu potwierdzałaby samo jej złożenie. Ocena korzyści wymagałaby dodania punktu odniesienia. Samo podpisanie umowy lub rozpoczęcie negocjacji nie identyfikuje proponowanych warunków."
+      },
+      "interpretacja_B": {
+        "id": "W5",
+        "typ": "prognoza",
+        "horyzont": "kontekst",
+        "horyzont_opis": "Po wyborach prezydenckich, w kontekście możliwego zaostrzenia sporów już na przełomie 2020 i 2021 r. Brak ostatniego dnia na ofertę.",
+        "p": null,
+        "rozliczalny": false,
+        "K": [
+          1,
+          0,
+          0,
+          1,
+          null
+        ],
+        "U": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "sens": "USA prawdopodobnie zaproponują Wielkiej Brytanii korzystną umowę handlową, chcąc pozyskać ją jako sojusznika.",
+        "modalnosc": "Zaproponuje prawdopodobnie.",
+        "warunek": "Okres po wyborach wyznacza kolejność działań.",
+        "dlaczego": "Złożenie propozycji jest osobnym zdarzeniem od rozpoczęcia negocjacji i podpisania umowy. Autor nie określa, po czym odbiorca miałby poznać dobrą ofertę.",
+        "test": "Datując dokument amerykańskiej oferty, można sprawdzić część zapowiedzi. Ocena jej atrakcyjności i termin uznania braku oferty za chybienie wymagają dodatkowych założeń."
+      },
+      "werdykt_A": {
+        "id": "W5",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Rozpoczęcie negocjacji w maju 2020 r. i uzgodnienie ogólnych warunków w 2025 r. nie identyfikują daty przedstawienia korzystnej oferty przez USA. Kryterium jej korzystności pozostało nieokreślone."
+      },
+      "werdykt_B": {
+        "id": "W5",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Rozpoczęcie negocjacji w maju 2020 r. i uzgodnienie ogólnych warunków w maju 2025 r. dotyczą innych etapów niż złożenie przez USA korzystnej oferty po wyborach. Pozostają nieokreślone termin i kryterium atrakcyjności."
+      }
+    },
+    {
+      "id": "W6",
+      "autor": "Krzysztof Wojczal",
+      "data_publikacji": "2020-02-05",
+      "publikacja": "UE zostanie wasalem USA - co nas czeka po roku wyborczym 2020? [Komentarz] - Krzysztof Wojczal blog geopolityczny",
+      "url": "https://www.krzysztofwojczal.pl/geopolityka/ameryka-polnocna/usa-ameryka-polnocna/ue-zostanie-wasalem-usa-po-wyborach-amerykanie-zagraja-ostro-komentarz/",
+      "temat": "skutek dla dostaw gazu przy zestawie inwestycji",
+      "indeks_akapitu_w_pakiecie": 18,
+      "kontekst_indeksy": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "interpretacja_A": {
+        "id": "W6",
+        "typ": "prognoza_warunkowa",
+        "horyzont": "brak",
+        "horyzont_opis": "Do 2022 r. odnosi się do Baltic Pipe. Skutek ma towarzyszyć łącznemu spełnieniu warunków, bez samodzielnego zamkniętego okna.",
+        "p": null,
+        "rozliczalny": false,
+        "K": [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "U": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "sens": "Po zrealizowaniu trzech inwestycji Polska i Ukraina wspólnie uzyskają nową możliwość blokowania przesyłu rosyjskiego gazu na zachód.",
+        "modalnosc": "Stanowcza zapowiedź zdolności pod warunkiem inwestycji.",
+        "warunek": "Terminowe ukończenie Baltic Pipe (do 2022 r.), rozbudowa terminalu w Świnoujściu oraz wynajęcie kolejnego terminalu.",
+        "dlaczego": "Autor wskazuje fizyczne, obserwowalne przesłanki. Nie ustala szlaków ani odsetka transferu, których zatrzymanie daje opisaną przewagę.",
+        "test": "Najpierw trzeba udokumentować wszystkie trzy przedsięwzięcia. Przy ich realizacji dane o dostępie do tras i zdolności zastępowania dostaw testowałyby wykonalność. Faktyczna blokada nie jest wymagana, a brak zdefiniowanej skali utrudnia jedno rozstrzygnięcie."
+      },
+      "interpretacja_B": {
+        "id": "W6",
+        "typ": "prognoza_warunkowa",
+        "horyzont": "brak",
+        "horyzont_opis": "Do 2022 r. dotyczy ukończenia Baltic Pipe. Dla uzyskania możliwości blokady wskazano kolejność względem inwestycji, bez odrębnego terminu.",
+        "p": null,
+        "rozliczalny": false,
+        "K": [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "U": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "sens": "Po spełnieniu trzech przesłanek infrastrukturalnych Polska i Ukraina zyskają wspólnie nową zdolność blokowania transferu rosyjskiego gazu na zachód.",
+        "modalnosc": "Stanowcza zapowiedź zdolności pod warunkiem.",
+        "warunek": "Łącznie terminowe ukończenie Baltic Pipe, rozbudowa terminalu w Świnoujściu oraz wypożyczenie kolejnego terminalu.",
+        "dlaczego": "Wyliczone inwestycje da się odrębnie udokumentować. Tekst nie określa szlaków, koniecznej skali ograniczenia ani znaczenia samego lewaru.",
+        "test": "Najpierw ustalić daty realizacji wszystkich trzech inwestycji. Następnie porównać możliwy zasięg blokady przed nimi i po nich. Sam spadek przesyłu nie dowodzi uzyskania tej zdolności."
+      },
+      "werdykt_A": {
+        "id": "W6",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Ustalono daty uruchomienia Baltic Pipe oraz podpisania czarteru FSRU. Czarter i rozpoczęcie eksploatacji to różne etapy. Pakiet nie dokumentuje wszystkich przesłanek ani skali wspólnej zdolności Polski i Ukrainy do blokowania przesyłu."
+      },
+      "werdykt_B": {
+        "id": "W6",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Udokumentowano rozpoczęcie przesyłu Baltic Pipe i podpisanie czarteru FSRU. Podpisanie czarteru i rozpoczęcie eksploatacji dzielą lata. Rejestr nie ustala łącznie realizacji wszystkich trzech inwestycji ani zakresu wspólnej zdolności do blokady."
+      }
+    },
+    {
+      "id": "B1",
+      "autor": "Jacek Bartosiak",
+      "data_publikacji": "2021-01-14",
+      "publikacja": "W geopolityce skończył się złoty czas dla Polski. Musimy się przygotować na naciski, wymuszenia, zastraszania - wywiad z dr Jackiem Bartosiakiem",
+      "url": "https://300gospodarka.pl/wywiady/w-geopolityce-skonczyl-sie-zloty-czas-dla-polski-musimy-sie-przygotowac-na-nowa-zimna-wojne-wywiad-z-dr-jackiem-bartosiakiem",
+      "temat": "pozycja amerykańskich korporacji cyfrowych wobec władzy politycznej",
+      "indeks_akapitu_w_pakiecie": 6,
+      "kontekst_indeksy": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "interpretacja_A": {
+        "id": "B1",
+        "typ": "prognoza",
+        "horyzont": "jawny",
+        "horyzont_opis": "Autor mówi wprost „szybko”. To jakościowe określenie czasu bez daty końcowej.",
+        "p": null,
+        "rozliczalny": false,
+        "K": [
+          1,
+          0,
+          0,
+          1,
+          null
+        ],
+        "U": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "sens": "Duże amerykańskie firmy cyfrowe w krótkim czasie zostaną podporządkowane władzy politycznej.",
+        "modalnosc": "Osobiste oczekiwanie wyrażone wprost i wzmocnione zapowiedzią szybkich zmian.",
+        "warunek": "Brak.",
+        "dlaczego": "Autor wiąże presję regulacyjną z koncentracją władzy platform i społecznymi konsekwencjami. Przywołuje analogie azjatycką i amerykańskiego przemysłu naftowego.",
+        "test": "Na rzecz kierunku świadczyłaby wymuszona zmiana kontroli nad decyzjami platform. Uchwalanie regulacji ma różne skutki. Autor nie wyznacza granicy podporządkowania ani końca okresu."
+      },
+      "interpretacja_B": {
+        "id": "B1",
+        "typ": "prognoza",
+        "horyzont": "jawny",
+        "horyzont_opis": "Szybko to jawne oczekiwanie krótkiego czasu, bez mierzalnej granicy.",
+        "p": null,
+        "rozliczalny": false,
+        "K": [
+          1,
+          0,
+          0,
+          1,
+          null
+        ],
+        "U": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "sens": "Duże amerykańskie firmy cyfrowe wkrótce podporządkują się władzy politycznej.",
+        "modalnosc": "Myślę, że zostaną podporządkowani.",
+        "warunek": "Brak.",
+        "dlaczego": "Rozmówca przewiduje zmianę relacji władzy. Uzasadnia ją znaczeniem platform dla obywateli i wskazuje analogie azjatyckie oraz amerykańskie regulacje przemysłu naftowego.",
+        "test": "Nowe wiążące regulacje byłyby poszlaką zmiany. Brakuje granicy między zwykłym nadzorem a podporządkowaniem oraz daty, do której ma do niego dojść."
+      },
+      "werdykt_A": {
+        "id": "B1",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Brakuje ustalonego progu podporządkowania i zamkniętego terminu dla zapowiadanych zmian. Pakiet nie dokumentuje ich przebiegu."
+      },
+      "werdykt_B": {
+        "id": "B1",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Autor nie wyznaczył miary podporządkowania ani terminu odpowiadającego słowu „szybko”. W rejestrze brak dowodu o zmianie pozycji platform."
+      }
+    },
+    {
+      "id": "B2",
+      "autor": "Jacek Bartosiak",
+      "data_publikacji": "2021-01-14",
+      "publikacja": "W geopolityce skończył się złoty czas dla Polski. Musimy się przygotować na naciski, wymuszenia, zastraszania - wywiad z dr Jackiem Bartosiakiem",
+      "url": "https://300gospodarka.pl/wywiady/w-geopolityce-skonczyl-sie-zloty-czas-dla-polski-musimy-sie-przygotowac-na-nowa-zimna-wojne-wywiad-z-dr-jackiem-bartosiakiem",
+      "temat": "polityka Bidena wobec handlu i technologii",
+      "indeks_akapitu_w_pakiecie": 20,
+      "kontekst_indeksy": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "interpretacja_A": {
+        "id": "B2",
+        "typ": "rekomendacja",
+        "horyzont": "brak",
+        "horyzont_opis": "Brak terminu przewidywanego działania.",
+        "p": null,
+        "rozliczalny": false,
+        "K": null,
+        "U": null,
+        "sens": "Biden powinien ograniczyć wojnę handlową z Chinami, skoncentrować się na technologii i inwestować środki publiczne w badania.",
+        "modalnosc": "Rada w trybie przypuszczającym i powinnościowym.",
+        "warunek": "„Gdybym był Bidenem” wprowadza osobistą rekomendację, bez warunku zdarzeniowego.",
+        "dlaczego": "Pytanie wyraźnie dotyczy tego, co należałoby zrobić.",
+        "test": "Decyzje USA można porównać z postulatem. Zbieżność nie świadczy o trafności przewidywania zachowania Bidena."
+      },
+      "interpretacja_B": {
+        "id": "B2",
+        "typ": "rekomendacja",
+        "horyzont": "brak",
+        "horyzont_opis": "Zalecenie dotyczy nowej administracji bez terminu osiągnięcia celu.",
+        "p": null,
+        "rozliczalny": false,
+        "K": null,
+        "U": null,
+        "sens": "Biden powinien odpuścić wojnę handlową i skierować publiczne inwestycje na rozwój technologii.",
+        "modalnosc": "Gdybym był Bidenem, odpuściłbym.",
+        "warunek": "Hipotetyczne postawienie się w roli prezydenta.",
+        "dlaczego": "Pytanie dotyczy działania pożądanego, a odpowiedź podaje własny wybór rozmówcy.",
+        "test": "Decyzje Bidena pozwolą ocenić, czy postąpił zgodnie z radą. Nie rozstrzygną trafności prognozy o jego wyborze."
+      },
+      "werdykt_A": {
+        "id": "B2",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Wypowiedź jest zaleceniem dotyczącym amerykańskiej polityki, więc nie dostarcza kierunku prognostycznego do oceny."
+      },
+      "werdykt_B": {
+        "id": "B2",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Zalecenie sformułowane w roli hipotetycznego prezydenta nie zawiera prognozy wyboru dokonanego przez Bidena."
+      }
+    },
+    {
+      "id": "B3",
+      "autor": "Jacek Bartosiak",
+      "data_publikacji": "2021-01-14",
+      "publikacja": "W geopolityce skończył się złoty czas dla Polski. Musimy się przygotować na naciski, wymuszenia, zastraszania - wywiad z dr Jackiem Bartosiakiem",
+      "url": "https://300gospodarka.pl/wywiady/w-geopolityce-skonczyl-sie-zloty-czas-dla-polski-musimy-sie-przygotowac-na-nowa-zimna-wojne-wywiad-z-dr-jackiem-bartosiakiem",
+      "temat": "następstwa zmian gospodarczych dla klasy średniej i umowy społecznej",
+      "indeks_akapitu_w_pakiecie": 56,
+      "kontekst_indeksy": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "interpretacja_A": {
+        "id": "B3",
+        "typ": "scenariusz",
+        "horyzont": "brak",
+        "horyzont_opis": "30 lat we wcześniejszej odpowiedzi odnosi się do obawy o pozycję Europy. Nie ma osobnego zamkniętego horyzontu pauperyzacji ani niepokojów.",
+        "p": null,
+        "rozliczalny": false,
+        "K": [
+          1,
+          0,
+          0,
+          1,
+          null
+        ],
+        "U": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "sens": "Spadek konkurencyjności Europy i pominięcie przełomu technologicznego mogą doprowadzić do pauperyzacji klasy średniej. W tej gałęzi autor zapowiada złamanie kontraktu społecznego i niepokoje.",
+        "modalnosc": "Możliwy początek ciągu, mocna deklaracja wewnątrz tej gałęzi.",
+        "warunek": "Utrata konkurencyjności i niewzięcie udziału w przełomie technologicznym, następnie wielka pauperyzacja.",
+        "dlaczego": "Pytanie dotyczy zagrożenia. Ostatni człon można osobno czytać jako prognozę warunkową. XIX-wieczne niepokoje stanowią porównanie. Scenariusz opiera się na założeniach.",
+        "test": "Trzeba byłoby zdefiniować spadek konkurencyjności, granicę pauperyzacji, złamanie kontraktu społecznego i okres. Same protesty nie potwierdzają tej sekwencji."
+      },
+      "interpretacja_B": {
+        "id": "B3",
+        "typ": "scenariusz",
+        "horyzont": "brak",
+        "horyzont_opis": "30 lat dotyczy wcześniejszej wizji Europy jako skansenu. Nie pada termin zubożenia ani niepokojów.",
+        "p": null,
+        "rozliczalny": false,
+        "K": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "U": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "sens": "Utrata konkurencyjności i ominięcie przełomu technologicznego mogą doprowadzić do zubożenia europejskiej klasy średniej. W takiej gałęzi autor oczekuje rozpadu umowy społecznej i niepokojów.",
+        "modalnosc": "Może dojść, następnie w takim scenariuszu dojdzie.",
+        "warunek": "Najpierw utrata konkurencyjności i pominięcie przełomu, następnie wielka pauperyzacja.",
+        "dlaczego": "Rozmówca przedstawia możliwość, a jej dalsze skutki formułuje stanowczo. Przywołuje doświadczenia XIX wieku i rolę technologii w historycznej przewadze Europy.",
+        "test": "Do testu potrzebne byłyby ustalone miary i progi konkurencyjności, dochodów klasy średniej i zaburzeń społecznych oraz okno. Obserwacja pojedynczych protestów nie rozstrzyga całej sekwencji."
+      },
+      "werdykt_A": {
+        "id": "B3",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Brakuje rozstrzygających definicji przejść między etapami scenariusza oraz terminu. W rejestrze dowodów brak obserwacji dotyczących tej sekwencji."
+      },
+      "werdykt_B": {
+        "id": "B3",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Scenariusz zawiera kilka ogniw bez jednoznacznych progów i terminu. Rejestr nie dostarcza dla nich pomiarów."
+      }
+    },
+    {
+      "id": "B4",
+      "autor": "Jacek Bartosiak",
+      "data_publikacji": "2019-07-30",
+      "publikacja": "​Polska w \"strefie zgniotu\". Wywiad z dr Jackiem Bartosiakiem",
+      "url": "https://www.rmf24.pl/news-polska-w-strefie-zgniotu-wywiad-z-dr-jackiem-bartosiakiem,nId,3120743",
+      "temat": "wypłacalność Stanów Zjednoczonych w omawianym scenariuszu walutowym",
+      "indeks_akapitu_w_pakiecie": 55,
+      "kontekst_indeksy": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "interpretacja_A": {
+        "id": "B4",
+        "typ": "prognoza_warunkowa",
+        "horyzont": "brak",
+        "horyzont_opis": "Nagłość odnosi się do założonego upadku dolara. „Raptem” nie wyznacza daty granicznej dla niewypłacalności.",
+        "p": null,
+        "rozliczalny": false,
+        "K": [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "U": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "sens": "Gdyby dolar nagle upadł w skali światowej, USA miałyby problem z obsługą długu i utraciły wypłacalność.",
+        "modalnosc": "Wypowiedź stanowcza wewnątrz hipotetycznego scenariusza. „Na pewno” nie jest podanym procentem.",
+        "warunek": "Nagły światowy upadek dolara z pytania dziennikarza, bez wskazania miernika.",
+        "dlaczego": "Autor wyróżnia pewne dla niego następstwo wspólne rozważanym ścieżkom cenowym. Wysokie zadłużenie i zależność utrzymania stabilności od zasobów dają uzasadnienie, ale nie ustalają progu aktywacji.",
+        "test": "Brak obsługi zapadającego długu pomimo wymagalności wskazywałby na materializację następstwa. Nie określono, czy utrata funkcji rezerwowej lub głęboka deprecjacja stanowiłyby upadek dolara, ani czasu na reakcję."
+      },
+      "interpretacja_B": {
+        "id": "B4",
+        "typ": "prognoza_warunkowa",
+        "horyzont": "brak",
+        "horyzont_opis": "Raptem opisuje gwałtowność utraty wypłacalności. Nie ustala maksymalnego czasu od upadku dolara.",
+        "p": null,
+        "rozliczalny": false,
+        "K": [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "U": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "sens": "Po hipotetycznym nagłym upadku dolara USA miałyby problemy z obsługą długu i utraciłyby wypłacalność.",
+        "modalnosc": "Na pewno mieliby problem, przestaliby być wypłacalni.",
+        "warunek": "Nagły światowy upadek dolara zaproponowany w pytaniu.",
+        "dlaczego": "Rozmówca przyjmuje scenariusz prowadzącego i opowiada się za konkretnym skutkiem fiskalnym. Nie przewiduje wystąpienia samego warunku. Deflacja i hiperinflacja są wariantami zmian cen.",
+        "test": "Niewykonanie wymagalnych płatności przez USA byłoby dowodem dotyczącym skutku. Brakuje kryterium upadku dolara i terminu zakończenia obserwacji."
+      },
+      "werdykt_A": {
+        "id": "B4",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Nie zdefiniowano progu światowego upadku dolara ani okresu na utratę wypłacalności. Pakiet nie rozstrzyga aktywacji tego warunku."
+      },
+      "werdykt_B": {
+        "id": "B4",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Brakuje sprecyzowanej definicji nagłego upadku dolara i czasu na wystąpienie skutku. Rejestr nie potwierdza aktywacji warunku."
+      }
+    },
+    {
+      "id": "B5",
+      "autor": "Jacek Bartosiak",
+      "data_publikacji": "2018-09-16",
+      "publikacja": "Prezes spółki zarządzającej budową CPK: lokalizacja portu jest idealna - Polska - PR24.PL",
+      "url": "https://polskieradio24.pl/artykul/2190278,prezes-spolki-zarzadzajacej-budowa-cpk-lokalizacja-portu-jest-idealna",
+      "temat": "termin pierwszego lotu i deklaracja prezesa CPK",
+      "indeks_akapitu_w_pakiecie": 0,
+      "kontekst_indeksy": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "interpretacja_A": {
+        "id": "B5",
+        "typ": "plan",
+        "horyzont": "jawny",
+        "horyzont_opis": "Koniec 2027 r. jest terminem celu podanym w relacji dziennikarskiej.",
+        "p": null,
+        "rozliczalny": false,
+        "K": null,
+        "U": null,
+        "sens": "Spółka chce przygotować plany, by pod koniec 2027 r. pierwszy samolot mógł zostać odprawiony. Prezes deklaruje starania o dotrzymanie terminu.",
+        "modalnosc": "Cel inwestora i zapewnienie o staraniach. Data występuje w omówieniu redakcji.",
+        "warunek": "Realizacja planu inwestycyjnego jest tłem deklaracji.",
+        "dlaczego": "Źródło pozwala przypisać prezesowi bezpośrednią deklarację wysiłku oraz pośrednio termin harmonogramu. Nie wskazuje jego oceny szans realizacji.",
+        "test": "Gotowość do odprawy i data pierwszej odprawy sprawdzałyby wykonanie harmonogramu. Poślizg sam nie obala deklaracji o podejmowanych staraniach."
+      },
+      "interpretacja_B": {
+        "id": "B5",
+        "typ": "plan",
+        "horyzont": "jawny",
+        "horyzont_opis": "Końcówka 2027 r. to termin planowanej gotowości do odprawienia samolotu.",
+        "p": null,
+        "rozliczalny": false,
+        "K": null,
+        "U": null,
+        "sens": "Prezes mówi o wysiłku na rzecz dotrzymania harmonogramu. Relacja redakcyjna wskazuje cel uzyskania możliwości odprawy pierwszego samolotu pod koniec 2027 r.",
+        "modalnosc": "Cel i deklaracja starań.",
+        "warunek": "Realizacja przedsięwzięcia i prac przygotowawczych.",
+        "dlaczego": "Data i cel pochodzą z mowy zależnej. Bezpośredni cytat prezesa zobowiązuje do starań. Gotowość odprawy może wyprzedzać faktyczny lot.",
+        "test": "Dokumenty o gotowości portu i zapis pierwszej odprawy pozwolą osobno rozliczyć harmonogram. Opóźnienie nie rozstrzygnie, jak duże starania podjęto."
+      },
+      "werdykt_A": {
+        "id": "B5",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Aktualny harmonogram przesuwa pierwszy etap na 2032 r. Zmiana stanowi informację o realizacji planu, a pierwotny termin końca 2027 r. jest jeszcze przyszły. Deklaracja prezesa dotyczyła wysiłku."
+      },
+      "werdykt_B": {
+        "id": "B5",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Rządowy harmonogram do 2032 r. świadczy o zmianie planu. Pod koniec listopada 2026 r. pierwotny termin pozostawał przed nami. Sama zmiana planu nie rozstrzyga deklaracji o staraniach prezesa."
+      }
+    },
+    {
+      "id": "B6",
+      "autor": "Jacek Bartosiak",
+      "data_publikacji": "2018-09-16",
+      "publikacja": "Prezes spółki zarządzającej budową CPK: lokalizacja portu jest idealna - Polska - PR24.PL",
+      "url": "https://polskieradio24.pl/artykul/2190278,prezes-spolki-zarzadzajacej-budowa-cpk-lokalizacja-portu-jest-idealna",
+      "temat": "powstanie miasta w okolicy planowanego lotniska",
+      "indeks_akapitu_w_pakiecie": 2,
+      "kontekst_indeksy": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "interpretacja_A": {
+        "id": "B6",
+        "typ": "prognoza",
+        "horyzont": "brak",
+        "horyzont_opis": "Brak daty rozpoczęcia lub zakończenia powstawania miasta. Termin pierwszej odprawy odnosi się do lotniska.",
+        "p": null,
+        "rozliczalny": false,
+        "K": [
+          1,
+          0,
+          0,
+          1,
+          null
+        ],
+        "U": null,
+        "sens": "Wokół planowanego CPK między Łodzią i Warszawą prawdopodobnie zacznie powstawać nowe miasto.",
+        "modalnosc": "Prawdopodobny proces zarysowany przez rozmówcę w cytacie bezpośrednim.",
+        "warunek": "Powstanie portu jest założeniem opisu, bez sformułowanego osobnego warunku aktywacji.",
+        "dlaczego": "Lotnisko ma przyciągać działalność do regionu. Autor podaje analogię do potencjału Trójmiasta. Artykuł to skrót dłuższego nagrania, co ogranicza ocenę pełnego uzasadnienia.",
+        "test": "Dane o zabudowie i liczbie mieszkańców mogłyby wspierać ten kierunek. Początek formowania miasta, jego rozmiar i termin oceny pozostają nieustalone."
+      },
+      "interpretacja_B": {
+        "id": "B6",
+        "typ": "prognoza",
+        "horyzont": "brak",
+        "horyzont_opis": "Termin z sąsiedniego akapitu dotyczy gotowości lotniska, bez terminu powstawania miasta.",
+        "p": null,
+        "rozliczalny": false,
+        "K": [
+          1,
+          0,
+          0,
+          1,
+          null
+        ],
+        "U": null,
+        "sens": "W okolicy CPK, między Łodzią i Warszawą, prawdopodobnie zacznie wyrastać nowe miasto.",
+        "modalnosc": "Będzie prawdopodobnie powstawało.",
+        "warunek": "Planowany port stanowi założenie opisu lokalizacji i rozwoju. Nie ma jawnego testu aktywacji.",
+        "dlaczego": "To własne przewidywanie kierunku rozwoju zabudowy. Wzmianka o potencjale Trójmiasta nie wyznacza progu urbanizacji. Relacja radiowa odsyła po pełniejszy kontekst do nagrania.",
+        "test": "Można śledzić zabudowę i powstanie jednostki administracyjnej. Dwa te kryteria mogą dać różne odpowiedzi. Autor nie wybrał kryterium ani daty."
+      },
+      "werdykt_A": {
+        "id": "B6",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Zmiana planowanego terminu budowy portu nie rozstrzyga kwestii tworzenia miasta. Karta nie wyznaczała terminu ani progu urbanizacji."
+      },
+      "werdykt_B": {
+        "id": "B6",
+        "werdykt": "bez_rozstrzygniecia",
+        "uwaga": "Nowy harmonogram lotniska nie dostarcza dowodu o powstawaniu miasta. Prognoza urbanizacji nie ma własnego terminu ani kryterium powstania miasta."
+      }
+    }
+  ]
+}

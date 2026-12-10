@@ -1,0 +1,68 @@
+{
+ "sourceId": "b69cb1d04f823349442c",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.87,
+ "notes": "Dymek komentuje raport McKinsey Global Institute. W tekście przytacza też oczekiwania uczestników sondażu dotyczące przyszłości ich rodzin.",
+ "statements": [
+  {
+   "quote": "Dziś nie mają powodu, by cieszyły ich rosnące słupki – szansa, że przełoży się to na ich życie wydaje się skandalicznie mała.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Wzrost gospodarczy na Zachodzie ma niewielkie szanse poprawić sytuację materialną osób, których dochody dotąd stały w miejscu.",
+   "topic": "zachod-wzrost-gospodarczy-dochody",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "szansa, że przełoży się to na ich życie wydaje się skandalicznie mała",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Gospodarstwa domowe na Zachodzie, które dotąd nie odczuły wzrostu gospodarczego."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można porównać zmiany realnych dochodów tej grupy ze wzrostem gospodarczym."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     true,
+     "Poprawę sytuacji gospodarstw uznano za bardzo mało prawdopodobną."
+    ]
+   }
+  },
+  {
+   "quote": "rynek po prostu musi zacząć płacić więcej, zamiast czekać, że kolejne świadczenia załatwią sprawę.\n\nA jeśli nie.. Jeśli nie, to Zachód się rozwali o brak podwyżek.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli płace nie zaczną rosnąć, załamie się dotychczasowy porządek polityczno-gospodarczy Zachodu.",
+   "topic": "zachod-stagnacja-plac",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "Jeśli nie, to Zachód się rozwali",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Państwa Zachodu i skutki dalszej stagnacji płac."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, jakie zdarzenie oznaczałoby załamanie porządku na Zachodzie."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     true,
+     "W razie braku podwyżek kategorycznie zapowiedziano załamanie."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

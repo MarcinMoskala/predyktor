@@ -1,0 +1,97 @@
+{
+ "sourceId": "0ff3e5cd7b5f12f65e71",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.96,
+ "notes": "Recenzja biografii Michała Krzymowskiego. Dymek przytacza też krótkie cytaty z Jarosława Kaczyńskiego. Część biografii opowiada w czasie przyszłym o wydarzeniach sprzed publikacji.",
+ "statements": [
+  {
+   "quote": "Co więcej – jak wskazują wszystkie właściwie sondaże – zdolny do wzięcia całości władzy przy olbrzymim elektoracie negatywnym.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Po wyborach parlamentarnych w 2015 r. obóz Jarosława Kaczyńskiego może objąć pełnię władzy mimo licznego elektoratu negatywnego.",
+   "topic": "pis-samodzielne-rzady",
+   "type": "scenariusz",
+   "horizon": "wybory parlamentarne 2015",
+   "certainty": "niska",
+   "certaintyWords": "zdolny do wzięcia całości władzy",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano Kaczyńskiego i objęcie władzy po wyborach."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można ustalić, czy jego partia będzie mogła rządzić samodzielnie."
+    ],
+    "termin": [
+     true,
+     "Artykuł odnosi się do nadchodzących wyborów."
+    ],
+    "kierunek": [
+     false,
+     "Mowa o możliwości, bez określenia jej prawdopodobieństwa."
+    ]
+   }
+  },
+  {
+   "quote": "Dla umocnienia swojej władzy bez oporów pozbyłby się zresztą ze swojej partii i środowiska każdego, bez względu na poglądy.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli usunięcie kogoś z własnego obozu umocni władzę Jarosława Kaczyńskiego, będzie on gotów usunąć tę osobę bez względu na jej poglądy.",
+   "topic": "kaczynski-decyzje-personalne",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "bez oporów pozbyłby się",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano Kaczyńskiego i możliwość usunięcia osoby z jego obozu."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Trudno ustalić motyw decyzji oraz gotowość do usunięcia dowolnej osoby."
+    ],
+    "termin": [
+     false,
+     "Brak terminu decyzji."
+    ],
+    "kierunek": [
+     true,
+     "W razie korzyści dla swojej władzy Kaczyński ma być gotów na usunięcie sojusznika."
+    ]
+   }
+  },
+  {
+   "quote": "Wygrywa na kartach tej książki, tak jak wygrać może najbliższe wybory – jednoznacznie i bez pardonu.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Obóz Jarosława Kaczyńskiego może odnieść zdecydowane zwycięstwo w wyborach parlamentarnych w 2015 r.",
+   "topic": "wybory-pl-2015",
+   "type": "prognoza",
+   "horizon": "wybory parlamentarne 2015",
+   "certainty": "niska",
+   "certaintyWords": "wygrać może",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Chodzi o wynik wyborczy obozu Kaczyńskiego."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Można ustalić zwycięzcę, ale brak miary zdecydowanego zwycięstwa."
+    ],
+    "termin": [
+     true,
+     "Wskazano najbliższe wybory."
+    ],
+    "kierunek": [
+     false,
+     "Wypowiedź dopuszcza zwycięstwo bez przesądzenia wyniku."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

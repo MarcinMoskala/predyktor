@@ -1,0 +1,68 @@
+{
+ "sourceId": "05cce29910ad16bbcccf",
+ "kind": "article",
+ "person": "krzysztof-wojczal",
+ "speakerShare": 0.94,
+ "notes": "Komentarz autorski. W tekście przytoczono ultimatum Theresy May. W pierwszej linijce autor objaśnia, że chodzi o Polskę lub szerzej o wschodnią flankę.",
+ "statements": [
+  {
+   "quote": "Podpisanie paktu, skandal dyplomatyczny na linii Londyn – Moskwa i… Wysłanie dodatkowych wojsk?\n\nJest to wysoce prawdopodobne, zwłaszcza, iż wpisuje się w globalną politykę USA, która zakłada zwiększanie presji na Rosję.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Wielka Brytania najprawdopodobniej wyśle dodatkowych żołnierzy na wschodnią flankę NATO.",
+   "topic": "wielka-brytania-wschodnia-flanka",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "Jest to wysoce prawdopodobne",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Dodatkowe wojska brytyjskie na wschodniej flance NATO."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można ustalić, czy Wielka Brytania zwiększyła kontyngent."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     true,
+     "Wysłanie wojsk uznano za wysoce prawdopodobne."
+    ]
+   }
+  },
+  {
+   "quote": "Ewentualne zwiększenie brytyjskiego kontyngentu na flance wschodniej może również zbiec się w czasie z podobnym działaniem USA.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Wielka Brytania i USA mogą w podobnym czasie zwiększyć swoje kontyngenty na wschodniej flance NATO.",
+   "topic": "nato-wzmocnienie-wschodniej-flanki",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "może również zbiec się w czasie",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Czas zwiększenia brytyjskiego i amerykańskiego kontyngentu."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można porównać daty wzmocnień, choć nie podano dopuszczalnego odstępu."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     false,
+     "Zbieżność wskazano jako możliwość."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

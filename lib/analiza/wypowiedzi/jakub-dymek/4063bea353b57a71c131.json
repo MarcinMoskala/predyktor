@@ -1,0 +1,97 @@
+{
+ "sourceId": "4063bea353b57a71c131",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.9,
+ "notes": "Komentarz Dymka o dezinformacji i projekcie uchodzcy.info. Przytacza podpis pod nagraniem, komentarze internautów oraz deklaracje twórców serwisu.",
+ "statements": [
+  {
+   "quote": "Rzeczywiście – media tego nie pokażą. Nagranie pochodzi z Baltimore, w stanie Maryland w USA i przedstawia zamieszki, którymi zakończyły się protesty po śmierci w policyjnym radiowozie 25-letniego Freddy’ego Graya.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Media głównego nurtu nie pokażą nagrania z Baltimore jako relacji z zamieszek uchodźców w Niemczech.",
+   "topic": "media-zamieszki-baltimore",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "Rzeczywiście – media tego nie pokażą.",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Media i konkretne nagranie rozpowszechniane z fałszywym podpisem."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Publikację nagrania z takim opisem można udokumentować."
+    ],
+    "termin": [
+     false,
+     "Brak terminu publikacji."
+    ],
+    "kierunek": [
+     true,
+     "Kategoryczne zaprzeczenie odnosi się do fałszywego opisu nagrania."
+    ]
+   }
+  },
+  {
+   "quote": "Z chaosu wynika jednak wprost jedno: jakiekolwiek poglądy i sądy na ten temat mają wziąć się z lektury polskich mediów i polskojęzycznego internetu, jest spora szansa, że będą to poglądy nie oparte na faktach.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Istnieje duże prawdopodobieństwo, że osoby czerpiące wiedzę o migrantach i uchodźcach z polskich mediów i polskojęzycznego internetu wyrobią sobie poglądy nieoparte na faktach.",
+   "topic": "polska-media-uchodzcy-dezinformacja",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "jest spora szansa",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Odbiorcy polskich mediów i ich przekonania o migrantach i uchodźcach."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie wskazano, które przekonania ani jaki udział odbiorców podlega ocenie."
+    ],
+    "termin": [
+     false,
+     "Brak okresu obserwacji."
+    ],
+    "kierunek": [
+     true,
+     "Autor określa ryzyko powstania błędnych przekonań jako spore."
+    ]
+   }
+  },
+  {
+   "quote": "Zasypywanie luk w wiedzy, obalanie mitów i obiegowych kłamstewek, opracowywanie coraz to nowych raportów to syzyfowa praca – ale dopóki ktoś się jej nie podejmie i nie wytrwa w działaniu, nie możemy być zdziwieni, że wiedzy brakuje a faktoidy zdobywają taką popularność.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli zabraknie systematycznego prostowania fałszywych informacji o uchodźcach, w Polsce nadal będą się utrzymywać luki w wiedzy i popularność nieprawdziwych twierdzeń na ich temat.",
+   "topic": "polska-uchodzcy-trwalosc-dezinformacji",
+   "type": "warunkowa",
+   "horizon": "dopóki zabraknie systematycznego prostowania informacji",
+   "certainty": "wysoka",
+   "certaintyWords": "dopóki ktoś się jej nie podejmie i nie wytrwa w działaniu, nie możemy być zdziwieni",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Fałszywe przekonania o uchodźcach w polskiej debacie."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie podano kryterium trwałości ani popularności błędnych informacji."
+    ],
+    "termin": [
+     false,
+     "Podano warunek trwania zjawiska bez określenia przedziału czasu."
+    ],
+    "kierunek": [
+     true,
+     "Utrzymywanie się problemu przy braku przeciwdziałania przedstawiono jako spodziewane."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

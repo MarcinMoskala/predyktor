@@ -1,0 +1,97 @@
+{
+ "sourceId": "627572d44d40c72948e0",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.73,
+ "notes": "Dymek omawia raport Federy. Część tekstu stanowią cytaty z raportu, przepisów i odpowiedzi szpitali. Własne wnioski o skutkach dodatkowych wymogów Dymek podaje w komentarzu.",
+ "statements": [
+  {
+   "quote": "Właściwie każdy z wymogów przedłuża czas oczekiwania na ewentualny zabieg – i z dużym prawdopodobieństwem można założyć, że stwarza istotne ryzyko nie wykonania go wcale. Trudno się bowiem oszukiwać, że szpital, który wymaga kolejnych badań czy zaświadczeń od psychologa, nie uzna prawnej przeszkody w postaci przekroczenia ustawowego terminu za błahą.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W polskich szpitalach wymagających dodatkowych badań i zaświadczeń istnieje istotne ryzyko, że oczekiwanie doprowadzi do przekroczenia ustawowego terminu i pacjentka nie uzyska legalnej aborcji.",
+   "topic": "aborcja-polska-przekroczenie-terminu",
+   "type": "ostrzezenie",
+   "horizon": "do upływu ustawowego terminu zabiegu w danym przypadku",
+   "certainty": "srednia",
+   "certaintyWords": "z dużym prawdopodobieństwem można założyć, że stwarza istotne ryzyko",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Pacjentki szpitali wymagających dodatkowych dokumentów i możliwość uzyskania aborcji."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można ustalić, czy dodatkowe procedury uniemożliwiły zabieg w terminie."
+    ],
+    "termin": [
+     true,
+     "Dla konkretnej pacjentki granicą jest ustawowy termin zabiegu."
+    ],
+    "kierunek": [
+     true,
+     "Wyraźnie wskazano zwiększone ryzyko niewykonania zabiegu."
+    ]
+   }
+  },
+  {
+   "quote": "A nawet, gdyby – co przecież możliwe – zmieniły zdanie, nikt ich do zabiegu nie zmusi.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli pacjentka ubiegająca się w polskim szpitalu o aborcję zmieni zdanie, nikt nie zmusi jej do zabiegu.",
+   "topic": "aborcja-polska-zmiana-decyzji",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "nikt ich do zabiegu nie zmusi",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Pacjentki wycofujące zgodę na przerwanie ciąży."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Przypadek wymuszenia zabiegu po wycofaniu zgody podważyłby tezę."
+    ],
+    "termin": [
+     false,
+     "Nie wskazano okresu, którego dotyczy przewidywanie."
+    ],
+    "kierunek": [
+     true,
+     "Kategorycznie wykluczono przymus po zmianie decyzji."
+    ]
+   }
+  },
+  {
+   "quote": "Raczej odwrotnie – niemała część szpitali zniechęci je lub zabieg utrudni.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Znaczna część polskich szpitali będzie zniechęcać pacjentki do legalnej aborcji lub utrudniać im dostęp do zabiegu.",
+   "topic": "aborcja-polska-bariery-w-szpitalach",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "Raczej odwrotnie – niemała część szpitali zniechęci je lub zabieg utrudni.",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Polskie szpitale i pacjentki starające się o legalną aborcję."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, jaki odsetek placówek stanowi „niemałą część”."
+    ],
+    "termin": [
+     false,
+     "Brak terminu."
+    ],
+    "kierunek": [
+     true,
+     "Wskazano oba możliwe rodzaje przeszkód dla pacjentek."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

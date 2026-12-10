@@ -1,0 +1,97 @@
+{
+ "sourceId": "da2004a4f0554df51099",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.98,
+ "notes": "Artykuł autorski. Liczbowa prognoza utraty użytkowników pochodzi od badaczy z Princeton, których wniosek Dymek kwestionuje.",
+ "statements": [
+  {
+   "quote": "To dobry przykład naiwności; jeśli już coś o przesądzi o upadku FB, to raczej utrata zaufania i cierpliwości akcjonariuszy, liczących, że media społecznościowe będą wreszcie przynosić faktyczne zyski (a nie opierać się wyłącznie na kolejnych hojnych wpłatach funduszy inwestycyjnych).",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli Facebook upadnie, prawdopodobną przyczyną będzie utrata zaufania akcjonariuszy czekających na zyski.",
+   "topic": "facebook-upadek-akcjonariusze",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "jeśli już coś o przesądzi o upadku FB, to raczej",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano Facebooka i utratę zaufania akcjonariuszy jako możliwą przyczynę upadku."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, co oznacza upadek platformy ani jak przypisać go akcjonariuszom."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     true,
+     "Na wypadek upadku wskazano bardziej prawdopodobną przyczynę."
+    ]
+   }
+  },
+  {
+   "quote": "Ryzykowne może być też zderzenie z nowymi regulacjami prawnymi i lokalnymi monopolami, takimi jak chiński.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Nowe regulacje prawne oraz lokalne monopole, między innymi w Chinach, mogą zagrozić Facebookowi.",
+   "topic": "facebook-regulacje-monopole",
+   "type": "ostrzezenie",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "Ryzykowne może być",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Wskazano platformę i dwa źródła zagrożenia dla jej działalności."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, po czym poznać skutki regulacji lub działania monopoli."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     false,
+     "Wskazano ryzyko bez przewidywania, że szkoda nastąpi."
+    ]
+   }
+  },
+  {
+   "quote": "A jeżeli już mamy się upierać przy futurologii, to należałoby pomyśleć o zmieniających się modach, dryfowaniu użytkowników w stronę nowych gadżetów i urządzeń – co jedne platformy znoszą dobrze, a dla innych jest to wyrok śmierci.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Zmiana mody i przechodzenie użytkowników na nowe urządzenia mogą zagrozić przetrwaniu Facebooka.",
+   "topic": "facebook-zmiana-urzadzen",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "należałoby pomyśleć o zmieniających się modach",
+   "clarity": {
+    "podmiot": [
+     true,
+     "W rozważaniach o Facebooku wskazano zmianę urządzeń używanych przez odbiorców."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Nie określono, po jakim skutku można rozpoznać zagrożenie dla Facebooka."
+    ],
+    "termin": [
+     false,
+     "Brak określonego okna czasowego."
+    ],
+    "kierunek": [
+     false,
+     "Dopuszczono zarówno dostosowanie platformy, jak i jej upadek."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

@@ -1,0 +1,68 @@
+{
+ "sourceId": "df8f44545d0a0422509f",
+ "kind": "article",
+ "person": "jakub-dymek",
+ "speakerShare": 0.98,
+ "notes": "Komentarz autorski. Dymek przytacza krótkie fragmenty mapy i relacjonuje decyzję sądu.",
+ "statements": [
+  {
+   "quote": "Czy twórczynie i twórcy kolejnej „Mapy…” – a przecież może taka powstać – mają skorzystać z anonimizującej sieci Tor, opublikować ją na stronach WikiLeaks i dystrybuować dalej na, powiedzmy, Pirate Bay jako plik torrent, aby nie dało się go znikąd usunąć?",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Może powstać kolejna mapa warszawskiej reprywatyzacji.",
+   "topic": "warszawa-kolejna-mapa-reprywatyzacji",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "może taka powstać",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Kolejna mapa warszawskiej reprywatyzacji."
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "Można ustalić, czy powstała kolejna mapa."
+    ],
+    "termin": [
+     false,
+     "Brak daty powstania."
+    ],
+    "kierunek": [
+     false,
+     "Wskazana jest tylko możliwość."
+    ]
+   }
+  },
+  {
+   "quote": "Jeśli sąd zdecyduje się podtrzymać decyzje o usuwaniu treści z sieci, czeka nas kolejny precedens. Być może jeszcze groźniejszy w skutkach.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli sąd podtrzyma nakaz usunięcia z sieci materiałów o reprywatyzacji, powstanie kolejny precedens, który może mieć groźniejsze skutki.",
+   "topic": "reprywatyzacja-usuwanie-tresci",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "czeka nas kolejny precedens",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Sąd i nakaz usunięcia materiałów o reprywatyzacji."
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "Ocena precedensowego charakteru orzeczenia i wagi skutków wymaga interpretacji."
+    ],
+    "termin": [
+     false,
+     "Nie podano terminu rozstrzygnięcia ani wystąpienia skutków."
+    ],
+    "kierunek": [
+     true,
+     "Precedens jest przedstawiony jako pewny po spełnieniu warunku, a skala skutków jako możliwa."
+    ]
+   }
+  }
+ ],
+ "model": "codex:gpt-6.2-astra"
+}

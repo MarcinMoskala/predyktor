@@ -1,0 +1,435 @@
+{
+ "P0061": {
+  "thesis": "W debacie publicznej obrońcy pracodawców użyją argumentu, że nikt nikogo do pracy nie zmuszał.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza o retoryce debaty bez wskazanego zdarzenia ani miary; nie da się jej sprawdzić.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0062": {
+  "thesis": "Rosja zaanektuje Białoruś, utrzyma Donbas i będzie wyglądać na zwycięzcę wojny (scenariusz możliwy).",
+  "outcome": "otwarta",
+  "outcomeNote": "Do grudnia 2026 Białoruś nie została zaanektowana (Państwo Związkowe się pogłębia, bez fuzji), a Rosja nie zajęła całego Donbasu; scenariusz bez terminu, więc nie rozstrzygnięty.",
+  "evidence": [
+   {
+    "title": "OSW: No breakthrough planned – current state of Russia-Belarus integration (2026-02-27)",
+    "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-02-27/no-breakthrough-planned-current-state-russia-belarus-integration"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.03,
+  "priorConfidence": "srednia",
+  "priorContext": "W styczniu 2023 r. trwały ciężkie walki o Bachmut, Rosja nie kontrolowała całego Donbasu, a pełna aneksja Białorusi była uważana za bardzo mało prawdopodobną.",
+  "priorReference": [
+   {
+    "title": "Al Jazeera: Will Western pressure trigger Russia's 'merger' with Belarus?",
+    "url": "https://www.aljazeera.com/news/2022/7/15/will-western-pressure-trigger-russias-merger-with-belarus",
+    "date": "2022-07-15"
+   }
+  ]
+ },
+ "P0063": {
+  "thesis": "Albo USA szybko przywrócą ład (Pax Americana 2.0), albo powstanie alternatywny łańcuch dostaw wokół Chin.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Alternatywa rozłączna bez terminu i kryteriów; nierozstrzygalna.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0064": {
+  "thesis": "Gdyby wojna wybuchła w marcu 2022, Polska miałaby w powietrzu ok. 30 gotowych samolotów bojowych.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa dotycząca hipotetycznej sytuacji z 2022 r.; brak sposobu weryfikacji.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0065": {
+  "thesis": "W scenariuszu ataku z Kaliningradu Rosjanie uderzyliby przez Braniewo na Elbląg ku dolinie Wisły; boczne uderzenie na Warmię i Mazury ugrzęzłoby.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Scenariusz gry wojennej na 2032 r.; termin nie nadszedł, brak wojny.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0066": {
+  "thesis": "Jeśli Polska nie zapewni przewagi powietrznej, lotnictwo rosyjskie będzie swobodnie operować nad Polską.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa; warunek (wojna z Rosją i utrata przewagi) nie wystąpił.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0067": {
+  "thesis": "Księżyc i okolice (punkty libracyjne) posłużą jako baza wypadowa do dalszych lotów w Układzie Słonecznym.",
+  "outcome": "otwarta",
+  "outcomeNote": "W marcu 2026 NASA wstrzymała Gateway na rzecz bazy księżycowej (ok. 20 mld USD, lata 30.), lądowania załogowe celowane na 2028; Księżyc jako węzeł dalszych lotów jeszcze nie działa.",
+  "evidence": [
+   {
+    "title": "Space.com: NASA's lunar Gateway space station is out. Moon bases are in",
+    "url": "https://www.space.com/space-exploration/artemis/nasas-lunar-gateway-space-station-is-out-moon-bases-are-in"
+   },
+   {
+    "title": "CRS: Artemis: NASA's Program to Return Humans to the Moon",
+    "url": "https://www.everycrsreport.com/reports/IF11643.html"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.6,
+  "priorConfidence": "niska",
+  "priorContext": "W 2020-21 r. NASA ogłaszała Artemis i Gateway jako punkt przesiadkowy; ogólnie przyjmowano rolę Księżyca w dalszej eksploracji, bez terminów.",
+  "priorReference": []
+ },
+ "P0068": {
+  "thesis": "Głosowanie nad warunkami pomocy doprowadzi do rozłamu w Syrizie.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Lewe skrzydło (Łafazanis) zbuntowało się w głosowaniu z lipca 2015 r., a 21 sierpnia 2015 r. 25 posłów odeszło i utworzyło Jedność Ludową.",
+  "evidence": [
+   {
+    "title": "NPR: Greek leftists break away from ruling party in row over austerity",
+    "url": "https://www.npr.org/sections/thetwo-way/2015/08/21/433444112/greek-leftists-break-away-from-ruling-party-in-row-over-austerity"
+   },
+   {
+    "title": "Wikipedia: Popular Unity (Greece)",
+    "url": "https://en.wikipedia.org/wiki/Popular_Unity_(Greece)"
+   }
+  ],
+  "outcomeDate": "2015-08-21",
+  "prior": 0.7,
+  "priorConfidence": "srednia",
+  "priorContext": "Po porozumieniu z 12-13 lipca 2015 r. lewa frakcja Syrizy jawnie je odrzucała; media pisały o zbliżającym się rozłamie.",
+  "priorReference": [
+   {
+    "title": "Green Left: Greece: SYRIZA on brink of split over new bail out deal",
+    "url": "https://greenleft.org.au/node/59784",
+    "date": "2015-07"
+   }
+  ]
+ },
+ "P0069": {
+  "thesis": "Jeśli Ukraina wygra, a Rosja zostanie wypchnięta z Europy, Polska dostanie ogromne szanse rozwojowe.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa; warunek (zwycięstwo Ukrainy) nie zaszedł.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0070": {
+  "thesis": "USA, od których Ukraina zależy, zdecydują o przebiegu wojny w najbliższych miesiącach; wsparcie wisi na cienkiej linii.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Pakiet pomocowy był blokowany w Kongresie do kwietnia 2024 r. (Senat zablokował go w grudniu 2023), co pogorszyło sytuację frontu; Biden podpisał 61 mld USD 24 kwietnia 2024 r.",
+  "evidence": [
+   {
+    "title": "NPR: Senate fails to advance Ukraine aid despite dire warnings from Biden",
+    "url": "https://www.npr.org/2023/12/06/1217576804/biden-says-congress-must-approve-ukraine-aid-this-month-we-cant-let-putin-win"
+   },
+   {
+    "title": "Pravda: Biden signs bill with US$61 billion to support Ukraine",
+    "url": "https://pravda.com.ua/eng/news/2024/04/24/7452795"
+   }
+  ],
+  "outcomeDate": "2024-04-24",
+  "prior": 0.85,
+  "priorConfidence": "srednia",
+  "priorContext": "Pod koniec 2023 r. pomoc dla Ukrainy utknęła w sporze o granicę z Meksykiem; powszechnie uznawano, że decyzje Waszyngtonu zadecydują o 2024 r.",
+  "priorReference": [
+   {
+    "title": "Bloomberg: Ukraine Aid From US Won't Be Approved for a Month, Maybe Longer",
+    "url": "https://www.bloomberg.com/news/articles/2023-11-17/ukraine-aid-from-us-won-t-be-approved-for-a-month-maybe-longer",
+    "date": "2023-11-17"
+   }
+  ]
+ },
+ "P0071": {
+  "thesis": "Jeśli USA wyjdą z Europy, a Niemcom nie uda się zbudować europejskiego jądra, Europa stanie się areną gry mocarstw jak w średniowieczu.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa z niejasnym, niespełnionym w pełni warunkiem i mglistym skutkiem.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0072": {
+  "thesis": "Lewica ścigająca się z prawicą na ideologii konsumpcyjnego sukcesu nie odniesie sukcesów.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Brak terminu i miary sukcesu; mgliste.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0073": {
+  "thesis": "Polskie fregaty na Bałtyku mogą być łatwo zneutralizowane z lądu, powietrza i spod wody.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Okręty Miecznik dopiero zwodowane (sierpień 2026), dostawa 2029; teza modalna, niesprawdzalna.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0074": {
+  "thesis": "USA będą kolejno osłabiać Rosję, UE, a na końcu Chiny (najpierw pozbawiając Chiny sojuszników).",
+  "outcome": "kierunek-niezgodny",
+  "outcomeNote": "Po 2025 r. administracja Trumpa szukała porozumienia z Rosją, nacisk celny kierowano równolegle na UE i Chiny; sekwencji osłabiania Rosji przed Chinami nie widać.",
+  "evidence": [
+   {
+    "title": "Wikipedia: Russo-Ukrainian War",
+    "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war"
+   }
+  ],
+  "outcomeDate": null,
+  "prior": 0.15,
+  "priorConfidence": "niska",
+  "priorContext": "W 2018-19 r. strategia USA wskazywała Chiny i Rosję jako rywali, ale sekwencyjne „nokautowanie” przeciwników było tezą spiskową, nie konsensusem.",
+  "priorReference": []
+ },
+ "P0075": {
+  "thesis": "Rząd ma coraz mniej czasu na przedstawienie planów rozwojowych i inwestycyjnych (CPK), zanim straci kredyt zaufania.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Ostrzeżenie/ocena bez miary i terminu.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0076": {
+  "thesis": "Jeśli Rosja opanuje Białoruś, Ukraina znajdzie się w bardzo trudnej sytuacji.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa; warunek (opanowanie Białorusi) nie zaszedł.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0077": {
+  "thesis": "Konfederacja prędzej czy później wróci na Facebooka.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Profil Konfederacji usunięto w styczniu 2022 r.; według mediów wrócił w 2023 r. (m.in. po orzeczeniu sądu o zabezpieczeniu).",
+  "evidence": [
+   {
+    "title": "Antyweb: Konfederacja wraca na Facebooka",
+    "url": "https://antyweb.pl/konfederacja-wraca-na-facebooka"
+   },
+   {
+    "title": "Android.com.pl: Konfederacja wygrywa z Facebookiem przed sądem",
+    "url": "https://android.com.pl/tech/503864-konfederacja-wygrywa-z-facebookiem-przed-sadem/"
+   }
+  ],
+  "outcomeDate": "2023",
+  "prior": 0.65,
+  "priorConfidence": "srednia",
+  "priorContext": "W styczniu 2022 r. Facebook skasował profil Konfederacji; partia zapowiadała kroki prawne i zakładała nowe konta, które też usuwano.",
+  "priorReference": [
+   {
+    "title": "Spidersweb: Krzysztof Bosak, Konfederacja, Facebook",
+    "url": "https://spidersweb.pl/2022/01/krzysztof-bosak-konfederacja-facebook.html",
+    "date": "2022-01"
+   },
+   {
+    "title": "Wprost: Facebook usunął profil Konfederacji",
+    "url": "https://www.wprost.pl/10589581",
+    "date": "2022-01"
+   }
+  ]
+ },
+ "P0078": {
+  "thesis": "Pozycja Niemiec w Europie osłabnie.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Mgliste, bez terminu i miary; obraz mieszany (stagnacja gospodarcza, ale przywództwo Merza i zbrojenia).",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0079": {
+  "thesis": "W razie wojny Rosji z NATO Rosja od razu uderzy mocno w Polskę, w tym zmasowanym atakiem rakietowym.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa; wojna Rosji z NATO nie wybuchła.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0080": {
+  "thesis": "Przez Turcję będą przechodziły towary Nowego Jedwabnego Szlaku.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Od października 2019 r. tunel Marmaray otwarto dla pociągów towarowych, a w listopadzie 2019 r. przejechał pierwszy chiński pociąg do Europy; Korytarz Środkowy z BTK działa.",
+  "evidence": [
+   {
+    "title": "MEI: Setting the Middle Corridor on track",
+    "url": "https://mei.edu/publications/setting-middle-corridor-track"
+   },
+   {
+    "title": "Invest in Türkiye: Turkey's Middle Corridor integrates Asia and Europe",
+    "url": "https://invest.gov.tr/en/news/news-from-turkey/pages/turkey-middle-corridor-integrates-asia-and-europe.aspx"
+   }
+  ],
+  "outcomeDate": "2019",
+  "prior": 0.85,
+  "priorConfidence": "srednia",
+  "priorContext": "W 2019 r. Turcja i Chiny miały memorandum z 2015 r., linia BTK działała od 2017 r., a Marmaray miał być otwarty dla frachtu.",
+  "priorReference": []
+ },
+ "P0081": {
+  "thesis": "Kapitalizm będzie się jeszcze rozszerzał, zwłaszcza w technologiach i informacji.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza ogólna bez terminu i miary.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0082": {
+  "thesis": "Gdyby Rosja rozmieściła siły na Białorusi, Ukraina byłaby okrążona i w katastrofalnej sytuacji, a USA stanęłyby przed wyborem obrony Ukrainy lub utraty reputacji.",
+  "outcome": "kierunek-niezgodny",
+  "outcomeNote": "Warunek spełniony w 2022 r. (inwazja także z Białorusi), lecz Ukraina nie została okrążona ani rozbita, a USA wspierały ją bronią bez bezpośredniej interwencji i bez utraty reputacji.",
+  "evidence": [
+   {
+    "title": "Wikipedia: Belarusian involvement in the Russian invasion of Ukraine",
+    "url": "https://www.wikipedia.org/wiki/Belarusian_involvement_in_the_Russian_invasion_of_Ukraine"
+   }
+  ],
+  "outcomeDate": "2022-02-24",
+  "prior": 0.3,
+  "priorConfidence": "niska",
+  "priorContext": "W marcu 2020 r. rozmieszczenie rosyjskich wojsk na Białorusi było hipotezą; Rosja i Białoruś dyskutowały pogłębienie integracji.",
+  "priorReference": []
+ },
+ "P0083": {
+  "thesis": "Jeśli USA poświęcą polski rząd w geście wobec Niemiec, rząd spotka się z presją międzynarodową i obniżką ratingów.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa; warunek nie zaszedł.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0084": {
+  "thesis": "Jeśli ludzie przestaną płacić składki, bo uważają ZUS za niewydolny, dziura w ZUS będzie większa.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa, truizm; warunek nie zaszedł masowo.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0085": {
+  "thesis": "Nikt nie zmusi partii opozycji, zwłaszcza Platformy, do konkretnej deklaracji ideowej ani jej realizacji.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Teza mglista, bez miary i terminu.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0086": {
+  "thesis": "W razie inwazji Rosja będzie musiała liczyć na przejęcie władzy w Kijowie i osadzenie własnego rządu, bo okupacja całego terytorium jest nierealna.",
+  "outcome": "sprawdzona",
+  "outcomeNote": "Inwazja z 24 lutego 2022 r. obejmowała szturm na Kijów i według doniesień plan osadzenia prorosyjskiego rządu; plan zawiódł, ale takie były cele Rosji.",
+  "evidence": [
+   {
+    "title": "Ukrainska Pravda: Kremlin's two plans. Who would govern Ukraine if Kyiv fell",
+    "url": "https://www.pravda.com.ua/eng/articles/2023/03/05/7391273/"
+   },
+   {
+    "title": "Wikipedia: Russian invasion of Ukraine",
+    "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine"
+   }
+  ],
+  "outcomeDate": "2022-02-24",
+  "prior": 0.7,
+  "priorConfidence": "niska",
+  "priorContext": "W grudniu 2021 r. USA ostrzegały przed inwazją, a komentatorzy wskazywali na cel zmiany władzy w Kijowie; sama inwazja była uznawana za możliwą, lecz niepewną.",
+  "priorReference": []
+ },
+ "P0087": {
+  "thesis": "Skutki lockdownu i brak poparcia USA mocno uderzą w budżet, PiS może nie mieć środków na kolejne programy socjalne.",
+  "outcome": "kierunek-niezgodny",
+  "outcomeNote": "PiS w 2021-23 r. rozszerzył programy (800+, 13. i 14. emerytura), a rząd Tuska utrzymał je w budżetach 2024-25; brak środków nie ograniczył programów.",
+  "evidence": [
+   {
+    "title": "Rzeczpospolita: Rząd Tuska zwiększa deficyt zaplanowany przez PiS",
+    "url": "https://www.rp.pl/budzet-i-podatki/art39596171-rzad-tuska-zwieksza-deficyt-zaplanowany-przez-pis-wystarczy-na-obietnice"
+   }
+  ],
+  "outcomeDate": "2024",
+  "prior": 0.2,
+  "priorConfidence": "niska",
+  "priorContext": "W lipcu 2021 r. ruszał Polski Ład, rząd miał silne wpływy z funduszy covidowych i planował nowe programy.",
+  "priorReference": []
+ },
+ "P0088": {
+  "thesis": "Jeśli Polska zostanie bez wsparcia USA, będzie izolowana; ma małą siłę w UE, a dotychczasowi partnerzy nie dołączą do jej inicjatyw.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunek (utrata poparcia USA) nie zaszedł; reszta to ocena bez miar.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0089": {
+  "thesis": "Jeśli Polska i sojusznicy pokonają wojsko rosyjskie w wojnie konwencjonalnej, zmieni się kalkulacja Rosji co do broni jądrowej.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa; warunek nie zaszedł.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ },
+ "P0090": {
+  "thesis": "Jeśli lewica odmówi gry na warunkach mainstreamu, zaryzykuje marginalizację jako radykałowie.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Warunkowa ocena ryzyka, bez miary i terminu.",
+  "evidence": [],
+  "outcomeDate": null,
+  "prior": null,
+  "priorConfidence": "niska",
+  "priorContext": "Brak podstaw do oszacowania (teza zbyt mglista, warunkowa z niespełnionym warunkiem lub ocena).",
+  "priorReference": []
+ }
+}

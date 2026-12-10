@@ -1,0 +1,661 @@
+#!/usr/bin/env python3
+"""Buduje lib/dane/predyktor.json – jeden zbiór danych dla interfejsu.
+
+Źródła:
+  lib/analiza/publikacja.json            – karty z artykułów (pierwsza wersja projektu)
+  lib/analiza/historia.json              – wcześniejsze/późniejsze wersje tych samych tez
+  lib/analiza/wypowiedzi/<osoba>/*.json  – wypowiedzi wyłowione z pełnej lektury (wideo, artykuły z audytu)
+  lib/analiza/predykcje/<osoba>.json     – grupowanie wypowiedzi w predykcje i ocena ich spełnienia
+  lib/analiza/osoby/<osoba>.json         – profile analityków dodanych przez scripts/nowy_analityk.py
+  lib/analiza/zrodla/<osoba>.jsonl       – metadane ich materiałów (adres, tytuł, data; bez treści)
+  lib/analiza/predykcje/slepe/<osoba>.json – ich ślepa ocena
+  korpus/…                               – teksty artykułów i transkrypcje wideo (kontekst cytatów); nie ma ich
+                                           w publicznym repozytorium, bo to cudze utwory
+  lib/analiza/konteksty/<osoba>.json     – zapisany kontekst cytatów; z niego budujemy, gdy brak tekstu
+
+Uruchom: python3 scripts/zbuduj.py
+"""
+import glob
+import json
+import os
+import random
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CORPUS = ROOT / "korpus"
+AN = ROOT / "lib" / "analiza"
+OUT = ROOT / "lib" / "dane" / "predyktor.json"
+SNAPSHOT = "2026-12-05"
+
+PEOPLE = [
+    {"id": "krzysztof-wojczal", "name": "Krzysztof Wojczal", "key": "wojczal",
+     "bio": "Analityk geopolityczny, autor bloga krzysztofwojczal.pl i książek „Polska pod rządami Trumpa” oraz „Polska do potęgi”."},
+    {"id": "jacek-bartosiak", "name": "Jacek Bartosiak", "key": "bartosiak",
+     "bio": "Analityk geopolityczny i strategiczny, założyciel Strategy&Future, autor m.in. „Rzeczpospolitej między lądem a morzem” i „Pacyfiku i Eurazji”."},
+    {"id": "jakub-dymek", "name": "Jakub Dymek", "key": "dymek",
+     "bio": "Publicysta i komentator polityczny, autor tekstów o polityce krajowej i międzynarodowej."},
+    {"id": "pawel-jezowski", "name": "Paweł Jeżowski", "key": "jezowski",
+     "bio": "Analityk gospodarki i polityki Rosji, twórca kanału KREMLINKA SHOW (cykle „Rosja – Dziki Wschód”, „Codzienny Ekonomiczny Przegląd”)."},
+]
+for _f in sorted((AN / "osoby").glob("*.json")):  # analitycy dodani przez współtwórców
+    _p = json.loads(_f.read_text(encoding="utf-8"))
+    PEOPLE.append({"id": _p["id"], "name": _p["name"], "key": _p["id"], "bio": _p["bio"]})
+NAME_TO_ID = {p["name"]: p["id"] for p in PEOPLE}
+CRITERIA = ["podmiot", "rozstrzygalnosc", "termin", "kierunek"]
+OUTCOMES = ["sprawdzona", "chybiona", "kierunek-zgodny", "kierunek-niezgodny", "otwarta", "nierozstrzygalna"]
+WARN = []
+
+
+def norm(s):
+    s = s.lower().replace(" ", " ")
+    s = re.sub(r"[„”\"“'’`«»]", "", s)
+    s = re.sub(r"[^\w\s]", " ", s)
+    return " ".join(s.split())
+
+
+def load_json(p, default=None):
+    return json.loads(Path(p).read_text(encoding="utf-8")) if Path(p).exists() else default
+
+
+def words(text):
+    return len(re.findall(r"[^\W_]+", text))
+
+
+# ---------- kontekst cytatu: artykuł ----------
+_text_cache = {}
+
+
+def article_text(file):
+    if file not in _text_cache:
+        _text_cache[file] = (CORPUS / file).read_text(encoding="utf-8")
+    return _text_cache[file]
+
+
+def article_context(file, quote):
+    text = article_text(file)
+    paras = [" ".join(p.split()) for p in re.split(r"\n\s*\n", text) if p.strip()]
+    q = norm(quote)
+    for i, p in enumerate(paras):
+        if q and q in norm(p):
+            return {"before": paras[i - 1] if i else "", "paragraph": p, "after": paras[i + 1] if i + 1 < len(paras) else "", "index": i + 1}
+    # cytat przechodzący przez akapity
+    joined = norm(" ".join(paras))
+    if q in joined:
+        pos = joined.index(q)
+        acc = 0
+        for i, p in enumerate(paras):
+            acc += len(norm(p)) + 1
+            if acc > pos:
+                return {"before": paras[i - 1] if i else "", "paragraph": " ".join(paras[i:i + 2]), "after": paras[i + 2] if i + 2 < len(paras) else "", "index": i + 1}
+    return None
+
+
+# ---------- kontekst cytatu: wideo ----------
+_video_cache = {}
+
+
+def video(person, vid):
+    key = (person, vid)
+    if key not in _video_cache:
+        r = load_json(CORPUS / "youtube" / person / f"{vid}.json")
+        if r:
+            # mapa znak->segment po normalizacji
+            parts, owners = [], []
+            for i, (_, t) in enumerate(r["segments"]):
+                n = norm(t)
+                if not n:
+                    continue
+                parts.append(n)
+                owners.extend([i] * (len(n) + 1))
+            r["_norm"] = " ".join(parts)
+            r["_owner"] = owners
+        _video_cache[key] = r
+    return _video_cache[key]
+
+
+def parse_time(t):
+    if not t:
+        return None
+    try:
+        nums = [int(x) for x in str(t).strip("[]").split(":")]
+    except ValueError:
+        return None
+    sec = 0
+    for n in nums:
+        sec = sec * 60 + n
+    return sec
+
+
+def video_context(person, vid, quote, hint):
+    r = video(person, vid)
+    if not r:
+        return None
+    q = norm(quote)
+    idx = r["_norm"].find(q) if q else -1
+    if idx < 0 and len(q.split()) > 6:
+        # tolerancja: dopasuj najdłuższy początkowy/końcowy fragment
+        ws = q.split()
+        for k in range(len(ws) - 1, 5, -1):
+            for frag in (" ".join(ws[:k]), " ".join(ws[-k:])):
+                idx = r["_norm"].find(frag)
+                if idx >= 0:
+                    break
+            if idx >= 0:
+                break
+    segs = r["segments"]
+    if idx >= 0:
+        first = r["_owner"][min(idx, len(r["_owner"]) - 1)]
+        last = r["_owner"][min(idx + len(q), len(r["_owner"]) - 1)]
+        exact = True
+    else:
+        sec = parse_time(hint)
+        if sec is None:
+            return None
+        first = next((i for i, s in enumerate(segs) if s[0] >= sec), len(segs) - 1)
+        last = first + 3
+        exact = False
+    start = segs[first][0]
+    end = segs[min(last, len(segs) - 1)][0]
+    before = " ".join(t for s, t in segs if start - 60 <= s < start)
+    span = " ".join(t for s, t in segs[first:last + 1])
+    after = " ".join(t for s, t in segs if end < s <= end + 60)
+    return {"before": before, "paragraph": span, "after": after, "start": int(start), "exact": exact}
+
+
+# ---------- źródła ----------
+# PREDYKTOR_TYLKO_GIT=1: buduj tylko z plików wypowiedzi już zapisanych w repozytorium (np. w trakcie ekstrakcji)
+TRACKED = None
+if os.environ.get("PREDYKTOR_TYLKO_GIT"):
+    import subprocess
+    TRACKED = set(subprocess.run(["git", "ls-files", "lib/analiza/wypowiedzi"], cwd=ROOT, capture_output=True,
+                                 text=True).stdout.split())
+
+
+def load_index():
+    """Metadane wszystkich artykułów: wspólny indeks i pliki poszczególnych współtwórców."""
+    index = {}
+    for f in [CORPUS / "indeks.jsonl", *sorted((AN / "zrodla").glob("*.jsonl"))]:
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                r = json.loads(line)
+                index[r["id"]] = r
+    return index
+
+
+class Konteksty:
+    """Kontekst cytatów i dane źródeł: liczone z tekstów, a gdy ich nie ma – brane z lib/analiza/konteksty/."""
+
+    def __init__(self):
+        self.stare = {p["id"]: load_json(AN / "konteksty" / f"{p['id']}.json", {"sources": {}, "contexts": {}}) for p in PEOPLE}
+        self.nowe = {p["id"]: {"sources": {}, "contexts": {}} for p in PEOPLE}
+
+    def wez(self, person, rodzaj, key, licz, jest_tekst):
+        v = licz() if jest_tekst else self.stare[person][rodzaj].get(key)
+        if v is not None:
+            v = {k: v[k] for k in sorted(v)}  # ta sama kolejność pól z tekstów i z zapisanego kontekstu
+            self.nowe[person][rodzaj][key] = v
+        return v
+
+    def zapisz(self):
+        (AN / "konteksty").mkdir(exist_ok=True)
+        for person, d in self.nowe.items():
+            if d["contexts"]:
+                (AN / "konteksty" / f"{person}.json").write_text(
+                    json.dumps(d, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+
+
+def jest_artykul(r):
+    return bool(r.get("file")) and (CORPUS / r["file"]).exists()
+
+
+def build():
+    index = load_index()
+    kon = Konteksty()
+
+    def art_ctx(sid, person, key, quote):
+        return kon.wez(person, "contexts", key, lambda: article_context(index[sid]["file"], quote), jest_artykul(index[sid]))
+    pub = load_json(AN / "publikacja.json")
+    histories = load_json(AN / "historia.json", [])
+    sources, statements, predictions = {}, {}, []
+
+    def add_article_source(sid, person):
+        if sid in sources:
+            return sources[sid]
+        r = index[sid]
+        w = kon.wez(person, "sources", sid, lambda: {"words": words(article_text(r["file"]))}, jest_artykul(r)) or {"words": 0}
+        sources[sid] = {
+            "id": sid, "kind": "article", "person": person, "title": r["title"], "date": r.get("date"),
+            "url": r["url"], "publisher": r.get("source"), "words": w["words"], "fullyRead": False,
+        }
+        return sources[sid]
+
+    def add_video_source(vid, person):
+        if vid in sources:
+            return sources[vid]
+        pola = ("title", "date", "url", "channel", "words", "duration", "subtitleKind")
+        r = kon.wez(person, "sources", vid, lambda: {k: video(person, vid)[k] for k in pola}, bool(video(person, vid)))
+        if not r:
+            return None
+        sources[vid] = {
+            "id": vid, "kind": "video", "person": person, "title": r["title"], "date": r["date"], "url": r["url"],
+            "publisher": r["channel"], "words": r["words"], "duration": r["duration"], "subtitleKind": r["subtitleKind"],
+            "fullyRead": True,
+        }
+        return sources[vid]
+
+    # --- 1. karty z pierwszej wersji (artykuły) ---
+    legacy_outcome = {}
+    for c in pub["cards"]:
+        person = c["person"]
+        src = add_article_source(c["sourceId"], person)
+        ctx = art_ctx(c["sourceId"], person, "card-" + c["id"], c["quote"])
+        crit = (c["clarity"] + [None] * 4)[:4]
+        sid = "card-" + c["id"]
+        statements[sid] = {
+            "id": sid, "person": person, "sourceId": c["sourceId"], "date": src["date"], "quote": c["quote"],
+            "claim": c["title"], "context": ctx, "time": None, "type": "prognoza",
+            "horizon": c.get("horizon"), "certainty": None, "certaintyWords": crit[3],
+            "clarity": {k: [v is not None, v or "Nie spełniono"] for k, v in zip(CRITERIA, crit)},
+            "interpretation": c["interpretation"], "origin": "artykuly-v1",
+        }
+        if c["scoreEligible"]:
+            oc = "sprawdzona" if c["direction"] == c["verdict"] else "chybiona"
+        elif c.get("observation"):
+            oc = "kierunek-zgodny" if c["observation"]["direction"] == "aligned" else "kierunek-niezgodny"
+        elif c["verdict"] == "otwarta":
+            oc = "otwarta"
+        else:
+            oc = "nierozstrzygalna"
+        ev = list(c.get("evidence", []))
+        if c.get("observation"):
+            ev.append({"title": "Obserwacja kierunku: " + c["observation"]["note"][:120], "url": c["observation"]["url"]})
+        legacy_outcome[c["id"]] = {
+            "id": c["id"], "person": person, "title": c["title"], "claim": c["interpretation"], "topic": c.get("family"),
+            "statementIds": [sid], "outcome": oc, "outcomeNote": c["ruling"] + (" " + c["observation"]["note"] if c.get("observation") else ""),
+            "evidence": ev, "horizon": c.get("horizon"), "statementNotes": {sid: {"stance": "pierwsza", "interpretation": c["interpretation"]}},
+        }
+    for h in histories:
+        cid = h.get("cardId") or h.get("relatedCardId")
+        pred = legacy_outcome.get(cid)
+        if not pred:
+            continue
+        for i, rev in enumerate(h["revisions"]):
+            person = pred["person"]
+            src = add_article_source(rev["sourceId"], person)
+            sid = f"hist-{cid}-{i}"
+            if any(statements[s]["sourceId"] == rev["sourceId"] and norm(statements[s]["quote"]) == norm(rev["quote"]) for s in pred["statementIds"]):
+                continue
+            statements[sid] = {
+                "id": sid, "person": person, "sourceId": rev["sourceId"], "date": rev["date"], "quote": rev["quote"],
+                "claim": h["question"], "context": art_ctx(rev["sourceId"], person, sid, rev["quote"]), "time": None,
+                "type": "prognoza", "horizon": None, "certainty": None, "certaintyWords": None, "clarity": None,
+                "interpretation": rev["interpretation"], "origin": "artykuly-v1",
+            }
+            pred["statementIds"].append(sid)
+            pred["statementNotes"][sid] = {"stance": "aktualizacja", "interpretation": rev["interpretation"]}
+
+    # --- 2. wypowiedzi z pełnej lektury ---
+    grouped = {sid for p in PEOPLE for pr in (load_json(AN / "predykcje" / f"{p['id']}.json") or {"predictions": []})["predictions"]
+               for sid in pr["statementIds"]}
+    for p in PEOPLE:
+        for f in sorted(glob.glob(str(AN / "wypowiedzi" / p["id"] / "*.json"))):
+            rec = load_json(f)
+            if TRACKED is not None and os.path.relpath(f, ROOT) not in TRACKED:
+                continue  # etap pośredni: nowe materiały (jeszcze niepogrupowane i nieocenione) pomijamy
+            if rec.get("model") and not os.environ.get("PREDYKTOR_WSZYSTKIE") \
+                    and not any(f"{rec['sourceId']}--{i}" in grouped for i in range(len(rec.get("statements", [])))):
+                continue  # materiał przeczytany przez Codex, ale jeszcze niepogrupowany w predykcje – nie publikujemy
+            sid0 = rec["sourceId"]
+            if rec.get("kind") == "video":
+                src = add_video_source(sid0, p["id"])
+                if not src:
+                    WARN.append(f"brak transkrypcji {sid0}")
+                    continue
+            else:
+                src = add_article_source(sid0, p["id"])
+                src["fullyRead"] = True
+            src["speakerShare"] = rec.get("speakerShare")
+            src["analysisNotes"] = rec.get("notes")
+            src["statementCount"] = 0
+            for i, s in enumerate(rec.get("statements", [])):
+                sid = f"{sid0}--{i}"
+                if rec.get("kind") == "video":
+                    ctx = kon.wez(p["id"], "contexts", sid, lambda: video_context(p["id"], sid0, s["quote"], s.get("time")), bool(video(p["id"], sid0)))
+                else:
+                    ctx = art_ctx(sid0, p["id"], sid, s["quote"])
+                if not ctx:
+                    WARN.append(f"cytat nieodnaleziony {sid0}#{i}: {s['quote'][:60]}")
+                    continue
+                cl = s.get("clarity") or {}
+                statements[sid] = {
+                    "id": sid, "person": p["id"], "sourceId": sid0, "date": src["date"], "quote": s["quote"],
+                    "claim": s.get("claim"), "context": ctx, "time": ctx.get("start"), "type": s.get("type", "prognoza"),
+                    "horizon": s.get("horizon"), "certainty": s.get("certainty"), "certaintyWords": s.get("certaintyWords"),
+                    "clarity": {k: [bool((cl.get(k) or [False, ""])[0]), (cl.get(k) or [False, ""])[1]] for k in CRITERIA},
+                    "interpretation": None, "origin": "pelna-lektura", "speaker": s.get("speaker", "pewne"), "topic": s.get("topic"),
+                }
+                src["statementCount"] += 1
+
+    # --- 3. predykcje: redakcja (grupowanie + ocena) albo karty v1 ---
+    used = set()
+    for p in PEOPLE:
+        red = load_json(AN / "predykcje" / f"{p['id']}.json")
+        if not red:
+            continue
+        for pr in red["predictions"]:
+            ids = [s for s in pr["statementIds"] if s in statements]
+            missing = [s for s in pr["statementIds"] if s not in statements]
+            if missing:
+                WARN.append(f"{pr['id']}: brak wypowiedzi {missing[:3]}")
+            if not ids:
+                continue
+            if pr["outcome"] not in OUTCOMES:
+                WARN.append(f"{pr['id']}: zły wynik {pr['outcome']}")
+                continue
+            pr = {**pr, "person": p["id"], "statementIds": ids}
+            predictions.append(pr)
+            used.update(ids)
+    for pid, pr in legacy_outcome.items():
+        if not any(s in used for s in pr["statementIds"]):
+            predictions.append(pr)
+            used.update(pr["statementIds"])
+    # wypowiedzi bez przypisanej predykcji – każda staje się osobną predykcją (wynik nieoceniony)
+    for sid, s in statements.items():
+        if sid in used:
+            continue
+        predictions.append({
+            "id": "w-" + re.sub(r"[^a-z0-9]+", "-", sid.lower()).strip("-"), "person": s["person"], "title": s["claim"] or s["quote"][:80],
+            "claim": s["claim"], "topic": s.get("topic"), "statementIds": [sid], "outcome": "otwarta" if s["type"] != "scenariusz" else "nierozstrzygalna",
+            "outcomeNote": "Wypowiedź nie została jeszcze oceniona przez redakcję.", "evidence": [], "horizon": s.get("horizon"),
+            "statementNotes": {sid: {"stance": "pierwsza", "interpretation": ""}}, "unreviewed": True,
+        })
+
+    # --- 4. ślepa ocena (teza, rozstrzygnięcie, tło w dniu wypowiedzi) i scenariusze ---
+    blind = load_json(AN / "predykcje" / "slepa-ocena.json", {})
+    domains = load_json(AN / "predykcje" / "dziedziny.json", {})
+    for f in sorted((AN / "predykcje" / "slepe").glob("*.json")):  # ślepe oceny analityków dodanych przez współtwórców
+        wklad = load_json(f)["oceny"]
+        blind.update(wklad)
+        domains.update({k: v["domain"] for k, v in wklad.items() if v.get("domain") in DOMAINS})
+    korekty = load_json(AN / "predykcje" / "korekty.json", {})
+    glos = load_json(AN / "predykcje" / "glos-autora.json", {})
+    for kid, k in korekty.items():
+        if not (k.get("date") and k.get("reason")) or (k.get("outcome") and k["outcome"] not in OUTCOMES):
+            sys.exit(f"korekty.json: wpis {kid} wymaga pól date i reason, a outcome musi być jedną z kategorii")
+    scen = {}
+    for p in PEOPLE:
+        for g in load_json(AN / "predykcje" / f"scenariusze-{p['id']}.json", {"scenariusze": []})["scenariusze"]:
+            for pid in g["predykcje"]:
+                scen[pid] = {"id": p["id"][:2] + "-" + g["id"], "label": g["opis"], "size": len(g["predykcje"])}
+    for pr in predictions:
+        pr["question"] = pr["title"]
+        b = blind.get(pr["id"])
+        if b:
+            pr["thesis"] = b["thesis"]
+            pr["title"] = b["thesis"]
+            if b.get("outcome") and b["outcome"] in OUTCOMES:
+                if b["outcome"] != pr["outcome"]:
+                    pr["outcomeV1"] = pr["outcome"]
+                pr["outcome"], pr["outcomeNote"] = b["outcome"], b.get("outcomeNote") or pr["outcomeNote"]
+                pr["evidence"] = b.get("evidence") or pr.get("evidence", [])
+                pr["outcomeDate"] = b.get("outcomeDate")
+                pr["blindGraded"] = True
+                pr["unreviewed"] = False
+                au = b.get("audyt")
+                if au:
+                    pr["audit"] = {"date": au["data"], "facts": [{"fact": f["fakt"], "date": f.get("data"), "title": f.get("title"), "url": f["url"]}
+                                                                for f in au.get("fakty", []) if f.get("url")]}
+                    if au.get("poprzednio") and au["poprzednio"] != b["outcome"]:
+                        pr["audit"].update(before=au["poprzednio"], reason=au.get("powod") or "")
+            else:
+                pr["blindGraded"] = False
+                if b.get("blindOutcome") and b["blindOutcome"] != pr["outcome"]:
+                    pr["blindOutcomeUnverified"] = b["blindOutcome"]
+            if pr["outcome"] != "nierozstrzygalna" and b.get("prior") is not None:
+                pr["prior"] = b["prior"]
+                pr["priorConfidence"] = b.get("priorConfidence")
+                pr["priorContext"] = b.get("priorContext")
+                pr["priorReference"] = b.get("priorReference") or []
+        if pr["id"] in scen:
+            pr["scenario"] = scen[pr["id"]]
+        if pr["id"] in domains:
+            pr["domain"] = domains[pr["id"]]
+        # Co analityk mówił o tezie później (krok audytu znający autora; nie wpływa na wynik).
+        if pr["id"] in glos:
+            g = glos[pr["id"]]
+            pr["later"] = {"stance": g["stan"], "summary": g["opis"],
+                           "quotes": [{"date": w["data"], "quote": w["cytat"], "source": w["zrodlo"], "url": w["url"]} for w in g["wypowiedzi"]]}
+        # Korekty po zgłoszeniach czytelników (Signals): nakładane na ślepą ocenę, jawnie opisane na stronie predykcji.
+        k = korekty.get(pr["id"])
+        if k:
+            if k.get("outcome") in OUTCOMES and k["outcome"] != pr["outcome"]:
+                pr["outcomeBeforeCorrection"] = pr["outcome"]
+                pr["outcome"] = k["outcome"]
+            for f in ("outcomeNote", "outcomeDate", "prior", "priorContext"):
+                if k.get(f) is not None:
+                    pr[f] = k[f]
+            if k.get("evidence"):
+                pr["evidence"] = k["evidence"] + [e for e in pr.get("evidence", []) if e.get("url") not in {x.get("url") for x in k["evidence"]}]
+            pr["correction"] = {"date": k["date"], "reason": k["reason"]}
+    scen_counts = {}
+    for pr in predictions:
+        if pr.get("scenario"):
+            scen_counts[pr["scenario"]["id"]] = scen_counts.get(pr["scenario"]["id"], 0) + 1
+    for pr in predictions:
+        if pr.get("scenario"):
+            pr["scenario"]["size"] = scen_counts[pr["scenario"]["id"]]
+
+    # sortowanie wypowiedzi w predykcji wg daty, ocena jasności predykcji
+    for pr in predictions:
+        pr["statementIds"].sort(key=lambda s: (statements[s]["date"] or "9999", statements[s].get("time") or 0))
+        cl = [statement_clarity(statements[s]) for s in pr["statementIds"]]
+        cl = [c for c in cl if c is not None]
+        pr["clarity"] = round(sum(cl) / len(cl)) if cl else None
+        pr["firstDate"] = statements[pr["statementIds"][0]]["date"]
+        pr["lastDate"] = statements[pr["statementIds"][-1]]["date"]
+    predictions.sort(key=lambda pr: (pr["person"], pr["firstDate"] or ""))
+
+    for s in statements.values():
+        s["clarityScore"] = statement_clarity(s)
+
+    analysts = []
+    for p in PEOPLE:
+        if not any(pr["person"] == p["id"] for pr in predictions):
+            continue  # analityk bez żadnej wypowiedzi (np. dopiero dodany) – nie publikujemy pustego profilu
+        analysts.append({**{k: v for k, v in p.items() if k != "key"}, "metrics": metrics(p["id"], predictions, statements, sources)})
+
+    data = {"snapshot": SNAPSHOT, "analysts": analysts, "sources": sources, "statements": statements, "predictions": predictions}
+    if not os.environ.get("PREDYKTOR_WSZYSTKIE"):
+        kon.zapisz()
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    print(f"Zapisano {OUT.relative_to(ROOT)}: {len(predictions)} predykcji, {len(statements)} wypowiedzi, {len(sources)} źródeł")
+    for a in analysts:
+        m = a["metrics"]
+        q, f = m["quality"], m["frequency"]
+        sg = lambda v: "–" if v is None else f"{v:+}"
+        print(f"  {a['name']}: przewaga {sg(q['score'])} pp [{sg(q['ci'][0])}, {sg(q['ci'][1])}] (trafność {q['hitRate']}% vs oczekiwana {q['expectedRate']}%, n={q['n']}), "
+              f"[z kierunkami {sg(q['withDirection']['score'])}], niesprawdzalne {q['unverifiable']['share']}%, jasność {m['clarity']['score']}, śmiałe prognozy {f['score']}/100k (wszystkie {f['allPer100k']}/100k)")
+    if WARN:
+        print(f"Ostrzeżenia ({len(WARN)}):")
+        for w in WARN[:40]:
+            print("  -", w)
+
+
+def statement_clarity(s):
+    if not s.get("clarity"):
+        return None
+    return round(100 * sum(1 for k in CRITERIA if s["clarity"][k][0]) / len(CRITERIA))
+
+
+# waga rozstrzygnięcia: pełne rozstrzygnięcie liczy się w całości, sam kierunek – w połowie
+OUTCOME_Y = {"sprawdzona": (1, 1.0), "chybiona": (0, 1.0), "kierunek-zgodny": (1, 0.5), "kierunek-niezgodny": (0, 0.5)}
+BOLD = 0.35     # teza, której w dniu wypowiedzi dawano najwyżej 35% szans, jest „śmiała”
+OBVIOUS = 0.8   # teza z szansą co najmniej 80% to „oczywistość”
+
+
+def scored_units(preds, hard=False):
+    """Jednostki oceny: każda predykcja z rozstrzygnięciem i tłem. Scenariusz (kilka predykcji
+    będących szczegółami jednej wizji) waży łącznie tyle, co jedna prognoza."""
+    units = {}
+    for p in preds:
+        if p["outcome"] not in OUTCOME_Y or p.get("prior") is None:
+            continue
+        if hard and OUTCOME_Y[p["outcome"]][1] < 1:
+            continue
+        y, w = OUTCOME_Y[p["outcome"]]
+        key = p["scenario"]["id"] if p.get("scenario") else p["id"]
+        units.setdefault(key, []).append((y, p["prior"], w))
+    out = []
+    for items in units.values():
+        k = len(items)
+        out.append([(y, pr, w / k) for y, pr, w in items])
+    return out
+
+
+def advantage(units):
+    W = sum(w for u in units for _, _, w in u)
+    if not W:
+        return None, None, None
+    hit = sum(y * w for u in units for y, _, w in u) / W
+    exp = sum(pr * w for u in units for _, pr, w in u) / W
+    return hit - exp, hit, exp
+
+
+def metrics(person, predictions, statements, sources):
+    preds = [p for p in predictions if p["person"] == person]
+    count = {k: sum(1 for p in preds if p["outcome"] == k) for k in OUTCOMES}
+    H, M, A, O = count["sprawdzona"], count["chybiona"], count["kierunek-zgodny"], count["kierunek-niezgodny"]
+    def summary(units, seed):
+        adv, hit, exp = advantage(units)
+        rng = random.Random(seed)
+        boots = sorted(a for a in (advantage([units[rng.randrange(len(units))] for _ in units])[0] for _ in range(4000)) if a is not None) if units else []
+        ci = [round(100 * boots[int(0.05 * len(boots))]), round(100 * boots[int(0.95 * len(boots)) - 1])] if boots else [None, None]
+        return {"score": round(100 * adv) if adv is not None else None, "ci": ci,
+                "hitRate": round(100 * hit) if hit is not None else None, "expectedRate": round(100 * exp) if exp is not None else None,
+                "n": sum(len(u) for u in units), "units": len(units)}
+    hard = summary(scored_units(preds, hard=True), person + "-hard")
+    withdir = summary(scored_units(preds), person)
+    if hard["n"] < MIN_N:  # garstka rozstrzygnięć to przypadek, nie wynik: ranking pokazuje „za mało danych”
+        hard = {**hard, "score": None, "ci": [None, None]}
+    reviewed = [p for p in preds if p["outcome"] != "otwarta" and not p.get("unreviewed")]
+    unverifiable = {"n": count["nierozstrzygalna"], "of": len(reviewed),
+                    "share": round(100 * count["nierozstrzygalna"] / len(reviewed)) if reviewed else None}
+    # Brier: analityk (pewność → prawdopodobieństwo) vs. tło
+    conf = {"wysoka": 0.9, "srednia": 0.75, "niska": 0.6}
+    priors = [p["prior"] for p in preds if p.get("prior") is not None and p["outcome"] in OUTCOME_Y]
+    st = [s for s in statements.values() if s["person"] == person and s.get("clarityScore") is not None]
+    crit = {k: round(100 * sum(1 for s in st if s["clarity"][k][0]) / len(st)) if st else None for k in CRITERIA}
+    clarity = round(sum(s["clarityScore"] for s in st) / len(st)) if st else None
+    full = [src for src in sources.values() if src["person"] == person and src["fullyRead"]]
+    full_ids = {src["id"] for src in full}
+    by_kind = {}
+    for kind in ("video", "article"):
+        ss = [src for src in full if src["kind"] == kind]
+        w = sum(src["words"] * (src.get("speakerShare") or (1 if kind == "article" else 0.6)) for src in ss)
+        c = sum(src.get("statementCount", 0) for src in ss)
+        by_kind[kind] = {"sources": len(ss), "analystWords": round(w), "statements": c,
+                         "per100k": round(c * 100000 / w, 1) if w else None}
+    W = sum(v["analystWords"] for v in by_kind.values())
+    C = sum(v["statements"] for v in by_kind.values())
+    # śmiałość: predykcje z pełnej lektury; teza warta tyle, na ile była nieoczywista (1 − szansa w dniu wypowiedzi)
+    bold_sum, classes = 0.0, {"smiala": 0, "umiarkowana": 0, "oczywista": 0, "nieoceniona": 0, "niesprawdzalna": 0}
+    for p in preds:
+        if statements[p["statementIds"][0]]["sourceId"] not in full_ids:
+            continue
+        if p["outcome"] == "nierozstrzygalna":
+            classes["niesprawdzalna"] += 1
+            continue
+        if p.get("prior") is None:
+            classes["nieoceniona"] += 1
+            continue
+        k = len([1 for q in preds if q.get("scenario") and p.get("scenario") and q["scenario"]["id"] == p["scenario"]["id"]]) or 1
+        bold_sum += (1 - p["prior"]) / k
+        classes["smiala" if p["prior"] <= BOLD else "oczywista" if p["prior"] >= OBVIOUS else "umiarkowana"] += 1
+    bold_hits = [p for p in preds if p.get("prior") is not None and p["prior"] <= BOLD and p["outcome"] in OUTCOME_Y]
+    return {
+        "quality": {
+            **hard, "withDirection": withdir, "unverifiable": unverifiable, "counts": count,
+            "legacy": round(100 * (H + 0.5 * A + 1) / (H + M + 0.5 * (A + O) + 2)) if (H + M + A + O) else None,
+            "bold": {"n": len(bold_hits), "hits": sum(1 for p in bold_hits if OUTCOME_Y[p["outcome"]][0] == 1)},
+            "meanPrior": round(100 * sum(priors) / len(priors)) if priors else None,
+        },
+        "clarity": {"score": clarity, "statements": len(st), "criteria": crit},
+        "frequency": {"score": round(bold_sum * 100000 / W, 1) if W else None, "boldSum": round(bold_sum, 1),
+                      "classes": classes, "allPer100k": round(C * 100000 / W, 1) if W else None,
+                      "statements": C, "analystWords": W, "byKind": by_kind},
+        "predictions": len(preds),
+        "statements": sum(1 for s in statements.values() if s["person"] == person),
+        "profile": profile(person, preds, statements),
+    }
+
+
+DOMAINS = {
+    "rosja-ukraina": "Rosja, Ukraina i Białoruś", "usa": "USA i ich polityka", "chiny-azja": "Chiny, Tajwan i Azja",
+    "bliski-wschod": "Bliski Wschód i Afryka", "europa": "Europa, UE i NATO",
+    "polska-polityka": "Polska: polityka wewnętrzna", "polska-bezpieczenstwo": "Polska: bezpieczeństwo i sojusze",
+    "gospodarka": "Gospodarka, energia i finanse", "inne": "Technologia, społeczeństwo i inne",
+}
+MIN_N = 8  # poniżej tylu ocenionych predykcji nie wyciągamy wniosków o dziedzinie
+
+
+def group_summary(preds, seed):
+    """Przewaga w podzbiorze predykcji – miara pomocnicza: twarde rozstrzygnięcia z wagą 1, kierunki z wagą ½."""
+    units = scored_units(preds)
+    adv, hit, exp = advantage(units)
+    hard = len([p for p in preds if p["outcome"] in ("sprawdzona", "chybiona") and p.get("prior") is not None])
+    out = {"n": sum(len(u) for u in units), "hard": hard,
+           "score": round(100 * adv) if adv is not None else None,
+           "hitRate": round(100 * hit) if hit is not None else None,
+           "expectedRate": round(100 * exp) if exp is not None else None, "ci": [None, None]}
+    if len(units) >= 3:
+        rng = random.Random(seed)
+        boots = sorted(x for x in (advantage([units[rng.randrange(len(units))] for _ in units])[0] for _ in range(2000)) if x is not None)
+        out["ci"] = [round(100 * boots[int(0.05 * len(boots))]), round(100 * boots[int(0.95 * len(boots)) - 1])]
+    return out
+
+
+def profile(person, preds, statements):
+    """Jakie predykcje stawia analityk (dziedziny, typy, pewność, śmiałość) i gdzie się sprawdzają."""
+    first = {p["id"]: statements[p["statementIds"][0]] for p in preds}
+    graded = [p for p in preds if not p.get("unreviewed")]
+    by_domain = []
+    for key, label in DOMAINS.items():
+        sub = [p for p in graded if p.get("domain") == key]
+        if not sub:
+            continue
+        g = group_summary(sub, f"{person}-{key}")
+        by_domain.append({"key": key, "label": label, "predictions": len(sub),
+                          "share": round(100 * len(sub) / len(graded)),
+                          "unverifiable": round(100 * sum(p["outcome"] == "nierozstrzygalna" for p in sub) / len(sub)),
+                          **g, "enough": g["n"] >= MIN_N})
+    by_domain.sort(key=lambda d: -d["predictions"])
+    unclassified = sum(1 for p in graded if not p.get("domain"))
+
+    def dist(values, keys):
+        return {k: sum(1 for v in values if v == k) for k in keys}
+
+    types = dist([first[p["id"]].get("type") for p in graded], ["prognoza", "warunkowa", "scenariusz", "ostrzezenie"])
+    certainty = dist([first[p["id"]].get("certainty") for p in graded], ["wysoka", "srednia", "niska", "brak"])
+    buckets = []
+    tiers = [("smiala", "Śmiałe (szansa ≤ 35%)", lambda x: x <= BOLD),
+             ("umiarkowana", "Umiarkowane (35–80%)", lambda x: BOLD < x < OBVIOUS),
+             ("oczywista", "Oczywiste (≥ 80%)", lambda x: x >= OBVIOUS)]
+    for key, label, test in tiers:
+        sub = [p for p in graded if p.get("prior") is not None and test(p["prior"])]
+        g = group_summary(sub, f"{person}-{key}")
+        buckets.append({"key": key, "label": label, "predictions": len(sub), **g, "enough": g["n"] >= MIN_N})
+    horizon = dist([("termin" if (first[p["id"]].get("clarity") or {}).get("termin", [False])[0] else "bez-terminu") for p in graded],
+                   ["termin", "bez-terminu"])
+    ok = [d for d in by_domain if d["enough"] and d["score"] is not None]
+    return {"domains": by_domain, "unclassified": unclassified, "types": types, "certainty": certainty,
+            "boldness": buckets, "horizon": horizon, "graded": len(graded),
+            "best": max(ok, key=lambda d: d["score"])["key"] if ok else None,
+            "worst": min(ok, key=lambda d: d["score"])["key"] if len(ok) > 1 else None}
+
+
+if __name__ == "__main__":
+    build()
+    sys.exit(0)
