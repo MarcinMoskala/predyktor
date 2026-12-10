@@ -2,7 +2,7 @@
 """Sprawdza, czy URL-e źródeł tła (lib/analiza/zrodla-tla/wynik-*.json) istnieją.
 
 Użycie: python3 scripts/sprawdz_linki_zrodel.py [--audyt] [--workers 12]
---audyt sprawdza źródła faktów z audytu ocen (lib/analiza/audyt/wynik-*.json), z własnym linki.json i odrzucone.json.
+--audyt sprawdza źródła faktów z audytu ocen (audyt, audyt-druga, audyt-arbitraz), z własnym linki.json i odrzucone.json.
 
 Kody 404/410/400 i błędy DNS → URL trafia do lib/analiza/zrodla-tla/odrzucone.json (scal_zrodla.py go pominie).
 Kody 401/403/429 i przekroczenie czasu traktujemy jako blokadę automatów, nie brak strony – URL zostaje.
@@ -33,9 +33,10 @@ def main():
     ap.add_argument("--audyt", action="store_true")
     a = ap.parse_args()
     D, pole = (AN / "audyt", "fakty") if a.audyt else (AN / "zrodla-tla", "priorReference")
+    kat = [D, AN / "audyt-druga", AN / "audyt-arbitraz"] if a.audyt else [D]
     CACHE, REJ = D / "linki.json", D / "odrzucone.json"
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
-    urls = sorted({x["url"] for f in D.glob("wynik-*.json") for v in json.loads(f.read_text()).values()
+    urls = sorted({x["url"] for d in kat for f in d.glob("wynik-*.json") for v in json.loads(f.read_text()).values()
                    for x in v.get(pole) or [] if str(x.get("url")).startswith("http")} - set(cache))
     with cf.ThreadPoolExecutor(a.workers) as ex:
         for u, c in ex.map(code, urls):

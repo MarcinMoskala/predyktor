@@ -27,7 +27,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CORPUS = ROOT / "korpus"
 AN = ROOT / "lib" / "analiza"
 OUT = ROOT / "lib" / "dane" / "predyktor.json"
-SNAPSHOT = "2026-12-05"
+SNAPSHOT = "2026-12-10"
 
 PEOPLE = [
     {"id": "krzysztof-wojczal", "name": "Krzysztof Wojczal", "key": "wojczal",

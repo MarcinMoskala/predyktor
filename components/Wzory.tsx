@@ -43,6 +43,7 @@ export function Explain({ k, own }: { k: MetricKey; own?: React.ReactNode }) {
           <p className="pk-example"><b>Przykład.</b> Teza z szansą 20%, która się sprawdziła: +80 pp. Teza z szansą 95%, która się sprawdziła: +5 pp. Teza z szansą 90%, która chybiła: −90 pp. Średnia ważona tych różnic to przewaga analityka.</p>
           <p><b>Ślepa ocena.</b> Rozstrzygnięcia i szanse ustalał oceniający, który nie wiedział, kto jest autorem tezy: prognozy wszystkich analityków były przemieszane, a nazwiska usunięte. Otwarte i nierozstrzygalne predykcje nie wchodzą do wyniku.</p>
           <p><b>Tylko fakty.</b> O wyniku decydują zdarzenia z datą, oficjalne dane, dokumenty i wartości wskaźników. Opinie, komentarze i konsensus ekspertów, nawet powszechne, niczego nie rozstrzygają. Gdy brakuje faktu, który rozlicza tezę, zostaje ona otwarta albo nierozstrzygalna. Oceniający sprawdza też najmocniejszy argument faktyczny na rzecz tezy, ale bez wiedzy, czyja to teza.</p>
+          <p><b>Twarde rozstrzygnięcie tylko dla konkretu.</b> „Sprawdzona” i „chybiona” należą się tezie, która zapowiada jednoznaczne zdarzenie lub wartość. Teza ogólna („napięcie wzrośnie”) dostaje najwyżej „kierunek”. Termin wyznaczają słowa analityka, zdarzenie sprzed wypowiedzi niczego nie rozlicza, a pojedynczy przypadek nie przesądza o zjawisku. Samo „niewykluczone, że” nie jest ani trafieniem, ani pudłem.</p>
         </>
       )}
       {k === "jasnosc" && (

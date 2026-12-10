@@ -17,6 +17,9 @@ Użycie:
   python3 scripts/sprawdz_linki_zrodel.py --audyt                 # martwe linki nie mogą rozliczać tezy
   python3 scripts/audyt.py druga                                  # zmiany na stronę przeciwną i nowe twarde wyniki
   python3 scripts/codex_zadania.py druga                          #   → druga, niezależna ślepa opinia
+  python3 scripts/audyt.py arbitraz                               # wszystko, co w którejkolwiek ocenie było twarde
+  python3 scripts/codex_zadania.py arbitraz                       #   → trzecia ślepa opinia, rozstrzygająca
+  python3 scripts/sprawdz_linki_zrodel.py --audyt
   python3 scripts/audyt.py scal --wszystkie /tmp/wszystkie.json [--na-sucho]                      # → slepa-ocena.json i glos-autora.json
 """
 import argparse
@@ -30,7 +33,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 AN = ROOT / "lib/analiza"
-GLOS, AUDYT, DRUGA = AN / "audyt-glos", AN / "audyt", AN / "audyt-druga"
+GLOS, AUDYT, DRUGA, ARBITRAZ = AN / "audyt-glos", AN / "audyt", AN / "audyt-druga", AN / "audyt-arbitraz"
 SLEPA = AN / "predykcje/slepa-ocena.json"
 GLOS_OUT = AN / "predykcje/glos-autora.json"
 DANE = ROOT / "lib/dane/predyktor.json"
@@ -216,6 +219,50 @@ def porcje_druga(a):
     print(f"druga opinia: {len(wyb)} tez")
 
 
+def porcje_arbitraz(a):
+    """Arbitraż: tezy, które dotychczas, w audycie albo w drugiej opinii miały twardy wynik lub zmieniły stronę.
+
+    Tylko twarde wyniki liczą się do przewagi, więc sprawdzamy wszystkie – i te, które do nich weszły, i te, które wypadły.
+    Arbiter widzi opinie w losowej kolejności i nie wie, która jest obecną oceną.
+    """
+    slepa, mapa, wyn, dr = load(SLEPA), load(AUDYT / "mapa.json"), wyniki(AUDYT), wyniki(DRUGA)
+    bloki = {}
+    for f in AUDYT.glob("porcja-*.txt"):
+        for b in re.split(r"^(?=### )", f.read_text(encoding="utf-8"), flags=re.M):
+            if b.startswith("### "):
+                bloki[b.split()[1]] = b
+    los = random.Random(313)
+    wyb = []
+    for x, pid in mapa.items():
+        b = slepa[pid]
+        op = [(b["outcome"], b.get("outcomeNote"), [{"fakt": e.get("title"), "url": e.get("url")} for e in b.get("evidence") or []])]
+        op += [(r["outcome"], r.get("outcomeNote"), r.get("fakty") or []) for r in (wyn.get(x), dr.get(x)) if r]
+        strony = {STRONA.get(o[0], 0) for o in op}
+        if any(o[0] in TWARDE for o in op) or strony >= {1, -1}:
+            wyb.append((x, op))
+    los.shuffle(wyb)
+    ARBITRAZ.mkdir(exist_ok=True)
+    for k in range(0, len(wyb), a.rozmiar):
+        out = []
+        for x, op in wyb[k:k + a.rozmiar]:
+            glowa = bloki[x].split("\nOBECNA OCENA:")[0].rstrip()
+            los.shuffle(op)
+            linie = [f"OPINIA {'ABC'[i]}: {o} – {scrub(n)}" + "".join(f"\n    fakt: {scrub(f.get('fakt'))} <{f.get('url')}>" for f in fk)
+                     for i, (o, n, fk) in enumerate(op)]
+            out.append(glowa + "\n" + "\n".join(linie) + ("\nPRIOR: podaj" if slepa[mapa[x]].get("prior") is None else "") + "\n")
+        (ARBITRAZ / f"porcja-{k // a.rozmiar + 1:02d}.txt").write_text("\n".join(out), encoding="utf-8")
+    print(f"arbitraż: {len(wyb)} tez")
+
+
+def rozstrzygnij(r, d, arb, stary):
+    """Wynik arbitrażu zastępuje wcześniejsze opinie; bez arbitrażu działa uzgodnij()."""
+    if not arb or arb.get("outcome") not in OUTCOMES:
+        return uzgodnij(r, d, stary)
+    prior = next((x for x in (arb, r, d or {}) if isinstance(x.get("prior"), (int, float))), {})
+    return {**arb, "podstawa": r.get("podstawa"), "powodZmiany": arb.get("uzasadnienieWyboru") if arb["outcome"] != stary else None,
+            **{k: prior[k] for k in ("prior", "priorConfidence", "priorContext") if k in prior}}
+
+
 def uzgodnij(r, d, stary):
     """Zgodne opinie wchodzą wprost; przy rozbieżności zostaje wynik słabszy (mniej przesądzający)."""
     if not d or d.get("outcome") not in OUTCOMES or d["outcome"] == r["outcome"]:
@@ -234,13 +281,13 @@ def scal(a):
     dzis = datetime.date.today().isoformat()
     zm, odrz, podst = collections.Counter(), [], collections.Counter()
     lista = []
-    druga, sporne = wyniki(DRUGA), []
+    druga, arb, sporne = wyniki(DRUGA), wyniki(ARBITRAZ), []
     for aid, r in wyniki(AUDYT).items():
         pid = mapa.get(aid)
         if not pid:
             continue
         b = slepa[pid]
-        r = uzgodnij(r, druga.get(aid), b.get("outcome"))
+        r = rozstrzygnij(r, druga.get(aid), arb.get(aid), b.get("outcome"))
         if r is None:
             sporne.append(pid)
             continue
@@ -307,14 +354,14 @@ STANY = {"podtrzymuje", "precyzuje", "zmienil", "przyznaje-blad"}
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("krok", choices=["glos", "audyt", "druga", "scal"])
+    ap.add_argument("krok", choices=["glos", "audyt", "druga", "arbitraz", "scal"])
     ap.add_argument("--wszystkie", help="dane z PREDYKTOR_WSZYSTKIE=1 (krok glos)")
     ap.add_argument("--rozmiar", type=int, default=0)
     ap.add_argument("--na-sucho", action="store_true")
     ap.add_argument("--lista", action="store_true", help="wypisz wszystkie zmiany wyniku")
     a = ap.parse_args()
-    a.rozmiar = a.rozmiar or {"glos": 20, "audyt": 12, "druga": 12, "scal": 0}[a.krok]
-    {"glos": porcje_glos, "audyt": porcje_audyt, "druga": porcje_druga, "scal": scal}[a.krok](a)
+    a.rozmiar = a.rozmiar or {"glos": 20, "audyt": 12, "druga": 12, "arbitraz": 12, "scal": 0}[a.krok]
+    {"glos": porcje_glos, "audyt": porcje_audyt, "druga": porcje_druga, "arbitraz": porcje_arbitraz, "scal": scal}[a.krok](a)
 
 
 if __name__ == "__main__":

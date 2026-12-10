@@ -24,8 +24,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DIRS = {"slepa": ROOT / "lib/analiza/slepa", "zrodla": ROOT / "lib/analiza/zrodla-tla",
         "dziedziny": ROOT / "lib/analiza/dziedziny", "glos": ROOT / "lib/analiza/audyt-glos", "audyt": ROOT / "lib/analiza/audyt",
-        "druga": ROOT / "lib/analiza/audyt-druga"}
-IZOLOWANE = {"audyt", "druga"}  # ślepa ocena: Codex pracuje w pustym katalogu z samą porcją, bez dostępu do mapy autorów pod ręką
+        "druga": ROOT / "lib/analiza/audyt-druga", "arbitraz": ROOT / "lib/analiza/audyt-arbitraz"}
+IZOLOWANE = {"audyt", "druga", "arbitraz"}  # ślepa ocena: Codex pracuje w pustym katalogu z samą porcją, bez dostępu do mapy autorów pod ręką
 LIMIT = threading.Event()  # Codex zgłosił limit subskrypcji → nie zlecamy kolejnych porcji
 LOG = ROOT / "lib/analiza/codex.log.jsonl"
 PREAMBLE = (
