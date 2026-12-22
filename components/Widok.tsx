@@ -54,7 +54,9 @@ export function Meter({ value, max = 100, color }: { value: number | null; max?:
 }
 
 /** Analityk albo książka – wszystko, co ma nazwę i miary. */
-type Rated = { name: string; metrics: Metrics };
+type Rated = { name: string; pending?: number; metrics: Metrics };
+/** Znaczek przy analityku, którego tezy są jeszcze w trakcie oceny. */
+export const Czesciowy = ({ a }: { a: { pending: number } }) => a.pending > 0 ? <span className="pk-chip tone-neutral">wynik częściowy</span> : null;
 
 export function metricValue(a: Rated, key: MetricKey): number | null {
   return key === "jakosc" ? a.metrics.quality.score : key === "jasnosc" ? a.metrics.clarity.score : a.metrics.frequency.score;
@@ -69,6 +71,7 @@ export function metricSub(a: Rated, key: MetricKey): string {
 export function metricMissing(a: Rated, key: MetricKey): string {
   if (key === "jakosc") return `Za mało ocenionych tez, żeby podać trafność (${a.metrics.quality.n}, potrzeba co najmniej 8).`;
   if (key === "jasnosc") return "Brak wypowiedzi ocenionych pod kątem jasności.";
+  if (a.pending) return "Policzymy, gdy ocenimy wszystkie tezy tego analityka.";
   return "Liczymy tylko na materiałach przeczytanych w całości (transkrypcje wideo, pełne artykuły). Nie ma ich jeszcze dla tego analityka.";
 }
 /** Maksimum skali dla częstotliwości: najwyższy wynik wśród analityków (min. 10), by paski były czytelne. */
@@ -106,7 +109,7 @@ export function MetricTile({ a, k, compact = false, base = "/analitycy/" + a.id,
           {k === "jakosc" && <small className="pk-tile-note mono">{ciLabel(a)}</small>}
           {k === "jakosc" && (
             <small className="pk-tile-note mono">
-              same rozstrzygnięte: {a.metrics.quality.hardOnly.score == null ? "za mało danych" : `${signed(a.metrics.quality.hardOnly.score)} pp`} · niesprawdzalnych tez: {a.metrics.quality.unverifiable.share}%
+              same rozstrzygnięte: {a.metrics.quality.hardOnly.score == null ? "za mało danych" : `${signed(a.metrics.quality.hardOnly.score)} pp`}{a.metrics.quality.unverifiable.share != null && ` · niesprawdzalnych tez: ${a.metrics.quality.unverifiable.share}%`}
             </small>
           )}
         </>

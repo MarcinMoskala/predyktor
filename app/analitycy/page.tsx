@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { analysts } from "@/lib/dane";
-import { Avatar, Crumbs } from "@/components/Widok";
+import { Avatar, Crumbs, Czesciowy } from "@/components/Widok";
 
 export const metadata = { title: "Analitycy" };
 export default function Page() {
@@ -15,7 +15,7 @@ export default function Page() {
           <li key={a.id}>
             <Link href={"/analitycy/" + a.id}>
               <Avatar id={a.id} size={52} />
-              <span><strong>{a.name}</strong><small>{a.bio}</small></span>
+              <span><strong>{a.name} <Czesciowy a={a} /></strong><small>{a.bio}</small></span>
               <span className="pk-stat mono">{a.metrics.predictions}<small>predykcji</small></span>
               <ChevronRight size={18} />
             </Link>

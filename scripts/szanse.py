@@ -112,6 +112,7 @@ def main():
     ap.add_argument("--porcji", type=int, default=0, help="ile porcji w każdej rundzie (0 = wszystkie)")
     ap.add_argument("--rund", type=int, default=RUNDY, help="1 = tylko pierwsze oszacowanie (tańsza połowa)")
     ap.add_argument("--mocne", action="store_true", help="tylko tezy sprawdzone i chybione, które ważą w wyniku najwięcej")
+    ap.add_argument("--osoba", help="tylko tezy tego analityka (id)")
     ap.add_argument("--rownolegle", type=int, default=6)
     ap.add_argument("--porownaj", action="store_true")
     ap.add_argument("--silnik", choices=("codex", "kolejka"), default="codex")
@@ -119,7 +120,7 @@ def main():
     ap.add_argument("--effort", default="medium")
     a = ap.parse_args()
     dane = load(ROOT / "lib/dane/predyktor.json")
-    tz = {i: p for i, p in tezy(dane).items() if not a.mocne or p["outcome"] in ("sprawdzona", "chybiona")}
+    tz = {i: p for i, p in tezy(dane, a.osoba).items() if not a.mocne or p["outcome"] in ("sprawdzona", "chybiona")}
     if a.porownaj:
         return porownaj(tz)
     try:

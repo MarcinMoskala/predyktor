@@ -51,10 +51,15 @@ class Cykl(q.Ksiazka):
 def krok_scal(k):
     g, p = load(k.d / "grupy.json"), k.meta["prefiks"]
     o, d, arb = (load(k.d / f"{x}.json", {"oceny": {}})["oceny"] for x in ("ocena", "druga", "arbitraz"))
-    o = {**{i: {**r, "outcome": "nierozstrzygalna"} for i, r in load(k.d / "selekcja.json", {}).items() if r["decyzja"] != "ocen"}, **o}
+    pomin, sel = set(k.meta.get("pomin", [])), load(k.d / "selekcja.json", {})
+    czeka = sum(x["id"] not in o and x["id"] not in pomin and sel.get(x["id"], {}).get("decyzja", "ocen") == "ocen" for x in g["predykcje"])
+    if not czeka:  # w wyniku częściowym byłyby same niesprawdzalne, bo te odsiewa się od razu, a reszta dopiero czeka na ocenę
+        o = {**{i: {**r, "outcome": "nierozstrzygalna"} for i, r in sel.items() if r["decyzja"] != "ocen"}, **o}
     martwe = set(load(k.d / "odrzucone-linki.json", []))
     preds, oceny, brak, pid = [], {}, 0, lambda x: f"{p}-{x}"[:90]
     for x in g["predykcje"]:
+        if x["id"] in pomin:
+            continue
         r = o.get(x["id"])
         if r and x["id"] in d and d[x["id"]]["outcome"] != r["outcome"]:
             r = arb.get(x["id"]) or r
@@ -74,10 +79,10 @@ def krok_scal(k):
             "audyt": {"data": q.DZIS, "poprzednio": None, "fakty": [{y: f.get(y) for y in ("fakt", "data", "url", "title")} for f in fakty], "kontekst": True,
                       **({"przyczyny": {"ocena": pr["ocena"], "opis": pr["opis"].strip()}} if pr.get("ocena") in ("trafne", "czesciowo", "bledne") and pr.get("opis") else {})}}
     sc = [{"id": s["id"], "opis": s["opis"], "predykcje": [pid(x) for x in s["predykcje"] if pid(x) in oceny]} for s in g.get("scenariusze") or []]
-    save(AN / "predykcje" / f"{k.osoba}.json", {"person": k.osoba, "predictions": preds})
+    save(AN / "predykcje" / f"{k.osoba}.json", {"person": k.osoba, "czeka": czeka, "predictions": preds})
     save(AN / "predykcje" / f"scenariusze-{k.osoba}.json", {"scenariusze": [s for s in sc if len(s["predykcje"]) > 1]})
     save(AN / "predykcje/slepe" / f"{k.osoba}.json", {"oceniajacy": "codex", "data": q.DZIS, "kontrola": load(k.d / "ocena.json")["kontrola"], "oceny": oceny})
-    print(f"{len(preds)} predykcji, bez oceny: {brak}")
+    print(f"{len(preds)} predykcji, bez oceny: {brak}, w tym czeka: {czeka}")
 
 
 if __name__ == "__main__":

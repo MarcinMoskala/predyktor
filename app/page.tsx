@@ -3,7 +3,7 @@ import { ChevronRight } from "lucide-react";
 import { analysts, books, REPO } from "@/lib/dane";
 import { Komentuj } from "@/components/Komentarze";
 import { Okladka } from "@/components/KartaKsiazki";
-import { Avatar, MetricTile, metricKeys, SnapshotDate } from "@/components/Widok";
+import { Avatar, MetricTile, metricKeys, SnapshotDate, Czesciowy } from "@/components/Widok";
 
 export default function Page() {
   return (
@@ -27,7 +27,7 @@ export default function Page() {
             <Link href={"/analitycy/" + a.id} className="pk-card-head">
               <Avatar id={a.id} />
               <span>
-                <strong>{a.name}</strong>
+                <strong>{a.name} <Czesciowy a={a} /></strong>
                 <small className="mono">{a.metrics.predictions} predykcji · {a.metrics.statements} wypowiedzi</small>
               </span>
               <span className="pk-card-go">Profil <ChevronRight size={14} /></span>

@@ -61,7 +61,7 @@ function Quality({ a }: { a: Subject }) {
       </div>
       <div className="pk-facts">
         <div><small>Tylko tezy rozstrzygnięte (bez kierunkowych)</small><strong className="mono">{ho.score == null ? "za mało danych" : `${signed(ho.score)} pp`}</strong><em>{ho.score == null ? "" : `90% przedział: ${signed(ho.ci[0])} … ${signed(ho.ci[1])} · `}n={ho.n}</em></div>
-        <div><small>Tezy niesprawdzalne</small><strong className="mono">{uv.share}%</strong><em>{uv.n} z {uv.of} ocenionych – nie dają ani plusa, ani minusa</em></div>
+        {uv.share != null && <div><small>Tezy niesprawdzalne</small><strong className="mono">{uv.share}%</strong><em>{uv.n} z {uv.of} ocenionych – nie dają ani plusa, ani minusa</em></div>}
       </div>
       <p className="pk-calc">
         {a.name}: ocenione tezy miały w dniu wypowiedzi przeciętnie <b>{q.expectedRate}%</b> szans. Sprawdziło się <b>{q.hitRate}%</b> (teza, w której zgadza się na razie tylko kierunek, waży połowę).
@@ -158,7 +158,7 @@ function Frequency({ a }: { a: Subject }) {
       n: s.statementCount ?? a.statements.filter(x => x.sourceId === s.id).length,
     };
   }).sort((x, y) => (y.s.date ?? "").localeCompare(x.s.date ?? ""));
-  if (!rows.length && f.score == null)
+  if (f.score == null)
     return (
       <div className="pk-null"><strong>brak danych</strong><p>{metricMissing(a, "czestotliwosc")}</p></div>
     );
@@ -233,6 +233,7 @@ export default function StronaOceny({ a, k }: { a: Subject; k: MetricKey }) {
       </nav>
       <section className="pk-section" {...dk(cel)}>
         <div className="pk-h-row"><h2 className="pk-h2">{book ? "Dlaczego taki wynik tej książki" : "Dlaczego taki wynik u tego analityka"}</h2><Komentuj cel={cel} ikona /></div>
+        {a.pending > 0 && <p className="pk-fine pk-czesciowy"><b>Wynik jest częściowy.</b> {a.pending} prognoz czeka jeszcze na ocenę i nie wchodzi do wyniku.</p>}
         {v == null && k !== "czestotliwosc" ? <div className="pk-null"><strong>brak danych</strong><p>{metricMissing(a, k)}</p></div> : null}
         {k === "jakosc" && v != null && <Quality a={a} />}
         {k === "jasnosc" && v != null && <Clarity a={a} />}

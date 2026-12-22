@@ -369,6 +369,8 @@ def predykcje(k):
     zatrzyj = lambda t: maska.sub("[autor]", czysty(t))
     out = {}
     for g in load(k.d / "grupy.json")["predykcje"]:
+        if g["id"] in k.meta.get("pomin", []):
+            continue
         ws = [st[s] for s in g["statementIds"] if s in st]
         linie = [f"PYTANIE: {zatrzyj(g['title'])}", f"HORYZONT: {zatrzyj(g.get('horizon')) or 'brak'}"]
         if any(re.search(k.meta["ramaRozdzialy"], w["rozdzial"]) for w in ws):

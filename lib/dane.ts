@@ -84,7 +84,7 @@ export interface Metrics {
   predictions: number; statements: number;
   profile?: Profile;
 }
-export interface Analyst { id: string; name: string; bio: string; metrics: Metrics }
+export interface Analyst { id: string; name: string; bio: string; /** Predykcje jeszcze bez oceny – nie wchodzą do wyników. */ pending: number; metrics: Metrics }
 export interface Book {
   id: string; person: string; title: string; subtitle: string | null; author: string; publisher: string; isbn: string;
   date: string; released: string | null; url: string; dateNote: string | null; frame: string | null;
@@ -144,15 +144,15 @@ export const predictionsOfBook = (id: string) => predictions.filter(p => p.bookI
 
 /** To, co oceniamy: analityk (cały dorobek) albo pojedyncza książka. Obie strony używają tych samych miar i komponentów. */
 export interface Subject {
-  type: "analyst" | "book"; id: string; name: string; metrics: Metrics; base: string; person: string;
+  type: "analyst" | "book"; id: string; name: string; pending: number; metrics: Metrics; base: string; person: string;
   predictions: Prediction[]; statements: Statement[]; sources: Source[];
 }
 export const analystSubject = (a: Analyst): Subject => ({
-  type: "analyst", id: a.id, name: a.name, metrics: a.metrics, base: "/analitycy/" + a.id, person: a.id, predictions: predictionsOf(a.id),
+  type: "analyst", id: a.id, name: a.name, pending: a.pending, metrics: a.metrics, base: "/analitycy/" + a.id, person: a.id, predictions: predictionsOf(a.id),
   statements: Object.values(statements).filter(s => s.person === a.id), sources: Object.values(sources).filter(s => s.person === a.id),
 });
 export const bookSubject = (b: Book): Subject => ({
-  type: "book", id: b.id, name: `„${b.title}”`, metrics: b.metrics, base: "/ksiazki/" + b.id, person: b.person, predictions: predictionsOfBook(b.id),
+  type: "book", id: b.id, name: `„${b.title}”`, pending: b.pending, metrics: b.metrics, base: "/ksiazki/" + b.id, person: b.person, predictions: predictionsOfBook(b.id),
   statements: Object.values(statements).filter(s => sources[s.sourceId]?.bookId === b.id), sources: Object.values(sources).filter(s => s.bookId === b.id),
 });
 export const predictionOfStatement = (sid: string) => predictions.find(p => p.statementIds.includes(sid));

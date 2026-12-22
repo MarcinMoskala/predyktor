@@ -360,6 +360,8 @@ def build():
                 if s.get("czeka"):  # książka: predykcja czeka na ocenę, więc nie publikujemy ani jej, ani akapitów
                     continue
                 sid = f"{sid0}--{i}"
+                if rec.get("model") and sid not in grouped and not os.environ.get("PREDYKTOR_WSZYSTKIE"):
+                    continue  # reszta materiału czeka na ocenę albo odpadła przy selekcji
                 if rec.get("kind") == "video":
                     ctx = kon.wez(p["id"], "contexts", sid, lambda: video_context(p["id"], sid0, s["quote"], s.get("time")), bool(video(p["id"], sid0)))
                 elif rec.get("kind") == "book":
@@ -526,7 +528,10 @@ def build():
     for p in PEOPLE:
         if not any(pr["person"] == p["id"] for pr in predictions):
             continue  # analityk bez żadnej wypowiedzi (np. dopiero dodany) – nie publikujemy pustego profilu
-        analysts.append({**{k: v for k, v in p.items() if k != "key"}, "metrics": metrics(p["id"], predictions, statements, sources)})
+        czeka, m = (load_json(AN / "predykcje" / f"{p['id']}.json") or {}).get("czeka", 0), metrics(p["id"], predictions, statements, sources)
+        if czeka:  # ocena w toku: tych dwóch miar nie da się uczciwie policzyć z części tez
+            m["frequency"]["score"] = m["quality"]["unverifiable"]["share"] = None
+        analysts.append({**{k: v for k, v in p.items() if k != "key"}, "pending": czeka, "metrics": m})
 
     ksiazki = []
     for bid, m in books.items():
