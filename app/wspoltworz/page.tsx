@@ -34,6 +34,7 @@ export default function Page() {
         <li><b>Przeczyta je w całości</b> i wypisze każdą wypowiedź o przyszłości. Cytat, którego nie ma słowo w słowo w tekście, odrzuca.</li>
         <li><b>Połączy wypowiedzi w predykcje</b>, żeby ta sama teza nie liczyła się wiele razy.</li>
         <li><b>Oceni je na ślepo</b>: oceniający nie wie, czyje to prognozy, a rozlicza je wyłącznie faktami ze źródłem. Wśród nowych tez są już ocenione tezy kontrolne, które sprawdzają samego oceniającego.</li>
+        <li><b>Oszacuje szanse</b> każdej tezy w dniu, w którym padła. Robi to osobne zlecenie, które nie zna wyniku.</li>
         <li><b>Pokaże wynik u Ciebie</b>, a za Twoją zgodą wyśle go jako pull request. Po przejrzeniu analityk pojawi się na stronie.</li>
       </ol>
 

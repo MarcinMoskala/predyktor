@@ -37,6 +37,8 @@ export interface Prediction {
   later?: { stance: "podtrzymuje" | "precyzuje" | "zmienil" | "przyznaje-blad"; summary: string; quotes: { date: string; quote: string; source: string; url: string }[] };
   outcomeBeforeCorrection?: Outcome; correction?: { date: string; reason: string };
   /** Szansa tezy w oczach dobrze poinformowanego obserwatora w dniu pierwszej wypowiedzi. */
+  /** priorBlind: oszacowana osobno, bez znajomości wyniku. */
+  priorBlind?: boolean;
   prior?: number; priorConfidence?: "wysoka" | "srednia" | "niska" | null; priorContext?: string | null;
   priorReference?: { title: string; url: string; date?: string | null }[];
   scenario?: { id: string; label: string; size: number };
@@ -49,9 +51,12 @@ export interface Prediction {
 }
 export interface ProfileGroup {
   n: number; hard: number; score: number | null; hitRate: number | null; expectedRate: number | null;
+  /** to samo bez tez kierunkowych */
+  hardScore: number | null; hardHitRate: number | null; hardExpectedRate: number | null;
   ci: [number | null, number | null]; predictions: number; enough: boolean;
 }
 export interface Profile {
+  total: ProfileGroup;
   domains: (ProfileGroup & { key: string; label: string; share: number; unverifiable: number })[];
   boldness: (ProfileGroup & { key: string; label: string })[];
   types: Record<"prognoza" | "warunkowa" | "scenariusz" | "ostrzezenie", number>;
@@ -64,7 +69,8 @@ export interface Metrics {
     score: number | null; ci: [number | null, number | null]; hitRate: number | null; expectedRate: number | null;
     n: number; units: number; counts: Record<Outcome, number>; legacy: number | null;
     bold: { n: number; hits: number }; meanPrior: number | null;
-    withDirection: { score: number | null; ci: [number | null, number | null]; hitRate: number | null; expectedRate: number | null; n: number; units: number };
+    /** bez tez kierunkowych; główny wynik liczy je z wagą ½ */
+    hardOnly: { score: number | null; ci: [number | null, number | null]; hitRate: number | null; expectedRate: number | null; n: number; units: number };
     unverifiable: { n: number; of: number; share: number | null };
   };
   clarity: { score: number | null; statements: number; criteria: Record<CriterionKey, number | null> };
@@ -122,7 +128,7 @@ export const criteria: { key: CriterionKey; label: string; question: string }[] 
 ];
 
 export const metricInfo: Record<MetricKey, { label: string; short: string; unit: string; question: string }> = {
-  jakosc: { label: "Trafność ponad oczekiwania", short: "Trafność", unit: "pp", question: "O ile częściej twardo rozstrzygnięte predykcje się sprawdzały, niż można było oczekiwać w dniu wypowiedzi?" },
+  jakosc: { label: "Trafność ponad oczekiwania", short: "Trafność", unit: "pp", question: "O ile częściej predykcje się sprawdzały, niż można było oczekiwać w dniu wypowiedzi?" },
   jasnosc: { label: "Jasność predykcji", short: "Jasność", unit: "/100", question: "Czy predykcje są stawiane jasno i sprawdzalnie, czy mgliście i asekuracyjnie?" },
   czestotliwosc: { label: "Śmiałe prognozy", short: "Śmiałość", unit: "pkt na 100 tys. słów", question: "Jak często padają nieoczywiste, sprawdzalne tezy – zamiast zapowiedzi tego, czego i tak wszyscy się spodziewali?" },
 };

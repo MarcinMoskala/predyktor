@@ -25,6 +25,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import szanse as szanse_osobno  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 CORPUS = ROOT / "korpus"
 AN = ROOT / "lib" / "analiza"
@@ -430,6 +433,7 @@ def build():
         for g in d.get("scenariusze") or []:
             for pid in g["predykcje"]:
                 scen[pid] = {"id": f"{books[bid]['prefiks']}-{g['id']}", "label": g["opis"], "size": len(g["predykcje"])}
+    szanse, bez_szansy = szanse_osobno.wszystkie(), []
     for pr in predictions:
         pr["question"] = pr["title"]
         b = blind.get(pr["id"])
@@ -463,6 +467,10 @@ def build():
                 pr["priorConfidence"] = b.get("priorConfidence")
                 pr["priorContext"] = b.get("priorContext")
                 pr["priorReference"] = b.get("priorReference") or []
+                if szanse.get(pr["id"], ("",))[0] == b["thesis"]:  # szacowana osobno, bez znajomości wyniku
+                    pr.update(szanse[pr["id"]][1], priorBlind=True)
+                else:
+                    bez_szansy.append(pr["id"])
         if pr["id"] in scen:
             pr["scenario"] = scen[pr["id"]]
         if pr["id"] in domains:
@@ -479,11 +487,13 @@ def build():
                 pr["outcomeBeforeCorrection"] = pr["outcome"]
                 pr["outcome"] = k["outcome"]
             for f in ("outcomeNote", "outcomeDate", "prior", "priorContext"):
-                if k.get(f) is not None:
+                if k.get(f) is not None or (f == "outcomeDate" and f in k):  # null usuwa datę, gdy poprawiona ocena nie jest ostatecznym rozstrzygnięciem
                     pr[f] = k[f]
             if k.get("evidence"):
                 pr["evidence"] = k["evidence"] + [e for e in pr.get("evidence", []) if e.get("url") not in {x.get("url") for x in k["evidence"]}]
             pr["correction"] = {"date": k["date"], "reason": k["reason"]}
+    if bez_szansy:
+        WARN.append(f"{len(bez_szansy)} predykcji ma szansę podaną razem z wynikiem (uruchom szanse.py): {bez_szansy[:3]}")
     scen_counts = {}
     for pr in predictions:
         if pr.get("scenario"):
@@ -532,7 +542,7 @@ def build():
         q, f = m["quality"], m["frequency"]
         sg = lambda v: "–" if v is None else f"{v:+}"
         print(f"  {a['name']}: przewaga {sg(q['score'])} pp [{sg(q['ci'][0])}, {sg(q['ci'][1])}] (trafność {q['hitRate']}% vs oczekiwana {q['expectedRate']}%, n={q['n']}), "
-              f"[z kierunkami {sg(q['withDirection']['score'])}], niesprawdzalne {q['unverifiable']['share']}%, jasność {m['clarity']['score']}, śmiałe prognozy {f['score']}/100k (wszystkie {f['allPer100k']}/100k)")
+              f"[same rozstrzygnięte {sg(q['hardOnly']['score'])}], niesprawdzalne {q['unverifiable']['share']}%, jasność {m['clarity']['score']}, śmiałe prognozy {f['score']}/100k (wszystkie {f['allPer100k']}/100k)")
     if WARN:
         print(f"Ostrzeżenia ({len(WARN)}):")
         for w in WARN[:40]:
@@ -606,8 +616,8 @@ def metrics(person, predictions, statements, sources, seed=None):
                 "n": sum(len(u) for u in units), "units": len(units)}
     hard = summary(scored_units(bez_powtorzen(preds), hard=True), seed + "-hard")
     withdir = summary(scored_units(bez_powtorzen(preds)), seed)
-    if hard["n"] < MIN_N:  # garstka rozstrzygnięć to przypadek, nie wynik: ranking pokazuje „za mało danych”
-        hard = {**hard, "score": None, "ci": [None, None]}
+    # główny wynik liczy tezy rozstrzygnięte (waga 1) i kierunkowe (waga ½); same rozstrzygnięte są pokazane obok
+    withdir, hard = ({**x, "score": None, "ci": [None, None]} if x["n"] < MIN_N else x for x in (withdir, hard))  # garstka tez to przypadek, nie wynik
     reviewed = [p for p in preds if p["outcome"] != "otwarta" and not p.get("unreviewed")]
     unverifiable = {"n": count["nierozstrzygalna"], "of": len(reviewed),
                     "share": round(100 * count["nierozstrzygalna"] / len(reviewed)) if reviewed else None}
@@ -645,7 +655,7 @@ def metrics(person, predictions, statements, sources, seed=None):
     bold_hits = [p for p in preds if p.get("prior") is not None and p["prior"] <= BOLD and p["outcome"] in OUTCOME_Y]
     return {
         "quality": {
-            **hard, "withDirection": withdir, "unverifiable": unverifiable, "counts": count,
+            **withdir, "hardOnly": hard, "unverifiable": unverifiable, "counts": count,
             "legacy": round(100 * (H + 0.5 * A + 1) / (H + M + 0.5 * (A + O) + 2)) if (H + M + A + O) else None,
             "bold": {"n": len(bold_hits), "hits": sum(1 for p in bold_hits if OUTCOME_Y[p["outcome"]][0] == 1)},
             "meanPrior": round(100 * sum(priors) / len(priors)) if priors else None,
@@ -670,11 +680,13 @@ MIN_N = 8  # poniżej tylu ocenionych predykcji nie wyciągamy wniosków o dzied
 
 
 def group_summary(preds, seed):
-    """Przewaga w podzbiorze predykcji – miara pomocnicza: twarde rozstrzygnięcia z wagą 1, kierunki z wagą ½."""
+    """Przewaga w podzbiorze predykcji, liczona jak główny wynik: twarde rozstrzygnięcia z wagą 1, kierunki z wagą ½."""
     units = scored_units(preds)
     adv, hit, exp = advantage(units)
-    hard = len([p for p in preds if p["outcome"] in ("sprawdzona", "chybiona") and p.get("prior") is not None])
-    out = {"n": sum(len(u) for u in units), "hard": hard,
+    twarde = [p for p in preds if p["outcome"] in ("sprawdzona", "chybiona") and p.get("prior") is not None]
+    ta, th, te = advantage(scored_units(twarde))
+    proc = lambda x: round(100 * x) if x is not None else None
+    out = {"n": sum(len(u) for u in units), "hard": len(twarde), "hardScore": proc(ta), "hardHitRate": proc(th), "hardExpectedRate": proc(te),
            "score": round(100 * adv) if adv is not None else None,
            "hitRate": round(100 * hit) if hit is not None else None,
            "expectedRate": round(100 * exp) if exp is not None else None, "ci": [None, None]}
@@ -718,7 +730,8 @@ def profile(person, preds, statements):
     horizon = dist([("termin" if (first[p["id"]].get("clarity") or {}).get("termin", [False])[0] else "bez-terminu") for p in graded],
                    ["termin", "bez-terminu"])
     ok = [d for d in by_domain if d["enough"] and d["score"] is not None]
-    return {"domains": by_domain, "unclassified": unclassified, "types": types, "certainty": certainty,
+    razem = group_summary(graded, f"{person}-direction")
+    return {"total": {**razem, "predictions": len(graded), "enough": razem["n"] >= MIN_N}, "domains": by_domain, "unclassified": unclassified, "types": types, "certainty": certainty,
             "boldness": buckets, "horizon": horizon, "graded": len(graded),
             "best": max(ok, key=lambda d: d["score"])["key"] if ok else None,
             "worst": min(ok, key=lambda d: d["score"])["key"] if len(ok) > 1 else None}

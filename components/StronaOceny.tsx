@@ -42,7 +42,7 @@ function Quality({ a }: { a: Subject }) {
   const preds = a.predictions;
   const scored = preds.filter(p => OUTCOME_Y[p.outcome] && p.prior != null);
   const hardScored = scored.filter(p => OUTCOME_Y[p.outcome]![1] === 1);
-  const wd = q.withDirection, uv = q.unverifiable;
+  const ho = q.hardOnly, uv = q.unverifiable;
   const gain = (p: Prediction) => OUTCOME_Y[p.outcome]![0] - p.prior!;
   const best = [...hardScored].filter(p => gain(p) > 0).sort((x, y) => gain(y) - gain(x)).slice(0, 8);
   const worst = [...hardScored].filter(p => gain(p) < 0).sort((x, y) => gain(x) - gain(y)).slice(0, 8);
@@ -57,14 +57,14 @@ function Quality({ a }: { a: Subject }) {
         <div><small>Przewaga nad oczekiwaniami</small><strong className="mono">{signed(q.score)} pp</strong><em>{ciLabel(a)}</em></div>
         <div><small>Trafność faktyczna</small><strong className="mono">{q.hitRate}%</strong></div>
         <div><small>Trafność oczekiwana (średnia szansa tez)</small><strong className="mono">{q.expectedRate}%</strong></div>
-        <div><small>Twardo rozstrzygniętych predykcji / jednostek</small><strong className="mono">{q.n} / {q.units}</strong><em>scenariusz = 1 jednostka</em></div>
+        <div><small>Ocenionych predykcji / jednostek</small><strong className="mono">{q.n} / {q.units}</strong><em>scenariusz = 1 jednostka</em></div>
       </div>
       <div className="pk-facts">
-        <div><small>Z trendami (kierunek zgodny / niezgodny, waga ½)</small><strong className="mono">{signed(wd.score)} pp</strong><em>90% przedział: {signed(wd.ci[0])} … {signed(wd.ci[1])} · n={wd.n}</em></div>
+        <div><small>Tylko tezy rozstrzygnięte (bez kierunkowych)</small><strong className="mono">{ho.score == null ? "za mało danych" : `${signed(ho.score)} pp`}</strong><em>{ho.score == null ? "" : `90% przedział: ${signed(ho.ci[0])} … ${signed(ho.ci[1])} · `}n={ho.n}</em></div>
         <div><small>Tezy niesprawdzalne</small><strong className="mono">{uv.share}%</strong><em>{uv.n} z {uv.of} ocenionych – nie dają ani plusa, ani minusa</em></div>
       </div>
       <p className="pk-calc">
-        {a.name}: tezy, które twardo się rozstrzygnęły (sprawdziły się albo chybiły), miały w dniu wypowiedzi przeciętnie <b>{q.expectedRate}%</b> szans. Sprawdziło się <b>{q.hitRate}%</b>.
+        {a.name}: ocenione tezy miały w dniu wypowiedzi przeciętnie <b>{q.expectedRate}%</b> szans. Sprawdziło się <b>{q.hitRate}%</b> (teza, w której zgadza się na razie tylko kierunek, waży połowę).
         Różnica <b className="mono">{q.hitRate} − {q.expectedRate} ≈ {signed(q.score)} pp</b> to przewaga nad tym, czego można się było spodziewać bez analityka.
         {q.bold.n > 0 && <> Śmiałe tezy (szansa ≤ 35%): sprawdziło się {q.bold.hits} z {q.bold.n}.</>}
       </p>
@@ -77,7 +77,7 @@ function Quality({ a }: { a: Subject }) {
         <thead><tr><th>Wynik predykcji</th><th className="r">Liczba</th><th>Jak się liczy</th></tr></thead>
         <tbody>
           {(["sprawdzona", "chybiona", "kierunek-zgodny", "kierunek-niezgodny"] as Outcome[]).map(o => (
-            <tr key={o}><td><Badge outcome={o} /></td><td className="r mono">{c[o]}</td><td>{o === "sprawdzona" ? "1 − szansa (zysk tym większy, im mniej oczywista teza)" : o === "chybiona" ? "0 − szansa (strata tym większa, im bardziej oczywista teza)" : o === "kierunek-zgodny" ? "tylko w wyniku „z trendami”: jak sprawdzona, waga ½" : "tylko w wyniku „z trendami”: jak chybiona, waga ½"}</td></tr>
+            <tr key={o}><td><Badge outcome={o} /></td><td className="r mono">{c[o]}</td><td>{o === "sprawdzona" ? "1 − szansa (zysk tym większy, im mniej oczywista teza)" : o === "chybiona" ? "0 − szansa (strata tym większa, im bardziej oczywista teza)" : o === "kierunek-zgodny" ? "jak sprawdzona, waga ½" : "jak chybiona, waga ½"}</td></tr>
           ))}
           {(["otwarta", "nierozstrzygalna"] as Outcome[]).map(o => (
             <tr key={o} className="dim"><td><Badge outcome={o} /></td><td className="r mono">{c[o]}</td><td>{o === "nierozstrzygalna" ? "nie wchodzi do wyniku – pokazujemy osobno jako odsetek tez niesprawdzalnych" : "nie wchodzi do wyniku"}</td></tr>
@@ -93,11 +93,11 @@ function Quality({ a }: { a: Subject }) {
       {best.length > 0 && <><h3 className="pk-h3">Najcenniejsze trafienia – najmniej oczywiste tezy, które się sprawdziły</h3><PredTable list={best} /></>}
       {worst.length > 0 && <><h3 className="pk-h3">Najdroższe pudła – tezy, które wydawały się pewne, a się nie sprawdziły</h3><PredTable list={worst} /></>}
       <details className="pk-fold">
-        <summary>Predykcje wliczone do głównego wyniku <span className="mono">{hardScored.length}</span></summary>
+        <summary>Tezy rozstrzygnięte (waga 1) <span className="mono">{hardScored.length}</span></summary>
         <PredTable list={[...hardScored].sort((x, y) => (x.firstDate ?? "").localeCompare(y.firstDate ?? ""))} />
       </details>
       <details className="pk-fold">
-        <summary>Trendy (wliczone tylko do wyniku „z trendami”) <span className="mono">{scored.length - hardScored.length}</span></summary>
+        <summary>Tezy kierunkowe (waga ½) <span className="mono">{scored.length - hardScored.length}</span></summary>
         <PredTable list={scored.filter(p => OUTCOME_Y[p.outcome]![1] < 1).sort((x, y) => (x.firstDate ?? "").localeCompare(y.firstDate ?? ""))} />
       </details>
     </>

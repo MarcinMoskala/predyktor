@@ -7,7 +7,7 @@
   python3 scripts/nowy_analityk.py "Jan Kowalski" --krok pr         # wyślij gotową analizę jako pull request
   python3 scripts/nowy_analityk.py --sprawdz                        # kontrola wkładów (to samo robi CI)
 
-Kroki: materialy → pobierz → wypowiedzi → grupy → ocena → dane → pr. Skrypt pomija to, co już zrobione.
+Kroki: materialy → pobierz → wypowiedzi → grupy → ocena → szanse → dane → pr. Skrypt pomija to, co już zrobione.
 
 Co wchodzi do repozytorium: metadane materiałów, cytaty z krótkim kontekstem, predykcje i ślepe oceny.
 Pełne teksty zostają tylko u Ciebie (korpus/), bo to cudze utwory.
@@ -35,10 +35,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import silnik as ai  # noqa: E402
+import szanse  # noqa: E402
 
 AN, KORPUS = ROOT / "lib/analiza", ROOT / "korpus"
 PROMPTY = ROOT / "scripts/prompty"
-KROKI = ["materialy", "pobierz", "wypowiedzi", "grupy", "ocena", "dane", "pr"]
+KROKI = ["materialy", "pobierz", "wypowiedzi", "grupy", "ocena", "szanse", "dane", "pr"]
 ROZSTRZYGNIETE = {"sprawdzona", "chybiona", "kierunek-zgodny", "kierunek-niezgodny"}
 REPO = "MarcinMoskala/predyktor"
 UA = f"Predyktor/1.0 (+https://github.com/{REPO})"
@@ -87,12 +88,13 @@ class Wklad:
         self.pred = AN / "predykcje" / f"{self.id}.json"
         self.scen = AN / "predykcje" / f"scenariusze-{self.id}.json"
         self.slepe = AN / "predykcje/slepe" / f"{self.id}.json"
+        self.szanse = AN / "predykcje/szanse" / f"{self.id}.json"
         self.kont = AN / "konteksty" / f"{self.id}.json"
         self.korpus = KORPUS / self.id
         self.lista = self.korpus / "materialy.json"
 
     def pliki(self):
-        return [p for p in (self.profil, self.zrodla, self.wyp, self.pred, self.scen, self.slepe, self.kont) if p.exists()]
+        return [p for p in (self.profil, self.zrodla, self.wyp, self.pred, self.scen, self.slepe, self.szanse, self.kont) if p.exists()]
 
     def zadanie(self, *args, **kw):
         a = self.a
@@ -520,6 +522,25 @@ def krok_ocena(w):
         sys.exit(f"Bez poprawnej oceny zostało {zostalo} predykcji. Uruchom to samo polecenie jeszcze raz.")
 
 
+def tezy_do_szans(w):
+    """Tezy z rozstrzygalnym wynikiem w postaci, jakiej potrzebuje szanse.py (nazwisko zatarte, wyniku szacujący nie dostaje)."""
+    st, maska, oc = wypowiedzi(w), w.maska(), load(w.slepe, {"oceny": {}})["oceny"]
+    st = {i: {**s, "quote": maska.sub("[autor]", s["quote"])} for i, s in st.items()}
+    out = {}
+    for p in load(w.pred)["predictions"]:
+        o, daty = oc.get(p["id"]), sorted(st[s]["date"] for s in p["statementIds"] if s in st and st[s]["date"])
+        if o and o["outcome"] != "nierozstrzygalna" and daty:
+            out[p["id"]] = {"id": p["id"], "person": w.id, "thesis": o["thesis"], "horizon": p.get("horizon"), "firstDate": daty[0],
+                            "statementIds": sorted((s for s in p["statementIds"] if s in st), key=lambda s: st[s]["date"] or "9999")}
+    return out, st
+
+
+def krok_szanse(w):
+    tz, st = tezy_do_szans(w)
+    print(f"Szanse w dniu wypowiedzi: {len(tz)} tez, szacujący nie zna wyniku ani autora")
+    szanse.oszacuj(tz, st, w.zadanie, w.a.rownolegle)
+
+
 def zgodnosc(stan):
     k = stan.get("kontrola") or []
     if not k:
@@ -597,6 +618,9 @@ def sprawdz_osobe(oid):
         o = ocs.get(p["id"])
         e += [f"{p['id']}: {x}" for x in (bledy_oceny(o, b) if o else ["brak ślepej oceny"])]
     e += [f"ocena nieistniejącej predykcji {i}" for i in ocs if i not in {p["id"] for p in pr}]
+    sz = load(AN / "predykcje/szanse" / f"{oid}.json", {})
+    e += [f"{i}: brak szansy oszacowanej bez znajomości wyniku (krok szanse)" for i, o in ocs.items()
+          if o.get("outcome") != "nierozstrzygalna" and len(sz.get(i, {}).get("rundy", [])) < szanse.RUNDY]
     k = zgodnosc(load(AN / "predykcje/slepe" / f"{oid}.json", {}))
     if not k or k["n"] < 4:
         e.append("za mało tez kontrolnych w ślepej ocenie (co najmniej 4)")
@@ -678,7 +702,7 @@ def main():
     if any(p["id"] == w.id for p in z().PEOPLE) and not w.profil.exists():
         sys.exit(f"{w.nazwa} jest już w Predyktorze.")
     kroki = {"materialy": krok_materialy, "pobierz": krok_pobierz, "wypowiedzi": krok_wypowiedzi, "grupy": krok_grupy,
-             "ocena": krok_ocena, "dane": krok_dane, "pr": krok_pr}
+             "ocena": krok_ocena, "szanse": krok_szanse, "dane": krok_dane, "pr": krok_pr}
     try:
         for k in ([a.krok] if a.krok else KROKI[:-1]):
             print(f"\n== {k} ==", flush=True)

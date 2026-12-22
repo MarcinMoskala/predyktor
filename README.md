@@ -43,7 +43,7 @@ Wyśle to pull request z samymi plikami Twojego analityka. Po przejrzeniu pojawi
 
 1. **Tylko fakty.** O wyniku decydują zdarzenia z datą, oficjalne dane i dokumenty ze źródłem. Opinie i komentarze, nawet powszechne, niczego nie rozstrzygają.
 2. **Na ślepo.** Oceniający nie wie, kto jest autorem tezy. Prognozy różnych osób są przemieszane, a nazwiska usunięte.
-3. **Na tle oczekiwań.** Każda teza ma szansę, jaką dawano jej w dniu wypowiedzi. Wynik analityka to różnica między trafnością faktyczną a oczekiwaną, z przedziałem niepewności.
+3. **Na tle oczekiwań.** Każda teza ma szansę, jaką można jej było dać w dniu wypowiedzi. Szacuje ją osobne zlecenie, które nie zna wyniku. Wynik analityka to różnica między trafnością faktyczną a oczekiwaną, z przedziałem niepewności.
 4. **Tak samo dla wszystkich.** Termin minął bez zdarzenia: chybiona. Bez terminu i bez zdarzenia: otwarta. Nie da się sprawdzić: nierozstrzygalna, i to też pokazujemy.
 
 Pełny opis: [Jak oceniamy](https://marcinmoskala.com/predyktor/jak-oceniamy). Oceny dotyczą wypowiedzi, nie osób.

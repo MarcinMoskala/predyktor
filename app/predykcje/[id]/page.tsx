@@ -96,7 +96,7 @@ export default async function Page({ params }: Props) {
           {p.audit && p.audit.facts.length > 0 ? (
             <>
               <h3 className="pk-h4">Fakty, które o tym decydują</h3>
-              <ul className="pk-facts">
+              <ul className="pk-fakty">
                 {p.audit.facts.map((f, i) => (
                   <li key={i}>{f.fact} <a href={f.url} target="_blank" rel="noreferrer">{f.title || "źródło"}<ExternalLink size={12} /></a></li>
                 ))}
@@ -129,7 +129,7 @@ export default async function Page({ params }: Props) {
         <section className="pk-box pk-later" {...dk({ label: `Co analityk mówił później: „${shorten(thesis, 100)}”`, entity: { type: "prediction", key: p.id, parentKey: a.id }, kind: "dispute" })}>
           <h2 className="pk-h3">Co analityk mówił o tym później <span className="pk-chip">{laterStance[p.later.stance]}</span></h2>
           <p>{p.later.summary}</p>
-          <ul className="pk-facts">
+          <ul className="pk-fakty">
             {p.later.quotes.map(q => (
               <li key={q.url + q.quote}><time className="mono">{dateLabel(q.date)}</time> „{shorten(q.quote, 320)}” <a href={q.url} target="_blank" rel="noreferrer">{q.source}<ExternalLink size={12} /></a></li>
             ))}
@@ -197,7 +197,7 @@ function ContextBox({ p }: { p: Prediction }) {
         <div className="pk-prior">
           <strong className="mono">{pct(p.prior)}</strong>
           <span>
-            szans dawał tej tezie dobrze poinformowany obserwator w dniu pierwszej wypowiedzi
+            szans mógł dać tej tezie dobrze poinformowany obserwator w dniu pierwszej wypowiedzi
             {b && <> · teza <span className={"pk-chip tone-" + b.tone}>{b.label}</span></>}
             {p.priorConfidence && <> · pewność oszacowania: {confLabel[p.priorConfidence] ?? p.priorConfidence}</>}
           </span>
@@ -214,10 +214,10 @@ function ContextBox({ p }: { p: Prediction }) {
           </ul>
         </>
       ) : (
-        <p className="pk-fine">Nie znaleźliśmy jeszcze źródła z tamtego czasu potwierdzającego to oszacowanie – opiera się ono na wiedzy oceniającego o ówczesnej sytuacji.</p>
+        <p className="pk-fine">Nie znaleźliśmy jeszcze źródła z tamtego czasu potwierdzającego to oszacowanie – opiera się ono na wiedzy szacującego o ówczesnej sytuacji.</p>
       )}
       <p className="pk-fine">
-        Ocena trafności porównuje wynik z tą szansą: trafienie tezy z szansą {pct(p.prior ?? null)} daje {p.prior != null ? signed(Math.round(100 * (1 - p.prior))) : "—"} pp,
+        {p.priorBlind && "Szansę oszacowano osobno, bez podawania wyniku. "}Ocena trafności porównuje wynik z tą szansą: trafienie tezy z szansą {pct(p.prior ?? null)} daje {p.prior != null ? signed(Math.round(100 * (1 - p.prior))) : "—"} pp,
         pudło {p.prior != null ? signed(-Math.round(100 * p.prior)) : "—"} pp. <Link href="/jak-oceniamy#jakosc">Jak to liczymy</Link>
       </p>
     </section>

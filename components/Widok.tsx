@@ -61,13 +61,13 @@ export function metricValue(a: Rated, key: MetricKey): number | null {
 }
 export function metricSub(a: Rated, key: MetricKey): string {
   const m = a.metrics;
-  if (key === "jakosc") return m.quality.n ? `trafność ${m.quality.hitRate}% przy oczekiwanej ${m.quality.expectedRate}% · ${m.quality.n} twardo rozstrzygniętych` : "";
+  if (key === "jakosc") return m.quality.n ? `trafność ${m.quality.hitRate}% przy oczekiwanej ${m.quality.expectedRate}% · ${m.quality.n} ocenionych tez` : "";
   if (key === "jasnosc") return m.clarity.statements ? `z ${m.clarity.statements} ocenionych wypowiedzi` : "";
   const c = m.frequency.classes;
   return m.frequency.statements ? `${c.smiala} śmiałych, ${c.umiarkowana} umiarkowanych, ${c.oczywista} oczywistych tez w ${fmt(m.frequency.analystWords)} słowach` : "";
 }
 export function metricMissing(a: Rated, key: MetricKey): string {
-  if (key === "jakosc") return `Za mało twardych rozstrzygnięć, żeby ocenić trafność (${a.metrics.quality.n}, potrzeba co najmniej 8).`;
+  if (key === "jakosc") return `Za mało ocenionych tez, żeby podać trafność (${a.metrics.quality.n}, potrzeba co najmniej 8).`;
   if (key === "jasnosc") return "Brak wypowiedzi ocenionych pod kątem jasności.";
   return "Liczymy tylko na materiałach przeczytanych w całości (transkrypcje wideo, pełne artykuły). Nie ma ich jeszcze dla tego analityka.";
 }
@@ -106,7 +106,7 @@ export function MetricTile({ a, k, compact = false, base = "/analitycy/" + a.id,
           {k === "jakosc" && <small className="pk-tile-note mono">{ciLabel(a)}</small>}
           {k === "jakosc" && (
             <small className="pk-tile-note mono">
-              z trendami: {signed(a.metrics.quality.withDirection.score)} pp · niesprawdzalnych tez: {a.metrics.quality.unverifiable.share}%
+              same rozstrzygnięte: {a.metrics.quality.hardOnly.score == null ? "za mało danych" : `${signed(a.metrics.quality.hardOnly.score)} pp`} · niesprawdzalnych tez: {a.metrics.quality.unverifiable.share}%
             </small>
           )}
         </>

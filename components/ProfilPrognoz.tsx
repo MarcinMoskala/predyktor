@@ -7,6 +7,8 @@ const typeLabels: Record<string, string> = { prognoza: "Prognozy", warunkowa: "W
 const certLabels: Record<string, string> = { wysoka: "Wysoka", srednia: "Średnia", niska: "Niska", brak: "Brak" };
 const horizonLabels: Record<string, string> = { termin: "Z terminem", "bez-terminu": "Bez terminu" };
 
+const MIN_TWARDYCH = 8; // jak MIN_N w scripts/zbuduj.py
+
 const share = (n: number, of: number) => (of ? Math.round((100 * n) / of) : 0);
 const ciText = (g: ProfileGroup) => (g.ci[0] == null ? "" : `[${signed(g.ci[0])}, ${signed(g.ci[1]!)}]`);
 
@@ -25,10 +27,10 @@ function summary(a: { metrics: Metrics }): string[] {
   const best = ok.find(d => d.key === p.best), worst = ok.find(d => d.key === p.worst);
   if (best && worst && best.key !== worst.key) {
     const overlap = best.ci[0] != null && worst.ci[1] != null && best.ci[0] <= worst.ci[1];
-    out.push(`Najlepiej wypada w dziedzinie „${best.label}” (przewaga ${signed(best.score!)} pp), najsłabiej w „${worst.label}” (${signed(worst.score!)} pp)` +
+    out.push(`Najlepiej wypada w dziedzinie „${best.label}” (${signed(best.score!)} pp), najsłabiej w „${worst.label}” (${signed(worst.score!)} pp)` +
       (overlap ? " – przedziały ufności się nakładają, więc to wskazówka, nie pewny wniosek." : "."));
   } else if (best) {
-    out.push(`Wystarczająco dużo ocenionych predykcji jest tylko w dziedzinie „${best.label}” (przewaga ${signed(best.score!)} pp).`);
+    out.push(`Wystarczająco dużo ocenionych predykcji jest tylko w dziedzinie „${best.label}” (${signed(best.score!)} pp).`);
   }
   const bold = p.boldness.find(b => b.key === "smiala");
   if (bold && bold.enough && bold.hitRate != null)
@@ -64,6 +66,17 @@ function Score({ g }: { g: ProfileGroup }) {
   );
 }
 
+/** Ta sama przewaga bez tez kierunkowych. */
+function Twarde({ g }: { g: ProfileGroup }) {
+  if (g.hard < MIN_TWARDYCH || g.hardScore == null) return <span className="pk-muted">za mało danych{g.hard ? ` (n=${g.hard})` : ""}</span>;
+  return (
+    <>
+      <b className={g.hardScore > 0 ? "pk-pos" : g.hardScore < 0 ? "pk-neg" : ""}>{signed(g.hardScore)} pp</b>
+      <small className="mono">z {g.hard}</small>
+    </>
+  );
+}
+
 export default function ProfilPrognoz({ a, person = a.id }: { a: { id: string; name: string; metrics: Metrics }; person?: string }) {
   const p = a.metrics.profile;
   if (!p || !p.domains.length) return null;
@@ -76,11 +89,11 @@ export default function ProfilPrognoz({ a, person = a.id }: { a: { id: string; n
       <ul className="pk-profil-lead">{summary(a).map((s, i) => <li key={i}>{s}</li>)}</ul>
 
       <h3 className="pk-h3">Gdzie się sprawdza</h3>
-      <div className="pk-scroll">
+      <div className="pk-scroll pk-cala">
         <table className="pk-table pk-domtable">
           <thead>
             <tr><th>Dziedzina</th><th>Udział</th><th className="r">Predykcji</th><th className="r">Niesprawdzalne</th>
-              <th className="r">Trafność vs oczekiwana</th><th className="r">Przewaga [90%]</th></tr>
+              <th className="r">Trafność vs oczekiwana</th><th className="r">Przewaga [90%]</th><th className="r">Bez kierunkowych</th></tr>
           </thead>
           <tbody>
             {p.domains.map(d => (
@@ -91,9 +104,18 @@ export default function ProfilPrognoz({ a, person = a.id }: { a: { id: string; n
                 <td className="r mono">{d.unverifiable}%</td>
                 <td className="r mono">{d.hitRate == null ? "—" : `${d.hitRate}% vs ${d.expectedRate}%`}<small>ocenionych {d.n}</small></td>
                 <td className="r mono"><Score g={d} /></td>
+                <td className="r mono"><Twarde g={d} /></td>
               </tr>
             ))}
           </tbody>
+          <tfoot>
+            <tr>
+              <td>Razem</td><td /><td className="r mono">{p.total.predictions}</td><td className="r mono">{a.metrics.quality.unverifiable.share}%</td>
+              <td className="r mono">{p.total.hitRate == null ? "—" : `${p.total.hitRate}% vs ${p.total.expectedRate}%`}<small>ocenionych {p.total.n}</small></td>
+              <td className="r mono"><Score g={p.total} /></td>
+              <td className="r mono"><Twarde g={p.total} /></td>
+            </tr>
+          </tfoot>
         </table>
       </div>
 
@@ -105,9 +127,9 @@ export default function ProfilPrognoz({ a, person = a.id }: { a: { id: string; n
       </div>
 
       <h3 className="pk-h3">Śmiałość a trafność</h3>
-      <div className="pk-scroll">
+      <div className="pk-scroll pk-cala">
         <table className="pk-table pk-domtable">
-          <thead><tr><th>Szansa tezy w dniu wypowiedzi</th><th className="r">Predykcji</th><th className="r">Trafność vs oczekiwana</th><th className="r">Przewaga [90%]</th></tr></thead>
+          <thead><tr><th>Szansa tezy w dniu wypowiedzi</th><th className="r">Predykcji</th><th className="r">Trafność vs oczekiwana</th><th className="r">Przewaga [90%]</th><th className="r">Bez kierunkowych</th></tr></thead>
           <tbody>
             {p.boldness.map(b => (
               <tr key={b.key} className={b.enough ? "" : "dim"}>
@@ -115,14 +137,15 @@ export default function ProfilPrognoz({ a, person = a.id }: { a: { id: string; n
                 <td className="r mono">{b.predictions}</td>
                 <td className="r mono">{b.hitRate == null ? "—" : `${b.hitRate}% vs ${b.expectedRate}%`}<small>ocenionych {b.n}</small></td>
                 <td className="r mono"><Score g={b} /></td>
+                <td className="r mono"><Twarde g={b} /></td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
       <p className="pk-footnote">
-        Miara pomocnicza: w dziedzinach i przedziałach śmiałości liczymy twarde rozstrzygnięcia z wagą 1 i kierunkowe z wagą ½
-        (jak wynik „z kierunkami”), bo przy samych twardych próby byłyby zbyt małe; główna przewaga w kafelku „Trafność” liczy tylko twarde.
+        Przewagę liczymy tak jak w kafelku „Trafność”: tezy rozstrzygnięte mają wagę 1, kierunkowe ½. Wiersz „Razem” to średnia ważona liczbą
+        ocenionych tez, a nie suma; szczegóły jednego scenariusza ważą łącznie tyle, co jedna teza.
         Wniosków nie wyciągamy poniżej 8 ocenionych predykcji. Dziedzinę każdej tezy przypisał oceniający, który nie znał jej autora.
         {p.unclassified ? ` Bez przypisanej dziedziny: ${p.unclassified}.` : ""}
       </p>

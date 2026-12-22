@@ -68,7 +68,7 @@ class Ksiazka:
         return load(self.korpus) or sys.exit("Najpierw krok tekst.")
 
     def zadanie(self, *args, **kw):
-        return ai.zadanie("codex", *args, model=self.a.model, effort=self.a.effort, **kw)
+        return ai.zadanie(self.a.silnik, *args, model=self.a.model, effort=self.a.effort, **kw)
 
     def rownolegle(self, f, porcje):
         with cf.ThreadPoolExecutor(self.a.rownolegle) as ex:
@@ -417,9 +417,9 @@ def ocen(k, ids, plik, rozmiar, blok, extra="", kontrola=True):
                 if not isinstance(o, dict) or bledy_oceny(o):
                     continue
                 if rodz == "kontrolna":
-                    stan["kontrola"].append({"id": i, "wzorzec": kon[i][1], "ocena": o["outcome"]})
+                    stan["kontrola"].append({"id": i, "wzorzec": kon[i][1], "ocena": o["outcome"], **({} if k.a.silnik == "codex" else {"oceniajacy": "claude"})})
                 else:
-                    stan["oceny"][i] = o
+                    stan["oceny"][i] = o if k.a.silnik == "codex" else {**o, "oceniajacy": "claude"}
             save(plik, stan)
         print(f"  oceniono {sum(i in stan['oceny'] for i in ids)}/{len(ids)}", flush=True)
     print(f"{plik.stem}: {len(do)} predykcji do oceny")
@@ -588,6 +588,7 @@ def main():
     ap.add_argument("--kontrolne", type=int, default=1, help="tez kontrolnych innych autorów na około 15 ocenianych")
     ap.add_argument("--etap", choices=("", "mocne", "slabe"), default="", help="ocena: tylko stanowcze albo tylko warunkowe i ostrożne tezy")
     ap.add_argument("--porcji", type=int, default=0, help="ile porcji zlecić w tym uruchomieniu (0 = wszystkie)")
+    ap.add_argument("--silnik", choices=("codex", "kolejka"), default="codex", help="kolejka: zlecenia czekają w katalogu na innego wykonawcę (silnik.py)")
     ap.add_argument("--model", default="gpt-6.2-astra")
     ap.add_argument("--effort", default="high")
     a = ap.parse_args()
