@@ -356,7 +356,7 @@ def scal(a):
 
 KONTEKST = AN / "audyt-kontekst"
 PSEUDONIMY = re.compile(r"Wojtcza(?:k|ka|kiem|kowi)|Następn(?:a|ej|ą) Dekad(?:a|y|ę|zie)|Trzeci(?:a|ej|ą) Dekad(?:a|y|ę|zie)|krzysztofwojczal\S*|"
-                        r"Strategy\s*(?:and|&|i)\s*Future|Dwie Lewe Ręce|Dwóch Lewych Rąk|strategyandfuture\S*", re.I)
+                        r"Strategy\s*(?:and|&|i)\s*Future|(?:z tej strony|nazywam się|bloga?)\s+(?:jacek|krzysztof|jakub|paweł)(?:\s+(?:barto|woj|dym|je[żrz])\w*(?:\s+kro\w*)?)?|Dwie Lewe Ręce|Dwóch Lewych Rąk|strategyandfuture\S*", re.I)
 
 
 def czysty(t):

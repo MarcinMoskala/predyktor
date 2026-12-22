@@ -487,6 +487,8 @@ def krok_druga(k):
     bl, o = predykcje(k), load(k.d / "ocena.json")["oceny"]
     for wyniki in [{"sprawdzona", "chybiona"}] + ([] if k.a.etap == "mocne" else [ROZSTRZYGNIETE]):
         ocen(k, [i for i, r in o.items() if r["outcome"] in wyniki and i in bl], k.d / "druga.json", 5, bl, kontrola=False)
+    if k.meta.get("drugaTakze"):  # nierozstrzygalne lub otwarte, które oceniający sam wskazał do sprawdzenia
+        ocen(k, [i for i in k.meta["drugaTakze"] if i in bl and i in o], k.d / "druga.json", 5, bl, kontrola=False)
 
 
 def opinia(l, r):
