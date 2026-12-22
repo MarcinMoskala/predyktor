@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, Quote, Scale, TextSearch } from "lucide-react";
-import { analysts, books, metricInfo, outcomeInfo } from "@/lib/dane";
+import { REPO, analysts, books, metricInfo, outcomeInfo } from "@/lib/dane";
 import { Badge, Crumbs, metricKeys, outcomeKeys } from "@/components/Widok";
 import { Explain } from "@/components/Wzory";
 import { Komentuj } from "@/components/Komentarze";
@@ -46,6 +46,12 @@ export default function Page() {
             </li>
           ))}
         </ul>
+      </section>
+      <section id="materialy" className="pk-section" {...dk({ label: "Jakie materiały oceniamy", entity: { type: "method", key: "materialy" }, kind: "question" })}>
+        <div className="pk-h-row"><h2 className="pk-h2">Jakie materiały oceniamy</h2>
+          <Komentuj cel={{ label: "Jakie materiały oceniamy", entity: { type: "method", key: "materialy" }, kind: "question" }} ikona /></div>
+        <p>Dążymy do tego, by każdego analityka oceniać na podobnym materiale: 40 artykułów, nagrań lub wywiadów, po równo z czterech okresów (do 2018 r., 2019–2021, 2022–2023 i od 2024 r.). Kto w którymś okresie nie publikował, ma więcej materiałów z pozostałych. Bierzemy tylko teksty i nagrania sprzed co najmniej pół roku, żeby prognozy miały czas się rozstrzygnąć.</p>
+        <p>Wybieramy poważne analizy z głównej dziedziny danej osoby. Pomijamy żarty, recenzje, debaty wielu osób i sprawy poboczne. O tym, które materiały i które prognozy z nich ocenimy, decyduje losowanie, zanim ktokolwiek sprawdzi, czy się spełniły. Nie wszyscy mają już komplet; braki opisujemy na stronie analityka. <a className="pk-inline" href={`${REPO}/blob/main/docs/standard-materialow.md`}>Pełny opis standardu</a>.</p>
       </section>
       {books.length > 0 && <section id="ksiazki" className="pk-section" {...dk({ label: "Jak oceniamy książki", entity: { type: "method", key: "ksiazki" }, kind: "question" })}>
         <div className="pk-h-row"><h2 className="pk-h2">Jak oceniamy książki</h2>

@@ -4,6 +4,8 @@
   python3 scripts/cykl.py <cykl> grupy|selekcja|ocena|druga|arbitraz|linki|scal   (każdy krok pomija to, co gotowe)
 
 Lista filmów: lib/analiza/cykle/<cykl>.json. Napisy pobiera yt_pobierz.py, wypowiedzi wyciąga codex_ekstrakcja.py.
+Zamiast „filmy” plik może mieć „materialy” {id: [wybrane wypowiedzi]} (też artykuły; tworzy go standard.py) i „dopisz”: wtedy scal
+dokłada tezy do już opublikowanych tez analityka, a wypowiedzi powtarzające wcześniejszą tezę podpina pod nią bez drugiej oceny.
 """
 import re
 import sys
@@ -27,20 +29,32 @@ class Cykl(q.Ksiazka):
         self.osoba, self.sid = self.meta["person"], kid
         self.d = AN / "cykle" / kid
         self._st = None
+        if self.meta.get("materialy"):
+            self.wstep = self.wstep_mieszany
+        if self.meta.get("dopisz"):
+            self.powtorki = {x["id"]: x["taSama"] for x in (load(self.d / "grupy.json") or {"predykcje": []})["predykcje"] if x.get("taSama")}
+            self.meta["pomin"] = [*self.meta.get("pomin", []), *self.powtorki]
+
+    wstep_mieszany = ("UWAGA O MATERIALE: zamiast książki masz różne teksty i nagrania jednego autora z różnych dni; „rozdział” to data i tytuł, a „akapity” to fragmenty artykułów "
+                      "albo automatycznych napisów (napisy są bez interpunkcji, z błędami rozpoznania mowy; w rozmowach słychać też innych). Łącz tezy tylko wtedy, gdy termin i sens są zgodne. "
+                      "Plik dotychczasowe.txt może być pusty.\n\n")
 
     def wypowiedzi(self):
         if self._st is None:
-            self._st = {}
-            for v in self.meta["filmy"]:
-                rec = load(AN / "wypowiedzi" / self.osoba / f"{v}.json") or sys.exit(f"Film {v} nie ma jeszcze wypowiedzi (codex_ekstrakcja.py)")
-                film = q.b.video(self.osoba, v)
+            self._st, wybrane = {}, self.meta.get("materialy")
+            for v in wybrane or self.meta["filmy"]:
+                rec = load(AN / "wypowiedzi" / self.osoba / f"{v}.json") or sys.exit(f"Materiał {v} nie ma jeszcze wypowiedzi (codex_ekstrakcja.py)")
+                film = q.b.video(self.osoba, v) if rec.get("kind") == "video" else None
+                zr = film or q.b.load_index()[v]
                 for i, s in enumerate(rec["statements"]):
                     sid = f"{rec['sourceId']}--{i}"
-                    c = q.b.video_context(self.osoba, v, s["quote"], s.get("time"))
-                    if not c:
-                        print(f"  bez cytatu w napisach: {sid}")
+                    if wybrane and sid not in wybrane[v]:
                         continue
-                    self._st[sid] = {**s, "date": film["date"], "rozdzial": f"{film['date']} {film['title']}", "sekcja": "", "paragraphs": [sid],
+                    c = q.b.video_context(self.osoba, v, s["quote"], s.get("time")) if film else q.b.article_context(zr["file"], s["quote"])
+                    if not c:
+                        print(f"  bez cytatu w tekście: {sid}")
+                        continue
+                    self._st[sid] = {**s, "date": zr["date"], "rozdzial": f"{zr['date']} {zr['title']}", "sekcja": "", "paragraphs": [sid],
                                      "tekst": " ".join(str(c.get(x) or "") for x in ("before", "paragraph", "after"))}
         return self._st
 
@@ -79,10 +93,35 @@ def krok_scal(k):
             "audyt": {"data": q.DZIS, "poprzednio": None, "fakty": [{y: f.get(y) for y in ("fakt", "data", "url", "title")} for f in fakty], "kontekst": True,
                       **({"przyczyny": {"ocena": pr["ocena"], "opis": pr["opis"].strip()}} if pr.get("ocena") in ("trafne", "czesciowo", "bledne") and pr.get("opis") else {})}}
     sc = [{"id": s["id"], "opis": s["opis"], "predykcje": [pid(x) for x in s["predykcje"] if pid(x) in oceny]} for s in g.get("scenariusze") or []]
+    kontrola = load(k.d / "ocena.json")["kontrola"]
+    if k.meta.get("dopisz"):
+        return dopisz(k, preds, oceny, sc, kontrola, brak, czeka)
     save(AN / "predykcje" / f"{k.osoba}.json", {"person": k.osoba, "czeka": czeka, "predictions": preds})
     save(AN / "predykcje" / f"scenariusze-{k.osoba}.json", {"scenariusze": [s for s in sc if len(s["predykcje"]) > 1]})
-    save(AN / "predykcje/slepe" / f"{k.osoba}.json", {"oceniajacy": "codex i claude" if any(x.get("oceniajacy") == "claude" for x in o.values()) else "codex", "data": q.DZIS, "kontrola": load(k.d / "ocena.json")["kontrola"], "oceny": oceny})
+    save(AN / "predykcje/slepe" / f"{k.osoba}.json", {"oceniajacy": "codex i claude" if any(x.get("oceniajacy") == "claude" for x in o.values()) else "codex", "data": q.DZIS, "kontrola": kontrola, "oceny": oceny})
     print(f"{len(preds)} predykcji, bez oceny: {brak}, w tym czeka: {czeka}")
+
+
+def dopisz(k, preds, oceny, sc, kontrola, brak, czeka):
+    """Dokłada tezy do pliku analityka. Ponowne uruchomienie zastępuje tylko to, co wcześniej dołożył ten sam cykl."""
+    pl = AN / "predykcje" / f"{k.osoba}.json"
+    stare, znak = load(pl), k.meta["prefiks"] + "-"
+    moje = lambda i: i.startswith(znak)
+    lista = [x for x in stare["predictions"] if not moje(x["id"])]
+    wg = {x["id"]: x for x in lista}
+    gdzie = {x["id"]: x["statementIds"] for x in load(k.d / "grupy.json")["predykcje"]}
+    podpiete = 0
+    for nowa, dawna in k.powtorki.items():
+        if dawna in wg:
+            nowe = [s for s in gdzie[nowa] if s not in wg[dawna]["statementIds"]]
+            wg[dawna]["statementIds"] += nowe
+            podpiete += len(nowe)
+    save(pl, {**stare, "czeka": stare.get("czeka", 0), "predictions": lista + preds})
+    psc = AN / "predykcje" / f"scenariusze-{k.osoba}.json"
+    dawne = [s for s in load(psc, {"scenariusze": []})["scenariusze"] if not moje(s["id"])]
+    save(psc, {"scenariusze": dawne + [{**s, "id": znak + s["id"]} for s in sc if len(s["predykcje"]) > 1]})
+    save(AN / "predykcje/slepe" / f"{k.id}.json", {"oceniajacy": "claude", "data": q.DZIS, "kontrola": kontrola, "oceny": oceny})
+    print(f"dołożono {len(preds)} predykcji, podpięto {podpiete} wypowiedzi pod wcześniejsze tezy, bez oceny: {brak}, w tym czeka: {czeka}")
 
 
 if __name__ == "__main__":

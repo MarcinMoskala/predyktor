@@ -28,6 +28,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import rejestr  # noqa: E402
+import standard  # noqa: E402
 import szanse as szanse_osobno  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -338,6 +339,7 @@ def build():
     grouped = {sid for p in PEOPLE for pr in (load_json(AN / "predykcje" / f"{p['id']}.json") or {"predictions": []})["predictions"]
                for sid in pr["statementIds"]} | {sid for d in book_preds.values() for pr in d["predictions"] for sid in pr["statementIds"]}
     for p in PEOPLE:
+        z_losu = materialy_z_losu(p["id"])
         for f in sorted(glob.glob(str(AN / "wypowiedzi" / p["id"] / "*.json"))):
             rec = load_json(f)
             if TRACKED is not None and os.path.relpath(f, ROOT) not in TRACKED:
@@ -387,6 +389,11 @@ def build():
                 if rec.get("kind") == "book":
                     statements[sid].update(chapter=s.get("chapter"), section=s.get("section"))
                 src["statementCount"] += 1
+            if sid0 in z_losu:  # tempo i jasność liczymy ze wszystkich prognoz materiału, bo losujemy tylko spośród sprawdzalnych
+                pula = standard.rozliczalne(p["id"], sid0)
+                src["statementCount"] = len(rec["statements"])
+                src["probka"] = {"udzial": round(sum(i in statements for i in pula) / len(pula), 4) if pula else 1,
+                                 "jasnosc": [[bool(((s.get("clarity") or {}).get(k) or [False])[0]) for k in CRITERIA] for s in rec["statements"]]}
 
     # --- 3. predykcje: redakcja (grupowanie + ocena) albo karty v1 ---
     used = set()
@@ -555,6 +562,8 @@ def build():
                         "words": m["slow"], "paragraphs": m["akapitow"], "pending": m.get("czeka", 0),
                         "metrics": metrics(m["person"], bp, bs, {k: s for k, s in sources.items() if s.get("bookId") == bid}, seed=bid)})
 
+    for src in sources.values():
+        src.pop("probka", None)  # potrzebne tylko do liczenia wskaźników
     data = {"snapshot": SNAPSHOT, "analysts": analysts, "books": ksiazki, "sources": sources, "statements": statements, "predictions": predictions}
     if not os.environ.get("PREDYKTOR_WSZYSTKIE"):
         kon.zapisz()
@@ -642,6 +651,11 @@ def bez_powtorzen(preds):
     return [p for p in preds if p["id"] not in pomin]
 
 
+def materialy_z_losu(osoba):
+    """Materiały dobrane według standardu, z których oceniamy tylko wylosowane prognozy: {id materiału: numery prognoz}."""
+    return (load_json(AN / "cykle" / f"standard-{osoba}.json") or {}).get("materialy", {})
+
+
 def metrics(person, predictions, statements, sources, seed=None):
     preds = [p for p in predictions if p["person"] == person]
     seed = seed or person
@@ -661,14 +675,18 @@ def metrics(person, predictions, statements, sources, seed=None):
     # główny wynik liczy tezy rozstrzygnięte (waga 1) i kierunkowe (waga ½); same rozstrzygnięte są pokazane obok
     withdir, hard = ({**x, "score": None, "ci": [None, None]} if x["n"] < MIN_N else x for x in (withdir, hard))  # garstka tez to przypadek, nie wynik
     reviewed = [p for p in preds if p["outcome"] != "otwarta" and not p.get("unreviewed")]
-    unverifiable = {"n": count["nierozstrzygalna"], "of": len(reviewed),
-                    "share": round(100 * count["nierozstrzygalna"] / len(reviewed)) if reviewed else None}
+    # próbki losujemy tylko spośród sprawdzalnych prognoz, więc udział niesprawdzalnych liczymy z materiałów ocenionych w całości
+    probki = {k: x for k, x in sources.items() if x["person"] == person and x.get("probka")}
+    calosc = [p for p in reviewed if any(statements[i]["sourceId"] not in probki for i in p["statementIds"])]
+    niespr = sum(p["outcome"] == "nierozstrzygalna" for p in calosc)
+    unverifiable = {"n": niespr, "of": len(calosc), "share": round(100 * niespr / len(calosc)) if calosc else None}
     # Brier: analityk (pewność → prawdopodobieństwo) vs. tło
     conf = {"wysoka": 0.9, "srednia": 0.75, "niska": 0.6}
     priors = [p["prior"] for p in preds if p.get("prior") is not None and p["outcome"] in OUTCOME_Y]
     st = [s for s in statements.values() if s["person"] == person and s.get("clarityScore") is not None]
-    crit = {k: round(100 * sum(1 for s in st if s["clarity"][k][0]) / len(st)) if st else None for k in CRITERIA}
-    clarity = round(sum(s["clarityScore"] for s in st) / len(st)) if st else None
+    jasne = [[bool(s["clarity"][k][0]) for k in CRITERIA] for s in st if s["sourceId"] not in probki] + [x for m in probki.values() for x in m["probka"]["jasnosc"]]
+    crit = {k: round(100 * sum(x[n] for x in jasne) / len(jasne)) if jasne else None for n, k in enumerate(CRITERIA)}
+    clarity = round(100 * sum(map(sum, jasne)) / len(jasne) / len(CRITERIA)) if jasne else None
     full = [src for src in sources.values() if src["person"] == person and src["fullyRead"]]
     full_ids = {src["id"] for src in full}
     by_kind = {}
@@ -679,6 +697,8 @@ def metrics(person, predictions, statements, sources, seed=None):
         by_kind[kind] = {"sources": len(ss), "analystWords": round(w), "statements": c,
                          "per100k": round(c * 100000 / w, 1) if w else None}
     W = sum(v["analystWords"] for v in by_kind.values())
+    # gdy oceniamy tylko część prognoz materiału, liczymy taką samą część jego słów; inaczej próbka zaniżałaby śmiałość
+    W_ocen = W - round(sum(src["words"] * (src.get("speakerShare") or (0.6 if src["kind"] == "video" else 1)) * (1 - src["probka"]["udzial"]) for src in full if src.get("probka")))
     C = sum(v["statements"] for v in by_kind.values())
     # śmiałość: predykcje z pełnej lektury; teza warta tyle, na ile była nieoczywista (1 − szansa w dniu wypowiedzi)
     bold_sum, classes = 0.0, {"smiala": 0, "umiarkowana": 0, "oczywista": 0, "nieoceniona": 0, "niesprawdzalna": 0}
@@ -702,10 +722,10 @@ def metrics(person, predictions, statements, sources, seed=None):
             "bold": {"n": len(bold_hits), "hits": sum(1 for p in bold_hits if OUTCOME_Y[p["outcome"]][0] == 1)},
             "meanPrior": round(100 * sum(priors) / len(priors)) if priors else None,
         },
-        "clarity": {"score": clarity, "statements": len(st), "criteria": crit},
-        "frequency": {"score": round(bold_sum * 100000 / W, 1) if W else None, "boldSum": round(bold_sum, 1),
+        "clarity": {"score": clarity, "statements": len(jasne), "criteria": crit},
+        "frequency": {"score": round(bold_sum * 100000 / W_ocen, 1) if W_ocen else None, "boldSum": round(bold_sum, 1),
                       "classes": classes, "allPer100k": round(C * 100000 / W, 1) if W else None,
-                      "statements": C, "analystWords": W, "byKind": by_kind},
+                      "statements": C, "analystWords": W_ocen, "sampled": sum(1 for src in full if src.get("probka")), "byKind": by_kind},
         "predictions": len(preds),
         "statements": sum(1 for s in statements.values() if s["person"] == person),
         "profile": profile(seed, bez_powtorzen(preds), statements),

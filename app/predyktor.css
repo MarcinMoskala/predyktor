@@ -277,8 +277,10 @@
   .pk-dl { grid-template-columns: 1fr; gap: 2px; }
   .pk-dl dd { margin-bottom: 8px; }
   .pk-table { font-size: 13px; }
-  .pk-table th, .pk-table td { padding-inline: 8px; }
-  .pk-table th { letter-spacing: .03em; }
+  .pk-table th, .pk-table td { padding-inline: 6px; }
+  .pk-table th:first-child, .pk-table td:first-child { padding-left: 10px; }
+  .pk-table th { letter-spacing: .02em; white-space: normal; overflow-wrap: break-word; }
+  .pk-table td { white-space: normal; }
   .pk-card-head { flex-wrap: wrap; }
   .pk-context { padding: 16px; }
 }

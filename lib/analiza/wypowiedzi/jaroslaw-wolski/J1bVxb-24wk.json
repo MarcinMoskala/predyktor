@@ -1,0 +1,155 @@
+{
+ "sourceId": "J1bVxb-24wk",
+ "kind": "video",
+ "person": "jaroslaw-wolski",
+ "speakerShare": 0.95,
+ "notes": "Jeden mówiący (raport z frontu), na początku reklama; głównie opis stanu walk, mało prognoz. Napisy automatyczne z wieloma zniekształceniami.",
+ "statements": [
+  {
+   "quote": "Rosjanie faktycznie doszli do południa nowom michali umocnij się tutaj no i po prostu Rosjanie będą wypychać Ukraińców pos szczególnie z ze wsi",
+   "time": "05:15",
+   "speaker": "pewne",
+   "claim": "Rosjanie będą wypychać Ukraińców z Nowomychajliwki.",
+   "topic": "nowomychajliwka",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„po prostu będą wypychać”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Rosjanie, Nowomychajliwka"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "da się stwierdzić, kto zajął wieś"
+    ],
+    "termin": [
+     false,
+     "brak terminu"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne"
+    ]
+   }
+  },
+  {
+   "quote": "czyli wiele wskazuje na to że w przeciągu kilku tygodni ukraińska linia obrony o ile oprze się o te cieki o których wam mówiłem poprzednio",
+   "time": "08:40",
+   "speaker": "pewne",
+   "claim": "W ciągu kilku tygodni ukraińska linia obrony na zachód od Awdijiwki cofnie się na linię cieków wodnych, o ile zdoła się o nie oprzeć.",
+   "topic": "front-zachod-awdijiwki",
+   "type": "prognoza",
+   "horizon": "kilka tygodni",
+   "certainty": "srednia",
+   "certaintyWords": "„wiele wskazuje na to”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "ukraińska linia obrony pod Awdijiwką"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "da się sprawdzić przebieg linii"
+    ],
+    "termin": [
+     true,
+     "kilka tygodni"
+    ],
+    "kierunek": [
+     false,
+     "warunek „o ile”, zdanie urwane"
+    ]
+   }
+  },
+  {
+   "quote": "widać że Rosjanie będą chcieli do niego dojść za wszelką cenę",
+   "time": "10:54",
+   "speaker": "pewne",
+   "claim": "Rosjanie będą za wszelką cenę dążyć do dojścia do Czasiw Jaru.",
+   "topic": "czasiw-jar",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "„widać że będą chcieli za wszelką cenę”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Rosjanie, Czasiw Jar (nazwa zniekształcona w napisach)"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "da się ocenić natarcie na miasto"
+    ],
+    "termin": [
+     false,
+     "brak terminu"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne"
+    ]
+   }
+  },
+  {
+   "quote": "są w stanie wykopać z ziemi dowolną ukraińską obronę co miało miejsce po prostu wce będzie miało miejce w nowom michali i w kilku innych miejsc na przykł na północy od bachmut",
+   "time": "23:09",
+   "speaker": "pewne",
+   "claim": "Rosjanie masowymi bombami szybującymi zniszczą ukraińską obronę w Nowomychajliwce i w kilku innych miejscach, np. na północ od Bachmutu.",
+   "topic": "rosyjskie-bomby-szybujace",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "„będzie miało miejsce”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "rosyjskie lotnictwo, Nowomychajliwka, okolice Bachmutu"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "da się sprawdzić, czy obrona padła po bombardowaniach"
+    ],
+    "termin": [
+     false,
+     "brak terminu"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne"
+    ]
+   }
+  },
+  {
+   "quote": "nawet jeżeli połowa tych strąca co podają Ukraińcy to Słuchajcie można założyć że w ciągu miesiąca flota rosyjskie Su 34 uszczupli się o 10 proc",
+   "time": "31:35",
+   "speaker": "pewne",
+   "claim": "Jeśli choć połowa ukraińskich doniesień o zestrzeleniach jest prawdziwa, w ciągu miesiąca flota rosyjskich Su-34 uszczupli się o około 10%.",
+   "topic": "straty-su34",
+   "type": "warunkowa",
+   "horizon": "miesiąc",
+   "certainty": "srednia",
+   "certaintyWords": "„można założyć”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "flota Su-34"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "da się policzyć straty"
+    ],
+    "termin": [
+     true,
+     "w ciągu miesiąca"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne przy warunku"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

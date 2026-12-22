@@ -79,6 +79,7 @@ export interface Metrics {
   clarity: { score: number | null; statements: number; criteria: Record<CriterionKey, number | null> };
   frequency: {
     score: number | null; boldSum: number; allPer100k: number | null; statements: number; analystWords: number;
+    /** materiały, z których oceniamy tylko wylosowane prognozy */ sampled?: number;
     classes: Record<"smiala" | "umiarkowana" | "oczywista" | "nieoceniona" | "niesprawdzalna", number>;
     byKind: Record<SourceKind, { sources: number; analystWords: number; statements: number; per100k: number | null }>;
   };

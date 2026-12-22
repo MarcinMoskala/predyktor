@@ -1,0 +1,68 @@
+{
+ "sourceId": "saKKG4HeeFA",
+ "kind": "video",
+ "person": "jaroslaw-wolski",
+ "speakerShare": 0.92,
+ "notes": "Monolog prowadzącego (raport z walk), w tym odczytana reklama sponsora; brak gości. Napisy automatyczne ze zniekształceniami. Większość to opis bieżącej sytuacji, prognoz bardzo mało.",
+ "statements": [
+  {
+   "quote": "zobaczymy jak się rozwinie dalej twierdzę że Ukraińcy prędzej czy później będą musieli po prostu puścić bachmut",
+   "time": "15:11",
+   "speaker": "pewne",
+   "claim": "Ukraińcy prędzej czy później będą musieli oddać Bachmut.",
+   "topic": "bachmut-upadek",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "„twierdzę, że prędzej czy później będą musieli”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "siły ukraińskie, opuszczenie Bachmutu"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "da się stwierdzić, czy miasto zostało oddane"
+    ],
+    "termin": [
+     false,
+     "„prędzej czy później”"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne: będą musieli oddać"
+    ]
+   }
+  },
+  {
+   "quote": "natomiast znowuż No może się okazać że na przykład Ukraińcy przeprowadzam jakąś kontrensywę tak chociaż warunki pogodowe za bardzo na to nie wskazują",
+   "time": "15:46",
+   "speaker": "pewne",
+   "claim": "Możliwe, że Ukraińcy przeprowadzą kontrofensywę w rejonie Siewierska, choć warunki pogodowe niezbyt na to wskazują.",
+   "topic": "siewiersk-kontrofensywa",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "„może się okazać”, „warunki pogodowe za bardzo na to nie wskazują”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "siły ukraińskie, kontrofensywa koło Siewierska"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "da się stwierdzić, czy doszło do kontrofensywy"
+    ],
+    "termin": [
+     false,
+     "brak okna czasowego"
+    ],
+    "kierunek": [
+     false,
+     "tylko możliwość, z zastrzeżeniem"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

@@ -199,7 +199,7 @@ function Frequency({ a }: { a: Subject }) {
       <div className="pk-facts">
         <Kafelek tytul="Wynik" wartosc={fmt(f.score, 1)}>Tyle punktów za śmiałość przypada na 100 tys. słów.</Kafelek>
         <Kafelek tytul="Wszystkie punkty" wartosc={fmt(f.boldSum, 1)}>Im mniejszą szansę miała teza w dniu wypowiedzi, tym więcej punktów daje.</Kafelek>
-        <Kafelek tytul="Ile słów przeczytaliśmy" wartosc={fmt(f.analystWords)}>Liczymy tylko słowa tego analityka z materiałów czytanych w całości.</Kafelek>
+        <Kafelek tytul="Ile słów przeczytaliśmy" wartosc={fmt(f.analystWords)}>Liczymy tylko słowa tego analityka z materiałów czytanych w całości.{f.sampled ? ` Z ${f.sampled} materiałów ocenialiśmy tylko wylosowane prognozy, więc bierzemy taką samą część ich słów.` : ""}</Kafelek>
         <Kafelek tytul="Wszystkie prognozy" wartosc={fmt(f.statements)}>Tyle zapowiedzi padło w tych materiałach, czyli {fmt(f.allPer100k, 1)} na 100 tys. słów.</Kafelek>
       </div>
       <table className="pk-table">
