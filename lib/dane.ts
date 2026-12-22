@@ -39,6 +39,8 @@ export interface Prediction {
   /** Szansa tezy w oczach dobrze poinformowanego obserwatora w dniu pierwszej wypowiedzi. */
   /** priorBlind: oszacowana osobno, bez znajomości wyniku. */
   priorBlind?: boolean;
+  /** prior po korekcie zbyt ostrożnych szans (KOREKTA_SZANS w zbuduj.py), priorRaw przed nią */
+  priorRaw?: number;
   prior?: number; priorConfidence?: "wysoka" | "srednia" | "niska" | null; priorContext?: string | null;
   priorReference?: { title: string; url: string; date?: string | null }[];
   scenario?: { id: string; label: string; size: number };

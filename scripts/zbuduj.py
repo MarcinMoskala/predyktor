@@ -19,6 +19,7 @@ Uruchom: python3 scripts/zbuduj.py
 """
 import glob
 import json
+import math
 import os
 import random
 import re
@@ -492,6 +493,12 @@ def build():
             if k.get("evidence"):
                 pr["evidence"] = k["evidence"] + [e for e in pr.get("evidence", []) if e.get("url") not in {x.get("url") for x in k["evidence"]}]
             pr["correction"] = {"date": k["date"], "reason": k["reason"]}
+    for pr in predictions:
+        if pr.get("prior") is not None:
+            pr["priorRaw"], pr["prior"] = pr["prior"], popraw_szanse(pr["prior"])
+    k = dopasuj_korekte(predictions)
+    if abs(k - KOREKTA_SZANS) > 0.2:
+        WARN.append(f"KOREKTA_SZANS = {KOREKTA_SZANS}, a do obecnych danych najlepiej pasuje {k}")
     if bez_szansy:
         WARN.append(f"{len(bez_szansy)} predykcji ma szansę podaną razem z wynikiem (uruchom szanse.py): {bez_szansy[:3]}")
     scen_counts = {}
@@ -558,7 +565,23 @@ def statement_clarity(s):
 # waga rozstrzygnięcia: pełne rozstrzygnięcie liczy się w całości, sam kierunek – w połowie
 OUTCOME_Y = {"sprawdzona": (1, 1.0), "chybiona": (0, 1.0), "kierunek-zgodny": (1, 0.5), "kierunek-niezgodny": (0, 0.5)}
 BOLD = 0.35     # teza, której w dniu wypowiedzi dawano najwyżej 35% szans, jest „śmiała”
+# Szacowane szanse są zbyt ostrożne: tezy z szansą 90% sprawdzają się niemal zawsze, a te z 10% prawie nigdy. Bez korekty
+# bezpieczne tezy dostają punkty za darmo, a śmiałe tracą. Wykładnik (na szansach w postaci p/(1-p)) dopasowano do tez
+# wszystkich analityków razem (grudzień 2026); jest wspólny, więc nikogo nie wyróżnia, a 50% zostaje 50%.
+KOREKTA_SZANS = 1.4
 OBVIOUS = 0.8   # teza z szansą co najmniej 80% to „oczywistość”
+
+
+def popraw_szanse(p, k=KOREKTA_SZANS):
+    a, b = p ** k, (1 - p) ** k
+    return round(min(max(a / (a + b), 0.01), 0.99), 2)  # pełne procenty, żeby liczby na stronie się zgadzały
+
+
+def dopasuj_korekte(preds):
+    """Wykładnik, przy którym szanse najlepiej opisują to, co się naprawdę wydarzyło (największa wiarygodność, wagi jak w wyniku)."""
+    dane = [(p["priorRaw"], *OUTCOME_Y[p["outcome"]]) for p in preds if p["outcome"] in OUTCOME_Y and p.get("priorRaw") is not None]
+    traf = lambda k: sum(w * math.log(popraw_szanse(p, k) if y else 1 - popraw_szanse(p, k)) for p, y, w in dane)
+    return max((n / 20 for n in range(10, 61)), key=traf) if dane else KOREKTA_SZANS
 
 
 def scored_units(preds, hard=False):
