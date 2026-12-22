@@ -43,6 +43,19 @@ Agent czyta strony z sieci, więc każde zadanie działa w pustym katalogu tymcz
 
 Najprościej przez „Kwestionuję ocenę” na stronie predykcji. Podaj fakt i link: datę zdarzenia, dokument, oficjalną liczbę. Opinia, nawet eksperta, nie wystarczy, żeby zmienić ocenę.
 
+## Co już zrobiono
+
+`lib/analiza/rejestr/` pamięta każdy przeczytany materiał i każdą kontrolę tezy. Skrypty pomijają to, co w nim jest, także to samo nagranie wrzucone pod innym adresem.
+
+```bash
+python3 scripts/rejestr.py                                  # podsumowanie
+python3 scripts/rejestr.py czy "https://youtu.be/…"         # czy ten materiał był już analizowany
+python3 scripts/rejestr.py teza kw-iran-wojna-usa-16        # jakie kontrole przeszła teza
+python3 scripts/kontrola.py ocena --zakres trafienia        # druga ślepa ocena tez, których jeszcze nie sprawdzano ponownie
+```
+
+Gdy tezie przybędzie wypowiedzi, jej wcześniejsze kontrole przestają się liczyć i można ją sprawdzić znowu.
+
 ## Kod
 
 ```bash

@@ -27,6 +27,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import rejestr  # noqa: E402
 import szanse as szanse_osobno  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -48,7 +49,7 @@ PEOPLE = [
 ]
 for _f in sorted((AN / "osoby").glob("*.json")):  # analitycy dodani przez współtwórców
     _p = json.loads(_f.read_text(encoding="utf-8"))
-    PEOPLE.append({"id": _p["id"], "name": _p["name"], "key": _p["id"], "bio": _p["bio"]})
+    PEOPLE.append({"id": _p["id"], "name": _p["name"], "key": _p["id"], "bio": _p["bio"], **({"scope": _p["scope"]} if _p.get("scope") else {})})
 NAME_TO_ID = {p["name"]: p["id"] for p in PEOPLE}
 CRITERIA = ["podmiot", "rozstrzygalnosc", "termin", "kierunek"]
 OUTCOMES = ["sprawdzona", "chybiona", "kierunek-zgodny", "kierunek-niezgodny", "otwarta", "nierozstrzygalna"]
@@ -333,6 +334,7 @@ def build():
             pred["statementNotes"][sid] = {"stance": "aktualizacja", "interpretation": rev["interpretation"]}
 
     # --- 2. wypowiedzi z pełnej lektury ---
+    obce = load_json(AN / "predykcje" / "nie-ten-mowca.json", {})  # słowa kogoś innego albo niepewny mówca: nie należą do analityka
     grouped = {sid for p in PEOPLE for pr in (load_json(AN / "predykcje" / f"{p['id']}.json") or {"predictions": []})["predictions"]
                for sid in pr["statementIds"]} | {sid for d in book_preds.values() for pr in d["predictions"] for sid in pr["statementIds"]}
     for p in PEOPLE:
@@ -361,6 +363,8 @@ def build():
                 if s.get("czeka"):  # książka: predykcja czeka na ocenę, więc nie publikujemy ani jej, ani akapitów
                     continue
                 sid = f"{sid0}--{i}"
+                if sid in obce:
+                    continue
                 if rec.get("model") and sid not in grouped and not os.environ.get("PREDYKTOR_WSZYSTKIE"):
                     continue  # reszta materiału czeka na ocenę albo odpadła przy selekcji
                 if rec.get("kind") == "video":
@@ -390,7 +394,7 @@ def build():
         red = (load_json(AN / "predykcje" / f"{p['id']}.json") or {"predictions": []})["predictions"]
         for pr in red + [pr for d in book_preds.values() if d["person"] == p["id"] for pr in d["predictions"]]:
             ids = [s for s in pr["statementIds"] if s in statements]
-            missing = [s for s in pr["statementIds"] if s not in statements]
+            missing = [s for s in pr["statementIds"] if s not in statements and s not in obce]
             if missing:
                 WARN.append(f"{pr['id']}: brak wypowiedzi {missing[:3]}")
             if not ids:
@@ -556,6 +560,7 @@ def build():
         kon.zapisz()
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    rejestr.odswiez(data)
     print(f"Zapisano {OUT.relative_to(ROOT)}: {len(predictions)} predykcji, {len(statements)} wypowiedzi, {len(sources)} źródeł")
     for a in analysts + [{"name": f"„{x['title']}”", **x} for x in ksiazki]:
         m = a["metrics"]

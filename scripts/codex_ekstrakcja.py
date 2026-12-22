@@ -28,6 +28,7 @@ OUT = ROOT / "lib" / "analiza" / "wypowiedzi"
 TASKS = ROOT / "lib" / "analiza" / "codex-zlecenia"
 LOG = ROOT / "lib" / "analiza" / "codex-ekstrakcja.log.jsonl"
 sys.path.insert(0, str(ROOT / "scripts"))
+import rejestr  # noqa: E402
 import zbuduj as z  # noqa: E402
 
 PEOPLE = {p["name"]: p["id"] for p in z.PEOPLE}
@@ -65,7 +66,8 @@ def validate(path):
 
 
 def todo_list(osoby, rodzaje):
-    out = []
+    rejestr.powtorki()
+    out, zrobione = [], rejestr.przeczytane()  # także to samo nagranie pod innym adresem
     if "article" in rodzaje:
         dup = set()
         for line in (KORPUS / "podobne-teksty.jsonl").read_text(encoding="utf-8").splitlines():
@@ -77,7 +79,7 @@ def todo_list(osoby, rodzaje):
             p = PEOPLE.get(r.get("person"))
             if not p or p not in osoby or r.get("status") != "public_text" or not r.get("file") or r["id"] in dup:
                 continue
-            if (OUT / p / f"{r['id']}.json").exists():
+            if r["id"] in zrobione:
                 continue
             words = len((KORPUS / r["file"]).read_text(encoding="utf-8").split())
             out.append({"person": p, "kind": "article", "id": r["id"], "file": f"korpus/{r['file']}",
@@ -87,7 +89,7 @@ def todo_list(osoby, rodzaje):
         for p in osoby:
             base = KORPUS / "youtube" / p
             for f in sorted(base.glob("*.json")):
-                if f.name == "index.json" or (OUT / p / f"{f.stem}.json").exists():
+                if f.name == "index.json" or f.stem in zrobione:
                     continue
                 txt = base / "txt" / f"{f.stem}.txt"
                 if not txt.exists():

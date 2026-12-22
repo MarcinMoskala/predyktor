@@ -40,9 +40,9 @@ def polecenie(silnik, kat, siec, model, effort):
     return cmd + (["-m", model] if model else []) + (["-c", f"model_reasoning_effort={effort}"] if effort else []) + ["-"]
 
 
-def z_kolejki(prompt, pliki, wyjscie, sprawdz):
-    """Zlecenie w KOLEJKA/<id>: polecenie.md i pliki wejściowe. Wykonawca zapisuje wynik i czeka na stan.txt („OK” albo lista błędów do poprawy)."""
-    kat = KOLEJKA / uuid.uuid4().hex[:6]
+def z_kolejki(prompt, pliki, wyjscie, sprawdz, model=None):
+    """Zlecenie w KOLEJKA/<id>, a dla wskazanego modelu Claude w KOLEJKA/<model>/<id>: polecenie.md i pliki wejściowe. Wykonawca zapisuje wynik i czeka na stan.txt („OK” albo lista błędów do poprawy)."""
+    kat = (KOLEJKA / model if (model or "").startswith("claude-") else KOLEJKA) / uuid.uuid4().hex[:6]
     kat.mkdir(parents=True)
     for n, t in {**pliki, "polecenie.md": prompt}.items():
         (kat / n).write_text(t, encoding="utf-8")
@@ -71,7 +71,7 @@ def zadanie(silnik, prompt, pliki, wyjscie, sprawdz, siec=False, model=None, eff
     sprawdz – funkcja(wynik) → lista błędów; gdy niepusta, agent dostaje ją i poprawia plik.
     """
     if silnik == "kolejka":
-        return z_kolejki(prompt, pliki, wyjscie, sprawdz)
+        return z_kolejki(prompt, pliki, wyjscie, sprawdz, model)
     kat = Path(tempfile.mkdtemp(prefix="predyktor-"))
     env = {k: v for k, v in os.environ.items() if k not in KLUCZE}
     wynik = None

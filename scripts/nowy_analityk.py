@@ -34,6 +34,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+import rejestr  # noqa: E402
 import silnik as ai  # noqa: E402
 import szanse  # noqa: E402
 
@@ -296,13 +297,14 @@ def krok_pobierz(w):
 
 # ---------- 3. wypowiedzi ----------
 def materialy_do_lektury(w):
-    out = []
+    rejestr.powtorki()
+    out, zrobione = [], rejestr.przeczytane()  # także to samo nagranie pod innym adresem
     for r in w.indeks():
         f = KORPUS / r["file"]
-        if f.exists() and not (w.wyp / f"{r['id']}.json").exists():
+        if f.exists() and r["id"] not in zrobione:
             out.append((r["id"], "article", r["date"], r["title"], f.read_text(encoding="utf-8")))
     for f in sorted((KORPUS / "youtube" / w.id / "txt").glob("*.txt")):
-        if not (w.wyp / f"{f.stem}.json").exists():
+        if f.stem not in zrobione:
             m = load(KORPUS / "youtube" / w.id / f"{f.stem}.json")
             out.append((f.stem, "video", m["date"], m["title"], f.read_text(encoding="utf-8")))
     return out
@@ -372,7 +374,7 @@ def krok_wypowiedzi(w):
             except (TypeError, ValueError):
                 udzial = 1
             save(w.wyp / f"{s}.json", {"sourceId": s, "kind": rodzaj[s], "person": w.id, "speakerShare": udzial,
-                                       "notes": rec.get("notes") or "", "statements": dobre, "model": w.a.silnik + (":" + w.a.model if w.a.model else "")})
+                                       "notes": rec.get("notes") or "", "statements": dobre, "model": ("claude" if w.a.silnik == "kolejka" else w.a.silnik) + (":" + w.a.model if w.a.model else "")})
         print(f"  {len(porcja)} materiałów: {zap} wypowiedzi, odrzucono {odrz}", flush=True)
     rownolegle(w, jedna, porcje)
 
@@ -681,7 +683,7 @@ def krok_pr(w):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("nazwa", nargs="?", help="imię i nazwisko analityka")
-    ap.add_argument("--silnik", choices=["claude", "codex"], help="domyślnie: ten, który masz zainstalowany (najpierw claude)")
+    ap.add_argument("--silnik", choices=["claude", "codex", "kolejka"], help="domyślnie: ten, który masz zainstalowany (najpierw claude); kolejka: zlecenia wykonuje ktoś inny (silnik.py)")
     ap.add_argument("--krok", choices=KROKI, help="wykonaj tylko ten krok")
     ap.add_argument("--materialow", type=int, default=25, help="ile materiałów wyszukać (domyślnie 25)")
     ap.add_argument("--lista", help="plik z własną listą adresów")

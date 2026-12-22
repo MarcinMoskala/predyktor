@@ -41,7 +41,7 @@ def fetch(person, vid):
         return True
     with tempfile.TemporaryDirectory() as tmp:
         cmd = [
-            "yt-dlp", "--js-runtimes", "node", "--skip-download", "--write-subs", "--write-auto-subs",
+            "yt-dlp", "--js-runtimes", "node", "--extractor-args", "youtube:lang=pl", "--skip-download", "--write-subs", "--write-auto-subs",
             "--sub-langs", "pl-orig,pl", "--sub-format", "json3",
             "--write-info-json", "-o", os.path.join(tmp, "%(id)s.%(ext)s"),
             "--no-warnings", "-q", "https://www.youtube.com/watch?v=" + vid,
