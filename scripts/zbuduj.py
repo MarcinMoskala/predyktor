@@ -44,10 +44,11 @@ PEOPLE = [
      "bio": "Analityk geopolityczny i strategiczny, założyciel Strategy&Future, autor m.in. „Rzeczpospolitej między lądem a morzem” i „Pacyfiku i Eurazji”.",
      "scope": "Ocena obejmuje 106 artykułów, analiz, wykładów i wywiadów: 18 do 2018 r., 50 z lat 2019–2021, 24 z lat 2022–2023 i 14 od 2024 r. Z części z nich rozliczono tylko pojedyncze prognozy."},
     {"id": "jakub-dymek", "name": "Jakub Dymek", "key": "dymek",
-     "bio": "Publicysta i komentator polityczny, autor tekstów o polityce krajowej i międzynarodowej."},
+     "bio": "Publicysta i komentator polityczny, autor tekstów o polityce krajowej i międzynarodowej.",
+     "scope": "Ocena obejmuje 95 tekstów i rozmów: 29 do 2018 r., 22 z lat 2019–2021, 28 z lat 2022–2023 i 16 od 2024 r. Z części z nich rozliczono tylko pojedyncze prognozy. Z lat 2019–2021 mamy za mało materiałów o polityce międzynarodowej: brakuje trzech do wspólnego standardu."},
     {"id": "pawel-jezowski", "name": "Paweł Jeżowski", "key": "jezowski",
      "bio": "Analityk gospodarki i polityki Rosji, twórca kanału KREMLINKA SHOW (cykle „Rosja – Dziki Wschód”, „Codzienny Ekonomiczny Przegląd”).",
-     "scope": "Ocena obejmuje 40 odcinków: 15 pierwszych z cyklu „Rosja – Dziki Wschód” i 25 wylosowanych, razem po 20 z 2023 r. i z lat 2024–2026. Dotyczą głównie gospodarki i polityki Rosji. Większość tych tez ocenił Claude, a tezy Krzysztofa Wojczala, Jacka Bartosiaka i Jakuba Dymka głównie ChatGPT. Na 44 tezach ocenionych przez oba modele Claude wypadł nieco łagodniej, dlatego kilka punktów różnicy między analitykami niczego nie przesądza."},
+     "scope": "Ocena obejmuje 40 odcinków: 15 pierwszych z cyklu „Rosja – Dziki Wschód” i 25 wylosowanych, razem po 20 z 2023 r. i z lat 2024–2026. Dotyczą głównie gospodarki i polityki Rosji. Większość tych tez ocenił Claude, a starsze tezy Krzysztofa Wojczala, Jacka Bartosiaka i Jakuba Dymka głównie ChatGPT. Na 44 tezach ocenionych przez oba modele Claude wypadł nieco łagodniej, dlatego kilka punktów różnicy między analitykami niczego nie przesądza."},
 ]
 for _f in sorted((AN / "osoby").glob("*.json")):  # analitycy dodani przez współtwórców
     _p = json.loads(_f.read_text(encoding="utf-8"))
