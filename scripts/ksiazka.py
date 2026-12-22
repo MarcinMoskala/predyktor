@@ -55,6 +55,8 @@ def ile_slow(t):
 
 
 class Ksiazka:
+    wstep = ""  # dopisek na początku poleceń; książka go nie potrzebuje
+
     def __init__(self, kid, a):
         self.id, self.a = kid, a
         self.meta = load(AN / "ksiazki" / f"{kid}.json") or sys.exit(f"Brak metadanych lib/analiza/ksiazki/{kid}.json")
@@ -245,6 +247,8 @@ def krok_weryfikacja(k):
 
 def wypowiedzi(k):
     """Prognozy po weryfikacji, w kolejności książki; pomija odrzucone."""
+    if hasattr(k, "wypowiedzi"):  # cykl nagrań (cykl.py) ma własne wypowiedzi, a resztę potoku wspólną
+        return k.wypowiedzi()
     ak = k.akapity()
     poz, wer = {p["id"]: i for i, p in enumerate(ak)}, load(k.d / "weryfikacja.json", {})
     out = []
@@ -280,7 +284,7 @@ def krok_grupy(k):
                 e += [f"{n}: nieznane id {i}" for i in uz if i not in st] + [f"{n}: {i} w kilku grupach" for i in set(uz) if uz.count(i) > 1]
             return e + [f"taSama: {i} → {x} nie istnieje" for i, x in (r.get("taSama") or {}).items() if i not in st or x not in wcz]
         print(f"Wiążę {len(st)} wypowiedzi…", flush=True)
-        r, zle = k.zadanie(prompt("grupy"), {
+        r, zle = k.zadanie(k.wstep + prompt("grupy"), {
             "wypowiedzi.txt": "\n".join(pole(i, s["rozdzial"] + " / " + s["sekcja"], s["topic"], s["type"], s["certainty"], s["claim"], s.get("horizon")) for i, s in st.items()),
             "dotychczasowe.txt": "\n".join(pole(i, p["firstDate"], p.get("thesis") or p["title"]) for i, p in wcz.items())}, "wynik.json", sprawdz, proby=4)
         if zle or not r:
@@ -311,7 +315,7 @@ def krok_grupy(k):
                 e += [f"{n}: brak {f}" for f in ("id", "title", "claim") if not x.get(f)]
                 e += [f"{n}: stances ma nieznane id {y}" for y in x.get("stances") or {} if y not in ids[n]]
             return e
-        r, zle = k.zadanie(prompt("tytuly"), {"predykcje.txt": "\n\n".join(f"### {n}\n" + "\n".join(
+        r, zle = k.zadanie(k.wstep + prompt("tytuly"), {"predykcje.txt": "\n\n".join(f"### {n}\n" + "\n".join(
             pole(i, st[i]["rozdzial"], st[i]["type"], st[i]["certainty"], st[i]["claim"], st[i].get("horizon")) for i in g) for n, g in ids.items())}, "wynik.json", sprawdz)
         if not zle and r:
             with lock:
@@ -370,7 +374,7 @@ def predykcje(k):
         if any(re.search(k.meta["ramaRozdzialy"], w["rozdzial"]) for w in ws):
             linie.append("RAMA: autor opisuje tu jedną konkretną wizję przyszłości, na lata 2021–2030, więc czas przyszły w trybie oznajmującym to przewidywanie, a gdy nie podał innego terminu, teza ma czas do końca 2030 r.; „może”, „niewykluczone” zachowują słabszą siłę")
         for w in ws:
-            linie.append(f"- {k.meta['date']} | pewność: {w['certainty']} | typ: {w['type']} | TEZA: {zatrzyj(w['claim'])}\n  AKAPITY:\n" + "\n".join("  " + zatrzyj(ak[p]["tekst"]) for p in w["paragraphs"]))
+            linie.append(f"- {w.get('date') or k.meta['date']} | pewność: {w['certainty']} | typ: {w['type']} | TEZA: {zatrzyj(w['claim'])}\n  AKAPITY:\n" + "\n".join("  " + zatrzyj(ak[p]["tekst"]) for p in w["paragraphs"]))
         out[g["id"]] = "\n".join(linie)
     return out
 
@@ -444,7 +448,7 @@ def krok_selekcja(k):
         rama = lambda p: " RAMA" if re.search(k.meta["ramaRozdzialy"], ak[p]["rozdzial"]) else ""
         tresc = "# AKAPITY\n" + "\n\n".join(f"[{p}]{rama(p)} {zatrzyj(ak[p]['tekst'])}" for p in uz) + "\n\n# PROGNOZY\n" + "\n\n".join(
             f"### {n}\nPYTANIE: {zatrzyj(g['title'])}\nTERMIN: {zatrzyj(g.get('horizon')) or 'brak'}\n" + "\n".join(
-                f"- {k.meta['date']} | pewność: {st[s]['certainty']} | typ: {st[s]['type']} | TEZA: {zatrzyj(st[s]['claim'])} | akapity: {', '.join(st[s]['paragraphs'])}" for s in g["statementIds"])
+                f"- {st[s].get('date') or k.meta['date']} | pewność: {st[s]['certainty']} | typ: {st[s]['type']} | TEZA: {zatrzyj(st[s]['claim'])} | akapity: {', '.join(st[s]['paragraphs'])}" for s in g["statementIds"])
             for n, g in mapa.items())
 
         def zle(x):
@@ -457,7 +461,7 @@ def krok_selekcja(k):
 
         def sprawdz(r):
             return [f"brak {n}" for n in mapa if not isinstance(r.get(n), dict)] + [f"{n}: {x}" for n in mapa if isinstance(r.get(n), dict) for x in zle(r[n])]
-        r, _ = k.zadanie(prompt("selekcja").replace("{DZIS}", DZIS), {"porcja.txt": tresc}, "wynik.json", sprawdz, siec=True)
+        r, _ = k.zadanie((k.wstep + prompt("selekcja")).replace("{DZIS}", DZIS), {"porcja.txt": tresc}, "wynik.json", sprawdz, siec=True)
         with lock:
             stan.update({g["id"]: r[n] for n, g in mapa.items() if isinstance((r or {}).get(n), dict) and not zle(r[n])})
             save(plik, stan)
@@ -524,10 +528,6 @@ def krok_scal(k):
     martwe = set(load(k.d / "odrzucone-linki.json", []))
     nr = {rid: i for i, rid in enumerate(st)}
     sid = lambda rid: f"{k.sid}--{nr[rid]}"
-    save(AN / "wypowiedzi" / k.osoba / f"{k.sid}.json", {
-        "sourceId": k.sid, "kind": "book", "person": k.osoba, "speakerShare": 1, "notes": k.meta.get("uwagi", ""), "model": "codex:" + k.a.model,
-        "statements": [{**{x: s.get(x) for x in ("quote", "claim", "topic", "type", "horizon", "certainty", "certaintyWords", "clarity", "paragraphs")}, "time": None,
-                        "chapter": s["rozdzial"], "section": s["sekcja"]} for s in st.values()]})
     pid = lambda x: f"{k.meta['prefiks']}-{re.sub(r'[^a-z0-9]+', '-', x.lower()).strip('-')}"[:90]
     preds, oceny, brak = [], {}, []
     for p in g["predykcje"]:
@@ -561,12 +561,17 @@ def krok_scal(k):
         if len(ids) > 1:
             wziete |= set(ids)
             sc.append({"id": s["id"], "opis": s["opis"], "predykcje": ids})
+    gotowe = {s for p in g["predykcje"] if pid(p["id"]) in znane for s in p["statementIds"]}  # reszta zostaje pustym miejscem, by numery się nie zmieniły
+    save(AN / "wypowiedzi" / k.osoba / f"{k.sid}.json", {
+        "sourceId": k.sid, "kind": "book", "person": k.osoba, "speakerShare": 1, "notes": k.meta.get("uwagi", ""), "model": "codex:" + k.a.model,
+        "statements": [{**{x: s.get(x) for x in ("quote", "claim", "topic", "type", "horizon", "certainty", "certaintyWords", "clarity", "paragraphs")}, "time": None,
+                        "chapter": s["rozdzial"], "section": s["sekcja"]} if rid in gotowe else {"czeka": True} for rid, s in st.items()]})
     save(AN / "predykcje/ksiazki" / f"{k.id}.json", {"person": k.osoba, "book": k.id, "predictions": preds, "scenariusze": sc})
     save(AN / "predykcje/slepe" / f"ksiazka-{k.id}.json", {"oceniajacy": "codex", "data": DZIS, "kontrola": load(k.d / "ocena.json")["kontrola"], "oceny": oceny})
-    uz = {p for s in st.values() for p in s["paragraphs"]}
+    uz = {p for i in gotowe for p in st[i]["paragraphs"]}
     slow = sum(ile_slow(p["tekst"]) for p in ak.values())
-    save(AN / "ksiazki" / f"{k.id}.json", {**k.meta, "akapitow": len(ak), "slow": slow})
-    print(f"{len(preds)} predykcji, {len(st)} wypowiedzi, {len(sc)} scenariuszy; bez oceny: {brak}")
+    save(AN / "ksiazki" / f"{k.id}.json", {**k.meta, "akapitow": len(ak), "slow": slow, "czeka": len(brak)})
+    print(f"{len(preds)} predykcji, {len(gotowe)} wypowiedzi, {len(sc)} scenariuszy; bez oceny: {len(brak)}", *[x for x in brak if "martwe" in x])
     print(f"akapity-podstawy: {len(uz)} z {len(ak)}, {sum(ile_slow(ak[p]['tekst']) for p in uz) / slow:.0%} słów książki")
 
 

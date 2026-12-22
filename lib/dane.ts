@@ -80,7 +80,7 @@ export interface Analyst { id: string; name: string; bio: string; metrics: Metri
 export interface Book {
   id: string; person: string; title: string; subtitle: string | null; author: string; publisher: string; isbn: string;
   date: string; released: string | null; url: string; dateNote: string | null; frame: string | null;
-  words: number; paragraphs: number; metrics: Metrics;
+  words: number; paragraphs: number; /** Predykcje jeszcze bez oceny – nie wchodzą do wyników. */ pending: number; metrics: Metrics;
 }
 interface Dataset {
   snapshot: string; analysts: Analyst[]; books: Book[]; sources: Record<string, Source>;

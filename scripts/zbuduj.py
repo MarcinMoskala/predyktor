@@ -353,6 +353,8 @@ def build():
             src["analysisNotes"] = rec.get("notes")
             src["statementCount"] = 0
             for i, s in enumerate(rec.get("statements", [])):
+                if s.get("czeka"):  # książka: predykcja czeka na ocenę, więc nie publikujemy ani jej, ani akapitów
+                    continue
                 sid = f"{sid0}--{i}"
                 if rec.get("kind") == "video":
                     ctx = kon.wez(p["id"], "contexts", sid, lambda: video_context(p["id"], sid0, s["quote"], s.get("time")), bool(video(p["id"], sid0)))
@@ -435,7 +437,7 @@ def build():
             pr["thesis"] = b["thesis"]
             pr["title"] = b["thesis"]
             if b.get("outcome") and b["outcome"] in OUTCOMES:
-                if b["outcome"] != pr["outcome"]:
+                if b["outcome"] != pr["outcome"] and not pr.get("unreviewed"):  # „otwarta” czekająca na ocenę nie była oceną
                     pr["outcomeV1"] = pr["outcome"]
                 pr["outcome"], pr["outcomeNote"] = b["outcome"], b.get("outcomeNote") or pr["outcomeNote"]
                 pr["evidence"] = b.get("evidence") or pr.get("evidence", [])
@@ -516,7 +518,7 @@ def build():
             continue
         bs = {i: s for i, s in statements.items() if s["sourceId"] == f"ksiazka-{bid}"}
         ksiazki.append({**{k: m.get(k) for k in ("id", "person", "title", "subtitle", "author", "publisher", "isbn", "date", "released", "url", "dateNote", "frame")},
-                        "words": m["slow"], "paragraphs": m["akapitow"],
+                        "words": m["slow"], "paragraphs": m["akapitow"], "pending": m.get("czeka", 0),
                         "metrics": metrics(m["person"], bp, bs, {k: s for k, s in sources.items() if s.get("bookId") == bid}, seed=bid)})
 
     data = {"snapshot": SNAPSHOT, "analysts": analysts, "books": ksiazki, "sources": sources, "statements": statements, "predictions": predictions}

@@ -192,6 +192,7 @@
 .pk-box { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; line-height: 1.6; margin-top: 16px; }
 .pk-grid2 .pk-box { margin-top: 0; }
 .pk-box .pk-h3 { margin-top: 0; }
+.pk-box > p + p:not(.pk-fine) { margin-top: 10px; }
 .pk-box a { color: var(--teal); }
 .pk-dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 22px; margin: 0; }
 .pk-dl dt { color: var(--muted); font-size: 13px; }

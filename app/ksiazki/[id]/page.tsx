@@ -39,8 +39,10 @@ export default async function Page({ params }: Props) {
       <section className="pk-box">
         <h2 className="pk-h3">Jak oceniliśmy tę książkę</h2>
         <p>Przeczytana w całości: {fmt(b.words)} słów w {fmt(b.paragraphs)} akapitach. Każda prognoza opiera się na pełnych akapitach, w których padła, a osobna kontrola sprawdziła, czy te akapity naprawdę ją zawierają. Wyniki i szanse ustalał oceniający, który nie znał ani autora, ani tytułu.</p>
+        {b.pending > 0 && <p><b>Wynik jest częściowy.</b> {b.pending} prognoz warunkowych i ostrożnych czeka jeszcze na ocenę. Nie ma ich na liście i nie wchodzą do wyników, więc oceny mogą się zmienić.</p>}
         {b.frame && <p>{b.frame}</p>}
-        <p className="pk-fine">{b.dateNote ?? `Datą prognoz jest data wydania: ${dateLabel(b.date, true)}.`} ISBN {b.isbn}, {b.publisher}.</p>
+        <p>Prognozy, w których autor tylko dopuszcza możliwość („może”, „niewykluczone”) albo stawia warunek, który się nie spełnił, mają wynik „nierozstrzygalna”: nie są ani trafieniem, ani pudłem.</p>
+        <p className="pk-fine">Akapity przytaczamy na prawach cytatu, w celu analizy każdej prognozy; prawa do tekstu mają autor i wydawca. {b.dateNote ?? `Datą prognoz jest data wydania: ${dateLabel(b.date, true)}.`} ISBN {b.isbn}, {b.publisher}.</p>
       </section>
 
       <ProfilPrognoz a={{ ...b, name: `„${b.title}”` }} person={b.person} />
