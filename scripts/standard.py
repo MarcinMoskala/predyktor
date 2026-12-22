@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Standard materiałów (docs/standard-materialow.md): liczy braki i losuje, co jeszcze ocenić.
 
-  python3 scripts/standard.py stan               ile materiałów brakuje w każdym okresie
-  python3 scripts/standard.py typy [osoba] [--krotkie]   lista materiałów bez określonego typu (do lib/analiza/standard/do-okreslenia.txt)
+  python3 scripts/standard.py stan               ile prognoz jest i ilu brakuje w każdym okresie
+  python3 scripts/standard.py typy [osoba]       lista materiałów bez określonego typu (do lib/analiza/standard/do-okreslenia.txt)
   python3 scripts/standard.py dobor <osoba>      losuje brakujące i zapisuje lib/analiza/cykle/standard-<osoba>.json
 
 Typ (lib/analiza/standard/typy.json) określa się po tytule i tematach prognoz, bez wiedzy o wynikach.
@@ -16,9 +16,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 AN = ROOT / "lib/analiza"
-MATERIALOW, PROGNOZ_MIN, PROGNOZ_MIN_KROTKIE, PROGNOZ_MAX, WIEK_DNI = 40, 5, 3, 10, 182
+PROGNOZ, PROGNOZ_MAX, WIEK_DNI = 200, 10, 182
 OKRESY = [("do 2018", "0000", "2018"), ("2019–2021", "2019", "2021"), ("2022–2023", "2022", "2023"), ("od 2024", "2024", "9999")]
-PREFIKS = {"krzysztof-wojczal": "kws", "jacek-bartosiak": "jbs", "jakub-dymek": "jds", "pawel-jezowski": "pjs", "jaroslaw-wolski": "jws", "wojciech-szewko": "wss"}
+PREFIKS = {"krzysztof-wojczal": "kws", "jacek-bartosiak": "jbs", "jakub-dymek": "jds", "pawel-jezowski": "pjs", "jaroslaw-wolski": "jws", "wojciech-szewko": "wss", "marek-budzisz": "mbs", "leszek-sykulski": "lss"}
 
 
 def load(p, default=None):
@@ -54,23 +54,25 @@ def materialy():
 
 
 def przydzial(osoba, mat, typy):
-    """Kwota na okres: po równo na okresy, w których analityk publikował."""
+    """Liczba prognoz na okres: po równo na okresy, z których analityk ma materiały."""
     sa = [n for n, _, _ in OKRESY if any(m["osoba"] == osoba and okres(m["data"]) == n and typy.get(m["id"], {}).get("pasuje", True) for m in mat)]
-    return {n: MATERIALOW // len(sa) + (k < MATERIALOW % len(sa)) for k, n in enumerate(sa)} if sa else {}
+    return {n: PROGNOZ // len(sa) for n in sa} if sa else {}
 
 
 def plan(osoba, mat, typy, granica):
+    """Okres -> (cel prognoz, ile już ocenionych, materiały do oceny, ile materiałów czeka)."""
     out = {}
-    for n, ile in przydzial(osoba, mat, typy).items():
+    for n, cel in przydzial(osoba, mat, typy).items():
         moje = [m for m in mat if m["osoba"] == osoba and okres(m["data"]) == n and typy.get(m["id"], {}).get("pasuje")]
-        ile_r = {m["id"]: len(rozliczalne(osoba, m["id"])) for m in moje}
-        # krótki materiał też jest gotowy, gdy oceniono z niego wszystko, co się dało
-        gotowe = [m for m in moje if m["na_stronie"] >= PROGNOZ_MIN or PROGNOZ_MIN_KROTKIE <= ile_r[m["id"]] <= m["na_stronie"]]
-        zrobione = {m["id"] for m in gotowe}
-        # najpierw materiały z co najmniej 5 prognozami, krótsze tylko na uzupełnienie
-        nowe = sorted((m for m in moje if m["id"] not in zrobione and m["data"] <= granica and ile_r[m["id"]] >= PROGNOZ_MIN_KROTKIE),
-                      key=lambda m: (ile_r[m["id"]] < PROGNOZ_MIN, los(m["id"])))
-        out[n] = (ile, gotowe, nowe[:max(0, ile - len(gotowe))], len(nowe))
+        gotowe = sum(m["na_stronie"] for m in moje)
+        czeka = sorted((m for m in moje if not m["na_stronie"] and m["data"] <= granica and rozliczalne(osoba, m["id"])), key=lambda m: los(m["id"]))
+        nowe, suma = [], gotowe
+        for m in czeka:
+            if suma >= cel:
+                break
+            nowe.append(m)
+            suma += min(PROGNOZ_MAX, len(rozliczalne(osoba, m["id"])))
+        out[n] = (cel, gotowe, nowe, len(czeka))
     return out
 
 
@@ -79,10 +81,9 @@ def main():
     granica = str(date.today() - timedelta(days=WIEK_DNI))
     osoby = [o for o in PREFIKS if any(m["osoba"] == o for m in mat)]
     if krok == "typy":
-        prog = PROGNOZ_MIN_KROTKIE if "--krotkie" in sys.argv else PROGNOZ_MIN  # krótkie dopiero, gdy brakuje dłuższych
         lin = []
         for m in sorted(mat, key=lambda m: los(m["id"])):
-            if m["id"] in typy or (len(sys.argv) > 2 and sys.argv[2] in PREFIKS and m["osoba"] != sys.argv[2]) or (m["na_stronie"] < PROGNOZ_MIN and (m["data"] > granica or len(rozliczalne(m["osoba"], m["id"])) < prog)):
+            if m["id"] in typy or (len(sys.argv) > 2 and sys.argv[2] in PREFIKS and m["osoba"] != sys.argv[2]) or (not m["na_stronie"] and (m["data"] > granica or not rozliczalne(m["osoba"], m["id"]))):
                 continue
             rec = load(AN / "wypowiedzi" / m["osoba"] / f"{m['id']}.json")
             lin.append(f"### {m['id']} | {m['osoba']} | {m['rodzaj']} | {m['tytul']}\nudział mówiącego: {rec.get('speakerShare')} | {(rec.get('notes') or '')[:260]}\n"
@@ -94,8 +95,9 @@ def main():
     elif krok == "stan":
         for o in osoby:
             for n, (ile, gotowe, nowe, dost) in plan(o, mat, typy, granica).items():
-                brak = max(0, ile - len(gotowe) - len(nowe))
-                print(f"{o:18} {n:10} cel {ile:2} | ocenione {len(gotowe):2} | do oceny {len(nowe):2} z {dost:3} przeczytanych" + (f" | trzeba przeczytać nowych: {brak}" if brak else ""))
+                z = sum(min(PROGNOZ_MAX, len(rozliczalne(o, m["id"]))) for m in nowe)
+                brak = max(0, ile - gotowe - z)
+                print(f"{o:18} {n:10} cel {ile:3} prognoz | tez na stronie {gotowe:3} | do oceny {z:3} z {len(nowe)} materiałów" + (f" | brakuje {brak}" if brak else ""))
     elif krok == "dobor":
         o = sys.argv[2]
         nowe = [m for _, _, xs, _ in plan(o, mat, typy, granica).values() for m in xs]

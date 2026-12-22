@@ -4,15 +4,15 @@ Wyniki analityków da się porównywać tylko wtedy, gdy stoją na podobnym mate
 
 ## Liczba i okresy
 
-- **40 materiałów** na analityka. Materiał to jeden artykuł, odcinek, raport albo wywiad. Książki oceniamy osobno i nie wliczamy ich do tej liczby.
-- Cztery okresy: **do 2018**, **2019–2021**, **2022–2023**, **od 2024**. Z każdego po **10** materiałów.
-- Kto w jakimś okresie jeszcze nie publikował, ma jego część rozłożoną równo na pozostałe okresy (np. dwa okresy po 20).
+- Liczy się suma: **około 200 sprawdzalnych prognoz** na analityka. To, ile prognoz jest w jednym materiale, nie ma znaczenia. Zwykle wychodzi z tego około 40 materiałów (artykułów, odcinków, raportów, wywiadów). Prognozy z książek dochodzą osobno.
+- Cztery okresy: **do 2018**, **2019–2021**, **2022–2023**, **od 2024**. Z każdego bierzemy podobną liczbę prognoz.
+- Kto w jakimś okresie jeszcze nie publikował albo nie ma z niego dostępnych materiałów, ma jego część rozłożoną równo na pozostałe okresy.
 - Gdy w okresie jest za mało odpowiednich materiałów, bierzemy wszystkie, a brak podajemy w opisie analityka. Nie uzupełniamy go słabszym typem.
 - Materiał musi mieć **co najmniej 6 miesięcy**, żeby prognozy miały czas się rozstrzygnąć.
 
 ## Prognozy z jednego materiału
 
-- Bierzemy materiały, w których jest co najmniej **5** rozliczalnych prognoz. Gdy w danym okresie takich brakuje, dobieramy krótsze teksty z 3–4 prognozami.
+- Bierzemy każdy pasujący materiał, w którym jest choć jedna sprawdzalna prognoza.
 - Z jednego materiału losujemy najwyżej **10** prognoz, żeby kilka bardzo długich nagrań nie zdominowało wyniku.
 - Losujemy spośród prognoz, które da się sprawdzić, i pomijamy scenariusze oraz luźne przypuszczenia. Liczy się tylko treść wypowiedzi. Przy losowaniu nikt nie wie, czy prognoza się sprawdziła.
 
@@ -38,12 +38,14 @@ Pomijamy:
 | Paweł Jeżowski | poważne analizy gospodarki i polityki Rosji | odcinki żartobliwe, przeglądy na luzie, debaty |
 | Jarosław Wolski | samodzielne raporty z wojny i komentarze wojskowe | program dwóch prowadzących, relacje z targów, historia sprzętu |
 | Wojciech Szewko | odcinki codziennego programu o sprawach międzynarodowych | luźne spotkania i pytania widzów |
+| Marek Budzisz | wywiady i komentarze o Rosji, Ukrainie i bezpieczeństwie Polski | rozmowy w kilka osób, wykłady historyczne |
+| Leszek Sykulski | komentarze o bieżącej polityce międzynarodowej i wywiady z jego udziałem | teoria geopolityki, recenzje, pytania widzów, wywiady z gośćmi |
 
 ## Jak wybieramy
 
 1. Typ materiału ocenia się po tytule i tematach prognoz, **bez** wiedzy o tym, czy się sprawdziły.
 2. W każdym okresie kolejność jest losowa i stała: wynika z identyfikatora materiału, więc każdy może ją odtworzyć.
-3. Materiały ocenione wcześniej liczą się do 40, jeśli pasują typem. Nie oceniamy ich drugi raz.
+3. Prognozy ocenione wcześniej liczą się do sumy, jeśli materiał pasuje typem. Nie oceniamy ich drugi raz.
 4. Wcześniejszych ocen ponad limit nie usuwamy.
 
 ## Co próbka zmienia w liczeniu
