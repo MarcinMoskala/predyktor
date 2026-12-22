@@ -35,7 +35,7 @@ export interface Prediction {
   audit?: { date: string; facts: { fact: string; date?: string | null; title?: string | null; url: string }[]; before?: Outcome; reason?: string; context?: boolean; causes?: { verdict: "trafne" | "czesciowo" | "bledne"; note: string } };
   /** Co analityk mówił o tej tezie później (cytaty); nie wpływa na wynik. */
   later?: { stance: "podtrzymuje" | "precyzuje" | "zmienil" | "przyznaje-blad"; summary: string; quotes: { date: string; quote: string; source: string; url: string }[] };
-  outcomeBeforeCorrection?: Outcome; correction?: { date: string; reason: string };
+  outcomeBeforeCorrection?: Outcome; correction?: { date: string; reason: string; recheck?: boolean };
   /** Szansa tezy w oczach dobrze poinformowanego obserwatora w dniu pierwszej wypowiedzi. */
   /** priorBlind: oszacowana osobno, bez znajomości wyniku. */
   priorBlind?: boolean;
@@ -84,7 +84,7 @@ export interface Metrics {
   predictions: number; statements: number;
   profile?: Profile;
 }
-export interface Analyst { id: string; name: string; bio: string; /** Predykcje jeszcze bez oceny – nie wchodzą do wyników. */ pending: number; metrics: Metrics }
+export interface Analyst { id: string; name: string; bio: string; /** Zastrzeżenie, gdy oceniono tylko wycinek materiałów. */ scope?: string; /** Predykcje jeszcze bez oceny – nie wchodzą do wyników. */ pending: number; metrics: Metrics }
 export interface Book {
   id: string; person: string; title: string; subtitle: string | null; author: string; publisher: string; isbn: string;
   date: string; released: string | null; url: string; dateNote: string | null; frame: string | null;

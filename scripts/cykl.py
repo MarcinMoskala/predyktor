@@ -81,7 +81,7 @@ def krok_scal(k):
     sc = [{"id": s["id"], "opis": s["opis"], "predykcje": [pid(x) for x in s["predykcje"] if pid(x) in oceny]} for s in g.get("scenariusze") or []]
     save(AN / "predykcje" / f"{k.osoba}.json", {"person": k.osoba, "czeka": czeka, "predictions": preds})
     save(AN / "predykcje" / f"scenariusze-{k.osoba}.json", {"scenariusze": [s for s in sc if len(s["predykcje"]) > 1]})
-    save(AN / "predykcje/slepe" / f"{k.osoba}.json", {"oceniajacy": "codex", "data": q.DZIS, "kontrola": load(k.d / "ocena.json")["kontrola"], "oceny": oceny})
+    save(AN / "predykcje/slepe" / f"{k.osoba}.json", {"oceniajacy": "codex i claude" if any(x.get("oceniajacy") == "claude" for x in o.values()) else "codex", "data": q.DZIS, "kontrola": load(k.d / "ocena.json")["kontrola"], "oceny": oceny})
     print(f"{len(preds)} predykcji, bez oceny: {brak}, w tym czeka: {czeka}")
 
 

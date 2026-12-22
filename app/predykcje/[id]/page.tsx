@@ -71,7 +71,7 @@ export default async function Page({ params }: Props) {
           {p.outcomeDate && <p className="pk-fine">Data rozstrzygnięcia: {p.outcomeDate}</p>}
           {p.correction && (
             <p className="pk-fine pk-correction">
-              Ocena poprawiona {dateLabel(p.correction.date)} po zgłoszeniu czytelnika: {p.correction.reason}
+              Ocena poprawiona {dateLabel(p.correction.date)} po {p.correction.recheck ? "ponownej kontroli" : "zgłoszeniu czytelnika"}: {p.correction.reason}
               {p.outcomeBeforeCorrection && <> Wcześniej: <b>{outcomeInfo[p.outcomeBeforeCorrection].label}</b>.</>}
             </p>
           )}
@@ -80,7 +80,7 @@ export default async function Page({ params }: Props) {
               Ocena zmieniona {dateLabel(p.audit.date)} w audycie, który rozlicza tezy wyłącznie faktami{p.audit.context ? " i w kontekście całej wypowiedzi" : ""}. Wcześniej: <b>{outcomeInfo[p.audit.before].label}</b>. {p.audit.reason}
             </p>
           )}
-          {p.outcomeV1 && !p.audit?.before && (
+          {p.outcomeV1 && !p.audit?.before && !p.correction && (
             <p className="pk-fine">
               Pierwsza (jawna) ocena: <b>{outcomeInfo[p.outcomeV1].label}</b>. Ślepa ocena, wykonana bez wiedzy o autorze, dała inny wynik – obowiązuje ślepa.
             </p>

@@ -43,7 +43,8 @@ PEOPLE = [
     {"id": "jakub-dymek", "name": "Jakub Dymek", "key": "dymek",
      "bio": "Publicysta i komentator polityczny, autor tekstów o polityce krajowej i międzynarodowej."},
     {"id": "pawel-jezowski", "name": "Paweł Jeżowski", "key": "jezowski",
-     "bio": "Analityk gospodarki i polityki Rosji, twórca kanału KREMLINKA SHOW (cykle „Rosja – Dziki Wschód”, „Codzienny Ekonomiczny Przegląd”)."},
+     "bio": "Analityk gospodarki i polityki Rosji, twórca kanału KREMLINKA SHOW (cykle „Rosja – Dziki Wschód”, „Codzienny Ekonomiczny Przegląd”).",
+     "scope": "Ocena obejmuje na razie jeden cykl: pierwsze 15 odcinków „Rosja – Dziki Wschód” z lipca–października 2023 r. Dotyczą głównie gospodarki Rosji, więc wynik nie mówi jeszcze, jak ten analityk prognozuje w innych latach i dziedzinach. Większość tych tez ocenił Claude, a tezy pozostałych analityków głównie ChatGPT. Na 44 tezach ocenionych przez oba modele Claude wypadł nieco łagodniej, dlatego kilka punktów różnicy między analitykami niczego nie przesądza."},
 ]
 for _f in sorted((AN / "osoby").glob("*.json")):  # analitycy dodani przez współtwórców
     _p = json.loads(_f.read_text(encoding="utf-8"))
@@ -440,6 +441,8 @@ def build():
     for pr in predictions:
         pr["question"] = pr["title"]
         b = blind.get(pr["id"])
+        if b and (korekty.get(pr["id"]) or {}).get("thesis"):  # korekta brzmienia tezy; szansę trzeba wtedy oszacować od nowa
+            b = {**b, "thesis": korekty[pr["id"]]["thesis"]}
         if b:
             pr["thesis"] = b["thesis"]
             pr["title"] = b["thesis"]
@@ -483,7 +486,7 @@ def build():
             g = glos[pr["id"]]
             pr["later"] = {"stance": g["stan"], "summary": g["opis"],
                            "quotes": [{"date": w["data"], "quote": w["cytat"], "source": w["zrodlo"], "url": w["url"]} for w in g["wypowiedzi"]]}
-        # Korekty po zgłoszeniach czytelników (Signals): nakładane na ślepą ocenę, jawnie opisane na stronie predykcji.
+        # Korekty po zgłoszeniach czytelników (Signals) i po ponownej ślepej ocenie (zrodlo: kontrola): nakładane na ślepą ocenę, jawnie opisane na stronie predykcji.
         k = korekty.get(pr["id"])
         if k:
             if k.get("outcome") in OUTCOMES and k["outcome"] != pr["outcome"]:
@@ -494,7 +497,12 @@ def build():
                     pr[f] = k[f]
             if k.get("evidence"):
                 pr["evidence"] = k["evidence"] + [e for e in pr.get("evidence", []) if e.get("url") not in {x.get("url") for x in k["evidence"]}]
-            pr["correction"] = {"date": k["date"], "reason": k["reason"]}
+            if k.get("fakty"):  # korekta oparta na nowych faktach zastępuje te, na których stała poprzednia ocena
+                pr["evidence"] = [{"title": f.get("title") or f["fakt"][:120], "url": f["url"]} for f in k["fakty"]]
+                pr["audit"] = {"date": k["date"], "context": True, "facts": [{"fact": f["fakt"], "date": f.get("data"), "title": f.get("title"), "url": f["url"]} for f in k["fakty"]]}
+                if (k.get("przyczyny") or {}).get("ocena") in ("trafne", "czesciowo", "bledne"):
+                    pr["audit"]["causes"] = {"verdict": k["przyczyny"]["ocena"], "note": k["przyczyny"]["opis"]}
+            pr["correction"] = {"date": k["date"], "reason": k["reason"], **({"recheck": True} if k.get("zrodlo") == "kontrola" else {})}
     for pr in predictions:
         if pr.get("prior") is not None:
             pr["priorRaw"], pr["prior"] = pr["prior"], popraw_szanse(pr["prior"])

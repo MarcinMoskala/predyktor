@@ -4,49 +4,900 @@
    "id": "rynek-paliw-w-rosji",
    "opis": "Po cięciach dopłat i niedoborach paliw Rosja ma ograniczać eksport, a przebieg kryzysu ma zależeć od reakcji rafinerii i pośredników, miejsca w magazynach oraz warunków powrotu do legalnych dostaw.",
    "predykcje": [
+    "pj-obnizenie-doplat-dla-firm-naftowych",
+    "pj-ograniczenie-doplat-a-niedobory-paliw",
+    "pj-ograniczenia-eksportu-paliw-z-rosji",
+    "pj-warunki-uzyskania-limitow-eksportowych",
+    "pj-zarobki-ze-sprzedazy-surowej-ropy",
+    "pj-poglebienie-spadku-rosyjskiego-eksportu-paliw",
+    "pj-niedobor-oleju-napedowego-w-rosji",
+    "pj-zyski-rafinerii-z-szarego-rynku",
+    "pj-koniec-rosyjskiego-tlumika-paliwowego",
+    "pj-czestsze-doniesienia-o-przemycie-rosyjskich-paliw",
+    "pj-gieldowy-zakup-paliwa-na-eksport",
+    "pj-posrednicy-w-eksporcie-tanszych-rosyjskich-paliw",
+    "pj-niedobor-benzyny-w-rosji",
+    "pj-podwojenie-cen-hurtowych-niektorych-paliw",
+    "pj-ponowny-eksport-paliwa-z-bialorusi",
+    "pj-koszt-przywrocenia-pelnych-doplat-do-paliw",
+    "pj-warunki-spadku-cen-paliw-w-rosji",
+    "pj-obchodzenie-listy-uprawnionych-eksporterow-paliw",
+    "pj-podwyzka-rosyjskich-cel-eksportowych-na-paliwa",
+    "pj-brak-wplywow-z-wywozu-paliwa",
+    "pj-siec-firm-przemycajacych-paliwa",
+    "pj-kontynuacja-oplacalnego-przemytu-paliw",
+    "pj-cla-a-oplacalnosc-eksportu-paliw",
+    "pj-zbiornikowce-w-szarym-eksporcie-paliw",
+    "pj-clo-zmieni-produkcje-rafinerii",
+    "pj-niskie-marze-a-szary-eksport",
+    "pj-szary-eksport-mimo-poprawy-podazy",
+    "pj-opanowanie-sytuacji-na-rynku-paliw",
+    "pj-niedobory-paliw-obejma-moskwe",
+    "pj-paliwo-zapelni-sklady-posrednie",
+    "pj-szary-eksport-paliwa-ze-skladow",
+    "pj-lepsza-dostepnosc-paliwa-na-stacjach",
+    "pj-masowy-skup-taniego-paliwa-na-wywoz",
+    "pj-utrata-wplywow-z-cel-paliwowych",
+    "pj-spadek-przychodow-rosyjskich-firm-naftowych",
+    "pj-wieksze-zarobki-posrednikow-paliwowych",
+    "pj-rosja-zwiekszy-eksport-surowej-ropy",
+    "pj-rosyjskie-paliwo-zastapi-zakupy-z-rafinerii",
+    "pj-cofniecie-zakazu-w-ciagu-tygodnia",
+    "pj-eksport-paliw-tylko-dla-wybranych-firm",
+    "pj-zgoda-firm-na-cla-eksportowe",
+    "pj-mniejsze-rafinerie-ogranicza-przerob-ropy",
+    "pj-ograniczenie-przerobu-mimo-naciskow-wladz",
+    "pj-nadmiar-diesla-i-niedobor-benzyny",
+    "pj-pelne-magazyny-a-wstrzymanie-przerobu",
+    "pj-saudyjska-ocena-zwiekszonej-podazy-ropy",
+    "pj-wieksze-rafinerie-utrzymaja-przerob-ropy",
     "pj-zakaz-eksportu-do-konca-wrzesnia",
+    "pj-zaklocenia-zagranicznych-dostaw-malych-rafinerii",
+    "pj-dluzszy-zakaz-grozi-zalamaniem-rynku",
+    "pj-nadwyzka-paliw-mimo-szarego-eksportu",
     "pj-cla-zastapia-zakaz-po-dwoch-tygodniach",
-    "pj-wznowienie-eksportu-diesla-rurociagami"
+    "pj-clo-podniesie-cene-o-250-dolarow",
+    "pj-lista-eksporterow-wykluczy-male-firmy",
+    "pj-ograniczenie-szarego-eksportu-paliw",
+    "pj-zwolnienie-mniejszych-eksporterow-z-cla",
+    "pj-wiecej-ropy-po-zakazie-eksportu-paliw",
+    "pj-cla-na-kolejne-produkty-ropopochodne",
+    "pj-cla-oslabia-konkurencyjnosc-rosyjskich-paliw",
+    "pj-nieoficjalny-wywoz-rosyjskich-paliw",
+    "pj-ograniczenie-przerobu-rosyjskiej-ropy",
+    "pj-clo-a-oplacalnosc-eksportu-paliw",
+    "pj-wzrost-cen-paliw-w-rosji",
+    "pj-eksport-ropy-korzystniejszy-od-rafinacji",
+    "pj-wymuszanie-przerobu-ropy-w-rosji",
+    "pj-reakcja-rafinerii-na-wymuszanie-dostaw",
+    "pj-rosyjskie-cla-a-brak-diesla",
+    "pj-wznowienie-eksportu-diesla-rurociagami",
+    "pj-wieksze-wplywy-z-cel-paliwowych",
+    "pj-rosyjskie-certyfikaty-eksportowe-dla-paliw",
+    "pj-certyfikaty-utrudnia-nieoficjalny-eksport",
+    "pj-cla-nie-zlikwiduja-nieoficjalnego-eksportu",
+    "pj-rosja-nie-podniesie-cen-paliw",
+    "pj-luzowanie-zakazu-po-poprawie-zaopatrzenia",
+    "pj-ponowne-luzowanie-zakazu-eksportu-paliw",
+    "pj-oplacalnosc-produkcji-paliw-w-rosji",
+    "pj-ustapienie-niedoborow-paliwa-w-rosji",
+    "pj-pierwszenstwo-dostaw-paliw-dla-armii",
+    "pj-pogorszenie-perspektyw-rosyjskiego-eksportu-paliw",
+    "pj-ograniczenie-wywozu-a-popyt-w-rafineriach"
+   ]
+  },
+  {
+   "id": "handel-z-europy-do-azji",
+   "opis": "Bariery w przewozach z Europy i różnice cen komponentów mają skłonić rosyjskich importerów do zmiany dostawców, zwiększając udział Chin kosztem UE.",
+   "predykcje": [
+    "pj-udzial-chin-w-rosyjskim-imporcie",
+    "pj-udzial-ue-w-rosyjskim-imporcie",
+    "pj-ceny-towarow-europejskich-i-chinskich",
+    "pj-zaleznosc-rosji-od-chinskich-komponentow",
+    "pj-wzrost-handlu-rosji-z-chinami",
+    "pj-bariery-w-przewozach-miedzy-rosja-i-europa",
+    "pj-wzrost-kosztow-transportu-z-europy-do-rosji",
+    "pj-poszukiwanie-azjatyckich-zamiennikow-europejskich-komponentow",
+    "pj-udzial-chin-w-rosyjskim-imporcie-2",
+    "pj-konkurencyjnosc-chinskich-towarow-w-rosji",
+    "pj-chiny-ponad-polowa-rosyjskiego-importu"
+   ]
+  },
+  {
+   "id": "spadek-rubla-i-korekta",
+   "opis": "W ramach długotrwałego osłabienia rubla autor przewiduje jego spadek na początku lipca i określa poziomy, jakich może latem sięgnąć kurs euro.",
+   "predykcje": [
+    "pj-tygodniowy-wzrost-kursow-euro-i-dolara",
+    "pj-wieloletni-wzrost-kursow-euro-i-dolara",
+    "pj-euro-powyzej-stu-rubli-podczas-wojny",
+    "pj-euro-po-sto-rubli-w-sierpniu",
+    "pj-kurs-euro-w-rublach"
+   ]
+  },
+  {
+   "id": "obrona-rubla-i-kontrola-dewiz",
+   "opis": "Presja na rubla i niedobór dewiz mogą skłonić władze do ograniczenia wymiany lub przewalutowania lokat, zmieniając oficjalny kurs i dostęp firm oraz ludności do walut.",
+   "predykcje": [
+    "pj-masowy-skup-walut-a-obrona-rubla",
+    "pj-ograniczenia-walutowe-przy-dalszym-spadku-rubla",
+    "pj-gospodarcze-skutki-ograniczen-walutowych",
+    "pj-bank-centralny-a-oslabienie-rubla",
+    "pj-ryzyko-paniki-walutowej-w-rosji",
+    "pj-popyt-na-zloto-w-rosji",
+    "pj-waluty-obce-w-rekach-rosjan",
+    "pj-zakaz-przechowywania-walut-obcych",
+    "pj-przymusowe-przewalutowanie-depozytow-walutowych",
+    "pj-ryzyko-zakazu-posiadania-dolarow-w-rosji",
+    "pj-zloto-nie-pomoze-obronic-rubla",
+    "pj-ograniczenia-w-wymianie-walut",
+    "pj-przymusowe-przeliczanie-lokat-dolarowych",
+    "pj-dalsze-oslabienie-rubla-wobec-dolara",
+    "pj-ograniczenia-wymiany-a-kurs-rubla",
+    "pj-rosja-ograniczy-dostep-do-dewiz",
+    "pj-ograniczenia-dewizowe-uderzylyby-w-zbrojeniowke"
+   ]
+  },
+  {
+   "id": "przedplaty-po-buncie",
+   "opis": "Po wstrzymaniu wysyłek chińscy dostawcy mają żądać większych zabezpieczeń, a rosyjscy importerzy prawdopodobnie zaakceptują przedpłaty, by dostawy mogły ruszyć.",
+   "predykcje": [
+    "pj-akceptacja-wyzszych-przedplat-przez-importerow",
+    "pj-wznowienie-chinskich-wysylek-do-rosji",
+    "pj-rosnace-przedplaty-i-zabezpieczenia"
+   ]
+  },
+  {
+   "id": "inwestycje-chin-w-rosji",
+   "opis": "Niepewność co do przyszłych władz Rosji ma powstrzymywać Chiny przed większymi nowymi inwestycjami mimo utrzymania dotychczasowej obecności.",
+   "predykcje": [
+    "pj-chinska-obecnosc-i-inwestycje-w-rosji",
+    "pj-chiny-wstrzymaja-wieksze-inwestycje"
+   ]
+  },
+  {
+   "id": "rozpad-rosji",
+   "opis": "Rywalizacja oligarchów może osłabić kontrolę Moskwy nad regionami, a w razie rozpadu autor rozważa wojnę domową, stosunki nowych władz z Chinami i Europą oraz przyszłość NATO.",
+   "predykcje": [
+    "pj-rywalizacja-oligarchow-a-rozpad-rosji",
+    "pj-przejecie-wladzy-w-regionie-przez-oligarche",
+    "pj-faktyczna-niezaleznosc-rosyjskich-regionow",
+    "pj-wojna-domowa-po-rozpadzie-rosji",
+    "pj-nato-przetrwa-rozpad-rosji",
+    "pj-porozumienia-oligarchow-z-chinami",
+    "pj-porozumienie-z-europa-po-rozpadzie-rosji",
+    "pj-korzysci-dla-rosjan-ze-wspolpracy-z-europa",
+    "pj-rosja-uniknie-rozpadu-na-demokratyczne-panstwa"
+   ]
+  },
+  {
+   "id": "zanik-handlu-rosji-z-ue",
+   "opis": "Dalsze ograniczanie dostaw do Unii ma zmniejszyć udział Rosji w handlu UE i osłabić jej znaczenie dla oddalonych od niej państw członkowskich.",
+   "predykcje": [
+    "pj-spadek-handlu-rosji-z-europa",
+    "pj-malo-znaczace-pozycje-rosyjskiego-eksportu",
+    "pj-udzial-rosji-w-handlu-ue-ponizej-procenta",
+    "pj-rosja-jako-niestabilny-kraj-na-peryferiach"
+   ]
+  },
+  {
+   "id": "rupie-z-handlu-z-indiami",
+   "opis": "Nadwyżka w handlu z Indiami ma zostawiać Rosji trudne do wymiany rupie, których rozliczenie wymagałoby zakupów w Indiach, porozumienia z władzami lub wykupu należności firm.",
+   "predykcje": [
+    "pj-wysokosc-rosyjskiej-nadwyzki-w-handlu-z-indiami",
+    "pj-rozliczenie-nadwyzki-z-indiami-w-rupiach",
+    "pj-wzrost-przychodow-w-niewymienialnych-rupiach",
+    "pj-rosyjskie-proby-uplynnienia-rupii",
+    "pj-sankcje-wtorne-wobec-indyjskiego-banku",
+    "pj-czas-potrzebny-na-zrownowazenie-handlu-z-indiami",
+    "pj-ograniczony-wzrost-indyjskiego-eksportu-do-rosji",
+    "pj-lokaty-w-rupiach-a-zasoby-rosji",
+    "pj-rosyjsko-indyjskie-porozumienie-w-sprawie-rupii",
+    "pj-przewaga-rosyjskiego-eksportu-do-indii",
+    "pj-zakupy-rosyjskich-firm-za-rupie",
+    "pj-wykup-rupii-wzmocni-pozycje-rosji",
+    "pj-nowe-ruble-dla-firm-naftowych",
+    "pj-rozwiazanie-problemu-rozliczen-w-rupiach"
+   ]
+  },
+  {
+   "id": "pkb-i-przekaz-o-sankcjach",
+   "opis": "Przewidywany wzrost rosyjskiego PKB ma posłużyć władzom i ich zwolennikom za argument, że sankcje są nieskuteczne.",
+   "predykcje": [
+    "pj-wzrost-pkb-rosji-w-2023",
+    "pj-wzrost-pkb-rosji-za-2023",
+    "pj-dane-o-pkb-a-zniesienie-sankcji",
+    "pj-porownania-wzrostu-pkb-a-sankcje"
+   ]
+  },
+  {
+   "id": "korzysci-z-pokoju",
+   "opis": "Przyszłe porozumienie pokojowe Rosji z Ukrainą ma przynieść korzyści krajom zaangażowanym w konflikt, w tym Węgrom.",
+   "predykcje": [
+    "pj-koniecznosc-pokoju-rosji-z-ukraina",
+    "pj-korzysci-z-zakonczenia-wojny",
+    "pj-skutki-pokoju-dla-wegier-i-orbana"
+   ]
+  },
+  {
+   "id": "powojenne-przestawienie-produkcji",
+   "opis": "Po wygaśnięciu zamówień wojennych powrót do produkcji cywilnej ma wymusić restrukturyzację i zwolnienia, doprowadzić do bankructw części dostawców i obniżyć rosyjski PKB.",
+   "predykcje": [
+    "pj-spadek-pkb-podczas-przestawiania-produkcji",
+    "pj-bankructwa-po-utracie-zamowien-wojskowych",
+    "pj-zwolnienia-u-rosyjskich-dostawcow-wojska",
+    "pj-powrot-gospodarki-do-wynikow-sprzed-inwazji",
+    "pj-koszt-powrotu-do-produkcji-cywilnej",
+    "pj-trudnosci-z-odbudowa-gospodarki-i-armii"
+   ]
+  },
+  {
+   "id": "zamrozenie-wojny",
+   "opis": "Zamrożenie walk ma usunąć związane z nimi zagrożenie jądrowe, pozostawić część sankcji w mocy i sprzyjać Chinom w relacjach handlowych z Rosją i Zachodem.",
+   "predykcje": [
+    "pj-utrzymanie-sankcji-po-zamrozeniu-konfliktu",
+    "pj-handel-rosji-z-chinami-po-zamrozeniu-wojny",
+    "pj-prochinski-rzad-po-zamrozeniu-wojny",
+    "pj-wzrost-handlu-chin-z-europa-i-usa",
+    "pj-usuniecie-zagrozenia-jadrowego-po-zamrozeniu-wojny",
+    "pj-zamrozenie-konfliktu-najkorzystniejsze-dla-chin"
+   ]
+  },
+  {
+   "id": "wspolpraca-z-mateuszem",
+   "opis": "Kontynuacja współpracy przy analizach Rosji ma zaowocować nowymi wspólnymi materiałami, w tym tekstem rozwijającym tematy audycji.",
+   "predykcje": [
+    "pj-kontynuacja-cyklu-z-mateuszem",
+    "pj-rozwoj-wspolpracy-analitycznej-z-mateuszem"
+   ]
+  },
+  {
+   "id": "koniec-dzialalnosci-zachodnich-firm",
+   "opis": "Ograniczanie działalności zachodnich firm wiąże się z wyprowadzaniem środków i wyczerpaniem odpraw podtrzymujących zakupy zwolnionych pracowników.",
+   "predykcje": [
+    "pj-pozne-wyjscie-dostawcow-dobr-szybkozbywalnych",
+    "pj-ograniczenie-dzialalnosci-zachodnich-firm-w-rosji",
+    "pj-wyczerpanie-odpraw-od-zachodnich-firm",
+    "pj-wyprowadzanie-pieniedzy-przez-zachodnie-firmy"
+   ]
+  },
+  {
+   "id": "powrot-europy-do-handlu",
+   "opis": "Powrót europejskich firm do handlu z Rosją ma potrwać ze względu na konkurencję i zmiany w zapotrzebowaniu na rosyjskie surowce.",
+   "predykcje": [
+    "pj-powrot-europy-do-handlu-z-rosja",
+    "pj-malejace-znaczenie-ropy-i-wegla-dla-rosji",
+    "pj-brak-nabywcow-rosyjskiego-wegla-w-europie",
+    "pj-powrot-niemieckich-firm-do-rosji",
+    "pj-trudny-powrot-zachodnich-firm-do-rosji"
+   ]
+  },
+  {
+   "id": "zloza-ziem-rzadkich",
+   "opis": "W powolnym zagospodarowaniu rosyjskich złóż pierwiastków ziem rzadkich firmy i technologie azjatyckie mogą zastąpić zachodnie.",
+   "predykcje": [
+    "pj-czas-uruchomienia-wydobycia-w-rosji",
+    "pj-szanse-chinskich-firm-w-rosji",
+    "pj-azjatycka-technologia-w-rosyjskim-wydobyciu"
+   ]
+  },
+  {
+   "id": "nord-stream",
+   "opis": "Powrót do dawnej trasy dostaw gazu wymaga odbudowy Nord Stream, którego szybkie uruchomienie autor uważa za niewykonalne.",
+   "predykcje": [
+    "pj-odbudowa-nord-stream-a-dostawy-gazu",
+    "pj-niemcy-nie-uruchomia-nord-stream"
+   ]
+  },
+  {
+   "id": "sukcesja-w-czasie-wojny",
+   "opis": "Brak zgody Ukrainy na natychmiastowy rozejm miałby zmusić następcę Putina do kontynuacji wojny i zniechęcać pretendentów do przejęcia władzy.",
+   "predykcje": [
+    "pj-nastepca-putina-a-kontynuacja-wojny",
+    "pj-rozejm-po-zmianie-wladzy-w-rosji",
+    "pj-niechec-nastepcow-do-przejecia-wladzy"
+   ]
+  },
+  {
+   "id": "wynik-kontrofensywy-2023",
+   "opis": "Ukraińska kontrofensywa może przynieść częściowe odzyskanie terytorium, po którym Rosja pozostałaby w obronie na zajmowanych pozycjach.",
+   "predykcje": [
+    "pj-pat-po-czesciowym-odzyskaniu-terytorium",
+    "pj-dluga-obrona-zajetych-terenow-ukrainy",
+    "pj-niedobor-rosyjskich-odwodow-na-froncie",
+    "pj-odzyskanie-czesci-terenow-przez-ukraine",
+    "pj-odzyskanie-inicjatywy-przez-rosje"
+   ]
+  },
+  {
+   "id": "zaleznosc-polityczna-od-chin",
+   "opis": "Pogłębianie zależności Rosji od Chin ma utrwalić ich sojusz, utrudnić przyszłemu rządowi zmianę kursu i wzmocnić blok rywalizujący z USA.",
+   "predykcje": [
+    "pj-polityczna-zaleznosc-rosji-od-chin",
+    "pj-proeuropejski-rzad-w-rosji",
+    "pj-trudnosci-rosji-z-uniezaleznieniem-od-chin",
+    "pj-poglebienie-zaleznosci-rosji-od-chin",
+    "pj-zaleznosc-rosji-utrwali-sojusz-z-chinami",
+    "pj-sojusz-rosji-i-chin-przeciwnikiem-usa"
+   ]
+  },
+  {
+   "id": "mobilizacja-a-przemysl",
+   "opis": "Kolejna fala mobilizacji mogłaby zabrać rosyjskim zakładom specjalistów i pogłębić spowolnienie wynikające z braków kadrowych.",
+   "predykcje": [
+    "pj-kolejna-fala-mobilizacji-w-rosji",
+    "pj-mobilizacja-poglebi-niedobor-specjalistow",
+    "pj-mobilizacja-poglebi-spowolnienie-w-rosji"
+   ]
+  },
+  {
+   "id": "t90-w-kontrofensywie",
+   "opis": "Ewentualna rosyjska kontrofensywa oparta na czołgach T-90 może napotkać niedobór wyszkolonych załóg.",
+   "predykcje": [
+    "pj-nowsze-czolgi-w-rosyjskiej-kontrofensywie",
+    "pj-brak-zalog-dla-czolgow-t90"
+   ]
+  },
+  {
+   "id": "wycofanie-wsparcia-it",
+   "opis": "Wycofywanie wsparcia producentów dla używanych w Rosji systemów informatycznych grozi zapaścią w przemyśle cywilnym i usługach.",
+   "predykcje": [
+    "pj-zapasc-technologiczna-w-rosyjskiej-gospodarce",
+    "pj-wycofywanie-wsparcia-informatycznego-w-rosji"
    ]
   },
   {
    "id": "dewaluacja-ceny-konsumpcja",
    "opis": "Słabnący rubel ma podnosić ceny importu i towarów z importowanymi częściami, obniżać siłę nabywczą oraz przez spadek zakupów ograniczać realne wpływy podatkowe.",
    "predykcje": [
+    "pj-slabszy-rubel-i-wzrost-deficytu",
+    "pj-spadek-rubla-i-cykl-recesyjny",
+    "pj-wzrost-cen-importu-w-rublach",
+    "pj-dewaluacja-rubla-a-inflacja-w-rosji",
+    "pj-tansze-zamienniki-zachodnich-srodkow-higieny",
+    "pj-spadek-konsumpcji-a-wplywy-podatkowe",
+    "pj-sezonowy-spadek-konsumpcji-w-rosji",
     "pj-slaby-rubel-ograniczy-import",
-    "pj-ceny-zywnosci-i-przebieg-inflacji"
+    "pj-mniejszy-wybor-importowanych-marek-w-rosji",
+    "pj-spadek-realnych-dochodow-rosjan",
+    "pj-dalszy-spadek-kursu-rubla",
+    "pj-spadek-wartosci-swiadczen-w-rublach",
+    "pj-przyspieszenie-inflacji-w-rosji",
+    "pj-termin-najsilniejszego-oslabienia-rubla",
+    "pj-ceny-zywnosci-i-przebieg-inflacji",
+    "pj-opoznione-podwyzki-cen-towarow-w-rosji",
+    "pj-przejsciowe-umocnienie-rubla",
+    "pj-spirala-inflacyjna-a-ograniczenie-konsumpcji",
+    "pj-tansze-zamienniki-i-rezygnacja-z-zakupow"
+   ]
+  },
+  {
+   "id": "transfery-a-inflacja",
+   "opis": "Osłabienie dopływu dodatkowych pieniędzy do gospodarstw domowych ma z czasem zmniejszać wywieraną przez nie presję inflacyjną.",
+   "predykcje": [
+    "pj-slabszy-wplyw-transferow-na-inflacje",
+    "pj-oslabienie-presji-inflacyjnej-w-rosji"
+   ]
+  },
+  {
+   "id": "konfiskaty-aktywow-w-europie",
+   "opis": "Konfiskata rosyjskich aktywów w Europie umożliwiłaby przeznaczenie części środków na rekompensaty i pozyskanie poparcia dla takiego podziału.",
+   "predykcje": [
+    "pj-konfiskata-majatkow-rosyjskich-oligarchow",
+    "pj-konfiskata-rosyjskich-srodkow-w-euroclear",
+    "pj-rosyjskie-aktywa-dla-poszkodowanych",
+    "pj-rekompensaty-a-poparcie-dla-podzialu-aktywow"
+   ]
+  },
+  {
+   "id": "prywatyzacja-majatku-panstwowego",
+   "opis": "Nowa rosyjska prywatyzacja ma objąć między innymi grunty państwowe, z których część może nie znaleźć nabywców.",
+   "predykcje": [
+    "pj-prywatyzacja-kolei-transportu-i-gruntow",
+    "pj-poczatek-nowej-prywatyzacji-w-rosji",
+    "pj-rosyjskie-grunty-bez-nabywcow"
+   ]
+  },
+  {
+   "id": "majatek-zachodnich-firm",
+   "opis": "Rosyjskie zasady wyjścia zachodnich firm mają ograniczać możliwość sprzedaży lub powrotu, umożliwić tani wykup aktywów i dać władzom dodatkowe środki.",
+   "predykcje": [
+    "pj-przejecie-majatkow-zachodnich-firm",
+    "pj-ustawa-o-przejmowaniu-majatkow-firm",
+    "pj-warunki-sprzedazy-zachodnich-firm-w-rosji",
+    "pj-krotszy-termin-powrotu-a-wyjscie-z-rosji",
+    "pj-czas-oczekiwania-na-zgode-rosyjskiej-komisji",
+    "pj-przymusowy-wykup-majatkow-zachodnich-firm",
+    "pj-wykup-majatkow-przedluzy-funkcjonowanie-rezimu"
+   ]
+  },
+  {
+   "id": "osiedlanie-chinczykow",
+   "opis": "Ułatwienia dotyczące ziemi, pobytu i pracy w Rosji miałyby pozwolić chińskim firmom zatrudniać tam więcej rodaków.",
+   "predykcje": [
+    "pj-ziemia-i-praca-dla-chinczykow",
+    "pj-osiedlanie-i-zatrudnianie-chinczykow-w-rosji"
+   ]
+  },
+  {
+   "id": "juan-w-rozliczeniach",
+   "opis": "Upowszechnienie rozliczeń w juanach w Rosji i regionie ma ograniczyć rolę dolara.",
+   "predykcje": [
+    "pj-juan-w-rosyjskich-rozliczeniach",
+    "pj-juan-w-rosji-i-azji-centralnej",
+    "pj-dedolaryzacja-w-rosji",
+    "pj-wzrost-udzialu-juana-w-rosji"
+   ]
+  },
+  {
+   "id": "gaz-po-utracie-rynkow",
+   "opis": "Spadek eksportu gazu i trudności z przekierowaniem dostaw do Azji mają ograniczyć rosyjskie wydobycie i przychody, wywierając presję na restrukturyzację Gazpromu.",
+   "predykcje": [
+    "pj-spadek-rosyjskiego-eksportu-gazu",
+    "pj-ponowne-uruchomienie-odwiertow-gazowych",
+    "pj-brak-srodkow-w-rosyjskim-sektorze-gazowym",
+    "pj-spadek-produkcji-gazu-w-rosji",
+    "pj-ograniczenia-dostaw-rosyjskiego-gazu-do-azji",
+    "pj-finansowanie-gazyfikacji-kamczatki-i-jakucji",
+    "pj-gazprom-i-novatek-przetrwaja",
+    "pj-restrukturyzacja-i-mozliwe-ciecia-w-gazpromie"
+   ]
+  },
+  {
+   "id": "odbudowa-rosyjskiego-uzbrojenia",
+   "opis": "Długi czas przestawiania fabryk i zależność od importowanych części mają ograniczać produkcję złożonego uzbrojenia oraz możliwość odbudowy sił rosyjskich.",
+   "predykcje": [
+    "pj-odbudowa-rosyjskiego-przemyslu-zbrojeniowego",
+    "pj-przestawienie-zakladow-na-produkcje-wojskowa",
+    "pj-trudnosci-z-produkcja-zlozonego-uzbrojenia",
+    "pj-drozsze-komponenty-dla-rosyjskiej-zbrojeniowki",
+    "pj-produkcja-nie-wystarczy-do-odbudowy-uzbrojenia"
+   ]
+  },
+  {
+   "id": "zima-energetyczna-w-europie",
+   "opis": "Zapełnienie magazynów gazu i oszczędzanie energii mają pozwolić Europie przejść zimę 2023/2024 z zabezpieczonymi dostawami.",
+   "predykcje": [
+    "pj-zapelnienie-europejskich-magazynow-gazu",
+    "pj-dostawy-gazu-do-europy-zima",
+    "pj-europa-ograniczy-zuzycie-energii",
+    "pj-zaopatrzenie-europy-w-energie-zima"
+   ]
+  },
+  {
+   "id": "zamykanie-pol-naftowych",
+   "opis": "Cięcia wydobycia mają objąć najmniej rentowne lub trudne w eksploatacji pola, poprawiając marże kosztem przychodów i przyszłych zdolności produkcyjnych.",
+   "predykcje": [
+    "pj-ciecia-wydobycia-ropy-w-rosji",
+    "pj-ograniczenie-wydobycia-a-rentownosc-rosyjskich-firm",
+    "pj-zamykanie-pol-a-spadek-wydobycia",
+    "pj-brak-wznowienia-wydobycia-na-zamknietych-polach",
+    "pj-zamykanie-pol-przez-rosyjskie-firmy-naftowe",
+    "pj-ograniczenie-wydobycia-a-przychody-firm-naftowych"
+   ]
+  },
+  {
+   "id": "chinskie-ozywienie-i-ropa",
+   "opis": "Tempo ożywienia i eksportu Chin ma ograniczać wzrost popytu na ropę, a zbyt droga ropa mogłaby dodatkowo osłabić chińską produkcję i eksport.",
+   "predykcje": [
+    "pj-pozne-ozywienie-gospodarcze-chin",
+    "pj-koniec-recesji-a-ozywienie-w-chinach",
+    "pj-stopniowy-wzrost-popytu-chin-na-rope",
+    "pj-brak-naglego-skoku-ceny-ropy",
+    "pj-cena-urals-bez-odbicia-w-chinach",
+    "pj-male-szanse-na-odbicie-w-chinach",
+    "pj-droga-ropa-a-odbicie-w-chinach",
+    "pj-chinski-eksport-a-ceny-ropy"
+   ]
+  },
+  {
+   "id": "chinskie-rezerwy-ropy",
+   "opis": "Chiny mogą uruchomić rezerwy ropy w reakcji na wysokie ceny lub słaby eksport, zapewniając swoim rafineriom tańszy surowiec i wywierając presję na światowe notowania.",
+   "predykcje": [
+    "pj-wplyw-chinskich-rezerw-na-cene-ropy",
+    "pj-chinskie-zapasy-a-rynek-ropy",
+    "pj-zahamowanie-wzrostu-swiatowych-cen-ropy",
+    "pj-uwolnienie-chinskich-rezerw-ropy",
+    "pj-przewaga-kosztowa-chinskich-rafinerii",
+    "pj-chinskie-rezerwy-uderza-w-rosje",
+    "pj-chinskie-zapasy-ropy-dla-rafinerii",
+    "pj-chinskie-zapasy-ropy-a-inflacja",
+    "pj-uwolnienie-chinskich-zapasow-ropy",
+    "pj-chiny-uwolnia-zapasy-ropy"
    ]
   },
   {
    "id": "grupy-przestepcze-na-poludniu",
    "opis": "Grupy zarabiające na nielegalnej produkcji alkoholu na południu Rosji mają się zbroić, umacniać kosztem władz federalnych i z czasem rozszerzyć działalność za granicę.",
    "predykcje": [
+    "pj-zbrojenie-grup-przestepczych-na-poludniu-rosji",
     "pj-spadek-wplywow-wladz-na-poludniu-rosji",
+    "pj-wspolpraca-nielegalnych-gorzelni-z-oligarchami",
     "pj-ekspansja-przestepczosci-z-poludnia-rosji"
+   ]
+  },
+  {
+   "id": "ograniczenie-importu-rownoleglego",
+   "opis": "Trudniejsze i droższe sprowadzanie towarów objętych sankcjami ma ograniczać skalę rosyjskiego importu równoległego.",
+   "predykcje": [
+    "pj-wzrost-cen-w-imporcie-rownoleglym",
+    "pj-malejace-znaczenie-rosyjskiego-importu-rownoleglego",
+    "pj-trudniejszy-import-towarow-objetych-sankcjami"
+   ]
+  },
+  {
+   "id": "statystyki-realnych-dochodow",
+   "opis": "Zaniżona względem rzeczywistej inflacja w oficjalnych danych miałaby pozwalać przedstawić nominalne podwyżki dochodów jako realne.",
+   "predykcje": [
+    "pj-rzeczywista-inflacja-wyzsza-od-oficjalnej",
+    "pj-oficjalna-inflacja-i-realne-dochody"
+   ]
+  },
+  {
+   "id": "ciecia-swiadczen-socjalnych",
+   "opis": "Głębokie cięcia rosyjskich świadczeń, które mogłyby zacząć się od wypłat dla rodzin poległych, grożą niepokojami i kryzysem władzy.",
+   "predykcje": [
+    "pj-ograniczenie-swiadczen-socjalnych-w-rosji",
+    "pj-zagrozenie-swiadczen-wywola-rewolucje",
+    "pj-odebranie-swiadczen-doprowadzi-do-upadku-wladzy",
+    "pj-ciecia-odszkodowan-dla-rodzin-poleglych",
+    "pj-ciecia-socjalne-wywolalyby-zamieszki"
    ]
   },
   {
    "id": "urals-powyzej-pulapu",
    "opis": "Próba sprzedaży droższej ropy Urals ponad pułap ma zmienić warunki dostaw do Azji, narazić uczestników na sankcje i ograniczyć wolumen sprzedaży, od którego zależą wpływy Rosji.",
    "predykcje": [
+    "pj-oferty-na-urals-powyzej-pulapu-cenowego",
+    "pj-wzrost-swiatowych-cen-ropy",
+    "pj-rosyjska-ropa-powyzej-pulapu-cenowego",
+    "pj-ryzyko-eksporterow-omijajacych-sankcje",
+    "pj-konfiskata-statkow-i-rosyjskiej-ropy",
+    "pj-dowodzenie-sprzedazy-ropy-powyzej-pulapu",
+    "pj-konsekwencje-dla-obu-stron-transakcji",
+    "pj-indyjscy-nabywcy-ropy-a-limit-cenowy",
     "pj-rosyjskie-naciski-na-warunki-dostaw-do-indii",
-    "pj-cena-rosyjskiej-ropy-bez-frachtu"
+    "pj-czestsze-zakupy-ropy-na-warunkach-fob",
+    "pj-cena-rosyjskiej-ropy-bez-frachtu",
+    "pj-mniejsze-dyskonto-wzgledem-wti-i-brent",
+    "pj-rezygnacja-indyjskich-firm-z-rosyjskiej-ropy",
+    "pj-rosyjski-eksport-a-ustalenia-z-arabia-saudyjska",
+    "pj-rosyjski-eksport-a-cena-saudyjskiej-ropy",
+    "pj-saudyjska-aprobata-dla-spadku-rosyjskich-dostaw",
+    "pj-konkurencyjnosc-saudyjskiej-ropy-w-azji",
+    "pj-spadek-wolumenu-rosyjskiego-eksportu-ropy",
+    "pj-rosyjskie-podatki-przy-mniejszych-dostawach-ropy",
+    "pj-wybor-iranskiej-ropy-przy-rownych-cenach",
+    "pj-lipcowy-spadek-rosyjskiej-sprzedazy-ropy",
+    "pj-urals-powyzej-progu-70",
+    "pj-spadek-sprzedazy-rosyjskiej-ropy-do-indii",
+    "pj-spadek-wplywow-podatkowych-od-firm-naftowych",
+    "pj-lipcowy-spadek-rosyjskiego-eksportu-ropy",
+    "pj-powrot-indii-do-iranskiej-ropy",
+    "pj-spadek-eksportu-ropy-o-dwa-miliony",
+    "pj-wyzsza-cena-urals-ograniczy-eksport",
+    "pj-dyskonto-urals-wobec-brent"
+   ]
+  },
+  {
+   "id": "zakupy-ropy-przez-indie",
+   "opis": "Kontrakty długoterminowe z Indiami mają zapewniać części rosyjskiej ropy zbyt po cenach z rabatem, które z opóźnieniem reagują na rynek spotowy.",
+   "predykcje": [
+    "pj-indyjskie-kontrakty-zapewnia-zbyt-rosyjskiej-ropie",
+    "pj-cena-rosyjskiej-ropy-dla-indii",
+    "pj-opozniony-wzrost-cen-w-kontraktach-naftowych"
+   ]
+  },
+  {
+   "id": "niemiecka-motoryzacja",
+   "opis": "Przegrana w konkurencji z Chinami ma grozić Niemcom utratą przemysłu samochodowego nastawionego na eksport.",
+   "predykcje": [
+    "pj-przegrana-niemiec-z-chinami-w-motoryzacji",
+    "pj-utrata-niemieckiego-przemyslu-eksportujacego-samochody"
+   ]
+  },
+  {
+   "id": "cyfrowy-rubel",
+   "opis": "Cyfrowy rubel miałby zwiększyć kontrolę władz nad obywatelami, między innymi dzięki możliwości wygaszania niewydanych środków.",
+   "predykcje": [
+    "pj-wygasanie-srodkow-w-cyfrowych-rublach",
+    "pj-cyfrowy-rubel-a-wplyw-wladz"
+   ]
+  },
+  {
+   "id": "stanowisko-nabiulliny",
+   "opis": "Obciążenie Nabiulliny odpowiedzialnością za osłabienie rubla może doprowadzić do jej zastąpienia osobą bardziej skłonną do współpracy z rządem.",
+   "predykcje": [
+    "pj-utrata-stanowiska-przez-nabiulline",
+    "pj-utrata-stanowiska-przez-nabiulline-2",
+    "pj-zmiana-na-czele-banku-rosji"
    ]
   },
   {
    "id": "blokada-czarnomorska",
    "opis": "Przerwanie wywozu przez Morze Czarne ma wymusić odbudowę portów, magazynowanie zboża i szukanie zastępczych tras lub dostawców, ze skutkami dla Ukrainy, ONZ i importerów.",
    "predykcje": [
+    "pj-odbudowa-portu-w-odessie",
+    "pj-umowa-zbozowa-a-ceny-pszenicy",
+    "pj-dalsze-niszczenie-ukrainskich-portow-zbozowych",
+    "pj-wzmocnienie-obrony-ukrainskich-portow-zbozowych",
     "pj-granice-transportu-zboza-przez-polske-rumunie",
-    "pj-magazynowanie-zboza-w-ukrainie"
+    "pj-nizszy-koszt-wywozu-zboza-morzem",
+    "pj-magazynowanie-zboza-w-ukrainie",
+    "pj-rosyjskie-zboze-dla-onz",
+    "pj-przerwa-w-eksporcie-a-glod-w-afryce",
+    "pj-drozsze-zakupy-zboza-dla-onz",
+    "pj-wzrost-cen-zboza-dla-afryki",
+    "pj-eksport-zboza-a-uchodzcy-z-afryki",
+    "pj-skutki-blokady-zbozowej-dla-ukrainy",
+    "pj-onz-poszuka-innych-dostawcow-zboza",
+    "pj-blokada-eksportu-a-swiatowy-rynek-zboz",
+    "pj-ukrainska-zegluga-a-ceny-pszenicy",
+    "pj-nowi-odbiorcy-ukrainskiego-zboza",
+    "pj-mozliwosci-obslugi-zboza-przez-polske",
+    "pj-mozliwosci-obslugi-zboza-przez-rumunie",
+    "pj-chiny-wobec-utraty-ukrainskiego-zboza",
+    "pj-odbudowa-ukrainskich-portow-i-eksport-zboza"
+   ]
+  },
+  {
+   "id": "ciecia-rosyjskiego-budzetu",
+   "opis": "W miarę wyjaśniania się perspektyw dochodów władze Rosji mają ograniczać wydatki pozawojskowe lub odsuwać płatności i ich rozliczenie na kolejny rok.",
+   "predykcje": [
+    "pj-jesienne-ciecia-wydatkow-pozawojskowych",
+    "pj-jesienne-oszacowanie-dochodow-rosji",
+    "pj-ciecia-w-rosyjskim-budzecie-federalnym",
+    "pj-skutki-braku-ciec-budzetowych",
+    "pj-przeniesienie-czesci-dlugu-na-2024-rok"
+   ]
+  },
+  {
+   "id": "inflacja-a-dochody-budzetu",
+   "opis": "Osłabienie rubla i wzrost cen mają podnieść nominalne wpływy podatkowe, w tym VAT, i ułatwić ograniczenie deficytu liczonego w rublach.",
+   "predykcje": [
+    "pj-wzrost-dochodow-budzetu-dzieki-vat",
+    "pj-slabszy-rubel-a-deficyt-budzetowy",
+    "pj-inflacja-ulatwi-zbilansowanie-budzetu-rosji",
+    "pj-wyzsze-ceny-zwieksza-wplywy-z-vat",
+    "pj-deficyt-rosji-zblizony-do-planu"
+   ]
+  },
+  {
+   "id": "migranci-a-kurs-rubla",
+   "opis": "Spadek wartości zarobków i przekazów po przeliczeniu na dewizy ma zniechęcać pracowników z Azji Centralnej do przyjazdu do Rosji.",
+   "predykcje": [
+    "pj-spadek-dolarowej-wartosci-wyplaty",
+    "pj-slabszy-rubel-a-przekazy-migrantow",
+    "pj-mniej-pracownikow-z-azji-centralnej"
+   ]
+  },
+  {
+   "id": "powrot-do-umowy-zbozowej",
+   "opis": "Rosja ma uzależniać wznowienie umowy czarnomorskiej od ustępstw, które mogłyby dotyczyć nawozów, tranzytu gazu lub rozliczeń bankowych.",
+   "predykcje": [
+    "pj-ustepstwa-ue-a-ceny-nawozow",
+    "pj-rosyjski-blef-w-sprawie-eksportu-zboza",
+    "pj-chinskie-ultimatum-w-sprawie-zboza",
+    "pj-utrzymanie-decyzji-o-zerwaniu-umowy-zbozowej",
+    "pj-ustepstwa-warunkiem-nowej-umowy-zbozowej",
+    "pj-tranzyt-gazu-jako-ustepstwo-ukrainy",
+    "pj-otwarcie-rynku-ue-dla-rosyjskich-nawozow",
+    "pj-przywrocenie-platnosci-za-rosyjski-eksport",
+    "pj-dostawy-zboza-a-naciski-afryki"
+   ]
+  },
+  {
+   "id": "ukrainskie-zboze-w-ue",
+   "opis": "Ograniczenia polskiego rynku i spór o składowanie zboża mają kształtować negocjowany przez Ukrainę i partnerów unijnych plan oraz sposób jego ogłoszenia przed wyborami lub po nich.",
+   "predykcje": [
+    "pj-obchodzenie-zabezpieczen-tranzytu-zboza",
+    "pj-unijne-rozwiazanie-dla-tranzytu-zboza",
+    "pj-polska-ograniczenia-zbozowe-do-wyborow",
+    "pj-usztywnienie-stanowisk-w-sporze-zbozowym",
+    "pj-ukrainskie-zboze-a-straty-polskich-producentow",
+    "pj-rozbiezne-interesy-w-sporze-zbozowym",
+    "pj-warunki-przyjecia-ukrainskiego-zboza-przez-polske",
+    "pj-decyzje-zbozowe-przed-wyborami-w-polsce",
+    "pj-przechowywanie-zboza-w-ukrainie-i-ue",
+    "pj-przechowanie-ukrainskiego-zboza",
+    "pj-zadania-ukrainy-w-sporze-zbozowym",
+    "pj-porozumienie-zbozowe-ukrainy-z-wegrami",
+    "pj-wdrozenie-planu-dla-ukrainskiego-zboza",
+    "pj-wspolny-plan-dla-ukrainskiego-zboza",
+    "pj-ogloszenie-planu-zbozowego-a-wybory",
+    "pj-dwie-wersje-porozumienia-zbozowego",
+    "pj-pozycja-negocjacyjna-ukrainy-wobec-polski",
+    "pj-ukrainskie-glosy-o-skutkach-odmowy-pomocy",
+    "pj-zapelnienie-magazynow-pszenicy-w-polsce"
+   ]
+  },
+  {
+   "id": "starsze-modele-uzbrojenia",
+   "opis": "Powrót do wytwarzania i remontów starszych modeli uzbrojenia ma napotkać braki doświadczonych pracowników oraz konieczność przestawienia linii.",
+   "predykcje": [
+    "pj-brak-kadry-do-produkcji-t55",
+    "pj-podwyzki-plac-a-brak-mechanikow-czolgow",
+    "pj-umiejetnosci-pracownikow-rosyjskiego-przemyslu-zbrojeniowego",
+    "pj-produkcja-starszych-modeli-uzbrojenia"
+   ]
+  },
+  {
+   "id": "produkcja-zbrojeniowa-2023",
+   "opis": "Prognozowany wzrost łącznej produkcji rosyjskiej zbrojeniówki w 2023 r. ma obejmować różne dynamiki branżowe, w tym szybszy wzrost produkcji broni strzeleckiej.",
+   "predykcje": [
+    "pj-produkcja-prostszego-uzbrojenia-w-rosji",
+    "pj-sredni-wzrost-rosyjskiej-produkcji-zbrojeniowej",
+    "pj-wzrost-produkcji-w-sektorach-zbrojeniowych",
+    "pj-wzrost-produkcji-broni-strzeleckiej"
+   ]
+  },
+  {
+   "id": "most-krymski",
+   "opis": "Budowa przeprawy tymczasowej, możliwe opóźnienie i ryzyko ponownego uszkodzenia dotyczą tej samej naprawy mostu Krymskiego.",
+   "predykcje": [
+    "pj-tymczasowa-przeprawa-przy-moscie-krymskim",
+    "pj-opoznienie-naprawy-mostu-krymskiego",
+    "pj-kolejne-uderzenie-w-most-krymski"
+   ]
+  },
+  {
+   "id": "reparacje-dla-ukrainy",
+   "opis": "Brak wypłaty reparacji przez Rosję ma sprawić, że sprawa będzie powracać w kolejnych latach.",
+   "predykcje": [
+    "pj-brak-rosyjskich-reparacji-dla-ukrainy",
+    "pj-powracajaca-debata-o-reparacjach"
+   ]
+  },
+  {
+   "id": "kierunek-migracji-do-europy",
+   "opis": "Polityka azylowa i pomoc w Europie mają wpływać na wybór Europy jako kierunku migracji rozważanych uchodźców.",
+   "predykcje": [
+    "pj-polityka-azylowa-a-naplyw-uchodzcow",
+    "pj-uchodzcy-wybiora-europe"
+   ]
+  },
+  {
+   "id": "przeplyw-pracownikow-do-zbrojeniowki",
+   "opis": "Przechodzenie specjalistów do lepiej płacących dostawców wojska ma pogłębić braki kadrowe w sektorze cywilnym i wymusić reakcję płacową.",
+   "predykcje": [
+    "pj-pracownicy-przejda-do-przemyslu-wojskowego",
+    "pj-braki-kadrowe-rosyjskich-producentow-cywilnych",
+    "pj-podwyzki-plac-w-firmach-cywilnych"
+   ]
+  },
+  {
+   "id": "rozliczenia-zboza-z-afryka",
+   "opis": "Zakupy rosyjskiego zboża przez kraje afrykańskie mają uruchamiać wymianę juanów na ruble na zasadach określonych przez Rosję i poprawić płynność moskiewskiego rynku walutowego.",
+   "predykcje": [
+    "pj-pszenica-i-olej-za-ruble",
+    "pj-juany-na-gieldzie-ruble-dla-sprzedawcow",
+    "pj-wymiana-juanow-przez-nabywcow-pszenicy",
+    "pj-rosyjskie-zasady-wymiany-juanow",
+    "pj-platnosci-w-juanach-a-sankcje",
+    "pj-juan-w-afrykanskim-handlu-zbozem",
+    "pj-sprzedaz-juanow-a-plynnosc-gieldy"
+   ]
+  },
+  {
+   "id": "zboze-do-chin",
+   "opis": "Chiny mają być głównym odbiorcą rosyjskiego zboża, płacić w juanach i tymi zakupami poprawiać rosyjski bilans handlowy.",
+   "predykcje": [
+    "pj-chiny-glownym-odbiorca-rosyjskiego-zboza",
+    "pj-chinskie-platnosci-za-rosyjskie-zboze",
+    "pj-eksport-zboza-a-rosyjski-bilans-handlowy"
+   ]
+  },
+  {
+   "id": "przestoje-po-uszkodzeniu-rafinerii",
+   "opis": "Rozleglejsze naprawy po atakach mają przedłużyć przestoje rosyjskich rafinerii i ograniczyć produkcję w stopniu zależnym od skali uszkodzeń.",
+   "predykcje": [
+    "pj-dluzsze-przestoje-w-rosyjskich-rafineriach",
+    "pj-zaklocenia-w-rafineriach-a-rosyjska-produkcja",
+    "pj-kolejny-remont-rafinerii-w-samarze"
+   ]
+  },
+  {
+   "id": "obligacje-dla-ludnosci",
+   "opis": "Rentowność nowych rosyjskich obligacji dla ludności ma podążać za stopami procentowymi i może osiągnąć dwucyfrowy poziom w 2023 r.",
+   "predykcje": [
+    "pj-dwucyfrowe-oprocentowanie-rosyjskich-obligacji",
+    "pj-rosyjskie-stopy-a-oprocentowanie-obligacji"
+   ]
+  },
+  {
+   "id": "ciesniny-tureckie",
+   "opis": "Turcja może utrudnić przejście statków ze zbożem lub szybko zamknąć cieśniny po podjęciu decyzji, choć autor uważa pełną blokadę za mało prawdopodobną.",
+   "predykcje": [
+    "pj-turcja-nie-zablokuje-transportu-zboza",
+    "pj-tureckie-kontrole-statkow-ze-zbozem",
+    "pj-blokada-zboza-w-jeden-dzien"
+   ]
+  },
+  {
+   "id": "juan-a-rosyjski-import",
+   "opis": "Zaprzestanie obrony kursu juana ma obniżyć walutową wartość rosyjskich rezerw i zwiększyć przewagę cenową chińskiego importu nad konkurencją na rynku rosyjskim.",
+   "predykcje": [
+    "pj-chinskie-wyroby-wypieraja-rosyjskie",
+    "pj-oslabienie-juana-przez-chiny",
+    "pj-naplyw-gotowych-towarow-z-chin",
+    "pj-jesienne-oslabienie-kursu-juana",
+    "pj-skutki-oslabienia-juana-dla-rosji",
+    "pj-slabszy-juan-a-zakupy-rosjan",
+    "pj-koniec-obrony-kursu-juana",
+    "pj-oslabienie-juana-po-zakonczeniu-obrony-kursu",
+    "pj-slabszy-juan-a-rezerwy-walutowe-rosji",
+    "pj-slabszy-juan-a-rosyjski-import",
+    "pj-tansze-chinskie-towary-dla-rosjan",
+    "pj-udzial-chinskich-towarow-w-rosji",
+    "pj-slabszy-juan-a-oplacalnosc-rosyjskiej-produkcji"
+   ]
+  },
+  {
+   "id": "dodruk-i-inflacja",
+   "opis": "Dalsza emisja rubli ma podtrzymywać wzrost cen i niesie ryzyko niedoboru towarów oraz przejścia inflacji w hiperinflację.",
+   "predykcje": [
+    "pj-wiecej-rubli-podtrzyma-wzrost-cen",
+    "pj-dodruk-rubli-a-niedobory-towarow",
+    "pj-dalszy-dodruk-pieniadza-w-rosji",
+    "pj-ryzyko-hiperinflacji-w-rosji"
+   ]
+  },
+  {
+   "id": "energia-z-ropy-a-koszty-chin",
+   "opis": "Droga ropa ma pogłębiać trudności gospodarcze Chin, zwiększając koszty produkcji i szkodząc eksportowi.",
+   "predykcje": [
+    "pj-drozsza-ropa-pogorszy-sytuacje-chin",
+    "pj-cena-brent-a-presja-recesyjna",
+    "pj-droga-ropa-a-chinski-eksport"
+   ]
+  },
+  {
+   "id": "odbudowa-wydobycia-w-wenezueli",
+   "opis": "Nawet po rozpoczęciu inwestycji Wenezuela miałaby potrzebować lat na istotne zwiększenie wydobycia, ograniczając możliwość szybkiego zastąpienia Urals.",
+   "predykcje": [
+    "pj-wenezuelska-ropa-nie-wyprze-szybko-urals",
+    "pj-czas-na-wzrost-wydobycia-w-wenezueli",
+    "pj-pol-miliona-wiecej-w-wenezueli",
+    "pj-wenezuela-nie-nadrobi-zaniedban-naftowych"
+   ]
+  },
+  {
+   "id": "popyt-na-rope-w-chinach",
+   "opis": "Po jeszcze kilku latach wzrostu zużycie ropy w Chinach miałoby wejść w fazę spadku.",
+   "predykcje": [
+    "pj-zuzycie-ropy-w-chinach",
+    "pj-chinski-popyt-na-rope"
    ]
   },
   {
    "id": "finansowanie-przedluzajacej-sie-wojny",
    "opis": "Wyższe wpływy z ropy mogą wydłużyć zdolność Rosji do kontynuowania wojny pomimo niepowodzeń i narastających kosztów gospodarczych.",
    "predykcje": [
+    "pj-dalsza-wojna-mimo-pogorszenia-warunkow-zycia",
     "pj-rosyjskie-wplywy-z-ropy-i-gazu",
-    "pj-wojna-poglebi-trudnosci-gospodarcze-rosji"
+    "pj-dluga-wojna-oslabi-mocarstwowosc-rosji",
+    "pj-listopadowe-korzysci-z-drozszej-ropy",
+    "pj-drozsza-ropa-a-finansowanie-wojny",
+    "pj-finansowanie-wojny-ponad-rok",
+    "pj-wojna-poglebi-trudnosci-gospodarcze-rosji",
+    "pj-kontynuacja-wojny-mimo-niepowodzen"
+   ]
+  },
+  {
+   "id": "hamowanie-po-trzecim-kwartale",
+   "opis": "Odbicie rosyjskiego PKB ma być jeszcze widoczne w III kwartale 2023 r., po którym autor spodziewa się słabszej dynamiki.",
+   "predykcje": [
+    "pj-wzrost-rosji-przed-stagnacja-lub-spadkiem",
+    "pj-odbicie-wskaznika-wzrostu-w-trzecim-kwartale",
+    "pj-spadek-dynamiki-rosyjskiego-pkb"
+   ]
+  },
+  {
+   "id": "ropa-a-kurs-rubla",
+   "opis": "Wzrost cen ropy może sprzyjać rublowi, lecz do wyraźnego umocnienia rosyjskiej waluty potrzebny byłby szczególnie duży wzrost.",
+   "predykcje": [
+    "pj-ograniczony-wplyw-wzrostu-cen-ropy",
+    "pj-wzrost-cen-ropy-a-rubel",
+    "pj-drozsza-ropa-a-umocnienie-rubla"
    ]
   },
   {
@@ -54,15 +905,412 @@
    "opis": "Zwiększanie nakładów wojennych ma zmienić strukturę rosyjskiego budżetu w 2024 r. i utrudnić utrzymanie takiego poziomu wydatków w dłuższym okresie.",
    "predykcje": [
     "pj-dalszy-wzrost-rosyjskich-wydatkow-wojennych",
+    "pj-rosja-nie-utrzyma-poziomu-wydatkow-wojskowych",
+    "pj-niemal-podwojenie-wydatkow-wojskowych",
+    "pj-koszt-wojska-i-wojny",
+    "pj-ponad-polowa-budzetu-na-wojsko-i-bezpieczenstwo",
+    "pj-realny-spadek-wydatkow-na-edukacje-i-zdrowie",
+    "pj-wydatki-wojskowe-przewyzsza-wydatki-socjalne",
     "pj-ponad-polowa-wydatkow-na-armie"
+   ]
+  },
+  {
+   "id": "stopy-i-schladzanie-gospodarki",
+   "opis": "Podwyżki i utrzymywanie wysokich stóp mają schłodzić gospodarkę, utrudnić spłatę kredytów i obciążyć banki, przy ograniczonej skuteczności wobec inflacji i słabego rubla.",
+   "predykcje": [
+    "pj-wrzesniowa-podwyzka-stop-w-rosji",
+    "pj-wrzesniowa-podwyzka-stop-a-rubel",
+    "pj-podwyzka-stop-a-inflacja-w-rosji",
+    "pj-podwyzka-stop-a-bankructwa-zadluzonych",
+    "pj-trzykrotny-wzrost-stop-i-rat",
+    "pj-wzrost-rat-a-splata-zadluzenia",
+    "pj-splata-hipotek-po-podwyzkach-stop",
+    "pj-wysokie-stopy-wywolaja-szok-finansowy",
+    "pj-niewyplacalnosc-rosyjskich-kredytobiorcow-mieszkaniowych",
+    "pj-skutki-problemow-ze-splata-kredytow",
+    "pj-rosyjska-stopa-procentowa-do-konca-roku",
+    "pj-wysokie-stopy-oslabia-konsumpcje",
+    "pj-wysokie-stopy-zahamuja-produkcje",
+    "pj-dwucyfrowe-stopy-spowolnia-wzrost-pkb",
+    "pj-niesplacone-kredyty-w-rosyjskich-bankach",
+    "pj-kryzys-i-dokapitalizowanie-rosyjskich-bankow",
+    "pj-masowa-niewyplacalnosc-rosyjskich-kredytobiorcow",
+    "pj-niewyplacalnosc-kredytobiorcow-uderzy-w-banki",
+    "pj-podwyzka-stopy-nie-zatrzyma-inflacji"
+   ]
+  },
+  {
+   "id": "sierpniowe-zakupy-indii",
+   "opis": "Przewidywany na sierpień spadek indyjskich zakupów ropy może dotknąć rosyjskich dostawców, a kolejne nagranie przypisuje im konkretną wielkość ubytku.",
+   "predykcje": [
+    "pj-ograniczenie-zakupow-ropy-przez-indie",
+    "pj-spadek-dostaw-rosyjskiej-ropy-do-indii"
+   ]
+  },
+  {
+   "id": "bankructwa-rosyjskich-firm",
+   "opis": "Autor umieszcza pierwsze większe bankructwa w Rosji w 2024 r. i ocenia zasięg tej fali jako ograniczony.",
+   "predykcje": [
+    "pj-pierwsze-wieksze-bankructwa-w-rosji",
+    "pj-skala-bankructw-w-rosji"
+   ]
+  },
+  {
+   "id": "turcja-inflacja-rosja",
+   "opis": "Wydatki wojenne mają w Rosji podtrzymywać inflację, która może współistnieć ze wzrostem gospodarczym na wzór turecki.",
+   "predykcje": [
+    "pj-turecki-scenariusz-dla-gospodarki-rosji",
+    "pj-wydatki-rzadu-a-inflacja-w-rosji"
+   ]
+  },
+  {
+   "id": "demografia-i-imigracja-w-chinach",
+   "opis": "Wieloletnie trudności demograficzne Chin mogą skłonić władze do szukania pracowników w Azji Południowo-Wschodniej i oparcia części rozwoju na imigracji.",
+   "predykcje": [
+    "pj-skutki-niskiej-dzietnosci-w-chinach",
+    "pj-rekrutacja-w-azji-poludniowo-wschodniej",
+    "pj-demografia-glowna-trudnoscia-chin",
+    "pj-chinski-model-rozwoju-oparty-na-imigracji"
+   ]
+  },
+  {
+   "id": "chinski-model-wzrostu",
+   "opis": "Odkładanie problemów zadłużonego sektora nieruchomości może przedłużać dotychczasowy model wzrostu Chin, lecz wyczerpanie możliwości finansowania grozi spowolnieniem lub ostrym kryzysem.",
+   "predykcje": [
+    "pj-odsuniecie-kryzysu-nieruchomosci-w-chinach",
+    "pj-trwalosc-chinskiego-modelu-wzrostu",
+    "pj-tempo-wzrostu-zadluzenia-chin",
+    "pj-wyczerpywanie-mozliwosci-obslugi-dlugu",
+    "pj-spowolnienie-chin-na-wzor-japonski",
+    "pj-skutki-pekniecia-banki-w-chinach",
+    "pj-ostry-kryzys-gospodarczy-w-chinach",
+    "pj-poczatek-chinskiego-kryzysu-w-bankach",
+    "pj-przejecie-dlugow-chinskich-deweloperow",
+    "pj-skutki-ograniczonych-dzialan-rzadu-chin",
+    "pj-brak-glebokich-zmian-strukturalnych-w-chinach",
+    "pj-napiecia-spoleczne-przy-reformach-w-chinach",
+    "pj-chinski-wzrost-oparty-na-konsumpcji-i-wspolpracy",
+    "pj-trudnosci-ze-zmiana-modelu-wzrostu",
+    "pj-odsuniecie-skutkow-problemow-przez-zadluzenie"
+   ]
+  },
+  {
+   "id": "ratowanie-koniunktury-w-chinach",
+   "opis": "Po słabych danych handlowych Chiny mogą poluzować politykę gospodarczą, co w razie dużego zastrzyku pieniędzy zwiększyłoby popyt na ropę.",
+   "predykcje": [
+    "pj-dalsze-proby-ratowania-gospodarki-chin",
+    "pj-zastrzyk-pieniedzy-a-popyt-na-rope",
+    "pj-poluzowanie-polityki-po-slabych-danych",
+    "pj-poluzowanie-polityki-pienieznej-chin"
+   ]
+  },
+  {
+   "id": "sprzedaz-dewiz-eksporterow",
+   "opis": "Po naciskach na eksporterów władze mogą nakazać im sprzedaż dewiz, przejściowo wspierając rubla kosztem rezerw firm i ich późniejszego popytu na waluty.",
+   "predykcje": [
+    "pj-skutki-sprzedazy-walut-dla-rosyjskiej-gospodarki",
+    "pj-przymusowa-sprzedaz-walut-a-umocnienie-rubla",
+    "pj-ograniczenie-rezerw-walutowych-rosyjskich-eksporterow",
+    "pj-odkupienie-walut-przez-rosyjskich-eksporterow",
+    "pj-telefoniczne-naciski-na-sprzedaz-walut",
+    "pj-nakaz-sprzedazy-walut-po-nieskutecznych-naciskach",
+    "pj-sprzedaz-walut-a-presja-na-rubla",
+    "pj-przymus-sprzedazy-walut-obcych"
+   ]
+  },
+  {
+   "id": "ceny-w-restauracjach",
+   "opis": "Wzrost cen w rosyjskich restauracjach ma sprawić, że część klientów przestanie sobie pozwalać na posiłki poza domem.",
+   "predykcje": [
+    "pj-wzrost-cen-w-rosyjskich-restauracjach",
+    "pj-dostepnosc-cenowa-posilkow-poza-domem"
+   ]
+  },
+  {
+   "id": "przymusowa-pozyczka-wojenna",
+   "opis": "Przymusowe przejęcie części oszczędności na pożyczkę wojenną lub konfiskata miałyby ograniczyć ilość pieniądza, wywołać braki towarów i ożywić czarny rynek.",
+   "predykcje": [
+    "pj-zamiana-oszczednosci-na-pozyczke-wojenna",
+    "pj-przejecie-oszczednosci-a-podaz-pieniadza",
+    "pj-odebranie-oszczednosci-a-czarny-rynek"
+   ]
+  },
+  {
+   "id": "powrot-lokat",
+   "opis": "Odpływ gotówki może narazić banki na szok, któremu wyższe oprocentowanie lokat ma przeciwdziałać, zachęcając klientów do ponownego złożenia środków.",
+   "predykcje": [
+    "pj-powrot-gotowki-do-rosyjskich-bankow",
+    "pj-odplyw-gotowki-wywola-szok-finansowy",
+    "pj-kurs-dolara-a-odplyw-pieniedzy"
+   ]
+  },
+  {
+   "id": "ratowanie-bankow-w-rosji",
+   "opis": "W razie zagrożenia upadłością rosyjskich banków bank centralny miałby je ratować wobec ryzyka załamania całego systemu.",
+   "predykcje": [
+    "pj-zalamanie-rosyjskiego-systemu-bankowego",
+    "pj-ratowanie-bankow-przez-bank-rosji"
+   ]
+  },
+  {
+   "id": "przenoszenie-produkcji-z-chin",
+   "opis": "Przenoszenie produkcji do Azji Południowo-Wschodniej ma pozwolić miejscowym dostawcom przejmować wiedzę i stopniowo omijać chińskie pośrednictwo.",
+   "predykcje": [
+    "pj-produkcja-wycieraczek-poza-chinami",
+    "pj-wietnamscy-dostawcy-dorownaja-chinskim",
+    "pj-przenoszenie-produkcji-z-chin"
+   ]
+  },
+  {
+   "id": "restrukturyzacja-evergrande",
+   "opis": "Czas i stopień odzyskania należności przez wierzycieli Evergrande zależałyby od możliwości sięgnięcia po aktywa spółki.",
+   "predykcje": [
+    "pj-ryzyko-strat-wierzycieli-evergrande",
+    "pj-odzyskanie-naleznosci-z-majatku-evergrande"
+   ]
+  },
+  {
+   "id": "konflikt-zewnetrzny-xi",
+   "opis": "Xi mógłby wykorzystać napięcia zewnętrzne do utrzymania władzy, przy czym autor rozważa zarówno konflikt o Tajwan, jak i odłożenie konfrontacji lub poprzestanie na demonstracji siły.",
+   "predykcje": [
+    "pj-konfrontacja-chin-z-usa",
+    "pj-wladza-xi-podczas-konfliktu",
+    "pj-inwazja-na-tajwan-dla-utrzymania-wladzy",
+    "pj-czas-trwania-wojny-o-tajwan",
+    "pj-chiny-na-razie-bez-wojny",
+    "pj-przygotowania-chin-do-konfrontacji",
+    "pj-napiecia-chin-z-usa-bez-wojny"
+   ]
+  },
+  {
+   "id": "wspolna-waluta-brics",
+   "opis": "Możliwość wspólnej waluty BRICS zależałaby od zgody członków na juana, w tym od mało prawdopodobnej zgody samych Chin.",
+   "predykcje": [
+    "pj-wspolna-waluta-panstw-brics",
+    "pj-stanowisko-chin-w-sprawie-waluty-brics"
+   ]
+  },
+  {
+   "id": "regionalna-rola-polski",
+   "opis": "Utrzymanie zagrożenia rosyjskiego i wzrost siły militarnej Polski miałyby zwiększyć jej znaczenie dla sąsiadów i pozycję wobec Niemiec oraz Francji.",
+   "predykcje": [
+    "pj-polska-ochrona-przed-rosja",
+    "pj-armia-wzmocni-pozycje-polski"
+   ]
+  },
+  {
+   "id": "rekompensaty-dla-oligarchow",
+   "opis": "Rosja ma wypłacić oligarchom w nowych rublach równowartość zamrożonych aktywów, co w ograniczonym stopniu pobudziłoby konsumpcję.",
+   "predykcje": [
+    "pj-dodruk-rubli-na-wyplaty-oligarchom",
+    "pj-ograniczony-wplyw-rekompensat-na-konsumpcje",
+    "pj-oligarchowie-odzyskaja-rownowartosc-majatku"
+   ]
+  },
+  {
+   "id": "schladzanie-sektora-cywilnego",
+   "opis": "Ograniczanie ilości pieniądza na rynku przy utrzymaniu wojennych wydatków ma hamować przede wszystkim rosyjską produkcję cywilną.",
+   "predykcje": [
+    "pj-dalsze-schladzanie-rosyjskiej-gospodarki",
+    "pj-schladzanie-gospodarki-a-produkcja-cywilna"
+   ]
+  },
+  {
+   "id": "ciecia-w-ochronie-zdrowia",
+   "opis": "Ograniczanie wydatków podczas schładzania rosyjskiej gospodarki ma objąć ochronę zdrowia, co grozi zamrożeniem płac, brakami leków i pogorszeniem dostępu do leczenia.",
+   "predykcje": [
+    "pj-ciecia-na-zdrowie-i-edukacje",
+    "pj-wydatki-na-zdrowie-ponizej-planu",
+    "pj-ciecia-w-ochronie-zdrowia-zwieksza-smiertelnosc",
+    "pj-zamrozenie-pensji-w-ochronie-zdrowia",
+    "pj-braki-lekow-w-rosyjskich-szpitalach"
+   ]
+  },
+  {
+   "id": "uwolnienie-cen-paliw",
+   "opis": "W wariancie zniesienia dopłat i uwolnienia cen paliw wzrost cen na stacjach miałby podbić inflację i wywołać niezadowolenie społeczne.",
+   "predykcje": [
+    "pj-zniesienie-doplat-do-paliw-a-inflacja",
+    "pj-ceny-na-stacjach-po-zniesieniu-doplat",
+    "pj-doplaty-obniza-ceny-paliw",
+    "pj-skutki-podwyzki-cen-paliw-w-rosji"
+   ]
+  },
+  {
+   "id": "zbiorki-dla-zolnierzy",
+   "opis": "Utrudnianie regionalnych zbiórek dla rosyjskich żołnierzy ma trwać po wyborach i nasilać się w razie pogorszenia sytuacji na froncie.",
+   "predykcje": [
+    "pj-utrudnianie-zbiorek-po-wyborach",
+    "pj-sytuacja-na-froncie-a-zwalczanie-zbiorek"
+   ]
+  },
+  {
+   "id": "wjazd-rosyjskich-pojazdow",
+   "opis": "Egzekwowanie ograniczeń wjazdu pojazdów z Rosji ma obejmować kolejne państwa UE i może zostać rozszerzone na autobusy na Łotwie.",
+   "predykcje": [
+    "pj-polska-ograniczy-wjazd-rosyjskich-aut",
+    "pj-unijne-ograniczenia-dla-aut-z-rosji",
+    "pj-lotewski-zakaz-obejmie-rosyjskie-autobusy"
+   ]
+  },
+  {
+   "id": "dostawy-z-birmy",
+   "opis": "W rozważanej dostawie amunicji z Birmy do Rosji ograniczony ma być zakres zamówienia, a sam transport prawdopodobnie dojdzie do skutku.",
+   "predykcje": [
+    "pj-ograniczone-dostawy-wojskowe-z-birmy",
+    "pj-transport-amunicji-z-birmy-do-rosji"
+   ]
+  },
+  {
+   "id": "finansowanie-gazociagu-do-chin",
+   "opis": "Budowa nowego gazociągu do Chin zależy od zgody na finansowanie, a stabilniejsza dla Pekinu sytuacja polityczna w Rosji mogłaby odblokować rozmowy.",
+   "predykcje": [
+    "pj-brak-finansowania-opozni-gazociag-do-chin",
+    "pj-chinskie-finansowanie-w-zamian-za-gaz",
+    "pj-prochinski-rzad-a-wznowienie-rozmow-gazowych"
+   ]
+  },
+  {
+   "id": "korekta-notowan-ropy",
+   "opis": "Spadek cen ropy po okresie napięć mógłby przyspieszyć przy słabym popycie z Chin lub ograniczonej eskalacji na Bliskim Wschodzie, ułatwić przestrzeganie pułapu na Urals i osłabić rubla.",
+   "predykcje": [
+    "pj-spadek-cen-ropy-w-czwartym-kwartale",
+    "pj-spadek-cen-ropy-w-srednim-terminie",
+    "pj-szybszy-spadek-cen-ropy",
+    "pj-powrot-do-pulapu-ceny-rosyjskiej-ropy",
+    "pj-tansza-ropa-oslabi-rubla"
+   ]
+  },
+  {
+   "id": "rozliczenie-doplat-za-wrzesien",
+   "opis": "Wrześniowe ceny hurtowe mają rozstrzygnąć, czy producenci dostaną wyliczone dopłaty do benzyny i diesla oraz jak wypłaty wpłyną na budżet.",
+   "predykcje": [
+    "pj-utrata-wrzesniowej-doplaty-paliwowej",
+    "pj-wrzesniowa-doplata-zblizona-do-zimowej",
+    "pj-ceny-hurtowe-spadna-do-progu-doplaty",
+    "pj-wysoka-wrzesniowa-doplata-do-paliw",
+    "pj-zerowa-doplata-do-benzyny",
+    "pj-brak-doplaty-do-diesla",
+    "pj-wrzesniowa-nadwyzka-w-rosji"
+   ]
+  },
+  {
+   "id": "polskie-ceny-paliw-i-wybory",
+   "opis": "Utrzymywanie przez Orlen niskich cen przed wyborami ma sprzyjać jednocyfrowemu odczytowi wrześniowej inflacji, a dalsza polityka cenowa ma zależeć od kosztów ropy i marż.",
+   "predykcje": [
+    "pj-jednocyfrowa-inflacja-w-polsce-we-wrzesniu",
+    "pj-podwyzka-cen-paliw-a-plan-rzadu",
+    "pj-zanizone-ceny-paliw-w-polsce",
+    "pj-marze-orlenu-a-ceny-paliw",
+    "pj-spadek-cen-ropy-po-wyborach",
+    "pj-odczyt-inflacji-a-ogloszenie-zwyciestwa",
+    "pj-orlen-przeczeka-zwyzke-cen-ropy",
+    "pj-orlen-obroni-polityke-cenowa",
+    "pj-paliwa-nie-zdrozeja-po-wyborach"
    ]
   },
   {
    "id": "cla-zalezne-od-kursu",
    "opis": "Cła powiązane z kursem rubla mają początkowo dawać Rosji dochody, ale reakcje firm mogą zmienić kierunki sprzedaży, ceny, podaż dewiz i przyszłe wpływy budżetu.",
    "predykcje": [
+    "pj-eksporterzy-wstrzymaja-sprzedaz-dewiz",
+    "pj-tani-dolar-a-sprzedaz-krajowa",
     "pj-drozsza-wersja-produktu-na-eksport",
-    "pj-cla-nie-pomoga-w-walce-z-inflacja"
+    "pj-rezygnacja-z-eksportu-obnizy-wplywy-celne",
+    "pj-zakup-dewiz-na-import-komponentow",
+    "pj-dodatkowe-wplywy-z-cel-eksportowych",
+    "pj-czesc-cla-w-cenach-krajowych",
+    "pj-cla-nie-pomoga-w-walce-z-inflacja",
+    "pj-nieoplacalny-eksport-przy-niskiej-marzy",
+    "pj-duma-przyjmie-zmiany-w-clach",
+    "pj-tani-dolar-niekorzystny-dla-rosji",
+    "pj-zagraniczni-odbiorcy-poniosa-czesc-kosztow-cel"
+   ]
+  },
+  {
+   "id": "saudyjska-ropa-przed-wyborami-usa",
+   "opis": "Przed wyborami w USA większa saudyjska podaż ropy mogłaby obniżyć amerykańskie ceny paliw i stać się przedmiotem negocjacji o porozumieniu obronnym.",
+   "predykcje": [
+    "pj-saudyjskie-zapasy-ropy-w-negocjacjach",
+    "pj-demokraci-a-ceny-paliw",
+    "pj-saudyjska-ropa-a-amerykanskie-ceny-paliw",
+    "pj-warunki-amerykansko-saudyjskiego-porozumienia-obronnego"
+   ]
+  },
+  {
+   "id": "pobudzanie-konsumpcji-w-polsce",
+   "opis": "Słaba koniunktura w Niemczech ograniczałaby wsparcie dla polskiej gospodarki z eksportu i skłaniała rząd do stymulowania krajowej konsumpcji.",
+   "predykcje": [
+    "pj-niemiecka-recesja-a-polska-gospodarka",
+    "pj-pobudzanie-konsumpcji-przez-polski-rzad"
+   ]
+  },
+  {
+   "id": "restrykcje-szczytu-klimatycznego",
+   "opis": "Ostre restrykcje listopadowego szczytu klimatycznego mogłyby pogorszyć rentowność inwestycji naftowych i podbić cenę ropy.",
+   "predykcje": [
+    "pj-restrykcje-klimatyczne-a-cena-ropy",
+    "pj-restrykcje-klimatyczne-a-inwestycje-naftowe"
+   ]
+  },
+  {
+   "id": "konflikt-po-ataku-hamasu",
+   "opis": "Po ataku z 7 października autor rozważa odpowiedź Izraela i różne skale eskalacji oraz ich następstwa dla gospodarek, notowań ropy, dolara i zainteresowania mediów.",
+   "predykcje": [
+    "pj-eskalacja-konfliktu-a-ukraina-i-zachod",
+    "pj-izraelskie-bombardowania-po-ataku-hamasu",
+    "pj-utrata-kontroli-nad-eskalacja-konfliktu",
+    "pj-nowi-zwolennicy-hamasu-po-ataku",
+    "pj-eskalacja-konfliktu-a-recesja",
+    "pj-poniedzialkowy-wzrost-ceny-ropy",
+    "pj-konflikt-a-wydobycie-ropy",
+    "pj-wplyw-konfliktu-na-gospodarke-chin",
+    "pj-zatrzymanie-eskalacji-konfliktu-izraelsko-palestynskiego",
+    "pj-walki-w-palestynie-znikna-z-czolowek",
+    "pj-umocnienie-dolara-po-ataku-hamasu",
+    "pj-ograniczona-reakcja-rynkow-na-konflikt",
+    "pj-brak-natychmiastowego-wzrostu-saudyjskiego-wydobycia"
+   ]
+  },
+  {
+   "id": "normalizacja-saudyjsko-izraelska",
+   "opis": "Działania w Gazie mają zahamować normalizację saudyjsko-izraelską, odsunąć porozumienie Rijadu z USA i utrudnić Bidenowi osiągnięcie sukcesu przed wyborami.",
+   "predykcje": [
+    "pj-eskalacja-w-gazie-a-normalizacja-stosunkow",
+    "pj-opoznienie-porozumienia-usa-z-arabia-saudyjska",
+    "pj-samodzielnosc-polityki-arabii-saudyjskiej",
+    "pj-brak-porozumienia-saudyjsko-izraelskiego-przed-wyborami",
+    "pj-biden-poszuka-innego-sukcesu-dyplomatycznego"
+   ]
+  },
+  {
+   "id": "biokomponenty-w-paliwach",
+   "opis": "Dalszy wzrost udziału biokomponentów może po przekroczeniu odpowiedniego poziomu wywołać problemy w pracy silników.",
+   "predykcje": [
+    "pj-rosnacy-udzial-biokomponentow-w-paliwach",
+    "pj-wplyw-biokomponentow-na-silniki-spalinowe"
+   ]
+  },
+  {
+   "id": "wycofanie-indii-z-zakupow-ropy",
+   "opis": "Ustępstwa USA mogłyby przekonać Indie do rezygnacji z rosyjskiej ropy, zmuszając Rosję do znalezienia nowych klientów za cenę większych rabatów.",
+   "predykcje": [
+    "pj-ustepstwa-usa-wobec-indii",
+    "pj-utrata-indyjskich-odbiorcow-rosyjskiej-ropy",
+    "pj-porozumienie-usa-i-indii-w-sprawie-ropy"
+   ]
+  },
+  {
+   "id": "zimowe-ataki-na-infrastrukture",
+   "opis": "Przy braku rozejmu zimą 2023/2024 autor przewiduje dalsze działania obu stron i możliwość uderzeń w infrastrukturę, których skutki mieliby odczuć mieszkańcy Rosji.",
+   "predykcje": [
+    "pj-zimowe-ataki-na-infrastrukture-energetyczna",
+    "pj-intensywne-uzycie-dronow-zima",
+    "pj-rozejm-a-perspektywa-zimowych-walk",
+    "pj-zimowe-skutki-atakow-dla-rosjan",
+    "pj-skuteczne-zimowe-ataki-ukrainy",
+    "pj-same-ataki-nie-zakoncza-wojny",
+    "pj-skutki-zimowych-przerw-w-zasilaniu"
    ]
   }
  ]
