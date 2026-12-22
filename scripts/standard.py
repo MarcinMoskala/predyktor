@@ -63,10 +63,12 @@ def plan(osoba, mat, typy, granica):
     out = {}
     for n, ile in przydzial(osoba, mat, typy).items():
         moje = [m for m in mat if m["osoba"] == osoba and okres(m["data"]) == n and typy.get(m["id"], {}).get("pasuje")]
-        gotowe = [m for m in moje if m["na_stronie"] >= PROGNOZ_MIN]
         ile_r = {m["id"]: len(rozliczalne(osoba, m["id"])) for m in moje}
+        # krótki materiał też jest gotowy, gdy oceniono z niego wszystko, co się dało
+        gotowe = [m for m in moje if m["na_stronie"] >= PROGNOZ_MIN or PROGNOZ_MIN_KROTKIE <= ile_r[m["id"]] <= m["na_stronie"]]
+        zrobione = {m["id"] for m in gotowe}
         # najpierw materiały z co najmniej 5 prognozami, krótsze tylko na uzupełnienie
-        nowe = sorted((m for m in moje if m["na_stronie"] < PROGNOZ_MIN and m["data"] <= granica and ile_r[m["id"]] >= PROGNOZ_MIN_KROTKIE),
+        nowe = sorted((m for m in moje if m["id"] not in zrobione and m["data"] <= granica and ile_r[m["id"]] >= PROGNOZ_MIN_KROTKIE),
                       key=lambda m: (ile_r[m["id"]] < PROGNOZ_MIN, los(m["id"])))
         out[n] = (ile, gotowe, nowe[:max(0, ile - len(gotowe))], len(nowe))
     return out
