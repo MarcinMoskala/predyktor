@@ -1150,17 +1150,17 @@
   ]
  },
  "jd-razem-wiekszosc-bez-razem": {
-  "thesis": "Po wyborach w 2023 r. Donald Tusk będzie rządził z KO, Trzecią Drogą i Nową Lewicą, odsuwając partię Razem od rządzącej większości.",
+  "thesis": "Po wyborach Donald Tusk będzie rządził z Nową Lewicą i Trzecią Drogą, a partia Razem zostanie poza rządem, na marginesie.",
   "rundy": [
    {
-    "prior": 0.39,
+    "prior": 0.75,
     "priorConfidence": "srednia",
-    "priorContext": "KO, Trzecia Droga i Lewica zdobyły łącznie 248 mandatów przy progu większości wynoszącym 231. Tusk miał więc drogę do utworzenia gabinetu także bez głosów Razem. Pozostawanie poza rządem dawało się jednak pogodzić z poparciem go w głosowaniu nad wotum zaufania."
+    "priorContext": "Po wyborach 15 października 2023 r. opozycja zdobyła większość, a Razem, mające kilka mandatów, stawiało warunki programowe dotyczące udziału w rządzie."
    },
    {
-    "prior": 0.12,
+    "prior": 0.75,
     "priorConfidence": "srednia",
-    "priorContext": "Po wyborach z 15 października 2023 r. KO, Trzecia Droga i Lewica miały razem większość. Posłowie Razem weszli z list Lewicy i nie było jasne, czy wejdą do rządu."
+    "priorContext": "Po wyborach z 15 października 2023 r. KO, Trzecia Droga i Lewica miały 248 mandatów, w tym Razem siedem. Razem stawiała warunki programowe."
    }
   ]
  },
@@ -1940,17 +1940,17 @@
   ]
  },
  "jd-zachod-przekaze-samoloty-ukrainie": {
-  "thesis": "Samoloty bojowe zostaną przekazane Ukrainie.",
+  "thesis": "Samoloty bojowe zostaną przekazane Ukrainie, choć opinia publiczna może się o tym nie dowiedzieć.",
   "rundy": [
    {
-    "prior": 0.43,
+    "prior": 0.35,
     "priorConfidence": "niska",
-    "priorContext": "4 marca 2022 r., w drugim tygodniu rosyjskiej inwazji, państwa zachodnie szybko rozszerzały pomoc wojskową dla Ukrainy. Przekazanie samolotów bojowych było przedmiotem publicznej dyskusji, bez uzgodnionego sposobu dostawy. Naturalnym horyzontem tej zapowiedzi były nadchodzące miesiące wojny."
+    "priorContext": "Na początku marca 2022 r. szef dyplomacji UE zapowiadał samoloty dla Ukrainy, po czym państwa mające MiG-i, w tym Polska, zaprzeczały, że je przekażą."
    },
    {
-    "prior": 0.43,
-    "priorConfidence": "niska",
-    "priorContext": "Na początku marca sojusznicy organizowali pilne dostawy broni, ale przekazanie kompletnych samolotów bojowych stanowiło znacznie większe zobowiązanie. W perspektywie najbliższych miesięcy znaczenie miały dostępność maszyn, logistyka i zgoda państw, do których należały."
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku marca 2022 r. zapowiedź unijna o samolotach dla Ukrainy spotkała się z zaprzeczeniami państw posiadających MiG-i. Temat pozostawał otwarty."
    }
   ]
  },
@@ -2600,17 +2600,17 @@
   ]
  },
  "jds-mozliwe-wznowienie-walk-na-bliskim-wschodzie": {
-  "thesis": "Mimo porozumienia o Gazie konflikt na Bliskim Wschodzie nie jest zamknięty i walki się wznowią.",
+  "thesis": "Obawiam się, że mimo porozumienia o Gazie konflikt na Bliskim Wschodzie nie jest jeszcze zamknięty.",
   "rundy": [
    {
-    "prior": 0.75,
-    "priorConfidence": "niska",
-    "priorContext": "W połowie października 2025 r. weszło w życie porozumienie o Gazie z wymianą zakładników i więźniów. Dalsze etapy, w tym rozbrojenie Hamasu i wycofanie wojsk, nie były uzgodnione."
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po ogłoszeniu porozumienia o Gazie i uwolnieniu zakładników otwarte pozostawały rozbrojenie Hamasu, wycofanie Izraela i napięcia z Iranem."
    },
    {
-    "prior": 0.85,
-    "priorConfidence": "srednia",
-    "priorContext": "Kilka dni po wejściu w życie zawieszenia broni i wymianie zakładników kwestie rozbrojenia Hamasu i wycofania Izraela pozostawały otwarte. Rozejm ze stycznia 2025 roku rozpadł się po dwóch miesiącach."
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W październiku 2025 r. wszedł w życie rozejm w Gazie z wymianą zakładników. Kwestie rozbrojenia Hamasu, administracji Strefy i napięcia z Iranem pozostawały otwarte."
    }
   ]
  },

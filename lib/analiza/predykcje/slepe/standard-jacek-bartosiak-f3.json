@@ -1,0 +1,666 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "kw-td-rozmieszczenie-rosyjskich-sil-a-ocena-usa",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "nierozstrzygalna",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "jbs3-rosja-dalej-probuje-pokonac-armie-ukrainy": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rosjanie będą dalej próbowali pokonać armię ukraińską, używając więcej brutalnej siły, zwłaszcza artylerii.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja nie przerwała walki z ukraińską armią: od kwietnia 2022 r. prowadziła ofensywę w Donbasie opartą na zmasowanym ogniu artylerii i w czerwcu zajmowała Siewierodonieck.",
+   "outcomeDate": "2022-06",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia making small gains near Severodonetsk as Ukraine shells Snake Island",
+     "url": "https://www.upi.com/Top_News/World-News/2022/06/22/Russia-making-small-gains-near-Severodonetsk-as-Ukraine-shells-Snake-Island/9161655898110/"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku marca 2022 r. Rosja atakowała na kilku kierunkach i nic nie wskazywało, by miała zrezygnować z rozbicia ukraińskiej armii.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosjanie zdobywali kolejne miejscowości wokół Siewierodoniecka i kontrolowali większość miasta, nasilając ataki na Lisiczańsk.",
+      "data": "2022-06-22",
+      "url": "https://www.upi.com/Top_News/World-News/2022/06/22/Russia-making-small-gains-near-Severodonetsk-as-Ukraine-shells-Snake-Island/9161655898110/",
+      "title": "Russia making small gains near Severodonetsk as Ukraine shells Snake Island"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na rosyjską sztukę wojenną i większe użycie artylerii, co potwierdziła bitwa o Donbas."
+    }
+   }
+  },
+  "jbs3-rosja-pokona-ukraine-brutalna-sila": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rosjanie będą próbowali pokonać armię ukraińską, sięgając po więcej brutalnej siły, zwłaszcza artylerii.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od kwietnia 2022 r. rosyjska artyleria stała się głównym narzędziem walki: w Donbasie ostrzał sięgał według Ukraińców 50 tys. pocisków dziennie, a na początku lipca Rosja zajęła Lisiczańsk. Armii ukraińskiej jako całości Rosja jednak nie pokonała.",
+   "outcomeDate": "2022-07",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "'Anaemic' Russian advance in east Ukraine heralds long attrition war",
+     "url": "https://www.irishtimes.com/news/world/europe/anaemic-russian-advance-in-east-ukraine-heralds-long-attrition-war-1.4870176"
+    },
+    {
+     "title": "Ukrainians cede land on eastern front, but hold on to hope",
+     "url": "https://proof.csmonitor.com/World/Europe/2022/0706/Ukrainians-cede-land-on-eastern-front-but-hold-on-to-hope"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "3 marca 2022 r., gdy szybka operacja już się nie powiodła i zaczęły się bombardowania miast, powszechnie oczekiwano, że Rosja sięgnie po cięższy ogień.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku maja 2022 r. artyleria stała się kluczowa w działaniach Rosji, która zamiast szybkich przełamań prowadziła metodyczne wyniszczanie.",
+      "data": "2022-05-05",
+      "url": "https://www.irishtimes.com/news/world/europe/anaemic-russian-advance-in-east-ukraine-heralds-long-attrition-war-1.4870176",
+      "title": "'Anaemic' Russian advance in east Ukraine heralds long attrition war"
+     },
+     {
+      "fakt": "Latem 2022 r. rosyjski ostrzał w rejonie Siewierodoniecka sięgał według ukraińskich urzędników 50 tys. i więcej pocisków dziennie, a Rosja ogłosiła zajęcie Lisiczańska.",
+      "data": "2022-07-06",
+      "url": "https://proof.csmonitor.com/World/Europe/2022/0706/Ukrainians-cede-land-on-eastern-front-but-hold-on-to-hope",
+      "title": "Ukrainians cede land on eastern front, but hold on to hope"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wywodził to z rosyjskiej sztuki wojennej i braków piechoty; Rosja rzeczywiście przeszła do walki na wyniszczenie opartej na artylerii."
+    }
+   }
+  },
+  "jbs3-rosja-zmieni-strategie-na-konwencjonalna": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rosjanie będą musieli zmienić strategię i walczyć bardziej konwencjonalnie, z większym użyciem brutalnej siły i artylerii (w najbliższej fazie wojny).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po nieudanej próbie szybkiego zdobycia Kijowa Rosja przeniosła w kwietniu 2022 r. główny wysiłek na wschód Ukrainy i przeszła do metodycznej wojny na wyniszczenie, opartej na zmasowanym ogniu artylerii.",
+   "outcomeDate": "2022-04-19",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia declares new phase of war on Ukraine: What to expect? | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2022/4/19/whats-next-for-putin-in-the-russia-ukraine-war"
+    },
+    {
+     "title": "‘Anaemic’ Russian advance in east Ukraine heralds long attrition war",
+     "url": "https://www.irishtimes.com/news/world/europe/anaemic-russian-advance-in-east-ukraine-heralds-long-attrition-war-1.4870176"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Po tygodniu wojny było już widać, że szybkie zajęcie Kijowa się nie udaje, a Rosjanie zaczynają ostrzeliwać miasta; większość obserwatorów spodziewała się eskalacji ognia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "19 kwietnia 2022 r., po nieudanej próbie zdobycia Kijowa, Rosja ogłosiła nową fazę wojny i przeniosła główny wysiłek na wschód Ukrainy, gromadząc tam lotnictwo, wyrzutnie rakiet i artylerię.",
+      "data": "2022-04-19",
+      "url": "https://www.aljazeera.com/news/2022/4/19/whats-next-for-putin-in-the-russia-ukraine-war",
+      "title": "Russia declares new phase of war on Ukraine: What to expect? | Russia-Ukraine war News | Al Jazeera"
+     },
+     {
+      "fakt": "Na początku maja 2022 r. artyleria była trzonem rosyjskiej taktyki na wschodzie: zamiast szybkich przełamań Rosjanie prowadzili metodyczną walkę na wyniszczenie.",
+      "data": "2022-05-05",
+      "url": "https://www.irishtimes.com/news/world/europe/anaemic-russian-advance-in-east-ukraine-heralds-long-attrition-war-1.4870176",
+      "title": "‘Anaemic’ Russian advance in east Ukraine heralds long attrition war"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że szybki wariant zawiódł i Rosjanie sięgną po artylerię, co potwierdził przebieg walk od kwietnia 2022 r."
+    }
+   }
+  },
+  "jbs3-wojska-usa-na-wschodniej-flance": {
+   "person": "jacek-bartosiak",
+   "thesis": "Amerykanie wyślą wojska na wschodnią flankę NATO, co zwiększy szanse obrony Polski w razie wojny.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W czerwcu 2022 r. Biden ogłosił stały garnizon z wysuniętym dowództwem V Korpusu w Polsce i dodatkowe siły w Europie, gdzie było ponad 100 tys. żołnierzy, o około 20 tys. więcej niż przed inwazją.",
+   "outcomeDate": "2022-06-29",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Biden says U.S. will increase long term military presence in Europe",
+     "url": "https://www.pbs.org/newshour/world/biden-says-u-s-will-increase-long-term-military-presence-in-europe"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku marca 2022 r. USA już przerzucały dodatkowe oddziały do Polski i Rumunii, więc dalsze wzmocnienie było niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Biden ogłosił stały garnizon USA w Polsce z wysuniętym dowództwem V Korpusu; w Europie było ponad 100 tys. żołnierzy USA, około 20 tys. więcej niż przed inwazją.",
+      "data": "2022-06-29",
+      "url": "https://www.pbs.org/newshour/world/biden-says-u-s-will-increase-long-term-military-presence-in-europe",
+      "title": "Biden says U.S. will increase long term military presence in Europe"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że USA muszą zademonstrować przywództwo w Europie; wojska wysłano, lecz motywów nie da się twardo zweryfikować."
+    }
+   }
+  },
+  "jbs3-ukrainska-partyzantka-po-zdobyciu-ukrainy": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Rosjanie zdobędą Ukrainę i będą tam tworzyć obozy koncentracyjne, może powstać ukraińska partyzantka, być może zasilana z terytorium Polski.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest zdobycie Ukrainy przez Rosję. Do grudnia 2026 roku to się nie stało: Rosja okupuje tylko część kraju, a wojna trwa.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin boasts about Russia's position in Ukraine, warns West of nuclear might",
+     "url": "https://www.1news.co.nz/2026/12/11/putin-boasts-about-russias-position-in-ukraine-warns-west-of-nuclear-might/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wojna nadal trwa, a Rosja nie zajęła całej Ukrainy – Putin zapowiada dalsze poszerzanie zdobyczy.",
+      "data": "2026-12-11",
+      "url": "https://www.1news.co.nz/2026/12/11/putin-boasts-about-russias-position-in-ukraine-warns-west-of-nuclear-might/",
+      "title": "Putin boasts about Russia's position in Ukraine, warns West of nuclear might"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs3-rosja-wroci-do-imperializmu-po-putinie": {
+   "person": "jacek-bartosiak",
+   "thesis": "Nawet jeśli Putin zostanie obalony, Rosja zmieni politykę być może tylko na chwilę i po około 10 latach może wrócić do imperialnej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy Rosji po obaleniu Putina. Do grudnia 2026 roku nic takiego się nie stało – Putin nadal rządzi.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin boasts about Russia's position in Ukraine, warns West of nuclear might",
+     "url": "https://www.1news.co.nz/2026/12/11/putin-boasts-about-russias-position-in-ukraine-warns-west-of-nuclear-might/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Władimir Putin nadal rządzi Rosją.",
+      "data": "2026-12-11",
+      "url": "https://www.1news.co.nz/2026/12/11/putin-boasts-about-russias-position-in-ukraine-warns-west-of-nuclear-might/",
+      "title": "Putin boasts about Russia's position in Ukraine, warns West of nuclear might"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs3-putin-siegnie-po-grozby-nuklearne": {
+   "person": "jacek-bartosiak",
+   "thesis": "Wobec strat wojsk lądowych Putin będzie sięgał po groźby nuklearne, by ograniczyć koszty.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Putin ponawiał groźby jądrowe: we wrześniu 2022 r. przy ogłaszaniu mobilizacji zapowiedział użycie wszystkich środków, a w listopadzie 2024 r. poszerzył w doktrynie warunki użycia broni jądrowej.",
+   "outcomeDate": "2022-09-21",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin speech on partial mobilisation: What exactly did he say?",
+     "url": "https://www.aljazeera.com/news/2022/9/21/russias-putin-orders-partial-mobilisation-what-did-he-say"
+    },
+    {
+     "title": "Russia Revises Nuclear Use Doctrine",
+     "url": "https://www.armscontrol.org/node/14409"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku marca 2022 r. Putin już postawił siły jądrowe w podwyższonej gotowości i ostrzegł Zachód, więc kolejne groźby były powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Putin, ogłaszając częściową mobilizację, mówił o nuklearnym szantażu i zapowiedział użycie wszystkich dostępnych środków, zaprzeczając, by to były puste słowa.",
+      "data": "2022-09-21",
+      "url": "https://www.aljazeera.com/news/2022/9/21/russias-putin-orders-partial-mobilisation-what-did-he-say",
+      "title": "Putin speech on partial mobilisation: What exactly did he say?"
+     },
+     {
+      "fakt": "Rosja zmieniła doktrynę jądrową, rozszerzając okoliczności dopuszczające użycie broni jądrowej.",
+      "data": "2024-11-19",
+      "url": "https://www.armscontrol.org/node/14409",
+      "title": "Russia Revises Nuclear Use Doctrine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał groźby ze słabością wojsk lądowych i chęcią wpływu na USA; groźby nasiliły się po porażkach, choć samych motywów nie da się dowieść."
+    }
+   }
+  },
+  "jbs3-usa-trend-izolacjonizm-lub-pacyfik": {
+   "person": "jacek-bartosiak",
+   "thesis": "Długoterminowe trendy w USA się nie zmienią: utrzyma się silne dążenie do izolacjonizmu albo do przeniesienia uwagi z Europy gdzie indziej, na Pacyfik.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po wzmocnieniu obecności w Europie w 2022 r. (do 100 tys. żołnierzy) USA wróciły do ograniczania zaangażowania: strategia z grudnia 2025 r. przerzuca obronę Europy na Europejczyków, a w maju 2026 r. ogłoszono wycofanie ok. 5 tys. żołnierzy z Niemiec.",
+   "outcomeDate": "2026-05-01",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Remarks by President Biden and NATO Secretary General Jens Stoltenberg | Madrid, Spain",
+     "url": "https://bidenwhitehouse.archives.gov/briefing-room/press-briefings/2022/06/29/remarks-by-president-biden-and-nato-secretary-general-jens-stoltenberg-madrid-spain"
+    },
+    {
+     "title": "Five key takeaways from Trump’s National Security Strategy",
+     "url": "https://www.aljazeera.com/news/2025/12/5/five-key-takeaways-from-trumps-national-security"
+    },
+    {
+     "title": "U.S. to withdraw 5,000 troops from Germany in next 6 to 12 months",
+     "url": "https://pbs.org/newshour/world/u-s-to-withdraw-5000-troops-from-germany-in-next-6-to12-months"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2022 r. zwrot ku Azji był od dekady deklarowanym kierunkiem kolejnych administracji USA, a w Partii Republikańskiej silny był nurt niechętny zaangażowaniu w Europie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na szczycie w Madrycie 29 czerwca 2022 r. Biden podał, że USA dosłały 20 tys. żołnierzy i mają w Europie 100 tys.; NATO miało zaprosić Finlandię i Szwecję.",
+      "data": "2022-06-29",
+      "url": "https://bidenwhitehouse.archives.gov/briefing-room/press-briefings/2022/06/29/remarks-by-president-biden-and-nato-secretary-general-jens-stoltenberg-madrid-spain",
+      "title": "Remarks by President Biden and NATO Secretary General Jens Stoltenberg | Madrid, Spain"
+     },
+     {
+      "fakt": "Strategia bezpieczeństwa USA z grudnia 2025 r. stawia na przywrócenie dominacji na półkuli zachodniej i gospodarczą rywalizację w Azji, a od Europy oczekuje przejęcia głównej odpowiedzialności za własną obronę.",
+      "data": "2025-12-05",
+      "url": "https://www.aljazeera.com/news/2025/12/5/five-key-takeaways-from-trumps-national-security",
+      "title": "Five key takeaways from Trump’s National Security Strategy"
+     },
+     {
+      "fakt": "1 maja 2026 r. Pentagon zapowiedział wycofanie ok. 5 tys. żołnierzy z Niemiec w ciągu 6–12 miesięcy.",
+      "data": "2026-05-01",
+      "url": "https://pbs.org/newshour/world/u-s-to-withdraw-5000-troops-from-germany-in-next-6-to12-months",
+      "title": "U.S. to withdraw 5,000 troops from Germany in next 6 to 12 months"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor mówił o trwałym dążeniu do ograniczenia zaangażowania w Europie; potwierdziło się, choć nowym priorytetem stała się przede wszystkim półkula zachodnia, a nie tylko Pacyfik."
+    }
+   }
+  },
+  "jbs3-rosja-nie-ulozy-wspolpracy-z-zachodem": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rosja nie zdoła obalić rządu w Kijowie i potem bez większych przeszkód ułożyć na nowo współpracy z Europą Zachodnią.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po blisko pięciu latach władze w Kijowie nie zostały obalone, Ukraina się broni, a relacje Rosji z Unią są zerwane: 17 grudnia 2026 r. UE przyjęła już 22. pakiet sankcji i wydłużyła sankcje gospodarcze na trzy lata. Wojna jeszcze się nie skończyła.",
+   "outcomeDate": "2026-12-17",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "EU adopts 22nd package of sanctions against Russia",
+     "url": "https://aa.com.tr/en/europe/eu-adopts-22nd-package-of-sanctions-against-russia/4162753"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well' | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "10 marca 2022 r. po nieudanym szybkim uderzeniu i ostrych sankcjach Zachodu mało kto sądził, że Rosja mogłaby osadzić własny rząd w Kijowie i wrócić do normalnych stosunków z Europą.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 grudnia 2026 r. UE przyjęła 22. pakiet sankcji wobec Rosji i wydłużyła sankcje gospodarcze z roku do trzech lat.",
+      "data": "2026-12-17",
+      "url": "https://aa.com.tr/en/europe/eu-adopts-22nd-package-of-sanctions-against-russia/4162753",
+      "title": "EU adopts 22nd package of sanctions against Russia"
+     },
+     {
+      "fakt": "W grudniu 2026 r. wojna trwała, Ukraina prowadziła kontrofensywy i odrzucała oddanie terytorium.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well' | Russia-Ukraine war News | Al Jazeera"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał, że narzucony rząd byłby nieuznawany i wymagałby trwałej przemocy; rządu w ogóle nie udało się obalić z powodu oporu Ukrainy, a Europa odpowiedziała sankcjami."
+    }
+   }
+  },
+  "jbs3-dluga-wojna-konsolidacja-europy-przy-usa": {
+   "person": "jacek-bartosiak",
+   "thesis": "Wojna potrwa znacznie dłużej, a Europa skonsoliduje się pod przywództwem USA kosztem Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wojna trwała jeszcze w grudniu 2026 r., a w 2022 r. Europa skupiła się wokół USA: Amerykanie zwiększyli siły do 100 tys. żołnierzy, a Finlandia i Szwecja weszły do NATO (2023 i 2024). Od 2025 r. relacje transatlantyckie wyraźnie się jednak popsuły.",
+   "outcomeDate": "2024-03-07",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Remarks by President Biden and NATO Secretary General Jens Stoltenberg | Madrid, Spain",
+     "url": "https://bidenwhitehouse.archives.gov/briefing-room/press-briefings/2022/06/29/remarks-by-president-biden-and-nato-secretary-general-jens-stoltenberg-madrid-spain"
+    },
+    {
+     "title": "WATCH: Sweden officially joins NATO",
+     "url": "https://www.pbs.org/newshour/world/sweden-officially-joins-nato"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "niska",
+   "priorContext": "10 marca 2022 r. Zachód zareagował wyjątkowo zgodnie sankcjami i dostawami broni, ale długość wojny była niepewna i wielu spodziewało się rozstrzygnięcia lub rozejmu w ciągu tygodni albo miesięcy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na szczycie w Madrycie 29 czerwca 2022 r. Biden podał, że USA dosłały 20 tys. żołnierzy i mają w Europie 100 tys.; NATO miało zaprosić Finlandię i Szwecję.",
+      "data": "2022-06-29",
+      "url": "https://bidenwhitehouse.archives.gov/briefing-room/press-briefings/2022/06/29/remarks-by-president-biden-and-nato-secretary-general-jens-stoltenberg-madrid-spain",
+      "title": "Remarks by President Biden and NATO Secretary General Jens Stoltenberg | Madrid, Spain"
+     },
+     {
+      "fakt": "7 marca 2024 r. Szwecja została 32. członkiem NATO; Finlandia przystąpiła rok wcześniej.",
+      "data": "2024-03-07",
+      "url": "https://www.pbs.org/newshour/world/sweden-officially-joins-nato",
+      "title": "WATCH: Sweden officially joins NATO"
+     },
+     {
+      "fakt": "W grudniu 2026 r. walki trwały; według ISW Rosja zyskała w 2026 r. netto tylko ok. 83 km², a Ukraina prowadziła kontrofensywy (operacja, w której odzyskała 875 km²).",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że działania Rosji popchną Europę pod amerykańskie przywództwo, co pokazały wzmocnienie sił USA i rozszerzenie NATO."
+    }
+   }
+  },
+  "jbs3-okupacja-ukrainy-wojna-na-dekady": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Ukraina przegra i będzie okupowana, wojna będzie trwała przez kilkadziesiąt następnych lat.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest przegrana i okupacja Ukrainy. Do grudnia 2026 roku to nie nastąpiło: Ukraina nadal się broni.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin boasts about Russia's position in Ukraine, warns West of nuclear might",
+     "url": "https://www.1news.co.nz/2026/12/11/putin-boasts-about-russias-position-in-ukraine-warns-west-of-nuclear-might/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wojna nadal trwa, a Rosja nie zajęła całej Ukrainy – Putin zapowiada dalsze poszerzanie zdobyczy.",
+      "data": "2026-12-11",
+      "url": "https://www.1news.co.nz/2026/12/11/putin-boasts-about-russias-position-in-ukraine-warns-west-of-nuclear-might/",
+      "title": "Putin boasts about Russia's position in Ukraine, warns West of nuclear might"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs3-atom-przeciw-ukrainie-lub-polsce": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Rosja użyje broni jądrowej, może to zrobić przeciwko Ukrainie albo Polsce, a na pewno nie przeciwko Niemcom.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza mówi, gdzie Rosja uderzyłaby bronią jądrową, gdyby po nią sięgnęła. Do grudnia 2026 roku jej nie użyła.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin boasts about Russia's position in Ukraine, warns West of nuclear might",
+     "url": "https://www.1news.co.nz/2026/12/11/putin-boasts-about-russias-position-in-ukraine-warns-west-of-nuclear-might/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wojna trwa, a o użyciu broni jądrowej przez Rosję nie ma mowy – Putin ogranicza się do chwalenia arsenałem i gróźb.",
+      "data": "2026-12-11",
+      "url": "https://www.1news.co.nz/2026/12/11/putin-boasts-about-russias-position-in-ukraine-warns-west-of-nuclear-might/",
+      "title": "Putin boasts about Russia's position in Ukraine, warns West of nuclear might"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs3-francja-niemcy-powstrzymaja-ukraincow": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli wojna się przeciągnie i Ukraina nie odbije szybko utraconych ziem, Francja i Niemcy będą próbowały powstrzymać Ukraińców przed dalszą walką.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Wojna się przeciągnęła, a Niemcy co roku zwiększały pomoc wojskową: z 2 mld euro w 2022 r. do 11,55 mld w 2026 r. Był sygnał w przeciwną stronę: według relacji „Wall Street Journal” w lutym 2023 r. Macron i Scholz namawiali Zełenskiego do rozmów. W październiku 2025 r. oba kraje poparły wstrzymanie walk na linii frontu, ale wspólnie z Ukrainą i z zapowiedzią większego nacisku na Rosję.",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Over €34 billion in aid: how Germany became Ukraine's strongest partner",
+     "url": "https://mod.gov.ua/en/news/german-military-aid-to-ukraine-34-billion"
+    },
+    {
+     "title": "WSJ Reports Macron and Scholz Urged Zelensky to Start Peace Negotiations",
+     "url": "https://europeanconservative.com/articles/news/wsj-reports-macron-and-scholz-urged-zelensky-to-start-peace-negotiations/"
+    },
+    {
+     "title": "Joint statement on peace for Ukraine.",
+     "url": "https://www.elysee.fr/en/emmanuel-macron/2025/10/21/joint-statement-on-peace-for-ukraine"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2022 r. Niemcy i Francję powszechnie krytykowano za ostrożność w dostawach broni i utrzymywanie kontaktów z Kremlem, więc nacisk na Ukrainę w razie długiej wojny uważano za dość prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Niemiecka pomoc wojskowa dla Ukrainy rosła: 2 mld euro w 2022 r., 5,4 mld w 2023, 7,1 mld w 2024, 8,3 mld w 2025 i 11,55 mld w 2026 r.",
+      "data": "2026-11-23",
+      "url": "https://mod.gov.ua/en/news/german-military-aid-to-ukraine-34-billion",
+      "title": "Over €34 billion in aid: how Germany became Ukraine's strongest partner"
+     },
+     {
+      "fakt": "Według relacji „Wall Street Journal” opartej na anonimowych źródłach Macron i Scholz 8 lutego 2023 r. zachęcali Zełenskiego do negocjacji, a ten to odrzucił.",
+      "data": "2023-03-02",
+      "url": "https://europeanconservative.com/articles/news/wsj-reports-macron-and-scholz-urged-zelensky-to-start-peace-negotiations/",
+      "title": "WSJ Reports Macron and Scholz Urged Zelensky to Start Peace Negotiations"
+     },
+     {
+      "fakt": "21 października 2025 r. Macron, Merz, Zełenski i inni przywódcy poparli natychmiastowe wstrzymanie walk z obecną linią frontu jako punktem wyjścia i zapowiedzieli zwiększanie nacisku na Rosję.",
+      "data": "2025-10-21",
+      "url": "https://www.elysee.fr/en/emmanuel-macron/2025/10/21/joint-statement-on-peace-for-ukraine",
+      "title": "Joint statement on peace for Ukraine."
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uważał, że interesy strukturalne (zwłaszcza niemiecki interes w zachowaniu Rosji jako mocarstwa) każą Berlinowi i Paryżowi hamować Ukrainę, tymczasem Niemcy stale zwiększały pomoc wojskową."
+    }
+   }
+  },
+  "jbs3-zly-rozejm-rozprzestrzeni-bron-jadrowa": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli USA nie zneutralizują rosyjskiego szantażu nuklearnego i Ukraina zostanie zmuszona do niekorzystnego rozejmu, dojdzie do rozprzestrzenienia broni jądrowej na świecie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest wymuszenie na Ukrainie niekorzystnego rozejmu pod rosyjskim szantażem nuklearnym. Do grudnia 2026 roku żadnego rozejmu kończącego wojnę nie zawarto.",
+   "outcomeDate": null,
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "Kushner says 'considerable' work left to end Ukraine war",
+     "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Nie zawarto rozejmu ani porozumienia kończącego wojnę; uzgadniane są tylko krótkie świąteczne przerwy w walkach.",
+      "data": "2026-12-11",
+      "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says 'considerable' work left to end Ukraine war"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs3-maly-ladunek-na-cel-wojskowy-ukrainy": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Rosja użyje broni jądrowej, to raczej będzie to mały ładunek przeciwko celowi wojskowemu na Ukrainie, a nie przeciwko Polsce.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy sposobu użycia broni jądrowej przez Rosję. Do grudnia 2026 roku Rosja jej nie użyła, więc nie ma czego porównać.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin boasts about Russia's position in Ukraine, warns West of nuclear might",
+     "url": "https://www.1news.co.nz/2026/12/11/putin-boasts-about-russias-position-in-ukraine-warns-west-of-nuclear-might/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wojna trwa, a o użyciu broni jądrowej przez Rosję nie ma mowy – Putin ogranicza się do chwalenia arsenałem i gróźb.",
+      "data": "2026-12-11",
+      "url": "https://www.1news.co.nz/2026/12/11/putin-boasts-about-russias-position-in-ukraine-warns-west-of-nuclear-might/",
+      "title": "Putin boasts about Russia's position in Ukraine, warns West of nuclear might"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs3-usa-dadza-bron-do-pokonania-rosji": {
+   "person": "jacek-bartosiak",
+   "thesis": "Amerykanie zaczną dostarczać Ukrainie broń, która ma pozwolić pokonać armię rosyjską.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po kwietniowych deklaracjach USA zaczęły przekazywać cięższe uzbrojenie, w tym od czerwca 2022 r. wyrzutnie HIMARS, w ramach dużego pakietu pomocy uchwalonego przez Kongres.",
+   "outcomeDate": "2022-06-01",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "What is HIMARS? The advanced rocket system US is sending Ukraine",
+     "url": "https://www.aljazeera.com/news/2022/6/1/what-is-himars-the-advanced-rocket-system-us-is-sending-ukraine"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec kwietnia 2022 r., po wizycie sekretarzy stanu i obrony w Kijowie, USA otwarcie mówiły o osłabieniu Rosji i szykowały wielki pakiet pomocy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA ogłosiły wysłanie wyrzutni HIMARS w pakiecie wartym 700 mln dolarów; łączna pomoc wojskowa od inwazji sięgnęła około 4,5 mld dolarów.",
+      "data": "2022-06-01",
+      "url": "https://www.aljazeera.com/news/2022/6/1/what-is-himars-the-advanced-rocket-system-us-is-sending-ukraine",
+      "title": "What is HIMARS? The advanced rocket system US is sending Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał amerykański zamiar osłabienia rosyjskich wojsk lądowych; dostawy to potwierdzają, choć USA długo ograniczały zasięg i rodzaj broni."
+    }
+   }
+  }
+ }
+}

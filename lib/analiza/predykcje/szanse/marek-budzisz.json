@@ -195,17 +195,17 @@
   ]
  },
  "mbs1-rosja-szykuje-ofensywe-zimowa": {
-  "thesis": "Rosja przygotowuje zimą (w grudniu–styczniu, ewentualnie do lutego) ofensywę, którą uważa za decydującą, opartą na masie zmobilizowanych żołnierzy.",
+  "thesis": "Rosja swoimi działaniami dyplomatycznymi i atakami przygotowuje się do zimowej ofensywy, którą uważa za decydującą.",
   "rundy": [
    {
-    "prior": 0.55,
+    "prior": 0.18,
     "priorConfidence": "srednia",
-    "priorContext": "W październiku 2022 r. Rosja prowadziła mobilizację i uderzała w ukraińską energetykę po porażkach na froncie. Część analityków spodziewała się nowej rosyjskiej ofensywy zimą lub wiosną."
+    "priorContext": "Jesienią 2022 r. Rosja cofała się pod Charkowem i Chersoniem, ogłosiła mobilizację i zaczęła uderzać w ukraińską energetykę; spekulowano o ofensywie zimą."
    },
    {
-    "prior": 0.55,
+    "prior": 0.25,
     "priorConfidence": "niska",
-    "priorContext": "W październiku 2022 r. Rosja mobilizowała około 300 tys. rezerwistów i atakowała energetykę Ukrainy, będąc w defensywie. O możliwej ofensywie zimą lub wiosną spekulowano."
+    "priorContext": "W październiku 2022 r. Rosja atakowała ukraińską energetykę, mobilizowała rezerwistów i była w defensywie pod Chersoniem."
    }
   ]
  },
@@ -315,17 +315,17 @@
   ]
  },
  "mbs1-usa-rosja-rozmowy-na-szczycie": {
-  "thesis": "Gdy zacznie się licytacja nuklearna, przywódcy Rosji i USA (Putin i najpewniej Biden) będą musieli zacząć ze sobą bezpośrednio rozmawiać.",
+  "thesis": "Putin z Bidenem pewnie będą musieli zacząć bezpośrednio rozmawiać na najwyższym szczeblu.",
   "rundy": [
    {
-    "prior": 0.12,
-    "priorConfidence": "srednia",
-    "priorContext": "Jesienią 2022 r. Rosja otwarcie mówiła o użyciu broni jądrowej, a Biden ostrzegał przed Armagedonem. Waszyngton utrzymywał kanały kontaktu niższego szczebla, ale dystansował się od spotkania z Putinem."
+    "prior": 0.07,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po aneksjach i groźbach jądrowych spekulowano o możliwym spotkaniu na G20, ale Waszyngton studził te oczekiwania i podkreślał, że nie będzie negocjował o Ukrainie bez niej."
    },
    {
-    "prior": 0.25,
-    "priorConfidence": "niska",
-    "priorContext": "W październiku 2022 r. Rosja wysyłała sygnały nuklearne, a Biden mówił o największym ryzyku od kryzysu kubańskiego. Przywódcy nie rozmawiali od początku inwazji."
+    "prior": 0.07,
+    "priorConfidence": "wysoka",
+    "priorContext": "W październiku 2022 r. po aneksjach i groźbach nuklearnych Biden nie widział powodu do spotkania z Putinem w sprawie Ukrainy. Ukraina formalnie wykluczyła negocjacje z Putinem, a front był w ruchu."
    }
   ]
  },
@@ -480,17 +480,17 @@
   ]
  },
  "mbs2-kampania-historyczna-nie-zapowiada-agresji": {
-  "thesis": "Rosyjska kampania historyczna przeciw Polsce nie jest na razie przygotowaniem nowej agresji militarnej na Polskę, Mołdawię ani inny kraj regionu, lecz próbą rozbicia sojuszu utrzymującego sankcje.",
+  "thesis": "Rosyjska kampania historyczna nie jest przygotowaniem nowej agresji militarnej na Polskę, Mołdawię ani inny kraj regionu, lecz próbą rozbicia sojuszu.",
   "rundy": [
    {
-    "prior": 0.97,
+    "prior": 0.96,
     "priorConfidence": "wysoka",
-    "priorContext": "Pod koniec 2019 r. Rosja prowadziła spór historyczny z Polską, zabiegając jednocześnie o złagodzenie sankcji. Nie mówiono o bliskich przygotowaniach do nowej agresji."
+    "priorContext": "W grudniu 2019 r. Putin kilkakrotnie oskarżał Polskę w sprawie genezy II wojny światowej. Nie było sygnałów przygotowań militarnych, a w Paryżu trwał proces normandzki."
    },
    {
-    "prior": 0.97,
+    "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "Putin w serii wystąpień oskarżał przedwojenną Polskę o współodpowiedzialność za wybuch wojny. W Donbasie trwał konflikt, a Unia właśnie przedłużała sankcje."
+    "priorContext": "W grudniu 2019 r. Putin kilkakrotnie atakował Polskę w sprawach historii II wojny światowej przed rocznicami 2020 r."
    }
   ]
  },
@@ -660,17 +660,17 @@
   ]
  },
  "mbs3-brak-przelomu-za-bidena": {
-  "thesis": "Do stycznia 2025 r., za rządów Bidena, nie będzie strategicznych rozstrzygnięć ani zwrotów w wojnie na Ukrainie.",
+  "thesis": "Do stycznia 2025 r., póki rządzi Biden, w sprawie wojny na Ukrainie zapewne nie będzie strategicznych ruchów.",
   "rundy": [
    {
-    "prior": 0.85,
+    "prior": 0.75,
     "priorConfidence": "srednia",
-    "priorContext": "Ukraińska kontrofensywa 2023 r. nie przyniosła przełomu, a pakiet pomocy utknął w Kongresie. Komentatorzy mówili o impasie."
+    "priorContext": "Pod koniec 2023 r. ukraińska kontrofensywa nie przyniosła przełomu, pakiet pomocy utknął w Kongresie, a mówiono o wojnie pozycyjnej."
    },
    {
-    "prior": 0.88,
+    "prior": 0.82,
     "priorConfidence": "srednia",
-    "priorContext": "W grudniu 2023 ukraińska kontrofensywa nie przyniosła przełomu, a pakiet pomocy dla Ukrainy utknął w Kongresie. Dominowały prognozy długiej wojny na wyczerpanie."
+    "priorContext": "W grudniu 2023 r. kontrofensywa ukraińska zawiodła, a pakiet pomocy utknął w Kongresie. Przed USA był rok wyborczy."
    }
   ]
  },
@@ -1470,17 +1470,17 @@
   ]
  },
  "mbs5-ofensywa-ukrainy-wiosna-lato-2023": {
-  "thesis": "Wiosną lub latem 2023 r. ruszy ukraińska ofensywa i znacząco wzrośnie intensywność wojny.",
+  "thesis": "Niedługo (wiosną lub latem 2023 r.) nastąpi próba znacznego zwiększenia intensywności wojny w postaci ukraińskiego uderzenia.",
   "rundy": [
    {
     "prior": 0.97,
     "priorConfidence": "wysoka",
-    "priorContext": "W maju 2023 r. kontrofensywę zapowiadano otwarcie, a Ukraina kończyła szkolenie i zbrojenie nowych brygad. Pytanie dotyczyło głównie terminu i kierunku."
+    "priorContext": "W maju 2023 r. powszechnie oczekiwano ukraińskiej kontrofensywy z użyciem nowych brygad i zachodniego sprzętu."
    },
    {
-    "prior": 0.98,
+    "prior": 0.97,
     "priorConfidence": "wysoka",
-    "priorContext": "Wiosną 2023 r. Ukraina przygotowywała nowe brygady wyposażone w zachodnie czołgi i wozy bojowe. Kontrofensywa była powszechnie oczekiwana, a Rosja budowała umocnienia."
+    "priorContext": "Wiosną 2023 r. Ukraina otrzymała zachodnie czołgi i wozy bojowe, a kontrofensywa była powszechnie zapowiadana."
    }
   ]
  },
@@ -1691,6 +1691,156 @@
     "prior": 0.08,
     "priorConfidence": "srednia",
     "priorContext": "Wybory prezydenckie w Rosji zaplanowano na marzec 2024 r. Konkurencja polityczna była praktycznie zlikwidowana, a sondaże pokazywały wysokie poparcie dla Putina mimo wojny."
+   }
+  ]
+ },
+ "mbs6-gwarancje-jak-artykul-5-malo-prawdopodobne": {
+  "thesis": "Twarde gwarancje bezpieczeństwa dla Ukrainy porównywalne z artykułem 5 są dziś mało prawdopodobne.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W rozmowach z marca 2022 omawiano gwarancje bezpieczeństwa dla Ukrainy w zamian za neutralność. Państwa NATO odmawiały wysłania wojsk i ustanowienia strefy zakazu lotów."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2022 roku w rozmowach pokojowych omawiano gwarancje bezpieczeństwa w zamian za neutralność Ukrainy. USA i NATO wykluczały jednocześnie wysłanie wojsk do walki."
+   }
+  ]
+ },
+ "mbs6-kandydat-spd-szanse-na-kanclerza": {
+  "thesis": "Kandydat SPD ma duże szanse zostać kanclerzem Niemiec, choć nie jest to jeszcze przesądzone.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "SPD zajęła pierwsze miejsce w wyborach z września 2021, a Zieloni i FDP rozpoczynały rozmowy sondażowe. Koalicja pod wodzą chadecji formalnie pozostawała możliwa."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Tydzień po wyborach do Bundestagu SPD była na pierwszym miejscu, a CDU/CSU zanotowała historycznie słaby wynik. Zieloni i FDP prowadzili rozmowy sondażowe o tym, z kim tworzyć rząd."
+   }
+  ]
+ },
+ "mbs6-kijow-nie-uzna-aneksji-krymu": {
+  "thesis": "Obecne władze w Kijowie nie zgodzą się na uznanie aneksji Krymu.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2022 trwały rozmowy rosyjsko-ukraińskie, w których Rosja żądała uznania Krymu. Władze w Kijowie publicznie odrzucały zrzeczenie się terytoriów."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja żądała uznania Krymu za rosyjski. Władze w Kijowie odrzucały to żądanie, choć w rozmowach sygnalizowały gotowość do kompromisów w innych sprawach, a Rosjanie nie zdołali zdobyć stolicy."
+   }
+  ]
+ },
+ "mbs6-madryt-wzmocnienie-wschodniej-flanki": {
+  "thesis": "Decyzje o wzmocnieniu wschodniej flanki NATO zapadną lub zostaną uruchomione na czerwcowym szczycie w Madrycie.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2022 NATO rozmieszczało dodatkowe siły na wschodzie i zapowiadało na czerwcowy szczyt w Madrycie nową koncepcję strategiczną oraz decyzje o postawie obronnej."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "NATO po inwazji przerzucało siły na wschód, a szczyt w Madrycie był zaplanowany na koniec czerwca. Przywódcy zapowiadali przegląd długofalowej postawy obronnej."
+   }
+  ]
+ },
+ "mbs6-nowe-systemy-broni-dla-ukrainy": {
+  "thesis": "Na Ukrainę będą dostarczane nowe systemy broni.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W połowie marca 2022 USA ogłosiły duży pakiet uzbrojenia, w tym drony i środki przeciwlotnicze, a sojusznicy mówili o dalszych dostawach."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W połowie marca 2022 roku USA ogłosiły duży pakiet pomocy wojskowej, obejmujący m.in. drony i systemy przeciwlotnicze. Kolejne państwa zapowiadały dostawy."
+   }
+  ]
+ },
+ "mbs6-perturbacje-w-gruzji-rosyjskie-atuty": {
+  "thesis": "W Gruzji dojdzie do perturbacji, które Rosja będzie bardzo mocno wykorzystywać.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "Na początku października 2021 Saakaszwili wrócił do Gruzji i został aresztowany, odbyły się wybory samorządowe, a kryzys polityczny między rządem a opozycją trwał."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku października 2021 roku do Gruzji wrócił i został aresztowany były prezydent Saakaszwili, tuż przed wyborami lokalnymi. Kraj od miesięcy tkwił w ostrym sporze między rządem a opozycją."
+   }
+  ]
+ },
+ "mbs6-putin-bez-korekty-pod-presja": {
+  "thesis": "Na razie Putin nie zmieni znacząco stanowiska pod presją opinii publicznej ani kręgów władzy.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Trzy tygodnie po inwazji rosyjskie postępy były wolniejsze od oczekiwań, a sankcje dotkliwe. Władze tłumiły protesty i nie było widać otwartego sprzeciwu elit."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2022 roku w Rosji tłumiono protesty i zaostrzono cenzurę, a sankcje mocno uderzyły w gospodarkę. Spekulowano o niezadowoleniu w elitach, lecz otwartego sprzeciwu niemal nie było."
+   }
+  ]
+ },
+ "mbs6-spadek-poziomu-zycia-w-unii": {
+  "thesis": "Wojna na Ukrainie, wysoka inflacja oraz drogie surowce i żywność spowodują spadek poziomu życia w Unii Europejskiej.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 inflacja w strefie euro była rekordowa, a wojna podbiła ceny gazu, ropy i zbóż. Prognozy wzrostu obniżano."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 roku inflacja w strefie euro była rekordowa, a ceny energii i żywności gwałtownie rosły po wybuchu wojny. Prognozy wzrostu dla Europy obniżano."
+   }
+  ]
+ },
+ "mbs6-ue-pomoc-i-skrocenie-okresu-przejsciowego": {
+  "thesis": "Unia Europejska będzie pomagać Ukrainie i pracować nad tym, aby okres przejściowy był możliwie krótki.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 r. Ukraina złożyła wniosek o członkostwo, UE uruchomiła pomoc finansową i wojskową, a przywódcy w Wersalu nie zgodzili się na przyspieszoną ścieżkę."
+   },
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 r. Ukraina złożyła wniosek o członkostwo, a przywódcy UE w Wersalu obiecali wsparcie i zacieśnianie więzi, bez szybkiej ścieżki."
+   }
+  ]
+ },
+ "mbs6-ukraina-bez-czlonkostwa-w-nato": {
+  "thesis": "Członkostwo Ukrainy w NATO jest niemożliwe w dającej się przewidzieć perspektywie.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2022 przywódcy NATO wykluczali szybkie przyjęcie Ukrainy, a Zełenski publicznie przyznawał, że kraj nie zostanie przyjęty."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Kilka dni wcześniej prezydent Zełenski publicznie przyznał, że Ukraina nie może liczyć na wejście do NATO. Sojusz od 2008 roku nie wyznaczył jej żadnej ścieżki członkostwa."
    }
   ]
  }

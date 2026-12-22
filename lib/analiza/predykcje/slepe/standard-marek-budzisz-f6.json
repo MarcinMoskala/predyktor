@@ -1,0 +1,413 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [],
+ "oceny": {
+  "mbs6-kandydat-spd-szanse-na-kanclerza": {
+   "person": "marek-budzisz",
+   "thesis": "Kandydat SPD ma duże szanse zostać kanclerzem Niemiec, choć nie jest to jeszcze przesądzone.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "8 grudnia 2021 r. Bundestag wybrał Olafa Scholza z SPD na kanclerza 395 głosami.",
+   "outcomeDate": "2021-12-08",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Olaf Scholz mit 395 Stimmen zum Bundeskanzler gewählt",
+     "url": "https://www.bundestag.de/dokumente/textarchiv/2021/kw49-de-kanzlerwahl-870142"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po wyborach 26 września 2021 r. SPD była pierwsza, a rozmowy zmierzały ku koalicji z Zielonymi i FDP, więc Scholz był wyraźnym faworytem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Bundestag wybrał Olafa Scholza na kanclerza: 395 głosów za, 303 przeciw.",
+      "data": "2021-12-08",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2021/kw49-de-kanzlerwahl-870142",
+      "title": "Olaf Scholz mit 395 Stimmen zum Bundeskanzler gewählt"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor zauważył, że wygrana partii nie przesądza o kanclerstwie; SPD zbudowała jednak koalicję z Zielonymi i FDP."
+    }
+   }
+  },
+  "mbs6-perturbacje-w-gruzji-rosyjskie-atuty": {
+   "person": "marek-budzisz",
+   "thesis": "W Gruzji dojdzie do perturbacji, które Rosja będzie bardzo mocno wykorzystywać.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Gruzja weszła w głęboki kryzys polityczny: po wyborach z października 2024 r. rząd 28 listopada 2024 r. wstrzymał starania o rozmowy akcesyjne z UE do 2028 r., co wywołało masowe protesty. Rosja w maju 2023 r. zniosła wizy i zakaz lotów dla Gruzji, a w listopadzie 2024 r. Putin chwalił gruzińskie władze; skala rosyjskiego wykorzystywania sytuacji jest jednak trudna do zmierzenia, a stosunków dyplomatycznych nie przywrócono.",
+   "outcomeDate": "2024-11-28",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Georgia is suspending its EU integration process",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2024-11-29/georgia-suspending-its-eu-integration-process"
+    },
+    {
+     "title": "'Another provocation!': Georgia balks as Russia ends visa regime",
+     "url": "https://www.aljazeera.com/news/2023/5/10/another-provocation-georgia-balks-as-russia-ends-visa-regime"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "niska",
+   "priorContext": "Na początku października 2021 r., po aresztowaniu Saakaszwilego i spornych wyborach lokalnych, Gruzja była w ostrym kryzysie politycznym, więc dalsze wstrząsy wydawały się bardzo prawdopodobne; mniej pewne było, jak mocno wykorzysta je Rosja.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "28 listopada 2024 r. rząd ogłosił, że do 2028 r. nie rozpocznie rozmów akcesyjnych z UE; tysiące osób protestowały. Tego samego dnia Putin wyraził podziw dla odwagi gruzińskich władz.",
+      "data": "2024-11-28",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2024-11-29/georgia-suspending-its-eu-integration-process",
+      "title": "Georgia is suspending its EU integration process"
+     },
+     {
+      "fakt": "10 maja 2023 r. Putin zniósł wizy dla obywateli Gruzji i zakaz bezpośrednich lotów z 2019 r.",
+      "data": "2023-05-10",
+      "url": "https://www.aljazeera.com/news/2023/5/10/another-provocation-georgia-balks-as-russia-ends-visa-regime",
+      "title": "'Another provocation!': Georgia balks as Russia ends visa regime"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał, że rządzące Gruzińskie Marzenie nie zamierza realizować porozumienia z UE o stabilizacji politycznej, i rząd rzeczywiście później oddalił się od Unii."
+    }
+   }
+  },
+  "mbs6-putin-bez-korekty-pod-presja": {
+   "person": "marek-budzisz",
+   "thesis": "Na razie Putin nie zmieni znacząco stanowiska pod presją opinii publicznej ani kręgów władzy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W pierwszych miesiącach wojny Putin nie ustąpił: 12 kwietnia 2022 r. ogłosił, że rozmowy z Ukrainą znalazły się w ślepym zaułku, i bronił decyzji o wojnie. Zmiana kierunku natarcia na Donbas wynikała z porażek na froncie.",
+   "outcomeDate": "2022-04-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia, Ukraine peace talks at 'dead end,' Putin says",
+     "url": "https://www.upi.com/Top_News/World-News/2022/04/12/Russia-Ukraine-peace-talks-at-dead-end-Putin-says/7221649760734/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r. władza tłumiła protesty, a sondaże pokazywały wysokie poparcie, więc szybka zmiana kursu pod presją wewnętrzną uchodziła za mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Putin ogłosił, że rozmowy pokojowe są w „ślepym zaułku”, i powiedział, że wojna była nieunikniona.",
+      "data": "2022-04-12",
+      "url": "https://www.upi.com/Top_News/World-News/2022/04/12/Russia-Ukraine-peace-talks-at-dead-end-Putin-says/7221649760734/",
+      "title": "Russia, Ukraine peace talks at 'dead end,' Putin says"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na efekt gromadzenia się wokół flagi i brak przesłanek do nacisku; nacisk taki rzeczywiście nie wpłynął na Kreml."
+    }
+   }
+  },
+  "mbs6-madryt-wzmocnienie-wschodniej-flanki": {
+   "person": "marek-budzisz",
+   "thesis": "Decyzje o wzmocnieniu wschodniej flanki NATO zapadną lub zostaną uruchomione na czerwcowym szczycie w Madrycie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na szczycie w Madrycie w czerwcu 2022 r. sojusznicy zdecydowali o dodatkowych siłach na wschodniej flance, możliwości rozbudowy grup bojowych do brygad i nowym modelu sił NATO.",
+   "outcomeDate": "2022-06-29",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Madrid 2022 Decisions: Strengthening NATO's Eastern Flank",
+     "url": "https://www.nato.int/en/what-we-do/deterrence-and-defence/strengthening-natos-eastern-flank"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r. szczyt w Madrycie był już zaplanowany i powszechnie oczekiwano, że wzmocni wschodnią flankę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W Madrycie NATO zgodziło się wysłać dodatkowe siły na wschodnią flankę, w razie potrzeby powiększać grupy bojowe do brygad i przyjęło nowy model sił.",
+      "data": "2022-06-29",
+      "url": "https://www.nato.int/en/what-we-do/deterrence-and-defence/strengthening-natos-eastern-flank",
+      "title": "Madrid 2022 Decisions: Strengthening NATO's Eastern Flank"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że rosyjska inwazja zmusza do przejścia na realne odstraszanie; tak uzasadniono decyzje w Madrycie."
+    }
+   }
+  },
+  "mbs6-spadek-poziomu-zycia-w-unii": {
+   "person": "marek-budzisz",
+   "thesis": "Wojna na Ukrainie, wysoka inflacja oraz drogie surowce i żywność spowodują spadek poziomu życia w Unii Europejskiej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2022 r. płace realne w UE spadły o 3,7%, a realny dochód do dyspozycji gospodarstw domowych na mieszkańca o 0,8%, co było pierwszym spadkiem od 2013 r. Obywatele UE realnie odczuli pogorszenie sytuacji materialnej w okresie wysokich cen energii i żywności.",
+   "outcomeDate": "2022",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Labour market and wage developments in Europe 2023: Wages and labour costs developments in the EU and its Member States - Recent developments and prospects for real wages and purchasing power",
+     "url": "https://op.europa.eu/webpub/empl/lmwd-annual-review-report-2023/chapter2/real-wages-and-purchasing-power.html"
+    },
+    {
+     "title": "Household saving: one eighth of disposable income in 2022",
+     "url": "https://ec.europa.eu/eurostat/de/web/products-eurostat-news/w/ddn-20231122-1"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r. inflacja w strefie euro była już rekordowo wysoka, a po inwazji Rosji na Ukrainę gwałtownie podrożały gaz, ropa i zboża. Powszechnie oczekiwano, że uderzy to w siłę nabywczą gospodarstw domowych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Płace realne w UE spadły w 2022 r. o 3,7%; w III kwartale 2022 r. spadek rok do roku sięgnął rekordowych 5,1%.",
+      "data": "2023",
+      "url": "https://op.europa.eu/webpub/empl/lmwd-annual-review-report-2023/chapter2/real-wages-and-purchasing-power.html",
+      "title": "Labour market and wage developments in Europe 2023: Wages and labour costs developments in the EU and its Member States - Recent developments and prospects for real wages and purchasing power"
+     },
+     {
+      "fakt": "Realny skorygowany dochód do dyspozycji gospodarstw domowych na mieszkańca w UE obniżył się w 2022 r. o 0,8%.",
+      "data": "2023-11-22",
+      "url": "https://ec.europa.eu/eurostat/de/web/products-eurostat-news/w/ddn-20231122-1",
+      "title": "Household saving: one eighth of disposable income in 2022"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na inflację oraz drożejące surowce energetyczne i żywność po wybuchu wojny, a właśnie wysoka inflacja wyprzedziła wzrost płac i obniżyła dochody realne."
+    }
+   }
+  },
+  "mbs6-nowe-systemy-broni-dla-ukrainy": {
+   "person": "marek-budzisz",
+   "thesis": "Na Ukrainę będą dostarczane nowe systemy broni.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Zachód dostarczył Ukrainie nowe rodzaje broni, m.in. w czerwcu 2022 r. dotarły amerykańskie wyrzutnie HIMARS.",
+   "outcomeDate": "2022-06-23",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Kyiv says US precision artillery systems arrive in Ukraine",
+     "url": "https://www.aljazeera.com/news/2022/6/23/kyiv-says-us-precision-artillery-systems-arrived-in-ukraine"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "16 marca 2022 r. USA zapowiedziały m.in. amunicję krążącą i systemy przeciwlotnicze, więc dalsze dostawy były niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Minister obrony Ukrainy potwierdził dostawę amerykańskich systemów HIMARS.",
+      "data": "2022-06-23",
+      "url": "https://www.aljazeera.com/news/2022/6/23/kyiv-says-us-precision-artillery-systems-arrived-in-ukraine",
+      "title": "Kyiv says US precision artillery systems arrive in Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs6-gwarancje-jak-artykul-5-malo-prawdopodobne": {
+   "person": "marek-budzisz",
+   "thesis": "Twarde gwarancje bezpieczeństwa dla Ukrainy porównywalne z artykułem 5 są dziś mało prawdopodobne.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Takich gwarancji nie udzielono ani w 2022 r., ani później. Zapowiedziane w 2026 r. gwarancje mają zacząć działać dopiero po wejściu w życie rozejmu, którego do grudnia 2026 r. nie było.",
+   "outcomeDate": "2022",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Determined to accelerate progress to peace : Statement of the co-chairs of the Coalition of the Willing",
+     "url": "https://www.elysee.fr/en/emmanuel-macron/2026/07/13/determined-to-accelerate-progress-to-peace-statement-of-the-co-chairs-of-the-coalition-of-the-willing"
+    },
+    {
+     "title": "Ukraine's Zelenskyy abandons hopes of joining NATO ahead of peace talks",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraines-zelenskyy-abandons-hopes-joining-nato-peace-talks-rcna249106"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r. USA i NATO jednoznacznie odmawiały bezpośredniego udziału w wojnie, choć w rozmowach w Stambule omawiano model gwarancji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Koalicja chętnych potwierdziła, że gwarancje bezpieczeństwa zostaną uruchomione dopiero po wejściu w życie rozejmu.",
+      "data": "2026-07-13",
+      "url": "https://www.elysee.fr/en/emmanuel-macron/2026/07/13/determined-to-accelerate-progress-to-peace-statement-of-the-co-chairs-of-the-coalition-of-the-willing",
+      "title": "Determined to accelerate progress to peace : Statement of the co-chairs of the Coalition of the Willing"
+     },
+     {
+      "fakt": "W grudniu 2025 r. Zełenski nadal domagał się prawnie wiążących gwarancji w zamian za rezygnację z NATO.",
+      "data": "2025-12-14",
+      "url": "https://www.nbcnews.com/world/ukraine/ukraines-zelenskyy-abandons-hopes-joining-nato-peace-talks-rcna249106",
+      "title": "Ukraine's Zelenskyy abandons hopes of joining NATO ahead of peace talks"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał brak woli w USA i Europie, a państwa Zachodu rzeczywiście takich zobowiązań nie podjęły w czasie wojny."
+    }
+   }
+  },
+  "mbs6-kijow-nie-uzna-aneksji-krymu": {
+   "person": "marek-budzisz",
+   "thesis": "Obecne władze w Kijowie nie zgodzą się na uznanie aneksji Krymu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Władze Ukrainy nie uznały aneksji Krymu, także pod naciskiem USA: 22 kwietnia 2025 r. Zełenski odrzucił taką możliwość, powołując się na konstytucję.",
+   "outcomeDate": "2025-04-22",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Zelensky rules out recognizing Crimea as Russian, warns against playing into Putin's 'game'",
+     "url": "https://kyivindependent.com/zelensky-rules-out-recognizing-crimea-as-russian-warns-against-legitimizing-putins-game/"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r. w rozmowach rosyjsko-ukraińskich uznanie Krymu było żądaniem Rosji, które Kijów odrzucał, proponując najwyżej odłożenie sprawy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zełenski wykluczył uznanie Krymu za rosyjski, mówiąc, że naruszałoby to konstytucję.",
+      "data": "2025-04-22",
+      "url": "https://kyivindependent.com/zelensky-rules-out-recognizing-crimea-as-russian-warns-against-legitimizing-putins-game/",
+      "title": "Zelensky rules out recognizing Crimea as Russian, warns against playing into Putin's 'game'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał Krym za punkt, w którym porozumienie jest niemożliwe; tak się okazało w kolejnych latach."
+    }
+   }
+  },
+  "mbs6-ukraina-bez-czlonkostwa-w-nato": {
+   "person": "marek-budzisz",
+   "thesis": "Członkostwo Ukrainy w NATO jest niemożliwe w dającej się przewidzieć perspektywie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do grudnia 2026 r. Ukraina nie weszła do NATO, a sojusznicy pozostawali podzieleni. W grudniu 2025 r. Zełenski oświadczył, że jest gotów zrezygnować z członkostwa w zamian za gwarancje.",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine's Zelenskyy abandons hopes of joining NATO ahead of peace talks",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraines-zelenskyy-abandons-hopes-joining-nato-peace-talks-rcna249106"
+    },
+    {
+     "title": "Give Donbas, take NATO seat: Could new US pitch work for Ukraine, Russia?",
+     "url": "https://www.aljazeera.com/news/2026/11/15/give-donbas-take-nato-seat-could-new-us-pitch-work-for-ukraine-russia"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r. NATO nie planowało przyjęcia kraju w stanie wojny, a sam Zełenski przyznawał, że Ukraina nie wejdzie szybko do Sojuszu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zełenski ogłosił gotowość rezygnacji z dążenia do NATO w zamian za gwarancje, wskazując na brak poparcia części partnerów z USA i Europy.",
+      "data": "2025-12-14",
+      "url": "https://www.nbcnews.com/world/ukraine/ukraines-zelenskyy-abandons-hopes-joining-nato-peace-talks-rcna249106",
+      "title": "Ukraine's Zelenskyy abandons hopes of joining NATO ahead of peace talks"
+     },
+     {
+      "fakt": "W listopadzie 2026 r. Ukraina nadal nie była członkiem, a państwa NATO były podzielone co do jej przyjęcia w czasie wojny.",
+      "data": "2026-11-15",
+      "url": "https://www.aljazeera.com/news/2026/11/15/give-donbas-take-nato-seat-could-new-us-pitch-work-for-ukraine-russia",
+      "title": "Give Donbas, take NATO seat: Could new US pitch work for Ukraine, Russia?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał sprzeciw Niemiec, Francji i Holandii; członkostwo zablokował brak zgody, choć później decydujący stał się sprzeciw USA."
+    }
+   }
+  },
+  "mbs6-ue-pomoc-i-skrocenie-okresu-przejsciowego": {
+   "person": "marek-budzisz",
+   "thesis": "Unia Europejska będzie pomagać Ukrainie i pracować nad jak najkrótszym okresem przejściowym, choć samo członkostwo nie przyjdzie szybko.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "UE uruchomiła dla Ukrainy pożyczkę 90 mld euro na lata 2026–2027, z pierwszą wypłatą w czerwcu 2026 r., a 15 czerwca 2026 r. otworzyła pierwszy klaster negocjacji akcesyjnych. Członkiem Ukraina wciąż nie jest.",
+   "outcomeDate": "2026-06-15",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "The Ukraine Support Loan and EU military & defence support to Ukraine",
+     "url": "https://www.eeas.europa.eu/node/465550_nb"
+    },
+    {
+     "title": "EU and Ukraine open first accession negotiations cluster",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/eu-and-ukraine-open-first-accession-negotiations-cluster_en"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r. Ukraina właśnie złożyła wniosek o członkostwo, a UE deklarowała pomoc, lecz wiele stolic odrzucało przyspieszoną akcesję.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "UE przyznała Ukrainie pożyczkę 90 mld euro (30 mld na budżet, 60 mld na obronę), z pierwszą wypłatą w czerwcu 2026 r.",
+      "data": "2026-07-01",
+      "url": "https://www.eeas.europa.eu/node/465550_nb",
+      "title": "The Ukraine Support Loan and EU military & defence support to Ukraine"
+     },
+     {
+      "fakt": "UE i Ukraina otworzyły pierwszy klaster negocjacji akcesyjnych („podstawy”).",
+      "data": "2026-06-18",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/eu-and-ukraine-open-first-accession-negotiations-cluster_en",
+      "title": "EU and Ukraine open first accession negotiations cluster"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na złożoność członkostwa i wymóg zgody państw; negocjacje rzeczywiście długo blokowały Węgry."
+    }
+   }
+  }
+ }
+}

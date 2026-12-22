@@ -1,0 +1,312 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "kw-td-rozwarstwienie-miedzy-prowincjami-chin",
+   "wzorzec": "kierunek-niezgodny",
+   "ocena": "kierunek-niezgodny",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "lss5-eskalacja-i-pobor-synow-rolnikow": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeżeli dojdzie do takiej eskalacji w stosunkach międzynarodowych, rolnicy i ich synowie będą powołani do wojska.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź dotyczy sytuacji, w której eskalacja wciąga Polskę w wojnę, a do tego nie doszło. Obowiązkowa służba wojskowa pozostaje zawieszona, a w listopadzie 2025 roku szef MON mówił, że nie widzi potrzeby jej przywracania.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Kosiniak-Kamysz w Zakopanem: „Nie widzę potrzeby przywracania obowiązkowej służby wojskowej”",
+     "url": "https://www.radiokrakow.pl/aktualnosci/nowy-sacz/podhale/kosiniak-kamysz-w-zakopanem-nie-widze-potrzeby-przywracania-obowiazkowej-sluzby-wojskowej"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Szef MON Władysław Kosiniak-Kamysz oświadczył, że nie widzi dziś potrzeby odmrażania obowiązkowej służby wojskowej; pozostaje ona zawieszona.",
+      "data": "2025-11-26",
+      "url": "https://www.radiokrakow.pl/aktualnosci/nowy-sacz/podhale/kosiniak-kamysz-w-zakopanem-nie-widze-potrzeby-przywracania-obowiazkowej-sluzby-wojskowej",
+      "title": "Kosiniak-Kamysz w Zakopanem: „Nie widzę potrzeby przywracania obowiązkowej służby wojskowej”"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss5-tanie-paliwo-prad-gaz-po-przejeciu-wladzy": {
+   "person": "leszek-sykulski",
+   "thesis": "Gdyby Bezpieczna Polska lub koalicja Głos Silnej Polski doszła do władzy, w pierwszych 100 dniach rządu przyniosłoby to radykalną zmianę: tanie paliwo, prąd i gaz.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem było objęcie władzy przez Bezpieczną Polskę lub koalicję Głos Silnej Polski, a tak się nie stało. W wyborach europejskich w czerwcu 2024 roku komitet Głos Silnej Polski zdobył 0,02% głosów (2167).",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Wyniki ze wszystkich obwodów: KO: 37,06%, PiS 36,16% – Radio Kraków",
+     "url": "https://www.radiokrakow.pl/aktualnosci/wyniki-ze-wszystkich-obwodow-ko-37-06-pis-36-16/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W wyborach do Parlamentu Europejskiego w 2024 roku KWW Głos Silnej Polski uzyskał 0,02% głosów (2167), daleko poniżej pozostałych komitetów, które zdobyły mandaty.",
+      "data": "2024",
+      "url": "https://www.radiokrakow.pl/aktualnosci/wyniki-ze-wszystkich-obwodow-ko-37-06-pis-36-16/",
+      "title": "Wyniki ze wszystkich obwodów: KO: 37,06%, PiS 36,16% – Radio Kraków"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss5-wielka-wojna-z-iranem-kwestia-czasu": {
+   "person": "leszek-sykulski",
+   "thesis": "Wybuch wielkiej wojny Izraela, lub koalicji z Izraelem, przeciw Iranowi to tylko kwestia czasu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Izrael zaatakował Iran 13 czerwca 2025 r. (12-dniowa wojna, do której na krótko włączyły się USA), a 28 lutego 2026 r. Izrael i USA rozpoczęły wspólny atak na Iran.",
+   "outcomeDate": "2025-06-13",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Nine months after 12-day war, US, Israel seek to topple Iran’s leaders",
+     "url": "https://www.aljazeera.com/amp/editorial/2026/2/28/nine-months-after-12-day-war-us-israel-seek-to-topple-irans-leaders"
+    },
+    {
+     "title": "US, Israel launch attack on Iran, explosions in Israel, Arab states",
+     "url": "https://www.aljazeera.com/news/2026/2/28/explosions-in-downtown-tehran-smoke-seen-rising"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2024 r. trwała wojna w Gazie i starcia z Hezbollahem, ale bezpośredniej wojny z Iranem jeszcze nie było, a USA i Iran wyraźnie starały się jej unikać.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "13 czerwca 2025 r. Izrael zaatakował Iran, USA zbombardowały obiekty jądrowe; wojna trwała 12 dni.",
+      "data": "2025-06-13",
+      "url": "https://www.aljazeera.com/amp/editorial/2026/2/28/nine-months-after-12-day-war-us-israel-seek-to-topple-irans-leaders",
+      "title": "Nine months after 12-day war, US, Israel seek to topple Iran’s leaders"
+     },
+     {
+      "fakt": "28 lutego 2026 r. USA i Izrael rozpoczęły wspólną operację wojskową przeciw Iranowi.",
+      "data": "2026-02-28",
+      "url": "https://www.aljazeera.com/news/2026/2/28/explosions-in-downtown-tehran-smoke-seen-rising",
+      "title": "US, Israel launch attack on Iran, explosions in Israel, Arab states"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss5-po-wojnie-z-iranem-zwrot-usa-ku-rosji": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli dojdzie do wielkiej wojny z Iranem z udziałem USA lub Izraela, Stany Zjednoczone przewartościują relacje z Rosją i będą ograniczać swoją obecność na wschodniej flance NATO.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do wojny z Iranem doszło. USA ograniczyły siły w Rumunii (październik 2025 r.), w 2026 r. czasowo zwolniły część rosyjskiej ropy z sankcji i wstrzymały rotację brygady do Polski. Wstrzymanie okazało się jednak przejściowe (w lipcu zapowiedziano powrót wojsk, a we wrześniu mówiono o stałej bazie), więc zapowiadane zwinięcie obecności na wschodniej flance nastąpiło tylko częściowo.",
+   "outcomeDate": "2026",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "The US draws down some troops on NATO’s eastern flank",
+     "url": "https://www.militarytimes.com/global/europe/2025/10/29/the-us-draws-down-some-troops-on-natos-eastern-flank/"
+    },
+    {
+     "title": "Trump Says Will Waive Some Oil Sanctions as Iran War Roils Markets",
+     "url": "https://www.kyivpost.com/amp/post/71581"
+    },
+    {
+     "title": "Pentagon stuns by pulling thousands of troops from Eastern Europe",
+     "url": "https://theweek.com/uk/politics/pentagon-poland-troops-germany-redeploy-withdraw"
+    },
+    {
+     "title": "Trump touts plan for new Poland base as Pentagon weighs Europe troop cuts",
+     "url": "https://www.stripes.com/theaters/europe/2026-09-18/trump-poland-base-europe-troop-cuts-22887147.html"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2024 r. USA utrzymywały wzmocnioną obecność na wschodniej flance i ostro przeciwstawiały się Rosji, a wynik wyborów prezydenckich był niepewny. Choć liczono się z ociepleniem wobec Rosji w razie wygranej Trumpa, wiązanie go z wojną z Iranem nie było powszechnym oczekiwaniem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W październiku 2025 r. ogłoszono ograniczenie sił USA w Rumunii do ok. 1000 żołnierzy (w kwietniu było ich ponad 1700) bez zastąpienia odchodzącej brygady.",
+      "data": "2025-10-29",
+      "url": "https://www.militarytimes.com/global/europe/2025/10/29/the-us-draws-down-some-troops-on-natos-eastern-flank/",
+      "title": "The US draws down some troops on NATO’s eastern flank"
+     },
+     {
+      "fakt": "W czasie wojny z Iranem, po rozmowie z Putinem, Trump zapowiedział czasowe zniesienie części sankcji naftowych.",
+      "data": "2026",
+      "url": "https://www.kyivpost.com/amp/post/71581",
+      "title": "Trump Says Will Waive Some Oil Sanctions as Iran War Roils Markets"
+     },
+     {
+      "fakt": "W maju 2026 r. Pentagon wstrzymał rozpoczęte już przerzucanie ok. 4000 żołnierzy do Polski w ramach szerszej redukcji sił w Europie.",
+      "data": "2026-05-21",
+      "url": "https://theweek.com/uk/politics/pentagon-poland-troops-germany-redeploy-withdraw",
+      "title": "Pentagon stuns by pulling thousands of troops from Eastern Europe"
+     },
+     {
+      "fakt": "We wrześniu 2026 r. Trump mówił o bliskim porozumieniu w sprawie nowej stałej bazy wojsk lądowych USA w Polsce, a Pentagon rozważał usunięcie ok. 25 tys. żołnierzy z Europy.",
+      "data": "2026-09-18",
+      "url": "https://www.stripes.com/theaters/europe/2026-09-18/trump-poland-base-europe-troop-cuts-22887147.html",
+      "title": "Trump touts plan for new Poland base as Pentagon weighs Europe troop cuts"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na przesunięcie priorytetów USA ku Bliskiemu Wschodowi i pragmatyzm Trumpa; cięcia w 2026 r. wiązano głównie z gniewem Trumpa na europejskich sojuszników za brak wsparcia w wojnie z Iranem."
+    }
+   }
+  },
+  "lss5-cpk-latwym-celem-dla-przeciwnika": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeżeli Centralny Port Komunikacyjny powstanie, Polska zyska w nim dodatkowy i łatwy cel dla potencjalnego przeciwnika.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Teza dotyczy lotniska, które dopiero ma powstać. Według stanu z listopada 2026 roku otwarcie planowane jest na koniec 2032 roku.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Port Polska: Poland's bid to challenge the major European hubs",
+     "url": "https://www.air-journal.fr/en/2026-11-15-port-polska-polands-bid-to-challenge-the-major-european-hubs-5280910.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Port Polska (CPK) jest wciąż na etapie przygotowania kontraktów budowlanych i finansowania, a otwarcie planowane jest na koniec 2032 roku.",
+      "data": "2026-11-15",
+      "url": "https://www.air-journal.fr/en/2026-11-15-port-polska-polands-bid-to-challenge-the-major-european-hubs-5280910.html",
+      "title": "Port Polska: Poland's bid to challenge the major European hubs"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss5-brytyjskie-dywizje-nie-przyjda-z-pomoca": {
+   "person": "leszek-sykulski",
+   "thesis": "W razie wojny Polski z Rosją i Białorusią brytyjskie dywizje pancerne i zmechanizowane nie przybędą Polsce z pomocą.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Wojny Polski z Rosją i Białorusią do grudnia 2026 r. nie było, więc nie da się sprawdzić, czy brytyjskie dywizje przybyłyby z pomocą.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "lss5-rosja-nie-uderzy-na-polske": {
+   "person": "leszek-sykulski",
+   "thesis": "Rosja nie planuje uderzenia na Polskę i go nie dokona.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do 22 grudnia 2026 r. Rosja nie przeprowadziła zbrojnego ataku na Polskę, ale dochodziło do naruszeń: 10 września 2025 r. polskie i sojusznicze samoloty strącały rosyjskie drony nad Polską, a 20 listopada 2026 r. rząd mówił o celowej prowokacji po upadku na terytorium Polski rosyjskich obiektów. Teza nie ma terminu, więc sprawa pozostaje otwarta.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Airspace Violation Repelled: Poland's Procedures Prove Effective",
+     "url": "https://www.gov.pl/web/primeminister/airspace-violation-repelled-polands-procedures-prove-effective"
+    },
+    {
+     "title": "Poland condemns Russian ‘provocation’ after airspace violations",
+     "url": "https://aljazeera.com/news/2026/11/20/poland-condemns-russian-provocation-after-airspace-violations"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2022 r. Rosja była związana wojną na Ukrainie, a bezpośredni atak na państwo NATO uchodził za bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 września 2025 r. rosyjskie drony weszły w polską przestrzeń powietrzną (ponad tuzin obiektów na radarach); te stanowiące zagrożenie zestrzelono.",
+      "data": "2025-09-10",
+      "url": "https://www.gov.pl/web/primeminister/airspace-violation-repelled-polands-procedures-prove-effective",
+      "title": "Airspace Violation Repelled: Poland's Procedures Prove Effective"
+     },
+     {
+      "fakt": "20 listopada 2026 r. na terytorium Polski spadły rosyjskie obiekty, prawdopodobnie dwa pociski i dron; premier nazwał to celową prowokacją, bez doniesień o ofiarach w Polsce.",
+      "data": "2026-11-20",
+      "url": "https://aljazeera.com/news/2026/11/20/poland-condemns-russian-provocation-after-airspace-violations",
+      "title": "Poland condemns Russian ‘provocation’ after airspace violations"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss5-rosyjska-bron-jadrowa-na-bialorusi": {
+   "person": "leszek-sykulski",
+   "thesis": "Rosyjska taktyczna broń jądrowa wkrótce zostanie rozmieszczona na Białorusi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "25 maja 2023 r. ministrowie obrony Rosji i Białorusi podpisali dokumenty o rozmieszczeniu broni, a 16 czerwca 2023 r. Putin ogłosił, że pierwsze taktyczne głowice jądrowe są już na Białorusi. Stało się to około dziewięciu miesięcy po prognozie.",
+   "outcomeDate": "2023-06-16",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Russian nuclear weapons are already in Belarus",
+     "url": "https://pravda.com.ua/eng/news/2023/06/16/7407202/"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2022 r. Białoruś po referendum z lutego 2022 r. nie miała już w konstytucji zapisu o statusie bezatomowym, a Rosja mówiła o przekazaniu systemów zdolnych do przenoszenia głowic, ale nie zapowiadała jeszcze ich rozmieszczenia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "16 czerwca 2023 r. Putin oświadczył, że pierwsze głowice jądrowe dostarczono na Białoruś i że przekazywanie zakończy się do końca roku.",
+      "data": "2023-06-16",
+      "url": "https://pravda.com.ua/eng/news/2023/06/16/7407202/",
+      "title": "Putin claims Russian nuclear weapons are already in Belarus"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

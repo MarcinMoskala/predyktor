@@ -210,17 +210,17 @@
   ]
  },
  "pj-brak-natychmiastowego-spadku-cen-ropy": {
-  "thesis": "Ceny ropy nie spadną od razu po 17 września 2023 r.; silniejsza korekta może przyjść dopiero w IV kwartale.",
+  "thesis": "Ropa na razie raczej nie stanieje, choć niedługo może się to zdarzyć.",
   "rundy": [
    {
-    "prior": 0.62,
-    "priorConfidence": "srednia",
-    "priorContext": "W połowie września 2023 r. ropa Brent kosztowała około 94 dolarów, najwięcej od listopada 2022 r. Arabia Saudyjska i Rosja przedłużyły dobrowolne ograniczenia podaży do końca roku, a część banków mówiła o możliwych 100 dolarach."
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "We wrześniu 2023 r. Brent przekroczył 90 dolarów po przedłużeniu cięć saudyjskich i rosyjskich do końca roku. Wielu analityków mówiło o możliwych 100 dolarach."
    },
    {
-    "prior": 0.62,
+    "prior": 0.7,
     "priorConfidence": "srednia",
-    "priorContext": "W połowie września 2023 r. ropa Brent kosztowała około 94 dolarów, najwięcej od listopada 2022 r. Na początku miesiąca Arabia Saudyjska i Rosja przedłużyły cięcia do końca roku, a analitycy coraz częściej mówili o 100 dolarach, choć ostrzegali też przed korektą."
+    "priorContext": "We wrześniu 2023 r. Brent przekraczał 90 dolarów po przedłużeniu cięć przez Arabię Saudyjską i Rosję, a część analityków spodziewała się 100 dolarów, inni korekty."
    }
   ]
  },
@@ -1785,17 +1785,17 @@
   ]
  },
  "pj-jesienne-oslabienie-kursu-juana": {
-  "thesis": "Jesienią 2023 r. juan bardzo prawdopodobnie się osłabi, bo Chiny będą chciały poprawić eksport.",
+  "thesis": "Raczej należy liczyć się z tym, że jesienią 2023 r. juan się osłabi, co może uderzyć w Rosję.",
   "rundy": [
    {
-    "prior": 0.49,
-    "priorConfidence": "niska",
-    "priorContext": "W połowie sierpnia 2023 r. za dolara płacono ponad 7,2 juana, blisko minimum z jesieni 2022 r. Rynek liczył się z dalszym osłabieniem, ale chińskie władze wyraźnie dawały znać, że nie chcą szybkiego spadku waluty."
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "Juan słabł od początku 2023 r. wobec dolara z powodu rozczarowującego ożywienia w Chinach i różnicy stóp, a bank centralny Chin coraz aktywniej bronił kursu."
    },
    {
-    "prior": 0.52,
+    "prior": 0.3,
     "priorConfidence": "srednia",
-    "priorContext": "W sierpniu 2023 r. za dolara płacono około 7,24 juana, blisko najsłabszego poziomu od listopada 2022 r. Chiński eksport spadał w tempie dwucyfrowym, a bank centralny luzował politykę, ale jednocześnie ustalał kursy dzienne mocniejsze od rynkowych, by hamować osłabienie."
+    "priorContext": "W sierpniu 2023 r. juan był słaby wobec dolara z powodu kłopotów chińskiej gospodarki, a władze sygnalizowały obronę kursu."
    }
   ]
  },
@@ -1860,17 +1860,17 @@
   ]
  },
  "pj-kolejna-fala-mobilizacji-w-rosji": {
-  "thesis": "W Rosji jeszcze w 2023 r. należy się spodziewać kolejnej fali powszechnej mobilizacji.",
+  "thesis": "Spodziewałbym się, że w 2023 r. może jeszcze nastąpić kolejna fala powszechnej mobilizacji.",
   "rundy": [
    {
-    "prior": 0.18,
-    "priorConfidence": "srednia",
-    "priorContext": "Latem 2023 r. Rosja uzupełniała armię głównie żołnierzami kontraktowymi, a Kreml zapewniał, że nowej mobilizacji nie planuje. Część analityków dopuszczała ją z powodu ukraińskiej kontrofensywy, lecz władze miały przed sobą wybory prezydenckie."
+    "prior": 0.06,
+    "priorConfidence": "wysoka",
+    "priorContext": "Latem 2023 r. Rosja werbowała dużo żołnierzy kontraktowych, a władze zapewniały, że nowej mobilizacji nie będzie; przed wyborami prezydenckimi byłaby politycznie kosztowna."
    },
    {
-    "prior": 0.2,
-    "priorConfidence": "srednia",
-    "priorContext": "Latem 2023 r. rosyjskie władze zapewniały, że nowa mobilizacja nie jest potrzebna, i werbowały ochotników wysokim żołdem. Jednocześnie wprowadzono elektroniczne wezwania, a mobilizacja z września 2022 r. wcześniej skłoniła do wyjazdu setki tysięcy ludzi."
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "W połowie 2023 r. Rosja prowadziła intensywny nabór ochotników na kontrakty, a władze zaprzeczały planom nowej fali mobilizacji. Na marzec 2024 r. przypadały wybory prezydenckie."
    }
   ]
  },
@@ -5580,17 +5580,17 @@
   ]
  },
  "pj-telefoniczne-naciski-na-sprzedaz-walut": {
-  "thesis": "Jeśli dolar przekroczy przedział 90–95 rubli, rosyjskie władze będą naciskać na firmy, by sprzedawały waluty, a gdy to nie pomoże, nakażą sprzedaż części z nich.",
+  "thesis": "Jeśli dolar przekroczy przedział 90–95 rubli, władze będą telefonicznie naciskać na firmy, żeby sprzedawały waluty.",
   "rundy": [
    {
-    "prior": 0.62,
+    "prior": 0.8,
     "priorConfidence": "srednia",
-    "priorContext": "W połowie sierpnia 2023 r. dolar przekroczył 100 rubli, bank centralny podniósł stopę do 12%, a media pisały o nieformalnych ustaleniach rządu z eksporterami. Ministerstwo Finansów rozważało nakaz sprzedaży walut, lecz bank centralny był mu niechętny."
+    "priorContext": "W połowie sierpnia 2023 r. rubel przebił 100 za dolara, bank centralny podniósł stopę do 12%, a władze dyskutowały o zmuszeniu eksporterów do sprzedaży walut."
    },
    {
-    "prior": 0.62,
+    "prior": 0.88,
     "priorConfidence": "srednia",
-    "priorContext": "W połowie sierpnia 2023 r. dolar na krótko przekroczył 100 rubli, a Bank Rosji podniósł stopę do 12%. Media pisały, że rząd rozważa powrót obowiązkowej sprzedaży walut przez eksporterów, ale na razie stawia na nieformalne ustalenia z firmami; bank centralny był przeciwny przymusowi."
+    "priorContext": "W sierpniu 2023 r. rubel przebił 100 za dolara, bank centralny gwałtownie podniósł stopy, a rząd omawiał z eksporterami sprzedaż dewiz."
    }
   ]
  },
@@ -6195,17 +6195,17 @@
   ]
  },
  "pj-utrzymanie-decyzji-o-zerwaniu-umowy-zbozowej": {
-  "thesis": "Rosja będzie trwać przy zerwaniu umowy zbożowej i nie wróci do niej bez dużych ustępstw drugiej strony.",
+  "thesis": "Rosja będzie nadal próbowała utrzymać zerwanie umowy zbożowej.",
   "rundy": [
    {
-    "prior": 0.86,
+    "prior": 0.91,
     "priorConfidence": "wysoka",
-    "priorContext": "17 lipca 2023 r. Rosja wystąpiła z umowy zbożowej i zaczęła ostrzeliwać porty w Odessie i nad Dunajem. Żądała m.in. przywrócenia Rossielchozbanku do systemu SWIFT i ułatwień dla eksportu nawozów."
+    "priorContext": "W lipcu 2023 r. Rosja wypowiedziała umowę zbożową i zaatakowała Odessę, żądając ulg dla swojego eksportu. Erdoğan zapowiadał rozmowy o jej przywróceniu."
    },
    {
-    "prior": 0.86,
-    "priorConfidence": "srednia",
-    "priorContext": "Rosja wycofała się z umowy zbożowej 17 lipca 2023 r. i w kolejnych dniach ostrzelała port w Odessie oraz inne porty. Powrót uzależniała od ułatwień dla własnego eksportu rolnego, a prezydent Turcji liczył na przekonanie Putina podczas osobistego spotkania."
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lipcu 2023 r. Rosja wyszła z umowy zbożowej, zaatakowała porty w Odessie i stawiała warunki powrotu; Turcja liczyła na wznowienie rozmów."
    }
   ]
  },
@@ -6660,17 +6660,17 @@
   ]
  },
  "pj-wyczerpanie-rezerw-funduszu-w-juanach": {
-  "thesis": "Rosyjskiemu Funduszowi Dobrobytu Narodowego wkrótce skończą się rezerwy w juanach.",
+  "thesis": "Rosyjskiemu Funduszowi Dobrobytu Narodowego prawdopodobnie wkrótce skończą się juany.",
   "rundy": [
    {
-    "prior": 0.08,
-    "priorConfidence": "wysoka",
-    "priorContext": "W połowie 2023 r. Fundusz Dobrobytu Narodowego trzymał nadal kilkaset miliardów juanów oraz złoto. Sprzedawał je stopniowo na pokrycie deficytu, a wpływy z ropy zaczynały się poprawiać."
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2023 r. rosyjski fundusz rezerwowy trzymał znaczną część płynnych środków w juanach i złocie, a resort finansów sprzedawał juany, by łatać ubytek dochodów z ropy i gazu."
    },
    {
-    "prior": 0.1,
+    "prior": 0.05,
     "priorConfidence": "srednia",
-    "priorContext": "W połowie 2023 r. płynna część rosyjskiego funduszu składała się głównie z juanów i złota, a juanów było nadal kilkaset miliardów. Rząd sprzedawał je na pokrycie braków w budżecie, ale tempo sprzedaży malało wraz ze wzrostem dochodów z ropy."
+    "priorContext": "W połowie 2023 r. rosyjski deficyt był duży, ale dochody z ropy zaczynały rosnąć. Fundusz Dobrobytu trzymał znaczne środki w juanach i złocie."
    }
   ]
  },
@@ -6750,17 +6750,17 @@
   ]
  },
  "pj-wysoka-wrzesniowa-doplata-do-paliw": {
-  "thesis": "Dopłata dla rafinerii wyliczona za wrzesień 2023 r. też będzie bardzo wysoka, ale firmy mogą jej nie dostać, bo ceny paliw były za wysokie; za olej napędowy na pewno jej nie dostaną.",
+  "thesis": "Dopłata (damper) dla rosyjskich rafinerii za wrzesień 2023 r. też będzie bardzo wysoka.",
   "rundy": [
    {
-    "prior": 0.58,
+    "prior": 0.6,
     "priorConfidence": "niska",
-    "priorContext": "Od 1 września 2023 r. w Rosji dopłata dla rafinerii za sprzedaż paliw w kraju była liczona według obniżonych o połowę stawek i przepadała, gdy średnia cena hurtowa przekraczała ustalony próg. Przed zakazem eksportu z 21 września ceny giełdowe biły rekordy, po nim zaczęły spadać."
+    "priorContext": "Latem 2023 r. dopłaty dla rosyjskich rafinerii były wysokie z powodu drogich paliw na świecie i słabego rubla, a rząd wprowadził zmniejszenie formuły od września, co budziło napięcia na rynku paliw."
    },
    {
-    "prior": 0.45,
+    "prior": 0.7,
     "priorConfidence": "niska",
-    "priorContext": "Od września 2023 r. dopłaty dla rosyjskich rafinerii zmniejszono o połowę, a prawo odbierało je, gdy średnia hurtowa cena paliwa przekroczyła ustalony próg. Ceny giełdowe były we wrześniu rekordowe, a po zakazie eksportu z 21 września szybko spadały; rząd i branża rozmawiały o zmianie zasad."
+    "priorContext": "We wrześniu 2023 r. Rosja miała kryzys paliwowy, a ceny eksportowe były wysokie. Rząd wcześniej zdecydował o obcięciu dampera o połowę od września, choć rozważano przywrócenie."
    }
   ]
  },
@@ -7485,17 +7485,17 @@
   ]
  },
  "pjs-awaria-elektrowni-dotknie-100-tys": {
-  "thesis": "Awaria dużej rosyjskiej elektrociepłowni lub elektrowni może zostawić bez zasilania i ciepła nawet około 100 tys. mieszkańców.",
+  "thesis": "Jeśli padnie taka rosyjska elektrownia lub elektrociepłownia, bez zasilania zostaną nie tysiące, lecz na przykład około 100 tys. ludzi.",
   "rundy": [
    {
-    "prior": 0.85,
+    "prior": 0.3,
     "priorConfidence": "niska",
-    "priorContext": "W styczniu 2024 r. awaria kotłowni w Klimowsku i seria innych usterek zostawiły wiele tysięcy Rosjan bez ogrzewania. Zużycie sieci ciepłowniczych było szeroko opisywane."
+    "priorContext": "W 2024 r. Ukraina uderzała dronami w rosyjską infrastrukturę, głównie paliwową, a ataki na energetykę przygraniczną powodowały lokalne przerwy w dostawach prądu."
    },
    {
-    "prior": 0.87,
+    "prior": 0.25,
     "priorConfidence": "niska",
-    "priorContext": "Zimą 2023/24 r. w Rosji seria awarii ciepłowniczych pozostawiła bez ogrzewania dziesiątki tysięcy ludzi, a infrastruktura była mocno zużyta."
+    "priorContext": "Latem 2024 r. Ukraina atakowała cele w głębi Rosji, w tym infrastrukturę paliwową. Rosyjska sieć energetyczna była rozległa i miała rezerwy."
    }
   ]
  },

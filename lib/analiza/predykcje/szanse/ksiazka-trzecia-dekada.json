@@ -415,12 +415,17 @@
   ]
  },
  "kw-td-budowa-chlonnego-rynku-w-chinach": {
-  "thesis": "Chiny będą potrzebowały czasu, aby krajowa konsumpcja oparta na zamożnej klasie średniej mogła podtrzymywać rozwój gospodarki niezależnie od zagranicznego popytu na chińskie wyroby.",
+  "thesis": "Chiny potrzebują jeszcze trochę czasu, aby zbudować chłonny rynek wewnętrzny.",
   "rundy": [
    {
-    "prior": 0.85,
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. Chiny ogłosiły strategię podwójnego obiegu, która miała zwiększyć popyt krajowy; konsumpcja gospodarstw domowych pozostawała niska w relacji do PKB."
+   },
+   {
+    "prior": 0.97,
     "priorConfidence": "wysoka",
-    "priorContext": "Chińskie odbicie po pierwszej fali pandemii silnie wspierał zagraniczny popyt na towary. Władze wpisały w strategię rozwoju wzmocnienie rynku wewnętrznego, ale konsumpcja gospodarstw domowych nadal miała stosunkowo mały udział w gospodarce."
+    "priorContext": "W 2021 r. Chiny ogłaszały strategię „podwójnego obiegu”, a konsumpcja gospodarstw domowych pozostawała niska w relacji do PKB."
    }
   ]
  },
@@ -975,12 +980,17 @@
   ]
  },
  "kw-td-dluga-wojna-turcji-z-kurdami": {
-  "thesis": "Do końca 2030 r. Turcja najpewniej uwikła się w długą wojnę z siłami kurdyjskimi, próbując rozszerzyć swoje wpływy w Lewancie po obaleniu Asada.",
+  "thesis": "Bardzo prawdopodobne, że Turcja uwikła się w długą wojnę z Kurdami, która może przerodzić się w wojnę domową w samej Turcji.",
   "rundy": [
    {
-    "prior": 0.64,
-    "priorConfidence": "niska",
-    "priorContext": "Asad utrzymywał się przy wsparciu Rosji i Iranu. W scenariuszu jego obalenia punktem wyjścia były już obecność tureckich wojsk w północnej Syrii, kontrola sił kurdyjskich nad częścią pogranicza oraz ich współpraca z USA."
+    "prior": 0.06,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. Turcja prowadziła operacje przeciw PKK w północnym Iraku i utrzymywała wojska w Syrii; walki w samej Turcji były znacznie słabsze niż w latach 2015–2016."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. Turcja prowadziła operacje przeciw PKK w północnym Iraku i Syrii, a w kraju walki były ograniczone i PKK wyraźnie osłabiona."
    }
   ]
  },
@@ -2055,17 +2065,17 @@
   ]
  },
  "kw-td-nacisk-usa-na-ue-i-nato": {
-  "thesis": "W pierwszej połowie lat 2021–2030 USA będą silnie naciskać na europejskich partnerów, aby czynnie przeciwstawili się Rosji, w szczególności by Niemcy nie uruchomiły Nord Stream 2 i by Europa ograniczała zależność od rosyjskich surowców.",
+  "thesis": "W pierwszej połowie lat 20. USA wrócą do wywierania silnej presji na UE i członków NATO, chcąc wciągnąć ich w rywalizację z Rosją.",
   "rundy": [
    {
-    "prior": 0.41,
-    "priorConfidence": "srednia",
-    "priorContext": "21 lipca USA i Niemcy ogłosiły wspólne stanowisko w sprawie Ukrainy i bezpieczeństwa energetycznego. Waszyngton nadal krytykował prawie ukończony gazociąg, ale uzgodnił z Berlinem wsparcie dla Ukrainy i działania na wypadek wykorzystania energii przez Rosję do wywierania nacisku."
+    "prior": 0.72,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2021 r. Biden porozumiał się z Niemcami w sprawie Nord Stream 2 i spotkał się z Putinem, a za głównego rywala USA uznawały Chiny."
    },
    {
-    "prior": 0.48,
-    "priorConfidence": "srednia",
-    "priorContext": "Waszyngton od lat zachęcał Europę do dywersyfikacji dostaw. Ogłoszone 21 lipca stanowisko USA i Niemiec przewidywało przeciwdziałanie rosyjskiemu naciskowi energetycznemu, lecz nie zawierało zobowiązania Berlina do wstrzymania uruchomienia gazociągu."
+    "prior": 0.65,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2021 r., po szczycie Biden–Putin i porozumieniu z Niemcami w sprawie Nord Stream 2, USA szukały przewidywalnych relacji z Rosją i skupiały się na Chinach."
    }
   ]
  },
@@ -2660,17 +2670,17 @@
   ]
  },
  "kw-td-ograniczone-korzysci-z-polozenia-turcji": {
-  "thesis": "Do 2030 r. Turcja spróbuje wykorzystać kontrolę cieśnin, lecz nie uzyska ustępstw w sprawie amerykańskiej pomocy Ukrainie ani ewentualnej koalicji przeciw Iranowi, a działania przeciw Teheranowi i ewentualne działania przeciw Asadowi poprze bez większych żądań.",
+  "thesis": "Turcja nie zdoła czerpać korzyści ze swojego położenia i poprze działania przeciw Iranowi, niewiele żądając w zamian.",
   "rundy": [
    {
-    "prior": 0.18,
-    "priorConfidence": "niska",
-    "priorContext": "Ankara wspierała wybrane ugrupowania syryjskiej opozycji, a jednocześnie uczestniczyła z Iranem i Rosją w rozmowach o Syrii. Kontrola cieśnin dotyczyła ruchu morskiego, podczas gdy pomoc dla Ukrainy mogła docierać także innymi drogami."
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. Turcja utrzymywała z Iranem handel i format astański, a z USA miała spory o S-400 i syryjskich Kurdów."
    },
    {
-    "prior": 0.15,
-    "priorConfidence": "niska",
-    "priorContext": "Turcja nadzorowała ruch okrętów przez cieśniny na zasadach konwencji z Montreux. Jej interesy rozmijały się z irańskimi w Syrii, ale oba państwa równocześnie handlowały i uczestniczyły w rozmowach o konflikcie syryjskim."
+    "prior": 0.07,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. Turcja i Iran rywalizowały w Syrii i Iraku, ale handlowały ze sobą, a Ankara sprzeciwiała się sankcjom USA i prowadziła bardzo samodzielną, transakcyjną politykę."
    }
   ]
  },
@@ -3310,17 +3320,17 @@
   ]
  },
  "kw-td-proba-odbudowy-pozycji-wielkiej-brytanii": {
-  "thesis": "W najbliższych miesiącach po lipcu 2021 r. rząd brytyjski będzie zabiegać o odbudowę międzynarodowej pozycji kraju, zwłaszcza przez zbliżenie z USA, i przekonywać Brytyjczyków, że kraj zmierza ku odbudowie dawnego imperium.",
+  "thesis": "W najbliższym czasie rząd brytyjski będzie próbował odbudować międzynarodową pozycję kraju i przekonać społeczeństwo, że zmierza on ku odbudowie dawnego imperium.",
   "rundy": [
    {
-    "prior": 0.31,
-    "priorConfidence": "srednia",
-    "priorContext": "Po brexicie rząd Borisa Johnsona przedstawiał Wielką Brytanię jako samodzielnego uczestnika polityki światowej. Marcowy przegląd strategiczny podkreślał współpracę z USA i zainteresowanie Indo-Pacyfikiem. Wymóg przekonywania Brytyjczyków o odbudowie imperium wykraczał poza te deklaracje."
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. Londyn ogłosił przegląd strategiczny pod hasłem Global Britain, zwiększył wydatki obronne i wysłał grupę lotniskowcową na Indo-Pacyfik."
    },
    {
-    "prior": 0.15,
-    "priorConfidence": "srednia",
-    "priorContext": "Po brexicie rząd Borisa Johnsona przedstawiał Wielką Brytanię jako samodzielnego uczestnika polityki światowej. Rejs grupy lotniskowcowej do Azji i spotkanie z Joe Bidenem nadawały tej narracji konkretne przykłady, lecz publiczne deklaracje mówiły o sojuszach i współpracy."
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "Po brexicie rząd Johnsona promował hasło „Global Britain” i w przeglądzie strategicznym z marca 2021 r. zapowiadał zwrot ku Indo-Pacyfikowi."
    }
   ]
  },
@@ -5210,17 +5220,17 @@
   ]
  },
  "kw-td-zachod-a-interesy-azerbejdzanu": {
-  "thesis": "W swojej polityce wobec Armenii Zachód będzie zabiegał o uwzględnienie interesów Azerbejdżanu, zwłaszcza w sprawie Górskiego Karabachu.",
+  "thesis": "Zachód z pewnością będzie chciał zadbać o interesy bogatego w ropę i gaz Azerbejdżanu.",
   "rundy": [
    {
-    "prior": 0.85,
-    "priorConfidence": "srednia",
-    "priorContext": "Po wojnie z 2020 r. Azerbejdżan miał silniejszą pozycję w regionie. USA i Francja jako współprzewodniczący Grupy Mińskiej uczestniczyły w dyplomacji wokół Karabachu, a gaz z Azerbejdżanu docierał już do UE przez Południowy Korytarz Gazowy."
+    "prior": 0.8,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. po wojnie o Górski Karabach Azerbejdżan był wzmocniony, a od końca 2020 r. płynął jego gaz do Europy gazociągiem TAP."
    },
    {
-    "prior": 0.87,
-    "priorConfidence": "srednia",
-    "priorContext": "Po wojnie z 2020 r. rozejmu pilnowali rosyjscy żołnierze. Francja i USA pozostawały współprzewodniczącymi Grupy Mińskiej OBWE, której propozycje odwoływały się zarówno do integralności terytorialnej, jak i samostanowienia. Uwzględnienie interesów Baku było zgodne z tą linią mediacji."
+    "prior": 0.8,
+    "priorConfidence": "niska",
+    "priorContext": "Po wojnie o Karabach z 2020 r. Azerbejdżan był w silnej pozycji, a jego gaz płynął do Europy nowo otwartym Gazociągiem Transadriatyckim."
    }
   ]
  },

@@ -2865,17 +2865,17 @@
   ]
  },
  "jbs-amerykanskie-zaplecze-zostanie-w-regionie": {
-  "thesis": "USA nie będą chciały na większą skalę stacjonować w Europie Środkowo-Wschodniej i zastąpią stałą obecność działaniami z dystansu; zostanie tu tylko jakieś zaplecze.",
+  "thesis": "Amerykańska obecność wojskowa w Europie Środkowo-Wschodniej nie zostanie całkiem wygaszona, zostanie jakieś zaplecze.",
   "rundy": [
    {
-    "prior": 0.25,
-    "priorConfidence": "srednia",
-    "priorContext": "W marcu 2015 USA wysyłały na wschodnią flankę rotacyjne oddziały i zwiększały ćwiczenia, ale nie zapowiadały stałych dużych baz w tym regionie."
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po aneksji Krymu USA zwiększały rotacyjną obecność wojskową w regionie, trwały operacja Atlantic Resolve i ćwiczenia."
    },
    {
-    "prior": 0.25,
-    "priorConfidence": "srednia",
-    "priorContext": "W 2015 r. po aneksji Krymu NATO wprowadziło rotacyjną obecność wojsk na wschodzie, ale unikało dużych stałych baz."
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2015 r. po aneksji Krymu USA i NATO zwiększały obecność na wschodniej flance w ramach ćwiczeń i rotacji."
    }
   ]
  },
@@ -3825,17 +3825,17 @@
   ]
  },
  "jbs1-straty-rosjan-doprowadza-do-negocjacji": {
-  "thesis": "Jeśli Ukraińcy będą zadawać Rosjanom duże straty, doprowadzi to do negocjacji pokojowych, w których Ukraina utrzyma niepodległość.",
+  "thesis": "Jeśli Ukraińcy będą zadawać Rosjanom duże straty (to jedyna nadzieja Ukrainy), doprowadzi to do negocjacji.",
   "rundy": [
    {
-    "prior": 0.3,
+    "prior": 0.75,
     "priorConfidence": "srednia",
-    "priorContext": "W trzecim dniu wojny mówiono o możliwych rozmowach, ale stanowiska stron były bardzo odległe. Wielu ekspertów obawiało się szybkiego upadku Kijowa."
+    "priorContext": "Trzeci dzień inwazji: Ukraina stawiała silny opór, a obie strony wymieniały sygnały o możliwych rozmowach."
    },
    {
-    "prior": 0.4,
-    "priorConfidence": "niska",
-    "priorContext": "Trzeci dzień inwazji: Ukraina stawiała silniejszy opór, niż oczekiwano, ale przewaga Rosji była duża. Pojawiały się pierwsze sygnały o możliwych rozmowach."
+    "prior": 0.83,
+    "priorConfidence": "srednia",
+    "priorContext": "Trzeci dzień inwazji: Ukraina stawiała opór, a obie strony mówiły o możliwości rozmów. Wielu ekspertów spodziewało się szybkich postępów Rosji."
    }
   ]
  },
@@ -3975,17 +3975,17 @@
   ]
  },
  "jbs2-rosyjska-grozba-nuklearna-to-blef": {
-  "thesis": "Rosyjska groźba eskalacji nuklearnej w tej wojnie jest blefem i broń jądrowa nie zostanie użyta.",
+  "thesis": "Rosyjskie groźby nuklearne są teraz blefem i przy dobrym zarządzaniu eskalacją nie dojdzie do użycia broni jądrowej.",
   "rundy": [
    {
-    "prior": 0.95,
+    "prior": 0.97,
     "priorConfidence": "wysoka",
-    "priorContext": "27 lutego Putin nakazał postawić siły odstraszania w stan podwyższonej gotowości. Większość ekspertów uważała użycie broni jądrowej za mało prawdopodobne, choć niewykluczone."
+    "priorContext": "Putin postawił siły jądrowe w podwyższonej gotowości, co wywołało niepokój, ale większość ekspertów uznawała użycie broni jądrowej za bardzo mało prawdopodobne."
    },
    {
-    "prior": 0.95,
+    "prior": 0.96,
     "priorConfidence": "wysoka",
-    "priorContext": "Na początku inwazji Putin zagroził Zachodowi i ogłosił podwyższoną gotowość sił jądrowych. Większość ekspertów uważała użycie broni jądrowej za bardzo mało prawdopodobne, choć niepokój był duży."
+    "priorContext": "Pod koniec lutego 2022 r. Putin ogłosił podwyższoną gotowość sił odstraszania. USA nie zmieniły swojej gotowości i nie widziały przygotowań do użycia broni."
    }
   ]
  },
@@ -4001,6 +4001,351 @@
     "prior": 0.75,
     "priorConfidence": "srednia",
     "priorContext": "Po rosyjskiej inwazji rząd zapowiadał podniesienie wydatków obronnych do 3% PKB i ustawę o obronie ojczyzny zwiększającą armię. Panowała w tej sprawie szeroka zgoda polityczna."
+   }
+  ]
+ },
+ "jbs3-dluga-wojna-konsolidacja-europy-przy-usa": {
+  "thesis": "Wojna potrwa znacznie dłużej, a Europa skonsoliduje się pod przywództwem USA kosztem Rosji.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 trwały walki i wstępne rozmowy, a państwa zachodnie działały wyjątkowo zgodnie pod przewodnictwem USA. Nie było jasne, jak długo potrwa wojna."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Dwa tygodnie po inwazji Zachód nałożył bezprecedensowe sankcje, a Niemcy zapowiedziały zwrot w polityce obronnej. Trwały też pierwsze rozmowy rosyjsko-ukraińskie."
+   }
+  ]
+ },
+ "jbs3-francja-niemcy-powstrzymaja-ukraincow": {
+  "thesis": "Jeśli wojna się przeciągnie i Ukraina nie odbije szybko utraconych ziem, Francja i Niemcy będą próbowały powstrzymać Ukraińców przed dalszą walką.",
+  "rundy": [
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "Wiosną 2022 Francja i Niemcy były krytykowane za ostrożność wobec Rosji i dostaw ciężkiej broni, a Macron nadal rozmawiał z Putinem."
+   },
+   {
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "Pod koniec kwietnia 2022 roku Francję i Niemcy krytykowano za ostrożność w dostawach broni i kontakty z Kremlem. Jednocześnie Berlin właśnie zgodził się na przekazanie ciężkiego sprzętu."
+   }
+  ]
+ },
+ "jbs3-putin-siegnie-po-grozby-nuklearne": {
+  "thesis": "Wobec strat wojsk lądowych Putin będzie sięgał po groźby nuklearne, by ograniczyć koszty.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec lutego 2022 Putin ogłosił podwyższoną gotowość sił odstraszania i ostrzegał państwa trzecie przed ingerencją. Rosyjska ofensywa napotkała silny opór."
+   },
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku wojny Putin nakazał postawić siły odstraszania jądrowego w stan podwyższonej gotowości i ostrzegał państwa trzecie przed ingerencją. Wojska lądowe ponosiły straty."
+   }
+  ]
+ },
+ "jbs3-rosja-dalej-probuje-pokonac-armie-ukrainy": {
+  "thesis": "Rosjanie będą dalej próbowali pokonać armię ukraińską.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trwał ósmy dzień inwazji, rosyjskie wojska atakowały na kilku kierunkach, a Putin zapowiadał realizację celów."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku marca 2022 r. Rosja nacierała na kilku kierunkach, a Putin zapewniał, że operacja przebiega zgodnie z planem."
+   }
+  ]
+ },
+ "jbs3-rosja-nie-ulozy-wspolpracy-z-zachodem": {
+  "thesis": "Rosja nie zdoła obalić rządu w Kijowie i potem bez większych przeszkód ułożyć na nowo współpracy z Europą Zachodnią.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "srednia",
+    "priorContext": "Dwa tygodnie po inwazji Kijów się bronił, a UE i USA nałożyły bezprecedensowe sankcje. Część analityków wciąż liczyła się z upadkiem stolicy."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Dwa tygodnie po inwazji Kijów pozostawał w rękach ukraińskich, a Zachód nałożył na Rosję szerokie sankcje. Wiele firm wycofywało się z rosyjskiego rynku."
+   }
+  ]
+ },
+ "jbs3-rosja-pokona-ukraine-brutalna-sila": {
+  "thesis": "Rosjanie pokonają armię ukraińską, ale użyją do tego więcej brutalnej siły, zwłaszcza artylerii.",
+  "rundy": [
+   {
+    "prior": 0.38,
+    "priorConfidence": "srednia",
+    "priorContext": "W pierwszym tygodniu inwazji Rosja posuwała się wolniej, niż się spodziewano, a Ukraina stawiała silny opór. Wielu ekspertów wciąż jednak uważało, że przewaga materiałowa Rosji w końcu przeważy."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "W drugim tygodniu inwazji Rosjanie utknęli pod Kijowem i zaczęli mocniej ostrzeliwać miasta. Wielu ekspertów nadal uważało, że przewaga Rosji przesądzi o wyniku starcia z armią ukraińską."
+   }
+  ]
+ },
+ "jbs3-rosja-zmieni-strategie-na-konwencjonalna": {
+  "thesis": "Rosjanie będą musieli zmienić strategię i walczyć bardziej konwencjonalnie.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po tygodniu wojny rosyjskie desanty i szybkie zagony nie przyniosły rozstrzygnięcia. Pojawiały się sygnały przechodzenia do ciężkiego ostrzału i oblężeń."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W pierwszym tygodniu inwazji plan szybkiego zajęcia Kijowa wyraźnie się nie powiódł, a kolumny utknęły."
+   }
+  ]
+ },
+ "jbs3-usa-dadza-bron-do-pokonania-rosji": {
+  "thesis": "Amerykanie zaczną dostarczać Ukrainie broń, która ma pozwolić pokonać armię rosyjską.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec kwietnia 2022 USA przekazywały już artylerię, zorganizowały naradę sojuszników w Ramstein i mówiły o chęci osłabienia Rosji. Administracja wciąż ograniczała niektóre typy uzbrojenia."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec kwietnia 2022 roku szef Pentagonu mówił o chęci osłabienia Rosji, a w Ramstein zebrała się koalicja wspierająca Ukrainę. USA dostarczały ciężką artylerię i procedowały ustawę lend-lease."
+   }
+  ]
+ },
+ "jbs3-usa-trend-izolacjonizm-lub-pacyfik": {
+  "thesis": "Długoterminowe trendy w USA się nie zmienią: utrzyma się silne dążenie do izolacjonizmu albo do przeniesienia uwagi z Europy gdzie indziej, na Pacyfik.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W marcu 2022 USA wzmacniały obecność w Europie po inwazji Rosji. Wcześniej kolejne administracje przenosiły uwagę na Chiny, a w kraju rosły nastroje niechętne zaangażowaniu za granicą."
+   },
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "Od dekady USA deklarowały przenoszenie uwagi na Azję, a za Trumpa nasiliły się hasła ograniczania zobowiązań. Po inwazji obie partie w większości popierały wzmocnienie flanki NATO."
+   }
+  ]
+ },
+ "jbs3-wojska-usa-na-wschodniej-flance": {
+  "thesis": "Amerykanie wyślą wojska na wschodnią flankę NATO, co zwiększy szanse obrony Polski w razie wojny.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lutym i na początku marca 2022 USA przerzuciły tysiące dodatkowych żołnierzy do Europy, w tym do Polski."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Od lutego 2022 roku USA wysyłały dodatkowych żołnierzy do Polski, Rumunii i państw bałtyckich. Biden deklarował obronę każdego skrawka terytorium NATO."
+   }
+  ]
+ },
+ "jbs4-brak-dziesiecioleci-zimnej-wojny": {
+  "thesis": "Nie będzie tak, że nastąpi kilkudziesięcioletnia zimna wojna, po której osłabiona Rosja sama upadnie.",
+  "rundy": [
+   {
+    "prior": 0.83,
+    "priorConfidence": "niska",
+    "priorContext": "Po inwazji na Ukrainę wielu komentatorów mówiło o nowej zimnej wojnie i długotrwałym osłabianiu Rosji sankcjami. Inni przewidywali gorętszą i szerszą konfrontację."
+   },
+   {
+    "prior": 0.87,
+    "priorConfidence": "niska",
+    "priorContext": "W kwietniu 2022 r. od ponad miesiąca trwała rosyjska inwazja na Ukrainę, a komentatorzy coraz częściej mówili o nowej zimnej wojnie i długiej konfrontacji Zachodu z Rosją."
+   }
+  ]
+ },
+ "jbs4-braki-zywnosci-afryka-i-bliski-wschod": {
+  "thesis": "W uboższych krajach Afryki Północnej i Bliskiego Wschodu wystąpią braki żywności oraz fala inflacji i destabilizacji.",
+  "rundy": [
+   {
+    "prior": 0.78,
+    "priorConfidence": "srednia",
+    "priorContext": "Wiosną 2022 ceny zbóż gwałtownie wzrosły, a eksperci przypominali związek drożyzny chleba z Arabską Wiosną. Wskazywano na szczególną podatność Egiptu, Libanu i Jemenu."
+   },
+   {
+    "prior": 0.82,
+    "priorConfidence": "wysoka",
+    "priorContext": "W kwietniu 2022 r. od ponad miesiąca trwała rosyjska inwazja na Ukrainę, a ceny zbóż gwałtownie wzrosły. Organizacje międzynarodowe ostrzegały, że uboższe kraje importujące żywność z regionu Morza Czarnego są szczególnie zagrożone."
+   }
+  ]
+ },
+ "jbs4-chiny-nie-porzuca-rosji": {
+  "thesis": "Chiny nie porzucą Rosji w jej konfrontacji z Zachodem i nie będą biernie patrzeć, jak upada pod sankcjami.",
+  "rundy": [
+   {
+    "prior": 0.89,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny nie potępiły inwazji i krytykowały sankcje, ale oficjalnie deklarowały neutralność. USA ostrzegały Pekin przed pomaganiem Rosji w ich obchodzeniu."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lutym 2022 r. Chiny i Rosja ogłosiły partnerstwo „bez granic”, a Pekin nie potępił inwazji i krytykował sankcje, zachowując jednocześnie ostrożność."
+   }
+  ]
+ },
+ "jbs4-drogi-gaz-upadki-rzadow-w-europie": {
+  "thesis": "Jeżeli gaz wielokrotnie zdrożeje, w Europie upadnie umowa społeczna i będą padać rządy.",
+  "rundy": [
+   {
+    "prior": 0.13,
+    "priorConfidence": "niska",
+    "priorContext": "Po inwazji Rosji na Ukrainę gaz w Europie był rekordowo drogi i obawiano się wstrzymania dostaw. Rządy ogłaszały tarcze i dopłaty, a ekonomiści ostrzegali przed wysoką inflacją i niezadowoleniem społecznym."
+   },
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "Wiosną 2022 r. gaz w Europie był wielokrotnie droższy niż rok wcześniej, a rządy wprowadzały tarcze i dopłaty. Obawiano się przerwania dostaw z Rosji."
+   }
+  ]
+ },
+ "jbs4-gospodarka-rosji-stanie-kroplowka-lub-wojenna": {
+  "thesis": "Gospodarka Rosji wkrótce stanie i Rosja będzie musiała korzystać z chińskiej kroplówki albo przejść na zarządzanie wojenne.",
+  "rundy": [
+   {
+    "prior": 0.17,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku kwietnia 2022 prognozy mówiły o spadku rosyjskiego PKB o około 10 procent. Jednocześnie rubel odzyskiwał wartość, a Europa nadal kupowała rosyjskie surowce."
+   },
+   {
+    "prior": 0.38,
+    "priorConfidence": "niska",
+    "priorContext": "W kwietniu 2022 r. od ponad miesiąca trwała rosyjska inwazja na Ukrainę, a Rosja objęta była bardzo szerokimi sankcjami. Prognozy mówiły o głębokiej recesji, choć rubel zaczął odrabiać straty, a surowce nadal płynęły za granicę."
+   }
+  ]
+ },
+ "jbs4-naciski-na-zakonczenie-wojny-latem-2022": {
+  "thesis": "W sierpniu i wrześniu 2022 r. nasilą się naciski na szybkie zakończenie wojny z powodu potrzeb gospodarek kontynentalnej Europy, zwłaszcza gazowych.",
+  "rundy": [
+   {
+    "prior": 0.27,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2022 UE dyskutowała o embargu na rosyjską ropę, a Rosja wstrzymała już gaz do Polski i Bułgarii. Pojawiały się pierwsze głosy o potrzebie rozejmu, lecz dominowało poparcie dla Ukrainy."
+   },
+   {
+    "prior": 0.33,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2022 r. UE szykowała embargo na ropę i napełniała magazyny gazu, a Rosja wstrzymała dostawy do części państw. Przywódcy Francji i Włoch mówili o potrzebie rozejmu, ale poparcie dla Ukrainy pozostawało silne."
+   }
+  ]
+ },
+ "jbs4-polska-wojna-z-rosja-wysoce-prawdopodobna": {
+  "thesis": "Jest wysoce prawdopodobne, że w obecnej fazie wojen i destabilizacji Polska będzie miała wojnę z Rosją (chyba że Rosja zostanie wcześniej wystarczająco osłabiona).",
+  "rundy": [
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po inwazji NATO wzmacniało wschodnią flankę i deklarowało, że nie chce bezpośredniego starcia z Rosją. Rosyjska ofensywa na Kijów właśnie się załamała."
+   },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "W kwietniu 2022 r. od ponad miesiąca trwała rosyjska inwazja na Ukrainę, a przez Polskę szła pomoc dla Ukrainy. NATO deklarowało obronę każdego skrawka terytorium i starało się nie wejść w bezpośredni konflikt."
+   }
+  ]
+ },
+ "jbs4-ukraina-bez-odzyskania-terytoriow-zalezna": {
+  "thesis": "Jeżeli Ukraina nie odzyska terytoriów i wojna zostanie zamrożona, stanie się zależnym, słabym państwem bez inwestycji i wzrostu, z którego ludzie będą wyjeżdżać.",
+  "rundy": [
+   {
+    "prior": 0.68,
+    "priorConfidence": "niska",
+    "priorContext": "Wiosną 2022 miliony Ukraińców uciekały z kraju, a gospodarka mocno się kurczyła. Ukraina złożyła wniosek o członkostwo w UE i mówiono o przyszłym planie odbudowy."
+   },
+   {
+    "prior": 0.72,
+    "priorConfidence": "niska",
+    "priorContext": "W kwietniu 2022 r. od ponad miesiąca trwała rosyjska inwazja na Ukrainę, miliony ludzi uciekły z kraju, a wybrzeże i przemysł na wschodzie były zagrożone. Dyskutowano zarówno o możliwych rozejmach, jak i o zachodnim planie odbudowy."
+   }
+  ]
+ },
+ "jbs4-wojna-polski-z-rosja-jesli-projekt-nie-zlamany": {
+  "thesis": "Jeżeli imperialny projekt Rosji nie zostanie teraz złamany, to tylko kwestią czasu jest wojna Polski z Rosją.",
+  "rundy": [
+   {
+    "prior": 0.09,
+    "priorConfidence": "niska",
+    "priorContext": "Po inwazji na Ukrainę politycy w regionie ostrzegali, że Rosja może pójść dalej, jeśli nie zostanie powstrzymana. NATO wzmacniało wschodnią flankę."
+   },
+   {
+    "prior": 0.06,
+    "priorConfidence": "srednia",
+    "priorContext": "W kwietniu 2022 r. od ponad miesiąca trwała rosyjska inwazja na Ukrainę, która napotkała silny opór. Polska jako członek NATO była objęta gwarancjami sojuszniczymi, a sojusz wzmacniał wschodnią flankę."
+   }
+  ]
+ },
+ "jbs4-wojny-mocarstw-walutowe-handlowe-sankcyjne": {
+  "thesis": "Nastąpią wojny zastępcze lub z bezpośrednim udziałem wielkich mocarstw oraz wojny walutowe, handlowe, sankcyjne i propagandowe.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W kwietniu 2022 trwała wojna z zachodnim wsparciem dla Ukrainy, a sankcje wobec Rosji były bezprecedensowe. Napięcia handlowe USA z Chinami trwały od lat."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W kwietniu 2022 r. od ponad miesiąca trwała rosyjska inwazja na Ukrainę, Zachód nałożył bezprecedensowe sankcje i dozbrajał Ukrainę, a napięcia handlowe i propagandowe narastały."
+   }
+  ]
+ },
+ "jbs4-wzrost-cen-surowcow-to-poczatek": {
+  "thesis": "Wywołany wojną wzrost cen surowców, nawozów i żywności to dopiero początek; ceny będą dalej rosły.",
+  "rundy": [
+   {
+    "prior": 0.28,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2022 ceny żywności, nawozów i energii były blisko rekordów, choć indeks FAO w kwietniu nieco spadł po marcowym szczycie. Wielu ekspertów ostrzegało przed dalszym pogłębianiem kryzysu."
+   },
+   {
+    "prior": 0.38,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2022 r. ceny energii, nawozów i żywności były bardzo wysokie, a ukraińskie porty zablokowane. Banki centralne podnosiły stopy i coraz częściej mówiono o ryzyku spowolnienia."
+   }
+  ]
+ },
+ "jbs4-zakazy-wywozu-zywnosci": {
+  "thesis": "Polityka zacznie decydować o gospodarce: państwa będą zakazywać wywozu żywności ze względu na własne potrzeby.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2022 kolejne państwa wprowadzały zakazy i limity eksportu zbóż, olejów i innych produktów. Organizacje międzynarodowe przestrzegały przed nasilaniem się tego zjawiska."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W kwietniu 2022 r. od ponad miesiąca trwała rosyjska inwazja na Ukrainę, ceny żywności były rekordowe, a niektóre państwa zaczęły już ograniczać eksport zbóż i innych produktów rolnych."
+   }
+  ]
+ },
+ "jbs4-zalamanie-rynku-zywnosci-i-energii": {
+  "thesis": "Rozcinanie powiązań gospodarczych spowoduje załamanie rynków żywności (jeszcze w 2022 r.) i energii oraz ogromny wzrost cen energii i nawozów, być może także migracje.",
+  "rundy": [
+   {
+    "prior": 0.48,
+    "priorConfidence": "niska",
+    "priorContext": "Wiosną 2022 indeks cen żywności FAO był najwyższy w historii, a porty czarnomorskie Ukrainy zablokowane. ONZ ostrzegała przed kryzysem żywnościowym, a ceny energii i nawozów gwałtownie rosły."
+   },
+   {
+    "prior": 0.73,
+    "priorConfidence": "srednia",
+    "priorContext": "W kwietniu 2022 r. od ponad miesiąca trwała rosyjska inwazja na Ukrainę, ceny energii, nawozów i żywności mocno wzrosły, a eksport z ukraińskich portów ustał. Spodziewano się dalszych zakłóceń i możliwych migracji."
    }
   ]
  }

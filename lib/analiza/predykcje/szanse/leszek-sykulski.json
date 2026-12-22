@@ -105,17 +105,17 @@
   ]
  },
  "lss1-li-keqiang-przejdzie-na-emeryture": {
-  "thesis": "Li Keqiang przejdzie na emeryturę (przestanie być premierem i członkiem ścisłego kierownictwa).",
+  "thesis": "Li Keqiang prawdopodobnie odejdzie na emeryturę.",
   "rundy": [
    {
-    "prior": 0.99,
+    "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "W październiku 2022 r. Li Keqiang nie znalazł się w nowym Komitecie Centralnym, a jego druga kadencja premiera kończyła się w marcu 2023 r."
+    "priorContext": "Po XX zjeździe KPCh Li Keqiang nie znalazł się w nowym Komitecie Centralnym, a jego druga kadencja premiera kończyła się w marcu 2023 r."
    },
    {
     "prior": 0.99,
     "priorConfidence": "wysoka",
-    "priorContext": "23 października 2022 r. ogłoszono nowe kierownictwo KPCh bez Li Keqianga. Jego druga i ostatnia kadencja premiera kończyła się w marcu 2023 r."
+    "priorContext": "Zjazd KPCh zakończony w październiku 2022 r. ogłosił skład Komitetu Centralnego bez Li Keqianga. Konstytucja ograniczała premiera do dwóch kadencji, które właśnie dobiegały końca."
    }
   ]
  },
@@ -300,17 +300,17 @@
   ]
  },
  "lss1-wiekszosc-uchodzcow-nie-wroci": {
-  "thesis": "Większość Ukraińców, którzy wyjechali z kraju, raczej nie wróci na Ukrainę.",
+  "thesis": "Jest bardzo wątpliwe, aby większość Ukraińców, którzy wyjechali z kraju, chciała wrócić.",
   "rundy": [
    {
-    "prior": 0.85,
-    "priorConfidence": "srednia",
-    "priorContext": "W kwietniu 2025 r. miliony Ukraińców przebywały za granicą ponad trzy lata. Sondaże pokazywały malejącą gotowość do powrotu, a trwały rozmowy o zawieszeniu broni."
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po ponad trzech latach wojny wielu uchodźców miało pracę i dzieci w szkołach za granicą, a badania pokazywały malejący odsetek deklarujących powrót."
    },
    {
-    "prior": 0.9,
-    "priorConfidence": "srednia",
-    "priorContext": "W 2025 r. za granicą przebywało kilka milionów Ukraińców, a badania pokazywały spadek odsetka planujących powrót. Wojna trwała."
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2025 r. kilka milionów Ukraińców przebywało za granicą od ponad trzech lat, a sondaże pokazywały malejący odsetek planujących powrót."
    }
   ]
  },
@@ -375,17 +375,17 @@
   ]
  },
  "lss2-konflikt-zwiekszy-migracje-do-polski": {
-  "thesis": "Większy konflikt na Ukrainie zwiększy presję migracyjną i liczbę Ukraińców ubiegających się o pobyt w Polsce.",
+  "thesis": "Większy konflikt na Ukrainie, a nawet postępujący konflikt hybrydowy, zwiększy presję migracyjną i liczbę Ukraińców ubiegających się o pobyt w Polsce.",
   "rundy": [
-   {
-    "prior": 0.97,
-    "priorConfidence": "wysoka",
-    "priorContext": "Wokół Ukrainy stały duże siły rosyjskie, a Rosja właśnie uznała lub uznawała separatystyczne republiki. W Polsce mieszkało już bardzo wielu Ukraińców i władze mówiły o przygotowaniach na uchodźców."
-   },
    {
     "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "21 lutego 2022 Rosja uznawała tzw. republiki w Donbasie, a USA ostrzegały przed rychłą inwazją. W Polsce przebywało już wielu Ukraińców i przygotowywano się na uchodźców."
+    "priorContext": "W lutym 2022 r. Rosja groziła inwazją, w Polsce mieszkało już wielu Ukraińców, a rząd przygotowywał się na możliwy napływ uchodźców."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec lutego 2022 r. Rosja uznała republiki donieckie, a USA ostrzegały przed inwazją. W Polsce pracowało już ponad milion Ukraińców."
    }
   ]
  },
@@ -525,17 +525,17 @@
   ]
  },
  "lss2-trump-bez-wyroku-przed-wyborami": {
-  "thesis": "Ostateczny wyrok w sprawie karnej Trumpa raczej nie zapadnie przed wyborami 5 listopada 2024 r.",
+  "thesis": "Jest mało prawdopodobne, aby w normalnym toku postępowania wyrok w sprawie karnej Trumpa zapadł przed 5 listopada 2024 r.",
   "rundy": [
    {
-    "prior": 0.96,
-    "priorConfidence": "srednia",
-    "priorContext": "Ława przysięgłych w Nowym Jorku uznała Trumpa winnym, a ogłoszenie kary zaplanowano na lipiec. Obrona zapowiadała apelacje, które zwykle trwają wiele miesięcy."
+    "prior": 0.65,
+    "priorConfidence": "niska",
+    "priorContext": "30 maja 2024 r. ława przysięgłych w Nowym Jorku uznała Trumpa za winnego, a ogłoszenie kary wyznaczono na 11 lipca. Pozostałe sprawy karne utknęły, m.in. w oczekiwaniu na orzeczenie o immunitecie."
    },
    {
-    "prior": 0.98,
-    "priorConfidence": "wysoka",
-    "priorContext": "Po werdykcie z 30 maja 2024 ogłoszenie kary wyznaczono na 11 lipca, a obrona zapowiadała apelację. Pozostałe sprawy karne były opóźnione."
+    "prior": 0.88,
+    "priorConfidence": "niska",
+    "priorContext": "Pod koniec maja 2024 r. ława w Nowym Jorku uznała Trumpa winnym, a wymiar kary wyznaczono na lipiec. Sprawy federalne i w Georgii były wstrzymane lub opóźnione."
    }
   ]
  },
@@ -600,17 +600,17 @@
   ]
  },
  "lss2-wojna-z-iranem-da-przewage-rosji": {
-  "thesis": "Wielka wojna z udziałem Iranu na Bliskim Wschodzie dałaby Rosji bardzo dużą przewagę w Europie Środkowo-Wschodniej, bo odciągnęłaby uwagę USA i świata i podbiła ceny ropy i gazu.",
+  "thesis": "Wielka wojna z udziałem Iranu na Bliskim Wschodzie dałaby Rosji bardzo dużą przewagę w Europie Środkowo-Wschodniej.",
   "rundy": [
    {
-    "prior": 0.55,
+    "prior": 0.6,
     "priorConfidence": "niska",
-    "priorContext": "Trwała wojna na Ukrainie, Iran dostarczał Rosji drony, a rozmowy nuklearne utknęły. Zachód koncentrował pomoc wojskową na Ukrainie."
+    "priorContext": "Pod koniec 2022 r. Iran dostarczał Rosji drony, w kraju trwały protesty, a zachodnie zapasy uzbrojenia były nadwerężone pomocą dla Ukrainy."
    },
    {
-    "prior": 0.45,
+    "prior": 0.3,
     "priorConfidence": "niska",
-    "priorContext": "Rosja po nieudanej pierwszej fazie inwazji i utracie części zdobyczy prowadziła wojnę na wyczerpanie. Zachód wprowadzał pułap cenowy na rosyjską ropę, a w Iranie trwały protesty."
+    "priorContext": "W grudniu 2022 r. Iran dostarczał Rosji drony, a w kraju trwały protesty. Armia rosyjska poniosła duże straty na Ukrainie, a Zachód zwiększał pomoc dla Kijowa."
    }
   ]
  },
@@ -660,17 +660,17 @@
   ]
  },
  "lss3-eskalacja-na-granicy-do-2022": {
-  "thesis": "Eskalacja na granicy polsko-białoruskiej potrwa co najmniej do początku 2022 r.",
+  "thesis": "Eskalacja na granicy polsko-białoruskiej potrwa jeszcze do początku 2022 r.",
   "rundy": [
    {
-    "prior": 0.72,
+    "prior": 0.55,
     "priorConfidence": "srednia",
-    "priorContext": "Kryzys graniczny był w szczytowej fazie, z tłumem migrantów pod Kuźnicą. UE przygotowywała nowe sankcje i naciskała na przewoźników wożących migrantów do Mińska."
+    "priorContext": "W listopadzie 2021 r. kryzys na granicy się zaostrzył, tłumy migrantów koczowały pod Kuźnicą, a UE szykowała sankcje i naciskała na linie lotnicze."
    },
    {
-    "prior": 0.82,
+    "prior": 0.7,
     "priorConfidence": "srednia",
-    "priorContext": "W listopadzie 2021 r. przy granicy pod Kuźnicą koczowały tysiące migrantów. UE szykowała sankcje i naciskała na przewoźników, a nadchodziła zima."
+    "priorContext": "W listopadzie 2021 r. tysiące migrantów koczowały przy granicy, UE groziła sankcjami, a Merkel rozmawiała z Łukaszenką."
    }
   ]
  },
@@ -900,17 +900,17 @@
   ]
  },
  "lss4-trojmorze-bez-spojnego-sojuszu": {
-  "thesis": "Poczucie zagrożenia ze strony Niemiec i Rosji nie wystarczy, by dwanaście państw Trójmorza stworzyło spójny sojusz, bo ich interesy są rozbieżne.",
+  "thesis": "Poczucie zagrożenia ze strony Niemiec i Rosji nie wystarczy, by dwanaście państw Trójmorza stworzyło spójny sojusz.",
   "rundy": [
    {
     "prior": 0.97,
     "priorConfidence": "wysoka",
-    "priorContext": "W 2019 r. Inicjatywa Trójmorza była luźnym formatem dwunastu państw UE nastawionym na infrastrukturę i energetykę, bez wymiaru sojuszu wojskowego. Część uczestników utrzymywała bliskie związki z Niemcami, a część dobre relacje z Rosją."
+    "priorContext": "Trójmorze było luźną inicjatywą infrastrukturalną dwunastu państw UE, o bardzo różnych stosunkach z Rosją i Niemcami."
    },
    {
-    "prior": 0.97,
+    "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "W 2019 roku Inicjatywa Trójmorza była luźnym forum dwunastu państw skupionym na infrastrukturze i energetyce. Węgry i Austria utrzymywały bliskie relacje z Rosją, a wiele państw regionu było silnie związanych gospodarczo z Niemcami."
+    "priorContext": "W 2018 r. Inicjatywa Trójmorza skupiała dwanaście państw wokół projektów infrastrukturalnych i nie miała wymiaru wojskowego; członkowie różnie oceniali Rosję."
    }
   ]
  },
@@ -956,6 +956,66 @@
     "prior": 0.55,
     "priorConfidence": "niska",
     "priorContext": "Słowa autora wskazują, że wypowiedź dotyczy sytuacji przed ukraińskimi wyborami prezydenckimi i parlamentarnymi 2019 roku. Trwała wojna w Donbasie, organizacje nacjonalistyczne były aktywne i widoczne, ale ich partie miały niewielkie poparcie w sondażach."
+   }
+  ]
+ },
+ "lss5-po-wojnie-z-iranem-zwrot-usa-ku-rosji": {
+  "thesis": "Jeśli dojdzie do wielkiej wojny z Iranem z udziałem USA lub Izraela, Stany Zjednoczone przewartościują relacje z Rosją i będą ograniczać swoją obecność na wschodniej flance NATO.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "W marcu 2024 roku trwała wojna w Gazie i rosło napięcie z Iranem, a w USA zaczynała się kampania Biden–Trump z wyrównanymi sondażami. Wojska amerykańskie na wschodniej flance były po 2022 roku wzmocnione, choć spierano się o dalsze wsparcie dla Ukrainy."
+   },
+   {
+    "prior": 0.22,
+    "priorConfidence": "niska",
+    "priorContext": "USA utrzymywały zwiększoną obecność wojskową w Polsce i regionie, a relacje z Rosją były skrajnie złe. Przed listopadowymi wyborami sondaże dawały Trumpowi realne szanse, a jego stosunek do NATO i Rosji budził dyskusje."
+   }
+  ]
+ },
+ "lss5-rosja-nie-uderzy-na-polske": {
+  "thesis": "Rosja nie planuje uderzenia na Polskę i go nie dokona.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2022 roku Rosja traciła teren pod Charkowem i była zaangażowana militarnie na Ukrainie. Polska należała do NATO, którego wschodnią flankę właśnie wzmacniano, a uderzenie na nią uważano powszechnie za bardzo mało prawdopodobne."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trwała wojna na Ukrainie, Polska była głównym zapleczem dostaw, a Rosja zaostrzała retorykę wobec Zachodu. Bezpośredni atak na członka NATO uchodził za bardzo mało prawdopodobny, zwłaszcza przy zaangażowaniu rosyjskich wojsk na Ukrainie."
+   }
+  ]
+ },
+ "lss5-rosyjska-bron-jadrowa-na-bialorusi": {
+  "thesis": "Rosyjska taktyczna broń jądrowa wkrótce zostanie rozmieszczona na Białorusi.",
+  "rundy": [
+   {
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "Latem 2022 roku Putin i Łukaszenka mówili o przekazaniu Białorusi systemów zdolnych przenosić broń jądrową i o przeróbce białoruskich samolotów w ciągu kilku miesięcy. Rosja nie ogłosiła jednak przeniesienia tam samych głowic."
+   },
+   {
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "W czerwcu 2022 r. Rosja zapowiedziała dostarczenie Białorusi w ciągu kilku miesięcy systemów zdolnych do przenoszenia broni jądrowej. Nie ogłoszono jednak przeniesienia samych głowic, a przygotowanie infrastruktury wymaga czasu."
+   }
+  ]
+ },
+ "lss5-wielka-wojna-z-iranem-kwestia-czasu": {
+  "thesis": "Wybuch wielkiej wojny Izraela, lub koalicji z Izraelem, przeciw Iranowi to tylko kwestia czasu.",
+  "rundy": [
+   {
+    "prior": 0.22,
+    "priorConfidence": "niska",
+    "priorContext": "W marcu 2024 roku Izrael prowadził wojnę w Gazie i wymieniał ogień z Hezbollahem, a z Iranem toczył od lat wojnę w cieniu. Waszyngton starał się nie dopuścić do rozszerzenia konfliktu, a Teheran unikał bezpośredniego starcia."
+   },
+   {
+    "prior": 0.25,
+    "priorConfidence": "niska",
+    "priorContext": "Trwała wojna w Gazie, wymiana ognia z Hezbollahem i ataki Huti, ale Izrael i Iran walczyły głównie pośrednio. USA i Iran sygnalizowały, że nie chcą otwartego starcia."
    }
   ]
  }

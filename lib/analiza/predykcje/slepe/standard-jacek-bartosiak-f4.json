@@ -1,0 +1,786 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "kw-td-rywalizacja-o-niezaleznosc-ukrainy",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jws-europa-poradzi-sobie-zima-bez-surowcow-rosji",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jd-usa-biden-prawa-czlowieka-kloptem-dla-pis",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "jbs4-wojna-polski-z-rosja-jesli-projekt-nie-zlamany": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeżeli imperialny projekt Rosji nie zostanie teraz złamany, to tylko kwestią czasu jest wojna Polski z Rosją.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. Polska nie znalazła się w wojnie z Rosją, choć we wrześniu 2025 r. zestrzeliwano nad nią rosyjskie drony, a we wrześniu 2026 r. premier ostrzegał przed atakami. Zapowiedź nie ma terminu.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland to trigger NATO Article 4 in response to Russian drone violations",
+     "url": "https://notesfrompoland.com/2025/09/10/poland-triggers-nato-article-4-in-response-to-russian-drone-violations/"
+    },
+    {
+     "title": "Russia’s plans may include strikes against Ukraine’s allies, Poland says",
+     "url": "https://aljazeera.com/news/2026/9/17/russian-plans-include-strikes-against-ukraines-allies-poland-says"
+    }
+   ],
+   "prior": 0.15,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2022 r. atak Rosji na państwo NATO uważano za mało prawdopodobny, choć w Polsce obawy wyraźnie wzrosły.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 września 2025 r. po zestrzeleniu rosyjskich dronów nad Polską rząd uruchomił art. 4 NATO.",
+      "data": "2025-09-10",
+      "url": "https://notesfrompoland.com/2025/09/10/poland-triggers-nato-article-4-in-response-to-russian-drone-violations/",
+      "title": "Poland to trigger NATO Article 4 in response to Russian drone violations"
+     },
+     {
+      "fakt": "17 września 2026 r. premier Tusk ostrzegał przed planowanymi przez Rosję atakami dronowymi i rakietowymi m.in. na Polskę.",
+      "data": "2026-09-17",
+      "url": "https://aljazeera.com/news/2026/9/17/russian-plans-include-strikes-against-ukraines-allies-poland-says",
+      "title": "Russia’s plans may include strikes against Ukraine’s allies, Poland says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs4-wojny-mocarstw-walutowe-handlowe-sankcyjne": {
+   "person": "jacek-bartosiak",
+   "thesis": "Nastąpią wojny zastępcze lub z bezpośrednim udziałem wielkich mocarstw oraz wojny walutowe, handlowe, sankcyjne i propagandowe.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po 2022 r. doszło m.in. do wojny celnej USA–Chiny (w kwietniu 2025 r. cła 145% i 125%) oraz do wojny USA i Izraela z Iranem, rozpoczętej 28 lutego 2026 r.",
+   "outcomeDate": "2026-02-28",
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "China responds to new Trump tariffs, will raise rate on American goods to 125 percent",
+     "url": "https://www.pbs.org/newshour/politics/china-responds-to-new-trump-tariffs-will-raise-rate-on-american-goods-to-125-percent"
+    },
+    {
+     "title": "Live Updates: War returns to Iran with Israel, US strikes - DAWN.COM",
+     "url": "https://www.dawn.com/news/1976395/united-states-israel-commence-strikes-against-iran"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "Od 2018 r. trwała wojna handlowa USA–Chiny, w 2022 r. nałożono bezprecedensowe sankcje na Rosję, a wojny zastępcze trwały od lat.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W kwietniu 2025 r. amerykańskie cła na chińskie towary sięgnęły 145%, a Chiny odpowiedziały cłami 125%.",
+      "data": "2025-04-11",
+      "url": "https://www.pbs.org/newshour/politics/china-responds-to-new-trump-tariffs-will-raise-rate-on-american-goods-to-125-percent",
+      "title": "China responds to new Trump tariffs, will raise rate on American goods to 125 percent"
+     },
+     {
+      "fakt": "28 lutego 2026 r. USA i Izrael rozpoczęły uderzenia na Iran; konflikt trwał także w kolejnych miesiącach.",
+      "data": "2026-02-28",
+      "url": "https://www.dawn.com/news/1976395/united-states-israel-commence-strikes-against-iran",
+      "title": "Live Updates: War returns to Iran with Israel, US strikes - DAWN.COM"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał rozpad globalizacji i rywalizację mocarstw, której przejawami stały się cła, sankcje i konflikty zbrojne."
+    }
+   }
+  },
+  "jbs4-chiny-nie-porzuca-rosji": {
+   "person": "jacek-bartosiak",
+   "thesis": "Chiny nie porzucą Rosji w jej konfrontacji z Zachodem i nie będą biernie patrzeć, jak upada pod sankcjami.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Handel Chin z Rosją wzrósł w 2023 r. o 26,3% do rekordowych 240 mld dolarów. W lipcu 2025 r. szef chińskiej dyplomacji miał powiedzieć w Brukseli, że Pekin nie może dopuścić do przegranej Rosji.",
+   "outcomeDate": "2025-07-04",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Russia-China Trade Hits Record $240Bln in 2023",
+     "url": "https://www.themoscowtimes.com/2024/01/12/russia-china-trade-hits-record-240bln-in-2023-a83703"
+    },
+    {
+     "title": "China tells EU it will not allow Russia to lose war against Ukraine – South China Morning Post",
+     "url": "https://www.pravda.com.ua/eng/news/2025/07/4/7520111/"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2022 r. Chiny i Rosja ogłosiły partnerstwo „bez granic”, a Pekin nie potępił inwazji ani nie przyłączył się do sankcji, choć spekulowano, czy ulegnie presji USA.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Obroty handlowe Chin i Rosji w 2023 r. sięgnęły rekordowych 240 mld dolarów, o 26,3% więcej niż rok wcześniej.",
+      "data": "2024-01-12",
+      "url": "https://www.themoscowtimes.com/2024/01/12/russia-china-trade-hits-record-240bln-in-2023-a83703",
+      "title": "Russia-China Trade Hits Record $240Bln in 2023"
+     },
+     {
+      "fakt": "Wang Yi miał powiedzieć szefowej dyplomacji UE, że Chiny nie mogą dopuścić do porażki Rosji w wojnie z Ukrainą (według źródeł SCMP).",
+      "data": "2025-07-04",
+      "url": "https://www.pravda.com.ua/eng/news/2025/07/4/7520111/",
+      "title": "China tells EU it will not allow Russia to lose war against Ukraine – South China Morning Post"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Chiny obawiają się być następnym celem USA; podobny motyw miał podać chiński minister w 2025 r."
+    }
+   }
+  },
+  "jbs4-porzucenie-rosji-przez-chiny-skutki": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeżeli Chiny porzucą Rosję, Rosja może przegrać wojnę, Putin stracić władzę, a nowe władze Rosji dołączyć do Zachodu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Ten łańcuch zdarzeń miał nastąpić tylko wtedy, gdyby Chiny porzuciły Rosję. Do tego nie doszło: według komisji USA–Chiny z sierpnia 2026 r. Chiny nadal są dla Rosji ważnym wsparciem gospodarczym i dostawcą technologii objętych sankcjami.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China-Russia Fact Sheet: A Short Primer on the Relationship",
+     "url": "https://www.uscc.gov/research/china-russia-fact-sheet-short-primer-relationship"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2026 r. na Chiny przypadało 90% objętych sankcjami technologii trafiających do Rosji, a obroty handlowe obu państw zmierzały do rekordu.",
+      "data": "2026-08-20",
+      "url": "https://www.uscc.gov/research/china-russia-fact-sheet-short-primer-relationship",
+      "title": "China-Russia Fact Sheet: A Short Primer on the Relationship"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs4-zalamanie-rynku-zywnosci-i-energii": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rozcinanie powiązań gospodarczych spowoduje załamanie rynków żywności (jeszcze w 2022 r.) i energii oraz ogromny wzrost cen energii i nawozów, być może także migracje.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2022 r. indeks cen żywności FAO osiągnął najwyższą średnią w historii (143,7 pkt, o 14,3% więcej niż w 2021 r.). Ceny gazu w Europie w sierpniu 2022 r. sięgnęły 321 euro za MWh wobec 27 euro rok wcześniej.",
+   "outcomeDate": "2022-12",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "World food prices hit record high in 2022",
+     "url": "https://www.dawn.com/news/1730749/world-food-prices-hit-record-high-in-2022"
+    },
+    {
+     "title": "Europe's gas prices have broken a new record. How high can they go?",
+     "url": "https://www.euronews.com/my-europe/2022/08/25/europes-gas-prices-have-broken-a-new-record-how-high-can-they-go"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "1 kwietnia 2022 r. ceny energii i żywności już gwałtownie rosły, a międzynarodowe instytucje ostrzegały przed kryzysem żywnościowym, więc dalsze wstrząsy były powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Indeks cen żywności FAO wyniósł w 2022 r. średnio 143,7 pkt, najwięcej od początku serii.",
+      "data": "2023-01-09",
+      "url": "https://www.dawn.com/news/1730749/world-food-prices-hit-record-high-in-2022",
+      "title": "World food prices hit record high in 2022"
+     },
+     {
+      "fakt": "Kontrakty na gaz TTF sięgnęły 321 euro za MWh wobec 27 euro rok wcześniej.",
+      "data": "2022-08-25",
+      "url": "https://www.euronews.com/my-europe/2022/08/25/europes-gas-prices-have-broken-a-new-record-how-high-can-they-go",
+      "title": "Europe's gas prices have broken a new record. How high can they go?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał zrywanie globalnych powiązań gospodarczych, a zakłócenia dostaw z powodu wojny i sankcji rzeczywiście wywindowały ceny."
+    }
+   }
+  },
+  "jbs4-braki-zywnosci-afryka-i-bliski-wschod": {
+   "person": "jacek-bartosiak",
+   "thesis": "W uboższych krajach Afryki Północnej i Bliskiego Wschodu wystąpią braki żywności oraz fala inflacji i destabilizacji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W Tunezji jesienią 2022 r. brakowało m.in. cukru, mleka, oleju i ryżu i doszło do protestów, a w Egipcie inflacja w miastach sięgnęła we wrześniu 2023 r. 38%. Nie doszło jednak do fali przewrotów na miarę Arabskiej Wiosny.",
+   "outcomeDate": "2023-09",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Protests in Tunisia’s capital amid inflation, food shortages",
+     "url": "https://www.aljazeera.com/amp/news/2022/9/26/protests-in-tunisias-capital-amid-inflation-food-shortages"
+    },
+    {
+     "title": "Annual urban inflation rises to 38% in September 2023",
+     "url": "https://www.dailynewsegypt.com/2023/10/11/annual-urban-inflation-rises-to-38-in-september-2023/"
+    },
+    {
+     "title": "How rising inflation in MENA impacts poverty",
+     "url": "https://blogs.worldbank.org/en/arabvoices/how-rising-inflation-mena-impacts-poverty"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Wiosną 2022 r. ceny pszenicy biły rekordy, a FAO, Bank Światowy i media powszechnie ostrzegały przed kryzysem żywnościowym w regionie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2022 r. w Tunezji przy inflacji bliskiej 9% brakowało w sklepach cukru, mleka, masła, oleju i ryżu, a w Tunisie wybuchły protesty.",
+      "data": "2022-09-26",
+      "url": "https://www.aljazeera.com/amp/news/2022/9/26/protests-in-tunisias-capital-amid-inflation-food-shortages",
+      "title": "Protests in Tunisia’s capital amid inflation, food shortages"
+     },
+     {
+      "fakt": "Roczna inflacja w miastach Egiptu wzrosła z 15% we wrześniu 2022 r. do 38% we wrześniu 2023 r.",
+      "data": "2023-10-11",
+      "url": "https://www.dailynewsegypt.com/2023/10/11/annual-urban-inflation-rises-to-38-in-september-2023/",
+      "title": "Annual urban inflation rises to 38% in September 2023"
+     },
+     {
+      "fakt": "Bank Światowy w czerwcu 2022 r. stwierdził, że wojna na Ukrainie nasiliła presję inflacyjną w regionie, a drożejąca żywność może zepchnąć w ubóstwo do 23 mln ludzi więcej.",
+      "data": "2022-06-30",
+      "url": "https://blogs.worldbank.org/en/arabvoices/how-rising-inflation-mena-impacts-poverty",
+      "title": "How rising inflation in MENA impacts poverty"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał zależność regionu od zboża z Ukrainy i Rosji oraz drożejącą pszenicę, co rzeczywiście podbiło ceny żywności."
+    }
+   }
+  },
+  "jbs4-zakazy-wywozu-zywnosci": {
+   "person": "jacek-bartosiak",
+   "thesis": "Polityka zacznie decydować o gospodarce: państwa będą zakazywać wywozu żywności ze względu na własne potrzeby.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W kolejnych tygodniach i miesiącach ograniczenia eksportu żywności wprowadziły liczne państwa: do końca czerwca 2022 r. co najmniej 19, m.in. Indie zakazały wywozu pszenicy 13 maja.",
+   "outcomeDate": "2022-05-13",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "India Bans Wheat Exports",
+     "url": "https://farmpolicynews.illinois.edu/2022/05/india-bans-wheat-exports/"
+    },
+    {
+     "title": "Food export bans in about 20 countries send prices soaring",
+     "url": "https://www.businessday.co.za/bd/world/2022-06-27-food-export-bans-in-about-20-countries-send-prices-soaring/"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Przed 1 kwietnia 2022 r. ograniczenia eksportu żywności wprowadziło już kilka państw, więc dalsze były niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "13 maja 2022 r. Indie zakazały eksportu pszenicy, powołując się na bezpieczeństwo żywnościowe; ograniczenia nałożyły też Indonezja, Serbia i Kazachstan.",
+      "data": "2022-05-14",
+      "url": "https://farmpolicynews.illinois.edu/2022/05/india-bans-wheat-exports/",
+      "title": "India Bans Wheat Exports"
+     },
+     {
+      "fakt": "Do końca czerwca 2022 r. co najmniej 19 państw wprowadziło ograniczenia eksportu żywności od początku wojny.",
+      "data": "2022-06-27",
+      "url": "https://www.businessday.co.za/bd/world/2022-06-27-food-export-bans-in-about-20-countries-send-prices-soaring/",
+      "title": "Food export bans in about 20 countries send prices soaring"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor przewidział, że państwa będą chronić własne zaopatrzenie, i właśnie tym uzasadniały zakazy."
+    }
+   }
+  },
+  "jbs4-drogi-gaz-upadki-rzadow-w-europie": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeżeli gaz wielokrotnie zdrożeje, w Europie upadnie umowa społeczna i będą padać rządy.",
+   "outcome": "chybiona",
+   "outcomeNote": "Gaz w Europie zdrożał wielokrotnie (średnio z 47 euro/MWh w 2021 r. do 132 w 2022 r., w szczycie 311), ale fali upadków rządów ani załamania ładu społecznego nie było. Upadł m.in. rząd Draghiego we Włoszech po sporze w koalicji, a Europa przetrwała zimę z zapasami gazu.",
+   "outcomeDate": "2023-04",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "The gas price shock: never again?",
+     "url": "https://www.banque-france.fr/index.php/en/publications-and-statistics/publications/gas-price-shock-never-again"
+    },
+    {
+     "title": "Draghi quits, Italy set for early elections",
+     "url": "https://www.ansa.it/amp/english/news/politics/2022/07/21/draghi-quits-italy-set-for-early-elections_236be50c-141b-4027-b669-dca275aa0b82.html"
+    },
+    {
+     "title": "Europe ended winter 2022–23 with the most natural gas in storage on record",
+     "url": "https://www.eia.gov/TodayinEnergy/detail.php?id=56400"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "Wiosną 2022 r. obawiano się protestów i recesji z powodu cen energii, ale mało kto przewidywał załamanie porządku społecznego w Europie Zachodniej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Średnia cena gazu TTF wzrosła z 47 euro/MWh w 2021 r. do 132 euro w 2022 r., ze szczytem 311 euro w sierpniu 2022 r.",
+      "data": "2024-06-20",
+      "url": "https://www.banque-france.fr/index.php/en/publications-and-statistics/publications/gas-price-shock-never-again",
+      "title": "The gas price shock: never again?"
+     },
+     {
+      "fakt": "21 lipca 2022 r. premier Draghi złożył rezygnację po rozpadzie koalicji.",
+      "data": "2022-07-21",
+      "url": "https://www.ansa.it/amp/english/news/politics/2022/07/21/draghi-quits-italy-set-for-early-elections_236be50c-141b-4027-b669-dca275aa0b82.html",
+      "title": "Draghi quits, Italy set for early elections"
+     },
+     {
+      "fakt": "Europa zakończyła zimę 2022/23 z rekordowo zapełnionymi magazynami gazu (56%).",
+      "data": "2023-05-08",
+      "url": "https://www.eia.gov/TodayinEnergy/detail.php?id=56400",
+      "title": "Europe ended winter 2022–23 with the most natural gas in storage on record"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że drogi gaz zniszczy konkurencyjność i podstawy dobrobytu na tyle, by obalać rządy, tymczasem Europa zastąpiła dostawy i przetrwała kryzys."
+    }
+   }
+  },
+  "jbs4-bez-ciezkiego-sprzetu-brak-pokonania-rosji": {
+   "person": "jacek-bartosiak",
+   "thesis": "Wydaje się, że bez dostawy z Polski ciężkiego sprzętu postsowieckiego Ukraińcy nie będą w stanie ostatecznie pokonać Rosji.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczyła sytuacji, w której Ukraina nie dostanie ciężkiego sprzętu postsowieckiego. Tak się nie stało: już w kwietniu 2022 r. informowano o przekazaniu przez Polskę ponad 200 czołgów T-72.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Poland handed over more than 200 T-72 tanks to Ukraine – media",
+     "url": "https://militarnyi.com/en/news/poland-handed-over-more-than-200-t-72-tanks-to-ukraine-media/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według doniesień medialnych Polska przekazała Ukrainie ponad 200 czołgów T-72 oraz kilkadziesiąt bojowych wozów piechoty.",
+      "data": "2022-04-29",
+      "url": "https://militarnyi.com/en/news/poland-handed-over-more-than-200-t-72-tanks-to-ukraine-media/",
+      "title": "Poland handed over more than 200 T-72 tanks to Ukraine – media"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs4-brak-dziesiecioleci-zimnej-wojny": {
+   "person": "jacek-bartosiak",
+   "thesis": "Nie będzie tak, że nastąpi kilkudziesięcioletnia zimna wojna, po której osłabiona Rosja sama upadnie.",
+   "outcome": "otwarta",
+   "outcomeNote": "Od wypowiedzi minęło niecałe pięć lat. W listopadzie 2026 r. wojna na Ukrainie nadal trwała, więc nie da się rozstrzygnąć, co stanie się z Rosją w perspektywie dziesięcioleci.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Give Donbas, take NATO seat: Could new US pitch work for Ukraine, Russia?",
+     "url": "https://www.aljazeera.com/news/2026/11/15/give-donbas-take-nato-seat-could-new-us-pitch-work-for-ukraine-russia"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2022 r. po bezprecedensowych sankcjach dyskutowano o nowej, długiej zimnej wojnie, a upadek Rosji uchodził za mało prawdopodobny w bliskim czasie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2026 r. wojna nadal trwała, a rozmowy pokojowe były w toku.",
+      "data": "2026-11-15",
+      "url": "https://www.aljazeera.com/news/2026/11/15/give-donbas-take-nato-seat-could-new-us-pitch-work-for-ukraine-russia",
+      "title": "Give Donbas, take NATO seat: Could new US pitch work for Ukraine, Russia?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs4-polska-wojna-z-rosja-wysoce-prawdopodobna": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jest wysoce prawdopodobne, że w obecnej fazie wojen i destabilizacji Polska będzie miała wojnę z Rosją (chyba że Rosja zostanie wcześniej wystarczająco osłabiona).",
+   "outcome": "otwarta",
+   "outcomeNote": "Do 22 grudnia 2026 r. Polska nie weszła w wojnę z Rosją. Napięcie jednak wzrosło: we wrześniu 2025 r. rosyjskie drony naruszyły polską przestrzeń powietrzną, a we wrześniu 2026 r. premier ostrzegał przed planowanymi atakami. Okres, o którym mówił autor, nie minął.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland to trigger NATO Article 4 in response to Russian drone violations",
+     "url": "https://notesfrompoland.com/2025/09/10/poland-triggers-nato-article-4-in-response-to-russian-drone-violations/"
+    },
+    {
+     "title": "Russia’s plans may include strikes against Ukraine’s allies, Poland says",
+     "url": "https://aljazeera.com/news/2026/9/17/russian-plans-include-strikes-against-ukraines-allies-poland-says"
+    }
+   ],
+   "prior": 0.08,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2022 r. bezpośredni atak Rosji na państwo NATO uważano za bardzo mało prawdopodobny, zwłaszcza przy uwikłaniu jej armii na Ukrainie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 września 2025 r. po zestrzeleniu rosyjskich dronów nad Polską rząd uruchomił art. 4 NATO.",
+      "data": "2025-09-10",
+      "url": "https://notesfrompoland.com/2025/09/10/poland-triggers-nato-article-4-in-response-to-russian-drone-violations/",
+      "title": "Poland to trigger NATO Article 4 in response to Russian drone violations"
+     },
+     {
+      "fakt": "17 września 2026 r. premier Tusk mówił w Sejmie o rosyjskich planach ataków dronami i rakietami na państwa wspierające Ukrainę, w tym Polskę.",
+      "data": "2026-09-17",
+      "url": "https://aljazeera.com/news/2026/9/17/russian-plans-include-strikes-against-ukraines-allies-poland-says",
+      "title": "Russia’s plans may include strikes against Ukraine’s allies, Poland says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs4-gospodarka-rosji-stanie-kroplowka-lub-wojenna": {
+   "person": "jacek-bartosiak",
+   "thesis": "Gospodarka Rosji wkrótce stanie i Rosja będzie musiała korzystać z chińskiej kroplówki albo przejść na zarządzanie wojenne.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Gospodarka Rosji wkrótce nie stanęła: w 2023 i 2024 r. PKB rósł po 4,1%. Wzrost napędzały jednak wydatki wojenne, a handel z Chinami osiągnął w 2023 r. rekordowe 240 mld dolarów; od 2025 r. wzrost wyraźnie osłabł.",
+   "outcomeDate": "2025-02-28",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russian Economy Grew by 4.1% YoY in 2024",
+     "url": "https://continuumeconomics.com/a/f69b87b0/russian-economy-grew-by-41-yoy-in-2024"
+    },
+    {
+     "title": "The costs of war are driving the economy: Russia’s economic situation in 2024",
+     "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-02-28/costs-war-are-driving-economy-russias-economic-situation-2024"
+    },
+    {
+     "title": "Russia-China Trade Hits Record $240Bln in 2023",
+     "url": "https://www.themoscowtimes.com/2024/01/12/russia-china-trade-hits-record-240bln-in-2023-a83703"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2022 r. wiele prognoz zakładało głęboką, około dziesięcioprocentową recesję w Rosji z powodu sankcji i zamrożenia rezerw.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKB Rosji wzrósł w 2024 r. o 4,1%, a w 2023 r. po rewizji również o 4,1%, głównie dzięki wydatkom wojskowym.",
+      "data": "2025-02-07",
+      "url": "https://continuumeconomics.com/a/f69b87b0/russian-economy-grew-by-41-yoy-in-2024",
+      "title": "Russian Economy Grew by 4.1% YoY in 2024"
+     },
+     {
+      "fakt": "Wojenne wydatki budżetowe mocno wzrosły w 2024 r. i podtrzymywały wzrost, a obrona narodowa po raz pierwszy wyprzedziła wydatki socjalne.",
+      "data": "2025-02-28",
+      "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-02-28/costs-war-are-driving-economy-russias-economic-situation-2024",
+      "title": "The costs of war are driving the economy: Russia’s economic situation in 2024"
+     },
+     {
+      "fakt": "Handel Rosji z Chinami wzrósł w 2023 r. o 26,3% do 240 mld dolarów.",
+      "data": "2024-01-12",
+      "url": "https://www.themoscowtimes.com/2024/01/12/russia-china-trade-hits-record-240bln-in-2023-a83703",
+      "title": "Russia-China Trade Hits Record $240Bln in 2023"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor zakładał, że sankcje szybko zatrzymają gospodarkę; do zatrzymania nie doszło, choć zależność od Chin i militaryzacja wzrosły."
+    }
+   }
+  },
+  "jbs4-ukraina-bez-odzyskania-terytoriow-zalezna": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeżeli Ukraina nie odzyska terytoriów i wojna zostanie zamrożona, stanie się zależnym, słabym państwem bez inwestycji i wzrostu, z którego ludzie będą wyjeżdżać.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. wojna trwała i nie została zamrożona, więc nie da się jeszcze ocenić, jak będzie rozwijać się Ukraina po niej. EBOR prognozował na 2026 r. wzrost PKB o 1,5%.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    },
+    {
+     "title": "EBRD downgrades Ukraine’s economic growth forecast amid escalating attacks",
+     "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-downgrades-ukraine-s-economic-growth-forecast-amid-escalati.html"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2022 r., po wycofaniu Rosjan spod Kijowa, przyszłość gospodarcza Ukrainy zależała od niepewnego przebiegu wojny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. walki trwały, a Ukraina prowadziła kontrofensywy.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+     },
+     {
+      "fakt": "EBOR obniżył prognozę wzrostu PKB Ukrainy na 2026 r. do 1,5%.",
+      "data": "2026",
+      "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-downgrades-ukraine-s-economic-growth-forecast-amid-escalati.html",
+      "title": "EBRD downgrades Ukraine’s economic growth forecast amid escalating attacks"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs4-masowa-mobilizacja-rosji-skutki": {
+   "person": "jacek-bartosiak",
+   "thesis": "Gdyby Rosja ogłosiła masową mobilizację, rekrut mógłby być nieefektywny, doszłoby do napięć społecznych i trzeba by przestawić gospodarkę na stopę wojenną.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Rosja nie ogłosiła mobilizacji powszechnej, lecz 21 września 2022 r. częściową (300 tys. rezerwistów), po której były protesty i ucieczki z kraju. Warunek w postaci masowej mobilizacji nie został więc w pełni spełniony, a autor mówił jedynie o możliwych skutkach.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "‘Thrown into the meat grinder’: Russians react to mobilisation",
+     "url": "https://www.aljazeera.com/news/2022/9/21/russians-react-to-putins-partial-mobilisation-plan"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "21 września 2022 r. Putin ogłosił częściową mobilizację 300 tys. osób z doświadczeniem wojskowym; były protesty, a loty do Stambułu i Erywania wyprzedały się.",
+      "data": "2022-09-21",
+      "url": "https://www.aljazeera.com/news/2022/9/21/russians-react-to-putins-partial-mobilisation-plan",
+      "title": "‘Thrown into the meat grinder’: Russians react to mobilisation"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs4-naciski-na-zakonczenie-wojny-latem-2022": {
+   "person": "jacek-bartosiak",
+   "thesis": "W sierpniu i wrześniu 2022 r. nasilą się naciski na szybkie zakończenie wojny z powodu potrzeb gospodarek kontynentalnej Europy, zwłaszcza gazowych.",
+   "outcome": "chybiona",
+   "outcomeNote": "Mimo rekordowych cen gazu i protestów, np. w Pradze, państwa zachodnie nie zaczęły naciskać na szybkie zakończenie wojny. 2 września G7 zapowiedziała pułap cen rosyjskiej ropy i wsparcie dla Ukrainy tak długo, jak trzeba, a 28 września Komisja Europejska zaproponowała kolejne sankcje.",
+   "outcomeDate": "2022-09-28",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "G7 Finance Ministers' Statement on the united response to Russia's war of aggression against Ukraine",
+     "url": "https://www.canada.ca/en/department-finance/news/2022/09/g7-finance-ministers-statement-on-the-united-response-to-russias-war-of-aggression-against-ukraine.html"
+    },
+    {
+     "title": "EU proposes fresh sanctions on Russia after 'sham referendums' in Ukraine",
+     "url": "https://www.euronews.com/my-europe/2022/09/28/eu-proposes-fresh-sanctions-on-russia-after-sham-referendums-in-ukraine"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2022 r. Francja, Niemcy i Włochy wspominały o potrzebie rozejmu, a obawy przed zimą bez rosyjskiego gazu rosły.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ministrowie finansów G7 zadeklarowali wsparcie dla Ukrainy tak długo, jak będzie trzeba, i zapowiedzieli pułap cenowy na rosyjską ropę.",
+      "data": "2022-09-02",
+      "url": "https://www.canada.ca/en/department-finance/news/2022/09/g7-finance-ministers-statement-on-the-united-response-to-russias-war-of-aggression-against-ukraine.html",
+      "title": "G7 Finance Ministers' Statement on the united response to Russia's war of aggression against Ukraine"
+     },
+     {
+      "fakt": "Komisja Europejska zaproponowała ósmy pakiet sankcji po pseudoreferendach i mobilizacji w Rosji.",
+      "data": "2022-09-28",
+      "url": "https://www.euronews.com/my-europe/2022/09/28/eu-proposes-fresh-sanctions-on-russia-after-sham-referendums-in-ukraine",
+      "title": "EU proposes fresh sanctions on Russia after 'sham referendums' in Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor przewidywał, że potrzeby gazowe skłonią Europę do nacisków; kryzys gazowy nadszedł, ale rządy nie zmieniły kursu."
+    }
+   }
+  },
+  "jbs4-wzrost-cen-surowcow-to-poczatek": {
+   "person": "jacek-bartosiak",
+   "thesis": "Wywołany wojną wzrost cen surowców, nawozów i żywności to dopiero początek; ceny będą dalej rosły.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Drożyzna w sklepach i na rynku gazu jeszcze się rozpędzała: europejski gaz pobił rekord w sierpniu 2022 r., a żywność w Polsce była w lutym 2023 r. o 24,7% droższa niż rok wcześniej. Światowy indeks cen żywności Banku Światowego miał jednak szczyt już w kwietniu 2022 r. i potem spadał, a na 2023 r. Bank przewidywał spadek cen nawozów i energii. Prognoza sprawdziła się więc tylko częściowo.",
+   "outcomeDate": "2023-02",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Szczyt drożyzny. GUS podał dane. Takiej inflacji nie było od ponad 26 lat",
+     "url": "https://forsal.pl/gospodarka/inflacja/artykuly/8681169,szczyt-inflacji-w-lutym-gus-podal-dane.html"
+    },
+    {
+     "title": "Europe's gas prices have broken a new record. How high can they go?",
+     "url": "https://www.euronews.com/my-europe/2022/08/25/europes-gas-prices-have-broken-a-new-record-how-high-can-they-go"
+    },
+    {
+     "title": "Food prices eased but risks remain elevated",
+     "url": "https://blogs.worldbank.org/opendata/food-prices-eased-risks-remain-elevated"
+    },
+    {
+     "title": "Commodity Prices to Register Sharpest Drop Since the Pandemic",
+     "url": "https://www.worldbank.org/en/news/press-release/2023/04/27/commodity-prices-to-register-sharpest-drop-since-the-pandemic"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2022 r. po gwałtownych skokach cen energii, nawozów i żywności powszechnie oczekiwano dalszej wysokiej inflacji, zwłaszcza w sklepach.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W lutym 2023 r. żywność w Polsce była o 24,7% droższa niż rok wcześniej.",
+      "data": "2023-03-15",
+      "url": "https://forsal.pl/gospodarka/inflacja/artykuly/8681169,szczyt-inflacji-w-lutym-gus-podal-dane.html",
+      "title": "Szczyt drożyzny. GUS podał dane. Takiej inflacji nie było od ponad 26 lat"
+     },
+     {
+      "fakt": "25 sierpnia 2022 r. kontrakty na gaz TTF sięgnęły 321 euro za MWh wobec 27 euro rok wcześniej.",
+      "data": "2022-08-25",
+      "url": "https://www.euronews.com/my-europe/2022/08/25/europes-gas-prices-have-broken-a-new-record-how-high-can-they-go",
+      "title": "Europe's gas prices have broken a new record. How high can they go?"
+     },
+     {
+      "fakt": "Indeks cen żywności Banku Światowego osiągnął rekord w kwietniu 2022 r., a w III kwartale 2022 r. spadł o 12%.",
+      "data": "2022-11-21",
+      "url": "https://blogs.worldbank.org/opendata/food-prices-eased-risks-remain-elevated",
+      "title": "Food prices eased but risks remain elevated"
+     },
+     {
+      "fakt": "W kwietniu 2023 r. Bank Światowy prognozował na 2023 r. spadek cen energii o 26%, nawozów o 37% i żywności o 8% wobec 2022 r.",
+      "data": "2023-04-27",
+      "url": "https://www.worldbank.org/en/news/press-release/2023/04/27/commodity-prices-to-register-sharpest-drop-since-the-pandemic",
+      "title": "Commodity Prices to Register Sharpest Drop Since the Pandemic"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał drożyznę z trwającą wojną; wojna rzeczywiście trwała, lecz światowe rynki surowców zaczęły się uspokajać już w 2022 r."
+    }
+   }
+  },
+  "jbs4-rozpad-jednosci-zachodu-wymuszony-rozejm": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli jedność Zachodu upadnie lub Amerykanie zostaną zmuszeni do ustępstw, pomoc materialna dla Ukrainy ustanie i Ukraina może zostać przymuszona do rozejmu bez wygranego pokoju.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "W 2025 r. amerykańska pomoc wojskowa została wstrzymana, ale Europa zwiększyła swoją o 67% ponad średnią z lat 2022–2024, więc pomoc dla Ukrainy nie ustała i do grudnia 2026 r. rozejmu nie narzucono. Zapowiedziany scenariusz zależał od warunku, który spełnił się tylko częściowo.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine support after 4 years of war: Europe steps up",
+     "url": "https://nachrichten.idw-online.de/2026/02/11/ukraine-support-after-4-years-of-war-europe-steps-up"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Instytut Kiloński: w 2025 r. amerykańska pomoc wojskowa ustała, europejska była o 67% wyższa od średniej z lat 2022–2024, a łączna wojskowa o 13% niższa.",
+      "data": "2026-02-11",
+      "url": "https://nachrichten.idw-online.de/2026/02/11/ukraine-support-after-4-years-of-war-europe-steps-up",
+      "title": "Ukraine support after 4 years of war: Europe steps up"
+     },
+     {
+      "fakt": "W grudniu 2026 r. walki trwały, a Ukraina prowadziła kontrofensywy.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}
