@@ -1,0 +1,7 @@
+Plik predykcje.txt zawiera predykcje z jednej książki o polityce międzynarodowej. Każda: ### numer, a pod nią jedna lub kilka wypowiedzi tego samego autora (id | rozdział | typ | pewność | TEZA | TERMIN). Dla każdej predykcji podaj:
+– "id": krótki, zrozumiały slug ascii (3–7 słów, bez nazwiska autora), różny dla każdej predykcji;
+– "title": pytanie po polsku, na które za jakiś czas da się odpowiedzieć „tak” lub „nie” i na które autor odpowiada „tak” (dla tez przeczących: „Czy … nie …?”), z terminem i warunkiem tylko wtedy, gdy są w tezie;
+– "claim": teza jednym zdaniem, z trybem („będzie”, „może”), terminem i warunkiem dokładnie jak w wypowiedziach, bez nazwiska; gdy wypowiedź jest jedna, przepisz jej tezę;
+– "topic": kebab-case; "horizon": termin słowami autora albo null;
+– "stances": tylko gdy wypowiedzi jest więcej niż jedna: {"<id wypowiedzi>": {"stance": "pierwsza|podtrzymuje|uszczegóławia|wzmacnia|łagodzi", "interpretation": "jedno zdanie: co ta wypowiedź wnosi"}}, w pozostałych przypadkach {}.
+Nie oceniaj, czy prognozy się spełniły, i nie dopisuj tego, czego nie ma w tezach. Zapisz wynik.json: {"<numer>": {"id","title","claim","topic","horizon","stances"}, …} dla wszystkich predykcji z pliku.

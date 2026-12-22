@@ -33,7 +33,7 @@ def main():
     ap.add_argument("--audyt", action="store_true")
     a = ap.parse_args()
     D, pole = (AN / "audyt", "fakty") if a.audyt else (AN / "zrodla-tla", "priorReference")
-    kat = [D, AN / "audyt-druga", AN / "audyt-arbitraz"] if a.audyt else [D]
+    kat = [D, AN / "audyt-druga", AN / "audyt-arbitraz", AN / "audyt-kontekst"] if a.audyt else [D]
     CACHE, REJ = D / "linki.json", D / "odrzucone.json"
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
     urls = sorted({x["url"] for d in kat for f in d.glob("wynik-*.json") for v in json.loads(f.read_text()).values()

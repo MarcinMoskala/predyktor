@@ -65,7 +65,7 @@ Strona działa pod adresem [localhost:3000](http://localhost:3000). Dane buduje 
 | `lib/analiza/` | wypowiedzi, predykcje, ślepe oceny i ich źródła |
 | `lib/dane/predyktor.json` | gotowy zbiór danych, z którego korzysta strona |
 | `korpus/` | indeks materiałów; pełne teksty nie są publikowane |
-| `scripts/` | potok analizy |
+| `scripts/` | potok analizy (`nowy_analityk.py` – kolejne osoby, `ksiazka.py` – całe książki) |
 
 ## Licencja
 

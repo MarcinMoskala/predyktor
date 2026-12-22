@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
-import { analysts, REPO } from "@/lib/dane";
+import { analysts, books, REPO } from "@/lib/dane";
 import { Komentuj } from "@/components/Komentarze";
+import { Okladka } from "@/components/KartaKsiazki";
 import { Avatar, MetricTile, metricKeys, SnapshotDate } from "@/components/Widok";
 
 export default function Page() {
@@ -11,9 +12,9 @@ export default function Page() {
         <SnapshotDate />
         <h1>Ranking analityków geopolitycznych</h1>
         <p>
-          Predyktor zbiera prognozy, które analitycy wypowiadają w artykułach i filmach, sprawdza je z późniejszymi wydarzeniami
+          Predyktor zbiera prognozy, które analitycy wypowiadają w {books.length ? "artykułach, filmach i książkach" : "artykułach i filmach"}, sprawdza je z późniejszymi wydarzeniami
           i ocenia trzy rzeczy: <b>czy sprawdzają się częściej, niż można było oczekiwać</b> w dniu wypowiedzi, <b>czy są sformułowane jasno</b> i <b>jak często</b> analityk stawia śmiałe, nieoczywiste tezy.
-          Kliknij analityka, by zobaczyć jego predykcje, albo ocenę, by zobaczyć, skąd się wzięła.
+          Kliknij analityka{books.length ? " lub książkę" : ""}, by zobaczyć predykcje, albo ocenę, by zobaczyć, skąd się wzięła.
         </p>
         <div className="pk-actions">
           <Link className="pk-link" href="/jak-oceniamy">Jak oceniamy <ChevronRight size={14} /></Link>
@@ -37,6 +38,27 @@ export default function Page() {
           </section>
         ))}
       </div>
+      {books.length > 0 && (
+        <section>
+          <div className="pk-h-row"><h2 className="pk-h2">Książki</h2><Link className="pk-link" href="/ksiazki">Wszystkie książki <ChevronRight size={14} /></Link></div>
+          <p className="pk-lead">Książki czytamy w całości i oceniamy osobno, bo to kompletne wizje przyszłości, postawione w jednym momencie. Ich predykcje wchodzą też do oceny autora.</p>
+          <div className="pk-stack">
+            {books.map(b => (
+              <section key={b.id} className="pk-card">
+                <Link href={"/ksiazki/" + b.id} className="pk-card-head">
+                  <Okladka b={b} size={44} />
+                  <span>
+                    <strong>{b.title}</strong>
+                    <small className="mono">{b.author}, {b.date.slice(0, 4)} · {b.metrics.predictions} predykcji · {b.metrics.statements} wypowiedzi</small>
+                  </span>
+                  <span className="pk-card-go">Predykcje z książki <ChevronRight size={14} /></span>
+                </Link>
+                <div className="pk-tiles">{metricKeys.map(k => <MetricTile key={k} a={{ ...b, name: `„${b.title}”` }} k={k} base={"/ksiazki/" + b.id} person={b.person} />)}</div>
+              </section>
+            ))}
+          </div>
+        </section>
+      )}
       <aside className="pk-open">
         <div>
           <strong>Brakuje kogoś w rankingu?</strong>

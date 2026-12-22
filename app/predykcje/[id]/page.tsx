@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ExternalLink } from "lucide-react";
-import { analyst, boldness, dateLabel, outcomeInfo, pct, prediction, predictions, predictionUrl, signed, sources, statements, statementUrl, timeLabel } from "@/lib/dane";
+import { analyst, book, boldness, dateLabel, outcomeInfo, pct, prediction, predictions, predictionUrl, signed, sources, statements, statementUrl, timeLabel } from "@/lib/dane";
+import Akapity from "@/components/Akapity";
 import { Badge, Crumbs, KindIcon } from "@/components/Widok";
 import type { Prediction } from "@/lib/dane";
 import { decodeId, shorten } from "@/lib/tekst";
@@ -19,6 +20,8 @@ export async function generateMetadata({ params }: Props) {
 const laterStance: Record<string, string> = { podtrzymuje: "podtrzymanie tezy", precyzuje: "doprecyzowanie tezy", zmienil: "zmiana zdania", "przyznaje-blad": "przyznanie się do błędu" };
 const stance: Record<string, string> = { pierwsza: "Pierwsza wypowiedź", aktualizacja: "Aktualizacja" };
 
+const przyczyny = { trafne: "trafne", czesciowo: "częściowo trafne", bledne: "nietrafione" };
+
 export default async function Page({ params }: Props) {
   const p = prediction(decodeId((await params).id)) ?? notFound();
   const a = analyst(p.person)!;
@@ -26,6 +29,7 @@ export default async function Page({ params }: Props) {
     .map(sid => ({ sid, s: statements[sid] }))
     .filter(x => x.s)
     .sort((x, y) => (x.s.date ?? "9999").localeCompare(y.s.date ?? "9999"));
+  const same = predictions.filter(q => q.id === p.sameAs || q.sameAs === p.id);
   const thesis = p.thesis ?? p.title, ocena = celPredykcji(p.id, thesis, a.id);
   return (
     <div className="pk-page" {...dk(ocena)}>
@@ -34,6 +38,7 @@ export default async function Page({ params }: Props) {
         <div className="pk-pred-meta">
           <Badge outcome={p.outcome} />
           <Link href={"/analitycy/" + a.id}>{a.name}</Link>
+          {p.bookIds?.map(id => book(id)).filter(b => b != null).map(b => <Link key={b.id} href={"/ksiazki/" + b.id}>książka „{b.title}”</Link>)}
         </div>
         <p className="pk-kicker">Teza analityka</p>
         <h1>{thesis}</h1>
@@ -42,6 +47,11 @@ export default async function Page({ params }: Props) {
           <Komentuj cel={{ ...ocena, label: `Predykcja: „${shorten(thesis, 140)}”`, kind: "feedback" }} label="Skomentuj" />
         </div>
         {p.question && p.question !== (p.thesis ?? p.title) && <p className="pk-question-old">Pytanie kontrolne: {p.question}</p>}
+        {same.length > 0 && (
+          <p className="pk-question-old">
+            Ta sama teza w innym materiale: {same.map((q, i) => <span key={q.id}>{i ? " · " : ""}<Link href={predictionUrl(q.id)}>{q.thesis ?? q.title}</Link> ({dateLabel(q.firstDate)})</span>)}. W ocenie analityka liczy się raz.
+          </p>
+        )}
         {p.scenario && (
           <p className="pk-question-old">
             Część scenariusza „{p.scenario.label}” ({p.scenario.size} predykcji) – w ocenie trafności cały scenariusz waży tyle, co jedna prognoza.
@@ -67,7 +77,7 @@ export default async function Page({ params }: Props) {
           )}
           {p.audit?.before && (
             <p className="pk-fine pk-correction">
-              Ocena zmieniona {dateLabel(p.audit.date)} w audycie, który rozlicza tezy wyłącznie faktami. Wcześniej: <b>{outcomeInfo[p.audit.before].label}</b>. {p.audit.reason}
+              Ocena zmieniona {dateLabel(p.audit.date)} w audycie, który rozlicza tezy wyłącznie faktami{p.audit.context ? " i w kontekście całej wypowiedzi" : ""}. Wcześniej: <b>{outcomeInfo[p.audit.before].label}</b>. {p.audit.reason}
             </p>
           )}
           {p.outcomeV1 && !p.audit?.before && (
@@ -79,6 +89,9 @@ export default async function Page({ params }: Props) {
             <p className="pk-fine">
               Ślepa ocena bez dostępu do wyszukiwarki wskazała: <b>{outcomeInfo[p.blindOutcomeUnverified].label}</b>. Do czasu weryfikacji obowiązuje ocena sprawdzona w źródłach.
             </p>
+          )}
+          {p.audit?.causes && (
+            <p className="pk-fine"><b>Podane przyczyny: {przyczyny[p.audit.causes.verdict]}.</b> {p.audit.causes.note} Nie wpływa to na wynik.</p>
           )}
           {p.audit && p.audit.facts.length > 0 ? (
             <>
@@ -132,6 +145,18 @@ export default async function Page({ params }: Props) {
           return (
             <li key={sid} {...dk({ label: `Wypowiedź z ${dateLabel(s.date ?? src?.date ?? null)} w predykcji „${shorten(thesis, 100)}”`, entity: { type: "statement", key: sid, parentKey: p.id }, kind: "dispute" })}>
               <i aria-hidden />
+              {src?.kind === "book" && s.context ? (
+                <div className="pk-tl-card pk-tl-book">
+                  <div className="pk-tl-top">
+                    <time className="mono">{dateLabel(s.date)}</time>
+                    {s.clarityScore != null && <span className="pk-chip mono" title="Jasność wypowiedzi">jasność {s.clarityScore}</span>}
+                  </div>
+                  <div className="pk-tl-src"><KindIcon kind="book" label={false} /> <span>{src.title}</span> · <span>{s.chapter}</span>{s.section && <> · <span>{s.section}</span></>}</div>
+                  <Akapity text={s.context.paragraph} quote={s.quote} />
+                  {note?.interpretation && <p className="pk-tl-int"><b>Jak interpretujemy:</b> {note.interpretation}</p>}
+                  <Link className="pk-link" href={statementUrl(sid)}>Jasność i szczegóły wypowiedzi</Link>
+                </div>
+              ) : (
               <Link href={statementUrl(sid)} className="pk-tl-card">
                 <div className="pk-tl-top">
                   <time className="mono">{dateLabel(s.date ?? src?.date ?? null)}</time>
@@ -149,6 +174,7 @@ export default async function Page({ params }: Props) {
                   <p className="pk-tl-int"><b>Jak interpretujemy:</b> {note?.interpretation ?? s.interpretation}</p>
                 )}
               </Link>
+              )}
             </li>
           );
         })}

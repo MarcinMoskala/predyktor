@@ -5,10 +5,13 @@ export type CriterionKey = "podmiot" | "rozstrzygalnosc" | "termin" | "kierunek"
 export type MetricKey = "jakosc" | "jasnosc" | "czestotliwosc";
 
 export interface Context { before: string; paragraph: string; after: string; start?: number; exact?: boolean; index?: number }
+export type SourceKind = "article" | "video" | "book";
 export interface Source {
-  id: string; kind: "article" | "video"; person: string; title: string; date: string | null; url: string;
+  id: string; kind: SourceKind; person: string; title: string; date: string | null; url: string;
   publisher: string | null; words: number; fullyRead: boolean; duration?: number; subtitleKind?: string;
   speakerShare?: number | null; analysisNotes?: string | null; statementCount?: number;
+  /** Książka analizowana w całości: ma własną stronę /ksiazki/<bookId>. */
+  bookId?: string;
 }
 export interface Statement {
   id: string; person: string; sourceId: string; date: string | null; quote: string; claim: string | null;
@@ -16,6 +19,8 @@ export interface Statement {
   certainty: string | null; certaintyWords: string | null;
   clarity: Record<CriterionKey, [boolean, string]> | null; clarityScore: number | null;
   interpretation: string | null; origin: "artykuly-v1" | "pelna-lektura"; speaker?: string; topic?: string | null;
+  /** Książka: rozdział i podrozdział, z którego pochodzą akapity w `context.paragraph` (oddzielone pustą linią). */
+  chapter?: string; section?: string;
 }
 export interface Prediction {
   id: string; person: string; title: string; claim: string | null; topic?: string | null;
@@ -27,7 +32,7 @@ export interface Prediction {
   /** Wynik z pierwszej oceny, jeśli ślepa ocena go zmieniła. */
   outcomeV1?: Outcome; blindGraded?: boolean; blindOutcomeUnverified?: Outcome;
   /** Audyt „tylko fakty”: zdarzenia i dane, które rozliczają tezę; `before`, gdy audyt zmienił wynik. */
-  audit?: { date: string; facts: { fact: string; date?: string | null; title?: string | null; url: string }[]; before?: Outcome; reason?: string };
+  audit?: { date: string; facts: { fact: string; date?: string | null; title?: string | null; url: string }[]; before?: Outcome; reason?: string; context?: boolean; causes?: { verdict: "trafne" | "czesciowo" | "bledne"; note: string } };
   /** Co analityk mówił o tej tezie później (cytaty); nie wpływa na wynik. */
   later?: { stance: "podtrzymuje" | "precyzuje" | "zmienil" | "przyznaje-blad"; summary: string; quotes: { date: string; quote: string; source: string; url: string }[] };
   outcomeBeforeCorrection?: Outcome; correction?: { date: string; reason: string };
@@ -35,6 +40,10 @@ export interface Prediction {
   prior?: number; priorConfidence?: "wysoka" | "srednia" | "niska" | null; priorContext?: string | null;
   priorReference?: { title: string; url: string; date?: string | null }[];
   scenario?: { id: string; label: string; size: number };
+  /** Książki, w których postawiono tę predykcję. */
+  bookIds?: string[];
+  /** Ta sama teza w innym materiale autora – w ocenie analityka liczy się raz. */
+  sameAs?: string | null;
   /** Dziedzina tezy (przypisana w ślepej klasyfikacji). */
   domain?: string;
 }
@@ -62,18 +71,23 @@ export interface Metrics {
   frequency: {
     score: number | null; boldSum: number; allPer100k: number | null; statements: number; analystWords: number;
     classes: Record<"smiala" | "umiarkowana" | "oczywista" | "nieoceniona" | "niesprawdzalna", number>;
-    byKind: Record<"video" | "article", { sources: number; analystWords: number; statements: number; per100k: number | null }>;
+    byKind: Record<SourceKind, { sources: number; analystWords: number; statements: number; per100k: number | null }>;
   };
   predictions: number; statements: number;
   profile?: Profile;
 }
 export interface Analyst { id: string; name: string; bio: string; metrics: Metrics }
+export interface Book {
+  id: string; person: string; title: string; subtitle: string | null; author: string; publisher: string; isbn: string;
+  date: string; released: string | null; url: string; dateNote: string | null; frame: string | null;
+  words: number; paragraphs: number; metrics: Metrics;
+}
 interface Dataset {
-  snapshot: string; analysts: Analyst[]; sources: Record<string, Source>;
+  snapshot: string; analysts: Analyst[]; books: Book[]; sources: Record<string, Source>;
   statements: Record<string, Statement>; predictions: Prediction[];
 }
 const data = raw as unknown as Dataset;
-export const { snapshot, analysts, sources, statements, predictions } = data;
+export const { snapshot, analysts, books, sources, statements, predictions } = data;
 
 export const REPO = "https://github.com/MarcinMoskala/predyktor";
 
@@ -108,14 +122,31 @@ export const criteria: { key: CriterionKey; label: string; question: string }[] 
 ];
 
 export const metricInfo: Record<MetricKey, { label: string; short: string; unit: string; question: string }> = {
-  jakosc: { label: "Trafność ponad oczekiwania", short: "Trafność", unit: "pp", question: "O ile częściej twardo rozstrzygnięte predykcje analityka się sprawdzały, niż można było oczekiwać w dniu wypowiedzi?" },
+  jakosc: { label: "Trafność ponad oczekiwania", short: "Trafność", unit: "pp", question: "O ile częściej twardo rozstrzygnięte predykcje się sprawdzały, niż można było oczekiwać w dniu wypowiedzi?" },
   jasnosc: { label: "Jasność predykcji", short: "Jasność", unit: "/100", question: "Czy predykcje są stawiane jasno i sprawdzalnie, czy mgliście i asekuracyjnie?" },
-  czestotliwosc: { label: "Śmiałe prognozy", short: "Śmiałość", unit: "pkt na 100 tys. słów", question: "Jak często analityk stawia nieoczywiste, sprawdzalne tezy – zamiast zapowiadać to, czego i tak wszyscy się spodziewali?" },
+  czestotliwosc: { label: "Śmiałe prognozy", short: "Śmiałość", unit: "pkt na 100 tys. słów", question: "Jak często padają nieoczywiste, sprawdzalne tezy – zamiast zapowiedzi tego, czego i tak wszyscy się spodziewali?" },
 };
 
 export const analyst = (id: string) => analysts.find(a => a.id === id);
 export const predictionsOf = (person: string) => predictions.filter(p => p.person === person);
 export const prediction = (id: string) => predictions.find(p => p.id === id);
+export const book = (id: string) => books.find(b => b.id === id);
+export const booksOf = (person: string) => books.filter(b => b.person === person);
+export const predictionsOfBook = (id: string) => predictions.filter(p => p.bookIds?.includes(id));
+
+/** To, co oceniamy: analityk (cały dorobek) albo pojedyncza książka. Obie strony używają tych samych miar i komponentów. */
+export interface Subject {
+  type: "analyst" | "book"; id: string; name: string; metrics: Metrics; base: string; person: string;
+  predictions: Prediction[]; statements: Statement[]; sources: Source[];
+}
+export const analystSubject = (a: Analyst): Subject => ({
+  type: "analyst", id: a.id, name: a.name, metrics: a.metrics, base: "/analitycy/" + a.id, person: a.id, predictions: predictionsOf(a.id),
+  statements: Object.values(statements).filter(s => s.person === a.id), sources: Object.values(sources).filter(s => s.person === a.id),
+});
+export const bookSubject = (b: Book): Subject => ({
+  type: "book", id: b.id, name: `„${b.title}”`, metrics: b.metrics, base: "/ksiazki/" + b.id, person: b.person, predictions: predictionsOfBook(b.id),
+  statements: Object.values(statements).filter(s => sources[s.sourceId]?.bookId === b.id), sources: Object.values(sources).filter(s => s.bookId === b.id),
+});
 export const predictionOfStatement = (sid: string) => predictions.find(p => p.statementIds.includes(sid));
 export const statementUrl = (sid: string) => "/wypowiedzi/" + encodeURIComponent(sid);
 export const predictionUrl = (id: string) => "/predykcje/" + encodeURIComponent(id);

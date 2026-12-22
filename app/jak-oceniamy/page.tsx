@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
-import { analysts, metricInfo, outcomeInfo } from "@/lib/dane";
+import { analysts, books, metricInfo, outcomeInfo } from "@/lib/dane";
 import { Badge, Crumbs, metricKeys, outcomeKeys } from "@/components/Widok";
 import { Explain } from "@/components/Wzory";
 import { Komentuj } from "@/components/Komentarze";
@@ -43,6 +43,12 @@ export default function Page() {
         </ul>
         <Link className="pk-link" href="/metodologia">Szczegółowa metodologia v1 <ChevronRight size={14} /></Link>
       </section>
+      {books.length > 0 && <section id="ksiazki" className="pk-section" {...dk({ label: "Jak oceniamy książki", entity: { type: "method", key: "ksiazki" }, kind: "question" })}>
+        <div className="pk-h-row"><h2 className="pk-h2">Jak oceniamy książki</h2>
+          <Komentuj cel={{ label: "Jak oceniamy książki", entity: { type: "method", key: "ksiazki" }, kind: "question" }} ikona /></div>
+        <p>Książkę czytamy całą, akapit po akapicie, i zapisujemy każdą prognozę razem z pełnymi akapitami, w których padła. Osobna kontrola sprawdza, czy z tych akapitów naprawdę wynika, że autor to zapowiedział; rozważania typu „gdyby…”, opisy stanu obecnego i oczywistości odpadają. Potem predykcje przechodzą tę samą ślepą ocenę co wszystkie inne: oceniający nie zna autora ani tytułu.</p>
+        <p>Książka ma własne oceny i <Link className="pk-inline" href="/ksiazki">własną stronę</Link>, a jej predykcje wchodzą też do oceny autora. Jeśli autor postawił tę samą tezę również w artykule lub filmie, w jego ocenie liczy się ona raz, z datą pierwszej wypowiedzi.</p>
+      </section>}
     </div>
   );
 }

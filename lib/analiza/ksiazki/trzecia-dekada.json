@@ -1,0 +1,23 @@
+{
+ "id": "trzecia-dekada",
+ "person": "krzysztof-wojczal",
+ "prefiks": "kw-td",
+ "title": "Trzecia dekada",
+ "subtitle": "Świat dziś i za 10 lat",
+ "author": "Krzysztof Wojczal",
+ "publisher": "Kancelaria Prawna Krzysztof Wojczal",
+ "isbn": "978-83-940278-2-7",
+ "date": "2021-07-25",
+ "written": "2021-05",
+ "released": "2021-09",
+ "url": "https://www.krzysztofwojczal.pl/produkt/trzecia-dekada-swiat-dzis-i-za-10-lat/",
+ "dateNote": "Wprowadzenie autor podpisał w maju 2021 r., plik książki nosi datę 25 lipca 2021 r. i od niej liczymy prognozy, a sprzedaż ruszyła we wrześniu 2021 r.",
+ "frame": "Autor zapowiada, że w drugiej części (rozdziały VI–IX) opisuje jedną konkretną wizję lat dwudziestych, a nie wszystkie możliwe ścieżki. Dlatego zdania w czasie przyszłym traktujemy tam jak prognozy, a gdy nie podano innego terminu, mają czas do końca 2030 r.",
+ "rozdzialy": "rozdzial-(\\d+)\\.xhtml",
+ "ramaRozdzialy": "^Rozdział (VI|VII|VIII|IX)\\b",
+ "maskuj": [
+  "Trzeci(?:a|ej|ą) Dekad(?:a|y|ę|zie|ą)",
+  "Kancelari\\w+ Prawn\\w+",
+  "bogaty\\.men"
+ ]
+}

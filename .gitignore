@@ -27,3 +27,8 @@ __pycache__/
 
 # porcje audytu odtwarza scripts/audyt.py; wyniki i mapy są w repozytorium
 lib/analiza/audyt*/porcja-*.txt
+
+# Pełne teksty książek: tylko na dysku
+korpus/ksiazki/
+# robocze pliki analizy książek (cytaty i streszczenia, także z odrzuconych tez) – tylko w prywatnym archiwum
+lib/analiza/ksiazki/*/

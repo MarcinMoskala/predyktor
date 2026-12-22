@@ -14,6 +14,7 @@ export interface IndexEntry { t: string; m: string; h: string }
 const links = [
   { href: "/", label: "Ranking" },
   { href: "/analitycy", label: "Analitycy" },
+  { href: "/ksiazki", label: "Książki" },
   { href: "/jak-oceniamy", label: "Jak oceniamy" },
   { href: "/metodologia", label: "Metodologia v1" },
   { href: "/materialy", label: "Materiały" },
@@ -26,7 +27,7 @@ function isActive(href: string, path: string) {
   return path.startsWith(href);
 }
 
-export default function Shell({ children }: { children: React.ReactNode }) {
+export default function Shell({ children, ksiazki }: { children: React.ReactNode; ksiazki: boolean }) {
   const [index, setIndex] = useState<IndexEntry[]>([]);
   const path = usePathname();
   const [open, setOpen] = useState(false);
@@ -60,7 +61,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
             <span><Activity size={18} strokeWidth={2.5} /></span>Predyktor
           </Link>
           <nav className={"pk-nav" + (open ? " open" : "")} aria-label="Główna nawigacja">
-            {links.map(l => (
+            {links.filter(l => ksiazki || l.href !== "/ksiazki").map(l => (
               <Link key={l.href} href={l.href} aria-current={isActive(l.href, path) ? "page" : undefined} onClick={() => setOpen(false)}>{l.label}</Link>
             ))}
             <WiadomosciLink current={path.startsWith("/wiadomosci")} onClick={() => setOpen(false)} />
@@ -80,7 +81,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
       <dialog ref={dialog} className="searchDialog" onClick={e => { if (e.target === dialog.current) dialog.current?.close(); }}>
         <div className="dialogTitle">
           <Search size={19} />
-          <input autoFocus aria-label="Szukaj analityków i predykcji" placeholder="Szukaj analityków i predykcji…" value={term} onChange={e => setTerm(e.target.value)} />
+          <input autoFocus aria-label="Szukaj analityków i predykcji" placeholder="Szukaj analityków, książek i predykcji…" value={term} onChange={e => setTerm(e.target.value)} />
           <button onClick={() => dialog.current?.close()} aria-label="Zamknij wyszukiwanie"><X size={18} /></button>
         </div>
         <div className="results">

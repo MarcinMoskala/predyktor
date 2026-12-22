@@ -43,13 +43,17 @@ def zadanie(silnik, prompt, pliki, wyjscie, sprawdz, siec=False, model=None, eff
     """
     kat = Path(tempfile.mkdtemp(prefix="predyktor-"))
     env = {k: v for k, v in os.environ.items() if k not in KLUCZE}
+    wynik = None
     try:
         for n, t in pliki.items():
             (kat / n).write_text(t, encoding="utf-8")
         tresc, bledy = prompt, ["agent nie zapisał pliku " + wyjscie]
         for _ in range(proby):
-            r = subprocess.run(polecenie(silnik, kat, siec, model, effort), input=tresc, text=True, capture_output=True,
-                               cwd=kat, env=env, timeout=timeout)
+            try:
+                r = subprocess.run(polecenie(silnik, kat, siec, model, effort), input=tresc, text=True, capture_output=True,
+                                   cwd=kat, env=env, timeout=timeout)
+            except subprocess.TimeoutExpired:  # przyjmij to, co agent zdążył zapisać
+                r = subprocess.CompletedProcess([], 124, "", f"przekroczono {timeout} s")
             ogon = (r.stdout[-2500:] + r.stderr[-2500:])
             f, wynik = kat / wyjscie, None
             if f.exists():

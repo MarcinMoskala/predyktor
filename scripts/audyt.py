@@ -21,6 +21,11 @@ Użycie:
   python3 scripts/codex_zadania.py arbitraz                       #   → trzecia ślepa opinia, rozstrzygająca
   python3 scripts/sprawdz_linki_zrodel.py --audyt
   python3 scripts/audyt.py scal --wszystkie /tmp/wszystkie.json [--na-sucho]                      # → slepa-ocena.json i glos-autora.json
+
+Ponowna ocena z kontekstem (po scaleniu; reguły „zwykłego czytelnika”, te same dla wszystkich analityków):
+  python3 scripts/audyt.py kontekst && python3 scripts/codex_zadania.py kontekst
+  python3 scripts/sprawdz_linki_zrodel.py --audyt
+  python3 scripts/audyt.py scal-kontekst [--na-sucho] [--lista]
 """
 import argparse
 import collections
@@ -349,19 +354,125 @@ def scal(a):
         save(GLOS_OUT, dict(sorted(gl.items())))
 
 
+KONTEKST = AN / "audyt-kontekst"
+PSEUDONIMY = re.compile(r"Wojtcza(?:k|ka|kiem|kowi)|Następn(?:a|ej|ą) Dekad(?:a|y|ę|zie)|Trzeci(?:a|ej|ą) Dekad(?:a|y|ę|zie)|krzysztofwojczal\S*|"
+                        r"Strategy\s*(?:and|&|i)\s*Future|Dwie Lewe Ręce|Dwóch Lewych Rąk|strategyandfuture\S*", re.I)
+
+
+def czysty(t):
+    return re.sub(r"\s+", " ", PSEUDONIMY.sub("[autor]", scrub(t)))
+
+
+def fragment(w, n):
+    """Cytat z otoczeniem: do n znaków przed i po, z nazwiskami zastąpionymi przez [autor]."""
+    k = w.get("context") or {}
+    akapit = k.get("paragraph") or ""
+    przed, po = (k.get("before") or "").strip(), (k.get("after") or "").strip()
+    c = akapit if len(akapit) >= len(w["quote"]) else w["quote"]
+    p = ("…" + przed[-n:].split(" ", 1)[-1]) if len(przed) > n else przed
+    return czysty(p), czysty(c), czysty(krotko(po, n))
+
+
+def porcje_kontekst(a):
+    """Tezy, które kiedykolwiek miały twardy wynik albo mają dziś kierunek – z szerszym fragmentem wypowiedzi.
+
+    Oceniający dostaje zebrane fakty, ale nie dostaje żadnych wcześniejszych wyników.
+    """
+    slepa, mapa = load(SLEPA), load(AUDYT / "mapa.json")
+    dane = load(DANE)
+    st, preds = dane["statements"], {p["id"]: p for p in dane["predictions"]}
+    pule = [wyniki(AUDYT), wyniki(DRUGA), wyniki(ARBITRAZ)]
+    los, wyb = random.Random(2022), []
+    for x, pid in mapa.items():
+        b = slepa[pid]
+        byly = {b["outcome"], (b.get("audyt") or {}).get("poprzednio")} | {r[x]["outcome"] for r in pule if x in r}
+        if pid in preds and (byly & TWARDE or b["outcome"] in ROZSTRZYGNIETE):
+            wyb.append(x)
+    los.shuffle(wyb)
+    KONTEKST.mkdir(exist_ok=True)
+    for k in range(0, len(wyb), a.rozmiar):
+        out = []
+        for x in wyb[k:k + a.rozmiar]:
+            pid = mapa[x]
+            b, p = slepa[pid], preds[pid]
+            ws = sorted((st[s] for s in p["statementIds"] if s in st), key=lambda w: w.get("date") or "")
+            n = 1400 if len(ws) == 1 else 800 if len(ws) <= 4 else 350
+            fakty, seen = [], set()
+            for f in [{"fakt": e.get("title"), "url": e.get("url")} for e in b.get("evidence") or []] + [f for r in pule for f in (r.get(x) or {}).get("fakty") or []]:
+                if f.get("url") and f["url"] not in seen:
+                    seen.add(f["url"])
+                    fakty.append(f"- {scrub(f.get('fakt'))} <{f['url']}>")
+            los.shuffle(fakty)
+            linie = [f"### {x}", f"PYTANIE: {czysty(p.get('question'))}", f"HORYZONT: {czysty(p.get('horizon')) or 'nie podano'}", f"TEZA: {czysty(b['thesis'])}", "WYPOWIEDZI:"]
+            for w in ws:
+                przed, c, po = fragment(w, n)
+                linie.append(f"- {w.get('date')} | {w.get('type')} | CYTAT: „{czysty(w['quote'])}”\n  KONTEKST: {przed} >>> {c} <<< {po}")
+            linie += ["ZEBRANE FAKTY:", *(fakty[:9] or ["- brak"])] + (["PRIOR: podaj"] if b.get("prior") is None else [])
+            out.append("\n".join(linie) + "\n")
+        (KONTEKST / f"porcja-{k // a.rozmiar + 1:02d}.txt").write_text("\n".join(out), encoding="utf-8")
+    print(f"kontekst: {len(wyb)} tez")
+
+
+def scal_kontekst(a):
+    slepa, mapa = load(SLEPA), load(AUDYT / "mapa.json")
+    martwe = set(load(AUDYT / "odrzucone.json", []))
+    dzis = datetime.date.today().isoformat()
+    zm, odrz, lista, tezy = collections.Counter(), [], [], 0
+    for x, r in wyniki(KONTEKST).items():
+        b = slepa[mapa[x]]
+        powod = zle(r, b, martwe)
+        if powod:
+            odrz.append((x, mapa[x], powod))
+            continue
+        stary, pierwotny = b["outcome"], b["audyt"]["poprzednio"]
+        ev, seen = [], set()
+        for f in r["fakty"]:
+            if f["url"] not in seen:
+                seen.add(f["url"])
+                ev.append({"title": f.get("title") or f["fakt"][:120], "url": f["url"]})
+        b.update(outcome=r["outcome"], outcomeNote=r["outcomeNote"].strip(), outcomeDate=r.get("outcomeDate"), evidence=ev)
+        teza = (r.get("teza") or "").strip()
+        if teza and teza != b["thesis"]:
+            b["audyt"].setdefault("tezaPrzed", b["thesis"])
+            b["thesis"] = teza
+            tezy += 1
+        if r["outcome"] != "nierozstrzygalna" and isinstance(r.get("prior"), (int, float)):
+            b["audyt"].setdefault("priorPrzed", b.get("prior"))
+            b.update(prior=min(max(float(r["prior"]), 0.01), 0.99), priorConfidence=r.get("priorConfidence") or "niska", priorContext=r.get("priorContext") or b.get("priorContext") or "")
+            b.setdefault("priorReference", [])
+        b["audyt"].update(data=dzis, fakty=[{k: f.get(k) for k in ("fakt", "data", "url", "title")} for f in r["fakty"]], kontekst=True)
+        b["audyt"].pop("powod", None)
+        if r["outcome"] != pierwotny:
+            b["audyt"]["powod"] = r.get("uzasadnienieWyboru") or ""
+        pr = r.get("przyczyny") or {}
+        if pr.get("ocena") in {"trafne", "czesciowo", "bledne"} and pr.get("opis"):
+            b["audyt"]["przyczyny"] = {"ocena": pr["ocena"], "opis": pr["opis"].strip()}
+        if stary != r["outcome"]:
+            zm[(stary, r["outcome"])] += 1
+            lista.append((mapa[x], stary, r["outcome"], r.get("uzasadnienieWyboru")))
+    print(f"zmian wyniku: {sum(zm.values())}; poprawionych tez: {tezy}; odrzucone: {odrz}")
+    for (s, n), ile in zm.most_common():
+        print(f"  {s} → {n}: {ile}")
+    if a.lista:
+        for l in lista:
+            print(" |", *l)
+    if not a.na_sucho:
+        save(SLEPA, dict(sorted(slepa.items())))
+
+
 STANY = {"podtrzymuje", "precyzuje", "zmienil", "przyznaje-blad"}
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("krok", choices=["glos", "audyt", "druga", "arbitraz", "scal"])
+    ap.add_argument("krok", choices=["glos", "audyt", "druga", "arbitraz", "scal", "kontekst", "scal-kontekst"])
     ap.add_argument("--wszystkie", help="dane z PREDYKTOR_WSZYSTKIE=1 (krok glos)")
     ap.add_argument("--rozmiar", type=int, default=0)
     ap.add_argument("--na-sucho", action="store_true")
     ap.add_argument("--lista", action="store_true", help="wypisz wszystkie zmiany wyniku")
     a = ap.parse_args()
-    a.rozmiar = a.rozmiar or {"glos": 20, "audyt": 12, "druga": 12, "arbitraz": 12, "scal": 0}[a.krok]
-    {"glos": porcje_glos, "audyt": porcje_audyt, "druga": porcje_druga, "arbitraz": porcje_arbitraz, "scal": scal}[a.krok](a)
+    a.rozmiar = a.rozmiar or {"glos": 20, "audyt": 12, "druga": 12, "arbitraz": 12, "scal": 0, "kontekst": 10, "scal-kontekst": 0}[a.krok]
+    {"glos": porcje_glos, "audyt": porcje_audyt, "druga": porcje_druga, "arbitraz": porcje_arbitraz, "scal": scal, "kontekst": porcje_kontekst, "scal-kontekst": scal_kontekst}[a.krok](a)
 
 
 if __name__ == "__main__":

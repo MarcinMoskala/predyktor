@@ -10,7 +10,7 @@ import { outcomeInfo, type Outcome } from "@/lib/dane";
 
 export interface Item {
   id: string; title: string; outcome: Outcome; clarity: number | null; n: number;
-  first: string | null; last: string | null; kinds: ("article" | "video")[]; domain?: string;
+  first: string | null; last: string | null; kinds: ("article" | "video" | "book")[]; chapter?: string; domain?: string;
 }
 const PAGE = 25;
 const sorts = {
@@ -96,7 +96,8 @@ export default function ListaPredykcji({ items, domains = {} }: { items: Item[];
                 <span className="pk-row-meta">
                   <span>{i.first === i.last || !i.last ? d(i.first) : `${d(i.first)} – ${d(i.last)}`}</span>
                   <span>{i.n} {i.n === 1 ? "wypowiedź" : i.n < 5 ? "wypowiedzi" : "wypowiedzi"}</span>
-                  <span>{i.kinds.map(k => k === "video" ? "wideo" : "artykuł").join(" + ")}</span>
+                  <span>{i.kinds.map(k => k === "video" ? "wideo" : k === "book" ? "książka" : "artykuł").join(" + ")}</span>
+                  {i.chapter && <span>{i.chapter}</span>}
                 </span>
               </span>
               <span className="pk-row-side">

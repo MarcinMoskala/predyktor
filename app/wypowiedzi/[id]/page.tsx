@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Check, ExternalLink, X } from "lucide-react";
 import { analyst, criteria, dateLabel, predictionOfStatement, predictionUrl, sources, statements, timeLabel, youtubeEmbed, youtubeLink } from "@/lib/dane";
+import Akapity from "@/components/Akapity";
 import { Badge, Crumbs, KindIcon } from "@/components/Widok";
 import { decodeId, findQuote, shorten } from "@/lib/tekst";
 
@@ -17,6 +18,7 @@ export async function generateMetadata({ params }: Props) {
 function Quote({ s }: { s: (typeof statements)[string] }) {
   const c = s.context;
   if (!c) return <blockquote className="pk-quote"><mark>{s.quote}</mark></blockquote>;
+  if (s.chapter) return <div className="pk-context"><Akapity text={c.paragraph} quote={s.quote} /></div>;
   const hit = findQuote(c.paragraph, s.quote);
   return (
     <div className="pk-context">
@@ -47,7 +49,7 @@ export default async function Page({ params }: Props) {
           <span>{dateLabel(s.date ?? src?.date ?? null, true)}</span>
           {a && <Link href={"/analitycy/" + a.id}>{a.name}</Link>}
         </div>
-        {s.claim ? <><h1 className="pk-quote-title">{s.claim}</h1><p className="pk-claim-note">Parafraza redakcji · dosłowny cytat poniżej</p></> : <h1 className="pk-quote-title">„{shorten(s.quote, 180)}”</h1>}
+        {s.claim ? <><h1 className="pk-quote-title">{s.claim}</h1><p className="pk-claim-note">Parafraza redakcji · {s.chapter ? "pełne akapity z książki poniżej" : "dosłowny cytat poniżej"}</p></> : <h1 className="pk-quote-title">„{shorten(s.quote, 180)}”</h1>}
       </header>
 
       {src && (
@@ -55,13 +57,14 @@ export default async function Page({ params }: Props) {
           <div>
             <small>Źródło</small>
             <strong>{src.title}</strong>
-            <span>{src.publisher ?? "nieznany wydawca"} · {dateLabel(src.date)}</span>
+            <span>{s.chapter ? <>{s.chapter}{s.section && <> · {s.section}</>} · akapit {s.context?.index} · </> : <>{src.publisher ?? "nieznany wydawca"} · </>}{dateLabel(src.date)}</span>
           </div>
-          <a className="pk-btn" href={src.url} target="_blank" rel="noreferrer">Otwórz oryginał <ExternalLink size={13} /></a>
+          {src.bookId ? <Link className="pk-btn" href={"/ksiazki/" + src.bookId}>Ocena całej książki</Link>
+            : <a className="pk-btn" href={src.url} target="_blank" rel="noreferrer">Otwórz oryginał <ExternalLink size={13} /></a>}
         </section>
       )}
 
-      <h2 className="pk-h2">Cytat w kontekście</h2>
+      <h2 className="pk-h2">{s.chapter ? "Akapity, w których padła prognoza" : "Cytat w kontekście"}</h2>
       {embed && src && (
         <div className="pk-video">
           <div className="pk-embed"><iframe src={embed} title={src.title} loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" /></div>

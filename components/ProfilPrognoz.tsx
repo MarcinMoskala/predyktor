@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Komentuj } from "@/components/Komentarze";
 import { dk } from "@/lib/komentarz-cel";
-import { palette, signed, type Analyst, type ProfileGroup } from "@/lib/dane";
+import { palette, signed, type Metrics, type ProfileGroup } from "@/lib/dane";
 
 const typeLabels: Record<string, string> = { prognoza: "Prognozy", warunkowa: "Warunkowe", scenariusz: "Scenariusze", ostrzezenie: "Ostrzeżenia" };
 const certLabels: Record<string, string> = { wysoka: "Wysoka", srednia: "Średnia", niska: "Niska", brak: "Brak" };
@@ -11,7 +11,7 @@ const share = (n: number, of: number) => (of ? Math.round((100 * n) / of) : 0);
 const ciText = (g: ProfileGroup) => (g.ci[0] == null ? "" : `[${signed(g.ci[0])}, ${signed(g.ci[1]!)}]`);
 
 /** Jednozdaniowe wnioski liczone wprost z danych – bez interpretacji, której nie da się sprawdzić w tabelach. */
-function summary(a: Analyst): string[] {
+function summary(a: { metrics: Metrics }): string[] {
   const p = a.metrics.profile, out: string[] = [];
   if (!p) return out;
   const top = p.domains.slice(0, 3).map(d => `„${d.label}” (${d.share}%)`);
@@ -64,12 +64,12 @@ function Score({ g }: { g: ProfileGroup }) {
   );
 }
 
-export default function ProfilPrognoz({ a }: { a: Analyst }) {
+export default function ProfilPrognoz({ a, person = a.id }: { a: { id: string; name: string; metrics: Metrics }; person?: string }) {
   const p = a.metrics.profile;
   if (!p || !p.domains.length) return null;
-  const color = palette[a.id]?.color ?? "#555";
+  const color = palette[person]?.color ?? "#555";
   const maxShare = Math.max(...p.domains.map(d => d.share));
-  const cel = { label: `Profil prognoz – ${a.name}`, entity: { type: "profile", key: a.id, parentKey: a.id }, path: "scripts/zbuduj.py", kind: "dispute" as const };
+  const cel = { label: `Profil prognoz – ${a.name}`, entity: { type: "profile", key: a.id, parentKey: person }, path: "scripts/zbuduj.py", kind: "dispute" as const };
   return (
     <section className="pk-profil" {...dk(cel)}>
       <div className="pk-h-row"><h2 className="pk-h2">Profil prognoz</h2><Komentuj cel={cel} ikona /></div>

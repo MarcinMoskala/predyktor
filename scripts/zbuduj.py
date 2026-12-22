@@ -11,6 +11,8 @@
   lib/analiza/predykcje/slepe/<osoba>.json – ich ślepa ocena
   korpus/…                               – teksty artykułów i transkrypcje wideo (kontekst cytatów); nie ma ich
                                            w publicznym repozytorium, bo to cudze utwory
+  lib/analiza/ksiazki/<id>.json          – metadane książek analizowanych w całości (scripts/ksiazka.py)
+  lib/analiza/predykcje/ksiazki/<id>.json – ich predykcje; należą i do autora, i do książki (bookIds)
   lib/analiza/konteksty/<osoba>.json     – zapisany kontekst cytatów; z niego budujemy, gdy brak tekstu
 
 Uruchom: python3 scripts/zbuduj.py
@@ -27,11 +29,11 @@ ROOT = Path(__file__).resolve().parents[1]
 CORPUS = ROOT / "korpus"
 AN = ROOT / "lib" / "analiza"
 OUT = ROOT / "lib" / "dane" / "predyktor.json"
-SNAPSHOT = "2026-12-10"
+SNAPSHOT = "2026-12-22"
 
 PEOPLE = [
     {"id": "krzysztof-wojczal", "name": "Krzysztof Wojczal", "key": "wojczal",
-     "bio": "Analityk geopolityczny, autor bloga krzysztofwojczal.pl i książek „Polska pod rządami Trumpa” oraz „Polska do potęgi”."},
+     "bio": "Analityk geopolityczny, autor bloga krzysztofwojczal.pl i książek „Trzecia dekada”, „Polska pod rządami Trumpa” oraz „Polska do potęgi”."},
     {"id": "jacek-bartosiak", "name": "Jacek Bartosiak", "key": "bartosiak",
      "bio": "Analityk geopolityczny i strategiczny, założyciel Strategy&Future, autor m.in. „Rzeczpospolitej między lądem a morzem” i „Pacyfiku i Eurazji”."},
     {"id": "jakub-dymek", "name": "Jakub Dymek", "key": "dymek",
@@ -90,6 +92,25 @@ def article_context(file, quote):
             if acc > pos:
                 return {"before": paras[i - 1] if i else "", "paragraph": " ".join(paras[i:i + 2]), "after": paras[i + 2] if i + 2 < len(paras) else "", "index": i + 1}
     return None
+
+
+# ---------- kontekst cytatu: książka ----------
+_book_cache = {}
+
+
+def book_text(bid):
+    if bid not in _book_cache:
+        _book_cache[bid] = {p["id"]: (i, p["tekst"]) for i, p in enumerate(load_json(CORPUS / "ksiazki" / f"{bid}.json", []), 1)}
+    return _book_cache[bid]
+
+
+def book_context(bid, ids, quote):
+    """Podstawą prognozy z książki są całe akapity, bez otoczenia: tylko tyle, ile trzeba do weryfikacji."""
+    ak = book_text(bid)
+    if any(i not in ak for i in ids):
+        return None
+    tekst = "\n\n".join(ak[i][1] for i in ids)
+    return {"before": "", "paragraph": tekst, "after": "", "index": ak[ids[0]][0], "exact": True} if norm(quote) in norm(tekst) else None
 
 
 # ---------- kontekst cytatu: wideo ----------
@@ -245,6 +266,16 @@ def build():
         }
         return sources[vid]
 
+    books = {b["id"]: b for b in (load_json(f) for f in sorted((AN / "ksiazki").glob("*.json")))
+             if (AN / "predykcje" / "ksiazki" / f"{b['id']}.json").exists()}
+    book_preds = {bid: load_json(AN / "predykcje" / "ksiazki" / f"{bid}.json") for bid in books}
+
+    def add_book_source(sid, person):
+        m = books[sid.removeprefix("ksiazka-")]
+        sources[sid] = {"id": sid, "kind": "book", "person": person, "title": m["title"], "date": m["date"], "url": m["url"],
+                        "publisher": m["publisher"], "words": m["slow"], "fullyRead": True, "bookId": m["id"]}
+        return sources[sid]
+
     # --- 1. karty z pierwszej wersji (artykuły) ---
     legacy_outcome = {}
     for c in pub["cards"]:
@@ -298,7 +329,7 @@ def build():
 
     # --- 2. wypowiedzi z pełnej lektury ---
     grouped = {sid for p in PEOPLE for pr in (load_json(AN / "predykcje" / f"{p['id']}.json") or {"predictions": []})["predictions"]
-               for sid in pr["statementIds"]}
+               for sid in pr["statementIds"]} | {sid for d in book_preds.values() for pr in d["predictions"] for sid in pr["statementIds"]}
     for p in PEOPLE:
         for f in sorted(glob.glob(str(AN / "wypowiedzi" / p["id"] / "*.json"))):
             rec = load_json(f)
@@ -313,6 +344,8 @@ def build():
                 if not src:
                     WARN.append(f"brak transkrypcji {sid0}")
                     continue
+            elif rec.get("kind") == "book":
+                src = add_book_source(sid0, p["id"])
             else:
                 src = add_article_source(sid0, p["id"])
                 src["fullyRead"] = True
@@ -323,6 +356,8 @@ def build():
                 sid = f"{sid0}--{i}"
                 if rec.get("kind") == "video":
                     ctx = kon.wez(p["id"], "contexts", sid, lambda: video_context(p["id"], sid0, s["quote"], s.get("time")), bool(video(p["id"], sid0)))
+                elif rec.get("kind") == "book":
+                    ctx = kon.wez(p["id"], "contexts", sid, lambda: book_context(src["bookId"], s["paragraphs"], s["quote"]), bool(book_text(src["bookId"])))
                 else:
                     ctx = art_ctx(sid0, p["id"], sid, s["quote"])
                 if not ctx:
@@ -336,15 +371,15 @@ def build():
                     "clarity": {k: [bool((cl.get(k) or [False, ""])[0]), (cl.get(k) or [False, ""])[1]] for k in CRITERIA},
                     "interpretation": None, "origin": "pelna-lektura", "speaker": s.get("speaker", "pewne"), "topic": s.get("topic"),
                 }
+                if rec.get("kind") == "book":
+                    statements[sid].update(chapter=s.get("chapter"), section=s.get("section"))
                 src["statementCount"] += 1
 
     # --- 3. predykcje: redakcja (grupowanie + ocena) albo karty v1 ---
     used = set()
     for p in PEOPLE:
-        red = load_json(AN / "predykcje" / f"{p['id']}.json")
-        if not red:
-            continue
-        for pr in red["predictions"]:
+        red = (load_json(AN / "predykcje" / f"{p['id']}.json") or {"predictions": []})["predictions"]
+        for pr in red + [pr for d in book_preds.values() if d["person"] == p["id"] for pr in d["predictions"]]:
             ids = [s for s in pr["statementIds"] if s in statements]
             missing = [s for s in pr["statementIds"] if s not in statements]
             if missing:
@@ -389,6 +424,10 @@ def build():
         for g in load_json(AN / "predykcje" / f"scenariusze-{p['id']}.json", {"scenariusze": []})["scenariusze"]:
             for pid in g["predykcje"]:
                 scen[pid] = {"id": p["id"][:2] + "-" + g["id"], "label": g["opis"], "size": len(g["predykcje"])}
+    for bid, d in book_preds.items():
+        for g in d.get("scenariusze") or []:
+            for pid in g["predykcje"]:
+                scen[pid] = {"id": f"{books[bid]['prefiks']}-{g['id']}", "label": g["opis"], "size": len(g["predykcje"])}
     for pr in predictions:
         pr["question"] = pr["title"]
         b = blind.get(pr["id"])
@@ -409,6 +448,10 @@ def build():
                                                                 for f in au.get("fakty", []) if f.get("url")]}
                     if au.get("poprzednio") and au["poprzednio"] != b["outcome"]:
                         pr["audit"].update(before=au["poprzednio"], reason=au.get("powod") or "")
+                    if au.get("kontekst"):
+                        pr["audit"]["context"] = True
+                    if au.get("przyczyny"):
+                        pr["audit"]["causes"] = {"verdict": au["przyczyny"]["ocena"], "note": au["przyczyny"]["opis"]}
             else:
                 pr["blindGraded"] = False
                 if b.get("blindOutcome") and b["blindOutcome"] != pr["outcome"]:
@@ -466,13 +509,23 @@ def build():
             continue  # analityk bez żadnej wypowiedzi (np. dopiero dodany) – nie publikujemy pustego profilu
         analysts.append({**{k: v for k, v in p.items() if k != "key"}, "metrics": metrics(p["id"], predictions, statements, sources)})
 
-    data = {"snapshot": SNAPSHOT, "analysts": analysts, "sources": sources, "statements": statements, "predictions": predictions}
+    ksiazki = []
+    for bid, m in books.items():
+        bp = [pr for pr in predictions if bid in (pr.get("bookIds") or [])]
+        if not bp:
+            continue
+        bs = {i: s for i, s in statements.items() if s["sourceId"] == f"ksiazka-{bid}"}
+        ksiazki.append({**{k: m.get(k) for k in ("id", "person", "title", "subtitle", "author", "publisher", "isbn", "date", "released", "url", "dateNote", "frame")},
+                        "words": m["slow"], "paragraphs": m["akapitow"],
+                        "metrics": metrics(m["person"], bp, bs, {k: s for k, s in sources.items() if s.get("bookId") == bid}, seed=bid)})
+
+    data = {"snapshot": SNAPSHOT, "analysts": analysts, "books": ksiazki, "sources": sources, "statements": statements, "predictions": predictions}
     if not os.environ.get("PREDYKTOR_WSZYSTKIE"):
         kon.zapisz()
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
     print(f"Zapisano {OUT.relative_to(ROOT)}: {len(predictions)} predykcji, {len(statements)} wypowiedzi, {len(sources)} źródeł")
-    for a in analysts:
+    for a in analysts + [{"name": f"„{x['title']}”", **x} for x in ksiazki]:
         m = a["metrics"]
         q, f = m["quality"], m["frequency"]
         sg = lambda v: "–" if v is None else f"{v:+}"
@@ -524,8 +577,21 @@ def advantage(units):
     return hit - exp, hit, exp
 
 
-def metrics(person, predictions, statements, sources):
+def bez_powtorzen(preds):
+    """Ta sama teza w książce i we wcześniejszym (lub późniejszym) materiale autora liczy się raz: z datą i tłem pierwszej wypowiedzi."""
+    wg = {p["id"]: p for p in preds}
+    liczy = lambda p: p["outcome"] in OUTCOME_Y and p.get("prior") is not None
+    pomin = set()
+    for p in preds:
+        q = wg.get(p.get("sameAs"))
+        if q and liczy(p) and liczy(q):
+            pomin.add(max((p, q), key=lambda x: x["firstDate"] or "9999")["id"])
+    return [p for p in preds if p["id"] not in pomin]
+
+
+def metrics(person, predictions, statements, sources, seed=None):
     preds = [p for p in predictions if p["person"] == person]
+    seed = seed or person
     count = {k: sum(1 for p in preds if p["outcome"] == k) for k in OUTCOMES}
     H, M, A, O = count["sprawdzona"], count["chybiona"], count["kierunek-zgodny"], count["kierunek-niezgodny"]
     def summary(units, seed):
@@ -536,8 +602,8 @@ def metrics(person, predictions, statements, sources):
         return {"score": round(100 * adv) if adv is not None else None, "ci": ci,
                 "hitRate": round(100 * hit) if hit is not None else None, "expectedRate": round(100 * exp) if exp is not None else None,
                 "n": sum(len(u) for u in units), "units": len(units)}
-    hard = summary(scored_units(preds, hard=True), person + "-hard")
-    withdir = summary(scored_units(preds), person)
+    hard = summary(scored_units(bez_powtorzen(preds), hard=True), seed + "-hard")
+    withdir = summary(scored_units(bez_powtorzen(preds)), seed)
     if hard["n"] < MIN_N:  # garstka rozstrzygnięć to przypadek, nie wynik: ranking pokazuje „za mało danych”
         hard = {**hard, "score": None, "ci": [None, None]}
     reviewed = [p for p in preds if p["outcome"] != "otwarta" and not p.get("unreviewed")]
@@ -552,9 +618,9 @@ def metrics(person, predictions, statements, sources):
     full = [src for src in sources.values() if src["person"] == person and src["fullyRead"]]
     full_ids = {src["id"] for src in full}
     by_kind = {}
-    for kind in ("video", "article"):
+    for kind in ("video", "article", "book"):
         ss = [src for src in full if src["kind"] == kind]
-        w = sum(src["words"] * (src.get("speakerShare") or (1 if kind == "article" else 0.6)) for src in ss)
+        w = sum(src["words"] * (src.get("speakerShare") or (0.6 if kind == "video" else 1)) for src in ss)
         c = sum(src.get("statementCount", 0) for src in ss)
         by_kind[kind] = {"sources": len(ss), "analystWords": round(w), "statements": c,
                          "per100k": round(c * 100000 / w, 1) if w else None}
@@ -588,7 +654,7 @@ def metrics(person, predictions, statements, sources):
                       "statements": C, "analystWords": W, "byKind": by_kind},
         "predictions": len(preds),
         "statements": sum(1 for s in statements.values() if s["person"] == person),
-        "profile": profile(person, preds, statements),
+        "profile": profile(seed, bez_powtorzen(preds), statements),
     }
 
 

@@ -1,8 +1,8 @@
 import Link from "next/link";
-import { FileText, Play, ChevronRight, CalendarDays } from "lucide-react";
+import { BookOpen, FileText, Play, ChevronRight, CalendarDays } from "lucide-react";
 import { Komentuj } from "@/components/Komentarze";
 import { dk } from "@/lib/komentarz-cel";
-import { analysts, dateLabel, metricInfo, outcomeInfo, palette, signed, snapshot, type Analyst, type MetricKey, type Outcome } from "@/lib/dane";
+import { analysts, dateLabel, metricInfo, outcomeInfo, palette, signed, snapshot, type MetricKey, type Metrics, type Outcome, type SourceKind } from "@/lib/dane";
 
 export const metricSlug: Record<MetricKey, string> = { jakosc: "jakosc", jasnosc: "jasnosc", czestotliwosc: "czestotliwosc" };
 export const metricKeys: MetricKey[] = ["jakosc", "jasnosc", "czestotliwosc"];
@@ -18,9 +18,10 @@ export function Badge({ outcome }: { outcome: Outcome }) {
   return <span className={"pk-badge tone-" + o.tone} title={o.desc}>{o.label}</span>;
 }
 
-export function KindIcon({ kind, size = 15, label = true }: { kind: "article" | "video"; size?: number; label?: boolean }) {
-  const Icon = kind === "video" ? Play : FileText;
-  return <span className="pk-kind" title={kind === "video" ? "Wideo" : "Artykuł"}><Icon size={size} />{label && (kind === "video" ? "Wideo" : "Artykuł")}</span>;
+const kinds = { video: { Icon: Play, name: "Wideo" }, article: { Icon: FileText, name: "Artykuł" }, book: { Icon: BookOpen, name: "Książka" } };
+export function KindIcon({ kind, size = 15, label = true }: { kind: SourceKind; size?: number; label?: boolean }) {
+  const { Icon, name } = kinds[kind];
+  return <span className="pk-kind" title={name}><Icon size={size} />{label && name}</span>;
 }
 
 export function Crumbs({ items }: { items: { href?: string; label: string }[] }) {
@@ -52,17 +53,20 @@ export function Meter({ value, max = 100, color }: { value: number | null; max?:
   );
 }
 
-export function metricValue(a: Analyst, key: MetricKey): number | null {
+/** Analityk albo książka – wszystko, co ma nazwę i miary. */
+type Rated = { name: string; metrics: Metrics };
+
+export function metricValue(a: Rated, key: MetricKey): number | null {
   return key === "jakosc" ? a.metrics.quality.score : key === "jasnosc" ? a.metrics.clarity.score : a.metrics.frequency.score;
 }
-export function metricSub(a: Analyst, key: MetricKey): string {
+export function metricSub(a: Rated, key: MetricKey): string {
   const m = a.metrics;
   if (key === "jakosc") return m.quality.n ? `trafność ${m.quality.hitRate}% przy oczekiwanej ${m.quality.expectedRate}% · ${m.quality.n} twardo rozstrzygniętych` : "";
   if (key === "jasnosc") return m.clarity.statements ? `z ${m.clarity.statements} ocenionych wypowiedzi` : "";
   const c = m.frequency.classes;
   return m.frequency.statements ? `${c.smiala} śmiałych, ${c.umiarkowana} umiarkowanych, ${c.oczywista} oczywistych tez w ${fmt(m.frequency.analystWords)} słowach` : "";
 }
-export function metricMissing(a: Analyst, key: MetricKey): string {
+export function metricMissing(a: Rated, key: MetricKey): string {
   if (key === "jakosc") return `Za mało twardych rozstrzygnięć, żeby ocenić trafność (${a.metrics.quality.n}, potrzeba co najmniej 8).`;
   if (key === "jasnosc") return "Brak wypowiedzi ocenionych pod kątem jasności.";
   return "Liczymy tylko na materiałach przeczytanych w całości (transkrypcje wideo, pełne artykuły). Nie ma ich jeszcze dla tego analityka.";
@@ -73,17 +77,17 @@ export function frequencyMax() {
 }
 
 /** Przedział niepewności oceny trafności (90%) jako tekst. */
-export const ciLabel = (a: Analyst) => {
+export const ciLabel = (a: Rated) => {
   const [lo, hi] = a.metrics.quality.ci;
   return lo == null ? "" : `90% przedział: ${signed(lo)} … ${signed(hi)} pp`;
 };
 
-export function MetricTile({ a, k, compact = false }: { a: Analyst; k: MetricKey; compact?: boolean }) {
-  const info = metricInfo[k], v = metricValue(a, k), color = palette[a.id]?.color ?? "#385d9a";
-  const cel = { label: `${info.label} – ${a.name}`, entity: { type: "metric", key: `${a.id}/${metricSlug[k]}`, parentKey: a.id }, path: "scripts/zbuduj.py", kind: "dispute" as const };
+export function MetricTile({ a, k, compact = false, base = "/analitycy/" + a.id, person = a.id }: { a: Rated & { id: string }; k: MetricKey; compact?: boolean; base?: string; person?: string }) {
+  const info = metricInfo[k], v = metricValue(a, k), color = palette[person]?.color ?? "#385d9a";
+  const cel = { label: `${info.label} – ${a.name}`, entity: { type: "metric", key: `${a.id}/${metricSlug[k]}`, parentKey: person }, path: "scripts/zbuduj.py", kind: "dispute" as const };
   return (
     <div className="pk-tile-wrap" {...dk(cel)}>
-    <Link href={`/analitycy/${a.id}/${metricSlug[k]}`} className={"pk-tile" + (v == null ? " is-null" : "")}>
+    <Link href={`${base}/${metricSlug[k]}`} className={"pk-tile" + (v == null ? " is-null" : "")}>
       <span className="pk-tile-label">{info.label}</span>
       {v == null ? (
         <>
@@ -116,7 +120,7 @@ export function MetricTile({ a, k, compact = false }: { a: Analyst; k: MetricKey
 }
 
 /** Pasek przewagi: oś od −30 do +30 pp, kreska w zerze (= trafność zgodna z oczekiwaniami), odcinek = przedział 90%. */
-export function CiBar({ a, color }: { a: Analyst; color: string }) {
+export function CiBar({ a, color }: { a: Rated; color: string }) {
   const q = a.metrics.quality, R = 30;
   const x = (v: number) => Math.min(100, Math.max(0, ((v + R) / (2 * R)) * 100));
   const [lo, hi] = q.ci;
