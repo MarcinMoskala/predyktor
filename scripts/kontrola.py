@@ -78,7 +78,7 @@ def krok_rozbieznosci(k):
 
 
 def kto(k):
-    return "codex" if k.a.silnik == "codex" else "claude"
+    return "codex" if k.a.silnik == "codex" else k.a.model if (k.a.model or "").startswith("claude-") else "claude"
 
 
 def main():
