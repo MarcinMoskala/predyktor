@@ -1,0 +1,1132 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "kw-td-nowe-spory-i-okazje-do-weta",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jd-energetyka-weglowa-coraz-drozsza",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "lss2-trump-bez-wyroku-przed-wyborami": {
+   "person": "leszek-sykulski",
+   "thesis": "Ostateczny wyrok w sprawie karnej Trumpa raczej nie zapadnie przed wyborami 5 listopada 2024 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przed wyborami nie było nawet wymiaru kary: Trumpa skazano na bezwarunkowe zwolnienie dopiero 10 stycznia 2025 r., a zapowiedział apelację.",
+   "outcomeDate": "2025-01-10",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "LISTEN: Judge sentences Trump in hush money case but declines to impose any punishment",
+     "url": "https://www.pbs.org/newshour/politics/judge-sentences-donald-trump-in-hush-money-case-but-declines-to-impose-any-punishment"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2024 r. po werdykcie ławy przysięgłych wymiar kary zaplanowano na 11 lipca, a apelacje miały trwać miesiące lub lata.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 stycznia 2025 r. sędzia Merchan orzekł wobec Trumpa bezwarunkowe zwolnienie; obrona zapowiedziała apelację, którą można złożyć dopiero po wyroku.",
+      "data": "2025-01-10",
+      "url": "https://www.pbs.org/newshour/politics/judge-sentences-donald-trump-in-hush-money-case-but-declines-to-impose-any-punishment",
+      "title": "LISTEN: Judge sentences Trump in hush money case but declines to impose any punishment"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na możliwość odwołania i długi tok sprawy; kara zapadła po wyborach, a apelacja dopiero wtedy stała się możliwa."
+    }
+   }
+  },
+  "lss2-skazanie-nie-zablokuje-startu-trumpa": {
+   "person": "leszek-sykulski",
+   "thesis": "Skazanie nie przeszkodzi Trumpowi formalnie w starcie w wyborach prezydenckich w 2024 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Trump wystartował w wyborach w listopadzie 2024 r. mimo wyroku z maja, wygrał je i 20 stycznia 2025 r. objął urząd.",
+   "outcomeDate": "2025-01-20",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "The Supreme Court ruled in the Trump ballot eligibility case. Here's the full text of the opinion.",
+     "url": "https://www.cbsnews.com/news/trump-supreme-court-ballot-case-full-text-opinion"
+    },
+    {
+     "title": "Live updates: Donald Trump's 2025 Inauguration Day",
+     "url": "https://www.pbs.org/newshour/politics/live-updates-donald-trumps-2025-inauguration-day"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po wyroku z 30 maja 2024 r. prawnicy powszechnie wyjaśniali, że konstytucja nie zabrania skazanemu kandydować.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sąd Najwyższy USA 4 marca 2024 r. jednogłośnie orzekł, że Kolorado nie może usunąć Trumpa z kart wyborczych.",
+      "data": "2024-03-04",
+      "url": "https://www.cbsnews.com/news/trump-supreme-court-ballot-case-full-text-opinion",
+      "title": "The Supreme Court ruled in the Trump ballot eligibility case. Here's the full text of the opinion."
+     },
+     {
+      "fakt": "20 stycznia 2025 r. odbyła się inauguracja Trumpa jako prezydenta.",
+      "data": "2025-01-20",
+      "url": "https://www.pbs.org/newshour/politics/live-updates-donald-trumps-2025-inauguration-day",
+      "title": "Live updates: Donald Trump's 2025 Inauguration Day"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że konstytucja nie wymaga niekaralności; wyrok rzeczywiście nie stanowił przeszkody."
+    }
+   }
+  },
+  "lss2-trump-wraca-do-bialego-domu": {
+   "person": "leszek-sykulski",
+   "thesis": "Donald Trump bardzo prawdopodobnie zostanie ponownie prezydentem USA po wyborach 2024 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Trump wygrał wybory 5 listopada 2024 r. i wrócił do Białego Domu.",
+   "outcomeDate": "2024-11-06",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump wins presidency a second time, completing comeback",
+     "url": "https://rollcall.com/2024/11/06/trump-wins-presidency-a-second-time-completing-comeback/"
+    }
+   ],
+   "prior": 0.53,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2024 r., tuż po skazaniu Trumpa w Nowym Jorku, sondaże pokazywały wyrównany wyścig z lekką przewagą Trumpa w stanach wahających się.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Trump wygrał wybory prezydenckie 2024 r.",
+      "data": "2024-11-06",
+      "url": "https://rollcall.com/2024/11/06/trump-wins-presidency-a-second-time-completing-comeback/",
+      "title": "Trump wins presidency a second time, completing comeback"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że procesy mogą mobilizować wyborców na rzecz Trumpa, obok migracji i innych problemów; Trump wygrał mimo wyroku."
+    }
+   }
+  },
+  "lss2-wojna-z-iranem-po-wygranej-trumpa": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli Trump wygra wybory w 2024 r., można spodziewać się wielkiej wojny na Bliskim Wschodzie z udziałem Iranu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Trump wygrał i objął urząd w styczniu 2025 r. W czerwcu 2025 r. USA zbombardowały irańskie obiekty jądrowe w czasie wojny Izraela z Iranem, a 28 lutego 2026 r. zaczęła się wojna USA z Iranem, która zablokowała cieśninę Ormuz.",
+   "outcomeDate": "2026-02-28",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Israel and U.S. Strike Iran’s Nuclear Program",
+     "url": "https://www.armscontrol.org/node/14782"
+    },
+    {
+     "title": "U.S. to withdraw 5,000 troops from Germany in next 6 to 12 months",
+     "url": "https://pbs.org/newshour/world/u-s-to-withdraw-5000-troops-from-germany-in-next-6-to12-months"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "W połowie 2024 r. trwała wojna w Gazie i pierwsza bezpośrednia wymiana ciosów Iran–Izrael, ale Trumpa uważano raczej za niechętnego nowym wojnom.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Izrael zaczął naloty na Iran 13 czerwca 2025 r., a 21 czerwca USA uderzyły w Fordow, Natanz i Isfahan.",
+      "data": "2025-07",
+      "url": "https://www.armscontrol.org/node/14782",
+      "title": "Israel and U.S. Strike Iran’s Nuclear Program"
+     },
+     {
+      "fakt": "Wojna USA z Iranem zaczęła się 28 lutego 2026 r.",
+      "data": "2026-05-02",
+      "url": "https://pbs.org/newshour/world/u-s-to-withdraw-5000-troops-from-germany-in-next-6-to12-months",
+      "title": "U.S. to withdraw 5,000 troops from Germany in next 6 to 12 months"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał konfrontacyjne nastawienie Trumpa wobec Iranu; Stany Zjednoczone rzeczywiście weszły z Iranem w wojnę."
+    }
+   }
+  },
+  "lss2-usa-szukaja-porozumienia-z-rosja": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli USA zaangażują się w wielką wojnę z Iranem po stronie Izraela, będą chciały porozumieć się z Rosją.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Podczas wojny z Iranem w 2026 r. Trump rozmawiał z Putinem i zawiesił część sankcji na rosyjską ropę, by zbić ceny. Waszyngton szukał porozumienia z Moskwą także w sprawie Ukrainy, choć robił to już wcześniej.",
+   "outcomeDate": "2026-03-10",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump says will waive some oil sanctions as Iran war roils markets",
+     "url": "https://www.al-monitor.com/originals/2026/03/trump-says-will-waive-some-oil-sanctions-iran-war-roils-markets"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2024 r. Trump zapowiadał szybkie zakończenie wojny na Ukrainie, więc porozumienie z Rosją uchodziło za możliwe w razie jego wygranej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "9 marca 2026 r. Trump rozmawiał z Putinem, nazwał rozmowę pozytywną i zapowiedział zawieszenie części sankcji naftowych.",
+      "data": "2026-03-10",
+      "url": "https://www.al-monitor.com/originals/2026/03/trump-says-will-waive-some-oil-sanctions-iran-war-roils-markets",
+      "title": "Trump says will waive some oil sanctions as Iran war roils markets"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że USA zaangażowane na Bliskim Wschodzie będą szukać porozumienia z Rosją; ustępstwa naftowe temu odpowiadały, choć zbliżenie zaczęło się przed wojną."
+    }
+   }
+  },
+  "lss2-reelekcja-bidena-dluzsza-wojna": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli Biden pozostanie prezydentem, wojna na Ukrainie będzie dłużej trwała i będzie wyniszczała Polskę gospodarczo oraz zmieniała jej strukturę etniczną.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza obowiązywała tylko na wypadek, gdyby Biden pozostał prezydentem USA. Tak się nie stało: 20 stycznia 2025 r. zaprzysiężony został Donald Trump.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Donald Trump sworn in as 47th president of the United States",
+     "url": "https://www.pbs.org/newshour/politics/donald-trump-sworn-in-as-47th-president-of-the-united-states"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Donald Trump został zaprzysiężony na 47. prezydenta USA.",
+      "data": "2025-01-20",
+      "url": "https://www.pbs.org/newshour/politics/donald-trump-sworn-in-as-47th-president-of-the-united-states",
+      "title": "Donald Trump sworn in as 47th president of the United States"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss2-wojna-bliskowschodnia-uderzy-w-chiny": {
+   "person": "leszek-sykulski",
+   "thesis": "Wielka wojna na Bliskim Wschodzie mocno uderzy w Chiny i ich eksport, a przez to w gospodarkę Europy.",
+   "outcome": "chybiona",
+   "outcomeNote": "W 2026 r. wybuchła wojna USA i Izraela z Iranem, ale chiński eksport nie załamał się: w listopadzie wzrósł o 30,2% rok do roku, a nadwyżka za 11 miesięcy była rekordowa (1,16 bln dolarów). Europa ucierpiała głównie przez droższą energię, nie przez kłopoty eksportu Chin.",
+   "outcomeDate": "2026-12-08",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "China's trade surplus hits record $1.16 trillion as AI demand powers exports",
+     "url": "https://www.khaleejtimes.com/chinas-trade-surplus-hits-record-116-trillion-as-ai-demand-powers-exports"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2024 r. wojna w Gazie i ataki Huti na żeglugę budziły obawy o eskalację z Iranem, choć otwarta wielka wojna uchodziła za mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Eksport Chin wzrósł w listopadzie 2026 r. o 30,2% rok do roku, a nadwyżka handlowa za 11 miesięcy wyniosła rekordowe 1,16 bln dolarów.",
+      "data": "2026-12-08",
+      "url": "https://www.khaleejtimes.com/chinas-trade-surplus-hits-record-116-trillion-as-ai-demand-powers-exports",
+      "title": "China's trade surplus hits record $1.16 trillion as AI demand powers exports"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że wojna uderzy w Chiny i tym samym w dostawy dla zdeindustrializowanej Europy, tymczasem eksport Chin rósł, napędzany m.in. popytem na układy scalone."
+    }
+   }
+  },
+  "lss2-ataki-w-glab-rosji-eskalacja": {
+   "person": "leszek-sykulski",
+   "thesis": "Po zgodzie USA na ataki w głąb Rosji Rosja wzmocni swoje ataki, co zaostrzy konflikt.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po zgodzie USA z końca maja 2024 r. Rosja 26 sierpnia przeprowadziła największy dotąd atak (127 rakiet i 109 dronów), a 21 listopada, po uderzeniu ATACMS w głąb Rosji, użyła nowego pocisku Oriesznik przeciw Dnipru.",
+   "outcomeDate": "2024-11-21",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia launches largest attack on Ukraine since start of full-scale invasion, Air Force reports",
+     "url": "https://kyivindependent.com/russia-launches-largest-attack-on-ukraine-since-start-of-full-scale-invasion-air-force-reports"
+    },
+    {
+     "title": "Ukraine, Russia Exchange Missile Fire After U.S. Shift",
+     "url": "https://www.armscontrol.org/act/2024-12/news/ukraine-russia-exchange-missile-fire-after-us-shift"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2024 r. Rosja już intensywnie atakowała energetykę i miasta, a Putin ostrzegał przed konsekwencjami uderzeń zachodnią bronią.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "26 sierpnia 2024 r. Rosja wystrzeliła 127 rakiet i 109 dronów, największy dotąd atak od początku inwazji.",
+      "data": "2024-08-26",
+      "url": "https://kyivindependent.com/russia-launches-largest-attack-on-ukraine-since-start-of-full-scale-invasion-air-force-reports",
+      "title": "Russia launches largest attack on Ukraine since start of full-scale invasion, Air Force reports"
+     },
+     {
+      "fakt": "21 listopada 2024 r., dwa dni po ataku ATACMS na obwód briański, Rosja użyła przeciw Dnipru nowego pocisku pośredniego zasięgu Oriesznik.",
+      "data": "2024-11-21",
+      "url": "https://www.armscontrol.org/act/2024-12/news/ukraine-russia-exchange-missile-fire-after-us-shift",
+      "title": "Ukraine, Russia Exchange Missile Fire After U.S. Shift"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że zgoda USA to krok eskalacyjny, który sprowokuje Rosję; przy Orieszniku tak było, ale sierpniowy atak wiązano też z innymi przyczynami, m.in. ofensywą kurską."
+    }
+   }
+  },
+  "lss2-czesc-nato-wesprze-zalamujacy-sie-front": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli ukraiński front zacznie padać, nastąpi większe zaangażowanie niektórych państw NATO, ale prawdopodobnie nie całego Sojuszu, a silniejsze państwa będą trzymać się z dala.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy sytuacji, w której ukraiński front zaczyna się załamywać. W grudniu 2026 r. linia frontu w dużej mierze stała w miejscu.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+     "url": "https://www.kpbs.org/news/international/2026/12/10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wojna trwa, a linia frontu w dużej mierze stoi w miejscu.",
+      "data": "2026-12-10",
+      "url": "https://www.kpbs.org/news/international/2026/12/10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
+      "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss2-uderzenie-jadrowe-wymusi-rozmowy": {
+   "person": "leszek-sykulski",
+   "thesis": "Deeskalacyjne uderzenie jądrowe Rosji taktyczną bronią jądrową doprowadziłoby praktycznie natychmiast do rozmów pokojowych na najwyższym szczeblu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Skutek miał nastąpić po rosyjskim uderzeniu jądrowym. Do grudnia 2026 r. takiego uderzenia nie było.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+     "url": "https://www.kpbs.org/news/international/2026/12/10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja mówi o swoim arsenale jądrowym, ale broni jądrowej nie użyła; wojna trwa.",
+      "data": "2026-12-10",
+      "url": "https://www.kpbs.org/news/international/2026/12/10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
+      "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss2-usa-ograniczaja-obecnosc-w-europie": {
+   "person": "leszek-sykulski",
+   "thesis": "USA będą ograniczać wysuniętą obecność wojskową w Europie, koncentrując się na zachodniej półkuli.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2026 r. Pentagon ogłosił wycofanie ok. 5 tys. żołnierzy z Niemiec i odwołał rotację brygady do Polski. Liczba żołnierzy w dowództwie europejskim spadła do ok. 78 tys. na koniec września, choć Trump zapowiedział potem wysłanie 5 tys. do Polski.",
+   "outcomeDate": "2026-11-15",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "U.S. to withdraw 5,000 troops from Germany in next 6 to 12 months",
+     "url": "https://pbs.org/newshour/world/u-s-to-withdraw-5000-troops-from-germany-in-next-6-to12-months"
+    },
+    {
+     "title": "US troop levels in Europe near congressional threshold as Pentagon considers more cuts",
+     "url": "https://www.stripes.com/theaters/europe/2026-11-15/us-troop-levels-europe-eucom-nato-23470991.html"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku stycznia 2026 r. nowa strategia bezpieczeństwa USA stawiała na zachodnią półkulę, a w październiku 2025 r. zapowiedziano już ograniczenie sił w Rumunii.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "1 maja 2026 r. Pentagon ogłosił wycofanie ok. 5 tys. żołnierzy z Niemiec w ciągu 6–12 miesięcy.",
+      "data": "2026-05-02",
+      "url": "https://pbs.org/newshour/world/u-s-to-withdraw-5000-troops-from-germany-in-next-6-to12-months",
+      "title": "U.S. to withdraw 5,000 troops from Germany in next 6 to 12 months"
+     },
+     {
+      "fakt": "30 września 2026 r. do dowództwa europejskiego przypisanych było ok. 78 tys. żołnierzy wobec ok. 90 tys. na początku roku budżetowego 2025; to najniższy poziom od dwóch lat.",
+      "data": "2026-11-15",
+      "url": "https://www.stripes.com/theaters/europe/2026-11-15/us-troop-levels-europe-eucom-nato-23470991.html",
+      "title": "US troop levels in Europe near congressional threshold as Pentagon considers more cuts"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał zwrot ku zachodniej półkuli; cięcia nastąpiły, ale np. wycofanie z Niemiec ogłoszono po sporze z kanclerzem o wojnę z Iranem."
+    }
+   }
+  },
+  "lss2-wojska-pancerne-nadal-wazne": {
+   "person": "leszek-sykulski",
+   "thesis": "Zgrupowania pancerno-zmechanizowane będą nadal odgrywać bardzo dużą rolę w Europie Wschodniej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Obraz jest sprzeczny: od 2022 r. drony mocno ograniczyły czołgi na froncie, a natarcia pancerne w dużej mierze zastąpiły szturmy małych grup piechoty. Jednocześnie państwa regionu nadal mocno inwestują w czołgi, np. Polska w sierpniu 2025 r. zamówiła kolejne 180 K2.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Drones dominate Ukraine battlefield four years into fighting",
+     "url": "https://www.thestar.com.my/news/world/2026/02/24/drones-dominate-ukraine-battlefield-four-years-into-fighting"
+    },
+    {
+     "title": "Poland doubles down on South Korean tanks with $6.5 billion deal",
+     "url": "https://www.defensenews.com/global/europe/2025/08/01/poland-doubles-down-on-south-korean-tanks-with-65-billion-deal/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W lutym 2022 r. tuż przed inwazją czołgi uchodziły za podstawę wojny lądowej na wschodzie Europy, choć Wielka Brytania je ograniczała.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według Reutersa drony sprawiły, że ruch pojazdów pancernych jest skrajnie ryzykowny, a natarcia pancerne w dużej mierze zastąpiły szturmy małych grup piechoty",
+      "data": "2026-02-24",
+      "url": "https://www.thestar.com.my/news/world/2026/02/24/drones-dominate-ukraine-battlefield-four-years-into-fighting",
+      "title": "Drones dominate Ukraine battlefield four years into fighting"
+     },
+     {
+      "fakt": "Polska zamówiła kolejne 180 czołgów K2 za ok. 6,5 mld USD",
+      "data": "2025-08-01",
+      "url": "https://www.defensenews.com/global/europe/2025/08/01/poland-doubles-down-on-south-korean-tanks-with-65-billion-deal/",
+      "title": "Poland doubles down on South Korean tanks with $6.5 billion deal"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał nizinny teren; geografia nadal sprzyja, ale o roli wojsk pancernych zaczęły decydować drony."
+    }
+   }
+  },
+  "lss2-federalizacja-rozbilaby-ukraine": {
+   "person": "leszek-sykulski",
+   "thesis": "Federalizacja Ukrainy spowodowałaby w dłuższej perspektywie procesy dezintegracyjne tego państwa.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza mówi, co stałoby się po przekształceniu Ukrainy w państwo federalne. Nie doszło do tego: według konstytucji Ukraina pozostaje państwem unitarnym.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine 1996 (rev. 2019) Constitution",
+     "url": "https://www.constituteproject.org/constitution/Ukraine_2019"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Artykuł 2 konstytucji Ukrainy stanowi, że jest ona państwem unitarnym.",
+      "data": "2019",
+      "url": "https://www.constituteproject.org/constitution/Ukraine_2019",
+      "title": "Ukraine 1996 (rev. 2019) Constitution"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss2-konflikt-zwiekszy-migracje-do-polski": {
+   "person": "leszek-sykulski",
+   "thesis": "Większy konflikt na Ukrainie zwiększy presję migracyjną i liczbę Ukraińców ubiegających się o pobyt w Polsce.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po inwazji z 24 lutego 2022 r. do Polski napłynęła ogromna fala uchodźców. Jeszcze pod koniec 2024 r. ochroną czasową było objętych ok. 988 tys. Ukraińców, a ważnych dokumentów pobytowych dla Ukraińców było ok. 1,5 mln.",
+   "outcomeDate": "2024-12-19",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Liczba obywateli Ukrainy z nadanym numerem PESEL zbliża się do miliona",
+     "url": "https://www.bankier.pl/wiadomosc/Liczba-obywateli-Ukrainy-z-nadanym-numerem-PESEL-zbliza-sie-do-miliona-8863999.html"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "21 lutego 2022 r., tuż przed inwazją, powszechnie ostrzegano, że wojna wywoła falę uchodźców do Polski.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pod koniec października 2024 r. ważnych było ok. 1,526 mln pozwoleń pobytu dla obywateli Ukrainy, a w grudniu 2024 r. z ochrony czasowej korzystało ok. 988 tys. osób z numerem PESEL.",
+      "data": "2024-12-19",
+      "url": "https://www.bankier.pl/wiadomosc/Liczba-obywateli-Ukrainy-z-nadanym-numerem-PESEL-zbliza-sie-do-miliona-8863999.html",
+      "title": "Liczba obywateli Ukrainy z nadanym numerem PESEL zbliża się do miliona"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że konflikt popchnie ludzi do Polski; wojna wywołała masowy napływ uchodźców."
+    }
+   }
+  },
+  "lss2-drugi-afganistan-fale-migracji": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli Ukraina stanie się „drugim Afganistanem” (długą, wyniszczającą wojną), Polskę czekają potężne fale migracyjne i poważne problemy gospodarcze.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wojna przerodziła się w wieloletni konflikt, a Polska przyjęła masową falę uchodźców. Gospodarka mocno to odczuła w okresie wojny: PKB w 2023 r. wzrósł tylko o 0,2% po 5,3% rok wcześniej.",
+   "outcomeDate": "2024-01-31",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "GUS podał najnowsze dane o polskim PKB. Mocne hamowanie w 2023 roku",
+     "url": "https://www.rp.pl/dane-gospodarcze/art39765431-gus-podal-najnowsze-dane-o-polskim-pkb-mocne-hamowanie-w-2023-roku"
+    },
+    {
+     "title": "Liczba obywateli Ukrainy z nadanym numerem PESEL zbliża się do miliona",
+     "url": "https://www.bankier.pl/wiadomosc/Liczba-obywateli-Ukrainy-z-nadanym-numerem-PESEL-zbliza-sie-do-miliona-8863999.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2022 r. spodziewano się, że wojna wywoła uchodźstwo i szkody gospodarcze dla sąsiadów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKB Polski wzrósł w 2023 r. realnie o 0,2% po 5,3% w 2022 r.",
+      "data": "2024-01-31",
+      "url": "https://www.rp.pl/dane-gospodarcze/art39765431-gus-podal-najnowsze-dane-o-polskim-pkb-mocne-hamowanie-w-2023-roku",
+      "title": "GUS podał najnowsze dane o polskim PKB. Mocne hamowanie w 2023 roku"
+     },
+     {
+      "fakt": "W grudniu 2024 r. z ochrony czasowej w Polsce korzystało ok. 988 tys. Ukraińców.",
+      "data": "2024-12-19",
+      "url": "https://www.bankier.pl/wiadomosc/Liczba-obywateli-Ukrainy-z-nadanym-numerem-PESEL-zbliza-sie-do-miliona-8863999.html",
+      "title": "Liczba obywateli Ukrainy z nadanym numerem PESEL zbliża się do miliona"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał m.in. utratę Ukrainy jako kraju tranzytowego; fala migracyjna i hamowanie gospodarki przyszły, lecz głównie za sprawą wojny, inflacji i cen energii."
+    }
+   }
+  },
+  "lss2-zaangazowanie-polski-nasili-konflikt-graniczny": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli Polska zaangażuje się militarnie na Ukrainie na większą skalę, bardzo prawdopodobne jest nasilenie konfliktu granicznego z Białorusią.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Polska masowo wspierała Ukrainę sprzętem, ale nie wysłała wojsk. Liczba prób nielegalnego przekroczenia granicy z Białorusią w 2025 r. wyniosła ok. 29,6 tys., mniej niż w szczycie kryzysu z 2021 r., więc nie da się oddzielić skutków zaangażowania Polski od trwającego wcześniej konfliktu.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W lutym 2022 r. trwał kryzys migracyjny na granicy z Białorusią, a inwazja na Ukrainę nie była jeszcze pewna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "lss2-dekarbonizacja-wymusi-import-energii": {
+   "person": "leszek-sykulski",
+   "thesis": "Szybka dekarbonizacja wymusi na Polsce i Ukrainie konieczność zakupu energii za granicą.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Scenariusz, o którym mówił autor (szybkie odejście od węgla połączone z rezygnacją z atomu), się nie ziścił, a inwazja z 2022 r. całkowicie zmieniła sytuację energetyczną Ukrainy. Nie da się więc sprawdzić, do czego doprowadziłaby taka dekarbonizacja.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W lutym 2022 r. spierano się o tempo unijnej transformacji, a Polska planowała elektrownie jądrowe i wciąż opierała prąd na węglu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "lss2-usa-bez-integracji-z-bayraktarami": {
+   "person": "leszek-sykulski",
+   "thesis": "Amerykanie raczej nie zgodzą się na połączenie swoich systemów w Polsce z systemami tureckich dronów Bayraktar.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Polska odebrała wszystkie 24 drony TB2 do maja 2024 r. i używała ich m.in. w misji NATO w Turcji, ale nie ma publicznych informacji, czy Amerykanie zgodzili się na połączenie ich ze swoimi systemami w Polsce albo tego odmówili.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W maju 2021 r. Polska ogłosiła zakup TB2, a relacje USA–Turcja były napięte z powodu systemu S-400.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "lss2-polska-przejmie-role-zderzaka": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli Ukraina upadnie lub osłabnie na tyle, że nie będzie mogła pełnić roli zderzaka strategicznego USA wobec Rosji, tę rolę przejmie Polska.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem był upadek Ukrainy albo jej tak duże osłabienie, że nie mogłaby już powstrzymywać Rosji. W grudniu 2026 r. Ukraina nadal walczyła, a front w dużej mierze stał w miejscu.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+     "url": "https://www.kpbs.org/news/international/2026/12/10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ukraina nadal się broni i odrzuca rosyjskie warunki pokoju, a linia frontu w dużej mierze stoi w miejscu.",
+      "data": "2026-12-10",
+      "url": "https://www.kpbs.org/news/international/2026/12/10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
+      "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss2-rosja-nie-wypchnie-usa-z-europy": {
+   "person": "leszek-sykulski",
+   "thesis": "Rosja w perspektywie kilku lat raczej nie wypchnie wpływów amerykańskich z Europy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Cztery lata później wojska USA nadal stacjonują w Europie (w maju 2026 r. ok. 80 tys. żołnierzy). Trwa redukcja o ok. 5 tys., ale wynika ona z decyzji Waszyngtonu, a nie z wypchnięcia przez Rosję.",
+   "outcomeDate": "2026-05-19",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "NATO commander says no immediate plans for more Europe troop cuts",
+     "url": "https://www.stripes.com/theaters/europe/2026-05-19/nato-eucom-troop-cuts-21719175.html"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2022 r. po inwazji USA zwiększyły liczbę wojsk w Europie, a Finlandia i Szwecja wstępowały do NATO.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ok. 80 tys. żołnierzy USA stacjonuje w Europie; trwa redukcja o 5 tys. z Niemiec i Polski",
+      "data": "2026-05-19",
+      "url": "https://www.stripes.com/theaters/europe/2026-05-19/nato-eucom-troop-cuts-21719175.html",
+      "title": "NATO commander says no immediate plans for more Europe troop cuts"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał, że Rosja chciałaby tego, ale nie ma możliwości w tym horyzoncie; ograniczone redukcje to decyzja USA."
+    }
+   }
+  },
+  "lss2-wojna-z-iranem-da-przewage-rosji": {
+   "person": "leszek-sykulski",
+   "thesis": "Wielka wojna z udziałem Iranu na Bliskim Wschodzie dałaby Rosji bardzo dużą przewagę w Europie Środkowo-Wschodniej, bo odciągnęłaby uwagę USA i świata i podbiła ceny ropy i gazu.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po wybuchu wojny USA i Izraela z Iranem w 2026 r. Rosja zyskała na droższej ropie i na czasowym złagodzeniu amerykańskich sankcji, a zapasy rakiet Patriot, potrzebnych Ukrainie, mocno się skurczyły (NATO temu zaprzecza). Nie przełożyło się to jednak na wyraźną przewagę: przez 10 miesięcy 2026 r. Rosja zajęła tylko ok. 117 km² wobec ponad 5 tys. km² w 2025 r., a jej sojusznik Orbán przegrał wybory.",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine, EU allies slam US decision to roll back Russia oil sanctions",
+     "url": "https://www.aljazeera.com/news/2026/3/13/ukraine-eu-allies-slam-us-decision-to-roll-back-russia-oil-sanctions"
+    },
+    {
+     "title": "Iran war doubles Russia's oil revenue to $9 billion in April - Reuters",
+     "url": "https://www.rte.ie/news/business/2026/0409/1567439-russia-oil"
+    },
+    {
+     "title": "AP exclusive: U.S. Patriot missile stocks in Europe 'beyond critical' due to Iran war, officials say",
+     "url": "https://www.pbs.org/newshour/world/ap-exclusive-u-s-patriot-missile-stocks-in-europe-beyond-critical-due-to-iran-war"
+    },
+    {
+     "title": "Russia's land gains in Ukraine dwindle as its diesel reportedly goes unsold",
+     "url": "https://www.aljazeera.com/news/2026/11/6/in-ukraine-russias-territorial-gains-dwindle-as-its-diesel-goes-unsold"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "niska",
+   "priorContext": "W grudniu 2022 r. napięcie Iranu z Izraelem i Arabią Saudyjską było wysokie, a pogląd, że duża wojna na Bliskim Wschodzie odciągnęłaby Zachód od Ukrainy i pomogła Rosji drogą ropą, był dość rozpowszechniony.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "12 marca 2026 r. USA wydały 30-dniowe zwolnienie pozwalające kupować objętą sankcjami rosyjską ropę znajdującą się na morzu.",
+      "data": "2026-03-13",
+      "url": "https://www.aljazeera.com/news/2026/3/13/ukraine-eu-allies-slam-us-decision-to-roll-back-russia-oil-sanctions",
+      "title": "Ukraine, EU allies slam US decision to roll back Russia oil sanctions"
+     },
+     {
+      "fakt": "Według wyliczeń Reutersa wpływy Rosji z podatku od wydobycia ropy miały wzrosnąć z 327 mld rubli w marcu do ok. 700 mld w kwietniu 2026 r.",
+      "data": "2026-04-09",
+      "url": "https://www.rte.ie/news/business/2026/0409/1567439-russia-oil",
+      "title": "Iran war doubles Russia's oil revenue to $9 billion in April - Reuters"
+     },
+     {
+      "fakt": "Według urzędników USA i NATO zapasy Patriotów w Europie spadły głównie z powodu wojny z Iranem; NATO i Pentagon temu zaprzeczyły.",
+      "data": "2026-08-27",
+      "url": "https://www.pbs.org/newshour/world/ap-exclusive-u-s-patriot-missile-stocks-in-europe-beyond-critical-due-to-iran-war",
+      "title": "AP exclusive: U.S. Patriot missile stocks in Europe 'beyond critical' due to Iran war, officials say"
+     },
+     {
+      "fakt": "Przez pierwsze 10 miesięcy 2026 r. Rosja zajęła według ISW 117 km² wobec 5304 km² w 2025 r.",
+      "data": "2026-11-06",
+      "url": "https://www.aljazeera.com/news/2026/11/6/in-ukraine-russias-territorial-gains-dwindle-as-its-diesel-goes-unsold",
+      "title": "Russia's land gains in Ukraine dwindle as its diesel reportedly goes unsold"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał odwrócenie uwagi USA i drożejącą ropę; oba zjawiska wystąpiły, ale nie wystarczyły, by Rosja przejęła inicjatywę."
+    }
+   }
+  },
+  "lss2-blokada-ormuzu-ogromny-kryzys": {
+   "person": "leszek-sykulski",
+   "thesis": "Wojna z Iranem z zablokowaniem cieśniny Ormuz mocno podniosłaby ceny ropy i gazu i wywołała ogromny, być może największy w historii kryzys gospodarczy.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W 2026 r. wybuchła wojna z Iranem i cieśnina Ormuz została faktycznie zamknięta; ropa zdrożała, a niedobór dostaw był największy w historii rynku. Światowa gospodarka jednak nie wpadła w największy kryzys: MFW w październiku prognozował na 2026 r. wzrost 3,1%.",
+   "outcomeDate": "2026-10-13",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "The Oil Market Absorbed the War Shock, but Buffers Are Running Low",
+     "url": "https://www.imf.org/en/blogs/articles/2026/07/15/the-oil-market-absorbed-the-war-shock-but-buffers-are-running-low"
+    },
+    {
+     "title": "IMF raises 2026 global growth forecast to 3.1%, as AI boom offsets Middle East conflict",
+     "url": "https://news.cgtn.com/news/2026-10-13/IMF-raises-2026-global-growth-forecast-to-3-1--1RcEPm28WWI/index.html"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec 2022 r. analitycy zgodnie uważali, że zamknięcie Ormuzu mocno podbiłoby ceny ropy, a sam taki scenariusz uznawano za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po zamknięciu Ormuzu na rynek nie trafiło do końca maja 2026 r. ponad 1,1 mld baryłek, więcej niż na tym samym etapie wcześniejszych szoków naftowych; ceny po skoku ustabilizowały się na 90–100 dolarach.",
+      "data": "2026-07-15",
+      "url": "https://www.imf.org/en/blogs/articles/2026/07/15/the-oil-market-absorbed-the-war-shock-but-buffers-are-running-low",
+      "title": "The Oil Market Absorbed the War Shock, but Buffers Are Running Low"
+     },
+     {
+      "fakt": "13 października 2026 r. MFW prognozował światowy wzrost w 2026 r. na 3,1%.",
+      "data": "2026-10-13",
+      "url": "https://news.cgtn.com/news/2026-10-13/IMF-raises-2026-global-growth-forecast-to-3-1--1RcEPm28WWI/index.html",
+      "title": "IMF raises 2026 global growth forecast to 3.1%, as AI boom offsets Middle East conflict"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał blokadę szlaków morskich; doprowadziła ona do szoku naftowego, którego skutki dla wzrostu okazały się jednak ograniczone."
+    }
+   }
+  },
+  "lss2-rosja-podsyca-protesty-i-separatyzmy": {
+   "person": "leszek-sykulski",
+   "thesis": "Rosja będzie starała się zwiększać potencjał protestu na Ukrainie i wspierać separatyzmy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "21 lutego 2022 r. Rosja uznała niepodległość separatystycznych republik w Doniecku i Ługańsku, a trzy dni później rozpoczęła pełną inwazję.",
+   "outcomeDate": "2022-02-21",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin recognizes separatist eastern Ukrainian regions, paving the way for military support",
+     "url": "https://www.pbs.org/newshour/politics/putin-recognizes-separatist-eastern-ukrainian-regions-paving-the-way-for-military-support"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2021 r. Rosja od siedmiu lat wspierała separatystów w Donbasie, więc kontynuacja tej polityki była niemal pewna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "21 lutego 2022 r. Putin uznał niepodległość samozwańczych republik we wschodniej Ukrainie.",
+      "data": "2022-02-21",
+      "url": "https://www.pbs.org/newshour/politics/putin-recognizes-separatist-eastern-ukrainian-regions-paving-the-way-for-military-support",
+      "title": "Putin recognizes separatist eastern Ukrainian regions, paving the way for military support"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na działania hybrydowe i służby specjalne; Rosja wsparła separatyzm, lecz ostatecznie sięgnęła po otwartą inwazję, a nie tylko po protesty."
+    }
+   }
+  },
+  "lss2-rosja-bez-klasycznej-wojny-z-ukraina": {
+   "person": "leszek-sykulski",
+   "thesis": "Rosja nie zdecyduje się na klasyczną, kinetyczną wojnę z Ukrainą.",
+   "outcome": "chybiona",
+   "outcomeNote": "24 lutego 2022 r., niespełna rok później, Rosja rozpoczęła klasyczną, pełnoskalową inwazję na Ukrainę na wielu frontach.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia invades Ukraine on multiple fronts in 'brutal act of war'",
+     "url": "https://www.pbs.org/newshour/world/russia-invades-ukraine-on-multiple-fronts-in-brutal-act-of-war"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2021 r., przy dużej koncentracji rosyjskich wojsk i zapowiedzi ich częściowego wycofania, większość obserwatorów uważała pełnoskalową inwazję za mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 lutego 2022 r. Rosja zaatakowała Ukrainę na wielu frontach.",
+      "data": "2022-02-24",
+      "url": "https://www.pbs.org/newshour/world/russia-invades-ukraine-on-multiple-fronts-in-brutal-act-of-war",
+      "title": "Russia invades Ukraine on multiple fronts in 'brutal act of war'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazał koszty gospodarcze, izolację i przejście Rosji do działań hybrydowych; Rosja mimo to wybrała otwartą wojnę."
+    }
+   }
+  },
+  "lss2-nato-dalej-niz-odzyskanie-terytoriow": {
+   "person": "leszek-sykulski",
+   "thesis": "Członkostwo Ukrainy w NATO jest o wiele mniej realne niż choćby częściowe odzyskanie utraconych terytoriów.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Ukraina nie weszła do NATO: w lutym 2025 r. szef Pentagonu nazwał to nierealnym, a w grudniu 2025 r. Zełenski zadeklarował gotowość rezygnacji w zamian za gwarancje. Część ziem, zajętych w 2022 r., udało się odbić (np. Chersoń w listopadzie 2022 r.), ale Krymu i większości Donbasu utraconych w 2014 r. nie odzyskano, więc porównanie potwierdziło się tylko częściowo.",
+   "outcomeDate": "2025-12-15",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "'Kherson ours': Ukraine celebrates after Russian retreat",
+     "url": "https://www.aljazeera.com/news/2022/11/12/ukrainians-celebrate-as-russia-withdraws-from-kherson"
+    },
+    {
+     "title": "Hegseth calls NATO membership for Ukraine unrealistic",
+     "url": "https://www.defensenews.com/pentagon/2025/02/12/hegseth-calls-nato-membership-for-ukraine-unrealistic/"
+    },
+    {
+     "title": "Ukraine drops NATO bid: Will Kyiv get security guarantees from the West?",
+     "url": "https://www.aljazeera.com/news/2025/12/15/ukraine-drops-nato-bid-will-kyiv-get-security-guarantees-from-the-west"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2021 r. Rosja gromadziła wojska przy granicy Ukrainy, a NATO od 2008 r. nie dawało Kijowowi ścieżki członkostwa; odzyskanie Krymu i Donbasu też uchodziło za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 listopada 2022 r. wojska rosyjskie wycofały się z Chersonia, a ukraińskie weszły do miasta.",
+      "data": "2022-11-12",
+      "url": "https://www.aljazeera.com/news/2022/11/12/ukrainians-celebrate-as-russia-withdraws-from-kherson",
+      "title": "'Kherson ours': Ukraine celebrates after Russian retreat"
+     },
+     {
+      "fakt": "12 lutego 2025 r. sekretarz obrony USA Pete Hegseth oświadczył, że członkostwo Ukrainy w NATO nie jest realne, podobnie jak powrót do granic sprzed 2014 r.",
+      "data": "2025-02-12",
+      "url": "https://www.defensenews.com/pentagon/2025/02/12/hegseth-calls-nato-membership-for-ukraine-unrealistic/",
+      "title": "Hegseth calls NATO membership for Ukraine unrealistic"
+     },
+     {
+      "fakt": "W grudniu 2025 r. Zełenski oświadczył, że jest gotów zrezygnować z dążenia do NATO w zamian za wiążące gwarancje bezpieczeństwa.",
+      "data": "2025-12-15",
+      "url": "https://www.aljazeera.com/news/2025/12/15/ukraine-drops-nato-bid-will-kyiv-get-security-guarantees-from-the-west",
+      "title": "Ukraine drops NATO bid: Will Kyiv get security guarantees from the West?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss2-przyszlosc-ukrainy-w-nato-w-rozmowach": {
+   "person": "leszek-sykulski",
+   "thesis": "W negocjacjach Rosji z USA bardzo istotna będzie kwestia przyszłości Ukrainy w NATO.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W grudniu 2021 r. Rosja przekazała USA i NATO projekty porozumień, w których żądała m.in. odmowy członkostwa Ukrainy w NATO i wstrzymania rozszerzania Sojuszu.",
+   "outcomeDate": "2021-12-17",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia demands Ukraine, ex-Soviet nations be barred from NATO",
+     "url": "https://aljazeera.com/news/2021/12/17/russia-demands-ukraine-ex-soviet-nations-barred-from-nato"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2021 r., przy koncentracji wojsk u granic Ukrainy, sprzeciw Rosji wobec jej drogi do NATO był dobrze znany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 grudnia 2021 r. Rosja opublikowała projekty umów z USA i NATO z żądaniem, by NATO nie przyjmowało Ukrainy.",
+      "data": "2021-12-17",
+      "url": "https://aljazeera.com/news/2021/12/17/russia-demands-ukraine-ex-soviet-nations-barred-from-nato",
+      "title": "Russia demands Ukraine, ex-Soviet nations be barred from NATO"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na twarde rosyjskie weto wobec członkostwa Ukrainy w NATO, co potwierdziły żądania z grudnia 2021 r."
+    }
+   }
+  },
+  "lss2-rosja-blokuje-ukraine-w-nato": {
+   "person": "leszek-sykulski",
+   "thesis": "Rosja będzie nadal dążyć do geostrategicznej izolacji Ukrainy i nie dopuszczać do jej członkostwa w NATO, programu MAP ani obecności tam wojsk NATO.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja nie odstąpiła od tych celów: w 2022 r. zaatakowała Ukrainę, a w sierpniu 2025 r. Ławrow nadal nazywał jej członkostwo w NATO niedopuszczalnym i żądał neutralności.",
+   "outcomeDate": "2025-08-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's Lavrov outlines terms for Ukraine peace: big power security guarantee and no NATO",
+     "url": "https://www.dailymaverick.co.za/article/2025-08-24-russias-lavrov-outlines-terms-for-ukraine-peace-big-power-security-guarantee-and-no-nato/"
+    },
+    {
+     "title": "Russia invades Ukraine on multiple fronts in 'brutal act of war'",
+     "url": "https://www.pbs.org/newshour/world/russia-invades-ukraine-on-multiple-fronts-in-brutal-act-of-war"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2021 r. sprzeciw Rosji wobec członkostwa Ukrainy w NATO był od lat otwartą i trwałą linią Kremla.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 sierpnia 2025 r. opublikowano warunki Ławrowa: członkostwo Ukrainy w NATO jest dla Rosji nie do przyjęcia, a Ukraina ma być neutralna.",
+      "data": "2025-08-24",
+      "url": "https://www.dailymaverick.co.za/article/2025-08-24-russias-lavrov-outlines-terms-for-ukraine-peace-big-power-security-guarantee-and-no-nato/",
+      "title": "Russia's Lavrov outlines terms for Ukraine peace: big power security guarantee and no NATO"
+     },
+     {
+      "fakt": "24 lutego 2022 r. Rosja zaatakowała Ukrainę na wielu frontach.",
+      "data": "2022-02-24",
+      "url": "https://www.pbs.org/newshour/world/russia-invades-ukraine-on-multiple-fronts-in-brutal-act-of-war",
+      "title": "Russia invades Ukraine on multiple fronts in 'brutal act of war'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał długofalowe cele geostrategiczne Rosji; potwierdziły je kolejne żądania, choć środki okazały się ostrzejsze, niż zakładał."
+    }
+   }
+  },
+  "lss2-rosja-zabiega-o-nord-stream-2": {
+   "person": "leszek-sykulski",
+   "thesis": "Rosja będzie starała się porozumieć z mocarstwami, a jej głównym celem wobec USA, Niemiec i Francji będzie ukończenie Nord Stream 2.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Budowę gazociągu ukończono 10 września 2021 r., po tym jak w lipcu USA i Niemcy uzgodniły warunki, na których Waszyngton przestał go blokować.",
+   "outcomeDate": "2021-09-10",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Deal between Germany and the US on Nord Stream 2",
+     "url": "https://osw.waw.pl/en/publikacje/analyses/2021-07-22/deal-between-germany-and-us-nord-stream-2"
+    },
+    {
+     "title": "Russia Says Divisive Nord Stream 2 Pipeline Complete",
+     "url": "https://www.themoscowtimes.com/2021/09/10/russia-says-divisive-nord-stream-2-pipeline-complete-a75015"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2021 r. gazociąg był niemal gotowy, USA groziły sankcjami, a Niemcy go broniły.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "21 lipca 2021 r. Niemcy i USA wydały wspólne oświadczenie, które w praktyce otworzyło drogę do ukończenia Nord Stream 2.",
+      "data": "2021-07-21",
+      "url": "https://osw.waw.pl/en/publikacje/analyses/2021-07-22/deal-between-germany-and-us-nord-stream-2",
+      "title": "Deal between Germany and the US on Nord Stream 2"
+     },
+     {
+      "fakt": "10 września 2021 r. ogłoszono ukończenie Nord Stream 2.",
+      "data": "2021-09-10",
+      "url": "https://www.themoscowtimes.com/2021/09/10/russia-says-divisive-nord-stream-2-pipeline-complete-a75015",
+      "title": "Russia Says Divisive Nord Stream 2 Pipeline Complete"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uznał Nord Stream 2 za cel nadrzędny wobec mocarstw; gazociąg ukończono, ale o tym, że był to cel główny, nie da się rozstrzygnąć faktami."
+    }
+   }
+  },
+  "lss2-postepujaca-integracja-wojskowa-z-bialorusia": {
+   "person": "leszek-sykulski",
+   "thesis": "Integracja i zgrywanie sił zbrojnych Białorusi i Rosji będą postępować, m.in. przed ćwiczeniami Zapad 2021.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "We wrześniu 2021 r. odbyły się ćwiczenia Zapad 2021, a 9 września w Baranowiczach i na zachodzie Białorusi dyżur bojowy rozpoczęły wspólne jednostki lotnicze i obrony przeciwlotniczej z rosyjskimi S-400 i Su-30SM.",
+   "outcomeDate": "2021-09",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Amidst Zapad 2021 Exercise, Russia and Belarus Establish Joint Air-Defense and Air Force Training and Combat Center",
+     "url": "https://jamestown.org/program/amidst-zapad-2021-exercise-russia-and-belarus-establish-joint-air-defense-and-air-force-training-and-combat-center/"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2021 r. Łukaszenka zależał od Moskwy po protestach 2020 r., a Zapad 2021 i wspólne centra szkoleniowe były już zapowiedziane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Podczas Zapad 2021 utworzono wspólne rosyjsko-białoruskie centrum szkolenia i dyżurów lotnictwa i obrony przeciwlotniczej",
+      "data": "2021-09-20",
+      "url": "https://jamestown.org/program/amidst-zapad-2021-exercise-russia-and-belarus-establish-joint-air-defense-and-air-force-training-and-combat-center/",
+      "title": "Amidst Zapad 2021 Exercise, Russia and Belarus Establish Joint Air-Defense and Air Force Training and Combat Center"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał rosyjski cel i ćwiczenia zgrywające przed Zapadem; tak właśnie się działo."
+    }
+   }
+  }
+ }
+}

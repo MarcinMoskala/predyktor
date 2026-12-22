@@ -1,0 +1,1328 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "jds-atak-na-kijow-coraz-mniej-prawdopodobny",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-ukraina-prosi-polske-o-pomoc",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "mbs3-polska-wspolfinansuje-armie-ukrainy": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli Ukraina pozostanie poza NATO, Polska jako sąsiad będzie współfinansować utrzymanie jej dużej armii po wojnie.",
+   "outcome": "otwarta",
+   "outcomeNote": "Wojna wciąż trwa, więc powojennego finansowania ukraińskiej armii jeszcze nie ustalono. Polska uczestniczy już w unijnej pożyczce 90 mld euro dla Ukrainy na lata 2026–2027, która obejmuje też potrzeby wojskowe, ale to finansowanie czasu wojny.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "The EU plans to raise €90 billion in joint debt for Ukraine — here's how",
+     "url": "https://www.euronews.com/2025/12/20/the-eu-plans-to-raise-90-billion-in-joint-debt-for-ukraine-heres-how"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "niska",
+   "priorContext": "W maju 2025 r. USA wykluczały członkostwo Ukrainy w NATO i trwały rozmowy o rozejmie, a finansowanie powojennej armii Ukrainy było przedmiotem dyskusji w Europie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "UE zdecydowała o pożyczce 90 mld euro dla Ukrainy na potrzeby budżetowe i wojskowe; Węgry, Słowacja i Czechy się wyłączyły, a Polska jest wśród pięciu państw ponoszących największą część kosztów odsetek.",
+      "data": "2025-12-20",
+      "url": "https://www.euronews.com/2025/12/20/the-eu-plans-to-raise-90-billion-in-joint-debt-for-ukraine-heres-how",
+      "title": "The EU plans to raise €90 billion in joint debt for Ukraine — here's how"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-rosja-wciagnie-armie-ukrainy": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli Rosji uda się obalić przywództwo polityczne Ukrainy, będzie w stanie wciągnąć żołnierzy i oficerów ukraińskiej armii do własnego wysiłku wojennego przeciwko Zachodowi.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależy od obalenia władz w Kijowie przez Rosję. Do tego nie doszło: w grudniu 2026 wojna trwa, a Ukrainą nadal kieruje rząd z prezydentem Zełenskim.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+     "url": "https://aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "16 grudnia 2026 wojna nadal trwa, a władzę w Kijowie sprawuje rząd z prezydentem Zełenskim; uzgodniono tylko krótkie świąteczne przerwy w walkach.",
+      "data": "2026-12-16",
+      "url": "https://aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war",
+      "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-podporzadkowanie-ukrainy-wymusi-zbrojenia-polski": {
+   "person": "marek-budzisz",
+   "thesis": "Gdyby Rosja podporządkowała sobie Ukrainę, wymusiłoby to na Polsce znaczącą zmianę konfiguracji i znaczącą rozbudowę sił zbrojnych.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza mówiła o skutkach podporządkowania Ukrainy Rosji. To się nie stało: w grudniu 2026 Ukraina nadal walczy i ma własne władze.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+     "url": "https://aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "16 grudnia 2026 wojna nadal trwa, a władzę w Kijowie sprawuje rząd z prezydentem Zełenskim; uzgodniono tylko krótkie świąteczne przerwy w walkach.",
+      "data": "2026-12-16",
+      "url": "https://aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war",
+      "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-kontyngent-potrzebuje-zaplecza-polski": {
+   "person": "marek-budzisz",
+   "thesis": "Europejski kontyngent na Ukrainie nie mógłby funkcjonować bez zaplecza logistycznego Polski i państw regionu, więc Polska tak czy inaczej będzie zaangażowana w stabilizowanie sytuacji na Ukrainie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy europejskich wojsk stacjonujących na Ukrainie. W grudniu 2026 takich sił tam nie ma, bo mają wejść dopiero po zakończeniu walk, a wojna trwa.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "The Multinational Force-Ukraine",
+     "url": "https://www.gov.uk/guidance/the-multinational-force-ukraine"
+    },
+    {
+     "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+     "url": "https://aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wielonarodowe siły dla Ukrainy nie zostały rozmieszczone; mają wejść dopiero po ustaniu działań wojennych i na zaproszenie władz Ukrainy.",
+      "data": "2026-11-03",
+      "url": "https://www.gov.uk/guidance/the-multinational-force-ukraine",
+      "title": "The Multinational Force-Ukraine"
+     },
+     {
+      "fakt": "16 grudnia 2026 wojna nadal trwa, a władzę w Kijowie sprawuje rząd z prezydentem Zełenskim; uzgodniono tylko krótkie świąteczne przerwy w walkach.",
+      "data": "2026-12-16",
+      "url": "https://aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war",
+      "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-brak-odwroconego-kissingera": {
+   "person": "marek-budzisz",
+   "thesis": "Nie dojdzie do „odwróconego Kissingera”, czyli oderwania Rosji od Chin przez USA.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Mimo prób zbliżenia USA z Rosją Moskwa nie odsunęła się od Pekinu. W maju 2026 r. Putin odwiedził Chiny, gdzie podpisano oświadczenie o pogłębianiu strategicznej współpracy i przedłużono traktat o dobrosąsiedztwie.",
+   "outcomeDate": "2026-05-20",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "President Xi Jinping and Russian President Vladimir Putin Meet the Press",
+     "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202605/t20260520_11914662.html"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2024 r., po wyborze Trumpa, mówiono o możliwym „odwróconym Kissingerze”, lecz większość ekspertów uważała rozerwanie więzi Rosji z Chinami za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "20 maja 2026 r. w Pekinie Xi i Putin podpisali oświadczenie o pogłębieniu strategicznej koordynacji i postanowili przedłużyć traktat o dobrosąsiedztwie i przyjaznej współpracy.",
+      "data": "2026-05-20",
+      "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202605/t20260520_11914662.html",
+      "title": "President Xi Jinping and Russian President Vladimir Putin Meet the Press"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Rosjanie sami nie chcą zerwania, bo relacje z Chinami dają im swobodę strategiczną, i Moskwa rzeczywiście utrzymała ten kurs."
+    }
+   }
+  },
+  "mbs3-rosja-wykorzysta-wojne-usa-chiny": {
+   "person": "marek-budzisz",
+   "thesis": "W razie wojny USA z Chinami bardzo realne jest, że Rosja wykorzysta ją do odzyskania wpływów na europejskim obszarze byłego ZSRR.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależy od wybuchu wojny USA z Chinami. Do grudnia 2026 do niej nie doszło, a przywódcy obu państw spotkali się 15 grudnia.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Trump says Taiwan barely discussed with Xi as Taipei eyes progress on arms sales",
+     "url": "https://rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "15 grudnia 2026 Trump i Xi spotkali się na trzygodzinnej kolacji; stosunki USA i Chin są napięte, ale nie ma między nimi wojny.",
+      "data": "2026-12-17",
+      "url": "https://rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/",
+      "title": "Trump says Taiwan barely discussed with Xi as Taipei eyes progress on arms sales"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-konflikt-usa-chiny-moze-objac-europe": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli wybuchnie konflikt zbrojny USA z Chinami, może się on przenieść także do Europy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależy od wybuchu konfliktu zbrojnego USA z Chinami. Do grudnia 2026 nie wybuchł, a przywódcy obu państw spotkali się 15 grudnia.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Trump says Taiwan barely discussed with Xi as Taipei eyes progress on arms sales",
+     "url": "https://rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "15 grudnia 2026 Trump i Xi spotkali się na trzygodzinnej kolacji; stosunki USA i Chin są napięte, ale nie ma między nimi wojny.",
+      "data": "2026-12-17",
+      "url": "https://rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/",
+      "title": "Trump says Taiwan barely discussed with Xi as Taipei eyes progress on arms sales"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-wojna-na-ukrainie-najwyzej-pol-roku": {
+   "person": "marek-budzisz",
+   "thesis": "Wojna na Ukrainie nie potrwa dłużej niż około pół roku od końca listopada 2024 r.",
+   "outcome": "chybiona",
+   "outcomeNote": "Po pół roku, na początku czerwca 2025 r., wojna trwała: rozmowy w Stambule przyniosły wymianę jeńców, ale nie przyniosły nawet zawieszenia broni.",
+   "outcomeDate": "2025-06-02",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia and Ukraine agree to prisoner swap but peace talks stall in Istanbul",
+     "url": "https://www.aljazeera.com/news/2025/6/2/russia-and-ukraine-agree-to-prisoner-swap-but-peace-talks-stall-in-istanbul"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "Po wygranej Trumpa w listopadzie 2024 r. oczekiwano prób szybkiego zakończenia wojny, ale zawarcie pokoju w ciągu pół roku większość obserwatorów uważała za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "2 czerwca 2025 r. rozmowy rosyjsko-ukraińskie w Stambule zakończyły się uzgodnieniem wymiany jeńców i ciał poległych, bez postępu w sprawie zawieszenia broni.",
+      "data": "2025-06-02",
+      "url": "https://www.aljazeera.com/news/2025/6/2/russia-and-ukraine-agree-to-prisoner-swap-but-peace-talks-stall-in-istanbul",
+      "title": "Russia and Ukraine agree to prisoner swap but peace talks stall in Istanbul"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor liczył, że wojnę zakończy rozgrywka mocarstw, z udziałem Chin, przed powstaniem nowego rządu w Niemczech; tak się nie stało."
+    }
+   }
+  },
+  "mbs3-nowy-rzad-niemiec-od-czerwca-2025": {
+   "person": "marek-budzisz",
+   "thesis": "Nowa koalicja w Niemczech zacznie rządzić najwcześniej około czerwca 2025 r.",
+   "outcome": "chybiona",
+   "outcomeNote": "Wybory odbyły się w lutym 2025 r., a Friedrich Merz został zaprzysiężony na kanclerza na czele koalicji CDU/CSU i SPD 6 maja 2025 r., czyli wcześniej niż w wariancie, który autor nazwał optymistycznym.",
+   "outcomeDate": "2025-05-06",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Friedrich Merz confirmed as chancellor after humiliation exposes Germany's shrunken centre",
+     "url": "https://www.irishtimes.com/world/europe/2025/05/06/friedrich-merz-elected-german-chancellor-after-second-vote-in-parliament/"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec listopada 2024 r. wybory zapowiadano na 23 lutego 2025 r., a lider CDU liczył na rząd przed Wielkanocą; czerwiec uważano raczej za pesymistyczny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Friedrich Merz został wybrany i zaprzysiężony na kanclerza 6 maja 2025 r. po lutowych przedterminowych wyborach.",
+      "data": "2025-05-06",
+      "url": "https://www.irishtimes.com/world/europe/2025/05/06/friedrich-merz-elected-german-chancellor-after-second-vote-in-parliament/",
+      "title": "Friedrich Merz confirmed as chancellor after humiliation exposes Germany's shrunken centre"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor słusznie wskazał, że negocjacje koalicyjne potrwają miesiące, ale tym razem poszły szybciej, niż zakładał."
+    }
+   }
+  },
+  "mbs3-rosja-nie-porzuci-imperialnych-dazen": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja w najbliższym czasie nie zmieni zasadniczo swojego podejścia i nie zrezygnuje z dążenia do podporządkowania sąsiadów.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2024 r. Rosja prowadziła dalej wojnę przeciw Ukrainie i zajęła kolejne ok. 4168 km². Nic nie wskazywało na rezygnację z dążenia do podporządkowania sąsiada.",
+   "outcomeDate": "2024",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia gained 4,000sq km of Ukraine in 2024. How many soldiers did it lose?",
+     "url": "https://www.aljazeera.com/news/2025/1/8/russia-gained-4000sq-km-of-ukraine-in-2024-how-many-soldiers-did-it-lose"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2023 r. Rosja atakowała na froncie i nie zdradzała gotowości do ustępstw; nikt poważny nie spodziewał się szybkiej zmiany kursu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2024 r. siły rosyjskie zajęły ok. 4168 km² w Ukrainie i obwodzie kurskim.",
+      "data": "2025-01-08",
+      "url": "https://www.aljazeera.com/news/2025/1/8/russia-gained-4000sq-km-of-ukraine-in-2024-how-many-soldiers-did-it-lose",
+      "title": "Russia gained 4,000sq km of Ukraine in 2024. How many soldiers did it lose?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Rosja widzi sąsiadów jako podległych i nie rezygnuje z tego myślenia, co potwierdziła kontynuacja wojny."
+    }
+   }
+  },
+  "mbs3-rosja-uderzy-w-slabe-punkty-polski": {
+   "person": "marek-budzisz",
+   "thesis": "W razie konfliktu z Rosją Rosjanie będą szukali słabych punktów Polski i atakowali je, a nie siły zbrojne.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza opisuje, jak przebiegałby konflikt zbrojny Rosji z Polską. Do grudnia 2026 taka wojna nie wybuchła; w lipcu 2026 NATO mówiło o Rosji jako o zagrożeniu długoterminowym.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "The Ankara Summit Declaration",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "8 lipca 2026 sojusznicy w Ankarze potwierdzili zobowiązanie do zbiorowej obrony i nazwali Rosję długoterminowym zagrożeniem.",
+      "data": "2026-07-08",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration",
+      "title": "The Ankara Summit Declaration"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-rosja-ponizej-progu-wojny": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja będzie raczej działać wobec Polski i Zachodu poniżej progu otwartej wojny albo grozić bronią jądrową, zamiast od razu atakować zbrojnie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do grudnia 2026 r. Rosja nie zaatakowała zbrojnie Polski ani innego państwa NATO, natomiast prowadziła sabotaż i inne działania hybrydowe (według IISS wzrost o ok. 16% w 12 miesięcy do września 2026 r., najwięcej w Niemczech i Polsce). W listopadzie 2024 r. Putin obniżył w doktrynie próg użycia broni jądrowej.",
+   "outcomeDate": "2026-11-27",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's hybrid war on Europe evolving, but failing: IISS",
+     "url": "https://aljazeera.com/news/2026/11/27/russias-hybrid-war-on-europe-evolving-but-failing-iiss"
+    },
+    {
+     "title": "Putin formally lowers threshold for using nuclear weapons",
+     "url": "https://www.pbs.org/newshour/world/putin-formally-lowers-threshold-for-using-nuclear-weapons"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2023 r. Rosja była związana wojną z Ukrainą i już stosowała groźby jądrowe oraz działania hybrydowe; bezpośredni atak na NATO w bliskim czasie uważano za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "IISS: akty sabotażu przeciw europejskiej infrastrukturze wzrosły o ok. 16% w 12 miesięcy do września 2026 r., najwięcej w Niemczech i Polsce; kampania ma charakter hybrydowy",
+      "data": "2026-11-27",
+      "url": "https://aljazeera.com/news/2026/11/27/russias-hybrid-war-on-europe-evolving-but-failing-iiss",
+      "title": "Russia's hybrid war on Europe evolving, but failing: IISS"
+     },
+     {
+      "fakt": "Putin formalnie obniżył próg użycia broni jądrowej w nowej doktrynie",
+      "data": "2024-11-19",
+      "url": "https://www.pbs.org/newshour/world/putin-formally-lowers-threshold-for-using-nuclear-weapons",
+      "title": "Putin formally lowers threshold for using nuclear weapons"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał, że wojna to narzędzie polityki i Rosja najpierw próbuje zastraszenia i destabilizacji; fakty są z tym zgodne."
+    }
+   }
+  },
+  "mbs3-francja-bez-zasadniczych-sil-ladowych": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli wybuchnie wojna na wschodniej flance NATO, Francja nie wniesie zasadniczego wkładu w siłach lądowych.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależy od wybuchu wojny na wschodniej flance NATO. Do grudnia 2026 nie wybuchła, więc nie wiadomo, ile wojsk lądowych wysłałaby Francja.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "The Ankara Summit Declaration",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "8 lipca 2026 sojusznicy w Ankarze potwierdzili zobowiązanie do zbiorowej obrony i nazwali Rosję długoterminowym zagrożeniem.",
+      "data": "2026-07-08",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration",
+      "title": "The Ankara Summit Declaration"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-niemcy-francja-silniejsze-dopiero-po-2035": {
+   "person": "marek-budzisz",
+   "thesis": "Niemcy i Francja nie będą w stanie znacząco wzmocnić wschodniej flanki NATO wcześniej niż w drugiej połowie lat 30.",
+   "outcome": "otwarta",
+   "outcomeNote": "Niemcy tworzą na Litwie brygadę liczącą docelowo ok. 4800 żołnierzy (komplet planowany na koniec 2027 r.) i szybko zwiększają wydatki obronne, ale ich własna strategia zapowiada wyraźny wzrost zdolności dopiero około 2035 r. Na razie nie da się stwierdzić, czy znaczące wzmocnienie nastąpi wcześniej, niż przewidywano.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Brigade Litauen: Aufbau von Infrastruktur und Personal im Soll",
+     "url": "https://www.bmvg.de/de/aktuelles/brigade-litauen-aufbau-infrastruktur-personal-soll-6177634"
+    },
+    {
+     "title": "124.7 billion euros: Germany's defence spending at a record high",
+     "url": "https://www.deutschland.de/en/videos/1247-billion-euros-germanys-defence-spending-at-a-record-high"
+    },
+    {
+     "title": "Horizon of ambition: the military strategy and capability profile of the Bundeswehr",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-04-24/horizon-ambition-military-strategy-and-capability-profile-bundeswehr"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "niska",
+   "priorContext": "W grudniu 2023 r. Niemcy zapowiedziały już stałą brygadę na Litwie, a Francja dowodziła grupą bojową w Rumunii, lecz armie obu państw miały znane braki sprzętowe i kadrowe. Większość obserwatorów spodziewała się powolnej, ale odczuwalnej poprawy przed 2035 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na Litwie obsadzonych jest ok. 90% stanowisk przewidzianych na tym etapie dla 45. Brygady Pancernej; do końca 2027 r. ma tam służyć ok. 4800 żołnierzy.",
+      "data": "2026-12-01",
+      "url": "https://www.bmvg.de/de/aktuelles/brigade-litauen-aufbau-infrastruktur-personal-soll-6177634",
+      "title": "Brigade Litauen: Aufbau von Infrastruktur und Personal im Soll"
+     },
+     {
+      "fakt": "Niemcy zgłosiły NATO 124,7 mld euro wydatków obronnych na 2026 r. (2,69% PKB) wobec 99,3 mld euro w 2025 r. (2,22% PKB).",
+      "data": "2026-07-09",
+      "url": "https://www.deutschland.de/en/videos/1247-billion-euros-germanys-defence-spending-at-a-record-high",
+      "title": "124.7 billion euros: Germany's defence spending at a record high"
+     },
+     {
+      "fakt": "Strategia Bundeswehry z kwietnia 2026 r. przewiduje znaczący wzrost zdolności i 260 tys. żołnierzy około 2035 r. (obecnie ok. 186 tys. zawodowych).",
+      "data": "2026-04-24",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-04-24/horizon-ambition-military-strategy-and-capability-profile-bundeswehr",
+      "title": "Horizon of ambition: the military strategy and capability profile of the Bundeswehr"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-rosja-zwiekszy-presje-na-flanke": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja przystąpi do rozgrywki z NATO, niekoniecznie wojny, zaczynając od zwiększania presji na państwa flankowe, takie jak Polska.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Presja na Polskę wyraźnie wzrosła: we wrześniu 2025 r. nad Polską zestrzelono rosyjskie drony, w listopadzie 2025 r. rząd oskarżył rosyjskie służby o wysadzenie torów kolejowych, a 20 listopada 2026 r. na terytorium Polski spadły rosyjskie pociski.",
+   "outcomeDate": "2025-09-10",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "NATO Downs Russian Drones over Poland",
+     "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland"
+    },
+    {
+     "title": "Poland blames Russian intelligence for blast on railway line to Ukraine",
+     "url": "https://www.euronews.com/2025/11/18/poland-suggests-russia-is-responsible-for-railway-blast-on-ukraine-delivery-line"
+    },
+    {
+     "title": "Russian missiles hit Poland: What happened, and could NATO respond?",
+     "url": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2023 r. wywiady państw NATO ostrzegały przed możliwym zagrożeniem ze strony Rosji w ciągu kilku lat, a działania hybrydowe już trwały.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 września 2025 r. samoloty NATO zestrzeliły rosyjskie drony nad Polską; Polska i Estonia uruchomiły konsultacje z art. 4.",
+      "data": "2025-09-10",
+      "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland",
+      "title": "NATO Downs Russian Drones over Poland"
+     },
+     {
+      "fakt": "Premier Tusk oskarżył rosyjskie służby o wybuch na linii kolejowej służącej do transportu pomocy dla Ukrainy.",
+      "data": "2025-11-18",
+      "url": "https://www.euronews.com/2025/11/18/poland-suggests-russia-is-responsible-for-railway-blast-on-ukraine-delivery-line",
+      "title": "Poland blames Russian intelligence for blast on railway line to Ukraine"
+     },
+     {
+      "fakt": "Dwa rosyjskie pociski i dron spadły w południowo-wschodniej Polsce.",
+      "data": "2026-11-20",
+      "url": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond",
+      "title": "Russian missiles hit Poland: What happened, and could NATO respond?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor przewidział politykę siły i destabilizację wobec flanki, co potwierdziły naruszenia przestrzeni powietrznej i dywersja."
+    }
+   }
+  },
+  "mbs3-slaba-odpowiedz-nato-oznacza-kres": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli NATO nie odpowie adekwatnie na rosyjską presję i będzie negocjować z Rosją kosztem państw flankowych, będzie to oznaczać kres NATO, a być może i Unii Europejskiej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem była słaba odpowiedź NATO i układanie się z Rosją kosztem państw graniczących z nią. NATO takiego układu nie zawarło, a 8 lipca 2026 potwierdziło zobowiązanie do wspólnej obrony.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "The Ankara Summit Declaration",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "8 lipca 2026 sojusznicy w Ankarze potwierdzili zobowiązanie do zbiorowej obrony i nazwali Rosję długoterminowym zagrożeniem.",
+      "data": "2026-07-08",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration",
+      "title": "The Ankara Summit Declaration"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-trump-z-nominacja-republikanow-2024": {
+   "person": "marek-budzisz",
+   "thesis": "Donald Trump najprawdopodobniej zdobędzie nominację republikańską w 2024 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Trump 12 marca 2024 r. zdobył większość delegatów i został kandydatem Partii Republikańskiej.",
+   "outcomeDate": "2024-03-12",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump clinches 2024 Republican nomination",
+     "url": "https://www.pbs.org/newshour/politics/trump-clinches-2024-republican-nomination"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2023 r. Trump prowadził w sondażach prawyborczych o kilkadziesiąt punktów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Trump przekroczył próg 1215 delegatów potrzebnych do nominacji",
+      "data": "2024-03-12",
+      "url": "https://www.pbs.org/newshour/politics/trump-clinches-2024-republican-nomination",
+      "title": "Trump clinches 2024 Republican nomination"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał ogromną przewagę sondażową (ok. 51 punktów nad DeSantisem), która się utrzymała."
+    }
+   }
+  },
+  "mbs3-trump-zazada-wiecej-od-europy": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli Trump obejmie władzę, Amerykanie będą oczekiwali od europejskich sojuszników większego wkładu w bezpieczeństwo.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po objęciu urzędu w 2025 r. Trump naciskał na sojuszników, a na szczycie w Hadze 25 czerwca 2025 r. NATO przyjęło cel 5% PKB na obronę i bezpieczeństwo do 2035 r. zamiast dawnych 2%.",
+   "outcomeDate": "2025-06-25",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "The Hague Summit Declaration",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration"
+    },
+    {
+     "title": "NATO leaders agree to hike military spending and restate 'ironclad commitment' to collective defense",
+     "url": "https://www.nbcbayarea.com/news/national-international/trump-joins-nato-summit-amid-tensions-over-spending-ceasefire-and-u-s-commitments/"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2023 r. Trump prowadził w sondażach republikańskich prawyborów, a jego żądania wobec sojuszników z pierwszej kadencji były powszechnie znane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Państwa NATO zobowiązały się przeznaczać 5% PKB rocznie na obronę i bezpieczeństwo do 2035 r., w tym co najmniej 3,5% na obronę podstawową.",
+      "data": "2025-06-25",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration",
+      "title": "The Hague Summit Declaration"
+     },
+     {
+      "fakt": "Trump naciskał na sojuszników w sprawie wydatków, przypisał sobie zasługę za porozumienie i skrytykował Hiszpanię.",
+      "data": "2025-06-25",
+      "url": "https://www.nbcbayarea.com/news/national-international/trump-joins-nato-summit-amid-tensions-over-spending-ceasefire-and-u-s-commitments/",
+      "title": "NATO leaders agree to hike military spending and restate 'ironclad commitment' to collective defense"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor oparł się na doświadczeniu pierwszej kadencji Trumpa i przewidział większą stanowczość, co potwierdził szczyt w Hadze."
+    }
+   }
+  },
+  "mbs3-polska-nie-zbuduje-armii-250-tysiecy": {
+   "person": "marek-budzisz",
+   "thesis": "Prowadzoną dotąd drogą Polska nie zbuduje armii liczącej 250 tys. żołnierzy zawodowych.",
+   "outcome": "otwarta",
+   "outcomeNote": "W styczniu 2026 r. Polska miała ok. 155,5 tys. żołnierzy zawodowych. Armia rośnie, ale celu nie osiągnięto, a MON mówi o 300 tys. w czynnej służbie dopiero do 2039 r., więc nie da się jeszcze rozstrzygnąć.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Jak rośnie armia. Wiemy, ilu żołnierzy ma Wojsko Polskie [ANALIZA]",
+     "url": "https://defence24.pl/sily-zbrojne/jak-rosnie-armia-wiemy-ilu-zolnierzy-ma-wojsko-polskie-analiza"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2023 r. zawodowych żołnierzy było ok. 135 tys., a eksperci powszechnie wątpili, czy cel 250 tys. jest osiągalny przy ujemnej demografii.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "21 stycznia 2026 r. w wojsku było ok. 155,5 tys. żołnierzy zawodowych (w 2023 r. ok. 134 tys.).",
+      "data": "2026-01-21",
+      "url": "https://defence24.pl/sily-zbrojne/jak-rosnie-armia-wiemy-ilu-zolnierzy-ma-wojsko-polskie-analiza",
+      "title": "Jak rośnie armia. Wiemy, ilu żołnierzy ma Wojsko Polskie [ANALIZA]"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-rosja-uzyska-przewage-w-2-10-lat": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja może uzyskać lokalną przewagę wojskową być może już za około 2 lata, a globalną w perspektywie 5–10 lat.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To wskazanie możliwości („być może”), a nie przewidywanie. Rosja rozbudowuje siły wzdłuż granic NATO, ale nie ma miary, która pozwalałaby stwierdzić przewagę, a okres 5–10 lat jeszcze trwa.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin issues decree to expand Russian military by 180,000 soldiers",
+     "url": "https://meduza.io/en/news/2024/09/16/putin-issues-decree-to-expand-russian-military-by-180-000-soldiers"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W grudniu 2023 r. toczyła się debata, ile lat potrzebuje Rosja na odbudowę armii; podawano szacunki od 3 do 10 lat.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Dekret Putina zwiększył etatową liczbę żołnierzy w czynnej służbie do 1,5 mln.",
+      "data": "2024-09-16",
+      "url": "https://meduza.io/en/news/2024/09/16/putin-issues-decree-to-expand-russian-military-by-180-000-soldiers",
+      "title": "Putin issues decree to expand Russian military by 180,000 soldiers"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-rosja-wyjdzie-z-lepsza-armia": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja wyjdzie z wojny na Ukrainie z lepszą, bardziej doświadczoną armią, nawet jeśli nie osiągnie celów politycznych.",
+   "outcome": "otwarta",
+   "outcomeNote": "Wojna w grudniu 2026 r. wciąż trwa, więc nie wiadomo, z jaką armią Rosja z niej wyjdzie. Rosja formalnie powiększyła siły zbrojne, ale sama liczebność nie mówi, czy armia będzie lepsza.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin issues decree to expand Russian military by 180,000 soldiers",
+     "url": "https://meduza.io/en/news/2024/09/16/putin-issues-decree-to-expand-russian-military-by-180-000-soldiers"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2023 r. Rosja odbudowywała siły po stratach, a wielu ekspertów ostrzegało, że po wojnie będzie dysponować armią z doświadczeniem bojowym, choć spierano się o jej jakość.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Dekret Putina zwiększył etatową liczbę żołnierzy w czynnej służbie do 1,5 mln.",
+      "data": "2024-09-16",
+      "url": "https://meduza.io/en/news/2024/09/16/putin-issues-decree-to-expand-russian-military-by-180-000-soldiers",
+      "title": "Putin issues decree to expand Russian military by 180,000 soldiers"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-rosja-przerzuci-sily-na-flanke": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli Ukraina przestanie wiązać rosyjskie siły, po zakończeniu wojny Rosja będzie mogła je przerzucić i wywierać presję na państwa frontowe NATO.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy czasu po wojnie, w którym Ukraina nie wiąże już rosyjskich wojsk. W grudniu 2026 wojna nadal trwa.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+     "url": "https://aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "16 grudnia 2026 wojna nadal trwa, a władzę w Kijowie sprawuje rząd z prezydentem Zełenskim; uzgodniono tylko krótkie świąteczne przerwy w walkach.",
+      "data": "2026-12-16",
+      "url": "https://aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war",
+      "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-brak-przelomu-za-bidena": {
+   "person": "marek-budzisz",
+   "thesis": "Do stycznia 2025 r., za rządów Bidena, nie będzie strategicznych rozstrzygnięć ani zwrotów w wojnie na Ukrainie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do końca kadencji Bidena wojna trwała bez zawieszenia broni i bez przełomu. W 2024 r. Rosja zajęła ok. 4168 km², głównie pola i małe miejscowości, co nie zmieniło obrazu strategicznego.",
+   "outcomeDate": "2025-01-20",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia gained 4,000sq km of Ukraine in 2024. How many soldiers did it lose?",
+     "url": "https://www.aljazeera.com/news/2025/1/8/russia-gained-4000sq-km-of-ukraine-in-2024-how-many-soldiers-did-it-lose"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2023 r. po nieudanej kontrofensywie i sporze o pomoc w Kongresie spodziewano się przedłużającej się wojny na wyczerpanie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według ISW Rosja zajęła w 2024 r. 4168 km², głównie pola i małe miejscowości oraz cztery średnie miasta.",
+      "data": "2025-01-08",
+      "url": "https://www.aljazeera.com/news/2025/1/8/russia-gained-4000sq-km-of-ukraine-in-2024-how-many-soldiers-did-it-lose",
+      "title": "Russia gained 4,000sq km of Ukraine in 2024. How many soldiers did it lose?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na wojnę na wyczerpanie, w której obie strony mocarstw nie chcą szybkiego końca; wojna na wyniszczenie faktycznie trwała, ale motywów USA nie da się sprawdzić."
+    }
+   }
+  },
+  "mbs3-putin-wygra-wybory-2024": {
+   "person": "marek-budzisz",
+   "thesis": "Putin, jeśli dożyje, wystartuje w wyborach prezydenckich w 2024 r. i je wygra.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Putin wystartował i wygrał wybory w marcu 2024 r., z oficjalnym wynikiem ok. 87% głosów; głosowanie krytykowano jako niedemokratyczne.",
+   "outcomeDate": "2024-03-17",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's Putin hails victory in election criticised as illegitimate",
+     "url": "https://www.aljazeera.com/news/2024/3/17/putin-poised-to-win-russian-presidential-election-by-a-landslide"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2023 r. start i zwycięstwo Putina uważano za niemal pewne; konstytucja po zmianach z 2020 r. mu na to pozwalała.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 marca 2024 r. Centralna Komisja Wyborcza Rosji podała po przeliczeniu ok. 60% komisji, że Putin ma ok. 87% głosów.",
+      "data": "2024-03-17",
+      "url": "https://www.aljazeera.com/news/2024/3/17/putin-poised-to-win-russian-presidential-election-by-a-landslide",
+      "title": "Russia's Putin hails victory in election criticised as illegitimate"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał wystarczające poparcie społeczne i brak oznak wewnętrznych wstrząsów; Putin wygrał bez realnej konkurencji."
+    }
+   }
+  },
+  "mbs3-brak-rewolucyjnych-zmian-w-rosji": {
+   "person": "marek-budzisz",
+   "thesis": "W Federacji Rosyjskiej nie należy spodziewać się rewolucyjnych zmian wewnętrznych.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Przez trzy lata od wypowiedzi nie doszło do przewrotu ani zmiany ustroju: w marcu 2024 r. Putin dostał oficjalnie 87% głosów, a we wrześniu 2026 r. Jedna Rosja zdobyła rekordową większość w Dumie, w obu przypadkach w kontrolowanych wyborach. W 2026 r. notowania Putina jednak spadły i pojawiły się protesty, a teza nie ma terminu końcowego.",
+   "outcomeDate": "2026-09-21",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin secures 5th term as Russia's president after preordained election",
+     "url": "https://www.pbs.org/newshour/world/putin-secures-5th-term-as-russias-president-after-preordained-election"
+    },
+    {
+     "title": "Putin's party wins supermajority in Russia's parliamentary election",
+     "url": "https://aljazeera.com/news/2026/9/21/pro-putin-party-wins-supermajority-amid-ramped-up-ukrainian-attacks"
+    },
+    {
+     "title": "Another wave of public outcry tests Putin's rule in wartime Russia",
+     "url": "https://www.news4jax.com/news/world/2026/04/25/another-wave-of-public-outcry-tests-putins-rule-in-wartime-russia/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2023 r., po stłumionym buncie Wagnera i nieudanej ukraińskiej kontrofensywie, władza Putina wyglądała na utrwaloną i niemal nikt nie oczekiwał w najbliższych latach rewolucji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Putin wygrał wybory prezydenckie z oficjalnym wynikiem 87% i rozpoczął piątą kadencję.",
+      "data": "2024-03-18",
+      "url": "https://www.pbs.org/newshour/world/putin-secures-5th-term-as-russias-president-after-preordained-election",
+      "title": "Putin secures 5th term as Russia's president after preordained election"
+     },
+     {
+      "fakt": "Jedna Rosja zdobyła ponad 58% głosów i ponad trzy czwarte mandatów w Dumie.",
+      "data": "2026-09-21",
+      "url": "https://aljazeera.com/news/2026/9/21/pro-putin-party-wins-supermajority-amid-ramped-up-ukrainian-attacks",
+      "title": "Putin's party wins supermajority in Russia's parliamentary election"
+     },
+     {
+      "fakt": "W kwietniu 2026 r. aprobata Putina w VCIOM spadła do 65,6% z 77,8% w grudniu 2025 r., a protesty przeciw blokadom internetu władze w większości udaremniły.",
+      "data": "2026-04-25",
+      "url": "https://www.news4jax.com/news/world/2026/04/25/another-wave-of-public-outcry-tests-putins-rule-in-wartime-russia/",
+      "title": "Another wave of public outcry tests Putin's rule in wartime Russia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał poparcie dla Putina i konsolidację wokół wojny; władza pozostała stabilna, choć do tego przyczyniły się też represje, a w 2026 r. poparcie osłabło."
+    }
+   }
+  },
+  "mbs3-wojsko-zawodowe-nie-obroni-granicy": {
+   "person": "marek-budzisz",
+   "thesis": "W systemie wojska zawodowego Polska nie zbuduje sił zbrojnych zdolnych bronić całej granicy.",
+   "outcome": "otwarta",
+   "outcomeNote": "Wojsko rośnie, ale Polska nie przywróciła poboru, a plan ze stycznia 2026 r. zakłada do 2039 r. 300 tys. żołnierzy w służbie czynnej i 200 tys. rezerwistów. Czy takie siły obroniłyby całą granicę, nie da się dziś sprawdzić.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland targets 500,000 troops by 2039 under new military plan",
+     "url": "https://polskieradio.pl/395/7784/Artykul/3634898,poland-targets-500000-troops-by-2039-under-new-military-plan"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "niska",
+   "priorContext": "W grudniu 2023 r. Polska zapowiadała armię 300 tys. i sześć dywizji, a wielu analityków wątpiło, czy uda się ją obsadzić ochotnikami.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Program rozwoju sił zbrojnych 2025–2039 zakłada do 2039 r. 300 tys. żołnierzy w służbie czynnej i 200 tys. rezerwistów.",
+      "data": "2026-01-16",
+      "url": "https://polskieradio.pl/395/7784/Artykul/3634898,poland-targets-500000-troops-by-2039-under-new-military-plan",
+      "title": "Poland targets 500,000 troops by 2039 under new military plan"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-usa-bez-ciezkich-dywizji-w-polsce": {
+   "person": "marek-budzisz",
+   "thesis": "Amerykanie nie sprowadzą do Polski ciężkich dywizji pancernych, które przejęłyby ciężar obrony granicy.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Przez trzy lata od wypowiedzi USA nie rozmieściły w Polsce takich dywizji. W maju 2026 r. wstrzymały nawet rotację brygady pancernej i ograniczają liczbę brygad w Europie z czterech do trzech, choć Trump zapowiedział później wysłanie 5 tys. żołnierzy.",
+   "outcomeDate": "2026-05-19",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Pentagon cuts Brigade Combat Teams in Europe as Trump pressures NATO on spending",
+     "url": "https://www.foxnews.com/us/pentagon-cuts-brigade-combat-teams-europe-trump-pressures-nato-spending.print"
+    },
+    {
+     "title": "In shift, Trump announces deployment of 5,000 US troops to Poland",
+     "url": "https://www.militarytimes.com/news/pentagon-congress/2026/05/22/in-shift-trump-announces-deployment-of-5000-us-troops-to-poland/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2023 r. w Polsce stacjonowało ok. 10 tys. żołnierzy USA, głównie rotacyjnie, i nie było planów przysłania kilku dywizji pancernych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pentagon ogłosił zmniejszenie liczby brygadowych zespołów bojowych w Europie z czterech do trzech i wstrzymał rotację ok. 4 tys. żołnierzy do Polski.",
+      "data": "2026-05-19",
+      "url": "https://www.foxnews.com/us/pentagon-cuts-brigade-combat-teams-europe-trump-pressures-nato-spending.print",
+      "title": "Pentagon cuts Brigade Combat Teams in Europe as Trump pressures NATO on spending"
+     },
+     {
+      "fakt": "Trump zapowiedział wysłanie do Polski 5 tys. żołnierzy, po odwołaniu przyjazdu brygady pancernej.",
+      "data": "2026-05-22",
+      "url": "https://www.militarytimes.com/news/pentagon-congress/2026/05/22/in-shift-trump-announces-deployment-of-5000-us-troops-to-poland/",
+      "title": "In shift, Trump announces deployment of 5,000 US troops to Poland"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor powołał się na amerykańskie dokumenty i debatę, z których wynikał brak takich planów, co potwierdziły późniejsze cięcia."
+    }
+   }
+  },
+  "mbs3-bialorus-niespokojna-po-wyborach-2020": {
+   "person": "marek-budzisz",
+   "thesis": "Po wyborach prezydenckich w 2020 r. sytuacja na Białorusi się nie uspokoi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po wyborach 9 sierpnia 2020 r. wybuchły wielkie protesty, które trwały tygodniami; w cztery dni zatrzymano prawie 7 tys. osób, a do połowy listopada ok. 25 tys. Władzy Łukaszenki jednak to nie obaliło, choć autor liczył ją już w tygodniach lub miesiącach.",
+   "outcomeDate": "2020-11",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "World Report 2021: Belarus | Human Rights Watch",
+     "url": "https://www.hrw.org/world-report/2021/country-chapters/belarus"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2020 r. trwały już kolejki do podpisów na kontrkandydatów i aresztowania, m.in. Babaryki; spodziewano się sfałszowanych wyborów i protestów, choć nie aż takiej skali.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wyborach z 9 sierpnia 2020 r. przez tygodnie protestowały dziesiątki tysięcy ludzi; w cztery dni zatrzymano prawie 7 tys. osób, a do połowy listopada ok. 25 tys.",
+      "data": "2020",
+      "url": "https://www.hrw.org/world-report/2021/country-chapters/belarus",
+      "title": "World Report 2021: Belarus | Human Rights Watch"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał skalę społecznej mobilizacji, która rzeczywiście dała masowe protesty, ale nie wystarczyła, by odsunąć Łukaszenkę od władzy."
+    }
+   }
+  },
+  "mbs3-dni-wladzy-lukaszenki-policzone": {
+   "person": "marek-budzisz",
+   "thesis": "Dni władzy Łukaszenki są policzone; potrwa ona raczej tygodnie lub miesiące niż lata.",
+   "outcome": "chybiona",
+   "outcomeNote": "Łukaszenka przetrwał protesty z 2020 r., w styczniu 2025 r. ogłosił kolejną wygraną, a w 2026 r., ponad sześć lat po wypowiedzi, nadal jest prezydentem.",
+   "outcomeDate": "2026-11-03",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarus hosts trans-Atlantic security group's chief, part of efforts to improve ties with the West",
+     "url": "https://www.news4jax.com/business/2026/11/03/belarus-hosts-trans-atlantic-security-groups-chief-part-of-efforts-to-improve-ties-with-the-west/"
+    },
+    {
+     "title": "Lukashenko wins 7th term in Belarus presidential election that the opposition calls a farce",
+     "url": "https://www.pbs.org/newshour/amp/world/lukashenko-set-to-win-a-7th-term-in-belarus-presidential-election-that-the-opposition-calls-a-farce"
+    }
+   ],
+   "prior": 0.12,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2020 r. mobilizacja przed wyborami była bezprecedensowa, ale większość obserwatorów spodziewała się, że Łukaszenka utrzyma władzę siłą.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2026 r. Łukaszenka jako prezydent Białorusi przyjmował szefa transatlantyckiej organizacji bezpieczeństwa.",
+      "data": "2026-11-03",
+      "url": "https://www.news4jax.com/business/2026/11/03/belarus-hosts-trans-atlantic-security-groups-chief-part-of-efforts-to-improve-ties-with-the-west/",
+      "title": "Belarus hosts trans-Atlantic security group's chief, part of efforts to improve ties with the West"
+     },
+     {
+      "fakt": "Łukaszenka ogłosił zwycięstwo w wyborach z 86,82% głosów.",
+      "data": "2025-01-27",
+      "url": "https://www.pbs.org/newshour/amp/world/lukashenko-set-to-win-a-7th-term-in-belarus-presidential-election-that-the-opposition-calls-a-farce",
+      "title": "Lukashenko wins 7th term in Belarus presidential election that the opposition calls a farce"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazał na słabą gospodarkę i zamkniętą drogę na Zachód, ale wsparcie Rosji i represje utrzymały reżim."
+    }
+   }
+  },
+  "mbs3-porozumienie-lukaszenki-z-putinem-2020": {
+   "person": "marek-budzisz",
+   "thesis": "Przy okazji wizyty Łukaszenki u Putina w czerwcu 2020 r. najprawdopodobniej zostanie ogłoszona jakaś forma porozumienia.",
+   "outcome": "chybiona",
+   "outcomeNote": "24 czerwca 2020 r. Łukaszenka był w Moskwie na paradzie, a według Kremla prezydenci rozmawiali tylko krótko na marginesie uroczystości. Żadnego porozumienia nie ogłoszono.",
+   "outcomeDate": "2020-06-24",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Russia, Belarus presidents spoke briefly on June 24, dialogue to be continued",
+     "url": "https://soyuz.by/en/politics/russia-belarus-presidents-spoke-briefly-on-june-24-dialogue-to-be-continued"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2020 r. stosunki Mińska z Moskwą były napięte (spór o gaz i integrację), a Łukaszenka prowadził kampanię wyborczą z akcentami antyrosyjskimi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rzecznik Kremla poinformował, że Putin i Łukaszenka rozmawiali krótko 24 czerwca i będą kontynuować dialog; nie ogłoszono żadnych ustaleń.",
+      "data": "2020-06-25",
+      "url": "https://soyuz.by/en/politics/russia-belarus-presidents-spoke-briefly-on-june-24-dialogue-to-be-continued",
+      "title": "Russia, Belarus presidents spoke briefly on June 24, dialogue to be continued"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor opierał się na przeciekach i przyjaznej atmosferze wizyty ministra, które nie przełożyły się na żadne ogłoszenie."
+    }
+   }
+  },
+  "mbs3-moskwa-zastapi-zaleznego-lukaszenke": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli Łukaszenka znajdzie się na łasce Moskwy, prędzej czy później zostanie zastąpiony przez kogoś innego.",
+   "outcome": "otwarta",
+   "outcomeNote": "Po 2020 r. Łukaszenka mocno uzależnił się od Rosji, ale w 2026 r. nadal jest prezydentem. Przepowiednia nie ma terminu, więc nie da się jej jeszcze rozstrzygnąć.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarus hosts trans-Atlantic security group's chief, part of efforts to improve ties with the West",
+     "url": "https://www.news4jax.com/business/2026/11/03/belarus-hosts-trans-atlantic-security-groups-chief-part-of-efforts-to-improve-ties-with-the-west/"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2020 r. Łukaszenka był w sporze z Moskwą i pod presją protestów, a część obserwatorów spekulowała, że Kreml może szukać następcy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2026 r. Łukaszenka jako prezydent Białorusi przyjmował szefa transatlantyckiej organizacji bezpieczeństwa.",
+      "data": "2026-11-03",
+      "url": "https://www.news4jax.com/business/2026/11/03/belarus-hosts-trans-atlantic-security-groups-chief-part-of-efforts-to-improve-ties-with-the-west/",
+      "title": "Belarus hosts trans-Atlantic security group's chief, part of efforts to improve ties with the West"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-lukaszenka-nie-zwroci-bialorusi-na-zachod": {
+   "person": "marek-budzisz",
+   "thesis": "Łukaszenka nie doprowadzi Białorusi do demokracji ani do zwrotu ku Zachodowi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Łukaszenka stłumił protesty z 2020 r. i nie zdemokratyzował kraju: w listopadzie 2026 r. w więzieniach nadal było ponad 870 więźniów politycznych. Od 2025 r. układa się z USA o zwalnianie więźniów za łagodzenie sankcji, ale zwrotu ku Zachodowi to nie oznacza.",
+   "outcomeDate": "2026-11-23",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Political Prisoners in Belarus: What Impact Do US Deals Have?",
+     "url": "https://www.boell.de/en/2026/11/20/political-prisoners-belarus-what-impact-do-us-deals-have"
+    },
+    {
+     "title": "World Report 2021: Belarus | Human Rights Watch",
+     "url": "https://www.hrw.org/world-report/2021/country-chapters/belarus"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2020 r. Łukaszenka rządził od 26 lat i tuż przed wyborami aresztował rywali; demokratyzacji pod jego władzą prawie nikt się nie spodziewał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według Wiasny po rozmowach z września 2026 r. w białoruskich więzieniach wciąż było 886 więźniów politycznych, a w 2025 r. zapadło co najmniej 1254 wyroków z powodów politycznych.",
+      "data": "2026-11-23",
+      "url": "https://www.boell.de/en/2026/11/20/political-prisoners-belarus-what-impact-do-us-deals-have",
+      "title": "Political Prisoners in Belarus: What Impact Do US Deals Have?"
+     },
+     {
+      "fakt": "Po wyborach z sierpnia 2020 r. władze brutalnie stłumiły protesty i wszczęły ponad 500 politycznych spraw karnych.",
+      "data": "2020",
+      "url": "https://www.hrw.org/world-report/2021/country-chapters/belarus",
+      "title": "World Report 2021: Belarus | Human Rights Watch"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Łukaszenka chce być niepodzielnym władcą u siebie; represje po 2020 r. to potwierdziły."
+    }
+   }
+  },
+  "mbs3-ryga-2021-uksztaltuje-stanowisko-zachodu": {
+   "person": "marek-budzisz",
+   "thesis": "Na spotkaniu NATO w Rydze pod koniec listopada 2021 r. ukształtuje się stanowisko Zachodu wobec kryzysu przy granicy Ukrainy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ministrowie spraw zagranicznych NATO spotkali się w Rydze 30 listopada i 1 grudnia 2021 r. i ostrzegli Rosję, że dalsza agresja będzie miała wysoką cenę polityczną i gospodarczą, potwierdzając poparcie dla Ukrainy. To stanowisko Zachód rozwijał w następnych tygodniach.",
+   "outcomeDate": "2021-12-01",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "NATO Foreign Ministers discuss Black Sea security, Afghanistan, Western Balkans",
+     "url": "https://www.nato.int/en/news-and-events/articles/news/2021/12/01/nato-foreign-ministers-discuss-black-sea-security-afghanistan-western-balkans"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec listopada 2021 r. USA ostrzegały przed możliwą inwazją, a spotkanie ministrów NATO w Rydze było naturalnym miejscem uzgodnienia reakcji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Stoltenberg po spotkaniu w Rydze oświadczył, że dalsza rosyjska agresja miałaby wysoką cenę i poważne konsekwencje, a poparcie NATO dla Ukrainy jest niezachwiane.",
+      "data": "2021-12-01",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2021/12/01/nato-foreign-ministers-discuss-black-sea-security-afghanistan-western-balkans",
+      "title": "NATO Foreign Ministers discuss Black Sea security, Afghanistan, Western Balkans"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs3-inwazja-rosji-nieprzesadzona-zima-2022": {
+   "person": "marek-budzisz",
+   "thesis": "Nie należy przesądzać, że Rosja szykuje inwazję na Ukrainę i ją przeprowadzi; jej gra jest bardziej złożona.",
+   "outcome": "chybiona",
+   "outcomeNote": "Niecałe trzy miesiące później, 24 lutego 2022 r., Rosja rozpoczęła pełnoskalową inwazję na Ukrainę z wielu kierunków.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia invades Ukraine on multiple fronts in 'brutal act of war'",
+     "url": "https://www.pbs.org/newshour/world/russia-invades-ukraine-on-multiple-fronts-in-brutal-act-of-war"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec listopada 2021 r. USA i Ukraina ostrzegały przed koncentracją wojsk i możliwym atakiem zimą, a wielu europejskich i polskich komentatorów uważało to raczej za presję i blef.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 lutego 2022 r. Rosja zaatakowała Ukrainę na wielu frontach.",
+      "data": "2022-02-24",
+      "url": "https://www.pbs.org/newshour/world/russia-invades-ukraine-on-multiple-fronts-in-brutal-act-of-war",
+      "title": "Russia invades Ukraine on multiple fronts in 'brutal act of war'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor widział w działaniach Rosji bardziej skomplikowaną grę niż przygotowanie ataku; okazało się, że to były przygotowania do inwazji."
+    }
+   }
+  },
+  "mbs3-status-buforowy-wywolalby-wstrzas-na-ukrainie": {
+   "person": "marek-budzisz",
+   "thesis": "Jasna deklaracja Zachodu, że Ukraina pozostanie państwem buforowym, a jej aspiracje do NATO i UE donikąd nie doprowadzą, doprowadziłaby do wstrząsu i fundamentalnych zmian politycznych na Ukrainie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależała od ogłoszenia przez Zachód, że Ukraina na stałe zostanie państwem buforowym bez drogi do NATO i UE. Takiej deklaracji nie było: 18 grudnia 2026 UE otworzyła z Ukrainą ostatnie rozdziały negocjacji akcesyjnych.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "EU opens negotiations with Ukraine and Moldova on the final accession clusters",
+     "url": "https://europeanwesternbalkans.com/2026/12/18/eu-opens-negotiations-with-ukraine-and-moldova-on-the-final-accession-clusters/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 grudnia 2026 UE otworzyła z Ukrainą ostatnie klastry negocjacji akcesyjnych.",
+      "data": "2026-12-18",
+      "url": "https://europeanwesternbalkans.com/2026/12/18/eu-opens-negotiations-with-ukraine-and-moldova-on-the-final-accession-clusters/",
+      "title": "EU opens negotiations with Ukraine and Moldova on the final accession clusters"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

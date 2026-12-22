@@ -328,5 +328,305 @@
     "priorContext": "W październiku 2022 r. Xi rozpoczął trzecią kadencję na czele partii. Pekin od lat odrzucał zachodnią krytykę w sprawie Sinciangu, Hongkongu i Morza Południowochińskiego jako ingerencję."
    }
   ]
+ },
+ "lss2-ataki-w-glab-rosji-eskalacja": {
+  "thesis": "Po zgodzie USA na ataki w głąb Rosji Rosja wzmocni swoje ataki, co zaostrzy konflikt.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Na przełomie maja i czerwca 2024 r. USA pozwoliły na ograniczone użycie swojej broni przeciw celom w Rosji przy granicy z obwodem charkowskim. Kreml ostrzegał przed konsekwencjami, a rosyjskie ataki na infrastrukturę się nasilały."
+   },
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "Na przełomie maja i czerwca 2024 USA pozwoliły Ukrainie na ograniczone użycie swojej broni przeciw celom w Rosji przy Charkowie. Rosja prowadziła wtedy ofensywę i naloty na energetykę."
+   }
+  ]
+ },
+ "lss2-blokada-ormuzu-ogromny-kryzys": {
+  "thesis": "Wojna z Iranem z zablokowaniem cieśniny Ormuz mocno podniosłaby ceny ropy i gazu i wywołała ogromny, być może największy w historii kryzys gospodarczy.",
+  "rundy": [
+   {
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "Rynki energii były napięte po inwazji Rosji na Ukrainę. Przez cieśninę Ormuz przechodziła około jednej piątej światowej ropy i Iran wielokrotnie groził jej zamknięciem."
+   },
+   {
+    "prior": 0.62,
+    "priorConfidence": "niska",
+    "priorContext": "Pod koniec 2022 rynek energii był napięty po rosyjskiej inwazji na Ukrainę. Rozmowy o irańskim programie atomowym utknęły, a w Iranie trwały protesty."
+   }
+  ]
+ },
+ "lss2-drugi-afganistan-fale-migracji": {
+  "thesis": "Jeśli Ukraina stanie się „drugim Afganistanem” (długą, wyniszczającą wojną), Polskę czekają potężne fale migracyjne i poważne problemy gospodarcze.",
+  "rundy": [
+   {
+    "prior": 0.7,
+    "priorConfidence": "niska",
+    "priorContext": "Rosja zgromadziła duże siły wokół Ukrainy i rosły obawy przed wojną. Inflacja w Polsce i ceny energii były już wysokie."
+   },
+   {
+    "prior": 0.65,
+    "priorConfidence": "niska",
+    "priorContext": "21 lutego 2022 groźba rosyjskiej inwazji była bardzo wysoka. W Polsce inflacja już mocno rosła, a rząd zapowiadał gotowość na przyjęcie uchodźców."
+   }
+  ]
+ },
+ "lss2-konflikt-zwiekszy-migracje-do-polski": {
+  "thesis": "Większy konflikt na Ukrainie zwiększy presję migracyjną i liczbę Ukraińców ubiegających się o pobyt w Polsce.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wokół Ukrainy stały duże siły rosyjskie, a Rosja właśnie uznała lub uznawała separatystyczne republiki. W Polsce mieszkało już bardzo wielu Ukraińców i władze mówiły o przygotowaniach na uchodźców."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "21 lutego 2022 Rosja uznawała tzw. republiki w Donbasie, a USA ostrzegały przed rychłą inwazją. W Polsce przebywało już wielu Ukraińców i przygotowywano się na uchodźców."
+   }
+  ]
+ },
+ "lss2-nato-dalej-niz-odzyskanie-terytoriow": {
+  "thesis": "Członkostwo Ukrainy w NATO jest o wiele mniej realne niż choćby częściowe odzyskanie utraconych terytoriów.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "Krym był zaanektowany, a część Donbasu poza kontrolą Kijowa od siedmiu lat. Ukraina zabiegała o plan na rzecz członkostwa, ale sojusznicy nie dawali terminu."
+   },
+   {
+    "prior": 0.68,
+    "priorConfidence": "niska",
+    "priorContext": "Od szczytu w Bukareszcie w 2008 roku Ukraina miała tylko ogólną obietnicę członkostwa. Krym był anektowany, a w Donbasie trwał zamrożony w praktyce konflikt."
+   }
+  ]
+ },
+ "lss2-postepujaca-integracja-wojskowa-z-bialorusia": {
+  "thesis": "Integracja i zgrywanie sił zbrojnych Białorusi i Rosji będą postępować, m.in. przed ćwiczeniami Zapad 2021.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po protestach z 2020 r. Łukaszenka mocno uzależnił się od Rosji. Na wrzesień 2021 r. zaplanowano wspólne ćwiczenia Zapad."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po protestach 2020 roku i sankcjach Zachodu Białoruś zbliżyła się do Rosji. Na wrzesień 2021 zapowiedziano wspólne ćwiczenia Zapad, a oba resorty obrony pogłębiały współpracę."
+   }
+  ]
+ },
+ "lss2-przyszlosc-ukrainy-w-nato-w-rozmowach": {
+  "thesis": "W negocjacjach Rosji z USA bardzo istotna będzie kwestia przyszłości Ukrainy w NATO.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Po koncentracji wojsk przy Ukrainie Biden zaproponował Putinowi spotkanie. Rosja od lat nazywała rozszerzenie NATO o Ukrainę czerwoną linią."
+   },
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "W kwietniu 2021, po koncentracji wojsk przy Ukrainie, Biden zaproponował Putinowi szczyt. Kreml mówił o czerwonych liniach, a Kijów prosił o drogę do NATO."
+   }
+  ]
+ },
+ "lss2-rosja-bez-klasycznej-wojny-z-ukraina": {
+  "thesis": "Rosja nie zdecyduje się na klasyczną, kinetyczną wojnę z Ukrainą.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Kilka dni wcześniej Rosja ogłosiła wycofywanie części wojsk znad granicy Ukrainy. Większość komentatorów uważała koncentrację za demonstrację i środek nacisku, nie przygotowanie do pełnej inwazji."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "22 kwietnia 2021 Rosja ogłosiła zakończenie manewrów i powrót części wojsk znad granicy. Większość ekspertów uważała koncentrację za nacisk polityczny."
+   }
+  ]
+ },
+ "lss2-rosja-blokuje-ukraine-w-nato": {
+  "thesis": "Rosja będzie nadal dążyć do geostrategicznej izolacji Ukrainy i nie dopuszczać do jej członkostwa w NATO, programu MAP ani obecności tam wojsk NATO.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja od 2008 r. sprzeciwiała się wejściu Ukrainy do NATO i nazywała to czerwoną linią. Władza Putina wyglądała na stabilną."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wiosną 2021 Rosja zgromadziła duże siły przy granicy z Ukrainą, a Kreml otwarcie ostrzegał przed jej wejściem do NATO. Kijów zabiegał o plan MAP."
+   }
+  ]
+ },
+ "lss2-rosja-nie-wypchnie-usa-z-europy": {
+  "thesis": "Rosja w perspektywie kilku lat raczej nie wypchnie wpływów amerykańskich z Europy.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po inwazji na Ukrainę USA zwiększyły liczbę żołnierzy w Europie, a Finlandia i Szwecja złożyły wnioski o członkostwo w NATO. Rosja ponosiła na froncie porażki."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2022 roku USA wysłały do Europy dodatkowe wojska, a Finlandia i Szwecja złożyły wnioski do NATO. Rosja ponosiła na Ukrainie duże straty."
+   }
+  ]
+ },
+ "lss2-rosja-podsyca-protesty-i-separatyzmy": {
+  "thesis": "Rosja będzie starała się zwiększać potencjał protestu na Ukrainie i wspierać separatyzmy.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Wiosną 2021 r. Rosja zgromadziła duże siły przy Ukrainie, a potem ogłosiła ich częściowe wycofanie. Od lat wspierała separatystów w Donbasie i prorosyjskie środowiska."
+   },
+   {
+    "prior": 0.91,
+    "priorConfidence": "srednia",
+    "priorContext": "Trwał konflikt w Donbasie, Rosja wydawała tam paszporty, a wiosną 2021 koncentrowała wojska przy granicy. Na Ukrainie narastało niezadowolenie społeczne w czasie pandemii."
+   }
+  ]
+ },
+ "lss2-rosja-zabiega-o-nord-stream-2": {
+  "thesis": "Rosja będzie starała się porozumieć z mocarstwami, a jej głównym celem wobec USA, Niemiec i Francji będzie ukończenie Nord Stream 2.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "Gazociąg Nord Stream 2 był niemal ukończony, a USA groziły sankcjami. Niemcy broniły projektu, Francja wyrażała zastrzeżenia."
+   },
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "Gazociąg był w dużej części gotowy, USA nakładały sankcje, a Niemcy go broniły. Biden zaproponował właśnie Putinowi spotkanie."
+   }
+  ]
+ },
+ "lss2-skazanie-nie-zablokuje-startu-trumpa": {
+  "thesis": "Skazanie nie przeszkodzi Trumpowi formalnie w starcie w wyborach prezydenckich w 2024 r.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trump został właśnie uznany winnym w Nowym Jorku. Konstytucja nie wymienia wyroku karnego jako przeszkody do kandydowania, a Sąd Najwyższy wcześniej w 2024 r. nie pozwolił stanom usunąć go z kart wyborczych."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trump został skazany w Nowym Jorku 30 maja 2024. Prawnicy zgodnie wskazywali, że wyrok skazujący nie odbiera prawa do ubiegania się o prezydenturę."
+   }
+  ]
+ },
+ "lss2-trump-bez-wyroku-przed-wyborami": {
+  "thesis": "Ostateczny wyrok w sprawie karnej Trumpa raczej nie zapadnie przed wyborami 5 listopada 2024 r.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "srednia",
+    "priorContext": "Ława przysięgłych w Nowym Jorku uznała Trumpa winnym, a ogłoszenie kary zaplanowano na lipiec. Obrona zapowiadała apelacje, które zwykle trwają wiele miesięcy."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po werdykcie z 30 maja 2024 ogłoszenie kary wyznaczono na 11 lipca, a obrona zapowiadała apelację. Pozostałe sprawy karne były opóźnione."
+   }
+  ]
+ },
+ "lss2-trump-wraca-do-bialego-domu": {
+  "thesis": "Donald Trump bardzo prawdopodobnie zostanie ponownie prezydentem USA po wyborach 2024 r.",
+  "rundy": [
+   {
+    "prior": 0.55,
+    "priorConfidence": "srednia",
+    "priorContext": "Sondaże krajowe były wyrównane z lekką przewagą Trumpa, który prowadził w większości stanów wahających się. Właśnie zapadł wobec niego werdykt winy w Nowym Jorku."
+   },
+   {
+    "prior": 0.53,
+    "priorConfidence": "wysoka",
+    "priorContext": "Dwa dni wcześniej nowojorska ława przysięgłych uznała Trumpa za winnego. Sondaże pokazywały wyrównany wyścig z Bidenem, z lekką przewagą Trumpa w części stanów wahających się."
+   }
+  ]
+ },
+ "lss2-usa-ograniczaja-obecnosc-w-europie": {
+  "thesis": "USA będą ograniczać wysuniętą obecność wojskową w Europie, koncentrując się na zachodniej półkuli.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2025 r. administracja Trumpa opublikowała strategię stawiającą na zachodnią półkulę i zmniejszyła rotację wojsk w Rumunii. Kongres przyjął przepisy utrudniające głębokie redukcje w Europie."
+   },
+   {
+    "prior": 0.74,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2025 administracja USA ogłosiła strategię dającą pierwszeństwo półkuli zachodniej. Wcześniej jesienią ograniczono rotację wojsk w Rumunii, a ustawa obronna stawiała progi dla redukcji."
+   }
+  ]
+ },
+ "lss2-usa-szukaja-porozumienia-z-rosja": {
+  "thesis": "Jeśli USA zaangażują się w wielką wojnę z Iranem po stronie Izraela, będą chciały porozumieć się z Rosją.",
+  "rundy": [
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "Administracja Bidena wspierała Ukrainę i nie prowadziła rozmów z Kremlem. Trump zapowiadał szybkie zakończenie wojny, a napięcia z Iranem po kwietniowej wymianie ciosów były wysokie."
+   },
+   {
+    "prior": 0.38,
+    "priorConfidence": "niska",
+    "priorContext": "USA wspierały jednocześnie Ukrainę i Izrael, a stosunki z Rosją były niemal zamrożone. Trump jako kandydat zapowiadał szybkie zakończenie wojny na Ukrainie."
+   }
+  ]
+ },
+ "lss2-wojna-bliskowschodnia-uderzy-w-chiny": {
+  "thesis": "Wielka wojna na Bliskim Wschodzie mocno uderzy w Chiny i ich eksport, a przez to w gospodarkę Europy.",
+  "rundy": [
+   {
+    "prior": 0.35,
+    "priorConfidence": "niska",
+    "priorContext": "Trwała wojna w Strefie Gazy i napięcia z Iranem, Huti atakowali statki na Morzu Czerwonym. Chiny były największym importerem ropy, w dużej części z Zatoki Perskiej."
+   },
+   {
+    "prior": 0.57,
+    "priorConfidence": "niska",
+    "priorContext": "Trwała wojna w Gazie, Huti atakowali żeglugę na Morzu Czerwonym, a w kwietniu 2024 Iran i Izrael wymieniły bezpośrednie ciosy. Chiny były dużym odbiorcą ropy z Zatoki i opierały wzrost na eksporcie."
+   }
+  ]
+ },
+ "lss2-wojna-z-iranem-da-przewage-rosji": {
+  "thesis": "Wielka wojna z udziałem Iranu na Bliskim Wschodzie dałaby Rosji bardzo dużą przewagę w Europie Środkowo-Wschodniej, bo odciągnęłaby uwagę USA i świata i podbiła ceny ropy i gazu.",
+  "rundy": [
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "Trwała wojna na Ukrainie, Iran dostarczał Rosji drony, a rozmowy nuklearne utknęły. Zachód koncentrował pomoc wojskową na Ukrainie."
+   },
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "Rosja po nieudanej pierwszej fazie inwazji i utracie części zdobyczy prowadziła wojnę na wyczerpanie. Zachód wprowadzał pułap cenowy na rosyjską ropę, a w Iranie trwały protesty."
+   }
+  ]
+ },
+ "lss2-wojna-z-iranem-po-wygranej-trumpa": {
+  "thesis": "Jeśli Trump wygra wybory w 2024 r., można spodziewać się wielkiej wojny na Bliskim Wschodzie z udziałem Iranu.",
+  "rundy": [
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "W kwietniu 2024 r. Iran i Izrael po raz pierwszy zaatakowały się bezpośrednio, po czym eskalacja wygasła. Trump zapowiadał kończenie wojen, ale był twardy wobec Iranu."
+   },
+   {
+    "prior": 0.18,
+    "priorConfidence": "srednia",
+    "priorContext": "W kwietniu 2024 Iran i Izrael po raz pierwszy zaatakowały się bezpośrednio, ale obie strony ograniczyły eskalację. Trump zapowiadał przywrócenie pokoju i twardość wobec Iranu."
+   }
+  ]
  }
 }
