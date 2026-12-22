@@ -1,0 +1,904 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "jws-zdobycie-swatowego-i-dalsze-natarcie",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "lss11-moskwa-naciski-porty-baltyckie": {
+   "person": "leszek-sykulski",
+   "thesis": "Pod naciskiem Moskwy Białoruś będzie rezygnować z wysyłki także innych towarów, nie tylko paliw, przez porty państw bałtyckich.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "1 lutego 2022 r. Litwa wstrzymała tranzyt białoruskiego potasu, a Mińsk przekierował go z Kłajpedy do portów rosyjskich. W I połowie 2023 r. przez porty Rosji przeszło ok. 6 mln ton białoruskich ładunków wobec 1,5 mln ton rok wcześniej. Bezpośrednią przyczyną były sankcje i decyzja Litwy.",
+   "outcomeDate": "2022-02-01",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Belarus diverts potash supplies from Lithuania to Russia, says PM",
+     "url": "https://investing.com/news/stock-market-news/belarus-diverts-potash-supplies-from-lithuania-to-russia-says-pm-2754436"
+    },
+    {
+     "title": "Белоруссия в I полугодии увеличила перевалку грузов через порты РФ в 4 раза",
+     "url": "https://www.interfax.ru/world/912087"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2021 r. Rosja i Białoruś umówiły się na przeładunek paliw przez porty rosyjskie, ale potas nadal szedł przez Kłajpedę, a przepustowość rosyjskich portów dla niego była ograniczona.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wstrzymaniu przez Litwę tranzytu Białoruś przekierowała potas z Kłajpedy (wcześniej ok. 12,5 mln ton rocznie) do portów rosyjskich.",
+      "data": "2022-02-01",
+      "url": "https://investing.com/news/stock-market-news/belarus-diverts-potash-supplies-from-lithuania-to-russia-says-pm-2754436",
+      "title": "Belarus diverts potash supplies from Lithuania to Russia, says PM"
+     },
+     {
+      "fakt": "W I połowie 2023 r. Białoruś przeładowała w portach Rosji ok. 6 mln ton towarów wobec 1,5 mln ton rok wcześniej; ok. 97% to nawozy, ropa i produkty naftowe.",
+      "data": "2023-07-18",
+      "url": "https://www.interfax.ru/world/912087",
+      "title": "Белоруссия в I полугодии увеличила перевалку грузов через порты РФ в 4 раза"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał to ze sporem z Litwą i naciskiem Moskwy; przesądziły jednak sankcje i wstrzymanie tranzytu przez Litwę, a samego nacisku Rosji nie udało się udokumentować."
+    }
+   }
+  },
+  "lss11-integracja-bialorusi-z-rosja-coraz-scislejsza": {
+   "person": "leszek-sykulski",
+   "thesis": "Integracja Białorusi z Rosją będzie coraz ściślejsza.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "4 listopada 2021 r. Putin i Łukaszenka przyjęli 28 programów integracyjnych, a 6 grudnia 2024 r. podpisali w Mińsku pakiet dziesięciu porozumień, w tym o wzajemnych gwarancjach bezpieczeństwa. Związki obu państw wyraźnie się zacieśniły, choć jest to proces bez ustalonego końca.",
+   "outcomeDate": "2024-12-06",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin and Lukashenko approve 28 'union programs' for integrating Russia and Belarus",
+     "url": "https://meduza.io/en/news/2021/11/04/putin-and-lukashenko-approve-28-union-programs-for-integrating-russia-and-belarus"
+    },
+    {
+     "title": "Security above all: A revised Belarus–Russia alliance",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2024-12-09/security-above-all-a-revised-belarus-russia-alliance"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2021 r., po stłumieniu protestów i przymusowym lądowaniu samolotu Ryanair, Łukaszenka był izolowany na Zachodzie i zależny od Rosji, więc powszechnie oczekiwano dalszego zbliżenia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Putin i Łukaszenka podpisali pakiet 28 programów integracyjnych Państwa Związkowego oraz przyjęli zaktualizowaną doktrynę wojskową.",
+      "data": "2021-11-04",
+      "url": "https://meduza.io/en/news/2021/11/04/putin-and-lukashenko-approve-28-union-programs-for-integrating-russia-and-belarus",
+      "title": "Putin and Lukashenko approve 28 'union programs' for integrating Russia and Belarus"
+     },
+     {
+      "fakt": "W Mińsku podpisano dziesięć porozumień, w tym o wzajemnych gwarancjach bezpieczeństwa i koncepcję bezpieczeństwa Państwa Związkowego.",
+      "data": "2024-12-06",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2024-12-09/security-above-all-a-revised-belarus-russia-alliance",
+      "title": "Security above all: A revised Belarus–Russia alliance"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na rosnące uzależnienie Mińska od Moskwy po zerwaniu z Zachodem, a kolejne porozumienia były zawierane właśnie w warunkach tej izolacji."
+    }
+   }
+  },
+  "lss11-zeznania-protasiewicza-uderza-w-polske": {
+   "person": "leszek-sykulski",
+   "thesis": "Zeznania Romana Protasiewicza mocno uderzą w Polskę, przede wszystkim jako materiał w wojnie informacyjnej przeciwko niej.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "3 czerwca 2021 r. białoruska telewizja państwowa wyemitowała wywiad z zatrzymanym Protasiewiczem, w którym twierdził on m.in., że polski rząd przekazał białoruskim organizacjom ok. 50 mln zł. Słowa te zostały więc użyte przeciwko Polsce, ale uznawano je za wymuszone i nie udało się znaleźć danych o tym, że wyrządziły Polsce poważne szkody.",
+   "outcomeDate": "2021-06-03",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Білоруські пропагандисти опублікували «інтерв’ю» з Романом Протасевичем",
+     "url": "https://zaxid.net/roman_protasevich_dav_intervyu_biloruskim_propagandistam_n1520015"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "niska",
+   "priorContext": "W dniu po zatrzymaniu Protasiewicza spodziewano się wymuszonych zeznań w państwowej telewizji, ale nie było podstaw, by oczekiwać, że poważnie zaszkodzą Polsce.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W wywiadzie dla państwowej telewizji ONT Protasiewicz twierdził, że polski rząd przekazał białoruskim organizacjom ok. 50 mln zł, a premier osobiście do nich przychodził; twierdzeń tych nie zweryfikowano.",
+      "data": "2021-06-03",
+      "url": "https://zaxid.net/roman_protasevich_dav_intervyu_biloruskim_propagandistam_n1520015",
+      "title": "Білоруські пропагандисти опублікували «інтерв’ю» з Романом Протасевичем"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na wykorzystanie zeznań w walce informacyjnej i to nastąpiło, natomiast ujawnienia działań służb NATO nie udało się potwierdzić."
+    }
+   }
+  },
+  "lss11-zeznania-protasiewicza-w-walce-informacyjnej": {
+   "person": "leszek-sykulski",
+   "thesis": "Zeznania Protasiewicza zostaną wykorzystane przede wszystkim medialnie w walce psychologiczno-informacyjnej przeciwko Polsce.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "3 czerwca 2021 r. białoruska telewizja państwowa wyemitowała wywiad, w którym Protasiewicz mówił m.in., że Polsce i Litwie zależy na wspieraniu protestów; 14 czerwca pokazano go na konferencji MSZ. Zeznania posłużyły głównie przekazowi medialnemu.",
+   "outcomeDate": "2021-06",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Protasevich appears on state TV interview and praises Lukashenko’s “balls of steel”",
+     "url": "https://www.intellinews.com/protasevich-appears-on-state-tv-interview-and-praises-lukashenko-s-balls-of-steel-212323/"
+    },
+    {
+     "title": "Belarus: What Did Roman Protasevich’s Interview Reveal?",
+     "url": "https://jamestown.org/belarus-what-did-roman-protasevichs-interview-reveal/"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2021 r. po zatrzymaniu Protasiewicza powszechnie spodziewano się wymuszonych zeznań w państwowych mediach, a Mińsk już wcześniej oskarżał Polskę o wspieranie opozycji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W wywiadzie dla białoruskiej telewizji państwowej Protasiewicz twierdził, że Polska i Litwa mają interes we wspieraniu protestów, powtarzając linię władz.",
+      "data": "2021-06-03",
+      "url": "https://www.intellinews.com/protasevich-appears-on-state-tv-interview-and-praises-lukashenko-s-balls-of-steel-212323/",
+      "title": "Protasevich appears on state TV interview and praises Lukashenko’s “balls of steel”"
+     },
+     {
+      "fakt": "Wśród ujawnień z wywiadu znalazły się m.in. budżet Białoruskiego Domu w Warszawie i koszt wynajmu mieszkania Pawła Łatuszki w Polsce.",
+      "data": "2021-06-07",
+      "url": "https://jamestown.org/belarus-what-did-roman-protasevichs-interview-reveal/",
+      "title": "Belarus: What Did Roman Protasevich’s Interview Reveal?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał, że białoruskie i rosyjskie służby użyją zeznań w walce informacyjnej; emisja w państwowej telewizji to potwierdza."
+    }
+   }
+  },
+  "lss11-operacje-przeciw-polsce-z-uzyciem-bialorusi": {
+   "person": "leszek-sykulski",
+   "thesis": "Polska stanie się celem silnego nacisku w postaci całego szeregu operacji prowadzonych przeciwko niej z wykorzystaniem Białorusi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od lata 2021 r. Białoruś przepychała migrantów na granicę z Polską, co wywołało kryzys i stan wyjątkowy. Nacisk trwał latami: od stycznia do połowy września 2023 r. zanotowano 17 868 prób przekroczenia granicy.",
+   "outcomeDate": "2021",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "“Die Here or Go to Poland”: Belarus’ and Poland’s Shared Responsibility for Border Abuses",
+     "url": "https://www.hrw.org/report/2021/11/24/die-here-or-go-poland/belarus-and-polands-shared-responsibility-border-abuses"
+    },
+    {
+     "title": "Polish border guard report shows scale of migrant pressure from Belarus",
+     "url": "https://notesfrompoland.com/2024/01/02/polish-border-guard-report-shows-scale-of-migrant-crisis-from-belarus/"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2021 r. Łukaszenka groził, że przestanie zatrzymywać migrantów zmierzających do UE, a stosunki z Polską były bardzo napięte.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od stycznia do listopada 2021 r. polskie media odnotowały ponad 30 tys. prób przekroczenia granicy z Białorusi; HRW opisała przepychanie migrantów przez białoruskich strażników, a Polska wprowadziła stan wyjątkowy w 183 miejscowościach.",
+      "data": "2021-11-24",
+      "url": "https://www.hrw.org/report/2021/11/24/die-here-or-go-poland/belarus-and-polands-shared-responsibility-border-abuses",
+      "title": "“Die Here or Go to Poland”: Belarus’ and Poland’s Shared Responsibility for Border Abuses"
+     },
+     {
+      "fakt": "Od 1 stycznia do 17 września 2023 r. zanotowano 17 868 prób nielegalnego przekroczenia granicy polsko-białoruskiej wobec 8 299 rok wcześniej.",
+      "data": "2024-01-02",
+      "url": "https://notesfrompoland.com/2024/01/02/polish-border-guard-report-shows-scale-of-migrant-crisis-from-belarus/",
+      "title": "Polish border guard report shows scale of migrant pressure from Belarus"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor widział w Białorusi bufor i narzędzie rosyjskich służb; wrogie działania z jej terytorium nastąpiły, a rozmiar kierowania nimi przez Rosję nie wynika z przytoczonych danych."
+    }
+   }
+  },
+  "lss11-eskalacja-napiecia-polska-bialorus": {
+   "person": "leszek-sykulski",
+   "thesis": "W najbliższym czasie nastąpi eskalacja napięcia w relacjach polsko-białoruskich.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Już latem 2021 r. wybuchł kryzys na granicy: Białoruś kierowała na nią migrantów, a Polska 2 września wprowadziła stan wyjątkowy. Do listopada odnotowano ponad 30 tys. prób przekroczenia granicy.",
+   "outcomeDate": "2021-09-02",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "“Die Here or Go to Poland”: Belarus’ and Poland’s Shared Responsibility for Border Abuses",
+     "url": "https://www.hrw.org/report/2021/11/24/die-here-or-go-poland/belarus-and-polands-shared-responsibility-border-abuses"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2021 r., po zatrzymaniu działaczy polskiej mniejszości i przymusowym lądowaniu samolotu z Protasiewiczem, stosunki były bardzo złe i oczekiwano dalszych napięć.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od stycznia do listopada 2021 r. polskie media odnotowały ponad 30 tys. prób przekroczenia granicy z Białorusi; HRW opisała przepychanie migrantów przez białoruskich strażników, a Polska wprowadziła stan wyjątkowy w 183 miejscowościach.",
+      "data": "2021-11-24",
+      "url": "https://www.hrw.org/report/2021/11/24/die-here-or-go-poland/belarus-and-polands-shared-responsibility-border-abuses",
+      "title": "“Die Here or Go to Poland”: Belarus’ and Poland’s Shared Responsibility for Border Abuses"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał Białoruś jako narzędzie rosyjskiego nacisku na Polskę; kryzys graniczny potwierdził wrogie działania Mińska, choć sama rola Rosji nie jest tu rozstrzygana."
+    }
+   }
+  },
+  "lss11-niemcy-zbrojenia-na-wielka-skale": {
+   "person": "leszek-sykulski",
+   "thesis": "Niemcy będą się zbroić na wielką skalę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "5 grudnia 2025 r. Bundestag przyjął ustawę o nowej służbie wojskowej z celem do 260 tys. żołnierzy (z 183 tys.). 27 listopada 2026 r. uchwalił budżet na 2027 r., w którym regularne wydatki obronne rosną z ok. 82,7 mld do 109,7 mld euro, a z funduszem specjalnym sięgają prawie 140 mld euro.",
+   "outcomeDate": "2026-11-27",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "German Bundestag approves record 2027 budget as borrowing hits €210bn",
+     "url": "https://www.euronews.com/2026/11/27/german-bundestag-approves-record-2027-budget-as-borrowing-hits-210bn"
+    },
+    {
+     "title": "German parliament backs controversial military service law amid Russian threat",
+     "url": "https://www.thestar.com.my/news/world/2025/12/05/german-parliament-backs-controversial-military-service-law-amid-russian-threat"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2025 r. Niemcy poluzowały hamulec zadłużenia dla wydatków obronnych, a w czerwcu NATO przyjęło cel 5% PKB; duży wzrost zbrojeń był już zapowiedziany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Bundestag przyjął budżet na 2027 r.: regularny budżet obronny rośnie z ok. 82,7 mld do 109,7 mld euro, plus 29,6 mld euro z funduszu specjalnego.",
+      "data": "2026-11-27",
+      "url": "https://www.euronews.com/2026/11/27/german-bundestag-approves-record-2027-budget-as-borrowing-hits-210bn",
+      "title": "German Bundestag approves record 2027 budget as borrowing hits €210bn"
+     },
+     {
+      "fakt": "Bundestag przyjął ustawę o służbie wojskowej z celem do 260 tys. żołnierzy zawodowych (z 183 tys.) i co najmniej 200 tys. rezerwistów do 2035 r.",
+      "data": "2025-12-05",
+      "url": "https://www.thestar.com.my/news/world/2025/12/05/german-parliament-backs-controversial-military-service-law-amid-russian-threat",
+      "title": "German parliament backs controversial military service law amid Russian threat"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss11-opoznienie-baltic-pipe": {
+   "person": "leszek-sykulski",
+   "thesis": "Gazociąg Baltic Pipe będzie opóźniony.",
+   "outcome": "chybiona",
+   "outcomeNote": "Przesył gazociągiem ruszył zgodnie z planem na jesień 2022 r. w ograniczonym zakresie, a pełną przepustowość osiągnął 30 listopada 2022 r., czyli miesiąc przed terminem 1 stycznia 2023 r. ogłaszanym w grudniu 2021 r. Wcześniejsze przesunięcie o trzy miesiące, po uchyleniu duńskiego pozwolenia, ogłoszono już w czerwcu 2021 r., przed tą wypowiedzią.",
+   "outcomeDate": "2022-11-30",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Baltic Pipe will be three months late: operator",
+     "url": "https://naturalgasworld.com/baltic-pipe-will-be-three-months-late-operator-89432"
+    },
+    {
+     "title": "8 weeks public hearing started for Baltic Pipe environmental permit",
+     "url": "https://en.energinet.dk/About-our-news/News/2021/12/21/8-WEEKS-PUBLIC-HEARING-STARTED-FOR-BALTIC-PIPE-ENVIRONMENTAL-PERMIT"
+    },
+    {
+     "title": "New gas pipeline begins full service to Europe",
+     "url": "https://www.upi.com/Top_News/World-News/2022/11/30/New-gas-pipeline-begins-full-service-to-Europe/2831669823450/"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2021 r. budowa części duńskich odcinków była wstrzymana po uchyleniu pozwolenia, operator zapowiadał częściowe uruchomienie w październiku 2022 r. i pełne z końcem roku, więc dalsze poślizgi były możliwe.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "21 czerwca 2021 r. operator Energinet zapowiedział trzymiesięczne opóźnienie: większość przepustowości od października 2022 r., pełna pod koniec 2022 r.",
+      "data": "2021-06-21",
+      "url": "https://naturalgasworld.com/baltic-pipe-will-be-three-months-late-operator-89432",
+      "title": "Baltic Pipe will be three months late: operator"
+     },
+     {
+      "fakt": "W grudniu 2021 r. harmonogram przewidywał częściowe uruchomienie 1 października 2022 r. i pełne 1 stycznia 2023 r.",
+      "data": "2021-12-21",
+      "url": "https://en.energinet.dk/About-our-news/News/2021/12/21/8-WEEKS-PUBLIC-HEARING-STARTED-FOR-BALTIC-PIPE-ENVIRONMENTAL-PERMIT",
+      "title": "8 weeks public hearing started for Baltic Pipe environmental permit"
+     },
+     {
+      "fakt": "30 listopada 2022 r. Baltic Pipe zaczął działać z pełną przepustowością.",
+      "data": "2022-11-30",
+      "url": "https://www.upi.com/Top_News/World-News/2022/11/30/New-gas-pipeline-begins-full-service-to-Europe/2831669823450/",
+      "title": "New gas pipeline begins full service to Europe"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazywał m.in. na norweskie złoża i politykę Norwegii, a te nie opóźniły uruchomienia gazociągu."
+    }
+   }
+  },
+  "lss11-eurosceptycy-umocnia-sie-we-francji": {
+   "person": "leszek-sykulski",
+   "thesis": "Siły eurosceptyczne we Francji umocnią się w najbliższych wyborach prezydenckich.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2022 r. Marine Le Pen zdobyła 23,15% w pierwszej turze i 41,45% w drugiej, wobec 21,3% i 33,9% w 2017 r. Dodatkowo eurosceptyk Éric Zemmour dostał 7,07%.",
+   "outcomeDate": "2022-04-24",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "2022 French presidential election - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2022_French_presidential_election"
+    },
+    {
+     "title": "2017 French presidential election - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2017_French_presidential_election"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Jesienią 2021 r. sondaże dawały Le Pen i Zemmourowi łącznie około 30% lub więcej, a druga tura z udziałem skrajnej prawicy była bardzo prawdopodobna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2022 r. Le Pen uzyskała 23,15% w pierwszej i 41,45% w drugiej turze (2017: 21,3% i 33,9%), Zemmour 7,07%, Mélenchon 21,95% (2017: 19,5%).",
+      "data": "2022-04-24",
+      "url": "https://en.wikipedia.org/wiki/2022_French_presidential_election",
+      "title": "2022 French presidential election - Wikipedia"
+     },
+     {
+      "fakt": "W drugiej turze 2017 r. Le Pen dostała 33,90%, a Macron 66,10%.",
+      "data": "2017-05-07",
+      "url": "https://en.wikipedia.org/wiki/2017_French_presidential_election",
+      "title": "2017 French presidential election - Wikipedia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss11-federacja-europejska-nie-powstanie-szybko": {
+   "person": "leszek-sykulski",
+   "thesis": "Budowa federalnego państwa europejskiego nie nastąpi szybko; to perspektywa najwcześniej 10–15 lat.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po pięciu latach federacji europejskiej nie ma. Parlament Europejski w listopadzie 2023 r. zaproponował zmianę traktatów, ale w 2026 r. reformy nadal nie ruszyły, a Komisja zapowiadała skupienie się na tym, co można zrobić już teraz. Pełne 10 lat jeszcze nie minęło.",
+   "outcomeDate": "2026",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Proposals of the European Parliament for the amendment of the Treaties",
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1767191"
+    },
+    {
+     "title": "Follow-up to the European Parliament non-legislative resolution on the institutional consequences of the EU enlargement negotiations",
+     "url": "https://data.europarl.europa.eu/distribution/doc/SP-2026-05-11-TA-10-2025-0247_en.pdf"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2021 r. żaden rząd nie miał planu utworzenia państwa federalnego w krótkim czasie, a zmiana traktatów wymagała jednomyślności.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Parlament Europejski niewielką większością (291 do 274) przyjął propozycje zmian traktatów i wezwał Radę Europejską do zwołania Konwentu.",
+      "data": "2023-11-22",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1767191",
+      "title": "Proposals of the European Parliament for the amendment of the Treaties"
+     },
+     {
+      "fakt": "W odpowiedzi na rezolucję Parlamentu Komisja zapowiedziała skupienie się przede wszystkim na tym, co można zrobić już teraz, w ramach prac nad reformami wewnętrznymi.",
+      "data": "2026-04-20",
+      "url": "https://data.europarl.europa.eu/distribution/doc/SP-2026-05-11-TA-10-2025-0247_en.pdf",
+      "title": "Follow-up to the European Parliament non-legislative resolution on the institutional consequences of the EU enlargement negotiations"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss11-problemy-z-zaopatrzeniem-beda-wieksze": {
+   "person": "leszek-sykulski",
+   "thesis": "Problemy z ciągami logistycznymi i zaopatrzeniem będą niedługo jeszcze większe.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wskaźnik napięć w globalnych łańcuchach dostaw nowojorskiego banku Rezerwy Federalnej osiągnął szczyt w grudniu 2021 r., dwa miesiące po wypowiedzi. Po poprawie na początku 2022 r. w kwietniu sytuacja znów się pogorszyła.",
+   "outcomeDate": "2021-12",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Global Supply Chain Pressure Index: March 2022 Update",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2022/03/global-supply-chain-pressure-index-march-2022-update/"
+    },
+    {
+     "title": "Global Supply Chain Pressure Index: May 2022 Update",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2022/05/global-supply-chain-pressure-index-may-2022-update"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2021 r. zatory w portach i braki komponentów były powszechnie odczuwane, a oceny, czy szczyt już blisko, były podzielone.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według danych z marca 2022 r. napięcia w globalnych łańcuchach dostaw osiągnęły szczyt w grudniu 2021 r.",
+      "data": "2022-03-03",
+      "url": "https://libertystreeteconomics.newyorkfed.org/2022/03/global-supply-chain-pressure-index-march-2022-update/",
+      "title": "Global Supply Chain Pressure Index: March 2022 Update"
+     },
+     {
+      "fakt": "W kwietniu 2022 r. wskaźnik wskazał na ponowne pogorszenie i nowe napięcia w łańcuchach dostaw.",
+      "data": "2022-05-18",
+      "url": "https://libertystreeteconomics.newyorkfed.org/2022/05/global-supply-chain-pressure-index-may-2022-update",
+      "title": "Global Supply Chain Pressure Index: May 2022 Update"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss11-konflikt-nato-izrael-malo-prawdopodobny": {
+   "person": "leszek-sykulski",
+   "thesis": "Konflikt zbrojny NATO z Izraelem jest bardzo mało prawdopodobny z powodu proizraelskiej postawy Trumpa i jego otoczenia.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do 23 grudnia 2026 r. do konfliktu zbrojnego NATO z Izraelem nie doszło. Napięcie izraelsko-tureckie jednak trwa: 18 sierpnia 2026 r. Izrael zbombardował bazę w Syrii, by nie weszli do niej żołnierze tureccy, co potępiły Turcja i specjalny wysłannik USA.",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Israel attacks airbase in Syria's Idlib as US, Turkiye slam 'escalation'",
+     "url": "https://www.aljazeera.com/amp/news/2026/8/18/eight-air-strikes-hit-airbase-in-syrias-idlib"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "We wrześniu 2025 r., po izraelskim ataku na Katar, spekulowano o napięciach z Turcją, ale bezpośredniej wojny Izraela z NATO praktycznie nikt nie przewidywał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Izrael zbombardował bazę Abu al-Duhur w Syrii, by zapobiec rozmieszczeniu tam wojsk tureckich; Turcja i wysłannik USA skrytykowali atak.",
+      "data": "2026-08-18",
+      "url": "https://www.aljazeera.com/amp/news/2026/8/18/eight-air-strikes-hit-airbase-in-syrias-idlib",
+      "title": "Israel attacks airbase in Syria's Idlib as US, Turkiye slam 'escalation'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss11-iran-nie-porzuci-cywilnego-programu-nuklearnego": {
+   "person": "leszek-sykulski",
+   "thesis": "Iran nie wyrzeknie się swojego cywilnego programu nuklearnego.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Iran nie zrezygnował z programu mimo nalotów w 2025 r. i wojny rozpoczętej 28 lutego 2026 r. Jeszcze 8 grudnia 2026 r. władze powtórzyły, że nie rozmontują programu ani nie oddadzą prawa do wzbogacania uranu w celach pokojowych. Spór z USA pozostaje nierozwiązany.",
+   "outcomeDate": "2026-12-08",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Iran reaffirms nuclear red lines amid calls for diplomacy | US-Israel war on Iran News | Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2025 r., w czasie wojny Izraela z Iranem, Teheran konsekwentnie odrzucał żądania rezygnacji z programu i wzbogacania, a niemal nikt nie spodziewał się dobrowolnego wyrzeczenia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Irańscy urzędnicy powtórzyli, że Teheran nie rozmontuje programu jądrowego ani nie zrezygnuje z prawa do wzbogacania uranu; po wojnie trwającej od 28 lutego 2026 r. i upadku czerwcowego memorandum spór pozostaje nierozwiązany.",
+      "data": "2026-12-08",
+      "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy",
+      "title": "Iran reaffirms nuclear red lines amid calls for diplomacy | US-Israel war on Iran News | Al Jazeera"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss11-trump-bliski-decyzji-o-ataku-na-iran": {
+   "person": "leszek-sykulski",
+   "thesis": "Trump jest bardzo bliski zdecydowania o ataku na Iran (w najbliższych tygodniach).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Trzy dni później, w nocy z 21 na 22 czerwca 2025 r., USA uderzyły w irańskie obiekty nuklearne w Fordow, Natanz i Isfahanie.",
+   "outcomeDate": "2025-06-22",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "U.S. launches strikes on 3 Iranian nuclear facilities, Trump says",
+     "url": "https://www.cbsnews.com/amp/texas/news/u-s-launches-strikes-iranian-nuclear-facilities-trump-says"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "Od 13 czerwca 2025 r. trwała wojna Izraela z Iranem, Trump zaostrzał retorykę, a Biały Dom mówił o decyzji w ciągu dwóch tygodni; uderzenie uważano za realne, choć niepewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Trump ogłosił amerykańskie uderzenia na trzy irańskie obiekty nuklearne.",
+      "data": "2025-06-22",
+      "url": "https://www.cbsnews.com/amp/texas/news/u-s-launches-strikes-iranian-nuclear-facilities-trump-says",
+      "title": "U.S. launches strikes on 3 Iranian nuclear facilities, Trump says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss11-konflikty-o-podzial-arktyki": {
+   "person": "leszek-sykulski",
+   "thesis": "O podział Arktyki zaczną się konflikty, a obecna współpraca amerykańsko-rosyjska w tej sprawie się skończy.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W marcu 2022 r. USA i pozostali partnerzy zawiesili udział w Radzie Arktycznej kierowanej przez Rosję, a w marcu 2024 r. Rosja odrzuciła amerykańskie roszczenie do około 1 mln km² dna morskiego. Spór pozostaje jednak dyplomatyczny, a do zerwania współpracy doprowadziła wojna w Ukrainie.",
+   "outcomeDate": "2024-03-25",
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "How the Russia-Ukraine War Challenges Arctic Governance",
+     "url": "https://www.cfr.org/articles/how-russia-ukraine-war-challenges-arctic-governance"
+    },
+    {
+     "title": "Russia Rejects U.S. Legal Claim To Arctic Seabed",
+     "url": "https://www.rferl.org/amp/russia-rejects-us-arctic-sea-claim/32877622.html"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "W 2019 r. rywalizacja mocarstw w Arktyce narastała, ale spory o szelf rozpatrywano w procedurach ONZ, a Rada Arktyczna działała z udziałem USA i Rosji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Siedem państw Rady Arktycznej, w tym USA, wstrzymało udział w jej pracach po inwazji Rosji na Ukrainę.",
+      "data": "2022-03-03",
+      "url": "https://www.cfr.org/articles/how-russia-ukraine-war-challenges-arctic-governance",
+      "title": "How the Russia-Ukraine War Challenges Arctic Governance"
+     },
+     {
+      "fakt": "MSZ Rosji odrzuciło amerykańskie roszczenie do około 1 mln km² dna morskiego, zarzucając USA łamanie prawa międzynarodowego.",
+      "data": "2024-03-25",
+      "url": "https://www.rferl.org/amp/russia-rejects-us-arctic-sea-claim/32877622.html",
+      "title": "Russia Rejects U.S. Legal Claim To Arctic Seabed"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał rywalizację o surowce i interesy, a zawieszenie współpracy wynikło przede wszystkim z wojny w Ukrainie."
+    }
+   }
+  },
+  "lss11-chiny-rosja-dalsze-polaczenia-i-wspolpraca": {
+   "person": "leszek-sykulski",
+   "thesis": "Rozbudowa połączeń lądowych na granicy chińsko-rosyjskiej i współpraca obu państw będą kontynuowane w najbliższych latach.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W czerwcu 2022 r. otwarto pierwszy most drogowy przez Amur między Błagowieszczeńskiem a Heihe, a w maju 2026 r. Rosja i Chiny uzgodniły budowę drugiego toru kolejowego Zabajkalsk–Manzhouli. Handel dwustronny przekroczył 200 mld dolarów w 2023 r. i wyniósł 228 mld w 2025 r.",
+   "outcomeDate": "2022-06-10",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Russia and China open cross-border bridge as ties deepen",
+     "url": "https://www.aljazeera.com/news/2022/6/10/russia-and-china-open-cross-border-bridge-as-ties-deepen"
+    },
+    {
+     "title": "Russia and China to Build Second Track of Zabaikalsk – Manzhouli Railway",
+     "url": "https://seanews.ru/en/2026/05/26/en-russia-and-china-to-build-second-track-of-zabaikalsk-manzhouli-railway/"
+    },
+    {
+     "title": "Russia–China trade dips to $228bn in 2025 after years of growth",
+     "url": "https://www.intellinews.com/russia-china-trade-dips-to-228bn-in-2025-after-years-of-growth-425961/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2019 r. stosunki rosyjsko-chińskie zacieśniały się, most Błagowieszczeńsk–Heihe był w budowie, a gazociąg Siła Syberii miał ruszyć w grudniu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 czerwca 2022 r. otwarto most drogowy Błagowieszczeńsk–Heihe przez Amur.",
+      "data": "2022-06-10",
+      "url": "https://www.aljazeera.com/news/2022/6/10/russia-and-china-open-cross-border-bridge-as-ties-deepen",
+      "title": "Russia and China open cross-border bridge as ties deepen"
+     },
+     {
+      "fakt": "W maju 2026 r. Rosja i Chiny uzgodniły budowę drugiego toru na odcinku granicznym Zabajkalsk–Manzhouli.",
+      "data": "2026",
+      "url": "https://seanews.ru/en/2026/05/26/en-russia-and-china-to-build-second-track-of-zabaikalsk-manzhouli-railway/",
+      "title": "Russia and China to Build Second Track of Zabaikalsk – Manzhouli Railway"
+     },
+     {
+      "fakt": "Handel Rosji z Chinami przekroczył 200 mld dolarów w 2023 r. i wyniósł 228 mld dolarów w 2025 r.",
+      "data": "2025",
+      "url": "https://www.intellinews.com/russia-china-trade-dips-to-228bn-in-2025-after-years-of-growth-425961/",
+      "title": "Russia–China trade dips to $228bn in 2025 after years of growth"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na interes chiński jako podstawę dobrej współpracy, a wymiana handlowa i nowe połączenia faktycznie rosły."
+    }
+   }
+  },
+  "lss11-regulacje-wydobycia-z-dna-oceanu-2020": {
+   "person": "leszek-sykulski",
+   "thesis": "W 2020 r. Międzynarodowa Organizacja Dna Morskiego przyjmie regulacje dotyczące wydobycia z dna oceanicznego.",
+   "outcome": "chybiona",
+   "outcomeNote": "Organizacja nie przyjęła kodeksu wydobywczego w 2020 r. Nie zrobiła tego także później: sesja Rady w lipcu 2026 r. znów zakończyła się bez przyjęcia przepisów, a rozmowy odłożono na 2027 r.",
+   "outcomeDate": "2020",
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract",
+     "url": "https://news.mongabay.com/2026/07/un-regulator-delays-deep-sea-mining-rules-but-extends-criticized-exploration-contract/"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2019 r. organizacja sama zakładała ukończenie kodeksu w 2020 r., ale spory o opłaty i ochronę środowiska kazały wątpić w dotrzymanie tego planu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rada ISA na sesji 13–24 lipca 2026 r. nie przyjęła kodeksu wydobywczego; prace trwają od 2014 r. przy wielokrotnie przekraczanych terminach, dalsze negocjacje przełożono na marzec 2027 r.",
+      "data": "2026-07-29",
+      "url": "https://news.mongabay.com/2026/07/un-regulator-delays-deep-sea-mining-rules-but-extends-criticized-exploration-contract/",
+      "title": "UN regulator delays deep-sea mining rules, but extends criticized exploration contract"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss11-podzial-stref-wplywow-w-arktyce": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli w kontekście konfliktu hegemonicznego z Chinami Waszyngton i Moskwa dojdą do porozumienia, w ciągu najbliższych pięciu lat dojdzie do realnego podziału stref wpływów w Arktyce.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem było porozumienie Waszyngtonu z Moskwą, a w ciągu pięciu lat od 2019 r. do niego nie doszło: po inwazji Rosji na Ukrainę w 2022 r. USA i pozostałe państwa arktyczne zawiesiły współpracę z Rosją w Radzie Arktycznej.",
+   "outcomeDate": null,
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "How the Russian Invasion of Ukraine May Impact the Arctic",
+     "url": "https://www.rand.org/pubs/commentary/2022/08/how-the-russian-invasion-of-ukraine-may-impact-the.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po inwazji na Ukrainę Stany Zjednoczone i sześć innych państw arktycznych zawiesiły współpracę z Rosją w Radzie Arktycznej.",
+      "data": "2022-08-22",
+      "url": "https://www.rand.org/pubs/commentary/2022/08/how-the-russian-invasion-of-ukraine-may-impact-the.html",
+      "title": "How the Russian Invasion of Ukraine May Impact the Arctic"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss11-chiny-pierwsze-w-technologii-grafenowej": {
+   "person": "leszek-sykulski",
+   "thesis": "Pierwszeństwo w rozwoju technologii grafenowej przejmą Chińczycy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chiny wyraźnie dominują w grafenie: pochodzi z nich 83,7% rodzin patentowych z lat 2021–2026, a pod koniec 2024 r. miały około 53% światowych mocy produkcji materiałów grafenowych. Sama liczba patentów nie mówi jednak o ich jakości.",
+   "outcomeDate": "2024",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Graphene Patent Landscape: Innovation and Trends (2021–2026)",
+     "url": "https://insights.greyb.com/graphene-patent-landscape/"
+    },
+    {
+     "title": "SunSirs: Graphene's Golden Decade: A New Chapter to Unfold?",
+     "url": "https://www.sunsirs.com/uk/detail_news-28076.html"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2019 r. Chiny już przodowały w liczbie patentów grafenowych i rozbudowywały produkcję, więc utrzymanie przewagi było bardzo prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Udział Chin w patentach grafenowych wzrósł z 78,5% w 2021 r. do 83,2% w 2024 r.; łącznie 83,7% rodzin patentowych z lat 2021–2026.",
+      "data": "2024",
+      "url": "https://insights.greyb.com/graphene-patent-landscape/",
+      "title": "Graphene Patent Landscape: Innovation and Trends (2021–2026)"
+     },
+     {
+      "fakt": "Na koniec 2024 r. moce produkcyjne materiałów grafenowych w Chinach przekraczały 15 tys. ton rocznie, około 53% światowych.",
+      "data": "2024",
+      "url": "https://www.sunsirs.com/uk/detail_news-28076.html",
+      "title": "SunSirs: Graphene's Golden Decade: A New Chapter to Unfold?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na zdolność Chin do masowej produkcji, co potwierdzają dane o mocach; porównanie z przyczynami słabości Polski nie zostało sprawdzone."
+    }
+   }
+  },
+  "lss11-warszawa-bez-sprzeciwu-wobec-towarow-z-ukrainy": {
+   "person": "leszek-sykulski",
+   "thesis": "Politycy w Warszawie nie sprzeciwią się zalewowi towarów ukraińskich i będą realizować wszystkie narzucone dyrektywy.",
+   "outcome": "chybiona",
+   "outcomeNote": "Polska nie zniosła własnego, bezterminowego zakazu importu pszenicy, kukurydzy, rzepaku i słonecznika z Ukrainy, także po wejściu w życie nowej umowy handlowej UE–Ukraina 29 października 2025 r. W lipcu 2026 r. rząd ponownie odmówił jego zniesienia.",
+   "outcomeDate": "2025-10-29",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Weszła w życie nowa umowa handlowa UE-Ukraina",
+     "url": "https://www.gov.pl/web/rolnictwo/weszla-w-zycie-nowa-umowa-handlowa-ueukraina"
+    },
+    {
+     "title": "Ukraine’s closest ally refuses to lift its grain embargo on Ukraine",
+     "url": "https://euromaidanpress.com/2026/07/14/warsaw-refuses-to-lift-its-embargo-on-ukrainian-agricultural-products/"
+    }
+   ],
+   "prior": 0.12,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2024 r. Polska już od ponad roku utrzymywała jednostronny zakaz importu ukraińskich zbóż, a protesty rolników były świeże, więc pełna uległość wydawała się mało prawdopodobna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wejściu w życie nowej umowy UE–Ukraina Polska utrzymała bezterminowy zakaz importu z Ukrainy pszenicy, kukurydzy, rzepaku, słonecznika i części ich przetworów.",
+      "data": "2025-10-29",
+      "url": "https://www.gov.pl/web/rolnictwo/weszla-w-zycie-nowa-umowa-handlowa-ueukraina",
+      "title": "Weszła w życie nowa umowa handlowa UE-Ukraina"
+     },
+     {
+      "fakt": "Wiceminister rolnictwa Adam Nowak ogłosił w Brukseli, że Polska nie widzi możliwości jednostronnego zniesienia zakazu.",
+      "data": "2026-07-14",
+      "url": "https://euromaidanpress.com/2026/07/14/warsaw-refuses-to-lift-its-embargo-on-ukrainian-agricultural-products/",
+      "title": "Ukraine’s closest ally refuses to lift its grain embargo on Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor tłumaczył uległość słabą pozycją Polski, tymczasem rząd utrzymał zakaz mimo stanowiska Unii."
+    }
+   }
+  },
+  "lss11-usa-przerzuca-odpowiedzialnosc-za-ukraine-na-polske": {
+   "person": "leszek-sykulski",
+   "thesis": "Stany Zjednoczone za Trumpa będą chciały przerzucić na Polskę bardzo dużą część odpowiedzialności za utrzymanie państwa ukraińskiego i bezpieczeństwo w regionie, co oznaczać będzie dla Polski potężne problemy.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "USA wyraźnie przerzuciły ciężar pomocy dla Ukrainy na Europę: w lutym 2025 r. zapowiedział to szef Pentagonu, a w 2025 r. amerykańska pomoc wojskowa spadła o 99%, podczas gdy europejska wzrosła o 67%. Nie widać jednak, by szczególnie duża część tego ciężaru spadła na samą Polskę, która w listopadzie 2026 r. odmówiła na razie dalszego finansowania zakupów amerykańskiej broni w programie PURL.",
+   "outcomeDate": "2025",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "US defence chief signals major shift in Ukraine support in first NATO meet",
+     "url": "https://www.aljazeera.com/news/2025/2/12/us-defence-chief-signals-major-shift-in-ukraine-support-in-first-nato-meet"
+    },
+    {
+     "title": "US military aid to Ukraine dropped 99% in 2025, report finds",
+     "url": "https://kyivindependent.com/us-military-aid-to-ukraine-dropped-99-in-2025-report-finds/"
+    },
+    {
+     "title": "Poland will not fund purchase of US weapons for Ukraine: \"We spend a lot on defence\"",
+     "url": "https://www.pravda.com.ua/eng/news/2026/11/14/8062857/"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "srednia",
+   "priorContext": "Po wyborach z listopada 2024 r. powszechnie oczekiwano, że USA będą chciały, by koszty wsparcia Ukrainy przejęła Europa; wskazywanie, że szczególnie dużą część dostanie Polska, było znacznie mniej oczywiste.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "12 lutego 2025 r. sekretarz obrony USA oświadczył, że państwa europejskie muszą zapewnić przytłaczającą część przyszłej pomocy dla Ukrainy.",
+      "data": "2025-02-12",
+      "url": "https://www.aljazeera.com/news/2025/2/12/us-defence-chief-signals-major-shift-in-ukraine-support-in-first-nato-meet",
+      "title": "US defence chief signals major shift in Ukraine support in first NATO meet"
+     },
+     {
+      "fakt": "W 2025 r. amerykańska pomoc wojskowa dla Ukrainy spadła o 99%, a europejska wzrosła o 67%.",
+      "data": "2025",
+      "url": "https://kyivindependent.com/us-military-aid-to-ukraine-dropped-99-in-2025-report-finds/",
+      "title": "US military aid to Ukraine dropped 99% in 2025, report finds"
+     },
+     {
+      "fakt": "Premier Polski oświadczył, że Polska na razie nie będzie finansować zakupów amerykańskiej broni dla Ukrainy w programie PURL, powołując się na wysokie własne wydatki obronne.",
+      "data": "2026-11-14",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/14/8062857/",
+      "title": "Poland will not fund purchase of US weapons for Ukraine: \"We spend a lot on defence\""
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wnioskował z nominacji do nowej administracji; zwrot ku obciążeniu Europy rzeczywiście nastąpił, lecz nie skupił się na Polsce."
+    }
+   }
+  }
+ }
+}

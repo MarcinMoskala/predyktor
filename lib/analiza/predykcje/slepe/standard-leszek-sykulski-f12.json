@@ -1,0 +1,49 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [],
+ "oceny": {
+  "lss12-osadzanie-zbrodni-wojennych-nie-tylko-rosyjskich": {
+   "person": "leszek-sykulski",
+   "thesis": "Prędzej czy później dojdzie do osądzania zbrodni wojennych popełnionych na Ukrainie, i to nie tylko rosyjskich.",
+   "outcome": "otwarta",
+   "outcomeNote": "Wojna i rozliczenia jeszcze trwają. Sądy rosyjskie nadal skazują wziętych do niewoli ukraińskich żołnierzy (np. w marcu 2026 r. pięciu za operację w obwodzie kurskim), ale są to sądy strony konfliktu, a takie wyroki zapadały już wcześniej. W listopadzie 2025 r. w planie pokojowym pojawiła się propozycja pełnej amnestii dla wszystkich stron, która nie przesądziła jeszcze niczego.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia sentences 5 Ukrainian POWs to 15–18 years over 2024 Kursk incursion",
+     "url": "https://kyivindependent.com/russia-sentences-5-ukrainian-pows-to-15-18-years-over-2024-kursk-incursion"
+    },
+    {
+     "title": "Why a Ukraine-Russia Amnesty Would Violate Geneva Convention Obligations",
+     "url": "https://www.justsecurity.org/126637/ukraine-russia-amnesty-geneva-convention/"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "W grudniu 2024 r. trwały ukraińskie procesy Rosjan i rosyjskie procesy ukraińskich jeńców, a MTK ścigał Rosjan; bezstronne osądzenie sprawców po stronie ukraińskiej lub zachodniej wydawało się znacznie mniej prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "13 marca 2026 r. rosyjski Komitet Śledczy ogłosił wyroki 15–18 lat dla pięciu ukraińskich jeńców za udział w operacji w obwodzie kurskim.",
+      "data": "2026-03-13",
+      "url": "https://kyivindependent.com/russia-sentences-5-ukrainian-pows-to-15-18-years-over-2024-kursk-incursion",
+      "title": "Russia sentences 5 Ukrainian POWs to 15–18 years over 2024 Kursk incursion"
+     },
+     {
+      "fakt": "Pierwotny 28-punktowy plan pokojowy z listopada 2025 r. przewidywał w punkcie 26 pełną amnestię dla wszystkich stron za działania w czasie wojny.",
+      "data": "2025",
+      "url": "https://www.justsecurity.org/126637/ukraine-russia-amnesty-geneva-convention/",
+      "title": "Why a Ukraine-Russia Amnesty Would Violate Geneva Convention Obligations"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}
