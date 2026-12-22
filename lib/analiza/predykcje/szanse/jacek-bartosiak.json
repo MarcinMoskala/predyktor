@@ -1113,14 +1113,14 @@
   "thesis": "Wieloletni zastój NASA właśnie się kończy.",
   "rundy": [
    {
-    "prior": 0.76,
+    "prior": 0.82,
     "priorConfidence": "srednia",
-    "priorContext": "Po zakończeniu programu wahadłowców NASA przez lata kupowała miejsca w rosyjskich statkach, lecz od 2020 r. wysyłała astronautów także statkami Crew Dragon. W lotach załogowych istniały zatem namacalne oznaki ożywienia, podczas gdy w misjach robotycznych trudno było mówić o wcześniejszym zastoju."
+    "priorContext": "W 2020 r. Crew Dragon przywrócił załogowe starty z USA, a program Artemis zakładał powrót na Księżyc. Nowa administracja miała dopiero objąć urząd."
    },
    {
-    "prior": 0.85,
-    "priorConfidence": "srednia",
-    "priorContext": "We wrześniu 2021 r. NASA miała program Artemis, korzystała już z komercyjnych lotów załogowych i prowadziła misję Perseverance."
+    "prior": 0.88,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2020 roku po dziewięciu latach wznowiono załogowe loty z terytorium USA, a NASA prowadziła program powrotu na Księżyc. Czekano jeszcze na stanowisko nowej administracji."
    }
   ]
  },
@@ -2373,14 +2373,14 @@
   "thesis": "Starship zapewni tani, wielorazowy transport na orbitę i zmieni gospodarkę/pole walki.",
   "rundy": [
    {
-    "prior": 0.35,
+    "prior": 0.6,
     "priorConfidence": "niska",
-    "priorContext": "Pod koniec lutego 2021 r. prototypy SN8 i SN9 wykonały loty atmosferyczne, oba zakończone zniszczeniem przy lądowaniu. Pełny zestaw Starship i Super Heavy nie odbył jeszcze lotu orbitalnego, a spodziewane oszczędności zależały od wielokrotnego użycia obu stopni."
+    "priorContext": "W grudniu 2020 r. prototyp Starship SN8 wykonał lot na kilkanaście kilometrów zakończony rozbiciem przy lądowaniu. Rakieta nie była jeszcze na orbicie."
    },
    {
-    "prior": 0.75,
-    "priorConfidence": "srednia",
-    "priorContext": "W lutym 2021 r. prototypy Starship wykonywały próbne loty zakończone eksplozjami, a SpaceX regularnie odzyskiwał pierwsze stopnie Falcona 9."
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "Pod koniec 2020 roku prototyp Starshipa wykonał pierwszy lot na większą wysokość, zakończony rozbiciem przy lądowaniu. SpaceX rutynowo odzyskiwała już pierwsze stopnie Falcona 9, ale Starship był dopiero na wczesnym etapie."
    }
   ]
  },
@@ -2628,14 +2628,14 @@
   "thesis": "USA nie zawrócą z rozbudowy sił kosmicznych i będą ich potrzebować do utrzymania supremacji.",
   "rundy": [
    {
-    "prior": 0.89,
+    "prior": 0.97,
     "priorConfidence": "wysoka",
-    "priorContext": "Utworzone w 2019 r. US Space Force przejmowały istniejące zadania kosmiczne, a administracja Bidena publicznie poparła tę formację. Amerykańskie wojsko od lat wykorzystywało satelity w działaniach na całym świecie."
+    "priorContext": "W grudniu 2019 r. powstały Siły Kosmiczne USA z poparciem Kongresu. Po wyborach 2020 nie zapowiadano ich rozwiązania, a rywalizacja z Chinami w kosmosie narastała."
    },
    {
     "prior": 0.97,
     "priorConfidence": "wysoka",
-    "priorContext": "We wrześniu 2021 r. administracja Bidena utrzymała utworzone za Trumpa Siły Kosmiczne."
+    "priorContext": "Pod koniec 2019 roku utworzono Siły Kosmiczne jako osobny rodzaj sił zbrojnych. Kongres popierał ich rozwój, a rywalizacja z Chinami i Rosją w kosmosie narastała."
    }
   ]
  },
@@ -3686,6 +3686,321 @@
     "prior": 0.9,
     "priorConfidence": "srednia",
     "priorContext": "W lutym 2024 r. wypowiedzi Trumpa o sojusznikach wywołały debatę o wiarygodności amerykańskich gwarancji."
+   }
+  ]
+ },
+ "jbs1-atom-powstrzyma-pelne-starcie-mocarstw": {
+  "thesis": "Broń jądrowa prawdopodobnie powstrzyma niekontrolowane pełne starcie mocarstw, choć możliwe są kampanie konwencjonalne i wojny zastępcze.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po miesiącu wojny Rosja wysyłała sygnały nuklearne, a NATO odmawiało bezpośredniego udziału, w tym strefy zakazu lotów. Odstraszanie jądrowe od dekad zapobiegało wojnie między mocarstwami."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po miesiącu wojny na Ukrainie USA i NATO jasno odmawiały bezpośredniego udziału, m.in. wprowadzenia strefy zakazu lotów. Jako powód podawano ryzyko starcia mocarstw jądrowych."
+   }
+  ]
+ },
+ "jbs1-brak-brygad-usa-zacheci-rosje": {
+  "thesis": "Jeśli Amerykanie nie przerzucą na stałe ciężkich brygad na flankę, Rosja uzna, że może ich dalej testować.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "Na początku inwazji USA i NATO wysyłały dodatkowe siły na wschodnią flankę, głównie rotacyjnie. Trwała dyskusja, czy potrzebna jest stała obecność ciężkich jednostek."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "niska",
+    "priorContext": "USA i NATO wysyłały dodatkowe siły na wschodnią flankę, głównie w trybie rotacyjnym. Dyskutowano, czy potrzebna jest stała obecność ciężkich jednostek."
+   }
+  ]
+ },
+ "jbs1-kapital-usa-wyklucza-niemcy-z-odbudowy": {
+  "thesis": "Jeśli USA zaangażują się kapitałowo w odbudowę Ukrainy, Niemcy tam nie wejdą.",
+  "rundy": [
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "Niemcy były jednym z największych partnerów handlowych i inwestorów na Ukrainie. O odbudowie mówiono dopiero wstępnie, a UE uchodziła za naturalnego uczestnika."
+   },
+   {
+    "prior": 0.06,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trwała wojna, a o odbudowie mówiono dopiero wstępnie, zwykle jako o wspólnym przedsięwzięciu Zachodu z dużą rolą Unii Europejskiej. Niemcy były jednym z głównych partnerów gospodarczych Ukrainy."
+   }
+  ]
+ },
+ "jbs1-potezna-deglobalizacja-i-napiecie-usa-chiny": {
+  "thesis": "Dojdzie do potężnej deglobalizacji i rozerwania powiązań, w tym między Chinami a USA, co wywoła ogromne napięcie.",
+  "rundy": [
+   {
+    "prior": 0.55,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 r., miesiąc po rosyjskiej inwazji na Ukrainę i przy trwających od lat sporach celnych i technologicznych USA z Chinami, szeroko dyskutowano o końcu dotychczasowej globalizacji. Jednocześnie obroty handlowe między oboma państwami pozostawały bardzo wysokie."
+   },
+   {
+    "prior": 0.57,
+    "priorConfidence": "srednia",
+    "priorContext": "Po inwazji na Ukrainę i bezprecedensowych sankcjach wobec Rosji szeroko dyskutowano o końcu dotychczasowej globalizacji. Relacje USA–Chiny były już napięte z powodu ceł, ograniczeń technologicznych i Tajwanu, choć wzajemny handel pozostawał bardzo wysoki."
+   }
+  ]
+ },
+ "jbs1-rosja-bedzie-odcinac-dostawy-na-ukraine": {
+  "thesis": "Punkt ciężkości wojny będzie się coraz bardziej przesuwał na rosyjskie próby odcięcia Ukrainy od dostaw broni, uzupełnień, paliwa i żywności.",
+  "rundy": [
+   {
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "Po miesiącu wojny Rosja ogłosiła koncentrację na Donbasie, a zarazem uderzała w składy paliw i obiekty na zachodzie Ukrainy. Dostawy broni z Zachodu rosły."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "Po miesiącu wojny natarcie na Kijów stanęło, a Rosja ogłosiła skupienie się na Donbasie. Zachodnie dostawy płynęły głównie przez Polskę, a Rosja zaczynała atakować składy i węzły na zachodzie Ukrainy."
+   }
+  ]
+ },
+ "jbs1-rosja-eskaluje-zwlaszcza-przegrywajac": {
+  "thesis": "Rosja będzie eskalować wojnę, zwłaszcza jeśli będzie przegrywać i nie osiągnie swojego celu politycznego.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "W drugim tygodniu wojny ofensywa szła wolniej od rosyjskich planów, a ostrzał miast narastał. Eksperci powszechnie spodziewali się dalszej eskalacji."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W drugim tygodniu wojny blitzkrieg się nie powiódł, a Rosja nasilała ostrzał miast. Powszechnie spodziewano się, że Moskwa sięgnie po ostrzejsze środki."
+   }
+  ]
+ },
+ "jbs1-rosja-nie-zdlawi-armii-ukrainskiej": {
+  "thesis": "Armia rosyjska przy takim oporze nie zdoła zdławić armii ukraińskiej, chyba że dokona przełomu.",
+  "rundy": [
+   {
+    "prior": 0.91,
+    "priorConfidence": "srednia",
+    "priorContext": "W trzecim tygodniu wojny rosyjskie postępy wyraźnie zwolniły, szczególnie pod Kijowem. Zachodni analitycy wskazywali na problemy logistyczne i kadrowe Rosji."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W trzecim tygodniu wojny rosyjskie natarcie wyraźnie zwolniło, a armia ukraińska zachowała zdolność do walki. Trwały rozmowy i spekulacje o rosyjskim przegrupowaniu."
+   }
+  ]
+ },
+ "jbs1-rosja-niezdolna-do-dlugiej-intensywnej-wojny": {
+  "thesis": "Rosja nie jest zdolna do prowadzenia na dłuższą metę wojny o dużej intensywności.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "Po miesiącu wojny Rosja poniosła znaczne straty i ograniczyła cele ofensywy. Zachodnie sankcje uderzyły w jej gospodarkę, ale eksport surowców trwał."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "Po miesiącu walk armia rosyjska poniosła duże straty i ograniczyła cele operacyjne. Część ekspertów mówiła o wyczerpywaniu się jej potencjału, inni wskazywali na duże rezerwy i możliwość mobilizacji."
+   }
+  ]
+ },
+ "jbs1-rosja-otoczy-kijow-i-bedzie-szantazowac": {
+  "thesis": "Rosjanie ściągną większe siły i będą działać systematyczniej: po ostrzale otoczą Kijów i będą go szantażować artylerią.",
+  "rundy": [
+   {
+    "prior": 0.33,
+    "priorConfidence": "srednia",
+    "priorContext": "Trzeciego dnia inwazji rosyjskie oddziały walczyły na przedpolach Kijowa, a Ukraińcy stawiali silniejszy opór, niż się powszechnie spodziewano. Wielu obserwatorów wciąż oczekiwało, że Rosja rzuci większe siły i spróbuje otoczyć stolicę."
+   },
+   {
+    "prior": 0.42,
+    "priorConfidence": "srednia",
+    "priorContext": "Trzeci dzień inwazji: wojska rosyjskie walczyły na przedmieściach Kijowa, a pierwsze próby szybkiego zajęcia miasta napotkały silny opór. Wielu zachodnich analityków i urzędników obawiało się, że stolica może zostać w krótkim czasie okrążona lub zdobyta."
+   }
+  ]
+ },
+ "jbs1-straty-rosjan-doprowadza-do-negocjacji": {
+  "thesis": "Jeśli Ukraińcy będą zadawać Rosjanom duże straty, doprowadzi to do negocjacji pokojowych, w których Ukraina utrzyma niepodległość.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "W trzecim dniu wojny mówiono o możliwych rozmowach, ale stanowiska stron były bardzo odległe. Wielu ekspertów obawiało się szybkiego upadku Kijowa."
+   },
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "Trzeci dzień inwazji: Ukraina stawiała silniejszy opór, niż oczekiwano, ale przewaga Rosji była duża. Pojawiały się pierwsze sygnały o możliwych rozmowach."
+   }
+  ]
+ },
+ "jbs1-ukraincom-nie-starczy-sil-na-wszystkie-kierunki": {
+  "thesis": "Ukraińcom nie starczy sił, by bronić się na wszystkich kierunkach.",
+  "rundy": [
+   {
+    "prior": 0.68,
+    "priorConfidence": "srednia",
+    "priorContext": "Trzeci dzień inwazji: Rosja nacierała z kilku kierunków, Ukraina ogłosiła powszechną mobilizację. Większość ekspertów uważała przewagę militarną Rosji za wyraźną."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "srednia",
+    "priorContext": "Rosja atakowała jednocześnie z północy, wschodu i południa, mając przewagę w sprzęcie i lotnictwie. Ukraina ogłosiła powszechną mobilizację."
+   }
+  ]
+ },
+ "jbs1-ukraincy-sami-nie-pokonaja-armii-rosyjskiej": {
+  "thesis": "Ukraińcy pozostawieni sami sobie nie zdołają pokonać armii rosyjskiej.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W trzecim dniu inwazji Rosja miała wyraźną przewagę liczebną i sprzętową. Zachód zapowiadał sankcje i pewne dostawy broni, ale nie udział w walkach."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "Trzeci dzień inwazji: Ukraina broniła się skuteczniej, niż oczekiwano, ale Rosja miała wyraźną przewagę. Przeważała opinia, że bez wsparcia Zachodu Ukraina nie ma szans na zwycięstwo."
+   }
+  ]
+ },
+ "jbs1-wkrotce-niedobory-pociskow-przeciwpancernych": {
+  "thesis": "Wkrótce zabraknie pocisków przeciwpancernych, bo wszystko trafia na Ukrainę.",
+  "rundy": [
+   {
+    "prior": 0.7,
+    "priorConfidence": "niska",
+    "priorContext": "W marcu 2022 r. Zachód masowo przekazywał Ukrainie broń przeciwpancerną i przeciwlotniczą. Pojawiały się pytania o stan zapasów i tempo produkcji."
+   },
+   {
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "Państwa zachodnie pilnie wysyłały Ukrainie tysiące pocisków przeciwpancernych. Zaczynały się pojawiać pytania o stan własnych zapasów i tempo produkcji."
+   }
+  ]
+ },
+ "jbs2-bron-dla-mieszkancow-utrudni-zdobycie-kijowa": {
+  "thesis": "Po rozdaniu broni mieszkańcom Kijów będzie Rosjanom trudno zdobyć.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "Czwarty dzień wojny: pierwsze próby wejścia do Kijowa odparto, mieszkańcom rozdano broń. Część zachodnich ocen wciąż przewidywała upadek miasta w ciągu dni."
+   },
+   {
+    "prior": 0.78,
+    "priorConfidence": "srednia",
+    "priorContext": "W Kijowie rozdawano broń ochotnikom, a pierwsze rosyjskie próby wejścia do miasta zostały odparte. Wiele ocen wywiadowczych nadal zakładało, że stolica może szybko upaść."
+   }
+  ]
+ },
+ "jbs2-gwarancje-nuklearne-dla-polski-coraz-wazniejsze": {
+  "thesis": "Kwestia gwarancji nuklearnych dla Polski będzie coraz ważniejsza, także dlatego, że Rosjanie będą coraz częściej mówić o broni jądrowej.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po inwazji Rosja sygnalizowała gotowość nuklearną, a Białoruś w referendum zrezygnowała z zapisu o statusie bezatomowym. W Polsce rosło zainteresowanie gwarancjami nuklearnymi."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "Putin ogłosił podwyższoną gotowość sił jądrowych, a na Białorusi przyjęto zmiany konstytucji znoszące zapis o bezjądrowości. W Polsce zaczęto mówić o odstraszaniu nuklearnym."
+   }
+  ]
+ },
+ "jbs2-niemiecki-biznes-moze-naciskac-na-odwrot": {
+  "thesis": "Pod presją cen gazu i inflacji niemiecki biznes będzie nakłaniał rząd do cofania zwrotu w polityce wobec Rosji.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "27 lutego kanclerz Scholz ogłosił zwrot w polityce obronnej i wobec Rosji. Ceny gazu gwałtownie rosły, a niemiecki przemysł był silnie uzależniony od dostaw z Rosji."
+   },
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "Kilka dni po przemówieniu Scholza o punkcie zwrotnym Niemcy ogłosiły ostrzejszy kurs wobec Rosji. Gaz drożał gwałtownie, a przemysł był silnie zależny od rosyjskich dostaw i już ostrzegał przed kosztami zerwania."
+   }
+  ]
+ },
+ "jbs2-po-wojnie-realne-wojsko-niemiec": {
+  "thesis": "Po wojnie na Ukrainie Niemcy zbudują realne wojsko, a Amerykanie będą potrzebowali realnych sojuszników.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "27 lutego Niemcy zapowiedziały specjalny fundusz 100 mld euro na Bundeswehrę i wydatki powyżej 2% PKB. Armia miała poważne braki po latach niedofinansowania."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "srednia",
+    "priorContext": "Scholz właśnie zapowiedział fundusz 100 mld euro dla Bundeswehry i wzrost wydatków obronnych. Wielu obserwatorów pytało, jak szybko przełoży się to na realne zdolności."
+   }
+  ]
+ },
+ "jbs2-rosja-bedzie-straszyc-baltow-i-polske": {
+  "thesis": "Jeśli Rosja nie dostanie od Zachodu tego, czego chce przez wojnę na Ukrainie, będzie grozić państwom bałtyckim, a być może także Polsce.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W grudniu 2021 Rosja żądała cofnięcia infrastruktury NATO do stanu z 1997 r. Po tygodniu inwazji wynik wojny i dalsze zamiary Kremla były niepewne."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Przed inwazją Rosja żądała cofnięcia infrastruktury NATO z państw wschodniej flanki. Po wybuchu wojny obawiano się, że presja może objąć państwa bałtyckie i Polskę."
+   }
+  ]
+ },
+ "jbs2-rosja-moze-wygrac-wojne-z-ukraina": {
+  "thesis": "Armia rosyjska ma taką przewagę, że jeśli sytuacja dramatycznie się nie zmieni, wygra wojnę z Ukrainą.",
+  "rundy": [
+   {
+    "prior": 0.42,
+    "priorConfidence": "niska",
+    "priorContext": "Na początku marca 2022 r. Rosja miała dużą przewagę militarną, ale jej natarcie szło wolniej, niż zakładano. Ukraina stawiała twardy opór i otrzymywała rosnącą pomoc z Zachodu, a przebieg wojny uważano za bardzo niepewny."
+   },
+   {
+    "prior": 0.36,
+    "priorConfidence": "srednia",
+    "priorContext": "Po pierwszym tygodniu wojny Ukraina broniła Kijowa i Charkowa, a Zachód nakładał sankcje i wysyłał broń. Mimo rosyjskich niepowodzeń wielu ekspertów nadal uważało, że przewaga militarna Rosji jest bardzo duża."
+   }
+  ]
+ },
+ "jbs2-rosyjska-grozba-nuklearna-to-blef": {
+  "thesis": "Rosyjska groźba eskalacji nuklearnej w tej wojnie jest blefem i broń jądrowa nie zostanie użyta.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "27 lutego Putin nakazał postawić siły odstraszania w stan podwyższonej gotowości. Większość ekspertów uważała użycie broni jądrowej za mało prawdopodobne, choć niewykluczone."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku inwazji Putin zagroził Zachodowi i ogłosił podwyższoną gotowość sił jądrowych. Większość ekspertów uważała użycie broni jądrowej za bardzo mało prawdopodobne, choć niepokój był duży."
+   }
+  ]
+ },
+ "jbs2-wielka-reforma-wojska-i-wyzsze-wydatki": {
+  "thesis": "Polskę czeka wielka reforma wojskowości, a Amerykanie będą wymuszać znacznie większe wydatki na wojsko.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku marca 2022 r. rząd szykował ustawę o obronie ojczyzny z większymi wydatkami i liczniejszą armią. USA od lat naciskały sojuszników na wyższe nakłady."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Po rosyjskiej inwazji rząd zapowiadał podniesienie wydatków obronnych do 3% PKB i ustawę o obronie ojczyzny zwiększającą armię. Panowała w tej sprawie szeroka zgoda polityczna."
    }
   ]
  }

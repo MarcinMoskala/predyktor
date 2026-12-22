@@ -1,0 +1,960 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "kw-usa-uk-propozycja-handlowa",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-chinskie-wsparcie-pakistanu-w-azji-srodkowej",
+   "wzorzec": "kierunek-niezgodny",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "jbs1-zadania-rosji-wobec-baltow-i-polski": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Rosjanom będzie dobrze szło w wojnie, a Zachód nadal nie będzie negocjował stref wpływów, jeszcze w trakcie wojny mogą się pojawić rosyjskie roszczenia i żądania wobec państw bałtyckich i Polski.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Dopuszczono, że przy powodzeniu Rosji mogą się pojawić żądania wobec państw bałtyckich i Polski. Nie zapowiedziano, że tak się stanie.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jbs1-rosja-eskaluje-zwlaszcza-przegrywajac": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rosja będzie eskalować wojnę, zwłaszcza jeśli będzie przegrywać i nie osiągnie swojego celu politycznego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po porażce w obwodzie charkowskim Rosja 21 września 2022 r. ogłosiła częściową mobilizację (do 300 tys. rezerwistów), 30 września anektowała cztery obwody, a w 2023 r. uzgodniła rozmieszczenie broni jądrowej na Białorusi.",
+   "outcomeDate": "2022-09-30",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "After battlefield setbacks in Ukraine, Putin orders mobilisation",
+     "url": "https://www.aljazeera.com/news/2022/9/21/russia-reacts-to-ukraine-success-mobilisation-polls-and-threats"
+    },
+    {
+     "title": "Putin vows to use ‘all means available’ to defend annexation, Ukraine intel warns of ‘very high’ nuclear threat",
+     "url": "https://fortune.com/2022/09/30/putin-russia-ukraine-annexation-nuclear-weapons-nato-biden/"
+    },
+    {
+     "title": "Russia signs deal to deploy tactical nuclear weapons in Belarus",
+     "url": "https://www.aljazeera.com/news/2023/5/25/russia-signs-deal-to-deploy-tactical-nuclear-weapons-in-belarus"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W pierwszym tygodniu marca 2022 r. rosyjska ofensywa się zacinała, Putin postawił siły jądrowe w stan gotowości i powszechnie obawiano się eskalacji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "21 września 2022 r., po ukraińskiej kontrofensywie, Putin zarządził częściową mobilizację obejmującą do 300 tys. rezerwistów.",
+      "data": "2022-09-21",
+      "url": "https://www.aljazeera.com/news/2022/9/21/russia-reacts-to-ukraine-success-mobilisation-polls-and-threats",
+      "title": "After battlefield setbacks in Ukraine, Putin orders mobilisation"
+     },
+     {
+      "fakt": "30 września 2022 r. Putin ogłosił aneksję czterech ukraińskich obwodów.",
+      "data": "2022-09-30",
+      "url": "https://fortune.com/2022/09/30/putin-russia-ukraine-annexation-nuclear-weapons-nato-biden/",
+      "title": "Putin vows to use ‘all means available’ to defend annexation, Ukraine intel warns of ‘very high’ nuclear threat"
+     },
+     {
+      "fakt": "25 maja 2023 r. Rosja i Białoruś podpisały porozumienie o rozmieszczeniu rosyjskiej taktycznej broni jądrowej.",
+      "data": "2023-05-25",
+      "url": "https://www.aljazeera.com/news/2023/5/25/russia-signs-deal-to-deploy-tactical-nuclear-weapons-in-belarus",
+      "title": "Russia signs deal to deploy tactical nuclear weapons in Belarus"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wiązał eskalację z porażkami i nieosiągniętym celem politycznym; mobilizacja nastąpiła właśnie po klęsce pod Charkowem."
+    }
+   }
+  },
+  "jbs1-rosja-nie-zdlawi-armii-ukrainskiej": {
+   "person": "jacek-bartosiak",
+   "thesis": "Armia rosyjska przy takim oporze nie zdoła zdławić armii ukraińskiej, chyba że dokona przełomu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja nie rozbiła armii ukraińskiej. Po prawie pięciu latach wojna trwała, a w kwietniu 2026 r. Rosjanie mieli nawet ujemny bilans zdobyczy terenowych.",
+   "outcomeDate": "2026-11-15",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "ISW: Russian forces suffer net loss of territory in Ukraine for first time since 2024",
+     "url": "https://novayagazeta.eu/en/articles/2026/05/04/isw-russian-forces-suffer-net-loss-of-territory-in-ukraine-for-first-time-since-2024-en-news"
+    },
+    {
+     "title": "Give Donbas, take NATO seat: Could new US pitch work for Ukraine, Russia?",
+     "url": "https://www.aljazeera.com/news/2026/11/15/give-donbas-take-nato-seat-could-new-us-pitch-work-for-ukraine-russia"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W połowie marca 2022 r. rosyjskie natarcie ugrzęzło pod Kijowem, a zachodnie ośrodki pisały o problemach logistycznych, choć przewaga Rosji wciąż budziła obawy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W kwietniu 2026 r. Rosja straciła netto 116 km2 ukraińskiego terytorium.",
+      "data": "2026-05-04",
+      "url": "https://novayagazeta.eu/en/articles/2026/05/04/isw-russian-forces-suffer-net-loss-of-territory-in-ukraine-for-first-time-since-2024-en-news",
+      "title": "ISW: Russian forces suffer net loss of territory in Ukraine for first time since 2024"
+     },
+     {
+      "fakt": "W listopadzie 2026 r. wojna nadal trwała, a Ukraina odmawiała oddania reszty Donbasu.",
+      "data": "2026-11-15",
+      "url": "https://www.aljazeera.com/news/2026/11/15/give-donbas-take-nato-seat-could-new-us-pitch-work-for-ukraine-russia",
+      "title": "Give Donbas, take NATO seat: Could new US pitch work for Ukraine, Russia?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał siłę ukraińskiego oporu i kłopoty logistyczne Rosji, a Rosjanie nie dokonali rozstrzygającego przełomu."
+    }
+   }
+  },
+  "jbs1-kapital-usa-wyklucza-niemcy-z-odbudowy": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli USA zaangażują się kapitałowo w odbudowę Ukrainy, Niemcy tam nie wejdą.",
+   "outcome": "chybiona",
+   "outcomeNote": "USA zaangażowały się: 30 kwietnia 2025 r. podpisały z Ukrainą umowę o Funduszu Inwestycyjnym Odbudowy. Niemcy mimo to weszły: w czerwcu 2026 r. niemiecki bank KfW uruchomił europejski fundusz odbudowy z niemieckim wkładem 15 mln euro, a spółka DEG zaangażowała ok. 13,5 mln euro w trzy projekty.",
+   "outcomeDate": "2026-06-25",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Ukraine and the United States sign Economic Partnership Agreement and establish the Reconstruction Investment Fund",
+     "url": "https://www.kmu.gov.ua/en/news/ukraina-i-ssha-pidpysaly-uhodu-pro-ekonomichne-partnerstvo-ta-stvorennia-investytsiinoho-fondu-vidbudovy"
+    },
+    {
+     "title": "KfW launches European Ukraine Reconstruction Fund together with partners",
+     "url": "https://www.kfw.de/About-KfW/Newsroom/Latest-News/Pressemitteilungen-Details_898944.html"
+    }
+   ],
+   "prior": 0.08,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r. Niemcy krytykowano za ostrożność wobec Ukrainy, ale jako największa gospodarka UE były oczywistym uczestnikiem przyszłej odbudowy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 kwietnia 2025 r. USA i Ukraina podpisały umowę o utworzeniu Funduszu Inwestycyjnego Odbudowy.",
+      "data": "2025-05-01",
+      "url": "https://www.kmu.gov.ua/en/news/ukraina-i-ssha-pidpysaly-uhodu-pro-ekonomichne-partnerstvo-ta-stvorennia-investytsiinoho-fondu-vidbudovy",
+      "title": "Ukraine and the United States sign Economic Partnership Agreement and establish the Reconstruction Investment Fund"
+     },
+     {
+      "fakt": "25 czerwca 2026 r. KfW uruchomił europejski fundusz odbudowy Ukrainy; Niemcy wniosły 15 mln euro do bufora ryzyka, a DEG ok. 13,5 mln euro w trzy projekty.",
+      "data": "2026-06-25",
+      "url": "https://www.kfw.de/About-KfW/Newsroom/Latest-News/Pressemitteilungen-Details_898944.html",
+      "title": "KfW launches European Ukraine Reconstruction Fund together with partners"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że decyzja Waszyngtonu przesądzi o wykluczeniu Niemiec; obecność kapitałowa USA ich nie wyparła."
+    }
+   }
+  },
+  "jbs1-wojna-rozstrzygnie-o-miedzymorzu": {
+   "person": "jacek-bartosiak",
+   "thesis": "Wynik wojny na Ukrainie rozstrzygnie, czy powstanie Międzymorze.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Wojna do grudnia 2026 r. się nie skończyła, a teza nie mówi, w którą stronę rozstrzygnie się sprawa Międzymorza. Nie ma zdarzenia, którym można by ją rozliczyć.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2022 r. po udanej obronie Kijowa w Polsce ożyły dyskusje o ściślejszym bloku państw regionu, bez konkretnych planów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. wojna na Ukrainie nadal trwała.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs1-rosja-niezdolna-do-dlugiej-intensywnej-wojny": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rosja nie jest zdolna do prowadzenia na dłuższą metę wojny o dużej intensywności.",
+   "outcome": "chybiona",
+   "outcomeNote": "Rosja prowadzi intensywną wojnę od lutego 2022 r. do co najmniej grudnia 2026 r. W 2025 r. wydała na wojsko około 190 mld dolarów, o 5,9% więcej niż rok wcześniej.",
+   "outcomeDate": "2026-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    },
+    {
+     "title": "US, China and Russia are world's top military spenders, SIPRI reports",
+     "url": "https://www.pravda.com.ua/eng/news/2026/04/27/8031976/"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "niska",
+   "priorContext": "Po miesiącu wojny Rosja utknęła pod Kijowem z dużymi stratami i wielu komentatorów sądziło, że długo nie utrzyma tempa, choć miała możliwość mobilizacji i duże zapasy sprzętu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. Rosja nadal prowadziła intensywne działania i uderzenia na Ukrainę.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     },
+     {
+      "fakt": "Wydatki wojskowe Rosji w 2025 r. wyniosły 190 mld dolarów, wzrost o 5,9%.",
+      "data": "2026-04-27",
+      "url": "https://www.pravda.com.ua/eng/news/2026/04/27/8031976/",
+      "title": "US, China and Russia are world's top military spenders, SIPRI reports"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazywał brak rozbudowanych rezerw, a Rosja zdołała mimo to uzupełniać siły i prowadzić wojnę przez lata."
+    }
+   }
+  },
+  "jbs1-wojna-na-ukrainie-poczatkiem-swiatowej": {
+   "person": "jacek-bartosiak",
+   "thesis": "Wojna na Ukrainie może się przerodzić w wojnę światową i okazać się jej pierwszą kampanią, zależnie od tego, czy Chiny zdecydują się wspierać Rosję.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Dopuszczono, że wojna na Ukrainie może się okazać początkiem wojny światowej, zależnie od postawy Chin. Nie zapowiedziano, że tak będzie.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jbs1-usa-na-pacyfiku-polska-walczy-sama": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Amerykanie będą na Pacyfiku, nie będą mogli pomóc w wojnie lądowej, którą Polska będzie toczyć na własną rękę.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy sytuacji, w której Amerykanie są związani walką na Pacyfiku, a Polska prowadzi wojnę na lądzie. W grudniu 2026 USA i Chiny nie prowadzą wojny, a ich przywódcy spotkali się 15 grudnia.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Trump says Taiwan barely discussed with Xi as Taipei eyes progress on arms sales",
+     "url": "https://rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "15 grudnia 2026 Trump i Xi spotkali się na trzygodzinnej kolacji w Miami i rozmawiali m.in. o półprzewodnikach i Iranie; Stany Zjednoczone i Chiny nie prowadzą wojny na Pacyfiku.",
+      "data": "2026-12-17",
+      "url": "https://rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/",
+      "title": "Trump says Taiwan barely discussed with Xi as Taipei eyes progress on arms sales"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs1-polska-wciagnieta-w-wojne-swiatowa": {
+   "person": "jacek-bartosiak",
+   "thesis": "Może dojść do nowej wojny światowej z wieloma kampaniami, w którą Wojsko Polskie może zostać zaangażowane; istnieje groźba wojny z udziałem Polski.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Wskazano możliwość i groźbę udziału Polski w wojnie będącej częścią nowej wojny światowej. Nie zapowiedziano, że do niej dojdzie.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jbs1-potezna-deglobalizacja-i-napiecie-usa-chiny": {
+   "person": "jacek-bartosiak",
+   "thesis": "Dojdzie do potężnej deglobalizacji i rozerwania powiązań, w tym między Chinami a USA, co wywoła ogromne napięcie.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Powiązania USA–Chiny wyraźnie słabną: w 2025 r. amerykański import towarów z Chin spadł o prawie 30%, a eksport o 26%. Światowy handel jednak nadal rósł (o 4,6% wolumenowo w 2025 r.), więc potężnej globalnej deglobalizacji nie ma.",
+   "outcomeDate": "2025",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "The People's Republic of China | United States Trade Representative",
+     "url": "https://ustr.gov/countries-regions/china-mongolia-taiwan/peoples-republic-china"
+    },
+    {
+     "title": "Middle East conflict weighs further on slowing trade outlook",
+     "url": "https://www.wto.org/english/news_e/news26_e/stat_19mar26_329_e.htm"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r. po sankcjach na Rosję szeroko mówiono o końcu globalizacji i rozłączaniu gospodarek USA i Chin, choć handel obu państw był wtedy bliski rekordu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. import towarów USA z Chin spadł o 29,9% (do 308,7 mld dolarów), a eksport o 26% (do 106 mld).",
+      "data": "2025",
+      "url": "https://ustr.gov/countries-regions/china-mongolia-taiwan/peoples-republic-china",
+      "title": "The People's Republic of China | United States Trade Representative"
+     },
+     {
+      "fakt": "Wolumen światowego handlu towarami wzrósł w 2025 r. o 4,6%.",
+      "data": "2026-03-19",
+      "url": "https://www.wto.org/english/news_e/news26_e/stat_19mar26_329_e.htm",
+      "title": "Middle East conflict weighs further on slowing trade outlook"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał proces z sankcjami wobec Rosji i sporem o dolara; spadek handlu USA–Chiny wynika według danych i analiz głównie z ceł."
+    }
+   }
+  },
+  "jbs1-atom-powstrzyma-pelne-starcie-mocarstw": {
+   "person": "jacek-bartosiak",
+   "thesis": "Broń jądrowa prawdopodobnie powstrzyma niekontrolowane pełne starcie mocarstw, choć możliwe są kampanie konwencjonalne i wojny zastępcze.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. nie doszło do pełnej, bezpośredniej wojny mocarstw jądrowych. NATO w marcu 2022 r. odmówiło strefy zakazu lotów nad Ukrainą, by nie ścierać się z Rosją, a w maju 2025 r. Indie i Pakistan po kilku dniach walk konwencjonalnych zawarły zawieszenie broni. Prognoza nie ma terminu, więc nie da się jej ostatecznie zamknąć.",
+   "outcomeDate": "2026-12",
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "Russia-Ukraine: What is a no-fly zone and why has NATO said no?",
+     "url": "https://www.aljazeera.com/news/2022/3/7/russia-ukraine-what-is-no-fly-zone-why-has-nato-said-no"
+    },
+    {
+     "title": "Ceasefire Halts India, Pakistan Missile Exchange",
+     "url": "https://www.armscontrol.org/index%2Ephp/node/14664"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well' | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r. mimo ostrego napięcia powszechnie oczekiwano, że USA i NATO nie wejdą w bezpośrednią wojnę z Rosją, a pełne starcie mocarstw uważano za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "7 marca 2022 r. NATO odmówiło wprowadzenia strefy zakazu lotów, bo oznaczałaby bezpośrednie starcie z uzbrojoną jądrowo Rosją.",
+      "data": "2022-03-07",
+      "url": "https://www.aljazeera.com/news/2022/3/7/russia-ukraine-what-is-no-fly-zone-why-has-nato-said-no",
+      "title": "Russia-Ukraine: What is a no-fly zone and why has NATO said no?"
+     },
+     {
+      "fakt": "Od 6 do 10 maja 2025 r. Indie i Pakistan, oba z bronią jądrową, wymieniały ciosy rakietami, dronami i artylerią, po czym 10 maja zawarły zawieszenie broni.",
+      "data": "2025-05-10",
+      "url": "https://www.armscontrol.org/index%2Ephp/node/14664",
+      "title": "Ceasefire Halts India, Pakistan Missile Exchange"
+     },
+     {
+      "fakt": "W grudniu 2026 r. wojna rosyjsko-ukraińska trwała jako konflikt z udziałem Rosji i Ukrainy, a Rosja według ISW zyskała w 2026 r. tylko ok. 83 km².",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well' | Russia-Ukraine war News | Al Jazeera"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał odstraszanie jądrowe; unikanie przez NATO starcia z atomową Rosją to potwierdza, choć nie da się dowieść, że to jedyna przyczyna braku wojny."
+    }
+   }
+  },
+  "jbs1-rosja-bedzie-odcinac-dostawy-na-ukraine": {
+   "person": "jacek-bartosiak",
+   "thesis": "Punkt ciężkości wojny będzie się coraz bardziej przesuwał na rosyjskie próby odcięcia Ukrainy od dostaw broni, uzupełnień, paliwa i żywności.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W kwietniu 2022 r. Rosja nasiliła ataki na zaplecze: niszczyła rafinerię i składy paliw, a 25 kwietnia uderzyła w pięć obiektów kolejowych w środkowej i zachodniej Ukrainie. Głównym polem wojny pozostała jednak ofensywa lądowa w Donbasie.",
+   "outcomeDate": "2022-04-25",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia hits key Ukrainian oil facilities in Odesa and Kremenchuk",
+     "url": "https://www.aljazeera.com/news/2022/4/3/russia-hits-oil-facilities-ukraine-odesa-kremenchuk"
+    },
+    {
+     "title": "Russia attacks deep in Ukraine, hitting rail and fuel facilities",
+     "url": "https://www.pbs.org/newshour/world/russia-attacks-deep-in-ukraine-hitting-rail-and-fuel-facilities"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "Pod koniec marca 2022 r. Rosja wycofywała się spod Kijowa i zapowiadała skupienie na Donbasie, a uderzenia rakietowe w składy paliw i broni już się zdarzały.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjskie rakiety zniszczyły rafinerię w Krzemieńczuku i uderzyły w składy paliw pod Odessą, które według Rosji zaopatrywały wojska ukraińskie.",
+      "data": "2022-04-03",
+      "url": "https://www.aljazeera.com/news/2022/4/3/russia-hits-oil-facilities-ukraine-odesa-kremenchuk",
+      "title": "Russia hits key Ukrainian oil facilities in Odesa and Kremenchuk"
+     },
+     {
+      "fakt": "Rosja uderzyła w pięć obiektów kolejowych w środkowej i zachodniej Ukrainie oraz w obiekty paliwowe, według AP w celu spowolnienia zaopatrzenia na wschód.",
+      "data": "2022-04-25",
+      "url": "https://www.pbs.org/newshour/world/russia-attacks-deep-in-ukraine-hitting-rail-and-fuel-facilities",
+      "title": "Russia attacks deep in Ukraine, hitting rail and fuel facilities"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał zależność Ukrainy od pomocy z Zachodu i Rosja rzeczywiście atakowała szlaki dostaw i paliwa, lecz nie odcięła ich."
+    }
+   }
+  },
+  "jbs1-upadek-ukrainy-okupacja-i-10-mln-uchodzcow": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli państwo ukraińskie upadnie, Rosjanie wprowadzą okupację z terrorem i obozami koncentracyjnymi, a do Polski trafi 10 milionów uchodźców z Ukrainy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź dotyczy tylko sytuacji po upadku państwa ukraińskiego. W grudniu 2026 Ukraina nadal istnieje i walczy.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+     "url": "https://aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 grudnia 2026 państwo ukraińskie nadal działa i walczy: rząd i służby funkcjonują, armia prowadzi operacje, a wojna trwa.",
+      "data": "2026-12-18",
+      "url": "https://aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield",
+      "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs1-ukrainska-partyzantka-z-bazami-w-bieszczadach": {
+   "person": "jacek-bartosiak",
+   "thesis": "Po upadku państwa ukraińskiego prawdopodobnie powstanie ukraińska partyzantka z bazami w Bieszczadach.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź dotyczy tylko sytuacji po upadku państwa ukraińskiego. W grudniu 2026 Ukraina nadal istnieje i walczy.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+     "url": "https://aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 grudnia 2026 państwo ukraińskie nadal działa i walczy: rząd i służby funkcjonują, armia prowadzi operacje, a wojna trwa.",
+      "data": "2026-12-18",
+      "url": "https://aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield",
+      "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs1-rosji-za-miesiac-zabraknie-wojsk-ladowych": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Rosjanie będą prowadzić operację w ten sam sposób jeszcze przez około 3 tygodnie, to za miesiąc nie będą mieli wojsk lądowych.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem było prowadzenie operacji po staremu jeszcze przez około trzy tygodnie. Już 29 marca 2022 Rosja zaczęła wycofywać się spod Kijowa i przestawiła się na Donbas.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia in retreat: Putin appears to admit defeat in the Battle for Kyiv",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russia-in-retreat-putin-appears-to-admit-defeat-in-the-battle-for-kyiv/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "29 marca 2022 Rosja ogłosiła gwałtowne ograniczenie działań pod Kijowem i Czernihowem, a jej wojska zaczęły się wycofywać spod stolicy; wcześniej zapowiedziała skupienie na Donbasie.",
+      "data": "2022-03-29",
+      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russia-in-retreat-putin-appears-to-admit-defeat-in-the-battle-for-kyiv/",
+      "title": "Russia in retreat: Putin appears to admit defeat in the Battle for Kyiv"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs1-wkrotce-niedobory-pociskow-przeciwpancernych": {
+   "person": "jacek-bartosiak",
+   "thesis": "Wkrótce zabraknie pocisków przeciwpancernych, bo wszystko trafia na Ukrainę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Już wiosną 2022 r. USA oddały Ukrainie około jednej trzeciej zapasu Javelinów, a analitycy i producenci wskazywali, że szybkie uzupełnienie nie jest możliwe.",
+   "outcomeDate": "2022-05-02",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Push to arm Ukraine may put strain on U.S. weapons stockpile",
+     "url": "https://www.pbs.org/newshour/politics/push-to-arm-ukraine-may-put-strain-on-u-s-weapons-stockpile"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r. Zachód masowo wysyłał Ukrainie Javeliny i NLAW, a o ograniczonych mocach produkcyjnych już mówiono.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Do maja 2022 r. USA przekazały Ukrainie około 7 tys. Javelinów, mniej więcej jedną trzecią zapasu (według CSIS; administracja mówiła o 5,5 tys.), przy ograniczonej produkcji.",
+      "data": "2022-05-02",
+      "url": "https://www.pbs.org/newshour/politics/push-to-arm-ukraine-may-put-strain-on-u-s-weapons-stockpile",
+      "title": "Push to arm Ukraine may put strain on U.S. weapons stockpile"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał masowe dostawy na Ukrainę i to one wyczerpały zapasy."
+    }
+   }
+  },
+  "jbs1-po-zniszczeniu-lotnictwa-trudniej-o-morale": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli po dwóch, trzech dniach wojny ukraińskie lotnictwo i obrona przeciwlotnicza zostaną zniszczone, Ukraińcom niełatwo będzie utrzymać morale.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunek się nie spełnił: w dziewiątym dniu wojny, 4 marca 2022 r., większość ukraińskiego lotnictwa zachowała zdolność bojową. Nie da się więc sprawdzić, jak zniszczenie go wpłynęłoby na morale.",
+   "outcomeDate": "2022-03-04",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Pentagon: Most of Ukraine Air Force maintains combat capability",
+     "url": "https://www.pravda.com.ua/eng/news/2022/03/04/7328328/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "26 lutego 2022 r. wielu ekspertów spodziewało się szybkiego wyeliminowania ukraińskiego lotnictwa i obrony przeciwlotniczej przez Rosję.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według przedstawiciela Pentagonu w dziewiątym dniu wojny Ukraina utrzymywała większość sił powietrznych, w tym obronę przeciwlotniczą, w gotowości bojowej.",
+      "data": "2022-03-04",
+      "url": "https://www.pravda.com.ua/eng/news/2022/03/04/7328328/",
+      "title": "Pentagon: Most of Ukraine Air Force maintains combat capability"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs1-rosja-otoczy-kijow-i-bedzie-szantazowac": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rosjanie ściągną większe siły i będą działać systematyczniej: po ostrzale otoczą Kijów i będą go szantażować artylerią.",
+   "outcome": "chybiona",
+   "outcomeNote": "Rosja ściągnęła pod Kijów większe siły i ostrzeliwała miasto, ale pierścienia nie zamknęła i nie odcięła mu prądu. Pod koniec marca 2022 r. ogłosiła wycofanie, a 2 kwietnia Ukraina poinformowała o odzyskaniu całego obwodu kijowskiego.",
+   "outcomeDate": "2022-04-02",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine retakes whole Kyiv region as Russian troops pull back",
+     "url": "https://www.aljazeera.com/news/2022/4/3/ukraine-retakes-whole-kyiv-region-as-russian-troops-pull-back"
+    },
+    {
+     "title": "Battle of Kyiv (2022) - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Kyiv_(2022)"
+    },
+    {
+     "title": "New phase in war opens up as Ukraine defeats Russia in battle of Kyiv",
+     "url": "https://kyivindependent.com/new-phase-in-war-opens-up-as-ukraine-defeats-russia-in-battle-of-kyiv/"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "26 lutego 2022 r. rosyjskie wojska podchodziły pod Kijów i powszechnie spodziewano się, że Rosja dorzuci siły i spróbuje zdobyć lub otoczyć stolicę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "2 kwietnia 2022 r. Ukraina ogłosiła odzyskanie całego obwodu kijowskiego po odwrocie wojsk rosyjskich.",
+      "data": "2022-04-03",
+      "url": "https://www.aljazeera.com/news/2022/4/3/ukraine-retakes-whole-kyiv-region-as-russian-troops-pull-back",
+      "title": "Ukraine retakes whole Kyiv region as Russian troops pull back"
+     },
+     {
+      "fakt": "28 lutego 2022 r. zdjęcia satelitarne pokazały rosyjską kolumnę długości ok. 64 km zmierzającą na Kijów od północy; miasto było wielokrotnie ostrzeliwane w marcu.",
+      "data": "2022-02-28",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kyiv_(2022)",
+      "title": "Battle of Kyiv (2022) - Wikipedia"
+     },
+     {
+      "fakt": "Rosja próbowała otoczyć Kijów i narzucić blokadę, ale jej się nie udało i do 1 kwietnia wycofała wojska z północy Ukrainy.",
+      "data": "2022-04-06",
+      "url": "https://kyivindependent.com/new-phase-in-war-opens-up-as-ukraine-defeats-russia-in-battle-of-kyiv/",
+      "title": "New phase in war opens up as Ukraine defeats Russia in battle of Kyiv"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Większe siły i ostrzał się potwierdziły, ale nie wystarczyły do otoczenia miasta."
+    }
+   }
+  },
+  "jbs1-rosja-bedzie-eskalowac-wobec-baltow-i-polski": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Ukraińcy przegrają, a Rosja nie dostanie tego, czego chce, czyli wypchnięcia Amerykanów, będzie dalej eskalować wobec państw bałtyckich i Polski.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź zakładała przegraną Ukrainy. W grudniu 2026 Ukraina nie przegrała i nadal walczy.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+     "url": "https://aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 grudnia 2026 państwo ukraińskie nadal działa i walczy: rząd i służby funkcjonują, armia prowadzi operacje, a wojna trwa.",
+      "data": "2026-12-18",
+      "url": "https://aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield",
+      "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs1-brak-brygad-usa-zacheci-rosje": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Amerykanie nie przerzucą na stałe ciężkich brygad na flankę, Rosja uzna, że może ich dalej testować.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "USA wzmacniały flankę głównie oddziałami rotacyjnymi, a w maju 2026 r. odwołały jedną z rotacji brygady do Polski. Rosja w tym czasie testowała Amerykanów i sojuszników: w marcu 2023 r. po zderzeniu z jej myśliwcem stracono amerykańskiego drona MQ-9, a we wrześniu 2025 r. drony wleciały nad Polskę, a samoloty nad Estonię. Nie da się jednak dowieść, że powodem był brak stałych brygad.",
+   "outcomeDate": "2026",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Polish officials downplay canceled US Army brigade deployment",
+     "url": "https://www.stripes.com/branches/army/2026-05-14/army-brigade-poland-troop-reduction-21668054.html"
+    },
+    {
+     "title": "Russian Fighter Collides with American MQ-9 Over Black Sea; Drone Lost",
+     "url": "https://www.airandspaceforces.com/russian-fighter-collides-with-american-mq-9-over-black-sea-drone-lost/"
+    },
+    {
+     "title": "NATO Downs Russian Drones over Poland",
+     "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec lutego 2022 r. USA dosyłały do Europy wojska głównie czasowo, a rosyjskie prowokacje wobec USA i NATO były częste i oczekiwano ich dalej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "13 maja 2026 r. odwołano rotację amerykańskiej brygady pancernej (prawie 4 tys. żołnierzy) do Polski; od 2022 r. w Polsce przebywa 8–10 tys. żołnierzy USA.",
+      "data": "2026-05-14",
+      "url": "https://www.stripes.com/branches/army/2026-05-14/army-brigade-poland-troop-reduction-21668054.html",
+      "title": "Polish officials downplay canceled US Army brigade deployment"
+     },
+     {
+      "fakt": "14 marca 2023 r. rosyjski Su-27 zderzył się nad Morzem Czarnym z amerykańskim dronem MQ-9, który został stracony.",
+      "data": "2023-03-14",
+      "url": "https://www.airandspaceforces.com/russian-fighter-collides-with-american-mq-9-over-black-sea-drone-lost/",
+      "title": "Russian Fighter Collides with American MQ-9 Over Black Sea; Drone Lost"
+     },
+     {
+      "fakt": "10 września 2025 r. nad Polską wykryto 21 dronów, a 20 września trzy rosyjskie MiG-31 naruszyły na 12 minut przestrzeń Estonii.",
+      "data": "2025-09-20",
+      "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland",
+      "title": "NATO Downs Russian Drones over Poland"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs1-straty-rosjan-doprowadza-do-negocjacji": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Ukraińcy będą zadawać Rosjanom duże straty, doprowadzi to do negocjacji pokojowych, w których Ukraina utrzyma niepodległość.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po ciężkich walkach Rosja i Ukraina rozmawiały już w 2022 r.; 29 marca 2022 r. w Stambule Rosja zapowiedziała ograniczenie działań pod Kijowem, a Ukraina zaproponowała neutralność z gwarancjami. Rozmowy nie dały pokoju, a w grudniu 2026 r. nadal trwają zabiegi o porozumienie; Ukraina zachowała niepodległość.",
+   "outcomeDate": "2022-03-29",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia says it will reduce military activity near Ukraine capital",
+     "url": "https://www.aljazeera.com/news/2022/3/29/no-handshake-as-ukraine-russia-envoys-meet-for-peace-talks"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "26 lutego 2022 r., dwa dni po inwazji, mówiono już o możliwych rozmowach, choć spodziewano się raczej szybkich postępów Rosji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "29 marca 2022 r. w Stambule delegacje rosyjska i ukraińska prowadziły bezpośrednie rozmowy; Rosja zapowiedziała ograniczenie działań wokół Kijowa i Czernihowa.",
+      "data": "2022-03-29",
+      "url": "https://www.aljazeera.com/news/2022/3/29/no-handshake-as-ukraine-russia-envoys-meet-for-peace-talks",
+      "title": "Russia says it will reduce military activity near Ukraine capital"
+     },
+     {
+      "fakt": "W grudniu 2026 r. trwają rozmowy o porozumieniu pokojowym, którego wciąż nie ma.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uważał, że straty zmuszą Rosję do rozmów; w 2022 r. rozmowy toczyły się, gdy Rosjanie ponosili ciężkie straty i wycofywali się spod Kijowa."
+    }
+   }
+  },
+  "jbs1-ukraincom-nie-starczy-sil-na-wszystkie-kierunki": {
+   "person": "jacek-bartosiak",
+   "thesis": "Ukraińcom nie starczy sił, by bronić się na wszystkich kierunkach.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ukraina utrzymała Kijów, ale na południu nie zdołała zatrzymać Rosjan: zajęli Berdiańsk i Melitopol, a na początku marca 2022 r. Chersoń, pierwsze duże miasto i stolicę obwodu.",
+   "outcomeDate": "2022-03-03",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Why capturing Ukraine's Kherson is important for Russia",
+     "url": "https://www.aljazeera.com/news/2022/3/3/why-capturing-ukraine-kherson-important-for-russia"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Rosja uderzała jednocześnie z północy, wschodu i południa, mając przewagę w lotnictwie i sprzęcie, więc powszechnie zakładano, że Ukraina nie obroni wszystkiego.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku marca 2022 r. Rosjanie zajęli Chersoń, a Berdiańsk i Melitopol były już w ich rękach; Mariupol był ostrzeliwany.",
+      "data": "2022-03-03",
+      "url": "https://www.aljazeera.com/news/2022/3/3/why-capturing-ukraine-kherson-important-for-russia",
+      "title": "Why capturing Ukraine's Kherson is important for Russia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na wiele osi natarcia, w tym południową, i tam właśnie obrona zawiodła."
+    }
+   }
+  },
+  "jbs1-ukraincy-sami-nie-pokonaja-armii-rosyjskiej": {
+   "person": "jacek-bartosiak",
+   "thesis": "Ukraińcy pozostawieni sami sobie nie zdołają pokonać armii rosyjskiej.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po prawie pięciu latach, mimo dużej pomocy z zagranicy w broni i pieniądzach, Ukraina armii rosyjskiej nie pokonała. Odnosiła sukcesy, np. obroniła Kijów, ale w listopadzie 2026 r. Rosja kontrolowała ok. 88 procent Donbasu, a w grudniu wojna wciąż trwała.",
+   "outcomeDate": "2026-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Give Donbas, take NATO seat: Could new US pitch work for Ukraine, Russia?",
+     "url": "https://www.aljazeera.com/news/2026/11/15/give-donbas-take-nato-seat-could-new-us-pitch-work-for-ukraine-russia"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well' | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    },
+    {
+     "title": "New phase in war opens up as Ukraine defeats Russia in battle of Kyiv",
+     "url": "https://kyivindependent.com/new-phase-in-war-opens-up-as-ukraine-defeats-russia-in-battle-of-kyiv/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "26 lutego 2022 r., w trzecim dniu inwazji, powszechnie oczekiwano szybkich postępów Rosji; pokonanie jej armii przez samą Ukrainę uważano za skrajnie mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2026 r. wojna trwała prawie pięć lat, a Rosja kontrolowała ok. 88 procent Donbasu.",
+      "data": "2026-11-15",
+      "url": "https://www.aljazeera.com/news/2026/11/15/give-donbas-take-nato-seat-could-new-us-pitch-work-for-ukraine-russia",
+      "title": "Give Donbas, take NATO seat: Could new US pitch work for Ukraine, Russia?"
+     },
+     {
+      "fakt": "W grudniu 2026 r. według ISW Rosja zyskała w tym roku tylko ok. 83 km², a Ukraina trzymała ok. 19% Donbasu; armia rosyjska nie została pokonana.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well' | Russia-Ukraine war News | Al Jazeera"
+     },
+     {
+      "fakt": "Na początku kwietnia 2022 r. Rosja wycofała się z północy Ukrainy po nieudanej próbie okrążenia Kijowa.",
+      "data": "2022-04-06",
+      "url": "https://kyivindependent.com/new-phase-in-war-opens-up-as-ukraine-defeats-russia-in-battle-of-kyiv/",
+      "title": "New phase in war opens up as Ukraine defeats Russia in battle of Kyiv"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na ogromną różnicę potencjałów; Ukraina rzeczywiście nie pokonała Rosji, choć broniła się znacznie skuteczniej, niż sama ta różnica sugerowała."
+    }
+   }
+  },
+  "jbs1-porazka-rosji-moze-przyniesc-przewrot": {
+   "person": "jacek-bartosiak",
+   "thesis": "Gdyby armia ukraińska pokonała rosyjską, władza na Kremlu zachwiałaby się i mógłby nastąpić przewrót.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem było pokonanie armii rosyjskiej przez ukraińską. Do grudnia 2026 to się nie stało i wojna nadal trwa.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+     "url": "https://aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 grudnia 2026 państwo ukraińskie nadal działa i walczy: rząd i służby funkcjonują, armia prowadzi operacje, a wojna trwa.",
+      "data": "2026-12-18",
+      "url": "https://aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield",
+      "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

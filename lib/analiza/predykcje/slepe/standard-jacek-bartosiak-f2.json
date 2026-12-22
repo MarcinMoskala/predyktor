@@ -1,0 +1,514 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "mbs3-lukaszenka-nie-zwroci-bialorusi-na-zachod",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-amerykanska-konkurencja-na-europejskim-rynku-gazu",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "jbs2-dalsze-walki-wyniszcza-rosyjskie-wojska-ladowe": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli takie walki potrwają jeszcze dwa–trzy tygodnie, z rosyjskich wojsk lądowych na Ukrainie być może nie będzie co zbierać.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor dopuścił, że po kolejnych dwóch–trzech tygodniach takich walk rosyjskie wojska lądowe mogą zostać rozbite, ale nie zapowiedział, że tak się stanie. Ani takie rozbicie, ani jego brak nie byłyby więc trafieniem lub pomyłką.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jbs2-rosyjska-grozba-nuklearna-to-blef": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rosyjska groźba eskalacji nuklearnej w tej wojnie jest blefem i broń jądrowa nie zostanie użyta.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do grudnia 2026 r. Rosja nie użyła broni jądrowej, choć Putin wielokrotnie ją przywoływał.",
+   "outcomeDate": "2026-04-22",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's Nuclear Weapons",
+     "url": "https://www.everycrsreport.com/files/2026-04-22_IF12672_bc1b81a386043111bd9fc5c8d9c4e40cb67c3b68.html"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r. obawy przed eskalacją jądrową były duże, ale większość ekspertów uważała faktyczne użycie broni za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według Kongresowej Służby Badawczej USA Putin od inwazji wielokrotnie przywoływał broń jądrową, a w 2025 r. wywiad wojskowy DIA oceniał jej użycie w tej wojnie jako bardzo mało prawdopodobne; do użycia nie doszło.",
+      "data": "2026-04-22",
+      "url": "https://www.everycrsreport.com/files/2026-04-22_IF12672_bc1b81a386043111bd9fc5c8d9c4e40cb67c3b68.html",
+      "title": "Russia's Nuclear Weapons"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał koszty: sankcje, reakcję Chin i ryzyko rozpadu Rosji; broni nie użyto, ale nie da się potwierdzić, które z tych obaw zdecydowały."
+    }
+   }
+  },
+  "jbs2-atom-bez-osiagniecia-celow-rozpad-rosji": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Rosja użyje broni jądrowej i mimo to nie osiągnie celów, rozpadnie się.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zaczyna działać dopiero wtedy, gdy Rosja użyje broni jądrowej. Do października 2026 r. w tej wojnie jej nie użyto.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Are Nuclear Weapons Becoming Unusable Against Non-Nuclear States?",
+     "url": "https://smallwarsjournal.com/2026/10/30/nuclear-weapons-non-nuclear-states/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W wojnie rosyjsko-ukraińskiej broni jądrowej nie użyto; Rosja ograniczała się do sygnałów i pocisków zdolnych do jej przenoszenia z konwencjonalnymi głowicami.",
+      "data": "2026-10-30",
+      "url": "https://smallwarsjournal.com/2026/10/30/nuclear-weapons-non-nuclear-states/",
+      "title": "Are Nuclear Weapons Becoming Unusable Against Non-Nuclear States?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs2-masowy-ostrzal-otworzy-brutalna-faze-wojny": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli rosyjska artyleria zacznie prowadzić masowy ostrzał, może się okazać, że wojna wejdzie w drugą, brutalną fazę, w której Rosjanie będą chcieli zmiażdżyć przeciwnika siłą ognia, manewrem i przewagą.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor dopuścił, że przy masowym ogniu artylerii wojna może przejść w brutalniejszą fazę, ale zaznaczył, że zobaczymy, i nie zapowiedział, że tak będzie.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jbs2-bron-dla-mieszkancow-utrudni-zdobycie-kijowa": {
+   "person": "jacek-bartosiak",
+   "thesis": "Po rozdaniu broni mieszkańcom Kijów będzie Rosjanom trudno zdobyć.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosjanie nie zdobyli Kijowa i na przełomie marca i kwietnia 2022 r. wycofali się z całego obwodu kijowskiego.",
+   "outcomeDate": "2022-04-02",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine 'retakes whole Kyiv region' as Russia looks east",
+     "url": "https://www.aljazeera.com/news/2022/4/3/ukraine-retakes-whole-kyiv-region-as-russian-troops-pull-back"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "27 lutego 2022 r. wielu na Zachodzie spodziewało się upadku Kijowa w ciągu dni, choć pierwsze dni pokazały silniejszy opór, niż zakładano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "2 kwietnia 2022 r. Ukraina ogłosiła, że odzyskała cały obwód kijowski po wycofaniu się wojsk rosyjskich.",
+      "data": "2022-04-02",
+      "url": "https://www.aljazeera.com/news/2022/4/3/ukraine-retakes-whole-kyiv-region-as-russian-troops-pull-back",
+      "title": "Ukraine 'retakes whole Kyiv region' as Russia looks east"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor podkreślał uzbrojenie mieszkańców; obronę Kijowa rozstrzygnęły jednak głównie walki wojska ukraińskiego i kłopoty Rosjan."
+    }
+   }
+  },
+  "jbs2-rosja-moze-wygrac-wojne-z-ukraina": {
+   "person": "jacek-bartosiak",
+   "thesis": "Armia rosyjska ma taką przewagę, że jeśli sytuacja dramatycznie się nie zmieni, wygra wojnę z Ukrainą.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Do 22 grudnia 2026 r. Rosja nie wygrała wojny, która nadal trwa. Na przełomie marca i kwietnia 2022 r. wycofała się spod Kijowa, a Ukraina dostała bardzo dużą pomoc zbrojną z Zachodu.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine retakes whole Kyiv region as Russian troops pull back",
+     "url": "https://www.aljazeera.com/news/2022/4/3/ukraine-retakes-whole-kyiv-region-as-russian-troops-pull-back"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku marca 2022 r., w pierwszym tygodniu inwazji, większość ekspertów uważała, że Rosja mimo niepowodzeń ma przewagę wystarczającą do pokonania regularnej armii Ukrainy, choć spodziewano się długiego oporu; pomoc Zachodu dopiero ruszała.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "2 kwietnia 2022 r. Ukraina ogłosiła odzyskanie całego obwodu kijowskiego po odwrocie wojsk rosyjskich.",
+      "data": "2022-04-03",
+      "url": "https://www.aljazeera.com/news/2022/4/3/ukraine-retakes-whole-kyiv-region-as-russian-troops-pull-back",
+      "title": "Ukraine retakes whole Kyiv region as Russian troops pull back"
+     },
+     {
+      "fakt": "W grudniu 2026 r. wojna nadal trwała; według ISW Rosja zyskała w 2026 r. około 83 km², a Ukraina informowała o odzyskaniu 875 km² w kontrofensywie.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Rosja rzeczywiście miała przewagę wojskową, ale nie wystarczyła ona do zdobycia Kijowa ani do wygrania wojny."
+    }
+   }
+  },
+  "jbs2-wielka-reforma-wojska-i-wyzsze-wydatki": {
+   "person": "jacek-bartosiak",
+   "thesis": "Polskę czeka wielka reforma wojskowości, a Amerykanie będą wymuszać znacznie większe wydatki na wojsko.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Polska mocno zwiększyła wydatki obronne, do około 4,5% PKB w 2025 r. i planowanych 4,8% w 2026 r. W 2025 r. pod naciskiem USA całe NATO przyjęło cel 5% PKB.",
+   "outcomeDate": "2025-06-25",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland plans record defence spending of 4.8% GDP in 2026 budget along with lower deficit",
+     "url": "https://notesfrompoland.com/2025/08/29/poland-plans-record-defence-spending-of-4-8-gdp-in-2026-budget-along-with-lower-deficit"
+    },
+    {
+     "title": "NATO commits to major defence spending hike sought by Trump",
+     "url": "https://www.aljazeera.com/news/2025/6/25/nato-commits-to-major-defence-spending-hike-sought-by-trump"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku marca 2022 r. rząd szykował już ustawę o obronie ojczyzny z wyższymi wydatkami, więc wzrost budżetu był bardzo prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Projekt budżetu Polski na 2026 r. przewidział 200 mld zł na obronę, czyli 4,8% PKB, wobec około 4,5% w 2025 r.",
+      "data": "2025-08-29",
+      "url": "https://notesfrompoland.com/2025/08/29/poland-plans-record-defence-spending-of-4-8-gdp-in-2026-budget-along-with-lower-deficit",
+      "title": "Poland plans record defence spending of 4.8% GDP in 2026 budget along with lower deficit"
+     },
+     {
+      "fakt": "Na szczycie w Hadze państwa NATO, pod naciskiem Trumpa, zobowiązały się dojść do 5% PKB na obronę do 2035 r. (w tym 3,5% na wydatki podstawowe).",
+      "data": "2025-06-25",
+      "url": "https://www.aljazeera.com/news/2025/6/25/nato-commits-to-major-defence-spending-hike-sought-by-trump",
+      "title": "NATO commits to major defence spending hike sought by Trump"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor przewidywał, że USA nie udźwigną naraz Europy i Pacyfiku i przerzucą koszty; nacisk nastąpił, choć Polska zwiększała wydatki w dużej mierze z własnej woli."
+    }
+   }
+  },
+  "jbs2-niemiecki-biznes-moze-naciskac-na-odwrot": {
+   "person": "jacek-bartosiak",
+   "thesis": "Pod presją cen gazu i inflacji niemiecki biznes będzie nakłaniał rząd do cofania zwrotu w polityce wobec Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Już 1 kwietnia 2022 r. szef BASF ostrzegał, że embargo na rosyjski gaz wywoła najgorszy kryzys od II wojny światowej, a 18 kwietnia niemieccy pracodawcy wspólnie ze związkami sprzeciwili się szybkiemu embargu. W 2025 r. część przemysłu ze wschodnich Niemiec mówiła o powrocie do rosyjskiego gazu.",
+   "outcomeDate": "2022-04-18",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Siemens Energy and BASF warn Russian gas supply cuts would cause severe damage",
+     "url": "https://www.cleanenergywire.org/news/siemens-and-basf-warn-russian-gas-supply-cuts-would-cause-severe-damage"
+    },
+    {
+     "title": "German employers and unions jointly oppose boycott of Russian natural gas",
+     "url": "https://www.pbs.org/newshour/world/german-employers-and-unions-jointly-oppose-boycott-of-russian-natural-gas"
+    },
+    {
+     "title": "Amid Ukraine Endgame, Some in Germany Want Russian Gas",
+     "url": "https://www.yahoo.com/news/german-industry-begins-calling-return-100651863.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku marca 2022 r., tuż po przemówieniu Scholza o przełomie, ceny gazu gwałtownie rosły, a niemiecki przemysł był mocno uzależniony od dostaw z Rosji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Szef BASF ostrzegł, że embargo na rosyjski gaz może wpędzić niemiecką gospodarkę w najgorszy kryzys od końca II wojny światowej.",
+      "data": "2022-04-01",
+      "url": "https://www.cleanenergywire.org/news/siemens-and-basf-warn-russian-gas-supply-cuts-would-cause-severe-damage",
+      "title": "Siemens Energy and BASF warn Russian gas supply cuts would cause severe damage"
+     },
+     {
+      "fakt": "Związek pracodawców BDA i centrala związkowa DGB wspólnie sprzeciwiły się natychmiastowemu unijnemu zakazowi importu rosyjskiego gazu.",
+      "data": "2022-04-18",
+      "url": "https://www.pbs.org/newshour/world/german-employers-and-unions-jointly-oppose-boycott-of-russian-natural-gas",
+      "title": "German employers and unions jointly oppose boycott of Russian natural gas"
+     },
+     {
+      "fakt": "Część firm przemysłowych ze wschodnich Niemiec przygotowywała się na możliwy powrót rosyjskiego gazu po ewentualnym pokoju.",
+      "data": "2025-02-28",
+      "url": "https://www.yahoo.com/news/german-industry-begins-calling-return-100651863.html",
+      "title": "Amid Ukraine Endgame, Some in Germany Want Russian Gas"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał koszty gazu i konkurencyjność przemysłu, i właśnie tymi argumentami posługiwał się biznes."
+    }
+   }
+  },
+  "jbs2-rosja-bedzie-straszyc-baltow-i-polske": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Rosja nie dostanie od Zachodu tego, czego chce przez wojnę na Ukrainie, będzie grozić państwom bałtyckim, a być może także Polsce.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja groziła sąsiadom: w kwietniu 2022 r. Miedwiediew zapowiedział koniec bezatomowego statusu Bałtyku, a w lipcu 2023 r. Putin ostrzegł Polskę, że odpowie wszelkimi środkami na atak na Białoruś.",
+   "outcomeDate": "2022-04-14",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Russia warns of nuclear deployment if Sweden, Finland join NATO",
+     "url": "https://www.aljazeera.com/news/2022/4/14/russia-warns-of-nuclear-deployment-if-sweden-finland-join-nato"
+    },
+    {
+     "title": "Any Polish aggression on Belarus is attack on Russia, Putin says",
+     "url": "https://www.aljazeera.com/news/2023/7/21/any-polish-aggression-on-belarus-is-attack-on-russia-putin-says"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku marca 2022 r. Rosja miała już za sobą ultimatum z grudnia 2021 r. wobec NATO i podniosła gotowość sił jądrowych, więc kolejnych gróźb wobec flanki wschodniej powszechnie się spodziewano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Miedwiediew ostrzegł, że po wejściu Finlandii i Szwecji do NATO nie będzie mowy o bezatomowym statusie Bałtyku, sugerując rozmieszczenie broni jądrowej w obwodzie kaliningradzkim.",
+      "data": "2022-04-14",
+      "url": "https://www.aljazeera.com/news/2022/4/14/russia-warns-of-nuclear-deployment-if-sweden-finland-join-nato",
+      "title": "Russia warns of nuclear deployment if Sweden, Finland join NATO"
+     },
+     {
+      "fakt": "Putin oświadczył, że agresja na Białoruś oznacza agresję na Rosję, która odpowie wszelkimi środkami, i zagroził Polsce „przypomnieniem” w sprawie jej zachodnich ziem.",
+      "data": "2023-07-21",
+      "url": "https://www.aljazeera.com/news/2023/7/21/any-polish-aggression-on-belarus-is-attack-on-russia-putin-says",
+      "title": "Any Polish aggression on Belarus is attack on Russia, Putin says"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że wojna jest dla Rosji narzędziem nacisku na Zachód i że przy niepowodzeniu przeniesie presję na wschodnią flankę; groźby się pojawiły."
+    }
+   }
+  },
+  "jbs2-zdobycie-kijowa-przyniesie-obozy-i-egzekucje": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Rosjanie zdobędą Kijów i ustanowią rząd marionetkowy, po takim oporze będą musieli stosować obozy, więzienia, egzekucje i listy proskrypcyjne.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem było zdobycie Kijowa i ustanowienie tam marionetkowego rządu. Do grudnia 2026 r. to się nie stało: w Kijowie nadal urzęduje ukraiński rząd.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. w Kijowie działa ukraiński rząd, a prezydent Zełenski odrzuca oddawanie terytorium; Rosja nie zdobyła stolicy i wciąż atakuje ją z powietrza.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs2-zajecie-ukrainy-wiele-milionow-uchodzcow": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Rosjanie zajmą i podporządkują sobie Ukrainę, do Polski wyemigrują miliony Ukraińców.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem było zajęcie Ukrainy przez Rosję, ze zdobyciem Kijowa i marionetkowym rządem. Do grudnia 2026 r. to się nie stało, więc napływu uchodźców w takim scenariuszu nie da się sprawdzić.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. w Kijowie działa ukraiński rząd, a prezydent Zełenski odrzuca oddawanie terytorium; Rosja nie zdobyła stolicy i wciąż atakuje ją z powietrza.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs2-po-wojnie-realne-wojsko-niemiec": {
+   "person": "jacek-bartosiak",
+   "thesis": "Po wojnie na Ukrainie Niemcy zbudują realne wojsko, a Amerykanie będą potrzebowali realnych sojuszników.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Niemcy zaczęły mocno rozbudowywać armię: w 2025 r. ich wydatki wojskowe wzrosły o 24% do około 114 mld dolarów. USA zażądały od sojuszników znacznie większego wkładu i na szczycie w 2025 r. NATO przyjęło cel 5% PKB.",
+   "outcomeDate": "2025",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Global military spending surges and reaches record high",
+     "url": "https://www.defensenews.com/global/2026/04/27/global-military-spending-surges-and-reaches-record-high/"
+    },
+    {
+     "title": "NATO commits to major defence spending hike sought by Trump",
+     "url": "https://www.aljazeera.com/news/2025/6/25/nato-commits-to-major-defence-spending-hike-sought-by-trump"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "2 marca 2022 r. Scholz właśnie ogłosił przełom i 100 mld euro na Bundeswehrę, ale wielu wątpiło, czy Niemcy to przeprowadzą.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wydatki wojskowe Niemiec wzrosły w 2025 r. o 24% do około 114 mld dolarów (2,3% PKB), a Berlin zapowiedział 3,5% PKB do 2029 r.",
+      "data": "2026-04-27",
+      "url": "https://www.defensenews.com/global/2026/04/27/global-military-spending-surges-and-reaches-record-high/",
+      "title": "Global military spending surges and reaches record high"
+     },
+     {
+      "fakt": "Na szczycie w Hadze państwa NATO, pod naciskiem Trumpa, zobowiązały się dojść do 5% PKB na obronę do 2035 r. (w tym 3,5% na wydatki podstawowe).",
+      "data": "2025-06-25",
+      "url": "https://www.aljazeera.com/news/2025/6/25/nato-commits-to-major-defence-spending-hike-sought-by-trump",
+      "title": "NATO commits to major defence spending hike sought by Trump"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wiązał zmianę ze wstrząsem wywołanym wojną; niemiecki skok wydatków rzeczywiście nastąpił po inwazji."
+    }
+   }
+  },
+  "jbs2-gwarancje-nuklearne-dla-polski-coraz-wazniejsze": {
+   "person": "jacek-bartosiak",
+   "thesis": "Kwestia gwarancji nuklearnych dla Polski będzie coraz ważniejsza, także dlatego, że Rosjanie będą coraz częściej mówić o broni jądrowej.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Rosja wielokrotnie sięgała po groźby jądrowe, a sprawa parasola atomowego weszła do polityki na najwyższym szczeblu: w kwietniu 2026 r. Tusk i Macron rozmawiali w Gdańsku o współpracy nuklearnej i możliwym rozmieszczaniu francuskich samolotów w Polsce.",
+   "outcomeDate": "2026-04-20",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Russia's Nuclear Weapons",
+     "url": "https://www.everycrsreport.com/files/2026-04-22_IF12672_bc1b81a386043111bd9fc5c8d9c4e40cb67c3b68.html"
+    },
+    {
+     "title": "France and Poland discuss boosted defence ties as US commitment to Europe wavers",
+     "url": "https://www.euronews.com/2026/04/20/france-and-poland-discuss-boosted-defence-ties-as-us-commitment-to-europe-wavers"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r., tydzień po inwazji i po rosyjskich sygnałach o postawieniu sił jądrowych w gotowość, temat odstraszania nuklearnego był w centrum uwagi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według Kongresowej Służby Badawczej USA Putin od inwazji wielokrotnie przywoływał broń jądrową, a w 2025 r. wywiad wojskowy DIA oceniał jej użycie w tej wojnie jako bardzo mało prawdopodobne; do użycia nie doszło.",
+      "data": "2026-04-22",
+      "url": "https://www.everycrsreport.com/files/2026-04-22_IF12672_bc1b81a386043111bd9fc5c8d9c4e40cb67c3b68.html",
+      "title": "Russia's Nuclear Weapons"
+     },
+     {
+      "fakt": "W kwietniu 2026 r. w Gdańsku Macron i Tusk rozmawiali o rozszerzeniu współpracy, także nuklearnej; Macron mówił, że do Polski mogą trafiać francuskie samoloty z bronią jądrową.",
+      "data": "2026-04-20",
+      "url": "https://www.euronews.com/2026/04/20/france-and-poland-discuss-boosted-defence-ties-as-us-commitment-to-europe-wavers",
+      "title": "France and Poland discuss boosted defence ties as US commitment to Europe wavers"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał rosyjskie mówienie o broni jądrowej; groźby padały, a Polska zaczęła szukać dodatkowych gwarancji."
+    }
+   }
+  }
+ }
+}
