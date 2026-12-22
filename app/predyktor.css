@@ -16,6 +16,8 @@
 .pk-foot { border-top: 1px solid var(--line); text-align: center; padding: 22px 24px; color: var(--muted); font-size: 12px; background: #fff; }
 
 .pk-page { max-width: 1120px; margin: 0 auto; padding: 28px 24px 64px; }
+.pk-page > .panel + .panel { margin-top: 18px; }
+.pk-page .articlePanel { overflow-wrap: anywhere; }
 .pk-page h1 { font-size: clamp(26px, 3.4vw, 36px); letter-spacing: -0.04em; margin-bottom: 8px; }
 .pk-h2 { font-size: 19px; margin: 40px 0 14px; letter-spacing: -0.03em; display: flex; align-items: baseline; gap: 12px; }
 .pk-h2-val { font-size: 15px; color: var(--muted); font-weight: 500; }
@@ -265,6 +267,8 @@
   .pk-dl { grid-template-columns: 1fr; gap: 2px; }
   .pk-dl dd { margin-bottom: 8px; }
   .pk-table { font-size: 13px; }
+  .pk-table th, .pk-table td { padding-inline: 8px; }
+  .pk-table th { letter-spacing: .03em; }
   .pk-card-head { flex-wrap: wrap; }
   .pk-context { padding: 16px; }
 }
