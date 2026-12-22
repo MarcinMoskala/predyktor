@@ -29,7 +29,7 @@ export default async function Page({ params }: Props) {
         <SnapshotDate />
       </header>
       <h2 className="pk-h2">Oceny</h2>
-      {a.pending > 0 && <p className="pk-fine pk-czesciowy"><b>Wynik jest częściowy.</b> Na ocenę czeka jeszcze {a.pending} prognoz tego analityka. Nie ma ich na liście i nie wchodzą do wyników, więc wynik może się wyraźnie zmienić.</p>}
+      {a.pending > 0 && <p className="pk-fine pk-czesciowy"><b>Wynik jest częściowy.</b> Kolejne nagrania tego analityka są jeszcze oceniane, więc wynik może się wyraźnie zmienić.</p>}
       {a.scope && <p className="pk-fine pk-czesciowy">{a.scope}</p>}
       <div className="pk-tiles">{metricKeys.map(k => <MetricTile key={k} a={a} k={k} />)}</div>
 

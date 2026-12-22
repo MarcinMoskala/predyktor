@@ -1,0 +1,1414 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "kw-iran-brak-przewrotu",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-sprzeciw-japonii-wobec-podporzadkowania-chinom",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jb-migracja-ze-wschodu-2022",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "mbs5-lata-agresji-hybrydowej-przeciw-polsce": {
+   "person": "marek-budzisz",
+   "thesis": "Polska przez lata będzie mierzyć się z agresją hybrydową ze strony Białorusi i Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po czerwcu 2024 r. działania trwały: w listopadzie 2025 r. doszło do sabotażu na linii kolejowej, który władze przypisały ludziom działającym na zlecenie Rosji, a w lutym 2026 r. służby mówiły o dziesiątkach prób dziennie testowania infrastruktury.",
+   "outcomeDate": "2026-02-18",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Russia's hybrid warfare rattles Poland and NATO",
+     "url": "https://www.opb.org/article/2026/02/18/russia-hybrid-war-alarms-poland-and-nato/"
+    },
+    {
+     "title": "Russia's hybrid warfare rattles Poland and NATO",
+     "url": "https://www.opb.org/article/2026/02/18/russia-hybrid-war-alarms-poland-and-nato/"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2024 r. trwała presja migracyjna na granicy z Białorusią, w maju zginął od niej polski żołnierz po ataku nożem, a rząd ogłosił program Tarcza Wschód.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 listopada 2025 r. wybuch uszkodził linię kolejową prowadzącą na Ukrainę; premier nazwał to aktem sabotażu, a władze wskazały podejrzanych rzekomo wynajętych przez Rosję.",
+      "data": "2025-11-17",
+      "url": "https://www.opb.org/article/2026/02/18/russia-hybrid-war-alarms-poland-and-nato/",
+      "title": "Russia's hybrid warfare rattles Poland and NATO"
+     },
+     {
+      "fakt": "Agencja Bezpieczeństwa Wewnętrznego informowała o dziesiątkach prób dziennie testowania polskiej infrastruktury elektrycznej, transportowej i cyfrowej.",
+      "data": "2026-02-18",
+      "url": "https://www.opb.org/article/2026/02/18/russia-hybrid-war-alarms-poland-and-nato/",
+      "title": "Russia's hybrid warfare rattles Poland and NATO"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor powołał się na deklaracje i praktykę władz Białorusi i Rosji, a działania rzeczywiście były kontynuowane."
+    }
+   }
+  },
+  "mbs5-ukraina-nie-wygra-wojny": {
+   "person": "marek-budzisz",
+   "thesis": "Ukraina nie wygra wojny z Rosją.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. wojna trwa bez rozstrzygnięcia: Ukraina nie odniosła zwycięstwa, ale Rosja też posuwa się bardzo wolno, a rozmowy pokojowe nie przyniosły porozumienia.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.94,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2025 r. Rosja miała inicjatywę na froncie, trwały rozmowy z udziałem USA o zakończeniu wojny, a pełne zwycięstwo Ukrainy uchodziło za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. wojna nadal trwa; ISW szacuje rosyjskie zdobycze w 2026 r. na około 83 km², a Ukraina utrzymuje około 19 procent Donbasu.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs5-gospodarka-rosji-nie-wymusi-pokoju": {
+   "person": "marek-budzisz",
+   "thesis": "Rosyjska gospodarka i dochody z ropy nie załamią się na tyle, by Rosja zawarła pokój równoznaczny z akceptacją porażki.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do 22 grudnia 2026 r. Rosja nie zawarła pokoju i nadal prowadzi wojnę, choć jej dochody z ropy i gazu w I kwartale 2026 r. spadły o 45,4% rok do roku. Prognoza nie ma terminu, więc nie można jej jeszcze rozstrzygnąć.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's oil and gas revenues fall 45% in first quarter as budget deficit exceeds full-year target",
+     "url": "https://meduza.io/en/news/2026/04/09/russia-s-oil-and-gas-revenues-fall-45-in-first-quarter-as-budget-deficit-exceeds-full-year-target"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2025 r., w czasie szczytu na Alasce, rosyjskie wpływy z ropy malały, ale gospodarka działała i nie oczekiwano rychłej kapitulacji Kremla.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W I kwartale 2026 r. dochody Rosji z ropy i gazu spadły o 45,4% rok do roku, a deficyt przekroczył cel na cały rok.",
+      "data": "2026-04-09",
+      "url": "https://meduza.io/en/news/2026/04/09/russia-s-oil-and-gas-revenues-fall-45-in-first-quarter-as-budget-deficit-exceeds-full-year-target",
+      "title": "Russia's oil and gas revenues fall 45% in first quarter as budget deficit exceeds full-year target"
+     },
+     {
+      "fakt": "W grudniu 2026 r. nie ma porozumienia pokojowego; trwają rozmowy o kolejnych rundach.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs5-europa-nie-wejdzie-do-wojny": {
+   "person": "marek-budzisz",
+   "thesis": "Państwa europejskie nie zaryzykują wejścia do wojny po stronie Ukrainy.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. wojna trwa i żadne państwo europejskie do niej nie przystąpiło. W styczniu 2026 r. koalicja chętnych zapowiedziała użycie sił na Ukrainie dopiero po wiarygodnym ustaniu walk, a Polska wykluczyła wysłanie żołnierzy.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Poland rules out sending troops to Ukraine, PM Tusk says after Paris talks - English Section",
+     "url": "https://www.polskieradio.pl/395/9766/Artykul/3575003,poland-rules-out-sending-troops-to-ukraine-pm-tusk-says-after-paris-talks"
+    },
+    {
+     "title": "Paris Declaration - Robust Security Guarantees for a Solid and Lasting Peace in Ukraine",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/paris-declaration-robust-security-guarantees-solid-and-lasting-peace-ukraine_en"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2025 r. rozmawiano o siłach europejskich tylko na czas po rozejmie; bezpośredni udział w wojnie odrzucały praktycznie wszystkie rządy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po rozmowach w Paryżu Tusk oświadczył, że Polska nie przewiduje wysłania żołnierzy na Ukrainę, także po wojnie, a jej rolą jest logistyka i hub pomocy.",
+      "data": "2025-09-04",
+      "url": "https://www.polskieradio.pl/395/9766/Artykul/3575003,poland-rules-out-sending-troops-to-ukraine-pm-tusk-says-after-paris-talks",
+      "title": "Poland rules out sending troops to Ukraine, PM Tusk says after Paris talks - English Section"
+     },
+     {
+      "fakt": "Deklaracja paryska koalicji chętnych przewiduje, że siły wielonarodowe zadziałają na Ukrainie dopiero po wiarygodnym ustaniu walk; zapowiada też dalszą pomoc wojskową i współpracę przy finansowaniu armii z ukraińskiego budżetu.",
+      "data": "2026-01-07",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/paris-declaration-robust-security-guarantees-solid-and-lasting-peace-ukraine_en",
+      "title": "Paris Declaration - Robust Security Guarantees for a Solid and Lasting Peace in Ukraine"
+     },
+     {
+      "fakt": "W grudniu 2026 r. wojna nadal trwała, a Ukraina, USA i Europa uzgadniały dopiero stanowiska na kolejną rundę rozmów pokojowych.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia | Russia-Ukraine war News | Al Jazeera"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na brak woli społeczeństw i brak zdolności; państwa europejskie rzeczywiście nie zdecydowały się na udział w walkach."
+    }
+   }
+  },
+  "mbs5-warunki-po-alasce-perturbacje-na-ukrainie": {
+   "person": "marek-budzisz",
+   "thesis": "Akceptacja przez Ukrainę omawianych po Alasce warunków pokoju może oznaczać perturbacje wewnętrzne na Ukrainie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Wskazano jedynie ryzyko, że przyjęcie tych warunków może wywołać wewnętrzne wstrząsy na Ukrainie. Nie zapowiedziano, że tak się stanie.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "mbs5-destabilizacja-polityczna-ukrainy-po-pokoju": {
+   "person": "marek-budzisz",
+   "thesis": "Po zawarciu pokoju Rosja znacznie prawdopodobniej będzie destabilizować Ukrainę presją polityczną niż tylko czekać 2–3 lata na ponowny atak, który też jest możliwy, a nawet prawdopodobny.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy tego, co Rosja zrobi po zawarciu pokoju. Do 22 grudnia 2026 r. pokoju nie zawarto, a jeszcze 7 grudnia Kreml informował, że nie uzgodniono nawet terminu kolejnej rundy rozmów.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Kremlin says no agreement on trilateral peace talks before New Year",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066449/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Kreml: nie ma uzgodnień w sprawie kolejnej rundy rozmów USA–Ukraina–Rosja przed Nowym Rokiem; porozumienia pokojowego nie ma.",
+      "data": "2026-12-07",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066449/",
+      "title": "Kremlin says no agreement on trilateral peace talks before New Year"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs5-usa-minsk-bez-gwaltownych-ruchow": {
+   "person": "marek-budzisz",
+   "thesis": "W rozmowach USA z Mińskiem nie należy się spodziewać gwałtownych ruchów w sprawie usamodzielniania Białorusi od Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rozmowy USA z Mińskiem przyniosły uwolnienia więźniów w zamian za zniesienie części sankcji, ale Białoruś nie odsunęła się od Rosji: pod koniec 2025 r. przyjęła rosyjskie pociski Oriesznik, a we wrześniu 2026 r. Łukaszenka nadal był opisywany jako bliski sojusznik Putina.",
+   "outcomeDate": "2026-09-16",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions",
+     "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions"
+    },
+    {
+     "title": "Belarus frees 25 political prisoners in return for US sanctions relief",
+     "url": "https://www.aljazeera.com/news/2026/9/16/belarus-frees-25-political-prisoners-in-return-for-us-sanctions-relief"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2025 r., po telefonie Trumpa do Łukaszenki, mówiono o ociepleniu z USA, ale mało kto spodziewał się zerwania Mińska z Moskwą.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2025 r. rosyjski system Oriesznik objął dyżur bojowy na Białorusi.",
+      "data": "2025-12-31",
+      "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions",
+      "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions"
+     },
+     {
+      "fakt": "16 września 2026 r. Białoruś uwolniła 25 więźniów politycznych w zamian za zniesienie sankcji na dwie firmy; Łukaszenka pozostaje bliskim sojusznikiem Putina.",
+      "data": "2026-09-16",
+      "url": "https://www.aljazeera.com/news/2026/9/16/belarus-frees-25-political-prisoners-in-return-for-us-sanctions-relief",
+      "title": "Belarus frees 25 political prisoners in return for US sanctions relief"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor oczekiwał co najwyżej ostrożnego poszerzania pola manewru Łukaszenki; zwrotu od Rosji nie było."
+    }
+   }
+  },
+  "mbs5-polska-nieprzejednana-wobec-bialorusi": {
+   "person": "marek-budzisz",
+   "thesis": "Polska przez najbliższe miesiące, a może lata, będzie trwać przy nieprzejednanym stanowisku wobec Białorusi, choć inni będą z nią rozmawiać.",
+   "outcome": "chybiona",
+   "outcomeNote": "17 listopada 2025 r. Polska otworzyła dwa przejścia graniczne z Białorusią, a 22 września 2026 r. ministrowie spraw zagranicznych obu państw spotkali się po raz pierwszy od dekady. Sikorski mówił też o kontaktach na innych szczeblach, więc nieprzejednana linia nie przetrwała nawet półtora roku.",
+   "outcomeDate": "2026-09-22",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland reopens two key border crossings with Belarus - English Section",
+     "url": "https://www.polskieradio.pl/395/7785/Artykul/3608375,poland-reopens-two-key-border-crossings-with-belarus"
+    },
+    {
+     "title": "Poland and Belarus seek thaw in relations as foreign ministers meet for first time in a decade | Notes From Poland",
+     "url": "https://notesfrompoland.com/2026/09/23/poland-and-belarus-seek-thaw-in-relations-as-foreign-ministers-meet-for-first-time-in-a-decade/"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2025 r. Poczobut siedział w więzieniu, trwał kryzys na granicy, zbliżały się ćwiczenia Zapad, a Warszawa nie prowadziła rozmów politycznych z Mińskiem, choć USA już je zaczęły.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Polska ponownie otworzyła dwa drogowe przejścia z Białorusią: w Kuźnicy Białostockiej i Bobrownikach.",
+      "data": "2025-11-17",
+      "url": "https://www.polskieradio.pl/395/7785/Artykul/3608375,poland-reopens-two-key-border-crossings-with-belarus",
+      "title": "Poland reopens two key border crossings with Belarus - English Section"
+     },
+     {
+      "fakt": "Sikorski spotkał się w Nowym Jorku z szefem MSZ Białorusi, było to pierwsze takie spotkanie od dekady; mówił też o kontaktach na innych szczeblach i o nowym budynku ambasady w Mińsku.",
+      "data": "2026-09-22",
+      "url": "https://notesfrompoland.com/2026/09/23/poland-and-belarus-seek-thaw-in-relations-as-foreign-ministers-meet-for-first-time-in-a-decade/",
+      "title": "Poland and Belarus seek thaw in relations as foreign ministers meet for first time in a decade | Notes From Poland"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs5-ofensywa-ukrainy-wiosna-lato-2023": {
+   "person": "marek-budzisz",
+   "thesis": "Wiosną lub latem 2023 r. ruszy ukraińska ofensywa i znacząco wzrośnie intensywność wojny.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na początku czerwca 2023 r. Ukraina rozpoczęła kontrofensywę, atakując w kilku miejscach szerokiego frontu. Walki były krwawe, choć zdobycze terenowe niewielkie.",
+   "outcomeDate": "2023-06",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine’s counteroffensive begins: What do we know so far?",
+     "url": "https://www.aljazeera.com/news/2023/6/13/ukraines-counteroffensive-begins-what-do-we-know-so-far"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2023 r. ukraińskie władze otwarcie zapowiadały kontrofensywę, Zachód dostarczył czołgi i sprzęt, a jej rozpoczęcie powszechnie uznawano za kwestię tygodni.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Do 13 czerwca 2023 r. Ukraina prowadziła liczne ataki na szerokim froncie i odzyskała co najmniej siedem wsi w krwawych walkach.",
+      "data": "2023-06-13",
+      "url": "https://www.aljazeera.com/news/2023/6/13/ukraines-counteroffensive-begins-what-do-we-know-so-far",
+      "title": "Ukraine’s counteroffensive begins: What do we know so far?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor powołał się na trwające przygotowania i zapowiedzi ukraińskiego dowództwa, a ofensywa rzeczywiście nastąpiła."
+    }
+   }
+  },
+  "mbs5-proba-przeniesienia-walk-na-krym": {
+   "person": "marek-budzisz",
+   "thesis": "Ukraina już w ramach ofensywy 2023 r. spróbuje przenieść przynajmniej część działań wojennych na Krym.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "24 sierpnia 2023 r. ukraiński wywiad i marynarka przeprowadziły desant na zachodnim krańcu Krymu, a 22 września rakiety trafiły w dowództwo Floty Czarnomorskiej w Sewastopolu.",
+   "outcomeDate": "2023-09-22",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine says troops landed on Crimea in ‘special operation’",
+     "url": "https://www.aljazeera.com/news/2023/8/24/ukraine-launches-special-operation-in-crimea"
+    },
+    {
+     "title": "Ukrainian missile hits Russian navy headquarters in Crimea, one missing",
+     "url": "https://www.aljazeera.com/news/2023/9/22/black-sea-navy-hq-hit-in-crimea-missile-attack-one-dead-russia"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2023 r. przed ukraińską ofensywą zdarzały się już ataki dronów na Krym i oczekiwano, że Ukraina będzie próbowała mu zagrozić, choć lądowe dotarcie tam uważano za trudne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 sierpnia 2023 r. ukraiński wywiad wojskowy i marynarka ogłosiły desant na Krymie w rejonie Ołeniwki i Majaka.",
+      "data": "2023-08-24",
+      "url": "https://www.aljazeera.com/news/2023/8/24/ukraine-launches-special-operation-in-crimea",
+      "title": "Ukraine says troops landed on Crimea in ‘special operation’"
+     },
+     {
+      "fakt": "22 września 2023 r. ukraińskie rakiety uderzyły w dowództwo Floty Czarnomorskiej w Sewastopolu.",
+      "data": "2023-09-22",
+      "url": "https://www.aljazeera.com/news/2023/9/22/black-sea-navy-hq-hit-in-crimea-missile-attack-one-dead-russia",
+      "title": "Ukrainian missile hits Russian navy headquarters in Crimea, one missing"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał polityczny koszt ataków na Krym dla Kremla i interes Ukrainy w ich nasilaniu; Ukraina rzeczywiście je nasiliła."
+    }
+   }
+  },
+  "mbs5-walki-o-krym-bez-triumfu-putina": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli działania wojenne obejmą Krym, rosyjskie wybory prezydenckie 2024 r. nie będą dla Putina triumfem.",
+   "outcome": "chybiona",
+   "outcomeNote": "Krym stał się celem ukraińskich uderzeń, m.in. 22 września 2023 r. trafiono sztab Floty Czarnomorskiej. Mimo to w marcu 2024 r. Putinowi przypisano 87,28% głosów przy rekordowej frekwencji, w wyborach powszechnie uznawanych za niewolne.",
+   "outcomeDate": "2024-03-18",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukrainian missile hits Russian navy headquarters in Crimea, one missing",
+     "url": "https://www.aljazeera.com/news/2023/9/22/black-sea-navy-hq-hit-in-crimea-missile-attack-one-dead-russia"
+    },
+    {
+     "title": "Putin Wins 87.28% of Votes With All Ballots Counted – Election Officials",
+     "url": "https://www.themoscowtimes.com/2024/03/18/putin-wins-8728-of-votes-with-all-ballots-counted-election-officials-a84515"
+    }
+   ],
+   "prior": 0.12,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2023 r. spodziewano się, że Kreml w pełni kontroluje wybory i Putin je wysoko wygra, choć liczono na udaną ukraińską kontrofensywę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "22 września 2023 r. Ukraina trafiła rakietami w sztab Floty Czarnomorskiej w Sewastopolu; Krym był już wtedy częstym celem ataków.",
+      "data": "2023-09-22",
+      "url": "https://www.aljazeera.com/news/2023/9/22/black-sea-navy-hq-hit-in-crimea-missile-attack-one-dead-russia",
+      "title": "Ukrainian missile hits Russian navy headquarters in Crimea, one missing"
+     },
+     {
+      "fakt": "W wyborach z 15–17 marca 2024 r. Putinowi przypisano 87,28% głosów przy rekordowej frekwencji 77,44%.",
+      "data": "2024-03-18",
+      "url": "https://www.themoscowtimes.com/2024/03/18/putin-wins-8728-of-votes-with-all-ballots-counted-election-officials-a84515",
+      "title": "Putin Wins 87.28% of Votes With All Ballots Counted – Election Officials"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że walki na Krymie podważą przekonanie o wygrywaniu wojny; nie przełożyło się to na wynik kontrolowanych wyborów."
+    }
+   }
+  },
+  "mbs5-brak-powojennego-boomu-demograficznego": {
+   "person": "marek-budzisz",
+   "thesis": "Po wojnie na Ukrainie może nie dojść do boomu demograficznego ani masowych powrotów z emigracji.",
+   "outcome": "otwarta",
+   "outcomeNote": "Wojna do grudnia 2026 r. się nie skończyła, więc nie wiadomo, jak będzie po niej. Na razie liczba urodzeń jest bardzo niska (około 168,8 tys. w 2025 r.).",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Number of deaths in Ukraine in 2025 exceeds number of births by almost 2.9 times – Ministry of Justice",
+     "url": "https://en.interfax.com.ua/news/general/1139168.html"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2023 r. demografowie i instytucje międzynarodowe powszechnie ostrzegali, że wielu uchodźców nie wróci, a dzietność na Ukrainie pozostanie bardzo niska.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. na Ukrainie zarejestrowano 168 780 urodzeń, przy prawie 2,9 razy większej liczbie zgonów.",
+      "data": "2025",
+      "url": "https://en.interfax.com.ua/news/general/1139168.html",
+      "title": "Number of deaths in Ukraine in 2025 exceeds number of births by almost 2.9 times – Ministry of Justice"
+     },
+     {
+      "fakt": "W grudniu 2026 r. wojna nadal trwała, bez rozejmu i porozumienia.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs5-rozpad-malzenstw-po-wojnie": {
+   "person": "marek-budzisz",
+   "thesis": "Po wojnie na Ukrainie będzie widoczne zjawisko rozpadania się małżeństw.",
+   "outcome": "otwarta",
+   "outcomeNote": "Wojna w listopadzie 2026 r. nadal trwała, a rozmowy pokojowe nie przyniosły porozumienia. Skutków demobilizacji dla małżeństw nie da się więc jeszcze sprawdzić.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Give Donbas, take NATO seat: Could new US pitch work for Ukraine, Russia?",
+     "url": "https://www.aljazeera.com/news/2026/11/15/give-donbas-take-nato-seat-could-new-us-pitch-work-for-ukraine-russia"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2023 r. miliony kobiet z dziećmi przebywały za granicą, a mężczyźni byli zmobilizowani; powojenny wzrost liczby rozpadów małżeństw uchodził za bardzo prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W połowie listopada 2026 r. wojna nadal trwała, a rozmowy pokojowe między Ukrainą a Rosją były w toku.",
+      "data": "2026-11-15",
+      "url": "https://www.aljazeera.com/news/2026/11/15/give-donbas-take-nato-seat-could-new-us-pitch-work-for-ukraine-russia",
+      "title": "Give Donbas, take NATO seat: Could new US pitch work for Ukraine, Russia?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs5-rosja-odbuduje-potencjal-wojskowy": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja po pewnym czasie (szacunkowo 5–10 lat) odbuduje potencjał wojskowy sprzed agresji i znów będzie groźna.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W marcu 2026 r. wywiad USA ocenił, że mimo strat rosyjskie wojska lądowe się rozrosły, a siły zaangażowane w wojnę przekroczyły 700 tys. ludzi. Wojna wciąż trwa, a okres 5–10 lat jeszcze nie minął, więc pełnej odbudowy nie można uznać za rozstrzygniętą.",
+   "outcomeDate": "2026-03-18",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "US Intel on Russia: Less Attention, But Greater Concern Over Escalation | The Belfer Center for Science and International Affairs",
+     "url": "https://www.belfercenter.org/research-analysis/us-intel-russia-less-attention-greater-concern-over-escalation"
+    },
+    {
+     "title": "A Return to Mass: Russian Force Expansion in the War with Ukraine",
+     "url": "https://warontherocks.com/a-return-to-mass-russian-force-expansion-in-the-war-with-ukraine/"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2023 r. zachodnie służby i eksperci powszechnie przewidywali, że Rosja odbuduje siły w ciągu kilku do kilkunastu lat.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Coroczna ocena zagrożeń wywiadu USA stwierdza, że mimo strat rosyjskie wojska lądowe się rozrosły.",
+      "data": "2026-03-18",
+      "url": "https://www.belfercenter.org/research-analysis/us-intel-russia-less-attention-greater-concern-over-escalation",
+      "title": "US Intel on Russia: Less Attention, But Greater Concern Over Escalation | The Belfer Center for Science and International Affairs"
+     },
+     {
+      "fakt": "Siły rosyjskie zaangażowane w wojnę przekroczyły 700 tys. ludzi, a etatowa liczebność armii wzrosła do 1,5 mln (wrzesień 2024).",
+      "data": "2026-07-14",
+      "url": "https://warontherocks.com/a-return-to-mass-russian-force-expansion-in-the-war-with-ukraine/",
+      "title": "A Return to Mass: Russian Force Expansion in the War with Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor zakładał odbudowę potencjału, bo Rosja nie porzuci użycia siły; armia rzeczywiście się rozrosła, i to już w trakcie wojny."
+    }
+   }
+  },
+  "mbs5-ukraina-sama-nie-utrzyma-armii": {
+   "person": "marek-budzisz",
+   "thesis": "Po wojnie Ukraina nie będzie w stanie samodzielnie utrzymać armii zdolnej odstraszać Rosję.",
+   "outcome": "otwarta",
+   "outcomeNote": "Wojna w grudniu 2026 r. nadal trwa, więc nie da się sprawdzić, na co Ukrainę będzie stać po niej. Sojusznicy w deklaracji paryskiej zapowiedzieli dalszą pomoc dla ukraińskiej armii, ale to plan, a nie sprawdzian samodzielności.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Paris Declaration - Robust Security Guarantees for a Solid and Lasting Peace in Ukraine",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/paris-declaration-robust-security-guarantees-solid-and-lasting-peace-ukraine_en"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2023 r. Ukraina w dużej mierze opierała budżet i uzbrojenie na pomocy zagranicznej, a powszechnie zakładano, że po wojnie nadal będzie jej potrzebować.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Deklaracja paryska koalicji chętnych przewiduje, że siły wielonarodowe zadziałają na Ukrainie dopiero po wiarygodnym ustaniu walk; zapowiada też dalszą pomoc wojskową i współpracę przy finansowaniu armii z ukraińskiego budżetu.",
+      "data": "2026-01-07",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/paris-declaration-robust-security-guarantees-solid-and-lasting-peace-ukraine_en",
+      "title": "Paris Declaration - Robust Security Guarantees for a Solid and Lasting Peace in Ukraine"
+     },
+     {
+      "fakt": "W grudniu 2026 r. wojna nadal trwała, a Ukraina, USA i Europa uzgadniały dopiero stanowiska na kolejną rundę rozmów pokojowych.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia | Russia-Ukraine war News | Al Jazeera"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs5-droga-ukrainy-do-nato-niekrotka": {
+   "person": "marek-budzisz",
+   "thesis": "Proces wchodzenia Ukrainy do NATO niestety nie będzie krótki.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do listopada 2026 r., ponad trzy i pół roku później, Ukraina nie została członkiem NATO. W grudniu 2025 r. Zełenski był gotów zrezygnować z dążenia do członkostwa w zamian za gwarancje bezpieczeństwa, a kolejna amerykańska propozycja wiązała drogę do NATO z oddaniem Donbasu.",
+   "outcomeDate": "2026-11-15",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine ready to drop NATO membership ambition amid peace talks",
+     "url": "https://www.aljazeera.com/news/2025/12/14/zelenskyy-says-willing-to-drop-nato-membership-bid-ahead-of-peace-talks"
+    },
+    {
+     "title": "Give Donbas, take NATO seat: Could new US pitch work for Ukraine, Russia?",
+     "url": "https://www.aljazeera.com/news/2026/11/15/give-donbas-take-nato-seat-could-new-us-pitch-work-for-ukraine-russia"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2023 r. trwała wojna, a USA i Niemcy były niechętne szybkiemu przyjęciu Ukrainy, więc przed szczytem w Wilnie nie oczekiwano zaproszenia z terminem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zełenski oświadczył, że Kijów może zrezygnować z dążenia do członkostwa w NATO w zamian za zachodnie gwarancje bezpieczeństwa.",
+      "data": "2025-12-14",
+      "url": "https://www.aljazeera.com/news/2025/12/14/zelenskyy-says-willing-to-drop-nato-membership-bid-ahead-of-peace-talks",
+      "title": "Ukraine ready to drop NATO membership ambition amid peace talks"
+     },
+     {
+      "fakt": "Ukraina, która złożyła wniosek we wrześniu 2022 r., nadal nie jest członkiem NATO; nowa propozycja USA uzależnia otwarcie drogi od oddania Donbasu.",
+      "data": "2026-11-15",
+      "url": "https://www.aljazeera.com/news/2026/11/15/give-donbas-take-nato-seat-could-new-us-pitch-work-for-ukraine-russia",
+      "title": "Give Donbas, take NATO seat: Could new US pitch work for Ukraine, Russia?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs5-brak-gwarancji-bez-polski": {
+   "person": "marek-budzisz",
+   "thesis": "Żadne gwarancje bezpieczeństwa dla Ukrainy, natowskie ani inne, nie będą możliwe bez Polski jako gwaranta.",
+   "outcome": "otwarta",
+   "outcomeNote": "Gwarancje na czas po wojnie wciąż nie weszły w życie. Polska wyklucza wysłanie żołnierzy i mówi o roli zaplecza logistycznego, a siły wielonarodowe mają ruszyć dopiero po ustaniu walk, więc nie wiadomo jeszcze, jaki będzie ostateczny udział Polski.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland rules out sending troops to Ukraine, PM Tusk says after Paris talks - English Section",
+     "url": "https://www.polskieradio.pl/395/9766/Artykul/3575003,poland-rules-out-sending-troops-to-ukraine-pm-tusk-says-after-paris-talks"
+    },
+    {
+     "title": "Paris Declaration - Robust Security Guarantees for a Solid and Lasting Peace in Ukraine",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/paris-declaration-robust-security-guarantees-solid-and-lasting-peace-ukraine_en"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "W maju 2023 r. dyskutowano o członkostwie w NATO lub dwustronnych zobowiązaniach największych mocarstw; nie zakładano powszechnie, że Polska musi być formalnym gwarantem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po rozmowach w Paryżu Tusk oświadczył, że Polska nie przewiduje wysłania żołnierzy na Ukrainę, także po wojnie, a jej rolą jest logistyka i hub pomocy.",
+      "data": "2025-09-04",
+      "url": "https://www.polskieradio.pl/395/9766/Artykul/3575003,poland-rules-out-sending-troops-to-ukraine-pm-tusk-says-after-paris-talks",
+      "title": "Poland rules out sending troops to Ukraine, PM Tusk says after Paris talks - English Section"
+     },
+     {
+      "fakt": "Deklaracja paryska koalicji chętnych przewiduje, że siły wielonarodowe zadziałają na Ukrainie dopiero po wiarygodnym ustaniu walk; zapowiada też dalszą pomoc wojskową i współpracę przy finansowaniu armii z ukraińskiego budżetu.",
+      "data": "2026-01-07",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/paris-declaration-robust-security-guarantees-solid-and-lasting-peace-ukraine_en",
+      "title": "Paris Declaration - Robust Security Guarantees for a Solid and Lasting Peace in Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs5-polska-jako-zaplecze-narazona-na-atak": {
+   "person": "marek-budzisz",
+   "thesis": "Polska jako zaplecze zaopatrzeniowe Ukrainy będzie narażona na ataki, zarówno poniżej, jak i powyżej progu artykułu 5.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "We wrześniu 2025 r. w polską przestrzeń powietrzną wleciało około 21 dronów, z których co najmniej trzy zestrzelono. W listopadzie 2025 r. rząd poinformował o dywersji na linii kolejowej Warszawa–Lublin zleconej przez Rosję. Otwartej napaści uruchamiającej art. 5 nie było, ale Polska stała się celem wrogich działań.",
+   "outcomeDate": "2025-11",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "NATO Downs Russian Drones over Poland",
+     "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland"
+    },
+    {
+     "title": "PM Tusk in Parliament: Russia Behind Sabotage Attacks in Poland",
+     "url": "https://www.gov.pl/web/primeminister/pm-tusk-in-parliament-russia-behind-sabotage-attacks-in-poland"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2023 r. Polska była głównym korytarzem dostaw dla Ukrainy, po wybuchu w Przewodowie i rozbiciu rosyjskiej siatki szpiegowskiej; ataki hybrydowe uważano za bardzo prawdopodobne, a otwarty atak za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 września 2025 r. wykryto w polskiej przestrzeni powietrznej 21 dronów; co najmniej trzy zestrzelono.",
+      "data": "2025-09-10",
+      "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland",
+      "title": "NATO Downs Russian Drones over Poland"
+     },
+     {
+      "fakt": "18 listopada 2025 r. premier powiedział w Sejmie, że sprawcy dywersji na linii Warszawa–Lublin współpracowali z rosyjskimi służbami; w sprawach sabotażu zatrzymano łącznie 55 osób.",
+      "data": "2025-11-18",
+      "url": "https://www.gov.pl/web/primeminister/pm-tusk-in-parliament-russia-behind-sabotage-attacks-in-poland",
+      "title": "PM Tusk in Parliament: Russia Behind Sabotage Attacks in Poland"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wiązał zagrożenie z rolą Polski jako zaplecza Ukrainy, a dywersja uderzyła m.in. w linię kolejową prowadzącą w stronę Ukrainy."
+    }
+   }
+  },
+  "mbs5-wagnerowcy-jako-narzedzie-nacisku": {
+   "person": "marek-budzisz",
+   "thesis": "Łukaszenka będzie chciał używać wagnerowców do wymuszania ustępstw, np. zwolnienia z części sankcji.",
+   "outcome": "chybiona",
+   "outcomeNote": "Po śmierci Prigożyna 23 sierpnia 2023 r. wagnerowcy zaczęli wyraźniej opuszczać Białoruś i nie stali się kartą przetargową w sprawie sankcji. Ulgi w sankcjach USA Mińsk uzyskiwał później, w zamian za zwalnianie więźniów politycznych.",
+   "outcomeDate": "2023",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Border Guards: Number of Wagner fighters in Belarus decreases",
+     "url": "https://kyivindependent.com/border-guards-number-of-wagner-fighters-in-belarus-decreases/"
+    },
+    {
+     "title": "Belarus frees 25 political prisoners in return for US sanctions relief",
+     "url": "https://www.aljazeera.com/news/2026/9/16/belarus-frees-25-political-prisoners-in-return-for-us-sanctions-relief"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "niska",
+   "priorContext": "Na początku sierpnia 2023 r. Łukaszenka mówił, że trzyma wagnerowców pod kontrolą i Polska powinna być za to wdzięczna, a ich przyszłość na Białorusi była niepewna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "25 sierpnia 2023 r. ukraińska straż graniczna informowała, że wagnerowcy opuszczają Białoruś, a po śmierci Prigożyna odpływ się nasilił.",
+      "data": "2023-08-25",
+      "url": "https://kyivindependent.com/border-guards-number-of-wagner-fighters-in-belarus-decreases/",
+      "title": "Border Guards: Number of Wagner fighters in Belarus decreases"
+     },
+     {
+      "fakt": "We wrześniu 2026 r. Białoruś zwolniła 25 więźniów politycznych, a USA zdjęły sankcje z dwóch białoruskich firm.",
+      "data": "2026-09-16",
+      "url": "https://www.aljazeera.com/news/2026/9/16/belarus-frees-25-political-prisoners-in-return-for-us-sanctions-relief",
+      "title": "Belarus frees 25 political prisoners in return for US sanctions relief"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor powoływał się na wcześniejsze próby wymuszeń przez Łukaszenkę; ustępstwa faktycznie zdobywał, ale dzięki więźniom politycznym, nie najemnikom."
+    }
+   }
+  },
+  "mbs5-powtarzajace-sie-prowokacje-bialorusi": {
+   "person": "marek-budzisz",
+   "thesis": "Prowokacje z kierunku Białorusi, w tym naruszenia polskiej przestrzeni powietrznej, będą się powtarzać, a być może się nasilą.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Naruszenia się powtarzały: we wrześniu 2025 r. nad Polskę wleciało około 20 rosyjskich dronów, głównie z Białorusi, a zimą 2025/2026 wielokrotnie wlatywały z Białorusi dziesiątki balonów przemytniczych, traktowanych przez władze jako działania hybrydowe.",
+   "outcomeDate": "2025-09-10",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "NATO Downs Russian Drones over Poland",
+     "url": "https://www.armscontrol.org/node/14909"
+    },
+    {
+     "title": "Balloons from Belarus cross into Polish airspace for a third night",
+     "url": "https://www.yahoo.com/news/articles/balloons-belarus-cross-polish-airspace-120002646.html"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku sierpnia 2023 r., tuż po wlocie białoruskich śmigłowców i przy obecności wagnerowców na Białorusi oraz trwającej od 2021 r. presji na granicy, dalsze prowokacje uznawano za bardzo prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W nocy na 10 września 2025 r. w polskiej przestrzeni powietrznej wykryto 21 dronów, lecących głównie z Białorusi; co najmniej trzy zestrzelono.",
+      "data": "2025-09-10",
+      "url": "https://www.armscontrol.org/node/14909",
+      "title": "NATO Downs Russian Drones over Poland"
+     },
+     {
+      "fakt": "Balony z Białorusi wlatywały do Polski przez trzecią noc z rzędu; władze uznały to za incydenty hybrydowe i ograniczyły ruch lotniczy na części Podlasia.",
+      "data": "2026-02-02",
+      "url": "https://www.yahoo.com/news/articles/balloons-belarus-cross-polish-airspace-120002646.html",
+      "title": "Balloons from Belarus cross into Polish airspace for a third night"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs5-napiecie-przed-wyborami-2023": {
+   "person": "marek-budzisz",
+   "thesis": "Przed wyborami parlamentarnymi w Polsce w 2023 r. napięcie w regionie wzrośnie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po naruszeniu polskiej przestrzeni powietrznej przez białoruskie śmigłowce Polska 10 sierpnia 2023 r. zapowiedziała skierowanie 10 tys. żołnierzy na granicę z Białorusią, dwa miesiące przed wyborami z 15 października.",
+   "outcomeDate": "2023-08-10",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland plans to deploy 10,000 troops to its border with Belarus amid tensions",
+     "url": "https://www.pbs.org/newshour/world/poland-plans-to-deploy-10000-troops-to-its-border-with-belarus-amid-tensions"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku sierpnia 2023 r. wagnerowcy stacjonowali na Białorusi, a białoruskie śmigłowce właśnie naruszyły polską przestrzeń, więc dalsze napięcie przed wyborami było powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 sierpnia 2023 r. minister obrony zapowiedział docelowo 10 tys. żołnierzy na granicy z Białorusią w związku z obecnością Grupy Wagnera i presją migracyjną.",
+      "data": "2023-08-10",
+      "url": "https://www.pbs.org/newshour/world/poland-plans-to-deploy-10000-troops-to-its-border-with-belarus-amid-tensions",
+      "title": "Poland plans to deploy 10,000 troops to its border with Belarus amid tensions"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał wagnerowców i jesienne manewry; wagnerowcy rzeczywiście byli źródłem niepokoju, ale po śmierci Prigożyna zaczęli opuszczać Białoruś."
+    }
+   }
+  },
+  "mbs5-armia-rosji-nie-zalamie-sie-kadrowo": {
+   "person": "marek-budzisz",
+   "thesis": "Armia rosyjska nie załamie się z powodu braków kadrowych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przez ponad trzy lata od prognozy rosyjska armia nie załamała się i nadal prowadzi wojnę. Rekrutacja kontraktowa słabła (w I kwartale 2026 r. ok. 71 tys. premii, najmniej od trzech lat), ale wciąż wynosiła około 30 tys. osób miesięcznie.",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's military recruitment rate fell to three-year low in first quarter of 2026",
+     "url": "https://novayagazeta.eu/en/articles/2026/06/10/russias-military-recruitment-rate-fell-to-three-year-low-in-first-quarter-of-2026-en-news"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2023 r., po buncie Wagnera, Rosja zmieniała zasady kontraktów, ale front się trzymał i mało kto oczekiwał szybkiego rozpadu armii.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W I kwartale 2026 r. premię za kontrakt wypłacono ok. 71,2 tys. żołnierzy, najmniej od trzech lat; w II kwartale dane regionalne wskazywały ok. 30 tys. kontraktów miesięcznie.",
+      "data": "2026-06-10",
+      "url": "https://novayagazeta.eu/en/articles/2026/06/10/russias-military-recruitment-rate-fell-to-three-year-low-in-first-quarter-of-2026-en-news",
+      "title": "Russia's military recruitment rate fell to three-year low in first quarter of 2026"
+     },
+     {
+      "fakt": "W grudniu 2026 r. rosyjska armia nadal walczy na froncie, choć według ISW zyskała w tym roku tylko ok. 83 km².",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor widział problemy kadrowe jako trend działający latami, nie tygodniami; rekrutacja rzeczywiście słabnie, a armia się nie rozpadła."
+    }
+   }
+  },
+  "mbs5-kontrofensywa-2023-nie-dojdzie-do-krymu": {
+   "person": "marek-budzisz",
+   "thesis": "Ukraińska kontrofensywa w 2023 r. nie doprowadzi linii frontu do Krymu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Kontrofensywa odzyskała około 370 km² i kilkanaście wsi, nie osiągnęła nawet Tokmaku ani Morza Azowskiego. Do Krymu front nie dotarł.",
+   "outcomeDate": "2023-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "2023 Ukrainian counteroffensive",
+     "url": "https://en.wikipedia.org/wiki/2023_Ukrainian_counteroffensive"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku sierpnia 2023 r. kontrofensywa od dwóch miesięcy posuwała się bardzo powoli przez pola minowe i dotarcie do Krymu w tym roku mało kto uważał za realne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ukraina odzyskała ponad 370 km² i 14 wsi; nie dotarła do Tokmaku, Melitopola ani Morza Azowskiego.",
+      "data": "2023",
+      "url": "https://en.wikipedia.org/wiki/2023_Ukrainian_counteroffensive",
+      "title": "2023 Ukrainian counteroffensive"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na trudność strategicznego przełamania po obu stronach, co zgadza się z niewielkimi zdobyczami kontrofensywy."
+    }
+   }
+  },
+  "mbs5-kolejne-ataki-na-most-kerczenski": {
+   "person": "marek-budzisz",
+   "thesis": "Niewykluczone, że ataki na most Kerczeński będą się powtarzać.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "3 czerwca 2025 r. Służba Bezpieczeństwa Ukrainy przeprowadziła kolejny, trzeci atak na most, tym razem podwodnym ładunkiem wybuchowym. Autor mówił o takiej możliwości, nie o pewności.",
+   "outcomeDate": "2025-06-03",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine's Security Service strikes Crimean Bridge for third time – this time underwater",
+     "url": "https://www.pravda.com.ua/eng/news/2025/06/3/7515392/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2023 r., po atakach z października 2022 i lipca 2023 r., Ukraina otwarcie traktowała most jako cel.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "3 czerwca 2025 r. SBU ogłosiła trzeci atak na most Krymski, po uderzeniach z 2022 i 2023 r.",
+      "data": "2025-06-03",
+      "url": "https://www.pravda.com.ua/eng/news/2025/06/3/7515392/",
+      "title": "Ukraine's Security Service strikes Crimean Bridge for third time – this time underwater"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor łączył ataki ze strategią izolowania Krymu; kolejny atak nastąpił, ale zamierzonej blokady półwyspu tym faktem nie da się potwierdzić."
+    }
+   }
+  },
+  "mbs5-krym-stanie-sie-ciezarem-dla-rosji": {
+   "person": "marek-budzisz",
+   "thesis": "Krym stopniowo, choć nie bardzo szybko, będzie się stawał dla Rosji ciężarem zamiast atutem strategicznym.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Jesienią 2023 r. Rosja przeniosła z Sewastopola do Noworosyjska kilkanaście okrętów. W lipcu 2026 r. ukraińskie uderzenia w tankowce i energetykę wywołały na Krymie kryzys paliwowy i przerwy w dostawach prądu.",
+   "outcomeDate": "2026-07-17",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia moves 14 Black Sea Fleet ships to Novorossiysk – OSINT expert",
+     "url": "https://www.pravda.com.ua/eng/news/2023/10/5/7422697/"
+    },
+    {
+     "title": "Ukraine ‘cuts off’ Crimea from Russia, plunging it into an energy crisis",
+     "url": "https://www.aljazeera.com/news/2026/07/17/ukraine-cuts-off-crimea-from-russia-plunging-it-into-an-energy-crisis"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "niska",
+   "priorContext": "W sierpniu 2023 r. Ukraina uderzała w Most Krymski i okręty, ale kontrofensywa lądowa grzęzła, a Rosja nadal korzystała z Sewastopola i korytarza lądowego.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zdjęcia satelitarne z 1 października 2023 r. pokazały przeniesienie 14 okrętów Floty Czarnomorskiej z Sewastopola do Noworosyjska (według analityka OSINT).",
+      "data": "2023-10-05",
+      "url": "https://www.pravda.com.ua/eng/news/2023/10/5/7422697/",
+      "title": "Russia moves 14 Black Sea Fleet ships to Novorossiysk – OSINT expert"
+     },
+     {
+      "fakt": "W lipcu 2026 r. po uderzeniach w tankowce i stacje elektroenergetyczne władze Krymu nie gwarantowały codziennej sprzedaży benzyny ani harmonogramu dostaw prądu.",
+      "data": "2026-07-17",
+      "url": "https://www.aljazeera.com/news/2026/07/17/ukraine-cuts-off-crimea-from-russia-plunging-it-into-an-energy-crisis",
+      "title": "Ukraine ‘cuts off’ Crimea from Russia, plunging it into an energy crisis"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał zagrożenie floty przez drony morskie i coraz trudniejsze zaopatrzenie Krymu, a oba zjawiska wystąpiły."
+    }
+   }
+  },
+  "mbs5-starcie-izraela-z-iranem-w-syrii": {
+   "person": "marek-budzisz",
+   "thesis": "W najbliższym czasie bardzo realny jest konflikt Izraela z Iranem o irańską obecność w Syrii, z uderzeniami, a nawet wejściem wojsk na teren Syrii.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W listopadzie 2019 r., po ostrzale Wzgórz Golan, Izrael uderzył w dziesiątki celów irańskich sił Al-Kuds i syryjskiej armii, m.in. składy broni i bazy w rejonie Damaszku. Konfrontacja w postaci uderzeń miała więc miejsce, choć do lądowego wkroczenia nie doszło.",
+   "outcomeDate": "2019-11-20",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Israel strikes in Syria hit Iran military targets after rocket attacks today - CBS News",
+     "url": "https://www.cbsnews.com/news/israel-syria-strikes-hit-iran-military-targets-after-rocket-attacks-today-2019-11-20"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2019 r. Izrael od dawna bombardował cele irańskie w Syrii i otwarcie zapowiadał dalsze uderzenia, więc kontynuacja tej konfrontacji była powszechnie oczekiwana; inwazja lądowa uchodziła za mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Izrael ogłosił szeroko zakrojone uderzenia w dziesiątki celów irańskich sił Al-Kuds i syryjskich w Syrii w odpowiedzi na rakiety wystrzelone w stronę Golanu.",
+      "data": "2019-11-20",
+      "url": "https://www.cbsnews.com/news/israel-syria-strikes-hit-iran-military-targets-after-rocket-attacks-today-2019-11-20",
+      "title": "Israel strikes in Syria hit Iran military targets after rocket attacks today - CBS News"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na umacnianie się Iranu przy granicy Izraela i izraelską zapowiedź, że na to nie pozwoli; uderzenia Izraela były wymierzone właśnie w irańskie cele."
+    }
+   }
+  },
+  "mbs5-rosja-w-syrii-bez-zmiany-frontu": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja nie zmieni w Syrii frontu i będzie rozgrywać własną kartę, która nie polega na wspieraniu obecności Iranu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja nie stanęła po stronie Iranu przeciw Izraelowi. Izrael nadal uderzał w cele proirańskie w Syrii, a Moskwa to ignorowała, np. w czerwcu 2020 r.; w grudniu 2024 r. reżim Asada, wspierany przez Rosję i Iran, upadł.",
+   "outcomeDate": "2020",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Israel Resumes Pursuit of Iranian Presence in Syria Amid Russian Silence",
+     "url": "https://english.aawsat.com/home/article/2353666/israel-resumes-pursuit-iranian-presence-syria-amid-russian-silence"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2019 r. Rosja po porozumieniach z Izraelem tolerowała jego naloty na cele irańskie, choć po zestrzeleniu rosyjskiego samolotu dostarczyła Syrii baterie S-300.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W czerwcu 2020 r. izraelskie naloty uderzyły m.in. w proirańskie milicje w Syrii, a Moskwa je zignorowała.",
+      "data": "2020-06-25",
+      "url": "https://english.aawsat.com/home/article/2353666/israel-resumes-pursuit-iranian-presence-syria-amid-russian-silence",
+      "title": "Israel Resumes Pursuit of Iranian Presence in Syria Amid Russian Silence"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Rosja ma w Syrii własne interesy odrębne od irańskich, co potwierdzała jej bierność wobec ataków na cele irańskie."
+    }
+   }
+  },
+  "mbs5-niepewna-reakcja-zachodu-na-hybrydowy-konflikt": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli państwa frontowe spotka niejasny konflikt hybrydowy, reakcja Zachodu będzie niepewna co do ostrości i rozciągnięta w czasie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Nie doszło do opisanego scenariusza, czyli niejasnej, skrytej agresji na państwo frontowe na wzór Ukrainy z 2014 r. Zdarzały się ataki poniżej progu wojny, np. po wlocie dronów nad Polskę 10 września 2025 r. NATO już 12 września ogłosiło nową misję, ale to inna sytuacja.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "NATO Downs Russian Drones over Poland",
+     "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2019 r. po doświadczeniu Ukrainy często dyskutowano, czy NATO zareaguje zdecydowanie na scenariusz „zielonych ludzików” w państwach bałtyckich.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W nocy 10 września 2025 r. w polską przestrzeń powietrzną wleciało około 21 dronów; Polska i Estonia zażądały konsultacji z art. 4, a 12 września NATO ogłosiło misję Eastern Sentry.",
+      "data": "2025-09-10",
+      "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland",
+      "title": "NATO Downs Russian Drones over Poland"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs5-brak-zielonych-ludzikow-w-polsce": {
+   "person": "marek-budzisz",
+   "thesis": "Trudno sobie wyobrazić, by Rosja mogła posłużyć się w Polsce „zielonymi ludzikami”.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do 22 grudnia 2026 r. Rosja nie użyła w Polsce nieoznakowanych oddziałów zbrojnych. Sięgała po inne środki, np. drony w polskiej przestrzeni powietrznej i sabotaż na kolei w 2025 r. Prognoza nie ma terminu, więc nie da się jej zamknąć.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "NATO Downs Russian Drones over Poland",
+     "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland"
+    },
+    {
+     "title": "Poland blames two Ukrainians allegedly working for Russia for railway blast",
+     "url": "https://www.aljazeera.com/news/2025/11/18/poland-blames-two-ukrainians-allegedly-working-for-russia-for-railway-blast"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2019 r., po doświadczeniu Krymu, „zielone ludziki” rozważano głównie w kontekście państw bałtyckich z dużą mniejszością rosyjską, a w Polsce uważano je za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 września 2025 r. nad Polską wykryto 21 dronów, co najmniej trzy zestrzelono.",
+      "data": "2025-09-10",
+      "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland",
+      "title": "NATO Downs Russian Drones over Poland"
+     },
+     {
+      "fakt": "W listopadzie 2025 r. wysadzono fragment linii kolejowej koło Miki; rząd wskazał dwóch Ukraińców działających na zlecenie rosyjskich służb.",
+      "data": "2025-11-18",
+      "url": "https://www.aljazeera.com/news/2025/11/18/poland-blames-two-ukrainians-allegedly-working-for-russia-for-railway-blast",
+      "title": "Poland blames two Ukrainians allegedly working for Russia for railway blast"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs5-spadek-dochodow-rosji-z-surowcow-2020": {
+   "person": "marek-budzisz",
+   "thesis": "W 2020 r. dochody Rosji z eksportu surowców do Europy spadną jeszcze bardziej niż w roku poprzednim.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2020 r. import UE z Rosji spadł ze 145 mld do 95,2 mld euro, czyli o 34,3%. Rosyjskie przychody z eksportu ropy zmniejszyły się o 41%, a gazu o 40%.",
+   "outcomeDate": "2020",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Euro area international trade in goods surplus €29.2 bn",
+     "url": "https://ec.europa.eu/eurostat/documents/2995521/12434148/6-15022021-BP-EN.pdf/e8b971dd-7b51-752b-2253-7fdb1786f4d9"
+    },
+    {
+     "title": "Russia's crude oil exports declined by 11% to 239 Mt in 2020",
+     "url": "https://www.enerdata.net/publications/daily-energy-news/russias-crude-oil-exports-declined-11-239-mt-2020.html"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2020 r. ceny ropy były na wieloletnich dołkach, a popyt w Europie załamany przez lockdowny, więc duży spadek przychodów był powszechnie oczekiwany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Import UE z Rosji spadł ze 145,0 mld euro w 2019 r. do 95,2 mld euro w 2020 r. (-34,3%).",
+      "data": "2021-02-15",
+      "url": "https://ec.europa.eu/eurostat/documents/2995521/12434148/6-15022021-BP-EN.pdf/e8b971dd-7b51-752b-2253-7fdb1786f4d9",
+      "title": "Euro area international trade in goods surplus €29.2 bn"
+     },
+     {
+      "fakt": "Przychody Rosji z eksportu ropy spadły w 2020 r. o 41%, produktów naftowych o 32%, a gazu o 40%.",
+      "data": "2021",
+      "url": "https://www.enerdata.net/publications/daily-energy-news/russias-crude-oil-exports-declined-11-239-mt-2020.html",
+      "title": "Russia's crude oil exports declined by 11% to 239 Mt in 2020"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał załamanie cen ropy i gazu w pandemii, a przychody spadły dużo mocniej niż wolumeny."
+    }
+   }
+  },
+  "mbs5-presja-finansowa-oslabi-pozycje-rosji": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli powtórzy się silna presja finansowa na Rosję i Zachód ją utrzyma, za rok Rosja będzie negocjować z dużo gorszej pozycji i ustąpi w większej liczbie spraw.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Załamanie, na które liczył autor, nie potrwało: ropa odbiła, w 2021 r. Brent kosztował średnio 71 dolarów za baryłkę. Wiosną 2021 r. Rosja nie negocjowała z pozycji słabości, lecz gromadziła wojska przy Ukrainie.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Crude oil prices increased in 2021 as global crude oil demand outpaced supply",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=50738"
+    },
+    {
+     "title": "Russia's Coercive Diplomacy: Why Did the Kremlin Mass Its Forces Near Ukraine This Spring?",
+     "url": "https://www.fpri.org/article/2021/08/russias-coercive-diplomacy-why-did-the-kremlin-mass-its-forces-near-ukraine-this-spring/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2020 r. ropa była po gwałtownym załamaniu, ale powszechnie spodziewano się jej częściowego odbicia i mało kto oczekiwał szybkich ustępstw Rosji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ropa Brent zaczęła 2021 r. od około 50 dolarów za baryłkę, a średnia za ten rok wyniosła 71 dolarów, najwięcej od trzech lat.",
+      "data": "2022-01-04",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=50738",
+      "title": "Crude oil prices increased in 2021 as global crude oil demand outpaced supply"
+     },
+     {
+      "fakt": "Wiosną 2021 r. Rosja zgromadziła przy granicy z Ukrainą od około 80 do 120 tys. żołnierzy; 22 kwietnia ogłosiła koniec manewrów, ale część sprzętu i wojsk została.",
+      "data": "2021-08-23",
+      "url": "https://www.fpri.org/article/2021/08/russias-coercive-diplomacy-why-did-the-kremlin-mass-its-forces-near-ukraine-this-spring/",
+      "title": "Russia's Coercive Diplomacy: Why Did the Kremlin Mass Its Forces Near Ukraine This Spring?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs5-regiony-rosji-dzialaja-na-wlasna-reke": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli kryzys potrwa dłużej, a odbudowa rezerw się odwlecze, rosyjskie regiony zaczną działać na własną rękę w stylu „ratuj się kto może”.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Kryzys nie przeciągnął się tak, jak zakładał warunek: po spadku PKB o 3% w 2020 r. rosyjska gospodarka w 2021 r. mocno odbiła. Nie da się więc sprawdzić, jak regiony zachowałyby się przy długim załamaniu.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's Economic Recovery Gathers Pace, Says New World Bank Report",
+     "url": "https://www.worldbank.org/en/news/press-release/2021/05/26/russia-s-economic-recovery-gathers-pace-says-new-world-bank-report"
+    },
+    {
+     "title": "Inflation and geopolitical risks will constrain growth",
+     "url": "https://economic-research.bnpparibas.com/html/en-US/Inflation-geopolitical-risks-will-constrain-growth-1/25/2022,44957"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według Banku Światowego PKB Rosji spadł w 2020 r. o 3,0%, a w maju 2021 r. ożywienie nabierało tempa.",
+      "data": "2021-05-26",
+      "url": "https://www.worldbank.org/en/news/press-release/2021/05/26/russia-s-economic-recovery-gathers-pace-says-new-world-bank-report",
+      "title": "Russia's Economic Recovery Gathers Pace, Says New World Bank Report"
+     },
+     {
+      "fakt": "W styczniu 2022 r. BNP Paribas oceniał, że rosyjska gospodarka mocno odbiła w 2021 r.",
+      "data": "2022-01-25",
+      "url": "https://economic-research.bnpparibas.com/html/en-US/Inflation-geopolitical-risks-will-constrain-growth-1/25/2022,44957",
+      "title": "Inflation and geopolitical risks will constrain growth"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs5-kryzys-eskaluje-protesty-w-rosji": {
+   "person": "marek-budzisz",
+   "thesis": "Pogarszająca się sytuacja gospodarcza w Rosji doprowadzi do eskalacji lokalnych protestów.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Pod koniec maja 2020 r. gotowość Rosjan do protestów z powodu spadku poziomu życia (28%) była najwyższa od jesieni 2018 r., a od lipca w Chabarowsku trwały wielotysięczne demonstracje. Wywołało je jednak aresztowanie gubernatora, a nie gospodarka, a liczba protestów w II kwartale 2020 r. była niższa niż w I kwartale (424 wobec 534), gdy pandemia ograniczyła wyjścia na ulice.",
+   "outcomeDate": "2020-07",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "‘Levada Center’: 28 percent of Russians prepared to protest falling living standards",
+     "url": "https://meduza.io/en/news/2020/06/01/levada-center-28-percent-of-russians-prepared-to-protest-falling-living-standards"
+    },
+    {
+     "title": "Protests in Khabarovsk: Causes and Directions",
+     "url": "https://jamestown.org/program/protests-in-khabarovsk-causes-and-directions/"
+    },
+    {
+     "title": "Pandemic in Russia Depressed Protest Activity and Changed Its Format, New Report Says",
+     "url": "https://windowoneurasia2.blogspot.com/2020/09/pandemic-in-russia-depressed-protest.html"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "W maju 2020 r. Rosja była w lockdownie, ropa mocno staniała i powszechnie spodziewano się recesji oraz wzrostu niezadowolenia; ograniczenia pandemiczne utrudniały jednak demonstracje.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sondaż Centrum Lewady z 22–24 maja 2020 r.: 28% badanych gotowych protestować z powodu spadku poziomu życia; poprzedni szczyt 30% w listopadzie 2018 r.",
+      "data": "2020-06-01",
+      "url": "https://meduza.io/en/news/2020/06/01/levada-center-28-percent-of-russians-prepared-to-protest-falling-living-standards",
+      "title": "‘Levada Center’: 28 percent of Russians prepared to protest falling living standards"
+     },
+     {
+      "fakt": "Po aresztowaniu gubernatora Furgała 9 lipca 2020 r. w Chabarowsku protestowało według różnych źródeł 50–80 tys. osób; przyczyny były głównie polityczne.",
+      "data": "2020-07",
+      "url": "https://jamestown.org/program/protests-in-khabarovsk-causes-and-directions/",
+      "title": "Protests in Khabarovsk: Causes and Directions"
+     },
+     {
+      "fakt": "Liczba akcji protestacyjnych: 624 w IV kw. 2019, 534 w I kw. 2020 i 424 w II kw. 2020.",
+      "data": "2020-09-10",
+      "url": "https://windowoneurasia2.blogspot.com/2020/09/pandemic-in-russia-depressed-protest.html",
+      "title": "Pandemic in Russia Depressed Protest Activity and Changed Its Format, New Report Says"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał pogorszenie gospodarki; niezadowolenie z poziomu życia rosło, lecz największe protesty wybuchły z powodów politycznych."
+    }
+   }
+  },
+  "mbs5-krotki-kryzys-putin-utrzyma-pozycje": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli kryzys zakończy się w ciągu trzech miesięcy, Putin raczej utrzyma swoją pozycję i nie dojdzie do zmian.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zakładała, że kryzys z 2020 r. skończy się w ciągu trzech miesięcy od maja. Tak się nie stało: w październiku 2020 r. w Rosji rosła druga fala zakażeń, a gospodarka wciąż była w recesji.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russia's Economic Recovery Cooled Before Second Wave Struck",
+     "url": "https://www.themoscowtimes.com/2020/10/22/coronavirus-recession-russias-economic-recovery-cooled-before-second-wave-struck-a71825/pdf"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKB Rosji spadł w III kwartale o 3,8% po 8% w II kwartale, ożywienie słabło, a druga fala zakażeń przybierała na sile.",
+      "data": "2020-10-22",
+      "url": "https://www.themoscowtimes.com/2020/10/22/coronavirus-recession-russias-economic-recovery-cooled-before-second-wave-struck-a71825/pdf",
+      "title": "Russia's Economic Recovery Cooled Before Second Wave Struck"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

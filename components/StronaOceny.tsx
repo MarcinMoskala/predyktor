@@ -265,7 +265,7 @@ export default function StronaOceny({ a, k }: { a: Subject; k: MetricKey }) {
       </nav>
       <section className="pk-section" {...dk(cel)}>
         <div className="pk-h-row"><h2 className="pk-h2">{book ? "Dlaczego taki wynik tej książki" : "Dlaczego taki wynik u tego analityka"}</h2><Komentuj cel={cel} ikona /></div>
-        {a.pending > 0 && <p className="pk-fine pk-czesciowy"><b>Wynik jest częściowy.</b> {a.pending} prognoz czeka jeszcze na ocenę i nie wchodzi do wyniku.</p>}
+        {a.pending > 0 && <p className="pk-fine pk-czesciowy"><b>Wynik jest częściowy.</b> Kolejne prognozy są jeszcze oceniane i nie wchodzą do wyniku.</p>}
         {v == null && k !== "czestotliwosc" ? <div className="pk-null"><strong>brak danych</strong><p>{metricMissing(a, k)}</p></div> : null}
         {k === "jakosc" && v != null && <Quality a={a} />}
         {k === "jasnosc" && v != null && <Clarity a={a} />}

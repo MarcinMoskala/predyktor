@@ -1273,5 +1273,425 @@
     "priorContext": "Po rosyjskim uderzeniu w kierunku Charkowa narastała debata o zgodzie na rażenie celów w Rosji zachodnią bronią. Popierała to część sojuszników, a w Waszyngtonie trwała dyskusja."
    }
   ]
+ },
+ "mbs5-armia-rosji-nie-zalamie-sie-kadrowo": {
+  "thesis": "Armia rosyjska nie załamie się z powodu braków kadrowych.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2023 r. Rosja ponosiła ciężkie straty, ale prowadziła intensywny nabór kontraktowy i broniła się skutecznie na południu."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2023 r. Rosja ponosiła duże straty, ale uzupełniała je rekrutacją kontraktową i skutkami mobilizacji z 2022 r. Front pod naporem ukraińskiej kontrofensywy się utrzymywał."
+   }
+  ]
+ },
+ "mbs5-brak-gwarancji-bez-polski": {
+  "thesis": "Żadne gwarancje bezpieczeństwa dla Ukrainy, natowskie ani inne, nie będą możliwe bez Polski jako gwaranta.",
+  "rundy": [
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2023 r. dyskutowano o różnych modelach gwarancji dla Ukrainy, głównie z udziałem USA i największych państw Europy. Polska była kluczowym zapleczem pomocy."
+   },
+   {
+    "prior": 0.1,
+    "priorConfidence": "srednia",
+    "priorContext": "Wiosną 2023 r., przed szczytem NATO w Wilnie, dyskutowano o różnych formach gwarancji dla Ukrainy, głównie z udziałem USA i największych państw Europy. Polska była głównym zapleczem logistycznym pomocy."
+   }
+  ]
+ },
+ "mbs5-brak-powojennego-boomu-demograficznego": {
+  "thesis": "Po wojnie na Ukrainie może nie dojść do boomu demograficznego ani masowych powrotów z emigracji.",
+  "rundy": [
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2023 r. miliony Ukraińców, głównie kobiet z dziećmi, przebywały za granicą, a wojna trwała. Demografowie ostrzegali przed trwałym ubytkiem ludności, choć deklaracje powrotu były jeszcze częste."
+   },
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "Miliony Ukraińców, głównie kobiet z dziećmi, przebywały za granicą, a dzietność już przed wojną była bardzo niska. Badania wskazywały, że chęć powrotu słabnie z czasem."
+   }
+  ]
+ },
+ "mbs5-brak-zielonych-ludzikow-w-polsce": {
+  "thesis": "Trudno sobie wyobrazić, by Rosja mogła posłużyć się w Polsce „zielonymi ludzikami”.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2019 r. o „zielonych ludzikach” dyskutowano od aneksji Krymu, głównie w kontekście państw bałtyckich z dużą mniejszością rosyjską. Polska takiej mniejszości nie miała."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po 2014 r. dyskutowano o zagrożeniu działaniami hybrydowymi, głównie wobec państw bałtyckich z dużą mniejszością rosyjskojęzyczną. Polska jest jednolita narodowościowo i należy do NATO."
+   }
+  ]
+ },
+ "mbs5-droga-ukrainy-do-nato-niekrotka": {
+  "thesis": "Proces wchodzenia Ukrainy do NATO niestety nie będzie krótki.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2023 r., przed szczytem w Wilnie, Kijów zabiegał o zaproszenie do NATO. USA i Niemcy sygnalizowały, że w czasie wojny członkostwo nie wchodzi w grę."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Przed szczytem w Wilnie Ukraina zabiegała o jasną ścieżkę do NATO, ale USA i Niemcy były ostrożne. Panowała zgoda, że przyjęcie w czasie wojny jest bardzo mało realne."
+   }
+  ]
+ },
+ "mbs5-europa-nie-wejdzie-do-wojny": {
+  "thesis": "Państwa europejskie nie zaryzykują wejścia do wojny po stronie Ukrainy.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2025 r. europejscy przywódcy rozważali siły gwarancyjne dopiero po rozejmie. Żadne państwo nie deklarowało udziału w walkach."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2025 r. część państw europejskich rozważała wysłanie wojsk na Ukrainę dopiero po rozejmie. Żaden rząd nie zapowiadał udziału w walkach."
+   }
+  ]
+ },
+ "mbs5-gospodarka-rosji-nie-wymusi-pokoju": {
+  "thesis": "Rosyjska gospodarka i dochody z ropy nie załamią się na tyle, by Rosja zawarła pokój równoznaczny z akceptacją porażki.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2025 r., tuż po szczycie w Anchorage, rosyjska gospodarka wyraźnie zwalniała, ale nie była bliska załamania. Kreml utrzymywał maksymalistyczne żądania."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2025 r. rosyjska gospodarka wyraźnie zwalniała, a dochody z ropy i gazu spadały. Kreml nadal stawiał twarde warunki pokoju i finansował wojnę."
+   }
+  ]
+ },
+ "mbs5-kolejne-ataki-na-most-kerczenski": {
+  "thesis": "Niewykluczone, że ataki na most Kerczeński będą się powtarzać.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "Latem 2023 r. most Kerczeński był już dwukrotnie poważnie uszkodzony, a władze Ukrainy nazywały go uprawnionym celem. Rosja wzmacniała jego obronę."
+   },
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "Most Krymski został uszkodzony w październiku 2022 r. i ponownie w lipcu 2023 r. Ukraińskie władze mówiły otwarcie, że uważają go za uprawniony cel, a Rosja wzmacniała jego obronę."
+   }
+  ]
+ },
+ "mbs5-kontrofensywa-2023-nie-dojdzie-do-krymu": {
+  "thesis": "Ukraińska kontrofensywa w 2023 r. nie doprowadzi linii frontu do Krymu.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku sierpnia 2023 r. ukraińska kontrofensywa na Zaporożu postępowała powoli i z dużymi stratami. Od Krymu dzieliła ją duża odległość i kolejne linie obrony."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Ukraińska kontrofensywa trwała od czerwca 2023 r. i napotykała silnie umocnione i zaminowane linie obrony. Postępy liczono w pojedynczych kilometrach, a od Krymu dzieliła je duża odległość."
+   }
+  ]
+ },
+ "mbs5-krym-stanie-sie-ciezarem-dla-rosji": {
+  "thesis": "Krym stopniowo, choć nie bardzo szybko, będzie się stawał dla Rosji ciężarem zamiast atutem strategicznym.",
+  "rundy": [
+   {
+    "prior": 0.77,
+    "priorConfidence": "niska",
+    "priorContext": "Latem 2023 r. Ukraina coraz częściej atakowała cele na Krymie, w tym most Kerczeński. Rosja nadal kontrolowała półwysep i korytarz lądowy do niego."
+   },
+   {
+    "prior": 0.68,
+    "priorConfidence": "niska",
+    "priorContext": "W połowie 2023 r. Ukraina atakowała dronami i rakietami cele na Krymie, w tym most Krymski. Rosja nadal używała półwyspu jako głównego zaplecza dla frontu południowego i floty."
+   }
+  ]
+ },
+ "mbs5-kryzys-eskaluje-protesty-w-rosji": {
+  "thesis": "Pogarszająca się sytuacja gospodarcza w Rosji doprowadzi do eskalacji lokalnych protestów.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "Wiosną 2020 r. Rosję dotknęły jednocześnie pandemia i załamanie cen ropy. Spodziewano się spadku dochodów, ale władza mocno ograniczała możliwość protestów."
+   },
+   {
+    "prior": 0.68,
+    "priorConfidence": "srednia",
+    "priorContext": "Wiosną 2020 r. Rosja wchodziła w recesję wywołaną pandemią i spadkiem cen ropy, a zgromadzenia były ograniczone. W poprzednich latach dochodziło do lokalnych protestów, np. w sprawie śmieci i przed wyborami w Moskwie."
+   }
+  ]
+ },
+ "mbs5-lata-agresji-hybrydowej-przeciw-polsce": {
+  "thesis": "Polska przez lata będzie mierzyć się z agresją hybrydową ze strony Białorusi i Rosji.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W czerwcu 2024 r. trwała presja migracyjna na granicy z Białorusią, niedawno raniono tam żołnierza, a służby informowały o sabotażu i cyberatakach. Powszechnie oczekiwano, że napięcie potrwa."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Od 2021 r. trwał kryzys na granicy z Białorusią, a po inwazji na Ukrainę mnożyły się przypadki sabotażu i cyberataków przypisywanych Rosji. Władze zapowiadały długotrwałą rozbudowę zabezpieczeń granicy."
+   }
+  ]
+ },
+ "mbs5-napiecie-przed-wyborami-2023": {
+  "thesis": "Przed wyborami parlamentarnymi w Polsce w 2023 r. napięcie w regionie wzrośnie.",
+  "rundy": [
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku sierpnia 2023 r. białoruskie śmigłowce naruszyły polską przestrzeń, a wagnerowcy stacjonowali blisko granicy. Do wyborów zostało około dwóch miesięcy."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "Latem 2023 r. na Białoruś przybyli najemnicy Grupy Wagnera, 1 sierpnia białoruskie śmigłowce naruszyły polską przestrzeń powietrzną, a na granicy trwała presja migracyjna. Wybory w Polsce spodziewane były jesienią."
+   }
+  ]
+ },
+ "mbs5-ofensywa-ukrainy-wiosna-lato-2023": {
+  "thesis": "Wiosną lub latem 2023 r. ruszy ukraińska ofensywa i znacząco wzrośnie intensywność wojny.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2023 r. kontrofensywę zapowiadano otwarcie, a Ukraina kończyła szkolenie i zbrojenie nowych brygad. Pytanie dotyczyło głównie terminu i kierunku."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wiosną 2023 r. Ukraina przygotowywała nowe brygady wyposażone w zachodnie czołgi i wozy bojowe. Kontrofensywa była powszechnie oczekiwana, a Rosja budowała umocnienia."
+   }
+  ]
+ },
+ "mbs5-polska-jako-zaplecze-narazona-na-atak": {
+  "thesis": "Polska jako zaplecze zaopatrzeniowe Ukrainy będzie narażona na ataki, zarówno poniżej, jak i powyżej progu artykułu 5.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "niska",
+    "priorContext": "W maju 2023 r. Polska była głównym szlakiem dostaw dla Ukrainy. Notowano cyberataki i przypadki szpiegostwa, a ujawniona niedawno sprawa rakiety pod Bydgoszczą budziła niepokój."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2023 r. przez Polskę szła większość zachodniej pomocy wojskowej dla Ukrainy. Notowano cyberataki i przypadki szpiegostwa, a w listopadzie 2022 r. w Przewodowie spadła rakieta."
+   }
+  ]
+ },
+ "mbs5-polska-nieprzejednana-wobec-bialorusi": {
+  "thesis": "Polska przez najbliższe miesiące, a może lata, będzie trwać przy nieprzejednanym stanowisku wobec Białorusi, choć inni będą z nią rozmawiać.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W sierpniu 2025 r. USA rozmawiały z Łukaszenką, a Polska utrzymywała twardą linię z powodu granicy i więzionych Polaków. Zmiany stanowiska Warszawy nie zapowiadano."
+   },
+   {
+    "prior": 0.83,
+    "priorConfidence": "srednia",
+    "priorContext": "W sierpniu 2025 r. relacje Polski z Białorusią były bardzo złe z powodu presji na granicy i uwięzienia Andrzeja Poczobuta. Jednocześnie USA wznowiły kontakty z Łukaszenką."
+   }
+  ]
+ },
+ "mbs5-powtarzajace-sie-prowokacje-bialorusi": {
+  "thesis": "Prowokacje z kierunku Białorusi, w tym naruszenia polskiej przestrzeni powietrznej, będą się powtarzać, a być może się nasilą.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku sierpnia 2023 r., po naruszeniu przestrzeni przez białoruskie śmigłowce, trwała presja migracyjna, a przy granicy byli wagnerowcy. Polska wzmacniała tam wojsko."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "1 sierpnia 2023 r. białoruskie śmigłowce naruszyły polską przestrzeń powietrzną. Od 2021 r. trwała presja migracyjna na granicy, a na Białorusi stacjonowali wagnerowcy."
+   }
+  ]
+ },
+ "mbs5-proba-przeniesienia-walk-na-krym": {
+  "thesis": "Ukraina już w ramach ofensywy 2023 r. spróbuje przenieść przynajmniej część działań wojennych na Krym.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "W maju 2023 r. oczekiwano ukraińskiej ofensywy, a władze w Kijowie mówiły o odzyskaniu Krymu. Na półwyspie zdarzały się już ataki dronów i wybuchy."
+   },
+   {
+    "prior": 0.83,
+    "priorConfidence": "srednia",
+    "priorContext": "Wiosną 2023 r. Ukraina przygotowywała kontrofensywę, a na Krymie zdarzały się już ataki dronów i sabotaż. Zachód ostrożnie podchodził do przekazywania broni dalekiego zasięgu."
+   }
+  ]
+ },
+ "mbs5-rosja-odbuduje-potencjal-wojskowy": {
+  "thesis": "Rosja po pewnym czasie (szacunkowo 5–10 lat) odbuduje potencjał wojskowy sprzed agresji i znów będzie groźna.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2023 r. Rosja miała za sobą duże straty, ale zwiększała produkcję zbrojeniową. Zachodnie służby szacowały czas odbudowy jej sił na kilka lat."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2023 r. Rosja traciła dużo sprzętu i ludzi, ale zwiększała produkcję zbrojeniową. Szacunki zachodnich służb mówiły o kilku latach potrzebnych na odbudowę sił."
+   }
+  ]
+ },
+ "mbs5-rosja-w-syrii-bez-zmiany-frontu": {
+  "thesis": "Rosja nie zmieni w Syrii frontu i będzie rozgrywać własną kartę, która nie polega na wspieraniu obecności Iranu.",
+  "rundy": [
+   {
+    "prior": 0.87,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2019 r. Rosja i Iran wspólnie wspierały Asada, ale Moskwa utrzymywała bliskie kontakty z Izraelem i nie przeszkadzała zwykle w jego nalotach na cele irańskie."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Rosja i Iran wspólnie wspierały Asada, ale różniły się w sprawie wpływów w Syrii. Moskwa utrzymywała dobre kontakty z Izraelem i zwykle nie przeszkadzała jego nalotom."
+   }
+  ]
+ },
+ "mbs5-rozpad-malzenstw-po-wojnie": {
+  "thesis": "Po wojnie na Ukrainie będzie widoczne zjawisko rozpadania się małżeństw.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2023 r. wiele ukraińskich rodzin żyło w rozłące: mężczyźni w kraju lub na froncie, kobiety z dziećmi za granicą. Mówiono o rosnących kosztach społecznych wojny."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "niska",
+    "priorContext": "Wojna rozdzieliła wiele rodzin: mężczyźni w wieku poborowym w większości nie mogli wyjechać, a kobiety z dziećmi przebywały za granicą. Żołnierze wracali z urazami psychicznymi."
+   }
+  ]
+ },
+ "mbs5-spadek-dochodow-rosji-z-surowcow-2020": {
+  "thesis": "W 2020 r. dochody Rosji z eksportu surowców do Europy spadną jeszcze bardziej niż w roku poprzednim.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku maja 2020 r. ceny ropy i gazu były na wieloletnich minimach, a europejska gospodarka stała w lockdownach. Rynki spodziewały się słabego roku dla eksporterów surowców."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wiosną 2020 r. pandemia gwałtownie obniżyła popyt, a ceny ropy i gazu w Europie spadły do bardzo niskich poziomów. Rosja zgodziła się też na duże cięcia wydobycia w ramach OPEC+."
+   }
+  ]
+ },
+ "mbs5-starcie-izraela-z-iranem-w-syrii": {
+  "thesis": "W najbliższym czasie bardzo realny jest konflikt Izraela z Iranem o irańską obecność w Syrii, z uderzeniami, a nawet wejściem wojsk na teren Syrii.",
+  "rundy": [
+   {
+    "prior": 0.14,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2019 r. Izrael otwarcie przyznawał się do nalotów na irańskie cele w Syrii, a Iran reagował ograniczenie. Część komentatorów obawiała się szerszego starcia."
+   },
+   {
+    "prior": 0.22,
+    "priorConfidence": "srednia",
+    "priorContext": "Izrael od kilku lat prowadził naloty na cele irańskie i Hezbollahu w Syrii, a w 2018 r. doszło do bezpośredniej wymiany ognia. Obie strony unikały dotąd pełnej wojny, a w Syrii obecna była Rosja."
+   }
+  ]
+ },
+ "mbs5-ukraina-nie-wygra-wojny": {
+  "thesis": "Ukraina nie wygra wojny z Rosją.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2025 r. Rosja powoli posuwała się naprzód, a Ukraina miała problemy z uzupełnieniami. Rozmowy toczyły się wokół warunków zakończenia wojny, nie zwycięstwa militarnego Kijowa."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2025 r. Rosja powoli posuwała się naprzód, Ukraina miała kłopoty z mobilizacją, a administracja USA naciskała na porozumienie, po szczycie na Alasce. Odzyskanie siłą całego terytorium uchodziło za mało realne."
+   }
+  ]
+ },
+ "mbs5-ukraina-sama-nie-utrzyma-armii": {
+  "thesis": "Po wojnie Ukraina nie będzie w stanie samodzielnie utrzymać armii zdolnej odstraszać Rosję.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2023 r. ukraiński budżet i armia w dużej mierze zależały od pomocy Zachodu, a gospodarka mocno się skurczyła. Dyskutowano o długoterminowych gwarancjach i wsparciu."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2023 r. budżet i uzbrojenie Ukrainy w dużej mierze zależały od pomocy Zachodu, a gospodarka mocno się skurczyła. Dyskutowano o długoterminowych gwarancjach i wsparciu dla jej armii po wojnie."
+   }
+  ]
+ },
+ "mbs5-usa-minsk-bez-gwaltownych-ruchow": {
+  "thesis": "W rozmowach USA z Mińskiem nie należy się spodziewać gwałtownych ruchów w sprawie usamodzielniania Białorusi od Rosji.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2025 r. USA wznowiły kontakty z Mińskiem, uzyskując zwalnianie więźniów. Białoruś pozostawała ściśle związana z Rosją."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2025 r. USA wznowiły kontakty z Mińskiem, co przynosiło m.in. zwolnienia więźniów. Białoruś pozostawała jednak ściśle związana z Rosją gospodarczo i wojskowo."
+   }
+  ]
+ },
+ "mbs5-wagnerowcy-jako-narzedzie-nacisku": {
+  "thesis": "Łukaszenka będzie chciał używać wagnerowców do wymuszania ustępstw, np. zwolnienia z części sankcji.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "Po czerwcowym buncie część Grupy Wagnera trafiła na Białoruś, co niepokoiło Polskę i Litwę. Nie było jasne, jaką rolę tam odegra i kto będzie nią kierował."
+   },
+   {
+    "prior": 0.1,
+    "priorConfidence": "srednia",
+    "priorContext": "Po buncie z czerwca 2023 r. część wagnerowców trafiła na Białoruś, a ich przyszłość była niejasna. Białoruś była objęta szerokimi sankcjami, a relacje z Zachodem pozostawały bardzo złe."
+   }
+  ]
+ },
+ "mbs5-walki-o-krym-bez-triumfu-putina": {
+  "thesis": "Jeśli działania wojenne obejmą Krym, rosyjskie wybory prezydenckie 2024 r. nie będą dla Putina triumfem.",
+  "rundy": [
+   {
+    "prior": 0.1,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2023 r. spodziewano się, że Putin wystartuje w 2024 r. i wygra. Rosyjski system wyborczy był ściśle kontrolowany, a opozycja stłumiona."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "Wybory prezydenckie w Rosji zaplanowano na marzec 2024 r. Konkurencja polityczna była praktycznie zlikwidowana, a sondaże pokazywały wysokie poparcie dla Putina mimo wojny."
+   }
+  ]
  }
 }
