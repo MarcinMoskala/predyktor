@@ -1,0 +1,928 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "lss1-handel-z-chinami-bez-poprawy",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "kierunek-niezgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-rozmieszczenie-rosyjskich-sil-a-ocena-usa",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "nierozstrzygalna",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "jbs7-putin-nie-uzyje-broni-jadrowej": {
+   "person": "jacek-bartosiak",
+   "thesis": "Po sprzeciwie Chin Putin nie odważy się użyć broni jądrowej.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Przez ponad cztery lata po tej wypowiedzi Rosja nie użyła broni jądrowej, a w styczniu 2025 r. sekretarz stanu USA mówił, że są powody sądzić, iż Chiny ją od tego odwodziły. Groźby jednak wracały, a w grudniu 2026 r. donoszono o sondażach Kremla o przyzwoleniu na takie uderzenie, przy czym źródło bliskie Kremlowi mówiło, że Rosja go nie planuje.",
+   "outcomeDate": "2026-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Xi warns Putin nuclear weapons in Ukraine is a red line. So much for a 'no limits' friendship",
+     "url": "https://fortune.com/2022/11/04/xi-warns-putin-nuclear-weapons-ukraine-war-red-line/"
+    },
+    {
+     "title": "China may have stopped Putin from using nuclear weapons, Blinken says",
+     "url": "https://kyivindependent.com/china-may-have-stopped-putin-from-using-nuclear-weapons-blinken-says"
+    },
+    {
+     "title": "Bloomberg: Kremlin begins gauging Russians' views on using nuclear weapons against Ukraine",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068228/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2022 r., po jesiennym szczycie obaw i oświadczeniu Xi, użycie broni jądrowej uważano za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Xi podczas rozmów ze Scholzem wezwał do odrzucenia groźby użycia broni jądrowej.",
+      "data": "2022-11-04",
+      "url": "https://fortune.com/2022/11/04/xi-warns-putin-nuclear-weapons-ukraine-war-red-line/",
+      "title": "Xi warns Putin nuclear weapons in Ukraine is a red line. So much for a 'no limits' friendship"
+     },
+     {
+      "fakt": "Blinken: są powody sądzić, że Chiny powiedziały Rosji, by tego nie robiła.",
+      "data": "2025-01-04",
+      "url": "https://kyivindependent.com/china-may-have-stopped-putin-from-using-nuclear-weapons-blinken-says",
+      "title": "China may have stopped Putin from using nuclear weapons, Blinken says"
+     },
+     {
+      "fakt": "Kreml miał zlecić sondaże o użyciu broni jądrowej przeciw Ukrainie, a źródło bliskie Kremlowi mówiło, że Rosja nie planuje jej użyć.",
+      "data": "2026-12-17",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068228/",
+      "title": "Bloomberg: Kremlin begins gauging Russians' views on using nuclear weapons against Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał sprzeciw Chin; wypowiedź Blinkena sugeruje, że ten nacisk mógł działać, ale przyczyny braku użycia nie da się twardo udowodnić."
+    }
+   }
+  },
+  "jbs7-niemieckie-koncerny-zyski-za-zgoda-chin": {
+   "person": "jacek-bartosiak",
+   "thesis": "Za kilka lat niemieckie koncerny nie będą mogły realizować zysków w Chinach bez zgody chińskich władz.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. nie znaleziono wprowadzonego wymogu zgody Chin na realizowanie zysków przez niemieckie firmy, a te nadal zwiększały inwestycje (w pierwszym półroczu 2026 r. o 5,6 mld euro więcej niż rok wcześniej). Rosła zależność od chińskich licencji na metale ziem rzadkich, ale okres „kilku lat” jeszcze w pełni nie minął.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "German firms lift China investment as US outlays fall, IW study shows",
+     "url": "https://live.euronext.com/en/financial-news/german-firms-lift-china-investment-us-outlays-fall-iw-study-shows"
+    }
+   ],
+   "prior": 0.12,
+   "priorConfidence": "niska",
+   "priorContext": "W listopadzie 2022 r. po wizycie Scholza dyskutowano o zależności niemieckiej gospodarki od Chin. Wprost blokady zysków raczej nie oczekiwano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W pierwszym półroczu 2026 r. niemieckie firmy zainwestowały w Chinach o 5,6 mld euro więcej niż rok wcześniej.",
+      "data": "2026-09-14",
+      "url": "https://live.euronext.com/en/financial-news/german-firms-lift-china-investment-us-outlays-fall-iw-study-shows",
+      "title": "German firms lift China investment as US outlays fall, IW study shows"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs7-polityka-usa-bez-zmian-po-wyborach": {
+   "person": "jacek-bartosiak",
+   "thesis": "Niezależnie od wyniku wyborów do Kongresu strategia Bidena i amerykańska polityka wobec wojny na Ukrainie się nie zmienią.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Administracja Bidena do końca kadencji popierała Ukrainę, a w kwietniu 2024 r. weszła w życie ustawa z ok. 61 mld dolarów pomocy. Zdobycie Izby Reprezentantów przez Republikanów opóźniło jednak ten pakiet o wiele miesięcy.",
+   "outcomeDate": "2024-04-24",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "WATCH: Biden delivers remarks on military aid bill for Ukraine, Israel and other U.S. allies",
+     "url": "https://www.pbs.org/newshour/politics/watch-live-biden-delivers-remarks-on-military-aid-bill-for-ukraine-israel-and-other-u-s-allies"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2022 r. spodziewano się przejęcia Izby przez Republikanów; część z nich zapowiadała ograniczenie pomocy, lecz poparcie dla Ukrainy w Kongresie było wciąż szerokie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 kwietnia 2024 r. Biden podpisał ustawę z ok. 61 mld dolarów dla Ukrainy, po miesiącach blokowania głosowania w Izbie Reprezentantów.",
+      "data": "2024-04-24",
+      "url": "https://www.pbs.org/newshour/politics/watch-live-biden-delivers-remarks-on-military-aid-bill-for-ukraine-israel-and-other-u-s-allies",
+      "title": "WATCH: Biden delivers remarks on military aid bill for Ukraine, Israel and other U.S. allies"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał interes narodowy ponad podziałami partyjnymi; pomoc przeszła dzięki głosom obu partii, ale spór partyjny ją długo wstrzymywał."
+    }
+   }
+  },
+  "jbs7-niemcy-odbuduja-ukraine-i-rosje": {
+   "person": "jacek-bartosiak",
+   "thesis": "Może się tak skończyć, że jeśli dojdzie do rozejmu lub przerwy w wojnie, zwłaszcza niekorzystnej dla Ukrainy (bez odzyskania Krymu i Donbasu), Niemcy będą odbudowywać i Ukrainę, i Rosję.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależy od tego, że wojna zostanie przerwana rozejmem. Do 22 grudnia 2026 r. tak się nie stało: wojna trwa, rozmowy utknęły, a zapowiadano jedynie krótkie świąteczne przerwy w walkach.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "«Перспективы в тумане». Глава ГРУ заявил, что Украина на переговорах с Россией выдвигает «неприемлемые» требования",
+     "url": "https://ru.themoscowtimes.com/2026/12/20/perspektivy-v-tumane-glava-gru-zayavil-chto-ukraina-na-peregovorah-s-rossiey-a814693"
+    },
+    {
+     "title": "Kushner says ‘considerable’ work left to end Ukraine war",
+     "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wojna trwa, a rozmowy pokojowe nie przyniosły porozumienia; ostatnia runda z udziałem USA odbyła się w listopadzie i nie ma terminu kolejnej.",
+      "data": "2026-12-20",
+      "url": "https://ru.themoscowtimes.com/2026/12/20/perspektivy-v-tumane-glava-gru-zayavil-chto-ukraina-na-peregovorah-s-rossiey-a814693",
+      "title": "«Перспективы в тумане». Глава ГРУ заявил, что Украина на переговорах с Россией выдвигает «неприемлемые» требования"
+     },
+     {
+      "fakt": "Zapowiedziano jedynie krótkie świąteczne przerwy w walkach na przełomie grudnia i stycznia, a do zakończenia wojny zostało jeszcze dużo pracy.",
+      "data": "2026-12-11",
+      "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says ‘considerable’ work left to end Ukraine war"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs7-przewodow-dlugo-niewyjasniony": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeszcze długo nie będzie dokładnie wiadomo, co się stało z rakietą w Przewodowie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Choć szybko pojawiła się wersja o ukraińskiej rakiecie obrony powietrznej, śledztwo w styczniu 2024 r., ponad rok po zdarzeniu, zawieszono, bo Ukraina nie odpowiadała na wnioski o pomoc prawną. Kto i skąd wystrzelił pocisk, nie zostało wtedy formalnie ustalone.",
+   "outcomeDate": "2024-01-23",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Zawieszono śledztwo ws. wybuchu ukraińskiej rakiety w Przewodowie",
+     "url": "https://www.rmf24.pl/fakty/news-zawieszono-sledztwo-ws-wybuchu-ukrainskiej-rakiety-w-przewod,nId,7286874"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W dniach po wybuchu z 15 listopada 2022 r. Polska i USA wskazywały na ukraińską rakietę, a Ukraina temu zaprzeczała. Śledztwo dopiero się zaczynało.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "23 stycznia 2024 r. poinformowano o zawieszeniu śledztwa; według śledczych był to pocisk ukraińskiej obrony powietrznej, ale brak odpowiedzi z Kijowa uniemożliwiał ustalenie, kto i skąd go wystrzelił.",
+      "data": "2024-01-23",
+      "url": "https://www.rmf24.pl/fakty/news-zawieszono-sledztwo-ws-wybuchu-ukrainskiej-rakiety-w-przewod,nId,7286874",
+      "title": "Zawieszono śledztwo ws. wybuchu ukraińskiej rakiety w Przewodowie"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na sprzeczne interesy stron; brak współpracy Ukrainy, który zablokował śledztwo, pasuje do tego wyjaśnienia, choć pochodzenie pocisku wskazano dość szybko."
+    }
+   }
+  },
+  "jbs7-usa-nie-rozbija-rosji": {
+   "person": "jacek-bartosiak",
+   "thesis": "Stany Zjednoczone mogą nie chcieć ostatecznego wygrania wojny, czyli rozbicia Rosji, i na to nie pójdą.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "USA nie dążyły do rozbicia Rosji: w lutym 2025 r. administracja Trumpa rozpoczęła rozmowy z Putinem, uznała odzyskanie ziem sprzed 2014 r. za nierealne i postawiła na zakończenie wojny kompromisem.",
+   "outcomeDate": "2025",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "No NATO seat or US troops: Trump’s new roadmap to end Russia-Ukraine war",
+     "url": "https://www.aljazeera.com/news/2025/2/13/no-nato-seat-or-us-troops-trumps-new-roadmap-to-end-russia-ukraine-war"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2022 r. administracja Bidena wspierała Ukrainę, ale unikała eskalacji i nie deklarowała celu rozpadu Rosji. Takie rozbicie Rosji uważano za skrajnie mało prawdopodobny cel USA.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "12–13 lutego 2025 r. Trump rozmawiał z Putinem, a szef Pentagonu Hegseth ocenił, że odzyskanie granic sprzed 2014 r. i członkostwo Ukrainy w NATO nie są realnym wynikiem rozmów.",
+      "data": "2025-02-13",
+      "url": "https://www.aljazeera.com/news/2025/2/13/no-nato-seat-or-us-troops-trumps-new-roadmap-to-end-russia-ukraine-war",
+      "title": "No NATO seat or US troops: Trump’s new roadmap to end Russia-Ukraine war"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na mniejszą stawkę Amerykanów niż Polski i Ukrainy; USA rzeczywiście postawiły na zakończenie wojny, choć wyraźny zwrot przyniosła dopiero zmiana prezydenta."
+    }
+   }
+  },
+  "jbs7-rosja-zawieszenie-broni-by-sie-odbudowac": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rosja będzie dążyć do czasowego zawieszenia broni, by przez rok do trzech lat się odbudować i wrócić do wojny.",
+   "outcome": "chybiona",
+   "outcomeNote": "Rosja nie zabiegała o kilkuletnią przerwę, lecz ją odrzucała: w marcu 2025 r. uznała czasowe zawieszenie broni za niedopuszczalne i żądała ostatecznego porozumienia. Wojna trwała bez przerwy.",
+   "outcomeDate": "2025",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Temporary Ukraine Ceasefire ’Unacceptable,’ Russian MFA Spokeswoman Says",
+     "url": "https://www.themoscowtimes.com/2025/03/06/russia-says-temporary-ukraine-ceasefire-unacceptable-a88277"
+    },
+    {
+     "title": "Russia opposes temporary ceasefire, Kremlin says",
+     "url": "https://meduza.io/en/news/2025/03/13/russia-opposes-temporary-ceasefire-kremlin-says"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "niska",
+   "priorContext": "W listopadzie 2022 r. po porażkach pod Charkowem i Chersoniem wielu obserwatorów uważało, że Rosja chciałaby pauzy, by się przegrupować.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "6 marca 2025 r. rzeczniczka rosyjskiego MSZ odrzuciła czasowe zawieszenie broni, także miesięczne, nazywając je absolutnie niedopuszczalnym.",
+      "data": "2025-03-06",
+      "url": "https://www.themoscowtimes.com/2025/03/06/russia-says-temporary-ukraine-ceasefire-unacceptable-a88277",
+      "title": "Temporary Ukraine Ceasefire ’Unacceptable,’ Russian MFA Spokeswoman Says"
+     },
+     {
+      "fakt": "13 marca 2025 r. doradca Putina Uszakow mówił, że Moskwa chce długoterminowego porozumienia, a nie krótkiego rozejmu, który pozwoliłby Ukrainie się przegrupować.",
+      "data": "2025-03-13",
+      "url": "https://meduza.io/en/news/2025/03/13/russia-opposes-temporary-ceasefire-kremlin-says",
+      "title": "Russia opposes temporary ceasefire, Kremlin says"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że Rosja będzie potrzebować oddechu na odbudowę; tymczasem odbudowywała armię w trakcie wojny i uważała, że przerwa pomogłaby Ukrainie."
+    }
+   }
+  },
+  "jbs7-chiny-przyjma-sankcje-na-procesory": {
+   "person": "jacek-bartosiak",
+   "thesis": "Chiny przyjmą amerykańskie sankcje na mikroprocesory bez kontruderzenia i będą dalej promować globalizację.",
+   "outcome": "chybiona",
+   "outcomeNote": "Chiny odpowiedziały w kilka miesięcy: w maju 2023 r. zakazały zakupu układów Micron w infrastrukturze krytycznej, w lipcu 2023 r. wprowadziły licencje na eksport galu i germanu, a w grudniu 2024 r. całkowicie zakazały ich wywozu do USA.",
+   "outcomeDate": "2023",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China Is Striking Back in the Tech War With the U.S.",
+     "url": "https://time.com/6295902/china-tech-war-u-s/"
+    },
+    {
+     "title": "China bans exports to U.S. of key high-tech materials in response to chip sanctions",
+     "url": "https://www.pbs.org/newshour/world/china-bans-exports-to-u-s-of-key-high-tech-materials-in-response-to-chip-sanctions"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2022 r., miesiąc po restrykcjach USA, Chiny nie ogłosiły jeszcze odwetu, a spotkanie Bidena i Xi na Bali zapowiadało uspokojenie. Ograniczoną odpowiedź w późniejszym czasie uważano za prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W maju 2023 r. chińscy regulatorzy zakazali zakupów układów Micron w infrastrukturze krytycznej, a potem gal i german objęto licencjami eksportowymi.",
+      "data": "2023-07-20",
+      "url": "https://time.com/6295902/china-tech-war-u-s/",
+      "title": "China Is Striking Back in the Tech War With the U.S."
+     },
+     {
+      "fakt": "3 grudnia 2024 r. Chiny zakazały eksportu galu, germanu i antymonu do USA w odpowiedzi na amerykańskie ograniczenia dotyczące układów.",
+      "data": "2024-12-03",
+      "url": "https://www.pbs.org/newshour/world/china-bans-exports-to-u-s-of-key-high-tech-materials-in-response-to-chip-sanctions",
+      "title": "China bans exports to U.S. of key high-tech materials in response to chip sanctions"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał, że Chiny wolą nie ryzykować konfliktu i przeczekają; wojny nie było, ale odpowiedź gospodarcza nastąpiła i narastała."
+    }
+   }
+  },
+  "jbs7-chiny-moga-powstrzymac-uzycie-atomu": {
+   "person": "jacek-bartosiak",
+   "thesis": "Chiny są w stanie powstrzymać Rosję przed użyciem broni jądrowej, więc Putin może nie móc jej użyć.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor mówił o możliwości wpływu Chin. Rosja broni jądrowej nie użyła, a Blinken w 2025 r. mówił, że są powody sądzić, iż Chiny ją od tego odwodziły, ale nie da się sprawdzić, czy Pekin mógłby Putina skutecznie zatrzymać, gdyby ten chciał jej użyć.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "China may have stopped Putin from using nuclear weapons, Blinken says",
+     "url": "https://kyivindependent.com/china-may-have-stopped-putin-from-using-nuclear-weapons-blinken-says"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "Po listopadzie 2022 r. i oświadczeniu Xi wielu uważało, że Chiny ograniczają swobodę Rosji w sprawie broni jądrowej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Blinken: są powody sądzić, że Chiny powiedziały Rosji, by tego nie robiła.",
+      "data": "2025-01-04",
+      "url": "https://kyivindependent.com/china-may-have-stopped-putin-from-using-nuclear-weapons-blinken-says",
+      "title": "China may have stopped Putin from using nuclear weapons, Blinken says"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał gospodarcze uzależnienie Rosji od Chin; uzależnienie i chiński sprzeciw są widoczne, ale ich decydującej roli nie udowodniono."
+    }
+   }
+  },
+  "jbs7-debata-o-sojuszu-z-ukraina": {
+   "person": "jacek-bartosiak",
+   "thesis": "W Polsce wkrótce rozpocznie się debata o sojuszu wojskowym z Ukrainą.",
+   "outcome": "chybiona",
+   "outcomeNote": "W kolejnym roku nie rozwinęła się w Polsce debata o sojuszu wojskowym z Ukrainą; we wrześniu 2023 r. relacje się zaostrzyły i premier ogłosił wstrzymanie przekazywania broni. Porozumienie o bezpieczeństwie z lipca 2024 r. nie zawiera zobowiązania do wzajemnej pomocy wojskowej.",
+   "outcomeDate": "2023",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland to halt supply of weapons to Ukraine as grain dispute grows",
+     "url": "https://www.aljazeera.com/news/2023/9/21/poland-to-halt-supply-of-weapons-to-ukraine-as-grain-dispute-grows"
+    },
+    {
+     "title": "Ukraina i Polska – umowa o bezpieczeństwie, dostawach broni i formowaniu oddziałów (WIDEO)",
+     "url": "https://www.rp.pl/polityka/art40781141-ukraina-i-polska-umowa-o-bezpieczenstwie-dostawach-broni-i-formowaniu-oddzialow"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "niska",
+   "priorContext": "Po incydencie w Przewodowie w listopadzie 2022 r. relacje były bliskie i pojawiały się pomysły zacieśnienia związków, ale formalny sojusz wojskowy z państwem w stanie wojny uważano za mało realny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "21 września 2023 r. premier Morawiecki mówił, że Polska nie przekazuje już broni Ukrainie, w trakcie sporu o zboże.",
+      "data": "2023-09-21",
+      "url": "https://www.aljazeera.com/news/2023/9/21/poland-to-halt-supply-of-weapons-to-ukraine-as-grain-dispute-grows",
+      "title": "Poland to halt supply of weapons to Ukraine as grain dispute grows"
+     },
+     {
+      "fakt": "Porozumienie Polski i Ukrainy o bezpieczeństwie z 8 lipca 2024 r. według polskiego dyplomaty nie ma bezpośredniego zobowiązania do pomocy wojskowej w razie agresji.",
+      "data": "2024-07-08",
+      "url": "https://www.rp.pl/polityka/art40781141-ukraina-i-polska-umowa-o-bezpieczenstwie-dostawach-broni-i-formowaniu-oddzialow",
+      "title": "Ukraina i Polska – umowa o bezpieczeństwie, dostawach broni i formowaniu oddziałów (WIDEO)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uważał, że nowa architektura bezpieczeństwa połączy losy Polski i Ukrainy; zamiast tego pojawiły się spory o zboże i historię, a temat sojuszu pozostał na marginesie."
+    }
+   }
+  },
+  "jbs7-polska-moze-byc-w-wojnie-2023": {
+   "person": "jacek-bartosiak",
+   "thesis": "Polska może bardzo szybko, już w 2023 r., znaleźć się w stanie wojny, a na pewno w wojnie hybrydowej z destabilizacją.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2023 r. Polska nie weszła w wojnę zbrojną, ale mierzyła się z działaniami hybrydowymi: rozbito siatkę szpiegującą dla Rosji i planującą sabotaż, na granicy z Białorusią zanotowano ponad 25 tys. prób nielegalnego przekroczenia, a w sierpniu zatrzymano radiem około 20 pociągów, emitując rosyjski hymn.",
+   "outcomeDate": "2023",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Polish services have broken up a network of spies working for Russia - statement by Minister Mariusz Kamiński",
+     "url": "https://www.gov.pl/web/mswia-en/polish-services-have-broken-up-a-network-of-spies-working-for-russia---statement-by-minister-mariusz-kaminski"
+    },
+    {
+     "title": "Z Białorusi do Polski wbrew przepisom",
+     "url": "https://podlaski.strazgraniczna.pl/pod/aktualnosci/58277,Z-Bialorusi-do-Polski-wbrew-przepisom.pdf"
+    },
+    {
+     "title": "Two suspects arrested following Poland railway hack",
+     "url": "https://therecord.media/two-arrested-poland-railway-hack"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2022 r. trwała już presja migracyjna z Białorusi i cyberataki, więc działania hybrydowe w 2023 r. były powszechnie oczekiwane, a otwarta wojna uchodziła za bardzo mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "ABW zatrzymała dziewięć osób podejrzanych o pracę dla rosyjskich służb, które monitorowały tory i przygotowywały sabotaż transportów dla Ukrainy.",
+      "data": "2023-03-21",
+      "url": "https://www.gov.pl/web/mswia-en/polish-services-have-broken-up-a-network-of-spies-working-for-russia---statement-by-minister-mariusz-kaminski",
+      "title": "Polish services have broken up a network of spies working for Russia - statement by Minister Mariusz Kamiński"
+     },
+     {
+      "fakt": "Od początku 2023 r. do 19 grudnia Podlaski Oddział SG odnotował ponad 25,7 tys. prób nielegalnego przekroczenia granicy polsko-białoruskiej.",
+      "data": "2023-12-20",
+      "url": "https://podlaski.strazgraniczna.pl/pod/aktualnosci/58277,Z-Bialorusi-do-Polski-wbrew-przepisom.pdf",
+      "title": "Z Białorusi do Polski wbrew przepisom"
+     },
+     {
+      "fakt": "Nieuprawnione sygnały radio-stop zatrzymały około 20 pociągów, w eterze nadano rosyjski hymn i fragmenty przemówienia Putina; policja zatrzymała dwóch mężczyzn.",
+      "data": "2023-08-29",
+      "url": "https://therecord.media/two-arrested-poland-railway-hack",
+      "title": "Two suspects arrested following Poland railway hack"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na rosyjski sabotaż infrastruktury krytycznej, gdyby Europa przetrwała zimę; sabotaż rzeczywiście planowano, choć związku z przebiegiem zimy nie da się wykazać."
+    }
+   }
+  },
+  "jbs7-niemcy-dzwignia-nacisku-na-ukraine": {
+   "person": "jacek-bartosiak",
+   "thesis": "Niemcy będą chciały zbudować dźwignię nacisku na Ukrainę, by sterować przebiegiem wojny, np. ograniczyć intensywność walk wczesną wiosną 2023 r.",
+   "outcome": "chybiona",
+   "outcomeNote": "Wiosną 2023 r. Niemcy nie hamowały walk, lecz zwiększyły pomoc: w maju ogłosiły największy dotąd pakiet uzbrojenia o wartości 2,7 mld euro, z czołgami Leopard 1, wozami Marder i systemami IRIS-T.",
+   "outcomeDate": "2023-05-13",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Germany pledges almost $3bn in new military aid to Ukraine",
+     "url": "https://www.aljazeera.com/news/2023/5/14/germany-to-give-2-95bn-military-aid-to-kyiv-zelenskyy-in-berlin"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2022 r. Niemcy krytykowano za ostrożność i obawiano się kryzysu energetycznego, ale rząd deklarował dalsze wsparcie Ukrainy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W maju 2023 r. Niemcy ogłosiły pomoc wojskową za 2,7 mld euro, obejmującą m.in. 30 czołgów Leopard 1A5, 20 wozów Marder i cztery systemy IRIS-T SLM.",
+      "data": "2023-05-14",
+      "url": "https://www.aljazeera.com/news/2023/5/14/germany-to-give-2-95bn-military-aid-to-kyiv-zelenskyy-in-berlin",
+      "title": "Germany pledges almost $3bn in new military aid to Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że interes gospodarczy każe Niemcom przygasić wojnę; tymczasem Niemcy odcięły się od rosyjskich surowców i zwiększały dostawy broni."
+    }
+   }
+  },
+  "jbs7-wielka-ofensywa-ukrainska-bardzo-trudna": {
+   "person": "jacek-bartosiak",
+   "thesis": "Wielką ukraińską ofensywę odzyskującą teren, która mogłaby zmienić sytuację, będzie bardzo trudno przeprowadzić.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "We wrześniu 2022 r. Ukraina szybko odzyskała ok. 12 000 km² w obwodzie charkowskim, ale kontrofensywa w 2023 r. na południu utknęła (ok. 17 km w pięć miesięcy). „Bardzo trudna” to nie to samo co niemożliwa, a fakty są mieszane.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "2022 Kharkiv counteroffensive",
+     "url": "https://en.wikipedia.org/wiki/2022_Kharkiv_counteroffensive"
+    },
+    {
+     "title": "Situation at front reaches stalemate, hopes for Russian exhaustion turns out to be mistake – Ukraine's Commander-in-Chief",
+     "url": "https://www.pravda.com.ua/eng/news/2023/11/02/7426819/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2022 r. ukraińska kontrofensywa w obwodzie charkowskim odzyskała ok. 12 000 km² i ponad 500 miejscowości.",
+      "data": "2022-09",
+      "url": "https://en.wikipedia.org/wiki/2022_Kharkiv_counteroffensive",
+      "title": "2022 Kharkiv counteroffensive"
+     },
+     {
+      "fakt": "W listopadzie 2023 r. naczelny dowódca Załużny stwierdził, że front utknął w pacie przypominającym I wojnę światową, Ukraina posunęła się ok. 17 km w pięć miesięcy kontrofensywy, a drony FPV stały się ważnym czynnikiem.",
+      "data": "2023-11-02",
+      "url": "https://www.pravda.com.ua/eng/news/2023/11/02/7426819/",
+      "title": "Situation at front reaches stalemate, hopes for Russian exhaustion turns out to be mistake – Ukraine's Commander-in-Chief"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał zmęczenie, potrzebę dużej armii, logistykę i przeszkody wodne; przeszkody te dały o sobie znać w 2023 r., ale nie zapobiegły sukcesom z jesieni 2022 r."
+    }
+   }
+  },
+  "jbs7-wojna-pozycyjna-z-dronami-od-2023": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jesienią 2022 r. zużyje się dwudziestowieczny model wojny lądowej, a od wiosny 2023 r. będzie to bardziej wojna pozycyjna XXI wieku z bronią precyzyjną i dronami, z utrudnionym manewrem.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2023 r. kontrofensywa ukraińska utknęła, a w listopadzie 2023 r. naczelny dowódca Ukrainy opisał pat podobny do I wojny światowej, z dużą rolą dronów i broni precyzyjnej.",
+   "outcomeDate": "2023-11-02",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Situation at front reaches stalemate, hopes for Russian exhaustion turns out to be mistake – Ukraine's Commander-in-Chief",
+     "url": "https://www.pravda.com.ua/eng/news/2023/11/02/7426819/"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2022 r. rozpoczynała się ofensywa charkowska i wielu obserwatorów spodziewało się dalszej wojny manewrowej lub artyleryjskiej; dominacja dronów nie była jeszcze oczywista.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2023 r. naczelny dowódca Załużny stwierdził, że front utknął w pacie przypominającym I wojnę światową, Ukraina posunęła się ok. 17 km w pięć miesięcy kontrofensywy, a drony FPV stały się ważnym czynnikiem.",
+      "data": "2023-11-02",
+      "url": "https://www.pravda.com.ua/eng/news/2023/11/02/7426819/",
+      "title": "Situation at front reaches stalemate, hopes for Russian exhaustion turns out to be mistake – Ukraine's Commander-in-Chief"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał precyzję i rozpoznanie, które karzą każdy ruch; fakty potwierdziły przewagę obrony dzięki tym technologiom."
+    }
+   }
+  },
+  "jbs7-manewr-nie-wroci-bez-laserow": {
+   "person": "jacek-bartosiak",
+   "thesis": "Manewr na polu walki nie zostanie w najbliższym czasie przywrócony bez opracowania systemów (laserowych) chroniących pojedyncze pojazdy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Tuż po tej wypowiedzi Ukraina przeprowadziła szybką ofensywę pod Charkowem, ale był to epizod. W 2023 r. jej kontrofensywa posunęła się w pięć miesięcy o ok. 17 km, a naczelny dowódca mówił o wojnie pozycyjnej; we wrześniu 2026 r. Rosja w szturmach w dużej mierze nie używała już czołgów.",
+   "outcomeDate": "2023-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine confirms its counter-offensive has failed. Day 617 of the war",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2023-11-03/ukraine-confirms-its-counter-offensive-has-failed-day-617-war"
+    },
+    {
+     "title": "No tanks, lone soldiers — Ukraine details new Russian assault tactics",
+     "url": "https://kyivindependent.com/no-tanks-lone-soldiers-ukraine-details-new-russian-assault-tactics/"
+    },
+    {
+     "title": "Kharkiv triumph raises Ukrainian spirits – and victory hopes",
+     "url": "https://www.aljazeera.com/news/2022/9/14/ukraines-triumph-in-kharkiv-could-be-the-end-of-the-beginning"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2022 r. front w większości stał i dominował ostrzał artyleryjski, choć Ukraina właśnie rozpoczynała kontrnatarcia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ukraińska kontrofensywa 2023 r. w pięć miesięcy posunęła się o ok. 17 km; Załużny przyznał, że front utknął w wojnie pozycyjnej.",
+      "data": "2023-11-03",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2023-11-03/ukraine-confirms-its-counter-offensive-has-failed-day-617-war",
+      "title": "Ukraine confirms its counter-offensive has failed. Day 617 of the war"
+     },
+     {
+      "fakt": "Rosja w dużej mierze przestała używać czołgów w szturmach; strefa rażenia dronów na północnym wschodzie sięga 20 km.",
+      "data": "2026-09-20",
+      "url": "https://kyivindependent.com/no-tanks-lone-soldiers-ukraine-details-new-russian-assault-tactics/",
+      "title": "No tanks, lone soldiers — Ukraine details new Russian assault tactics"
+     },
+     {
+      "fakt": "We wrześniu 2022 r. Ukraina szybko odzyskała na północnym wschodzie ok. 8 tys. km².",
+      "data": "2022-09-14",
+      "url": "https://www.aljazeera.com/news/2022/9/14/ukraines-triumph-in-kharkiv-could-be-the-end-of-the-beginning",
+      "title": "Kharkiv triumph raises Ukrainian spirits – and victory hopes"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał brak ochrony pojedynczych pojazdów przed precyzyjnym ogniem; to drony rzeczywiście wyparły czołgi ze szturmów, choć roli laserów nie da się sprawdzić."
+    }
+   }
+  },
+  "jbs7-proba-kontroli-polskiej-pomocy": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Niemcy zyskają władzę dzięki głosowaniu większościowemu w UE, nastąpi próba kontrolowania polskiej pomocy dla Ukrainy w ramach „jedności europejskiej”.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź była uzależniona od wprowadzenia w UE głosowania większościowego, które dałoby Niemcom taką władzę. Do września 2026 r. w polityce zagranicznej Unii nadal obowiązywała jednomyślność, więc warunek się nie spełnił.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "The Letter of the Eleven and unanimity in foreign policy: the right diagnosis, an aspirational prescription",
+     "url": "https://www.cidob.org/en/publications/letter-eleven-and-unanimity-foreign-policy-right-diagnosis-aspirational-prescription"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "We wrześniu 2022 r. kanclerz Scholz proponował szersze głosowanie większością w polityce zagranicznej, ale część państw, w tym Polska, była temu przeciwna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2026 r. w polityce zagranicznej UE wciąż obowiązywała jednomyślność; jej rozszerzone zniesienie wymagałoby jednomyślnej decyzji.",
+      "data": "2026-09",
+      "url": "https://www.cidob.org/en/publications/letter-eleven-and-unanimity-foreign-policy-right-diagnosis-aspirational-prescription",
+      "title": "The Letter of the Eleven and unanimity in foreign policy: the right diagnosis, an aspirational prescription"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs7-kryzys-na-pacyfiku-polska-osamotniona": {
+   "person": "jacek-bartosiak",
+   "thesis": "Bardzo realny jest scenariusz, w którym wielka wojna lub awantura na Pacyfiku przeniesie tam uwagę USA, a Polska zostanie między Rosją a wrogo nastawionymi Niemcami.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Do grudnia 2026 r. nie doszło do wielkiego kryzysu na Pacyfiku, który odciągnąłby Amerykanów, a w czerwcu 2026 r. Polska i Niemcy podpisały nową umowę o współpracy obronnej. Autor przestrzegał jednak przed możliwym scenariuszem bez terminu, więc jego brak na razie niczego nie przesądza.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Germany and Poland sign new defence deal as balance of power in Europe shifts",
+     "url": "https://www.euronews.com/2026/06/17/germany-and-poland-sign-new-defence-deal-as-balance-of-power-in-europe-shifts"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "We wrześniu 2022 r. po wizycie Pelosi na Tajwanie napięcie na Pacyfiku rosło, ale USA mocno angażowały się w Europie, a otwarcie wrogie Niemcy uchodziły za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ministrowie obrony Polski i Niemiec podpisali w Warszawie umowę o współpracy obronnej obejmującą m.in. Bałtyk, mobilność wojskową i cyberobronę.",
+      "data": "2026-06-17",
+      "url": "https://www.euronews.com/2026/06/17/germany-and-poland-sign-new-defence-deal-as-balance-of-power-in-europe-shifts",
+      "title": "Germany and Poland sign new defence deal as balance of power in Europe shifts"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs7-wojna-na-pacyfiku-coraz-bardziej-prawdopodobna": {
+   "person": "jacek-bartosiak",
+   "thesis": "Wojna na Pacyfiku między Chinami a Stanami Zjednoczonymi jest coraz bardziej prawdopodobna.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. wojna nie wybuchła, a sygnały są sprzeczne: w grudniu 2025 r. Chiny przeprowadziły wokół Tajwanu największe od 2022 r. pod względem obszaru manewry, ale w maju 2026 r. Xi i Trump spotkali się w Pekinie i mówili o partnerstwie, choć Xi ostrzegł przed konfliktem o Tajwan.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "How are China’s new war games around Taiwan different from earlier drills?",
+     "url": "https://aljazeera.com/news/2025/12/30/how-are-chinas-new-war-games-around-taiwan-different-from-earlier-drills"
+    },
+    {
+     "title": "China's Xi warns Trump about Taiwan at Beijing summit",
+     "url": "https://aljazeera.com/news/2026/5/14/chinas-xi-warns-trump-about-taiwan-at-beijing-summit"
+    }
+   ],
+   "prior": 0.5,
+   "priorConfidence": "niska",
+   "priorContext": "W sierpniu 2022 r., po wizycie Pelosi na Tajwanie i chińskich manewrach, obawy przed konfliktem wyraźnie wzrosły.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Manewry „Justice Mission 2025” wokół Tajwanu były według analityka największe od 2022 r. pod względem obszaru.",
+      "data": "2025-12-30",
+      "url": "https://aljazeera.com/news/2025/12/30/how-are-chinas-new-war-games-around-taiwan-different-from-earlier-drills",
+      "title": "How are China’s new war games around Taiwan different from earlier drills?"
+     },
+     {
+      "fakt": "Na szczycie w Pekinie Xi mówił, że strony powinny być partnerami, a nie rywalami, ale ostrzegł, że złe potraktowanie sprawy Tajwanu może doprowadzić do konfliktu.",
+      "data": "2026-05-14",
+      "url": "https://aljazeera.com/news/2026/5/14/chinas-xi-warns-trump-about-taiwan-at-beijing-summit",
+      "title": "China's Xi warns Trump about Taiwan at Beijing summit"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs7-niszczenie-infrastruktury-w-wojnie-swiatowej": {
+   "person": "jacek-bartosiak",
+   "thesis": "W skalowalnej wojnie światowej będzie dochodzić do niszczenia infrastruktury.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po sierpniu 2022 r. wielokrotnie dochodziło do niszczenia infrastruktury także poza linią frontu: wysadzono gazociągi Nord Stream (wrzesień 2022 r.), a na Bałtyku uszkadzano kolejne kable i gazociąg (2023–2025 r.).",
+   "outcomeDate": "2025",
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "Mapping Undersea Infrastructure Attacks in the Baltic Sea",
+     "url": "https://www.wilsoncenter.org/article/mapping-undersea-infrastructure-attacks-baltic-sea"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2022 r. wojna na Ukrainie już niszczyła infrastrukturę, a o sabotażu i atakach na sieci energetyczne i kable mówiono jako o realnym zagrożeniu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "26 września 2022 r. wysadzono gazociągi Nord Stream; w kolejnych latach na Bałtyku uszkodzono m.in. Balticconnector (8 października 2023 r.), kable w listopadzie 2024 r. i kabel energetyczny Estlink 2 (25 grudnia 2024 r.).",
+      "data": "2025-03-24",
+      "url": "https://www.wilsoncenter.org/article/mapping-undersea-infrastructure-attacks-baltic-sea",
+      "title": "Mapping Undersea Infrastructure Attacks in the Baltic Sea"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał takie akcje z prowadzeniem rywalizacji poniżej progu otwartej wojny między mocarstwami; uszkodzenia rzeczywiście następowały, choć nie we wszystkich przypadkach ustalono sprawców."
+    }
+   }
+  },
+  "jbs7-chiny-kolejne-cwiczenia-i-strefy-wokol-tajwanu": {
+   "person": "jacek-bartosiak",
+   "thesis": "Chiny będą prowadzić kolejne ćwiczenia wokół Tajwanu, a potem ogłaszać strefy identyfikacji obrony powietrznej.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Kolejne duże manewry rzeczywiście się odbywały (do grudnia 2025 r. sześć dużych rund od sierpnia 2022 r.), ale nic nie wskazuje, by Chiny ogłosiły nową strefę identyfikacji obrony powietrznej wokół Tajwanu.",
+   "outcomeDate": "2025",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "How are China’s new war games around Taiwan different from earlier drills?",
+     "url": "https://aljazeera.com/news/2025/12/30/how-are-chinas-new-war-games-around-taiwan-different-from-earlier-drills"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "niska",
+   "priorContext": "W sierpniu 2022 r. po wizycie Pelosi Chiny prowadziły duże ćwiczenia i powszechnie spodziewano się kolejnych. Nowej strefy identyfikacji wokół Tajwanu raczej nie oczekiwano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ćwiczenia Justice Mission 2025 z końca grudnia 2025 r. były szóstą rundą dużych manewrów wokół Tajwanu od 2022 r.",
+      "data": "2025-12-30",
+      "url": "https://aljazeera.com/news/2025/12/30/how-are-chinas-new-war-games-around-taiwan-different-from-earlier-drills",
+      "title": "How are China’s new war games around Taiwan different from earlier drills?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor widział to jako stopniowe zacieśnianie presji; manewry ją potwierdziły, lecz bez formalnych stref."
+    }
+   }
+  },
+  "jbs7-spor-o-rosje-moze-rozsadzic-unie": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Unią Europejską będzie kierował rząd w Berlinie, który ma inny pogląd na Rosję niż Warszawa, to może to rozsadzić Unię Europejską.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor dopuścił, że różnica zdań między Berlinem a Warszawą w sprawie Rosji może rozsadzić Unię Europejską, ale nie zapowiedział, że tak się stanie.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jbs7-wojna-nie-skonczy-sie-do-zimy-2022": {
+   "person": "jacek-bartosiak",
+   "thesis": "Wojna na Ukrainie nie zakończy się do zimy 2022 roku.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wojna nie zakończyła się ani przed zimą 2022/2023, ani później: w listopadzie 2023 r. wciąż trwały ciężkie walki.",
+   "outcomeDate": "2022-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Situation at front reaches stalemate, hopes for Russian exhaustion turns out to be mistake – Ukraine's Commander-in-Chief",
+     "url": "https://www.pravda.com.ua/eng/news/2023/11/02/7426819/"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2022 r. nie toczyły się żadne realne rozmowy pokojowe, a obie strony szykowały dalsze walki; koniec wojny przed zimą był uważany za bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2023 r. naczelny dowódca Załużny stwierdził, że front utknął w pacie przypominającym I wojnę światową, Ukraina posunęła się ok. 17 km w pięć miesięcy kontrofensywy, a drony FPV stały się ważnym czynnikiem.",
+      "data": "2023-11-02",
+      "url": "https://www.pravda.com.ua/eng/news/2023/11/02/7426819/",
+      "title": "Situation at front reaches stalemate, hopes for Russian exhaustion turns out to be mistake – Ukraine's Commander-in-Chief"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uważał, że Rosji opłaca się przeciągać wojnę na zimę i naciskać na Europę; wojna trwała, lecz presja energetyczna nie rozbiła europejskiego poparcia."
+    }
+   }
+  },
+  "jbs7-armia-ukrainska-slaba-do-ofensywy": {
+   "person": "jacek-bartosiak",
+   "thesis": "Armia ukraińska ma mało siły do wojny ofensywnej, chyba że dostanie dużo sprzętu z Zachodu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź miała warunek: brak większych dostaw z Zachodu. Sprzęt z Zachodu jednak napływał, a we wrześniu 2022 r. Ukraina przeprowadziła udaną ofensywę w obwodzie charkowskim, więc nie da się sprawdzić, co byłoby bez niego.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "2022 Kharkiv counteroffensive",
+     "url": "https://en.wikipedia.org/wiki/2022_Kharkiv_counteroffensive"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2022 r. ukraińska kontrofensywa w obwodzie charkowskim odzyskała ok. 12 000 km² i ponad 500 miejscowości.",
+      "data": "2022-09",
+      "url": "https://en.wikipedia.org/wiki/2022_Kharkiv_counteroffensive",
+      "title": "2022 Kharkiv counteroffensive"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

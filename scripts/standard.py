@@ -40,7 +40,7 @@ def okres(d):
 
 def rozliczalne(osoba, mid):
     """Numery prognoz, które da się sprawdzić, w stałej losowej kolejności."""
-    obce = load(AN / "predykcje/nie-ten-mowca.json", {})
+    obce = {**load(AN / "predykcje/nie-ten-mowca.json", {}), **load(AN / "predykcje/nie-prognoza.json", {})}
     rec = load(AN / "wypowiedzi" / osoba / f"{mid}.json") or {"statements": [], "sourceId": mid}
     ids = [f"{rec['sourceId']}--{i}" for i, s in enumerate(rec["statements"])
            if s.get("type") != "scenariusz" and s.get("certainty") not in ("niska", "brak") and (s.get("clarity") or {}).get("rozstrzygalnosc", [False])[0]

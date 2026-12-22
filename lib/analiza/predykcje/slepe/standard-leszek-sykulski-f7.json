@@ -1,0 +1,942 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "jws-pierwsze-fale-rezerwistow-w-30-60-dni",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jbs3-putin-siegnie-po-grozby-nuklearne",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "lss7-polska-moze-byc-osamotniona": {
+   "person": "leszek-sykulski",
+   "thesis": "W razie większego konfliktu w naszej części Europy, gdy USA będą zajęte ważniejszymi dla siebie kierunkami, Polska może pozostać osamotniona.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Wskazano jedynie ryzyko, że w razie większego konfliktu Polska może zostać sama, bez zapowiedzi, że tak się stanie ani że jest to prawdopodobne.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "lss7-rosja-odetnie-ukraine-od-morza": {
+   "person": "leszek-sykulski",
+   "thesis": "Celem Rosji w najbliższych miesiącach będzie odcięcie Ukrainy od Morza Czarnego, w tym zajęcie Odessy i Budziaku po Naddniestrze.",
+   "outcome": "chybiona",
+   "outcomeNote": "W kolejnych miesiącach Rosja nie ruszyła na Odessę: 30 czerwca 2022 r. opuściła Wyspę Węży, a 9 listopada ogłosiła wycofanie z Chersonia na wschodni brzeg Dniepru, co oddaliło ją od Odessy.",
+   "outcomeDate": "2022-11-09",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia withdraws from Ukraine’s Snake Island in Black Sea",
+     "url": "https://www.aljazeera.com/news/2022/6/30/russia-withdraws-from-ukraine-snake-island-in-black-sea"
+    },
+    {
+     "title": "Russia announces withdrawal from key Ukrainian city of Kherson in another setback for invasion",
+     "url": "https://www.pbs.org/newshour/world/russia-announces-withdrawal-from-key-ukrainian-city-of-kherson-in-another-setback-for-invasion"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2022 r. Rosja skupiała siły w Donbasie, a natarcie w stronę Mikołajowa i Odessy utknęło; rosyjski generał mówił w kwietniu o dojściu do Naddniestrza.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja wycofała wojska z Wyspy Węży na Morzu Czarnym.",
+      "data": "2022-06-30",
+      "url": "https://www.aljazeera.com/news/2022/6/30/russia-withdraws-from-ukraine-snake-island-in-black-sea",
+      "title": "Russia withdraws from Ukraine’s Snake Island in Black Sea"
+     },
+     {
+      "fakt": "Rosja ogłosiła wycofanie z Chersonia i zachodniego brzegu Dniepru.",
+      "data": "2022-11-09",
+      "url": "https://www.pbs.org/newshour/world/russia-announces-withdrawal-from-key-ukrainian-city-of-kherson-in-another-setback-for-invasion",
+      "title": "Russia announces withdrawal from key Ukrainian city of Kherson in another setback for invasion"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss7-rosja-wlaczy-donbas-po-referendum": {
+   "person": "leszek-sykulski",
+   "thesis": "Rosja będzie dążyć do zdobycia całych obwodów donieckiego i ługańskiego, przeprowadzi tam referendum i włączy je do Federacji Rosyjskiej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Pod koniec września 2022 r. Rosja przeprowadziła na okupowanych terenach pseudoreferenda, a 30 września Putin ogłosił aneksję m.in. obwodów donieckiego i ługańskiego, choć nie kontrolował ich w całości.",
+   "outcomeDate": "2022-09-30",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "BREAKING: Russia declares annexation of 4 Ukrainian oblasts after staged referendums",
+     "url": "https://kyivindependent.com/russia-annexes-4-ukrainian-oblasts-after-staged-referendums"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2022 r. Rosja prowadziła ofensywę w Donbasie i otwarcie sygnalizowano plany referendów na okupowanych terenach.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Putin ogłosił aneksję obwodów donieckiego, ługańskiego, zaporoskiego i chersońskiego po pseudoreferendach; Rosja kontrolowała je tylko częściowo.",
+      "data": "2022-09-30",
+      "url": "https://kyivindependent.com/russia-annexes-4-ukrainian-oblasts-after-staged-referendums",
+      "title": "BREAKING: Russia declares annexation of 4 Ukrainian oblasts after staged referendums"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał to jako podstawowy cel Rosji, co potwierdziły referenda i aneksja całych obwodów na papierze."
+    }
+   }
+  },
+  "lss7-kryzys-energetyczny-zywnosciowy-i-migracyjny": {
+   "person": "leszek-sykulski",
+   "thesis": "Czeka nas potężny kryzys energetyczny i żywnościowy, a w ich następstwie potężny kryzys migracyjny, który dotknie Unię Europejską i świat.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Kryzys energetyczny i żywnościowy nadeszły: w sierpniu 2022 r. gaz w Europie kosztował ponad 300 euro za MWh, a ostry głód dotknął w 2022 r. 258 mln ludzi. Liczba wniosków o azyl w UE wzrosła w 2023 r. do ponad 1,14 mln, ale w 2025 r. spadła, a związek tego ruchu z tymi dwoma kryzysami nie jest wykazany.",
+   "outcomeDate": "2023",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Europe's gas prices have broken a new record. How high can they go?",
+     "url": "https://www.euronews.com/2022/08/25/europes-gas-prices-have-broken-a-new-record-how-high-can-they-go"
+    },
+    {
+     "title": "Global Report on Food Crises: Number of people facing acute food insecurity rose to 258 million in 58 countries in 2022",
+     "url": "https://www.fao.org/newsroom/detail/global-report-on-food-crises-GRFC-2023-GNAFC-fao-wfp-unicef-ifpri/en"
+    },
+    {
+     "title": "Asylum applications in the EU hit seven-year high",
+     "url": "https://www.aljazeera.com/news/2024/2/28/asylum-applications-in-the-eu-reach-a-seven-year-high"
+    },
+    {
+     "title": "27% drop in first-time asylum applications in 2025",
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260325-2"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2022 r. kryzys energetyczny i żywnościowy już się zaczynał i był powszechnie zapowiadany, także przez ONZ, natomiast masowa fala migracji z tego powodu była uważana za ryzyko, nie pewnik.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "25 sierpnia 2022 r. cena gazu TTF sięgnęła 321 euro za MWh wobec 27 euro rok wcześniej.",
+      "data": "2022-08-25",
+      "url": "https://www.euronews.com/2022/08/25/europes-gas-prices-have-broken-a-new-record-how-high-can-they-go",
+      "title": "Europe's gas prices have broken a new record. How high can they go?"
+     },
+     {
+      "fakt": "W 2022 r. ostry brak bezpieczeństwa żywnościowego dotknął 258 mln ludzi w 58 krajach wobec 193 mln w 2021 r.",
+      "data": "2023-05-03",
+      "url": "https://www.fao.org/newsroom/detail/global-report-on-food-crises-GRFC-2023-GNAFC-fao-wfp-unicef-ifpri/en",
+      "title": "Global Report on Food Crises: Number of people facing acute food insecurity rose to 258 million in 58 countries in 2022"
+     },
+     {
+      "fakt": "W 2023 r. złożono ponad 1,14 mln wniosków o azyl, o 18% więcej niż w 2022 r. i najwięcej od lat 2015–2016.",
+      "data": "2024-02-28",
+      "url": "https://www.aljazeera.com/news/2024/2/28/asylum-applications-in-the-eu-reach-a-seven-year-high",
+      "title": "Asylum applications in the EU hit seven-year high"
+     },
+     {
+      "fakt": "Liczba osób składających pierwszy wniosek o azyl w UE spadła w 2025 r. o 27%, do 669 400.",
+      "data": "2026-03-25",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260325-2",
+      "title": "27% drop in first-time asylum applications in 2025"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał wojnę Rosji jako źródło kryzysów; dla energii i żywności było to w dużej mierze trafne, dla migracji z Afryki i Azji związek nie jest wykazany."
+    }
+   }
+  },
+  "lss7-zachod-nadal-wesprze-ukraine": {
+   "person": "leszek-sykulski",
+   "thesis": "Państwa zachodnie będą nadal wspierać Ukrainę, także przy ewentualnym zamrożeniu konfliktu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do końca 2026 r. konflikt nie został zamrożony, a wsparcie Zachodu trwało: w lipcu 2026 r. NATO zadeklarowało 70 mld euro dla Ukrainy na 2026 r. i co najmniej tyle na 2027 r., a w czerwcu 2026 r. UE zaczęła wypłacać pożyczkę na 90 mld euro.",
+   "outcomeDate": "2026-07-08",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "NATO pledges 70 billion euros for Ukraine as Trump praises peace 'progress'",
+     "url": "https://www.aljazeera.com/news/2026/7/8/nato-pledges-70-billion-euros-for-ukraine-as-trump-praises-peace-progress"
+    },
+    {
+     "title": "The Ukraine Support Loan and EU military & defence support to Ukraine",
+     "url": "https://www.eeas.europa.eu/node/465550_uk"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2022 r. USA i Europa dostarczały Ukrainie broń i pieniądze na dużą skalę, a porzucenie Ukrainy przez Zachód uchodziło za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sojusznicy NATO zadeklarowali 70 mld euro pomocy wojskowej dla Ukrainy w 2026 r. i co najmniej równoważny poziom w 2027 r.",
+      "data": "2026-07-08",
+      "url": "https://www.aljazeera.com/news/2026/7/8/nato-pledges-70-billion-euros-for-ukraine-as-trump-praises-peace-progress",
+      "title": "NATO pledges 70 billion euros for Ukraine as Trump praises peace 'progress'"
+     },
+     {
+      "fakt": "UE i państwa członkowskie przekazały od 2022 r. ponad 200 mld euro; pierwsze wypłaty z pożyczki 90 mld euro nastąpiły w czerwcu 2026 r.",
+      "data": "2026-07-01",
+      "url": "https://www.eeas.europa.eu/node/465550_uk",
+      "title": "The Ukraine Support Loan and EU military & defence support to Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss7-pomoc-grozi-wlaczeniem-polski-do-wojny": {
+   "person": "leszek-sykulski",
+   "thesis": "Pomoc militarna dla Ukrainy grozi bezpośrednim włączeniem Polski do wojny, z której Polska nie wyszłaby dobrze.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Było to ostrzeżenie przed ryzykiem wciągnięcia Polski do wojny, a nie zapowiedź, że do tego dojdzie. Brak przystąpienia do wojny nie obala więc tej tezy.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "lss7-nie-ostatnia-ingerencja-ambasadora-usa": {
+   "person": "leszek-sykulski",
+   "thesis": "Ingerencja nowego ambasadora USA w wewnętrzne sprawy Polski nie będzie ostatnia.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "5 lutego 2026 r. ambasador Thomas Rose ogłosił zerwanie wszelkich kontaktów z marszałkiem Sejmu Włodzimierzem Czarzastym po jego krytyce Trumpa. Premier Tusk odpowiedział, że sojusznicy powinni się szanować, a nie pouczać.",
+   "outcomeDate": "2026-02-05",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "US cuts all contact with Polish parliamentary speaker for 'insulting Trump'",
+     "url": "https://notesfrompoland.com/2026/02/05/us-cuts-all-contact-with-polish-parliamentary-speaker-for-insulting-trump/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2025 r. Rose publicznie krytykował już plany polskiego podatku cyfrowego, a administracja Trumpa otwarcie komentowała sprawy sojuszników.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ambasador USA zerwał kontakty z marszałkiem Sejmu za „obraźliwe” słowa o Trumpie; premier Tusk zaprotestował.",
+      "data": "2026-02-05",
+      "url": "https://notesfrompoland.com/2026/02/05/us-cuts-all-contact-with-polish-parliamentary-speaker-for-insulting-trump/",
+      "title": "US cuts all contact with Polish parliamentary speaker for 'insulting Trump'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał to z postawą ambasadora i administracji Trumpa; kolejna interwencja nastąpiła, ale dotyczyła krytyki Trumpa, nie spraw majątkowych, które autor przywoływał."
+    }
+   }
+  },
+  "lss7-wybory-do-bundestagu-zdominuja-cdu-zieloni": {
+   "person": "leszek-sykulski",
+   "thesis": "Wrześniowe wybory do Bundestagu w 2021 r. zostaną zdominowane przez CDU/CSU i Zielonych.",
+   "outcome": "chybiona",
+   "outcomeNote": "Wybory z 26 września 2021 r. wygrała SPD (25,7%), przed CDU (18,9%) i CSU (5,2%); Zieloni z 14,8% zajęli trzecie miejsce, a kanclerzem został Olaf Scholz z SPD.",
+   "outcomeDate": "2021-09-26",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "2021 Bundestag Election: final result",
+     "url": "https://bundeswahlleiterin.de/en/info/presse/mitteilungen/bundestagswahl-2021/52_21_endgueltiges-ergebnis.html"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku maja 2021 r. CDU/CSU i Zieloni wyraźnie prowadzili w sondażach (Zieloni czasem na pierwszym miejscu), a SPD miała około 15%.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wyniki drugich głosów: SPD 25,7% (206 mandatów), CDU 18,9%, CSU 5,2%, Zieloni 14,8% (118 mandatów).",
+      "data": "2021-10-15",
+      "url": "https://bundeswahlleiterin.de/en/info/presse/mitteilungen/bundestagswahl-2021/52_21_endgueltiges-ergebnis.html",
+      "title": "2021 Bundestag Election: final result"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss7-nord-stream-2-zostanie-ukonczony": {
+   "person": "leszek-sykulski",
+   "thesis": "Gazociąg Nord Stream 2 zostanie ukończony.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "10 września 2021 r. Gazprom ogłosił, że budowa Nord Stream 2 została w całości zakończona. Gazociąg nie został jednak później dopuszczony do eksploatacji.",
+   "outcomeDate": "2021-09-10",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Construction of Nord Stream 2 gas pipeline fully completed",
+     "url": "https://interfax.com/newsroom/top-stories/72655/"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2021 r. brakowało niewielkiego odcinka rur, a USA właśnie zawiesiły sankcje wobec spółki Nord Stream 2 AG.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Gazprom ogłosił pełne zakończenie budowy Nord Stream 2.",
+      "data": "2021-09-10",
+      "url": "https://interfax.com/newsroom/top-stories/72655/",
+      "title": "Construction of Nord Stream 2 gas pipeline fully completed"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na silne wpływy rosyjskie w Niemczech i brak ostrej reakcji zachodniej Europy; Niemcy rzeczywiście nie zablokowały budowy."
+    }
+   }
+  },
+  "lss7-napiecia-moga-wywolac-ograniczone-dzialania-zbrojne": {
+   "person": "leszek-sykulski",
+   "thesis": "Napięcia między Pekinem a Tajpej mogą wywołać ograniczone działania zbrojne: demonstracje siły, uderzenia rakietowe w morze w pobliżu Tajwanu i przeloty samolotów bojowych.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Chiny wielokrotnie demonstrowały siłę wokół wyspy. W grudniu 2025 r. podczas manewrów wystrzeliły rakiety do stref wokół Tajwanu i wysłały w jego rejon 130 lotów wojskowych w ciągu doby; do walki zbrojnej nie doszło.",
+   "outcomeDate": "2025-12-30",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China fires several rockets around Taiwan during live military drills",
+     "url": "https://www.aljazeera.com/news/2025/12/30/china-kicks-off-second-day-of-military-drills-around-taiwan"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "Wypowiedź padła po sierpniowych manewrach po wizycie Pelosi, w których Chiny już odpaliły rakiety w pobliżu Tajwanu, więc powtórki były powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W drugim dniu chińskich manewrów tajwańska straż przybrzeżna podała, że do stref ćwiczeń wystrzelono siedem rakiet; resort obrony zarejestrował 130 lotów chińskich samolotów w ciągu doby.",
+      "data": "2025-12-30",
+      "url": "https://www.aljazeera.com/news/2025/12/30/china-kicks-off-second-day-of-military-drills-around-taiwan",
+      "title": "China fires several rockets around Taiwan during live military drills"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na napięcia Pekin–Tajpej, i to one (obok sprzedaży broni przez USA) towarzyszyły kolejnym chińskim manewrom."
+    }
+   }
+  },
+  "lss7-brak-stalej-dywizji-usa-w-polsce": {
+   "person": "leszek-sykulski",
+   "thesis": "Nie zanosi się na to, by w Polsce na stałe stacjonowała ciężka amerykańska dywizja pancerna lub zmechanizowana.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. w Polsce nie stanęła na stałe amerykańska ciężka dywizja. We wrześniu 2026 r. zapowiadano stałą bazę, ale na 3–5 tys. żołnierzy, czyli mniej więcej brygadę, a w kwietniu 2026 r. wstrzymano rotację brygady pancernej.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "New US \"Fort Trump\" military base in Poland \"confirmed\", says President Nawrocki",
+     "url": "https://notesfrompoland.com/2026/09/23/new-us-fort-trump-military-base-in-poland-confirmed-says-president-nawrocki/"
+    },
+    {
+     "title": "Trump touts plan for new Poland base as Pentagon weighs Europe troop cuts",
+     "url": "https://www.stripes.com/theaters/europe/2026-09-18/trump-poland-base-europe-troop-cuts-22887147.html"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2022 r. po szczycie w Madrycie USA zapowiedziały stałe dowództwo V Korpusu w Polsce, a wojska bojowe miały pozostać rotacyjne; stałej dywizji nie planowano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2026 r. polski wiceminister obrony mówił, że planowana baza „Fort Trump” pomieści najpewniej ok. 4500 żołnierzy, czyli brygadę; umowy nie podpisano.",
+      "data": "2026-09-23",
+      "url": "https://notesfrompoland.com/2026/09/23/new-us-fort-trump-military-base-in-poland-confirmed-says-president-nawrocki/",
+      "title": "New US \"Fort Trump\" military base in Poland \"confirmed\", says President Nawrocki"
+     },
+     {
+      "fakt": "W kwietniu 2026 r. wstrzymano przerzut amerykańskiej brygady pancernej do Polski; we wrześniu Trump mówił o planie stałej bazy na kilka tysięcy żołnierzy.",
+      "data": "2026-09-18",
+      "url": "https://www.stripes.com/theaters/europe/2026-09-18/trump-poland-base-europe-troop-cuts-22887147.html",
+      "title": "Trump touts plan for new Poland base as Pentagon weighs Europe troop cuts"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał przesunięcie priorytetów USA ku Indo-Pacyfikowi i Bliskiemu Wschodowi; ograniczanie sił w Europie w 2026 r. z tym współgra, ale zapowiedź stałej bazy pokazuje, że zainteresowanie Polską nie zanikło."
+    }
+   }
+  },
+  "lss7-rywalizacja-usa-chiny-lokalne-konflikty": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli rywalizacja amerykańsko-chińska będzie się zaostrzać, będzie dochodzić do lokalnych konfliktów o różnej intensywności.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Liczba konfliktów z udziałem państw osiągnęła w 2025 r. rekordowe 65, a konfliktów między państwami było 8 wobec 2 w 2023 r. Nie da się jednak wykazać, ile z tego wynika z rywalizacji USA i Chin.",
+   "outcomeDate": "2025",
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "UCDP: record number of conflicts between states",
+     "url": "https://www.uu.se/en/news/2026/2026-06-09-ucdp-record-number-of-conflicts-between-states"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2022 r., po wizycie Pelosi na Tajwanie i w trakcie wojny na Ukrainie, dalsze zaostrzanie rywalizacji i występowanie lokalnych konfliktów uchodziły za niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. toczyło się 65 konfliktów z udziałem państw, najwięcej od 1946 r., w tym 8 między państwami wobec 2 w 2023 r.",
+      "data": "2026-06-09",
+      "url": "https://www.uu.se/en/news/2026/2026-06-09-ucdp-record-number-of-conflicts-between-states",
+      "title": "UCDP: record number of conflicts between states"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss7-rosja-rozwinie-potencjal-w-arktyce": {
+   "person": "leszek-sykulski",
+   "thesis": "Rosja będzie rozwijała swój potencjał wojskowy i gospodarczy w Arktyce, w tym flotę lodołamaczy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja nadal rozbudowuje flotę atomowych lodołamaczy: w grudniu 2026 r. działały cztery jednostki projektu 22220, Czukotka przechodziła próby, zwodowano Leningrad, a w budowie były Stalingrad i Rossija.",
+   "outcomeDate": "2026-12-07",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Nuclear-powered icebreaker Leningrad launched",
+     "url": "https://www.world-nuclear-news.org/articles/nuclear-powered-icebreaker-leningrad-launched"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2022 r. Rosja miała przyjętą nową doktrynę morską z naciskiem na Arktykę i zakontraktowane kolejne lodołamacze atomowe.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. zwodowano atomowy lodołamacz Leningrad; działały Arktika, Sibir, Ural i Jakucja, Czukotka przechodziła próby, a Stalingrad i Rossija były w budowie.",
+      "data": "2026-12-07",
+      "url": "https://www.world-nuclear-news.org/articles/nuclear-powered-icebreaker-leningrad-launched",
+      "title": "Nuclear-powered icebreaker Leningrad launched"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał znaczenie Północnej Drogi Morskiej i złóż węglowodorów, a Rosja uzasadnia rozbudowę floty właśnie żeglugą tym szlakiem."
+    }
+   }
+  },
+  "lss7-konflikt-gdzie-indziej-oslabi-usa-w-europie": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli dojdzie do gorącego konfliktu na Bliskim Wschodzie lub Pacyfiku, amerykańska zdolność projekcji siły w Europie zmaleje i Polska zostanie z większymi problemami.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po wybuchu wojny z Iranem 28 lutego 2026 r. USA przeniosły część rakiet z Europy na Bliski Wschód, a w Europie zaczęło brakować pocisków Patriot. Waszyngton zapowiedział też opóźnienia dostaw uzbrojenia m.in. dla Polski.",
+   "outcomeDate": "2026",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "AP exclusive: U.S. Patriot missile stocks in Europe \"beyond critical\" due to Iran war, officials say",
+     "url": "https://www.pbs.org/newshour/world/ap-exclusive-u-s-patriot-missile-stocks-in-europe-beyond-critical-due-to-iran-war-officials-say"
+    },
+    {
+     "title": "US warns Europe of \"significant delays\" in weapons deliveries",
+     "url": "https://www.pravda.com.ua/eng/news/2026/05/02/8032795/"
+    },
+    {
+     "title": "US to delay weapons deliveries to some European countries due to Iran war, sources say",
+     "url": "https://www.militarytimes.com/news/pentagon-congress/2026/04/17/us-to-delay-weapons-deliveries-to-some-european-countries-due-to-iran-war-sources-say/"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2022 r. powszechnie dyskutowano, że USA mogą nie udźwignąć dwóch dużych kryzysów naraz, a amunicji już brakowało z powodu pomocy dla Ukrainy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zapasy amerykańskich pocisków w Europie przeniesiono na Bliski Wschód; urzędnicy USA i NATO mówili o krytycznym niedoborze Patriotów, czemu rzecznicy NATO i Pentagonu zaprzeczali.",
+      "data": "2026-08-27",
+      "url": "https://www.pbs.org/newshour/world/ap-exclusive-u-s-patriot-missile-stocks-in-europe-beyond-critical-due-to-iran-war-officials-say",
+      "title": "AP exclusive: U.S. Patriot missile stocks in Europe \"beyond critical\" due to Iran war, officials say"
+     },
+     {
+      "fakt": "USA uprzedziły Wielką Brytanię, Polskę, Litwę i Estonię o znacznych opóźnieniach dostaw broni.",
+      "data": "2026-05-02",
+      "url": "https://www.pravda.com.ua/eng/news/2026/05/02/8032795/",
+      "title": "US warns Europe of \"significant delays\" in weapons deliveries"
+     },
+     {
+      "fakt": "W kwietniu 2026 r. USA informowały europejskich sojuszników o przesunięciu zakontraktowanych dostaw z powodu wojny z Iranem.",
+      "data": "2026-04-17",
+      "url": "https://www.militarytimes.com/news/pentagon-congress/2026/04/17/us-to-delay-weapons-deliveries-to-some-european-countries-due-to-iran-war-sources-say/",
+      "title": "US to delay weapons deliveries to some European countries due to Iran war, sources say"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że USA przeniosą uwagę i siły tam, gdzie mają bliższych sojuszników, i tak stało się z pociskami i dostawami."
+    }
+   }
+  },
+  "lss7-polska-prawdopodobnie-dalej-wesprze-ukraine": {
+   "person": "leszek-sykulski",
+   "thesis": "Dalsze militarne wspieranie Ukrainy przez Polskę jest prawdopodobne.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Polska wspierała Ukrainę wojskowo także po sierpniu 2022 r. Jeszcze w październiku 2026 r. resort obrony potwierdził przekazanie dwóch myśliwców MiG-29 w pakiecie z amunicją i pociskami Piorun.",
+   "outcomeDate": "2026-10-29",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Polish defence ministry confirms transfer of two MiG-29 jets to Ukraine",
+     "url": "https://www.eurointegration.com.ua/eng/news/2026/10/29/7248826/"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2022 r. Polska była jednym z największych dostawców broni dla Ukrainy, a rząd i główna opozycja popierały dalszą pomoc.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Polskie ministerstwo obrony potwierdziło przekazanie Ukrainie dwóch MiG-29; pakiet obejmuje też amunicję artyleryjską i pociski do zestawów Piorun.",
+      "data": "2026-10-29",
+      "url": "https://www.eurointegration.com.ua/eng/news/2026/10/29/7248826/",
+      "title": "Polish defence ministry confirms transfer of two MiG-29 jets to Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na silne poparcie w Polsce i interes USA w większym udziale sojuszników; poparcie początkowo się utrzymało, a roli nacisku USA nie da się wprost wykazać."
+    }
+   }
+  },
+  "lss7-zakulisowe-rozmowy-o-wojskach-na-ukrainie": {
+   "person": "leszek-sykulski",
+   "thesis": "Prowadzone są zakulisowe rozmowy o wprowadzeniu wojsk sojuszniczych na Ukrainę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Państwa sojusznicze prowadziły rozmowy i planowanie dotyczące wysłania wojsk na Ukrainę, a 6 stycznia 2026 r. Wielka Brytania, Francja i Ukraina podpisały w Paryżu deklarację o rozmieszczeniu sił wielonarodowych po zawieszeniu broni. Same wojska na Ukrainę w tej formule jeszcze nie trafiły.",
+   "outcomeDate": "2026-01-06",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Declaration of intent between the United Kingdom of Great Britain and Northern Ireland, The French Republic and Ukraine",
+     "url": "https://www.gov.uk/government/publications/declaration-of-intent-between-the-united-kingdom-of-great-britain-and-northern-ireland-the-french-republic-and-ukraine-relating-to-the-deployment-of/declaration-of-intent-between-the-united-kingdom-of-great-britain-and-northern-ireland-the-french-republic-and-ukraine-relating-to-the-deployment-of"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2025 r. brytyjsko-francuska koalicja chętnych otwarcie już omawiała wysłanie sił po zawieszeniu broni, więc istnienie takich rozmów było niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "6 stycznia 2026 r. w Paryżu Wielka Brytania, Francja i Ukraina podpisały deklarację intencji o rozmieszczeniu sił wielonarodowych (MNF-U) na Ukrainie po zawieszeniu broni.",
+      "data": "2026-01-06",
+      "url": "https://www.gov.uk/government/publications/declaration-of-intent-between-the-united-kingdom-of-great-britain-and-northern-ireland-the-french-republic-and-ukraine-relating-to-the-deployment-of/declaration-of-intent-between-the-united-kingdom-of-great-britain-and-northern-ireland-the-french-republic-and-ukraine-relating-to-the-deployment-of",
+      "title": "Declaration of intent between the United Kingdom of Great Britain and Northern Ireland, The French Republic and Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss7-plany-podzialu-przygotowuja-ustepstwa-ukrainy": {
+   "person": "leszek-sykulski",
+   "thesis": "Publikowane plany podziału Ukrainy przygotowują grunt pod ukraińskie ustępstwa w negocjacjach pokojowych.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do żadnego podziału na strefy sił sojuszniczych nie doszło, ale w kwietniu 2025 r. USA przedstawiły propozycję zakładającą ukraińskie ustępstwa, a w listopadzie 2025 r. 28-punktowy plan z oddaniem Donbasu. Sam zamiar stojący za publikacjami pozostaje niesprawdzalny.",
+   "outcomeDate": "2025-11-21",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Trump's 'final offer'",
+     "url": "https://meduza.io/en/feature/2025/04/23/trump-s-final-offer"
+    },
+    {
+     "title": "Here's what's in the Trump administration's proposed 28-point Russia-Ukraine peace plan",
+     "url": "https://www.cbsnews.com/amp/news/trump-administration-proposed-28-point-russia-ukraine-peace-plan"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2025 r. administracja Trumpa otwarcie sugerowała, że Ukraina nie odzyska całego terytorium, więc nacisk na ustępstwa był powszechnie oczekiwany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Propozycja USA z kwietnia 2025 r. zakładała m.in. rezygnację Ukrainy z NATO, pogodzenie się z rosyjską kontrolą okupowanych ziem i uznanie przez USA Krymu za rosyjski.",
+      "data": "2025-04-23",
+      "url": "https://meduza.io/en/feature/2025/04/23/trump-s-final-offer",
+      "title": "Trump's 'final offer'"
+     },
+     {
+      "fakt": "28-punktowy plan administracji Trumpa z listopada 2025 r. przewidywał uznanie Krymu, Doniecczyzny i Ługańszczyzny za faktycznie rosyjskie i oddanie części Donbasu nadal kontrolowanej przez Ukrainę.",
+      "data": "2025-11-21",
+      "url": "https://www.cbsnews.com/amp/news/trump-administration-proposed-28-point-russia-ukraine-peace-plan",
+      "title": "Here's what's in the Trump administration's proposed 28-point Russia-Ukraine peace plan"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss7-umowa-o-surowcach-koniec-zelenskiego": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli zostanie podpisana umowa dająca Amerykanom dostęp do głównych zasobów naturalnych Ukrainy, dni Zełenskiego będą policzone.",
+   "outcome": "chybiona",
+   "outcomeNote": "Umowę dającą USA uprzywilejowany dostęp do ukraińskich surowców podpisano 30 kwietnia 2025 r., a 8 maja parlament ratyfikował ją 338 głosami bez sprzeciwu. W grudniu 2026 r., ponad półtora roku później, Zełenski nadal był prezydentem.",
+   "outcomeDate": "2026-12-10",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "U.S.–Ukraine minerals deal: key points of the newly signed agreement",
+     "url": "https://kyivindependent.com/u-s-ukraine-minerals-agreement-the-main-points-of-the-newly-signed-deal"
+    },
+    {
+     "title": "Ukraine's parliament ratifies landmark minerals deal with US",
+     "url": "https://www.aljazeera.com/amp/news/2025/5/8/ukraines-parliament-ratifies-landmark-minerals-deal-with-us"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.1,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2025 r. trwały spory o kształt umowy z USA, ale w czasie wojny wybory były zawieszone, a poparcie dla Zełenskiego wzrosło po starciu z Trumpem w lutym.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Umowa z 30 kwietnia 2025 r. tworzy wspólny fundusz, do którego trafia 50% wpływów z nowych licencji; obejmuje 57 surowców, w tym ropę i gaz, a posiadacze licencji muszą oferować funduszowi możliwość inwestycji.",
+      "data": "2025-05-01",
+      "url": "https://kyivindependent.com/u-s-ukraine-minerals-agreement-the-main-points-of-the-newly-signed-deal",
+      "title": "U.S.–Ukraine minerals deal: key points of the newly signed agreement"
+     },
+     {
+      "fakt": "8 maja 2025 r. Rada Najwyższa ratyfikowała umowę 338 głosami, bez głosów przeciw.",
+      "data": "2025-05-08",
+      "url": "https://www.aljazeera.com/amp/news/2025/5/8/ukraines-parliament-ratifies-landmark-minerals-deal-with-us",
+      "title": "Ukraine's parliament ratifies landmark minerals deal with US"
+     },
+     {
+      "fakt": "10 grudnia 2026 r. Zełenski nadal był prezydentem Ukrainy.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor przewidywał, że przeciwnicy polityczni wykorzystają umowę przeciw Zełenskiemu; parlament ratyfikował ją bez ani jednego głosu przeciw."
+    }
+   }
+  },
+  "lss7-chiny-z-cala-moca-na-szczycie-nato": {
+   "person": "leszek-sykulski",
+   "thesis": "Na szczycie NATO w Hiszpanii w 2022 r. kwestia Chin powróci z całą mocą.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na szczycie w Madrycie w czerwcu 2022 r. NATO po raz pierwszy wpisało Chiny do koncepcji strategicznej jako wyzwanie dla interesów i bezpieczeństwa Sojuszu. W szczycie po raz pierwszy uczestniczyli przywódcy Japonii, Korei Południowej, Australii i Nowej Zelandii.",
+   "outcomeDate": "2022-06-30",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "NATO declares China a security challenge for the first time",
+     "url": "https://www.aljazeera.com/news/2022/6/30/nato-names-china-a-strategic-priority-for-the-first-time"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "Już w czerwcu 2021 r. komunikat NATO mówił o wyzwaniach ze strony Chin, a nowa koncepcja strategiczna na 2022 r. miała je uwzględnić.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "NATO po raz pierwszy uznało Chiny w koncepcji strategicznej za wyzwanie; w szczycie uczestniczyli przywódcy czterech państw Azji i Pacyfiku.",
+      "data": "2022-06-30",
+      "url": "https://www.aljazeera.com/news/2022/6/30/nato-names-china-a-strategic-priority-for-the-first-time",
+      "title": "NATO declares China a security challenge for the first time"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na przesuwanie amerykańskich priorytetów na Indo-Pacyfik i budowę koalicji wobec Chin, co widać było w zapisach i gronie gości szczytu."
+    }
+   }
+  },
+  "lss7-quad-bedzie-rozwijany": {
+   "person": "leszek-sykulski",
+   "thesis": "Format Quad będzie rozwijany, w tym w postaci Quad plus.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Quad się rozwijał: we wrześniu 2024 r. liderzy przyjęli w Wilmington wiele nowych inicjatyw, a w maju 2026 r. ministrowie spraw zagranicznych ogłosili kolejne. Stały format Quad plus z nowymi państwami jednak nie powstał, a od 2024 r. nie było szczytu liderów.",
+   "outcomeDate": "2026-05-26",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "The Wilmington Declaration",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202400805/html/DCPD-202400805.htm"
+    },
+    {
+     "title": "Quad foreign ministers fight for relevance in New Delhi as leaders' summit remains elusive",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/05/28/quad-foreign-ministers-fight-for-relevance-in-new-delhi-as-leaders-summit-remains-elusive"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2021 r., po pierwszych szczytach Quadu, powszechnie spodziewano się pogłębiania współpracy, ale formalne rozszerzenie do Quad plus uchodziło za niepewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Czwarty osobisty szczyt Quad przyjął nowe inicjatywy w zdrowiu, bezpieczeństwie morskim, infrastrukturze i technologii; dokument nie tworzy formatu Quad plus.",
+      "data": "2024-09-21",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202400805/html/DCPD-202400805.htm",
+      "title": "The Wilmington Declaration"
+     },
+     {
+      "fakt": "26 maja 2026 r. ministrowie uruchomili ramy ds. minerałów krytycznych i nadzór morski; od 2024 r. nie odbył się szczyt liderów, a o rozszerzeniu nie ma mowy.",
+      "data": "2026-05-28",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/05/28/quad-foreign-ministers-fight-for-relevance-in-new-delhi-as-leaders-summit-remains-elusive",
+      "title": "Quad foreign ministers fight for relevance in New Delhi as leaders' summit remains elusive"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał rozwój Quadu z przesuwaniem priorytetów USA na Indo-Pacyfik; format rzeczywiście rozbudowywano, choć po 2024 r. z wyraźnie mniejszym impetem na szczeblu liderów."
+    }
+   }
+  },
+  "lss7-usa-wroca-do-partnerstwa-transpacyficznego": {
+   "person": "leszek-sykulski",
+   "thesis": "Amerykanie wrócą do jakiejś formy partnerstwa transpacyficznego i będą próbowali stworzyć strefę wolnego handlu w regionie.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "W 2022 r. USA uruchomiły Indo-Pacyficzne Ramy Ekonomiczne (IPEF), ale bez obniżek ceł i dostępu do rynku, więc nie była to strefa wolnego handlu. W latach 2025–2026 administracja Trumpa poszła w przeciwną stronę, nakładając cła także na partnerów z Azji, m.in. 15% na Japonię i Koreę oraz 20% na Wietnam.",
+   "outcomeDate": "2026",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Unpacking the IPEF: Biden's Indo-Pacific Trade Play",
+     "url": "https://www.cfr.org/article/unpacking-ipef-bidens-indo-pacific-trade-play"
+    },
+    {
+     "title": "Tracking Trump's Trade Deals",
+     "url": "https://www.cfr.org/articles/tracking-trumps-trade-deals"
+    }
+   ],
+   "prior": 0.12,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2021 r. administracja Bidena dawała do zrozumienia, że nie zamierza wracać do CPTPP z powodu oporu w kraju, i dopiero zapowiadała nowe ramy gospodarcze dla Indo-Pacyfiku.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "IPEF, ogłoszone w 2022 r., nie obejmowało obniżek ceł; przedstawicielka handlowa USA Katherine Tai wykluczyła dostęp do rynku.",
+      "data": "2022-06-08",
+      "url": "https://www.cfr.org/article/unpacking-ipef-bidens-indo-pacific-trade-play",
+      "title": "Unpacking the IPEF: Biden's Indo-Pacific Trade Play"
+     },
+     {
+      "fakt": "Porozumienia z 2025 r. utrzymały cła USA na poziomie 15% dla Japonii i Korei Południowej oraz 20% dla Wietnamu; po wyroku Sądu Najwyższego z lutego 2026 r. zastąpiono je częściowo tymczasowym cłem 10%.",
+      "data": "2026-03-17",
+      "url": "https://www.cfr.org/articles/tracking-trumps-trade-deals",
+      "title": "Tracking Trump's Trade Deals"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wyprowadzał powrót do umowy handlowej ze zwrotu USA ku Indo-Pacyfikowi; zwrot w bezpieczeństwie nie pociągnął za sobą otwarcia handlowego."
+    }
+   }
+  },
+  "lss7-kryzys-bliskowschodni-fala-migracji-do-europy": {
+   "person": "leszek-sykulski",
+   "thesis": "Pogłębiający się kryzys na Bliskim Wschodzie wywoła kolejną wielką presję migracyjną na Europę.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Liczba pierwszych wniosków o azyl w UE wzrosła z 873,7 tys. w 2022 r. do 1,05 mln w 2023 r., blisko szczytów z lat 2015–2016, a najliczniejsi byli Syryjczycy (183 tys.). Potem presja jednak spadła (669,4 tys. w 2025 r.), a zaostrzenie walk na Bliskim Wschodzie w 2026 r. według unijnej agencji azylowej nie zwiększyło liczby wniosków.",
+   "outcomeDate": "2023",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "First-time asylum applications up 20% in 2023",
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20240325-1"
+    },
+    {
+     "title": "27% drop in first-time asylum applications in 2025",
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260325-2"
+    },
+    {
+     "title": "Asylum applications fall to lowest level in EU since 2021",
+     "url": "https://www.aa.com.tr/en/europe/asylum-applications-fall-to-lowest-level-in-eu-since-2021/4053136"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2021 r., po przejęciu Kabulu przez talibów i w trakcie kryzysu na granicy z Białorusią, obawy przed nową falą migracji były w Europie powszechne, choć liczby były wciąż znacznie niższe niż w 2015 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2023 r. w UE złożono 1 048 900 pierwszych wniosków o azyl (873 700 w 2022 r.), blisko szczytów z lat 2015–2016; Syryjczycy złożyli 183 tys.",
+      "data": "2024-03-25",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20240325-1",
+      "title": "First-time asylum applications up 20% in 2023"
+     },
+     {
+      "fakt": "W 2025 r. pierwszych wniosków o azyl w UE było 669 400, o 27% mniej niż w 2024 r.",
+      "data": "2026-03-25",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260325-2",
+      "title": "27% drop in first-time asylum applications in 2025"
+     },
+     {
+      "fakt": "W I połowie 2026 r. kraje UE+ przyjęły ok. 332 tys. wniosków, o 17% mniej niż rok wcześniej; eskalacja na Bliskim Wschodzie nie zwiększyła ich liczby.",
+      "data": "2026-09-10",
+      "url": "https://www.aa.com.tr/en/europe/asylum-applications-fall-to-lowest-level-in-eu-since-2021/4053136",
+      "title": "Asylum applications fall to lowest level in EU since 2021"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał falę z pogłębianiem się kryzysu na Bliskim Wschodzie; Syryjczycy byli w 2023 r. największą grupą, ale późniejsze wojny w regionie nie przełożyły się na wzrost liczby wniosków."
+    }
+   }
+  },
+  "lss7-putin-prosta-droga-do-prezydentury-2024": {
+   "person": "leszek-sykulski",
+   "thesis": "Władimir Putin ma prostą drogę do kolejnej prezydentury w 2024 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W wyborach z 15–17 marca 2024 r. Putin został ogłoszony zwycięzcą z wynikiem 87,28%, daleko przed drugim kandydatem (4,31%).",
+   "outcomeDate": "2024-03-21",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian Election Officials Declare Putin Winner of Presidential Race",
+     "url": "https://www.themoscowtimes.com/2024/03/21/russian-election-officials-declare-putin-winner-of-presidential-race-a84554"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po zmianie konstytucji w 2020 r. Putin mógł kandydować ponownie i powszechnie zakładano, że jeśli zechce, wygra.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Centralna Komisja Wyborcza ogłosiła zwycięstwo Putina z 87,28% głosów; Charitonow dostał 4,31%.",
+      "data": "2024-03-21",
+      "url": "https://www.themoscowtimes.com/2024/03/21/russian-election-officials-declare-putin-winner-of-presidential-race-a84554",
+      "title": "Russian Election Officials Declare Putin Winner of Presidential Race"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wywodził to z wyniku Jednej Rosji w wyborach do Dumy w 2021 r.; droga okazała się prosta, choć wybory odbywały się bez realnej konkurencji."
+    }
+   }
+  }
+ }
+}

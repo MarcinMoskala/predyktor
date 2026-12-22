@@ -42,7 +42,7 @@ PEOPLE = [
      "bio": "Analityk geopolityczny, autor bloga krzysztofwojczal.pl i książek „Trzecia dekada”, „Polska pod rządami Trumpa” oraz „Polska do potęgi”."},
     {"id": "jacek-bartosiak", "name": "Jacek Bartosiak", "key": "bartosiak",
      "bio": "Analityk geopolityczny i strategiczny, założyciel Strategy&Future, autor m.in. „Rzeczpospolitej między lądem a morzem” i „Pacyfiku i Eurazji”.",
-     "scope": "Ocena obejmuje 129 artykułów, analiz, wykładów i wywiadów: 18 do 2018 r., 50 z lat 2019–2021, 47 z lat 2022–2023 i 14 od 2024 r. Z części z nich rozliczono tylko pojedyncze prognozy. 22 nagrania ze stycznia–października 2022 r. dobrano celowo, żeby sprawdzić, co mówił tuż przed rosyjską inwazją i po niej. Z nagrań z pierwszych dwóch miesięcy wojny rozliczono wszystkie sprawdzalne prognozy, więc ten okres waży w wyniku więcej niż inne. Kolejne nagrania z 2022 r. są jeszcze oceniane."},
+     "scope": "Ocena obejmuje 133 materiały (artykuły, analizy, wykłady i wywiady): 18 do 2018 r., 50 z lat 2019–2021, 51 z lat 2022–2023 i 14 od 2024 r. Z części z nich rozliczono tylko pojedyncze prognozy. 26 nagrań ze stycznia–listopada 2022 r. dobrano celowo, żeby sprawdzić, co mówił tuż przed rosyjską inwazją i po niej. Z nagrań z pierwszych dwóch miesięcy wojny rozliczono wszystkie sprawdzalne prognozy, więc ten okres waży w wyniku więcej niż inne. Kolejne nagrania z 2022 r. są jeszcze oceniane."},
     {"id": "jakub-dymek", "name": "Jakub Dymek", "key": "dymek",
      "bio": "Publicysta i komentator polityczny, autor tekstów o polityce krajowej i międzynarodowej.",
      "scope": "Ocena obejmuje 95 tekstów i rozmów: 29 do 2018 r., 22 z lat 2019–2021, 28 z lat 2022–2023 i 16 od 2024 r. Z części z nich rozliczono tylko pojedyncze prognozy."},
@@ -338,6 +338,7 @@ def build():
 
     # --- 2. wypowiedzi z pełnej lektury ---
     obce = load_json(AN / "predykcje" / "nie-ten-mowca.json", {})  # słowa kogoś innego albo niepewny mówca: nie należą do analityka
+    obce |= load_json(AN / "predykcje" / "nie-prognoza.json", {})  # opis stanu, cudze zamiary albo rada: autor niczego nie zapowiada
     grouped = {sid for p in PEOPLE for pr in (load_json(AN / "predykcje" / f"{p['id']}.json") or {"predictions": []})["predictions"]
                for sid in pr["statementIds"]} | {sid for d in book_preds.values() for pr in d["predictions"] for sid in pr["statementIds"]}
     for p in PEOPLE:

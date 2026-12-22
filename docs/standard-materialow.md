@@ -16,6 +16,10 @@ Wyniki analityków da się porównywać tylko wtedy, gdy stoją na podobnym mate
 - Z jednego materiału losujemy najwyżej **10** prognoz, żeby kilka bardzo długich nagrań nie zdominowało wyniku.
 - Losujemy spośród prognoz, które da się sprawdzić, i pomijamy scenariusze oraz luźne przypuszczenia. Liczy się tylko treść wypowiedzi. Przy losowaniu nikt nie wie, czy prognoza się sprawdziła.
 
+## Co nie jest prognozą
+
+Nie rozliczamy opisu stanu obecnego, relacji z cudzych słów, cudzych zamiarów bez zapowiedzi skutku ani rad, co należałoby zrobić. „Może”, „obawiam się” i „nie wykluczam” to sama możliwość, więc nie liczy się ani jako trafienie, ani jako pudło. Czy zapisana teza zgadza się z nagraniem, sprawdzają niezależnie dwie osoby, a wycofane wpisy z powodami są w `lib/analiza/predykcje/nie-prognoza.json`.
+
 ## Typ materiału
 
 Bierzemy:

@@ -1843,5 +1843,230 @@
     "priorContext": "Kilka dni wcześniej prezydent Zełenski publicznie przyznał, że Ukraina nie może liczyć na wejście do NATO. Sojusz od 2008 roku nie wyznaczył jej żadnej ścieżki członkostwa."
    }
   ]
+ },
+ "mbs7-bez-wiekszego-kontyngentu-usa-na-flance": {
+  "thesis": "W najbliższych latach raczej nie należy liczyć na zwiększenie kontyngentu wojskowego USA na wschodniej flance NATO.",
+  "rundy": [
+   {
+    "prior": 0.55,
+    "priorConfidence": "srednia",
+    "priorContext": "USA miały w Polsce kilka tysięcy żołnierzy, a umowa z 2020 r. przewidywała umiarkowane zwiększenie tej liczby. Waszyngton deklarował skupienie na Chinach, a wiosną Rosja zgromadziła duże siły przy Ukrainie."
+   },
+   {
+    "prior": 0.45,
+    "priorConfidence": "srednia",
+    "priorContext": "W sierpniu 2021 r. USA kończyły chaotyczne wycofanie z Afganistanu i deklarowały priorytet dla rywalizacji z Chinami. W Polsce obowiązywała umowa z 2020 r. o zwiększeniu rotacyjnej obecności o około tysiąc żołnierzy, a wiosną Rosja skoncentrowała duże siły przy Ukrainie."
+   }
+  ]
+ },
+ "mbs7-biden-nie-ustapi-po-porozumieniu-przed-2022": {
+  "thesis": "Do wyborów w 2022 r. nie dojdzie w USA do porozumienia Demokratów i Republikanów, w ramach którego Biden ustąpiłby z urzędu.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po chaotycznym wycofaniu z Afganistanu Biden był ostro krytykowany, a część Republikanów wzywała go do rezygnacji. Nic nie wskazywało na rozmowy obu partii o jego odejściu."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2021 r. Biden był krytykowany za sposób wycofania z Afganistanu, a część Republikanów wzywała do jego rezygnacji. Demokraci kontrolowali Kongres i popierali prezydenta."
+   }
+  ]
+ },
+ "mbs7-cla-wtorne-mniej-prawdopodobne-niz-deklaracje": {
+  "thesis": "Prawdopodobieństwo, że amerykańskie cła wtórne na Chiny i Indie wejdą w życie w zapowiadanym kształcie, jest mniejsze, niż wynikałoby z deklaracji.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "14 lipca Trump zagroził 100-procentowymi cłami wtórnymi, jeśli w 50 dni nie będzie porozumienia z Rosją. Wcześniej kilkakrotnie odraczał lub łagodził zapowiadane cła, a z Chinami trwały negocjacje."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trump 14 lipca 2025 r. zagroził cłami wtórnymi wobec nabywców rosyjskiej ropy, jeśli w 50 dni nie będzie porozumienia. USA prowadziły jednocześnie delikatne negocjacje handlowe z Chinami i Indiami."
+   }
+  ]
+ },
+ "mbs7-negocjacje-odsuna-amerykanskie-cla-na-rosje": {
+  "thesis": "Jeśli w ciągu 50 dni ultimatum ruszy nowy proces negocjacyjny, groźba amerykańskich ceł wobec Rosji zostanie najprawdopodobniej odsunięta.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trump dał Rosji 50 dni na porozumienie pod groźbą ceł wtórnych. Wcześniej wielokrotnie wstrzymywał sankcje, licząc na postęp w rozmowach."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "14 lipca 2025 r. Trump dał Rosji 50 dni na porozumienie, grożąc cłami wtórnymi w wysokości 100%. Wcześniej kilkakrotnie zawieszał lub przesuwał własne terminy celne."
+   }
+  ]
+ },
+ "mbs7-niemcy-liderem-przed-polskim-dowodztwem-baltyk": {
+  "thesis": "Gdy po około czterech latach dowództwo natowskie na Bałtyku przejdzie rotacyjnie do Polski, infrastruktura i plany będą już oparte na Niemczech, których pozycja lidera w regionie będzie ugruntowana.",
+  "rundy": [
+   {
+    "prior": 0.65,
+    "priorConfidence": "niska",
+    "priorContext": "Od 2024 r. w Rostocku działało dowództwo sił morskich na Bałtyku pod niemieckim kierownictwem, z zapowiadaną rotacją dowodzenia, w której miała uczestniczyć Polska."
+   },
+   {
+    "prior": 0.76,
+    "priorConfidence": "niska",
+    "priorContext": "W październiku 2024 r. w Rostocku otwarto kierowane przez Niemcy dowództwo sił zadaniowych na Bałtyku. Zapowiadano, że po około czterech latach stanowisko dowódcy może objąć inne państwo regionu, w tym Polska."
+   }
+  ]
+ },
+ "mbs7-patrioty-bez-istotnego-wplywu-na-front": {
+  "thesis": "Nawet szybko dostarczone systemy Patriot nie będą miały istotnego wpływu na sytuację na froncie ani na zdolność Ukrainy do obrony przestrzeni powietrznej.",
+  "rundy": [
+   {
+    "prior": 0.87,
+    "priorConfidence": "srednia",
+    "priorContext": "14 lipca Trump ogłosił, że Europejczycy będą mogli kupować amerykańską broń dla Ukrainy, w tym Patrioty. Rosja nasilała naloty, a produkcja pocisków przechwytujących była ograniczona."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po zapowiedzi z 14 lipca 2025 r. mówiono o dostawie dalszych systemów Patriot kupowanych przez państwa europejskie. Rosja nasilała wtedy naloty dronami i rakietami, a produkcja pocisków przechwytujących była ograniczona."
+   }
+  ]
+ },
+ "mbs7-polska-obok-trzech-najwiekszych-armii": {
+  "thesis": "Jeśli Niemcy spełnią zapowiedź budowy największej armii w Europie, za około pięć lat Polska będzie graniczyć z państwami o największym potencjale wojskowym w Europie: Rosją, Ukrainą i Niemcami.",
+  "rundy": [
+   {
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "W połowie 2025 r. Rosja i Ukraina prowadziły wojnę i utrzymywały bardzo liczne armie. Rząd Friedricha Merza zapowiedział, że Bundeswehra ma stać się najsilniejszą konwencjonalną armią w Europie, i poluzował hamulec zadłużenia dla wydatków obronnych; o czołowe miejsca konkurowały też m.in. Francja, Wielka Brytania, Turcja i Polska."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2025 r. wojna w Ukrainie trwała, a Rosja i Ukraina utrzymywały bardzo liczne armie. Kanclerz Niemiec zapowiadał zbudowanie najsilniejszej konwencjonalnej armii w Europie, rząd planował duży wzrost wydatków obronnych, choć Bundeswehra miała kłopoty z rekrutacją."
+   }
+  ]
+ },
+ "mbs7-putin-sprawdzi-spoistosc-nato": {
+  "thesis": "Putin prawdopodobnie, choć nie na pewno, uruchomi wrogą operację, aby sprawdzić spoistość NATO.",
+  "rundy": [
+   {
+    "prior": 0.87,
+    "priorConfidence": "srednia",
+    "priorContext": "W Europie mnożyły się sabotaże, cyberataki i incydenty na Bałtyku przypisywane Rosji. Zachodnie służby ostrzegały, że Moskwa może w kolejnych latach testować art. 5."
+   },
+   {
+    "prior": 0.68,
+    "priorConfidence": "niska",
+    "priorContext": "W 2025 r. w Europie przypisywano Rosji akty sabotażu, cyberataki i uszkodzenia infrastruktury na Bałtyku. Pytania o gotowość administracji Trumpa do obrony sojuszników podsycały obawy o test NATO."
+   }
+  ]
+ },
+ "mbs7-rosja-nie-przestraszy-sie-grozby-sankcji": {
+  "thesis": "Rosja nie przestraszy się amerykańskiej groźby sankcji i nie zmieni z jej powodu postępowania.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po ogłoszeniu 50-dniowego ultimatum rosyjskie władze reagowały lekceważąco, a rynki nie potraktowały groźby bardzo poważnie. Ofensywa i naloty trwały."
+   },
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "14 lipca 2025 r. Trump dał Rosji 50 dni na porozumienie pod groźbą ceł wtórnych. Moskwa przyjęła to chłodno, a jej wojska prowadziły ofensywę i nasilone naloty."
+   }
+  ]
+ },
+ "mbs7-rosnie-ryzyko-wkroczenia-rosji-na-nato": {
+  "thesis": "Rośnie prawdopodobieństwo wrogiej rosyjskiej operacji przeciwko państwu NATO połączonej z wkroczeniem na jego terytorium.",
+  "rundy": [
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "Działania hybrydowe przypisywane Rosji nasilały się, a niemieccy i inni zachodni wojskowi mówili o możliwym zagrożeniu pod koniec dekady. Otwartego wejścia wojsk na terytorium państwa NATO nie było."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "W 2025 r. służby i dowódcy kilku państw NATO ostrzegali, że Rosja może w ciągu kilku lat być zdolna zaatakować państwo sojuszu. Jednocześnie jej główne siły były zaangażowane na Ukrainie."
+   }
+  ]
+ },
+ "mbs7-usa-dadza-parasol-nuklearny-i-wywiad": {
+  "thesis": "USA będą wspierać sojuszników w zakresie zdolności, których ci nie mają, takich jak parasol nuklearny i dane wywiadowcze.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po wyjściu z Afganistanu pytano o wiarygodność USA, ale administracja Bidena zapewniała o przywiązaniu do NATO. Parasol nuklearny i wsparcie wywiadowcze były stałymi elementami sojuszu."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. administracja Bidena potwierdzała zobowiązania z artykułu 5. Europa w dużym stopniu polegała na amerykańskim odstraszaniu nuklearnym i rozpoznaniu."
+   }
+  ]
+ },
+ "mbs7-usa-nie-zwieksza-znacznie-wsparcia-ukrainy": {
+  "thesis": "Zmiana tonu Trumpa nie oznacza, że Amerykanie zaangażują się we wspieranie Ukrainy w znacznie większym stopniu niż dotąd.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "14 lipca Trump zaostrzył ton wobec Rosji i zapowiedział sprzedaż broni dla Ukrainy za europejskie pieniądze. Nie zaproponował nowych pakietów finansowanych przez USA."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W połowie lipca 2025 r. Trump zapowiedział dostawy broni dla Ukrainy opłacane przez sojuszników z NATO oraz ultimatum wobec Rosji. Administracja nie występowała o nowe pakiety pomocy finansowane z budżetu USA."
+   }
+  ]
+ },
+ "mbs7-usa-oczekuja-samodzielnosci-wschodniej-flanki": {
+  "thesis": "Ameryka w najbliższym czasie będzie oczekiwała, że państwa wschodniej flanki NATO w większym stopniu niż dotąd wezmą własne bezpieczeństwo w swoje ręce, budując silniejsze armie.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po wyjściu z Afganistanu Biden mówił, że sojusznicy muszą być gotowi bronić się sami, a USA koncentrują się na Chinach. Żądania większych wydatków obronnych Europy padały od lat."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. kolejne administracje USA od lat domagały się od Europy większych wydatków obronnych. Po wycofaniu z Afganistanu Waszyngton podkreślał priorytet rywalizacji z Chinami."
+   }
+  ]
+ },
+ "mbs7-zachod-nie-zaplaci-za-bezpieczenstwo-wschodu": {
+  "thesis": "Holendrów, Francuzów, Włochów ani Hiszpanów nie uda się przekonać, by więcej płacili na bezpieczeństwo Polaków, Estończyków, Łotyszy czy Finów.",
+  "rundy": [
+   {
+    "prior": 0.82,
+    "priorConfidence": "niska",
+    "priorContext": "Kilka dni wcześniej szczyt NATO w Hadze przyjął cel 5% PKB do 2035 r., a Hiszpania otwarcie się od niego dystansowała. UE przyjęła pożyczki SAFE, ale Francja i Włochy miały duże kłopoty budżetowe."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "Pod koniec czerwca 2025 r. szczyt NATO w Hadze przyjął cel 5% PKB na obronę i bezpieczeństwo do 2035 r., przy czym Hiszpania zastrzegła sobie wyjątek. UE przyjęła instrument pożyczkowy SAFE, a chęć do wydatków w poszczególnych krajach była bardzo różna."
+   }
+  ]
+ },
+ "mbs7-zachodnia-europa-bez-5-pkb": {
+  "thesis": "Państwa Europy Zachodniej mimo deklaracji raczej nie będą wydawać 5% PKB na bezpieczeństwo.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "Szczyt w Hadze ustalił cel 5% PKB do 2035 r., w tym 3,5% na wojsko i 1,5% na wydatki towarzyszące. Wiele państw Europy Zachodniej dopiero osiągało 2%."
+   },
+   {
+    "prior": 0.87,
+    "priorConfidence": "srednia",
+    "priorContext": "Na szczycie w Hadze w czerwcu 2025 r. sojusznicy zobowiązali się do 5% PKB do 2035 r., w tym 3,5% na obronę i 1,5% na wydatki powiązane. Wiele państw Europy Zachodniej dopiero zbliżało się do 2%."
+   }
+  ]
  }
 }
