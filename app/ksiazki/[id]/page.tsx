@@ -27,7 +27,7 @@ export default async function Page({ params }: Props) {
           <h1>{b.title}</h1>
           <p>{b.subtitle && <>{b.subtitle}. </>}{a ? <Link className="pk-inline" href={"/analitycy/" + a.id}>{b.author}</Link> : b.author}, {b.date.slice(0, 4)}</p>
           <div className="pk-actions">
-            <Komentuj cel={{ label: `Książka: „${b.title}”`, entity: { type: "book", key: b.id, parentKey: b.person }, kind: "feedback" }} label="Skomentuj książkę" />
+            <Komentuj cel={{ label: `Analiza książki: „${b.title}”`, entity: { type: "book", key: b.id, parentKey: b.person }, kind: "feedback" }} label="Skomentuj analizę książki" />
             <a className="pk-btn" href={b.url} target="_blank" rel="noreferrer">Strona książki <ExternalLink size={13} /></a>
           </div>
         </div>
