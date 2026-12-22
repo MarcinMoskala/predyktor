@@ -988,5 +988,290 @@
     "priorContext": "Polska szybko zwiększała wydatki i liczebność wojska ochotniczego, a pobór pozostawał zawieszony. Eksperci spierali się, czy to wystarczy."
    }
   ]
+ },
+ "mbs4-brak-konfiskaty-zamrozonych-aktywow": {
+  "thesis": "Konfiskata i uruchomienie samych zamrożonych rosyjskich aktywów, a nie tylko zysków z nich, jest bardzo mało prawdopodobna.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2024 r. UE zgodziła się przeznaczyć dla Ukrainy zyski z zamrożonych aktywów. Konfiskatę samego kapitału popierała część polityków, ale sprzeciwiały się jej kluczowe państwa europejskie."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W UE uzgadniano wykorzystanie zysków z zamrożonych rosyjskich aktywów, a G7 rozważała pożyczkę pod te zyski. Konfiskacie samego kapitału sprzeciwiała się część kluczowych państw i EBC."
+   }
+  ]
+ },
+ "mbs4-brak-wielkich-wydarzen-na-froncie-2026": {
+  "thesis": "Do jesieni 2026 r. na froncie wojny rosyjsko-ukraińskiej nie wydarzy się nic wielkiego.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2026 r. front zmieniał się powoli, a żadna ze stron nie dokonała od dawna głębokiego przełamania. Spodziewano się letnich działań ofensywnych."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2026 r. front przesuwał się powoli i żadna ze stron nie uzyskiwała przełamania. Rozmowy pokojowe nie przyniosły rozstrzygnięcia."
+   }
+  ]
+ },
+ "mbs4-brak-wyborow-na-ukrainie-w-wojnie": {
+  "thesis": "W warunkach wojny przeprowadzenie wyborów na Ukrainie jest bardzo mało prawdopodobne.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2024 r. minął konstytucyjny termin kadencji prezydenta Ukrainy. Obowiązywał stan wojenny, w czasie którego prawo nie pozwala na wybory."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2024 r. upływała pięcioletnia kadencja Zełenskiego, a wyborów nie rozpisano z powodu stanu wojennego. Większość sił politycznych i społeczeństwa nie chciała głosowania w czasie wojny."
+   }
+  ]
+ },
+ "mbs4-chiny-powsciagliwe-wobec-wojny": {
+  "thesis": "Chiny zachowają powściągliwość i nie zaangażują się zdecydowanie po stronie Rosji w wojnie z Ukrainą.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 r. USA ostrzegały, że Rosja zwróciła się do Chin o pomoc. Pekin nie potępił inwazji, ale deklarował neutralność i wezwania do rozmów."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "Niedługo przed inwazją Chiny i Rosja ogłosiły partnerstwo bez ograniczeń. Po wybuchu wojny Pekin nie potępił Moskwy, a USA ostrzegały go przed udzielaniem jej pomocy."
+   }
+  ]
+ },
+ "mbs4-fiasko-konferencji-w-szwajcarii": {
+  "thesis": "Konferencja pokojowa w Szwajcarii w czerwcu 2024 r. skończy się fiaskiem i nie dojdzie po niej do rozwiązań ani rozmów pokojowych.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Przed czerwcową konferencją w Szwajcarii Rosja nie była na nią zaproszona i ją odrzucała, a Chiny zapowiadały nieobecność."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Szwajcaria szykowała na czerwiec konferencję o pokoju na Ukrainie bez udziału Rosji, a Chiny nie zapowiadały przyjazdu. Stanowiska obu stron wojny były skrajnie rozbieżne."
+   }
+  ]
+ },
+ "mbs4-koniec-kariery-starmera": {
+  "thesis": "Keir Starmer po klęsce w wyborach lokalnych najprawdopodobniej zakończy swoją karierę polityczną.",
+  "rundy": [
+   {
+    "prior": 0.72,
+    "priorConfidence": "srednia",
+    "priorContext": "Po bardzo słabym wyniku Partii Pracy w wyborach lokalnych w maju 2026 r. coraz więcej jej posłów kwestionowało przywództwo Starmera. On sam zapowiadał, że nie ustąpi."
+   },
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "Po bardzo słabym wyniku Partii Pracy w wyborach lokalnych rosła liczba posłów domagających się odejścia premiera. Starmer zapowiadał, że nie ustąpi."
+   }
+  ]
+ },
+ "mbs4-kryzys-graniczny-bedzie-falowal": {
+  "thesis": "Kryzys na granicy polsko-białoruskiej będzie falował: przygasał i był ponownie rozniecany zależnie od potrzeb Białorusi.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W listopadzie 2021 r. kryzys migracyjny na granicy z Białorusią był w ostrej fazie, po starciach pod Kuźnicą. Trwały rozmowy i naciski dyplomatyczne na Mińsk."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "Na granicy z Białorusią trwał ostry kryzys migracyjny z udziałem tysięcy ludzi. UE zapowiadała sankcje, a w tych dniach Merkel rozmawiała telefonicznie z Łukaszenką."
+   }
+  ]
+ },
+ "mbs4-kwestionowanie-granic-baltyku-to-poczatek": {
+  "thesis": "Kwestionowanie przez Rosję granic na Bałtyku to dopiero początek i Rosja jest gotowa do dalszych kroków eskalacyjnych.",
+  "rundy": [
+   {
+    "prior": 0.72,
+    "priorConfidence": "niska",
+    "priorContext": "W maju 2024 r. ujawniono rosyjski projekt zmiany granic morskich na Bałtyku, a na Narwie Rosja usunęła estońskie boje. Państwa regionu mówiły o rosnącej presji hybrydowej."
+   },
+   {
+    "prior": 0.83,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2024 r. opublikowano i zaraz usunięto rosyjski projekt zmiany linii granicznych na Bałtyku, co zaniepokoiło Finlandię i Litwę. Na Zachodzie mówiono o nasilających się działaniach hybrydowych Rosji."
+   }
+  ]
+ },
+ "mbs4-narracja-bialoruska-nie-przewazy": {
+  "thesis": "Narracja rosyjsko-białoruska nie przeważy nad polską i Polska nie będzie powszechnie oskarżana o zbrodnie wobec migrantów, dzięki bezprecedensowemu poparciu Zachodu.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "W listopadzie 2021 r. UE, NATO i USA oskarżały Białoruś o wykorzystywanie migrantów i wyrażały solidarność z Polską. Organizacje praw człowieka krytykowały zarazem zawracanie ludzi na granicy."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "UE, NATO i USA deklarowały solidarność z Polską i obwiniały reżim Łukaszenki o wywołanie kryzysu. Organizacje praw człowieka krytykowały jednocześnie polskie zawracanie migrantów."
+   }
+  ]
+ },
+ "mbs4-nato-decyzje-przed-szczytem-waszyngton": {
+  "thesis": "NATO lada moment podejmie istotne decyzje o zwiększeniu zaangażowania w wojnie na Ukrainie.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2024 r. przygotowywano szczyt NATO w Waszyngtonie; omawiano przejęcie przez Sojusz koordynacji pomocy i wieloletnie finansowanie dla Ukrainy."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Przed lipcowym szczytem w Waszyngtonie omawiano przejęcie przez NATO koordynacji pomocy dla Ukrainy i wieloletnie finansowanie. Sojusznicy spierali się o skalę zaangażowania."
+   }
+  ]
+ },
+ "mbs4-polska-dotknieta-wojna-w-10-lat": {
+  "thesis": "Znacząco rośnie prawdopodobieństwo, że w ciągu około 10 lat od 2022 r. Polska zostanie w jakiś sposób dotknięta wojną.",
+  "rundy": [
+   {
+    "prior": 0.87,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 r., kilka tygodni po rosyjskiej inwazji na Ukrainę, w Polsce i NATO mówiono o trwałym wzroście zagrożenia ze strony Rosji."
+   },
+   {
+    "prior": 0.87,
+    "priorConfidence": "srednia",
+    "priorContext": "Trzy tygodnie po rosyjskiej inwazji na Ukrainę Polska przyjmowała miliony uchodźców i była głównym szlakiem pomocy wojskowej. Ryzyko rozlania się konfliktu szeroko dyskutowano."
+   }
+  ]
+ },
+ "mbs4-powtarzajace-sie-napiecia-armenia-azerbejdzan": {
+  "thesis": "Napięcia między Armenią a Azerbejdżanem będą się powtarzać.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W listopadzie 2021 r. doszło do poważnych starć na granicy armeńsko-azerbejdżańskiej, rok po wojnie o Górski Karabach. Traktatu pokojowego nie było."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rok po wojnie o Górski Karabach dochodziło do starć na granicy Armenii i Azerbejdżanu, także w listopadzie 2021 r. Granica nie była wytyczona i nie było traktatu pokojowego."
+   }
+  ]
+ },
+ "mbs4-proby-krotkich-zawieszen-broni": {
+  "thesis": "W wojnie rosyjsko-ukraińskiej będą podejmowane próby rozszerzenia zawieszenia broni albo ogłaszania nowych krótkich rozejmów.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2026 r. ogłoszono kilkudniowe zawieszenie broni, a USA zabiegały o zakończenie wojny. Krótkie rozejmy ogłaszano już wcześniej."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2026 r. obowiązywał krótki rozejm wokół 9 maja ogłoszony przy udziale USA. Wcześniej ogłaszano już podobne krótkie przerwy w walkach."
+   }
+  ]
+ },
+ "mbs4-putin-bez-sadu-bez-kapitulacji": {
+  "thesis": "Jeśli wojna nie zakończy się kapitulacją Rosji, Putin nie będzie sądzony ani skazany za zbrodnie wojenne.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2022 r. prokurator MTK wszczął śledztwo w sprawie Ukrainy i mówiono o odpowiedzialności Putina. Rosja nie uznaje jurysdykcji trybunału."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2022 r. prokurator MTK prowadził już śledztwo w sprawie Ukrainy i mówiono o odpowiedzialności Putina. Rosja nie uznaje jurysdykcji Trybunału."
+   }
+  ]
+ },
+ "mbs4-rosja-bez-wojny-z-nato-2026": {
+  "thesis": "Rosja nie wywoła wojny z NATO w ciągu kilku miesięcy od maja 2026 r.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2026 r. Rosja wciąż prowadziła wojnę z Ukrainą. Zachodnie służby ostrzegały przed przyszłym zagrożeniem dla NATO, mówiąc zwykle o perspektywie kilku lat."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja prowadziła wyczerpującą wojnę na Ukrainie. Europejskie służby ostrzegały przed zagrożeniem dla NATO głównie w perspektywie kilku lat."
+   }
+  ]
+ },
+ "mbs4-rosja-bez-wojny-za-armenie": {
+  "thesis": "Rosja nie zaryzykuje otwartej wojny po stronie Armenii przeciwko Azerbejdżanowi.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po wojnie o Górski Karabach w 2020 r. Rosja wprowadziła tam siły pokojowe, a w listopadzie 2021 r. dochodziło do starć na granicy armeńsko-azerbejdżańskiej. Moskwa utrzymywała relacje z obiema stronami."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po wojnie z 2020 r. Rosja utrzymywała siły pokojowe w Karabachu i relacje z obiema stronami. W listopadzie 2021 r. doszło do starć na granicy, a Armenia zwracała się do Moskwy o pomoc."
+   }
+  ]
+ },
+ "mbs4-silowe-rozwiazanie-wobec-ukrainy": {
+  "thesis": "Rosja sięgnie po jakąś formę siłowego rozwiązania wobec Ukrainy, choć niekoniecznie będzie to wojna na większą skalę.",
+  "rundy": [
+   {
+    "prior": 0.65,
+    "priorConfidence": "srednia",
+    "priorContext": "W listopadzie 2021 r. USA ostrzegały przed koncentracją rosyjskich wojsk przy Ukrainie. Wielu ekspertów uważało ją za element nacisku, inni nie wykluczali ataku."
+   },
+   {
+    "prior": 0.68,
+    "priorConfidence": "srednia",
+    "priorContext": "W listopadzie 2021 r. USA ostrzegały sojuszników przed koncentracją rosyjskich wojsk przy Ukrainie i możliwą inwazją. Wielu ekspertów uważało to za kolejną presję na Zachód."
+   }
+  ]
+ },
+ "mbs4-ue-przekaze-zyski-mimo-wegier": {
+  "thesis": "Sprzeciw Węgier nie zamknie drogi do przekazania Ukrainie zysków z zamrożonych rosyjskich aktywów.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec maja 2024 r. Rada UE przyjęła przepisy o wykorzystaniu zysków z zamrożonych aktywów, a Węgry blokowały niektóre unijne środki pomocy dla Ukrainy."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Państwa UE w maju 2024 r. przyjęły zasady przekazywania Ukrainie zysków z zamrożonych aktywów. Węgry blokowały część unijnej pomocy wojskowej."
+   }
+  ]
+ },
+ "mbs4-zgoda-na-ataki-zachodnia-bronia": {
+  "thesis": "Wkrótce zapadnie decyzja pozwalająca Ukrainie atakować cele w Rosji zachodnimi systemami rakietowymi.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec maja 2024 r., po rosyjskim uderzeniu w kierunku Charkowa, Stoltenberg i część rządów wzywali do poluzowania ograniczeń na użycie zachodniej broni. Administracja Bidena dotąd się temu sprzeciwiała."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "Po rosyjskim uderzeniu w kierunku Charkowa narastała debata o zgodzie na rażenie celów w Rosji zachodnią bronią. Popierała to część sojuszników, a w Waszyngtonie trwała dyskusja."
+   }
+  ]
  }
 }

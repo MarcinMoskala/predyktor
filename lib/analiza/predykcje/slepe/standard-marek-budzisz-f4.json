@@ -1,0 +1,898 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "jws-chiny-indie-nie-zalataja-rosyjskiego-eksportu",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jbs-brexit-popchnie-zachod-ku-rosji-i-chinom",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jb-niemcy-nie-sojusznik-wobec-rosji",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "mbs4-kwestionowanie-granic-baltyku-to-poczatek": {
+   "person": "marek-budzisz",
+   "thesis": "Kwestionowanie przez Rosję granic na Bałtyku to dopiero początek i Rosja jest gotowa do dalszych kroków eskalacyjnych.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po usunięciu przez Rosjan estońskich boi na Narwie w maju 2024 r. napięcie w regionie rosło: we wrześniu 2025 r. rosyjskie drony wleciały nad Polskę, a 19 września trzy MiG-31 przez 12 minut leciały w przestrzeni Estonii. Formalnego podważania granic morskich w podobnej postaci te zdarzenia nie stanowią, dlatego potwierdził się kierunek, a nie konkretna zapowiedź.",
+   "outcomeDate": "2025-09-19",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Border guard of the Russian Federation removed light buoys from Narva River",
+     "url": "https://www.politsei.ee/en/news/border-guard-of-the-russian-federation-removed-light-buoys-from-narva-river-11981"
+    },
+    {
+     "title": "Russian fighter jets in Estonian airspace: a test of NATO’s unity",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2025-09-22/russian-fighter-jets-estonian-airspace-a-test-natos-unity"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2024 r. Rosja opublikowała i wycofała projekt zmiany granic morskich na Bałtyku i usunęła boje na Narwie; dalszych prowokacji powszechnie się spodziewano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "23 maja 2024 r. rosyjska straż graniczna usunęła estońskie boje na Narwie.",
+      "data": "2024-05-23",
+      "url": "https://www.politsei.ee/en/news/border-guard-of-the-russian-federation-removed-light-buoys-from-narva-river-11981",
+      "title": "Border guard of the Russian Federation removed light buoys from Narva River"
+     },
+     {
+      "fakt": "19 września 2025 r. trzy rosyjskie MiG-31 przez ok. 12 minut leciały w przestrzeni powietrznej Estonii, a Estonia uruchomiła art. 4; wcześniej we wrześniu rosyjskie drony wleciały nad Polskę.",
+      "data": "2025-09-22",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2025-09-22/russian-fighter-jets-estonian-airspace-a-test-natos-unity",
+      "title": "Russian fighter jets in Estonian airspace: a test of NATO’s unity"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor łączył te kroki z rosyjsko-chińską wizją nowego ładu; eskalacja nastąpiła, lecz fakty nie pozwalają potwierdzić tego związku."
+    }
+   }
+  },
+  "mbs4-nato-decyzje-przed-szczytem-waszyngton": {
+   "person": "marek-budzisz",
+   "thesis": "NATO lada moment podejmie istotne decyzje o zwiększeniu zaangażowania w wojnie na Ukrainie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na szczycie w Waszyngtonie 10 lipca 2024 r., około sześciu tygodni po tej wypowiedzi, NATO zadeklarowało co najmniej 40 mld euro pomocy wojskowej w rok i powołało sojuszniczą misję koordynującą dostawy i szkolenie (NSATU).",
+   "outcomeDate": "2024-07-10",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Washington Summit Declaration",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2024/07/10/washington-summit-declaration"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec maja 2024 r., po rosyjskiej ofensywie w obwodzie charkowskim, przed lipcowym szczytem zapowiadano pakiet dla Ukrainy i dyskutowano o zgodzie na uderzenia w głąb Rosji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sojusznicy zadeklarowali minimum 40 mld euro finansowania pomocy wojskowej dla Ukrainy w ciągu roku i ustanowili NSATU do koordynacji sprzętu i szkolenia.",
+      "data": "2024-07-10",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2024/07/10/washington-summit-declaration",
+      "title": "Washington Summit Declaration"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wiązał decyzje z oceną, czy Ukraina utrzyma linie obrony, a pakiet przyjęto w czasie, gdy trwała rosyjska presja na froncie."
+    }
+   }
+  },
+  "mbs4-zgoda-na-ataki-zachodnia-bronia": {
+   "person": "marek-budzisz",
+   "thesis": "Wkrótce zapadnie decyzja pozwalająca Ukrainie atakować cele w Rosji zachodnimi systemami rakietowymi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Kilka dni po wypowiedzi, 30–31 maja 2024 r., USA i Niemcy pozwoliły Ukrainie uderzać dostarczoną bronią w cele w Rosji przy granicy z obwodem charkowskim; ograniczenia dla rakiet dalekiego zasięgu USA zniosły później.",
+   "outcomeDate": "2024-05-31",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Germany says Ukraine can use its weapons against targets in Russia after the U.S. also eases its stance",
+     "url": "https://www.pbs.org/newshour/world/germany-says-ukraine-can-use-its-weapons-against-targets-in-russia-after-the-u-s-also-eases-its-stance"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec maja 2024 r., po rosyjskiej ofensywie na Charków, media pisały, że Biały Dom rozważa zmianę i że naciskają na to sojusznicy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Niemcy, po USA, pozwoliły Ukrainie używać swojej broni przeciw celom w Rosji",
+      "data": "2024-05-31",
+      "url": "https://www.pbs.org/newshour/world/germany-says-ukraine-can-use-its-weapons-against-targets-in-russia-after-the-u-s-also-eases-its-stance",
+      "title": "Germany says Ukraine can use its weapons against targets in Russia after the U.S. also eases its stance"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał rosnącą presję na administrację Bidena i stanowisko Brytyjczyków i Francuzów; to one poprzedziły zmianę."
+    }
+   }
+  },
+  "mbs4-brak-konfiskaty-zamrozonych-aktywow": {
+   "person": "marek-budzisz",
+   "thesis": "Konfiskata i uruchomienie samych zamrożonych rosyjskich aktywów, a nie tylko zysków z nich, jest bardzo mało prawdopodobna.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. aktywów nie skonfiskowano. 19 grudnia 2025 r. przywódcy UE odrzucili pożyczkę opartą na tych pieniądzach i wybrali 90 mld euro ze wspólnego długu; aktywa pozostają zamrożone, choć Unia zastrzegła sobie prawo ich późniejszego użycia.",
+   "outcomeDate": "2025-12-19",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "A bitter compromise over the EU's financial assistance to Ukraine",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2025-12-19/a-bitter-compromise-over-eus-financial-assistance-to-ukraine"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2024 r. UE uzgodniła wykorzystanie wyłącznie zysków z aktywów, a G7 szykowała pożyczkę spłacaną z tych zysków; pełnej konfiskacie sprzeciwiały się m.in. Niemcy, Francja i Belgia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na szczycie 18–19 grudnia 2025 r. UE nie przyjęła pożyczki reparacyjnej opartej na zamrożonych aktywach i uzgodniła 90 mld euro ze wspólnego długu; 12 grudnia przedłużyła zamrożenie do końca wojny i zapłaty reparacji.",
+      "data": "2025-12-19",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2025-12-19/a-bitter-compromise-over-eus-financial-assistance-to-ukraine",
+      "title": "A bitter compromise over the EU's financial assistance to Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że realnie dyskutuje się tylko o zyskach; opór Belgii i innych państw przed ruszeniem samych aktywów to potwierdził."
+    }
+   }
+  },
+  "mbs4-ue-przekaze-zyski-mimo-wegier": {
+   "person": "marek-budzisz",
+   "thesis": "Sprzeciw Węgier nie zamknie drogi do przekazania Ukrainie zysków z zamrożonych rosyjskich aktywów.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "26 lipca 2024 r. UE udostępniła Ukrainie pierwsze 1,5 mld euro z zysków od zamrożonych aktywów rosyjskiego banku centralnego; 90% skierowano na uzbrojenie przez Europejski Instrument na rzecz Pokoju.",
+   "outcomeDate": "2024-07-26",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "EU Transfers $1.6 Billion Raised From Russian Assets for Ukraine",
+     "url": "https://www.themoscowtimes.com/2024/07/26/eu-transfers-16-billion-raised-from-russian-assets-for-ukraine-a85841"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec maja 2024 r. Rada UE zatwierdziła już zasady wykorzystania zysków, a Węgry blokowały część wypłat wojskowych; oczekiwano obejścia weta.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "UE udostępniła pierwsze 1,5 mld euro z zysków od zamrożonych rosyjskich aktywów",
+      "data": "2024-07-26",
+      "url": "https://www.themoscowtimes.com/2024/07/26/eu-transfers-16-billion-raised-from-russian-assets-for-ukraine-a85841",
+      "title": "EU Transfers $1.6 Billion Raised From Russian Assets for Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że istnieją sposoby obejścia sprzeciwu jednego państwa; UE taki sposób znalazła."
+    }
+   }
+  },
+  "mbs4-brak-wyborow-na-ukrainie-w-wojnie": {
+   "person": "marek-budzisz",
+   "thesis": "W warunkach wojny przeprowadzenie wyborów na Ukrainie jest bardzo mało prawdopodobne.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do grudnia 2026 r. nie odbyły się żadne wybory ogólnokrajowe, a 26 października 2026 r. parlament przedłużył stan wojenny, który je wyklucza, do 29 stycznia 2027 r.",
+   "outcomeDate": "2026-10-26",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Parliament prolongs martial law and mobilisation for another 90 days",
+     "url": "https://www.pravda.com.ua/eng/news/2026/10/26/8059735/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2024 r. minął konstytucyjny termin wyborów, a władze i większość partii wykluczały głosowanie w stanie wojennym.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rada Najwyższa przedłużyła stan wojenny i mobilizację do 29 stycznia 2027 r.",
+      "data": "2026-10-26",
+      "url": "https://www.pravda.com.ua/eng/news/2026/10/26/8059735/",
+      "title": "Parliament prolongs martial law and mobilisation for another 90 days"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał brak warunków organizacyjnych i swobody kampanii w czasie wojny; wybory rzeczywiście się nie odbyły."
+    }
+   }
+  },
+  "mbs4-fiasko-konferencji-w-szwajcarii": {
+   "person": "marek-budzisz",
+   "thesis": "Konferencja pokojowa w Szwajcarii w czerwcu 2024 r. skończy się fiaskiem i nie dojdzie po niej do rozwiązań ani rozmów pokojowych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Szczyt 15–16 czerwca 2024 r. odbył się bez Rosji i Chin, a komunikatu nie podpisały m.in. Indie, Arabia Saudyjska, RPA i Meksyk. Nie rozpoczął rozmów pokojowych; bezpośrednie rokowania Rosji i Ukrainy wróciły dopiero w maju 2025 r.",
+   "outcomeDate": "2024-06-16",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "78 countries at Swiss summit agree Ukraine's territorial integrity required for peace",
+     "url": "https://www.pbs.org/newshour/world/80-countries-at-swiss-summit-agree-ukraines-territorial-integrity-required-for-peace"
+    },
+    {
+     "title": "Russia, Ukraine agree prisoner swap as talks end without major breakthrough",
+     "url": "https://www.aljazeera.com/news/2025/5/16/russia-ukraine-talks-end-in-less-than-two-hours-with-no-ceasefire-deal"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec maja 2024 r. było wiadomo, że Rosja nie została zaproszona, a Chiny nie przyjadą, więc przełomu prawie nikt nie oczekiwał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosji nie zaproszono na szczyt, Chiny nie przyjechały, a komunikatu nie poparły m.in. Indie, Meksyk, Arabia Saudyjska, RPA, Tajlandia i ZEA.",
+      "data": "2024-06-16",
+      "url": "https://www.pbs.org/newshour/world/80-countries-at-swiss-summit-agree-ukraines-territorial-integrity-required-for-peace",
+      "title": "78 countries at Swiss summit agree Ukraine's territorial integrity required for peace"
+     },
+     {
+      "fakt": "Pierwsze od ponad trzech lat bezpośrednie rozmowy Rosji i Ukrainy odbyły się 16 maja 2025 r. i nie przyniosły zawieszenia broni.",
+      "data": "2025-05-16",
+      "url": "https://www.aljazeera.com/news/2025/5/16/russia-ukraine-talks-end-in-less-than-two-hours-with-no-ceasefire-deal",
+      "title": "Russia, Ukraine agree prisoner swap as talks end without major breakthrough"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs4-proby-krotkich-zawieszen-broni": {
+   "person": "marek-budzisz",
+   "thesis": "W wojnie rosyjsko-ukraińskiej będą podejmowane próby rozszerzenia zawieszenia broni albo ogłaszania nowych krótkich rozejmów.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po maju 2026 r. takie próby się pojawiły. 15 grudnia 2026 r. Rosja ogłosiła trzy 48-godzinne wstrzymania działań na okres świąteczno-noworoczny, a Zełenski przyjął tę propozycję pozytywnie.",
+   "outcomeDate": "2026-12-15",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia announces three 48-hour ceasefires in Ukraine over holiday season",
+     "url": "https://newsonair.gov.in/russia-announces-three-48-hour-ceasefires-in-ukraine-over-holiday-season/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2026 r. właśnie obowiązywał krótki rozejm z 9–11 maja, a wcześniej kilkakrotnie ogłaszano świąteczne przerwy, więc kolejne próby były bardzo prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjskie ministerstwo obrony zapowiedziało trzy 48-godzinne rozejmy: 24–26 grudnia, 31 grudnia–2 stycznia i 6–8 stycznia; Zełenski powitał tę propozycję.",
+      "data": "2026-12-15",
+      "url": "https://newsonair.gov.in/russia-announces-three-48-hour-ceasefires-in-ukraine-over-holiday-season/",
+      "title": "Russia announces three 48-hour ceasefires in Ukraine over holiday season"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs4-brak-wielkich-wydarzen-na-froncie-2026": {
+   "person": "marek-budzisz",
+   "thesis": "Do jesieni 2026 r. na froncie wojny rosyjsko-ukraińskiej nie wydarzy się nic wielkiego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do jesieni 2026 r. nie doszło do przełamania frontu ani dużej zmiany. Ukraina prowadziła lokalne kontruderzenie pod Łymanem (operacja „Vivaldi”, według dowódcy 176 km² w trzech fazach), a we wrześniu Rosja miała netto ok. 175 km² strat terenu.",
+   "outcomeDate": "2026-10-09",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine’s Operation Vivaldi foils Russia’s plan to encircle the Donbas, ISW analysis shows",
+     "url": "https://www.euronews.com/2026/10/09/ukraines-operation-vivaldi-foils-russias-plan-to-encircle-the-donbas-isw-analysis-shows"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2026 r. front przesuwał się powoli i nie spodziewano się szybkiego przełamania, choć Rosja zapowiadała letnią ofensywę na miasta Donbasu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W operacji „Vivaldi” Ukraina odzyskała według dowódcy 3. Korpusu 176 km² (Zełenski: 125–140 km²), a ISW oceniał netto cofnięcie Rosji we wrześniu 2026 r. na 175,18 km².",
+      "data": "2026-10-09",
+      "url": "https://www.euronews.com/2026/10/09/ukraines-operation-vivaldi-foils-russias-plan-to-encircle-the-donbas-isw-analysis-shows",
+      "title": "Ukraine’s Operation Vivaldi foils Russia’s plan to encircle the Donbas, ISW analysis shows"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs4-rosja-bez-wojny-z-nato-2026": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja nie wywoła wojny z NATO w ciągu kilku miesięcy od maja 2026 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do 20 grudnia 2026 r., ponad siedem miesięcy później, wojna Rosji z NATO nie wybuchła, mimo rosnących napięć i incydentów. Sekretarz generalny NATO mówił, że Sojusz nie jest w stanie wojny, choć nie jest to też pełny pokój.",
+   "outcomeDate": "2026-12-20",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
+     "url": "https://pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2026 r. armia rosyjska była związana na Ukrainie, a otwarty atak na NATO w ciągu kilku miesięcy uchodził za bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "20 grudnia 2026 r. AP opisywała stan „ani wojny, ani pokoju”; Mark Rutte mówił, że NATO nie jest w stanie wojny, a sojuszniczy wojskowy nie widział oznak rychłego ataku.",
+      "data": "2026-12-20",
+      "url": "https://pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom",
+      "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs4-koniec-kariery-starmera": {
+   "person": "marek-budzisz",
+   "thesis": "Keir Starmer po klęsce w wyborach lokalnych najprawdopodobniej zakończy swoją karierę polityczną.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "22 czerwca 2026 r. Starmer zapowiedział odejście z funkcji premiera i lidera Partii Pracy, a 1 września rezygnację z mandatu posła. Zapowiedział, że zajmie się sprawami międzynarodowymi.",
+   "outcomeDate": "2026-09-01",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "UK Prime Minister Keir Starmer announces resignation",
+     "url": "https://aljazeera.com/news/2026/6/22/uks-starmer-announces-resignation-from-office-after-mounting-pressure"
+    },
+    {
+     "title": "Former PM Starmer resigns from UK Parliament",
+     "url": "https://www.courthousenews.com/former-pm-starmer-resigns-from-uk-parliament/"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "11 maja 2026 r., tuż po klęsce w wyborach lokalnych, posłowie Partii Pracy otwarcie domagali się odejścia Starmera, choć nie było jeszcze przesądzone, kiedy i jak to nastąpi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "22 czerwca 2026 r. Starmer ogłosił rezygnację z funkcji premiera po naciskach własnej partii.",
+      "data": "2026-06-22",
+      "url": "https://aljazeera.com/news/2026/6/22/uks-starmer-announces-resignation-from-office-after-mounting-pressure",
+      "title": "UK Prime Minister Keir Starmer announces resignation"
+     },
+     {
+      "fakt": "1 września 2026 r. Starmer ogłosił, że rezygnuje z mandatu w Izbie Gmin po 11 latach.",
+      "data": "2026-09-01",
+      "url": "https://www.courthousenews.com/former-pm-starmer-resigns-from-uk-parliament/",
+      "title": "Former PM Starmer resigns from UK Parliament"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na klęskę Partii Pracy w wyborach z maja 2026 r. i to po niej nasiliły się naciski, które skończyły się rezygnacją."
+    }
+   }
+  },
+  "mbs4-ukrainska-irredenta-po-zwyciestwie-rosji": {
+   "person": "marek-budzisz",
+   "thesis": "W razie zwycięstwa Rosji społeczeństwo ukraińskie się z nim nie pogodzi, co będzie oznaczało ukraińską irredentę.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy sytuacji po zwycięstwie Rosji. Do grudnia 2026 roku wojna trwa i Rosja jej nie wygrała, więc nie da się sprawdzić, jak zareagowałoby ukraińskie społeczeństwo.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Kushner says 'considerable' work left to end Ukraine war",
+     "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wojna rosyjsko-ukraińska trwa: rozmowy pokojowe nie przyniosły porozumienia, a uzgadniane są jedynie krótkie świąteczne rozejmy.",
+      "data": "2026-12-11",
+      "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says 'considerable' work left to end Ukraine war"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs4-dywersja-przeciw-polsce-po-zwyciestwie": {
+   "person": "marek-budzisz",
+   "thesis": "W razie zwycięstwa Rosji i ukraińskiego oporu silnie zakorzenionego w Polsce Polska będzie przedmiotem rosyjskiej dywersji i operacji specjalnych, a być może także ataków na jej teren.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest zwycięstwo Rosji i ukraiński opór działający z oparciem w Polsce. Do grudnia 2026 roku wojna trwa i Rosja jej nie wygrała.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Kushner says 'considerable' work left to end Ukraine war",
+     "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wojna rosyjsko-ukraińska trwa: rozmowy pokojowe nie przyniosły porozumienia, a uzgadniane są jedynie krótkie świąteczne rozejmy.",
+      "data": "2026-12-11",
+      "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says 'considerable' work left to end Ukraine war"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs4-putin-bez-sadu-bez-kapitulacji": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli wojna nie zakończy się kapitulacją Rosji, Putin nie będzie sądzony ani skazany za zbrodnie wojenne.",
+   "outcome": "otwarta",
+   "outcomeNote": "W marcu 2023 r. Międzynarodowy Trybunał Karny wydał nakaz aresztowania Putina, ale do 22 grudnia 2026 r. Putin nie stanął przed sądem. Wojna trwa, a nakaz pozostaje w mocy, więc nie da się jeszcze przesądzić, czy kiedyś dojdzie do procesu.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "ICC prosecutor says Putin arrest warrant won't disappear even if Ukraine peace talks succeed",
+     "url": "https://www.euronews.com/2025/12/05/icc-prosecutor-says-putin-arrest-warrant-wont-disappear-even-if-ukraine-peace-talks-succee"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r. MTK dopiero wszczął śledztwo, Rosja nie uznawała jego jurysdykcji, a proces urzędującego przywódcy mocarstwa uważano za niemal niemożliwy bez zmiany władzy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Nakaz aresztowania Putina wydany przez MTK pozostaje ważny; procesu nie ma, a Kreml uznaje nakaz za nieważny. Zastępczyni prokuratora MTK mówiła, że rozmowy pokojowe nie zatrzymają śledztwa.",
+      "data": "2025-12-05",
+      "url": "https://www.euronews.com/2025/12/05/icc-prosecutor-says-putin-arrest-warrant-wont-disappear-even-if-ukraine-peace-talks-succee",
+      "title": "ICC prosecutor says Putin arrest warrant won't disappear even if Ukraine peace talks succeed"
+     },
+     {
+      "fakt": "W grudniu 2026 r. wojna nadal trwa i nie ma porozumienia pokojowego.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs4-chiny-powsciagliwe-wobec-wojny": {
+   "person": "marek-budzisz",
+   "thesis": "Chiny zachowają powściągliwość i nie zaangażują się zdecydowanie po stronie Rosji w wojnie z Ukrainą.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Chiny nie weszły do wojny i zaprzeczają dostawom broni śmiercionośnej, ale nie przyłączyły się do sankcji, a ich dostawy części i maszyn zasilają rosyjską zbrojeniówkę; w lipcu 2024 r. NATO nazwało je „decydującym pomocnikiem” Rosji. Powściągliwość okazała się więc tylko częściowa.",
+   "outcomeDate": "2025",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "NATO calls China 'a decisive enabler of Russia's war in Ukraine'",
+     "url": "https://www.upi.com/Top_News/World-News/2024/07/11/NATO-accuses-China-enabling-Russian-war/6221720669577/"
+    },
+    {
+     "title": "Ukraine accuses China of supplying Russian arms industry",
+     "url": "https://www.aljazeera.com/news/2025/5/26/ukraine-accuses-china-of-supplying-russian-arms-industry"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r. USA ostrzegały, że Rosja prosiła Chiny o pomoc wojskową; przeważał pogląd, że Pekin będzie Moskwie sprzyjał, ale unikał otwartego zaangażowania ze względu na ryzyko sankcji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W lipcu 2024 r. przywódcy NATO nazwali Chiny „decydującym pomocnikiem” wojny Rosji przeciw Ukrainie; Pekin to odrzucił.",
+      "data": "2024-07-11",
+      "url": "https://www.upi.com/Top_News/World-News/2024/07/11/NATO-accuses-China-enabling-Russian-war/6221720669577/",
+      "title": "NATO calls China 'a decisive enabler of Russia's war in Ukraine'"
+     },
+     {
+      "fakt": "W maju 2025 r. szef ukraińskiego wywiadu zagranicznego mówił, że Chiny zaopatrują 20 rosyjskich zakładów zbrojeniowych; chińskie MSZ zaprzeczyło i oświadczyło, że nie dostarczało broni śmiercionośnej żadnej stronie.",
+      "data": "2025-05-26",
+      "url": "https://www.aljazeera.com/news/2025/5/26/ukraine-accuses-china-of-supplying-russian-arms-industry",
+      "title": "Ukraine accuses China of supplying Russian arms industry"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor mówił, że interesy gospodarcze i ryzyko zderzenia z Zachodem skłonią Pekin do ostrożności; ograniczyło to otwartą pomoc wojskową, ale nie wsparcie gospodarcze i przemysłowe."
+    }
+   }
+  },
+  "mbs4-odbudowa-potencjalu-rosji-3-7-lat": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli Rosja wygra i zajmie całą Ukrainę, odbuduje swój potencjał wojskowy w ciągu kilku lat – być może trzech, pięciu lub siedmiu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest zwycięstwo Rosji i zajęcie całej Ukrainy. Do grudnia 2026 roku to nie nastąpiło: wojna nadal trwa.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Kushner says 'considerable' work left to end Ukraine war",
+     "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wojna rosyjsko-ukraińska trwa: rozmowy pokojowe nie przyniosły porozumienia, a uzgadniane są jedynie krótkie świąteczne rozejmy.",
+      "data": "2026-12-11",
+      "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says 'considerable' work left to end Ukraine war"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs4-kolejna-wojna-bez-rozstrzygniecia": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli wojna zakończy się bez zwycięzcy i pokonanego, kolejna wojna będzie dość prawdopodobna; może wybuchnąć za 3, 5 albo 25 lat.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy tego, co stanie się po zakończeniu wojny bez rozstrzygnięcia. Do grudnia 2026 roku wojna się nie zakończyła, więc o kolejnej nie można jeszcze mówić.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Kushner says 'considerable' work left to end Ukraine war",
+     "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wojna rosyjsko-ukraińska trwa: rozmowy pokojowe nie przyniosły porozumienia, a uzgadniane są jedynie krótkie świąteczne rozejmy.",
+      "data": "2026-12-11",
+      "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says 'considerable' work left to end Ukraine war"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs4-polska-dotknieta-wojna-w-10-lat": {
+   "person": "marek-budzisz",
+   "thesis": "Znacząco rośnie prawdopodobieństwo, że w ciągu około 10 lat od 2022 r. Polska zostanie w jakiś sposób dotknięta wojną.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "We wrześniu 2025 r. polskie i sojusznicze samoloty zestrzeliwały nad Polską rosyjskie drony, a w listopadzie 2025 r. wysadzono fragment linii kolejowej prowadzącej ku Ukrainie, o co rząd obwinił rosyjskie służby. Polska nie stała się stroną wojny, ale jej skutki sięgnęły polskiego terytorium.",
+   "outcomeDate": "2025-11-18",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "NATO Downs Russian Drones over Poland",
+     "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland"
+    },
+    {
+     "title": "Poland blames two Ukrainians allegedly working for Russia for railway blast",
+     "url": "https://www.aljazeera.com/news/2025/11/18/poland-blames-two-ukrainians-allegedly-working-for-russia-for-railway-blast"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2022 r., trzy tygodnie po inwazji, powszechnie mówiono o wzroście zagrożenia dla Polski, w tym o rakietach, cyberatakach i sabotażu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 września 2025 r. w polskiej przestrzeni powietrznej wykryto 21 dronów, co najmniej trzy zestrzelono; Polska zażądała konsultacji z art. 4 NATO.",
+      "data": "2025-09-10",
+      "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland",
+      "title": "NATO Downs Russian Drones over Poland"
+     },
+     {
+      "fakt": "15 listopada 2025 r. wybuch uszkodził tory koło Miki; premier Tusk wskazał dwóch Ukraińców działających na zlecenie rosyjskich służb.",
+      "data": "2025-11-18",
+      "url": "https://www.aljazeera.com/news/2025/11/18/poland-blames-two-ukrainians-allegedly-working-for-russia-for-railway-blast",
+      "title": "Poland blames two Ukrainians allegedly working for Russia for railway blast"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał ryzyko z agresywnością Rosji w każdym scenariuszu; incydenty z dronami i sabotażem to potwierdzają, lecz dużego konfliktu w Polsce nie było."
+    }
+   }
+  },
+  "mbs4-kryzys-graniczny-bedzie-falowal": {
+   "person": "marek-budzisz",
+   "thesis": "Kryzys na granicy polsko-białoruskiej będzie falował: przygasał i był ponownie rozniecany zależnie od potrzeb Białorusi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Kryzys nie skończył się po 2021 r., a jego natężenie mocno się zmieniało: po prawie 40 tys. prób przekroczenia granicy w 2021 r. było ich niecałe 30 tys. w 2024 i 2025 r., po czym w pierwszej połowie 2026 r. tylko 235 (rok wcześniej ok. 15,5 tys.).",
+   "outcomeDate": "2026-07-20",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Attempted illegal border crossings from Belarus to Poland down over 98% this year",
+     "url": "https://notesfrompoland.com/2026/07/20/attempted-illegal-border-crossings-from-belarus-to-poland-down-98-this-year/"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2021 r., po szturmie w Kuźnicy, władze Polski mówiły o długim kryzysie, a jego dalszy przebieg był niepewny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Próby nielegalnego przekroczenia: niecałe 40 tys. w 2021 r., niecałe 30 tys. w 2024 i 2025 r., 235 w I połowie 2026 r. wobec ok. 15,5 tys. rok wcześniej",
+      "data": "2026-07-20",
+      "url": "https://notesfrompoland.com/2026/07/20/attempted-illegal-border-crossings-from-belarus-to-poland-down-98-this-year/",
+      "title": "Attempted illegal border crossings from Belarus to Poland down over 98% this year"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał sterowanie kryzysem przez Białoruś; falowanie nastąpiło, choć spadek w 2026 r. przypisuje się też zaporze i polskim przepisom."
+    }
+   }
+  },
+  "mbs4-narracja-bialoruska-nie-przewazy": {
+   "person": "marek-budzisz",
+   "thesis": "Narracja rosyjsko-białoruska nie przeważy nad polską i Polska nie będzie powszechnie oskarżana o zbrodnie wobec migrantów, dzięki bezprecedensowemu poparciu Zachodu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "UE nałożyła w grudniu 2021 r. kolejne sankcje na Białoruś za instrumentalne wykorzystywanie migrantów, a w grudniu 2024 r. Komisja Europejska politycznie zaakceptowała polski plan czasowego zawieszania prawa do azylu. Organizacje praw człowieka krytykowały polskie pushbacki, ale rządy Zachodu nie przyjęły wersji Mińska i Moskwy.",
+   "outcomeDate": "2024-12-11",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Belarus: EU adopts 5th package of sanctions over continued human rights abuses and the instrumentalisation of migrants",
+     "url": "https://www.eeas.europa.eu/delegations/belarus/belarus-eu-adopts-5th-package-sanctions-over-continued-human-rights-abuses-and-instrumentalisation_en"
+    },
+    {
+     "title": "Brussels green lights Poland's plan to temporarily suspend right to asylum",
+     "url": "https://www.euronews.com/my-europe/2024/12/11/brussels-green-lights-polands-plan-to-temporarily-suspend-right-to-asylum"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2021 r. UE i NATO deklarowały solidarność z Polską i oskarżały reżim Łukaszenki o sterowanie kryzysem, choć media i organizacje pozarządowe krytykowały pushbacki i zakaz wstępu do strefy przygranicznej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rada UE przyjęła piąty pakiet sankcji wobec Białorusi (17 osób i 11 podmiotów), m.in. za organizowanie nielegalnych przekroczeń granicy UE.",
+      "data": "2021-12-02",
+      "url": "https://www.eeas.europa.eu/delegations/belarus/belarus-eu-adopts-5th-package-sanctions-over-continued-human-rights-abuses-and-instrumentalisation_en",
+      "title": "Belarus: EU adopts 5th package of sanctions over continued human rights abuses and the instrumentalisation of migrants"
+     },
+     {
+      "fakt": "Komisja Europejska politycznie zaakceptowała polski plan czasowego, terytorialnego zawieszenia prawa do azylu jako odpowiedź na migrację wykorzystywaną przez Rosję i Białoruś.",
+      "data": "2024-12-11",
+      "url": "https://www.euronews.com/my-europe/2024/12/11/brussels-green-lights-polands-plan-to-temporarily-suspend-right-to-asylum",
+      "title": "Brussels green lights Poland's plan to temporarily suspend right to asylum"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał bezprecedensowe poparcie rządów i społeczeństw Zachodu, a sankcje UE i późniejsza akceptacja Komisji potwierdzają to poparcie na poziomie rządowym."
+    }
+   }
+  },
+  "mbs4-silowe-rozwiazanie-wobec-ukrainy": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja sięgnie po jakąś formę siłowego rozwiązania wobec Ukrainy, choć niekoniecznie będzie to wojna na większą skalę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "24 lutego 2022 r., około trzech miesięcy po tej zapowiedzi, Rosja rozpoczęła pełnoskalową inwazję na Ukrainę. Użyła siły, i to na skalę większą, niż autor uważał za pewną.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin shatters peace in Europe as Russia invades Ukraine",
+     "url": "https://www.aljazeera.com/news/2022/2/24/russia-putin-shatters-peace-europe-ukraine-invasion"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2021 r. USA ostrzegały przed rosyjską koncentracją wojsk przy granicy Ukrainy, ale wielu analityków i sama Ukraina uważali to głównie za nacisk.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję na Ukrainę, atakując z Rosji, Białorusi i Krymu.",
+      "data": "2022-02-24",
+      "url": "https://www.aljazeera.com/news/2022/2/24/russia-putin-shatters-peace-europe-ukraine-invasion",
+      "title": "Putin shatters peace in Europe as Russia invades Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na koncentrację wojsk, reakcję Zachodu i niestabilność na Ukrainie; przygotowania wojskowe okazały się trafnym sygnałem."
+    }
+   }
+  },
+  "mbs4-powtarzajace-sie-napiecia-armenia-azerbejdzan": {
+   "person": "marek-budzisz",
+   "thesis": "Napięcia między Armenią a Azerbejdżanem będą się powtarzać.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "We wrześniu 2022 r. doszło do ciężkich walk na granicy, a 19–20 września 2023 r. Azerbejdżan przejął militarnie Górski Karabach.",
+   "outcomeDate": "2023-09-20",
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "Fact Sheet: Azerbaijan Moves to Retake Artsakh",
+     "url": "https://acleddata.com/brief/fact-sheet-azerbaijan-moves-retake-artsakh"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2021 r. rok po wojnie o Karabach granica była niestabilna i dochodziło tam do incydentów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Azerbejdżan rozpoczął operację w Karabachu; w 2022 r. liczba zdarzeń zbrojnych na linii styczności była niemal dwukrotnie wyższa niż w 2021 r.",
+      "data": "2023-09-21",
+      "url": "https://acleddata.com/brief/fact-sheet-azerbaijan-moves-retake-artsakh",
+      "title": "Fact Sheet: Azerbaijan Moves to Retake Artsakh"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał spór o korytarz i ograniczone możliwości Rosji; Rosja rzeczywiście nie stanęła po stronie Armenii."
+    }
+   }
+  },
+  "mbs4-rosja-bez-wojny-za-armenie": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja nie zaryzykuje otwartej wojny po stronie Armenii przeciwko Azerbejdżanowi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po ataku Azerbejdżanu na terytorium Armenii we wrześniu 2022 r. kierowana przez Rosję organizacja ODKB nie wysłała wojsk, tylko misję oceniającą. We wrześniu 2023 r. Rosja nie interweniowała też, gdy Azerbejdżan przejął Górski Karabach.",
+   "outcomeDate": "2023-09",
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "Russia-led Regional Bloc Refusing to Assist Armenia in Azerbaijan Conflict",
+     "url": "https://kyivpost.com/post/5245"
+    },
+    {
+     "title": "Russia Revealed as a Fickle Ally",
+     "url": "https://cepa.org/article/russia-revealed-as-a-fickle-ally/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po wojnie 2020 r. Rosja wprowadziła do Karabachu siły pokojowe, utrzymywała dobre relacje z Baku i nic nie wskazywało na gotowość do wojny z Azerbejdżanem, choć formalnie miała zobowiązania wobec Armenii.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2022 r. po starciach ODKB powstrzymała się od interwencji wojskowej i zdecydowała o wysłaniu misji oceniającej do Armenii.",
+      "data": "2022-09-15",
+      "url": "https://kyivpost.com/post/5245",
+      "title": "Russia-led Regional Bloc Refusing to Assist Armenia in Azerbaijan Conflict"
+     },
+     {
+      "fakt": "Podczas operacji Azerbejdżanu w Górskim Karabachu we wrześniu 2023 r. Rosja nie interweniowała, a jej siły pokojowe prawie nie stawiały oporu.",
+      "data": "2023-09-25",
+      "url": "https://cepa.org/article/russia-revealed-as-a-fickle-ally/",
+      "title": "Russia Revealed as a Fickle Ally"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał ograniczone możliwości projekcji siły i obawę o pozycję w państwach tureckojęzycznych; bierność Rosji się potwierdziła, ale fakty nie pokazują, który z tych motywów o niej przesądził."
+    }
+   }
+  }
+ }
+}

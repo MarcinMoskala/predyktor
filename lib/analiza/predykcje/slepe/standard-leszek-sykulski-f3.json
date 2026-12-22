@@ -1,0 +1,698 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "jd-energetyka-weglowa-coraz-drozsza",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "otwarta",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kws-ukraina-obroni-sie-takze-bez-usa",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "lss3-weterani-ukrainy-ruszaja-na-zachod": {
+   "person": "leszek-sykulski",
+   "thesis": "Po zakończeniu wojny wielu sfrustrowanych weteranów ukraińskich będzie chciało przedostać się na zachód Europy.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do 22 grudnia 2026 r. wojna się nie skończyła: trwały rozmowy, bez rozejmu i traktatu. Nie da się więc jeszcze sprawdzić, jak po niej zachowają się weterani.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "niska",
+   "priorContext": "W sierpniu 2025 r. trwały rozmowy z udziałem USA, lecz bez rozejmu; obawy o wyjazdy zdemobilizowanych żołnierzy były w Europie podnoszone, choć ich skala pozostawała sporna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 grudnia 2026 r. Ukraina, USA i Europa uzgadniały stanowiska na kolejne rundy rozmów; amerykański sekretarz stanu oceniał, że wojna nie jest bliska rozstrzygnięcia.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia | Russia-Ukraine war News | Al Jazeera"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss3-ukraina-wyjdzie-z-wojny-okrojona": {
+   "person": "leszek-sykulski",
+   "thesis": "Ukraina wyjdzie z wojny okrojona terytorialnie, mocno podzielona i sfrustrowana (zwłaszcza jej elity).",
+   "outcome": "otwarta",
+   "outcomeNote": "Do 22 grudnia 2026 r. wojna trwa i nie ma porozumienia pokojowego, choć toczą się rozmowy. Na początku 2026 r. Rosja okupowała według DeepState 19,25% Ukrainy, ale tego, w jakim kształcie i nastrojach Ukraina wyjdzie z wojny, nie da się jeszcze rozliczyć.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    },
+    {
+     "title": "Russia occupied more than 4,000 sq km of Ukrainian territory in 2025 – military analysts",
+     "url": "https://www.pravda.com.ua/eng/news/2026/01/01/8014292/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2025 r., w czasie rozmów wokół szczytu na Alasce, Rosja trzymała około jednej piątej Ukrainy i powszechnie nie oczekiwano rychłego pełnego odzyskania terytorium.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. wojna nadal trwa; Ukraina, USA i państwa europejskie dopiero uzgadniają stanowiska na kolejne rundy rozmów.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     },
+     {
+      "fakt": "Według DeepState na 1 stycznia 2026 r. okupowane było 116 165 km², czyli 19,25% terytorium Ukrainy.",
+      "data": "2026-01-01",
+      "url": "https://www.pravda.com.ua/eng/news/2026/01/01/8014292/",
+      "title": "Russia occupied more than 4,000 sq km of Ukrainian territory in 2025 – military analysts"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss3-alaska-przerwie-izolacje-putina": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli dojdzie do spotkania Trumpa z Putinem na Alasce, przerwie ono izolację Putina przez Zachód i będzie ewidentnym sukcesem rosyjskiego prezydenta.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Spotkanie odbyło się 15 sierpnia 2025 r. i było pierwszą wizytą Putina w państwie zachodnim od inwazji z 2022 r.; przyjęto go na czerwonym dywanie. Zakończyło się bez zawieszenia broni i bez zapowiadanych przez Trumpa „poważnych konsekwencji” dla Rosji.",
+   "outcomeDate": "2025-08-15",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Summit puts Putin back on the global stage, and Trump echoes a Kremlin position",
+     "url": "https://www.adn.com/nation-world/2025/08/16/summit-puts-putin-back-on-the-global-stage-and-trump-echoes-a-kremlin-position/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "12 sierpnia 2025 r. szczyt był już ogłoszony i powszechnie opisywano go jako dyplomatyczny zysk Putina, objętego sankcjami i nakazem aresztowania MTK.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Szczyt z 15 sierpnia 2025 r. był pierwszą wizytą Putina w USA od 10 lat i pierwszą w państwie zachodnim od 2022 r.; Trump powitał go na czerwonym dywanie, zrezygnował z żądania natychmiastowego zawieszenia broni, a zapowiadane konsekwencje nie nastąpiły.",
+      "data": "2025-08-16",
+      "url": "https://www.adn.com/nation-world/2025/08/16/summit-puts-putin-back-on-the-global-stage-and-trump-echoes-a-kremlin-position/",
+      "title": "Summit puts Putin back on the global stage, and Trump echoes a Kremlin position"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał samo zaproszenie na Alaskę za koniec izolacji ze strony Zachodu i tak się stało w relacjach z USA."
+    }
+   }
+  },
+  "lss3-eskalacja-na-granicy-do-2022": {
+   "person": "leszek-sykulski",
+   "thesis": "Eskalacja na granicy polsko-białoruskiej potrwa co najmniej do początku 2022 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Kryzys trwał w 2022 r.: od 1 do 27 stycznia Straż Graniczna odnotowała 887 prób nielegalnego przekroczenia granicy, zdarzały się próby siłowe, a 27 stycznia ruszyła budowa zapory.",
+   "outcomeDate": "2022-01",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Political crisis initiated by the regime of Alexander Lukashenka. Polish-Belarusian border brief – update by 31 January 2022",
+     "url": "https://www.gov.pl/web/libya/political-crisis-initiated-by-the-regime-of-alexander-lukashenka-polish-belarusian-border-brief-no10-by-31-january-2022"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2021 r. kryzys był w szczycie, z tysiącami migrantów przy granicy, i mało kto spodziewał się szybkiego końca.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od 1 do 27 stycznia 2022 r. odnotowano 887 prób przekroczenia granicy; 27 stycznia ruszyła budowa 186-kilometrowej zapory",
+      "data": "2022-01-31",
+      "url": "https://www.gov.pl/web/libya/political-crisis-initiated-by-the-regime-of-alexander-lukashenka-polish-belarusian-border-brief-no10-by-31-january-2022",
+      "title": "Political crisis initiated by the regime of Alexander Lukashenka. Polish-Belarusian border brief – update by 31 January 2022"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że napięcie służy Łukaszence przed referendum konstytucyjnym; kryzys trwał przez cały ten okres."
+    }
+   }
+  },
+  "lss3-lukaszenka-szefem-zgromadzenia-ludowego": {
+   "person": "leszek-sykulski",
+   "thesis": "Łukaszenka po przyjęciu nowej konstytucji prawdopodobnie zostanie przewodniczącym Ogólnobiałoruskiego Zgromadzenia Ludowego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po zmianie konstytucji w 2022 r. Łukaszenka 24 kwietnia 2024 r. został przewodniczącym Ogólnobiałoruskiego Zgromadzenia Ludowego.",
+   "outcomeDate": "2024-04-24",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Lukashenko Elected as Chair of All-Belarusian People's Assembly",
+     "url": "https://iacis.ru/News/Parliaments/Lukashenko_Elected_as_Chair_of_All-Belarusian_People_Assembly"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2021 r. reforma konstytucji miała wzmocnić Zgromadzenie, które powszechnie uważano za przyszłe zaplecze władzy Łukaszenki.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Łukaszenka został wybrany przewodniczącym Ogólnobiałoruskiego Zgromadzenia Ludowego",
+      "data": "2024-04-24",
+      "url": "https://iacis.ru/News/Parliaments/Lukashenko_Elected_as_Chair_of_All-Belarusian_People_Assembly",
+      "title": "Lukashenko Elected as Chair of All-Belarusian People's Assembly"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że funkcja da mu władzę i pozwoli oddać fotel prezydenta; funkcję objął, ale prezydentury nie oddał."
+    }
+   }
+  },
+  "lss3-brak-republik-ludowych-nad-bugiem": {
+   "person": "leszek-sykulski",
+   "thesis": "Nie dojdzie do prób tworzenia „republik ludowych” nad Bugiem.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Kryzys graniczny miał postać prób przekraczania granicy przez migrantów z państw Bliskiego Wschodu i Azji. Do prób tworzenia separatystycznych „republik” na wschodzie Polski nie doszło.",
+   "outcomeDate": "2022",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Political crisis initiated by the regime of Alexander Lukashenka. Polish-Belarusian border brief – update by 31 January 2022",
+     "url": "https://www.gov.pl/web/libya/political-crisis-initiated-by-the-regime-of-alexander-lukashenka-polish-belarusian-border-brief-no10-by-31-january-2022"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2021 r. scenariusz „republik ludowych” w Polsce nie był poważnie rozważany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Kryzys na granicy polegał na próbach nielegalnego przekraczania jej przez obywateli m.in. Iraku, Syrii i Afganistanu (39 670 prób w 2021 r.)",
+      "data": "2022-01-31",
+      "url": "https://www.gov.pl/web/libya/political-crisis-initiated-by-the-regime-of-alexander-lukashenka-polish-belarusian-border-brief-no10-by-31-january-2022",
+      "title": "Political crisis initiated by the regime of Alexander Lukashenka. Polish-Belarusian border brief – update by 31 January 2022"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał brak zaplecza społecznego, jakie Rosja miała na Krymie i w Donbasie; nic takiego się nie pojawiło."
+    }
+   }
+  },
+  "lss3-wiecej-baz-rosyjskich-na-bialorusi": {
+   "person": "leszek-sykulski",
+   "thesis": "Rosja będzie starała się na stałe wprowadzić na Białoruś więcej baz i obiektów wojskowych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja zwiększyła stałą obecność wojskową na Białorusi: pod koniec 2025 r. jednostka rosyjskich wojsk rakietowych z pociskami Oresznik objęła tam dyżur bojowy, prawdopodobnie na dawnym lotnisku Krzyczew-6. Wcześniej, w 2021 r., powstało wspólne centrum lotnictwa i obrony przeciwlotniczej.",
+   "outcomeDate": "2025-12-30",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia says Oreshnik unit in Belarus on combat duty, satellite imagery shows base construction",
+     "url": "https://www.janes.com/osint-insights/defence-news/weapons/russia-says-oreshnik-unit-in-belarus-on-combat-duty-satellite-imagery-shows-base-construction"
+    },
+    {
+     "title": "Amidst Zapad 2021 Exercise, Russia and Belarus Establish Joint Air-Defense and Air Force Training and Combat Center",
+     "url": "https://jamestown.org/program/amidst-zapad-2021-exercise-russia-and-belarus-establish-joint-air-defense-and-air-force-training-and-combat-center/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2021 r. Rosja od lat zabiegała o bazę lotniczą na Białorusi, a osłabiony Łukaszenka coraz mniej mógł się opierać.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjska jednostka z pociskami Oresznik objęła dyżur bojowy na Białorusi; na zdjęciach widać budowę infrastruktury",
+      "data": "2026-01-06",
+      "url": "https://www.janes.com/osint-insights/defence-news/weapons/russia-says-oreshnik-unit-in-belarus-on-combat-duty-satellite-imagery-shows-base-construction",
+      "title": "Russia says Oreshnik unit in Belarus on combat duty, satellite imagery shows base construction"
+     },
+     {
+      "fakt": "We wrześniu 2021 r. powstało wspólne centrum lotnictwa i obrony przeciwlotniczej z rosyjskimi S-400 i Su-30SM",
+      "data": "2021-09-20",
+      "url": "https://jamestown.org/program/amidst-zapad-2021-exercise-russia-and-belarus-establish-joint-air-defense-and-air-force-training-and-combat-center/",
+      "title": "Amidst Zapad 2021 Exercise, Russia and Belarus Establish Joint Air-Defense and Air Force Training and Combat Center"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał sankcje i izolację spychające Łukaszenkę ku Rosji; obecność wojskowa rzeczywiście wzrosła."
+    }
+   }
+  },
+  "lss3-polska-oskarzana-o-prowokacje": {
+   "person": "leszek-sykulski",
+   "thesis": "Polska będzie oskarżana o prowokacje w kryzysie granicznym, być może także o otwarcie ognia do kobiet i dzieci.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po wydarzeniach z 16 listopada 2021 r. białoruskie MSZ oskarżyło Polskę o „nieodpowiedzialną prowokację” i szkodzenie zdrowiu migrantów, w tym wielu kobiet i dzieci. W grudniu białoruska telewizja nadała zarzuty polskiego dezertera, że polskie służby zabijały migrantów strzałami.",
+   "outcomeDate": "2021-11",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Dispersal of migrants by the Polish military at Bruzgi / Kuznica checkpoint",
+     "url": "https://belgium.mfa.gov.by/docs/dispersal_of_migrants_by_the_polish_military_at_bruzgi___kuznica_checkpoint.pdf"
+    },
+    {
+     "title": "Prosecutors launch investigation as Polish soldier who fled to Belarus appears on state TV",
+     "url": "https://notesfrompoland.com/2021/12/20/prosecutors-launch-investigation-as-polish-soldier-who-fled-to-belarus-appears-on-state-tv/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2021 r. kryzys na granicy trwał, a Białoruś już oskarżała polskie służby o przemoc i strzały w powietrze, więc dalsze oskarżenia były niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Białoruskie MSZ w dokumencie o wydarzeniach z 16 listopada 2021 r. zarzuciło polskim siłom użycie armatek wodnych i gazu, które poszkodowały m.in. dzieci i kobiety, i nazwało to prowokacją polskich władz.",
+      "data": "2021-11",
+      "url": "https://belgium.mfa.gov.by/docs/dispersal_of_migrants_by_the_polish_military_at_bruzgi___kuznica_checkpoint.pdf",
+      "title": "Dispersal of migrants by the Polish military at Bruzgi / Kuznica checkpoint"
+     },
+     {
+      "fakt": "W grudniu 2021 r. polski dezerter Emil Cz. twierdził w białoruskiej telewizji państwowej, że polskie siły strzelały do ludzi przy granicy; zarzutów nie poparto dowodami.",
+      "data": "2021-12-20",
+      "url": "https://notesfrompoland.com/2021/12/20/prosecutors-launch-investigation-as-polish-soldier-who-fled-to-belarus-appears-on-state-tv/",
+      "title": "Prosecutors launch investigation as Polish soldier who fled to Belarus appears on state TV"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor widział kryzys jako także starcie informacyjne, a Białoruś rzeczywiście prowadziła kampanię oskarżeń przeciw Polsce."
+    }
+   }
+  },
+  "lss3-rb-onz-bez-decyzji-o-granicy": {
+   "person": "leszek-sykulski",
+   "thesis": "Rada Bezpieczeństwa ONZ nie podejmie konstruktywnych decyzji w sprawie kryzysu granicznego, bardzo prawdopodobne jest weto Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rada zajęła się kryzysem 11 listopada 2021 r. na zamkniętym posiedzeniu w trybie „spraw różnych”. Skończyło się na osobnym oświadczeniu państw zachodnich i odpowiedzi Rosji, bez rezolucji ani wspólnej decyzji Rady.",
+   "outcomeDate": "2021-11-11",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarus: Meeting under “Any Other Business” on the Migration Crisis",
+     "url": "https://securitycouncilreport.org/whatsinblue/2021/11/belarus-meeting-under-any-other-business-on-the-migration-crisis.php"
+    },
+    {
+     "title": "Western Nations Condemn Belarus at UN Security Council",
+     "url": "https://www.voanews.com/a/western-nations-condemn-belarus-at-un-security-council-/6310313.html"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2021 r. Rosja jako stały członek Rady otwarcie wspierała Białoruś, a posiedzenie z 11 listopada nie przyniosło wspólnego stanowiska.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 listopada 2021 r. kryzys omawiano w Radzie Bezpieczeństwa w punkcie „sprawy różne”, a Rosja miała uznawać go za sprawę poza kompetencją Rady.",
+      "data": "2021-11-11",
+      "url": "https://securitycouncilreport.org/whatsinblue/2021/11/belarus-meeting-under-any-other-business-on-the-migration-crisis.php",
+      "title": "Belarus: Meeting under “Any Other Business” on the Migration Crisis"
+     },
+     {
+      "fakt": "Po posiedzeniu państwa zachodnie potępiły Białoruś we własnym oświadczeniu, a zastępca ambasadora Rosji odrzucił te zarzuty; decyzji Rady nie było.",
+      "data": "2021-11-11",
+      "url": "https://www.voanews.com/a/western-nations-condemn-belarus-at-un-security-council-/6310313.html",
+      "title": "Western Nations Condemn Belarus at UN Security Council"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał groźbę rosyjskiego weta; Rosja rzeczywiście broniła Białorusi, ale do głosowania i weta nie doszło."
+    }
+   }
+  },
+  "lss3-odwet-gazowy-za-sankcje-polski": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli Polska nałoży na Białoruś i Rosję sankcje gospodarcze, np. zablokuje granicę, może się spodziewać odwetu w postaci odcięcia gazu lub węgla.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "W czasie kryzysu granicznego z 2021 r. Polska nie zablokowała wymiany w sposób, o którym była mowa. 26 kwietnia 2022 r., już po rosyjskiej inwazji, objęła sankcjami m.in. Gazprom, a od 27 kwietnia Gazprom wstrzymał dostawy gazu, ale jako powód podał odmowę płacenia w rublach i tak samo odciął Bułgarię. Nie da się więc stwierdzić, czy był to odwet za polskie sankcje.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Russia halts gas supplies to Poland after Warsaw refuses to pay in rubles",
+     "url": "https://notesfrompoland.com/2022/04/26/russia-halts-gas-supplies-to-poland-after-warsaw-refuses-to-pay-in-rubles/"
+    },
+    {
+     "title": "Rosja wstrzymuje dostawy gazu do Polski i Bułgarii",
+     "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2022-04-27/rosja-wstrzymuje-dostawy-gazu-do-polski-i-bulgarii"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W listopadzie 2021 r. na granicy z Białorusią trwał kryzys migracyjny, a Łukaszenka groził wstrzymaniem tranzytu gazu w razie nowych sankcji UE.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "26 kwietnia 2022 r. Polska nałożyła sankcje na 50 osób i podmiotów, w tym Gazprom, a tego samego dnia Gazprom zapowiedział wstrzymanie dostaw z powodu odmowy płacenia w rublach.",
+      "data": "2022-04-26",
+      "url": "https://notesfrompoland.com/2022/04/26/russia-halts-gas-supplies-to-poland-after-warsaw-refuses-to-pay-in-rubles/",
+      "title": "Russia halts gas supplies to Poland after Warsaw refuses to pay in rubles"
+     },
+     {
+      "fakt": "Od 27 kwietnia 2022 r. Gazprom wstrzymał dostawy jednocześnie do Polski i Bułgarii, oficjalnie za odmowę płatności w rublach.",
+      "data": "2022-04-27",
+      "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2022-04-27/rosja-wstrzymuje-dostawy-gazu-do-polski-i-bulgarii",
+      "title": "Rosja wstrzymuje dostawy gazu do Polski i Bułgarii"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss3-naciski-na-przedluzenie-kontraktu-jamalskiego": {
+   "person": "leszek-sykulski",
+   "thesis": "Rosja będzie różnymi instrumentami naciskać na polskie władze, aby przedłużyć kontrakt jamalski.",
+   "outcome": "chybiona",
+   "outcomeNote": "Nie widać rosyjskich nacisków na przedłużenie umowy: Polska już w 2019 r. wypowiedziała ją z końcem 2022 r., a Gazprom sam wstrzymał dostawy 27 kwietnia 2022 r., gdy PGNiG odmówiło płacenia w rublach.",
+   "outcomeDate": "2022-04-27",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Natural gas supplies halted under Yamal contract",
+     "url": "https://www.lngindustry.com/special-reports/03052022/natural-gas-supplies-halted-under-yamal-contract"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "niska",
+   "priorContext": "W listopadzie 2021 r. Polska zapowiadała nieprzedłużanie kontraktu i czekała na Baltic Pipe, a Europa zmagała się z wysokimi cenami rosyjskiego gazu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Gazprom wstrzymał wszystkie dostawy w ramach kontraktu jamalskiego po odmowie płatności w rublach",
+      "data": "2022-04-27",
+      "url": "https://www.lngindustry.com/special-reports/03052022/natural-gas-supplies-halted-under-yamal-contract",
+      "title": "Natural gas supplies halted under Yamal contract"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że Rosji zależy na utrzymaniu rynku i użyje nacisków; wojna zmieniła logikę i Moskwa sama przerwała dostawy."
+    }
+   }
+  },
+  "lss3-rzad-nie-zareaguje-twardo-na-ukraine": {
+   "person": "leszek-sykulski",
+   "thesis": "Polski rząd nie zareaguje twardo na postawę Ukrainy, np. nie ogłosi remontu lotniska w Rzeszowie, by wywrzeć na nią presję.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po mianowaniu Andrija Melnyka wiceszefem ukraińskiej dyplomacji w listopadzie 2022 r. przedstawiciele polskich władz skrytykowali tę decyzję słownie. Lotnisko Rzeszów-Jasionka nie zostało wyłączone w ramach nacisku i w 2023 r. nadal było głównym węzłem pomocy wojskowej dla Ukrainy.",
+   "outcomeDate": "2023-09-11",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Anger in Warsaw over Ukraine appointing minister who denied wartime massacre of Poles",
+     "url": "https://notesfrompoland.com/2022/11/23/anger-in-warsaw-over-ukraine-appointing-minister-who-denied-wartime-massacre-of-poles/"
+    },
+    {
+     "title": "How a tiny Polish airport became a key node for Western aid to Ukraine",
+     "url": "https://www.defenseone.com/threats/2023/09/how-tiny-polish-airport-became-key-node-western-aid-ukraine/390165/"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2022 r. Polska była jednym z najbliższych sojuszników Ukrainy i nikt poważnie nie oczekiwał blokowania lotniska z powodu sporu historycznego.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po nominacji Melnyka polscy urzędnicy (m.in. Błaszczak, Jabłoński, Dera) wyrazili sprzeciw w wypowiedziach, nazywając ją złym sygnałem.",
+      "data": "2022-11-23",
+      "url": "https://notesfrompoland.com/2022/11/23/anger-in-warsaw-over-ukraine-appointing-minister-who-denied-wartime-massacre-of-poles/",
+      "title": "Anger in Warsaw over Ukraine appointing minister who denied wartime massacre of Poles"
+     },
+     {
+      "fakt": "We wrześniu 2023 r. lotnisko w Rzeszowie było kluczowym węzłem zachodniej pomocy wojskowej; samoloty z bronią lądowały tam codziennie.",
+      "data": "2023-09-11",
+      "url": "https://www.defenseone.com/threats/2023/09/how-tiny-polish-airport-became-key-node-western-aid-ukraine/390165/",
+      "title": "How a tiny Polish airport became a key node for Western aid to Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss3-zimne-dni-wiecej-atakow-na-energetyke": {
+   "person": "leszek-sykulski",
+   "thesis": "Wraz z nadejściem mrozów rosyjskie ataki na cywilną infrastrukturę energetyczną Ukrainy się nasilą.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Rosja atakowała energetykę przez całą zimę, a w grudniu 2022 r. było kilka dużych uderzeń (5, 16 i 29 grudnia, po ok. 70 rakiet). W najzimniejszych miesiącach ataki jednak się nie wzmogły: 14 i 26 stycznia 2023 r. wystrzelono 38 i 55 rakiet, 16 lutego 36, a odstępy między zmasowanymi atakami rosły.",
+   "outcomeDate": "2023-03",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Massive shelling of energy industry",
+     "url": "https://mvs.gov.ua/en/news/masovani-raketni-obstrili-po-energeticnii-infrastrukturi-ukrayini-z-5-grudnia-2022-go-po-9-bereznia-2023-go"
+    },
+    {
+     "title": "Russian strikes against Ukrainian infrastructure",
+     "url": "https://en.wikipedia.org/wiki/Russian_strikes_against_Ukrainian_infrastructure"
+    },
+    {
+     "title": "Russia shows its frustration – 15 attacks on Ukraine's energy infrastructure",
+     "url": "https://osw.waw.pl/en/publikacje/analyses/2023-03-10/russia-shows-its-frustration-15-attacks-ukraines-energy"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "srednia",
+   "priorContext": "23 listopada 2022 r. wielki atak pozbawił prądu znaczną część Ukrainy i powszechnie spodziewano się, że Rosja będzie zimą kontynuować lub zaostrzać uderzenia, choć ograniczał ją zapas rakiet.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zmasowane ataki: 5 grudnia 2022 r. ponad 70 rakiet, 16 grudnia 76, 29 grudnia 69, 14 stycznia 2023 r. 38, 26 stycznia 55, 10 lutego 71, 16 lutego 36, 9 marca 81.",
+      "data": "2023-03-16",
+      "url": "https://mvs.gov.ua/en/news/masovani-raketni-obstrili-po-energeticnii-infrastrukturi-ukrayini-z-5-grudnia-2022-go-po-9-bereznia-2023-go",
+      "title": "Massive shelling of energy industry"
+     },
+     {
+      "fakt": "15 listopada 2022 r. Rosja wystrzeliła ok. 100 rakiet i dronów, a 23 listopada ok. 70 rakiet.",
+      "data": "2022-11-23",
+      "url": "https://en.wikipedia.org/wiki/Russian_strikes_against_Ukrainian_infrastructure",
+      "title": "Russian strikes against Ukrainian infrastructure"
+     },
+     {
+      "fakt": "Do marca 2023 r. odstępy między zmasowanymi atakami rosły, a atak z 9 marca wywołał mniejsze problemy z prądem niż uderzenia z listopada i grudnia 2022 r.",
+      "data": "2023-03-10",
+      "url": "https://osw.waw.pl/en/publikacje/analyses/2023-03-10/russia-shows-its-frustration-15-attacks-ukraines-energy",
+      "title": "Russia shows its frustration – 15 attacks on Ukraine's energy infrastructure"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał chęć wywołania kryzysu migracyjnego w Europie; Rosja faktycznie celowała w prąd i ogrzewanie, lecz masowej fali uchodźców tej zimy to nie wywołało i samej częstotliwości ataków mróz nie podniósł."
+    }
+   }
+  },
+  "lss3-zima-wiecej-prowokacji-z-bialorusi": {
+   "person": "leszek-sykulski",
+   "thesis": "Zimą 2022/2023 nasilą się prowokacje graniczne i presja migracyjna ze strony Białorusi i obwodu kaliningradzkiego.",
+   "outcome": "chybiona",
+   "outcomeNote": "Zimą presja na granicy z Białorusią nie wzrosła: w listopadzie 2022 r. odnotowano blisko 2300 prób nielegalnego przekroczenia, w pierwszych 11 dniach grudnia ponad 600, w styczniu 2023 r. 1398, a w lutym do 22. dnia 1047. Liczba prób wyraźnie wzrosła dopiero w marcu (ponad 2,5 tys.), u progu wiosny.",
+   "outcomeDate": "2023-02",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Straż Graniczna donosi o kolejnych próbach migrantów. Mowa o 82 osobach",
+     "url": "https://www.wprost.pl/kraj/11000458/straz-graniczna-donosi-o-kolejnych-probach-migrantow-mowa-o-82-osobach.html"
+    },
+    {
+     "title": "Belarus-EU border crossings plummet in January",
+     "url": "https://pozirk.online/en/news/64431"
+    },
+    {
+     "title": "Migranci nie odpuszczają. Straż Graniczna donosi o tysiącu prób przedarcia się do Polski",
+     "url": "https://www.wprost.pl/11111053"
+    },
+    {
+     "title": "Cudzoziemcy nadal szturmują granicę polsko-białoruską. Straż Graniczna podała kolejne liczby",
+     "url": "https://www.eska.pl/wiadomosci/cudzoziemcy-nadal-szturmuja-granice-polsko-bialoruska-straz-graniczna-podala-kolejne-liczby-aa-2MaY-5NmS-J96C.html"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "srednia",
+   "priorContext": "Jesienią 2022 r., po budowie zapory, prób przekroczenia granicy było dużo mniej niż rok wcześniej, zimą ruch zwykle słabnie, ale obawiano się nowego szlaku przez Kaliningrad.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2022 r. było blisko 2300 prób nielegalnego przekroczenia granicy z Białorusi; od 1 do 11 grudnia ponad 600.",
+      "data": "2022-12-12",
+      "url": "https://www.wprost.pl/kraj/11000458/straz-graniczna-donosi-o-kolejnych-probach-migrantow-mowa-o-82-osobach.html",
+      "title": "Straż Graniczna donosi o kolejnych próbach migrantów. Mowa o 82 osobach"
+     },
+     {
+      "fakt": "W styczniu 2023 r. w Polsce odnotowano 1398 prób przekroczenia granicy z Białorusi.",
+      "data": "2024-02-01",
+      "url": "https://pozirk.online/en/news/64431",
+      "title": "Belarus-EU border crossings plummet in January"
+     },
+     {
+      "fakt": "W lutym 2023 r. (stan na 22 lutego) SG odnotowała 1047 prób.",
+      "data": "2023-02-23",
+      "url": "https://www.wprost.pl/11111053",
+      "title": "Migranci nie odpuszczają. Straż Graniczna donosi o tysiącu prób przedarcia się do Polski"
+     },
+     {
+      "fakt": "W marcu 2023 r. było ponad 2,5 tys. prób, a od początku roku ponad 5,5 tys.",
+      "data": "2023-04-02",
+      "url": "https://www.eska.pl/wiadomosci/cudzoziemcy-nadal-szturmuja-granice-polsko-bialoruska-straz-graniczna-podala-kolejne-liczby-aa-2MaY-5NmS-J96C.html",
+      "title": "Cudzoziemcy nadal szturmują granicę polsko-białoruską. Straż Graniczna podała kolejne liczby"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss3-rozmowy-mozliwe-bez-traktatu-pokojowego": {
+   "person": "leszek-sykulski",
+   "thesis": "Powrót do rozmów rozejmowych jest możliwy, ale władze Ukrainy nie zawrą traktatu pokojowego, bo szybko straciłyby władzę.",
+   "outcome": "otwarta",
+   "outcomeNote": "Bezpośrednie rozmowy Rosji i Ukrainy wróciły 16 maja 2025 r. w Stambule, ale do grudnia 2026 r. nie zawarto ani rozejmu, ani traktatu pokojowego. Teza nie ma terminu, a rokowania wciąż trwają.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia, Ukraine agree prisoner swap as talks end without major breakthrough",
+     "url": "https://www.aljazeera.com/news/2025/5/16/russia-ukraine-talks-end-in-less-than-two-hours-with-no-ceasefire-deal"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2022 r., po odzyskaniu Chersonia i ogłoszonych przez Rosję aneksjach, Kijów wykluczał rozmowy z Putinem, a szybki traktat uchodził za bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "16 maja 2025 r. w Stambule odbyły się pierwsze od ponad trzech lat bezpośrednie rozmowy; uzgodniono wymianę po 1000 jeńców, bez zawieszenia broni.",
+      "data": "2025-05-16",
+      "url": "https://www.aljazeera.com/news/2025/5/16/russia-ukraine-talks-end-in-less-than-two-hours-with-no-ceasefire-deal",
+      "title": "Russia, Ukraine agree prisoner swap as talks end without major breakthrough"
+     },
+     {
+      "fakt": "W grudniu 2026 r. nadal przygotowywano kolejne rundy rozmów, a porozumienia pokojowego nie było.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia | Russia-Ukraine war News | Al Jazeera"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss3-ukraina-poza-nato-i-ue": {
+   "person": "leszek-sykulski",
+   "thesis": "Przy obecnych standardach zachowania swoich żołnierzy Ukraina nie wejdzie do NATO ani do Unii Europejskiej.",
+   "outcome": "otwarta",
+   "outcomeNote": "Ukraina nie należy ani do NATO, ani do UE. W sprawie Unii proces jednak postępuje: 18 grudnia 2026 r. otwarto ostatnie dwa z sześciu klastrów negocjacyjnych. Na członkostwo w NATO nie ma zgody wszystkich sojuszników.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Enlargement: EU opens accession negotiations with Ukraine on the remaining two clusters",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/enlargement-eu-opens-accession-negotiations-ukraine-remaining-two-clusters_en"
+    },
+    {
+     "title": "Zelensky calls for NATO to admit Ukraine at alliance assembly",
+     "url": "https://kyivindependent.com/zelensky-calls-for-nato-to-admit-ukraine-at-alliance-assembly/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2022 r. Ukraina od czerwca była kandydatem do UE i złożyła wniosek o przyspieszone przyjęcie do NATO, ale szybkie członkostwo w czasie wojny uchodziło za nierealne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 grudnia 2026 r. UE otworzyła z Ukrainą dwa ostatnie klastry negocjacyjne; rozmowy trwają już we wszystkich sześciu.",
+      "data": "2026-12-18",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/enlargement-eu-opens-accession-negotiations-ukraine-remaining-two-clusters_en",
+      "title": "Enlargement: EU opens accession negotiations with Ukraine on the remaining two clusters"
+     },
+     {
+      "fakt": "23 listopada 2026 r. sekretarz generalny NATO Mark Rutte powiedział, że nie wszyscy sojusznicy zgadzają się na przyjęcie Ukrainy.",
+      "data": "2026-11-23",
+      "url": "https://kyivindependent.com/zelensky-calls-for-nato-to-admit-ukraine-at-alliance-assembly/",
+      "title": "Zelensky calls for NATO to admit Ukraine at alliance assembly"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}
