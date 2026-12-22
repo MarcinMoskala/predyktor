@@ -13,7 +13,7 @@ export default async function Page({ params }: Props) {
   const r = get((await params).slug);
   return (
     <>
-      <Link href="/metodologia" className="back">
+      <Link href="/metodologia#pierwszy-etap" className="back">
         <ArrowLeft size={15} /> Wszystkie zasady
       </Link>
       <span className="panelCaption">{r.group}</span>

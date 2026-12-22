@@ -46,7 +46,7 @@ Wyśle to pull request z samymi plikami Twojego analityka. Po przejrzeniu pojawi
 3. **Na tle oczekiwań.** Każda teza ma szansę, jaką można jej było dać w dniu wypowiedzi. Szacuje ją osobne zlecenie, które nie zna wyniku, a wspólny dla wszystkich przelicznik koryguje zbyt ostrożne oszacowania. Wynik analityka to różnica między trafnością faktyczną a oczekiwaną, z przedziałem niepewności.
 4. **Tak samo dla wszystkich.** Termin minął bez zdarzenia: chybiona. Bez terminu i bez zdarzenia: otwarta. Nie da się sprawdzić: nierozstrzygalna, i to też pokazujemy.
 
-Pełny opis: [Jak oceniamy](https://marcinmoskala.com/predyktor/jak-oceniamy). Oceny dotyczą wypowiedzi, nie osób.
+Pełny opis: [Metodologia](https://marcinmoskala.com/predyktor/metodologia). Oceny dotyczą wypowiedzi, nie osób.
 
 Oceny przygotowują modele językowe według jawnych reguł, więc mogą zawierać błędy. Dlatego każda ma źródła, historię zmian i przycisk do jej zakwestionowania.
 

@@ -17,7 +17,7 @@ export default function Page() {
           Kliknij analityka{books.length ? " lub książkę" : ""}, by zobaczyć predykcje, albo ocenę, by zobaczyć, skąd się wzięła.
         </p>
         <div className="pk-actions">
-          <Link className="pk-link" href="/jak-oceniamy">Jak oceniamy <ChevronRight size={14} /></Link>
+          <Link className="pk-link" href="/metodologia">Jak oceniamy <ChevronRight size={14} /></Link>
           <Komentuj cel={{ label: "Ranking analityków (strona główna)", entity: { type: "ranking", key: "glowny" }, kind: "feedback" }} label="Skomentuj ranking" />
         </div>
       </section>

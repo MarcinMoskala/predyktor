@@ -64,7 +64,7 @@ export function Explain({ k, own }: { k: MetricKey; own?: React.ReactNode }) {
             <li>Każda sprawdzalna predykcja dostaje <b>punkty śmiałości = 1 − szansa</b>, jaką miała w dniu wypowiedzi. Teza z szansą 20% daje 0,8 pkt, teza z szansą 95% – 0,05 pkt. Predykcje nierozstrzygalne (mgliste, bez sprawdzalnego skutku) dają 0.</li>
             <li>Szczegóły jednego scenariusza dzielą punkty między siebie, żeby rozpisanie jednej wizji na wiele zdań nie podbijało wyniku.</li>
             <li>Sumę punktów dzielimy przez liczbę słów analityka i mnożymy przez 100 000. Liczymy <b>tylko materiały przeczytane w całości</b> (transkrypcje filmów, pełne artykuły). W filmach słowa analityka = słowa transkrypcji × szacowany udział analityka w rozmowie.</li>
-            <li>Śmiałość nie mówi, czy tezy się sprawdziły – od tego jest <Link href="/jak-oceniamy#jakosc">trafność</Link>. Razem pokazują, czy analityk mówi coś nieoczywistego i czy ma przy tym rację.</li>
+            <li>Śmiałość nie mówi, czy tezy się sprawdziły – od tego jest <Link href="/metodologia#jakosc">trafność</Link>. Razem pokazują, czy analityk mówi coś nieoczywistego i czy ma przy tym rację.</li>
           </ul>
           <p className="pk-example"><b>Przykład.</b> W 200 000 słów analityk postawił 3 śmiałe tezy (szanse 10%, 20%, 30%) i 20 oczywistych (po 90%). Punkty: 0,9 + 0,8 + 0,7 + 20 × 0,1 = 4,4. Wynik: 4,4 / 200 000 × 100 000 = <b>2,2</b>.</p>
         </>

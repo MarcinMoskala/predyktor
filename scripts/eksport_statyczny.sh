@@ -22,7 +22,7 @@ python3 - "$PORT" "$BASE" > "$TMP/urls.txt" <<'EOF'
 import json, sys
 port, base = sys.argv[1], sys.argv[2]
 d = json.load(open("lib/dane/predyktor.json"))
-u = [base, f"{base}/szukaj.json", f"{base}/analitycy", f"{base}/jak-oceniamy", f"{base}/materialy", f"{base}/metodologia", f"{base}/wiadomosci", f"{base}/wspoltworz"]
+u = [base, f"{base}/szukaj.json", f"{base}/analitycy", f"{base}/jak-oceniamy", f"{base}/metodologia", f"{base}/wiadomosci", f"{base}/wspoltworz"]
 for a in d["analysts"]:
     u.append(f"{base}/analitycy/{a['id']}")
     u += [f"{base}/analitycy/{a['id']}/{m}" for m in ("jakosc", "jasnosc", "czestotliwosc")]

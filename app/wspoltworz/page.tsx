@@ -41,7 +41,7 @@ export default function Page() {
       <h2 className="pk-h2">Zasady</h2>
       <ul className="pk-text">
         <li>Oceniamy tylko osoby, które publicznie i pod nazwiskiem stawiają prognozy. Oceny dotyczą wypowiedzi, nie ludzi.</li>
-        <li>O wyniku decydują fakty i twarde dane, nie opinie. Dla wszystkich obowiązują <Link href="/jak-oceniamy">te same reguły</Link>.</li>
+        <li>O wyniku decydują fakty i twarde dane, nie opinie. Dla wszystkich obowiązują <Link href="/metodologia">te same reguły</Link>.</li>
         <li>Nie omijamy paywalli ani blokad. Pełne teksty zostają na Twoim komputerze, a do repozytorium trafiają krótkie cytaty z kontekstem i link do wydawcy.</li>
       </ul>
       <p className="pk-text">Możesz też pomóc bez instalowania czegokolwiek: przy każdej ocenie jest przycisk „Kwestionuję ocenę”. Uwaga z linkiem do źródła jest dla nas najcenniejsza.</p>

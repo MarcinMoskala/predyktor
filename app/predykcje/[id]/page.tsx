@@ -219,7 +219,7 @@ function ContextBox({ p }: { p: Prediction }) {
       <p className="pk-fine">
         {p.priorBlind && "Szansę oszacowano osobno, bez podawania wyniku. "}
         {p.priorRaw != null && pct(p.priorRaw) !== pct(p.prior ?? null) && `Pierwotne oszacowanie: ${pct(p.priorRaw)}; poprawiliśmy je wspólnym dla wszystkich przelicznikiem, bo szanse szacowano zbyt ostrożnie. `}Ocena trafności porównuje wynik z tą szansą: trafienie tezy z szansą {pct(p.prior ?? null)} daje {p.prior != null ? signed(Math.round(100 * (1 - p.prior))) : "—"} pp,
-        pudło {p.prior != null ? signed(-Math.round(100 * p.prior)) : "—"} pp. <Link href="/jak-oceniamy#jakosc">Jak to liczymy</Link>
+        pudło {p.prior != null ? signed(-Math.round(100 * p.prior)) : "—"} pp. <Link href="/metodologia#jakosc">Jak to liczymy</Link>
       </p>
     </section>
   );

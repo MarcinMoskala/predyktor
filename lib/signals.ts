@@ -44,6 +44,6 @@ export function widok(pathname: string): { key: string; entity?: Encja } {
   if (a === "wypowiedzi" && b) return { key: "wypowiedz", entity: { type: "statement", key: b } };
   if (a === "prognozy" && b) return { key: "prognoza", entity: { type: "forecast", key: b } };
   if (a === "metodologia") return { key: "metodologia", entity: b ? { type: "method", key: seg.slice(1).join("/") } : undefined };
-  if (["analitycy", "jak-oceniamy", "materialy", "obserwatorium", "wiadomosci", "prognozy", "wspoltworz"].includes(a)) return { key: a };
+  if (["analitycy", "jak-oceniamy", "obserwatorium", "wiadomosci", "prognozy", "wspoltworz"].includes(a)) return { key: a };
   return { key: "inne" };
 }

@@ -15,9 +15,7 @@ const links = [
   { href: "/", label: "Ranking" },
   { href: "/analitycy", label: "Analitycy" },
   { href: "/ksiazki", label: "Książki" },
-  { href: "/jak-oceniamy", label: "Jak oceniamy" },
-  { href: "/metodologia", label: "Metodologia v1" },
-  { href: "/materialy", label: "Materiały" },
+  { href: "/metodologia", label: "Metodologia" },
   { href: "/wspoltworz", label: "Współtwórz" },
 ];
 

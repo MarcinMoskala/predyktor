@@ -1508,13 +1508,7 @@ blockquote:after {
 .qRow{grid-template-columns:minmax(0,1fr) auto 16px}
 @media(max-width:680px){.qRow{grid-template-columns:minmax(0,1fr) auto}.qRow>svg{display:none}.qRow .tag{font-size:10px}.analysisGrid{grid-template-columns:1fr}.profileTitle h1{font-size:28px}}
 .rows .qRow{grid-template-columns:minmax(0,1fr) auto 16px}
-.materialRow{padding:14px 20px;border-top:1px solid var(--line)}
-.materialRow small,.materialRow p{color:var(--muted);font-size:12px}
-.materialRow h3{margin:4px 0;font-size:15px}
-.materialRow h3 a:hover{text-decoration:underline}
-.materialInput{padding:8px 12px;border:1px solid var(--line);border-radius:5px;width:min(270px,100%)}
-.materialRow .readLink{display:block;font-size:13px;margin:6px 0 0}
-@media(max-width:680px){.rows .qRow{grid-template-columns:minmax(0,1fr) auto}.materialInput{width:100%}}
+@media(max-width:680px){.rows .qRow{grid-template-columns:minmax(0,1fr) auto}}
 
 .sourceFingerprint{margin-top:16px;font-size:14px;color:#415e65}
 .sourceFingerprint summary{cursor:pointer}
