@@ -20,7 +20,7 @@ export default async function Page({ params }: Props) {
   const b = book((await params).id) ?? notFound(), a = analyst(b.person), s = bookSubject(b);
   return (
     <div className="pk-page">
-      <Crumbs items={[{ href: "/", label: "Ranking" }, { href: "/ksiazki", label: "Książki" }, { label: b.title }]} />
+      <Crumbs items={[{ href: "/", label: "Ranking" }, { label: b.title }]} />
       <header className="pk-profile">
         <Okladka b={b} size={72} />
         <div>

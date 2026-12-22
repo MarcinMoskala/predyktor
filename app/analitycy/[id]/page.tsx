@@ -18,7 +18,7 @@ export default async function Page({ params }: Props) {
   const own = booksOf(a.id);
   return (
     <div className="pk-page">
-      <Crumbs items={[{ href: "/", label: "Ranking" }, { href: "/analitycy", label: "Analitycy" }, { label: a.name }]} />
+      <Crumbs items={[{ href: "/", label: "Ranking" }, { label: a.name }]} />
       <header className="pk-profile">
         <Avatar id={a.id} size={64} />
         <div>

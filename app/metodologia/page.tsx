@@ -57,7 +57,7 @@ export default function Page() {
         <div className="pk-h-row"><h2 className="pk-h2">Jak oceniamy książki</h2>
           <Komentuj cel={{ label: "Jak oceniamy książki", entity: { type: "method", key: "ksiazki" }, kind: "question" }} ikona /></div>
         <p>Książkę czytamy całą, akapit po akapicie, i zapisujemy każdą prognozę razem z pełnymi akapitami, w których padła. Osobna kontrola sprawdza, czy z tych akapitów naprawdę wynika, że autor to zapowiedział; rozważania typu „gdyby…”, opisy stanu obecnego i oczywistości odpadają. Potem predykcje przechodzą tę samą ślepą ocenę co wszystkie inne: oceniający nie zna autora ani tytułu.</p>
-        <p>Książka ma własne oceny i <Link className="pk-inline" href="/ksiazki">własną stronę</Link>, a jej predykcje wchodzą też do oceny autora. Jeśli autor postawił tę samą tezę również w artykule lub filmie, w jego ocenie liczy się ona raz, z datą pierwszej wypowiedzi.</p>
+        <p>Książka ma własne oceny i <Link className="pk-inline" href="/#ksiazki">własną pozycję w rankingu</Link>, a jej predykcje wchodzą też do oceny autora. Jeśli autor postawił tę samą tezę również w artykule lub filmie, w jego ocenie liczy się ona raz, z datą pierwszej wypowiedzi.</p>
       </section>}
       <section id="pierwszy-etap" className="pk-section">
         <h2 className="pk-h2">Zasady i badania z pierwszego etapu</h2>

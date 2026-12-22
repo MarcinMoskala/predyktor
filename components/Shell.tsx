@@ -13,19 +13,16 @@ export interface IndexEntry { t: string; m: string; h: string }
 
 const links = [
   { href: "/", label: "Ranking" },
-  { href: "/analitycy", label: "Analitycy" },
-  { href: "/ksiazki", label: "Książki" },
   { href: "/metodologia", label: "Metodologia" },
   { href: "/wspoltworz", label: "Współtwórz" },
 ];
 
 function isActive(href: string, path: string) {
-  if (href === "/") return path === "/";
-  if (href === "/analitycy") return ["/analitycy", "/predykcje", "/wypowiedzi"].some(p => path.startsWith(p));
+  if (href === "/") return path === "/" || ["/analitycy", "/ksiazki", "/predykcje", "/wypowiedzi"].some(p => path.startsWith(p));
   return path.startsWith(href);
 }
 
-export default function Shell({ children, ksiazki }: { children: React.ReactNode; ksiazki: boolean }) {
+export default function Shell({ children }: { children: React.ReactNode }) {
   const [index, setIndex] = useState<IndexEntry[]>([]);
   const path = usePathname();
   const [open, setOpen] = useState(false);
@@ -59,7 +56,7 @@ export default function Shell({ children, ksiazki }: { children: React.ReactNode
             <span><Activity size={18} strokeWidth={2.5} /></span>Predyktor
           </Link>
           <nav className={"pk-nav" + (open ? " open" : "")} aria-label="Główna nawigacja">
-            {links.filter(l => ksiazki || l.href !== "/ksiazki").map(l => (
+            {links.map(l => (
               <Link key={l.href} href={l.href} aria-current={isActive(l.href, path) ? "page" : undefined} onClick={() => setOpen(false)}>{l.label}</Link>
             ))}
             <WiadomosciLink current={path.startsWith("/wiadomosci")} onClick={() => setOpen(false)} />

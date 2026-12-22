@@ -250,7 +250,7 @@ export default function StronaOceny({ a, k }: { a: Subject; k: MetricKey }) {
   const metoda = { label: `Jak liczymy: ${info.label}`, entity: { type: "method", key: k }, path: "components/Wzory.tsx", kind: "question" as const };
   return (
     <div className="pk-page">
-      <Crumbs items={[{ href: "/", label: "Ranking" }, ...(book ? [{ href: "/ksiazki", label: "Książki" }] : []), { href: a.base, label: a.name }, { label: info.label }]} />
+      <Crumbs items={[{ href: "/", label: "Ranking" }, { href: a.base, label: a.name }, { label: info.label }]} />
       <header className="pk-profile">
         <Avatar id={a.person} size={52} />
         <div>

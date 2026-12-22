@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import "@fontsource-variable/dm-sans";
 import "@fontsource/ibm-plex-mono/400.css";
 import Shell from "@/components/Shell";
-import { books } from "@/lib/dane";
 import "./globals.css";
 import "./predyktor.css";
 export const metadata: Metadata = {
@@ -17,7 +16,7 @@ export default function RootLayout({
   return (
     <html lang="pl">
       <body>
-        <Shell ksiazki={books.length > 0}>{children}</Shell>
+        <Shell>{children}</Shell>
       </body>
     </html>
   );

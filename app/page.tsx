@@ -5,6 +5,10 @@ import { Komentuj } from "@/components/Komentarze";
 import { Okladka } from "@/components/KartaKsiazki";
 import { Avatar, MetricTile, metricKeys, SnapshotDate, Czesciowy } from "@/components/Widok";
 
+/** Od najwyższej trafności (przewagi nad oczekiwaniami, liczonej przed zaokrągleniem); bez oceny na końcu. */
+const przewaga = ({ metrics: { quality: q } }: (typeof analysts)[number]) => q.score == null || !q.exact ? -Infinity : q.exact[0] - q.exact[1];
+const ranking = [...analysts].sort((a, b) => przewaga(b) - przewaga(a));
+
 export default function Page() {
   return (
     <div className="pk-page">
@@ -22,7 +26,7 @@ export default function Page() {
         </div>
       </section>
       <div className="pk-stack">
-        {analysts.map(a => (
+        {ranking.map(a => (
           <section key={a.id} className="pk-card">
             <Link href={"/analitycy/" + a.id} className="pk-card-head">
               <Avatar id={a.id} />
@@ -39,8 +43,8 @@ export default function Page() {
         ))}
       </div>
       {books.length > 0 && (
-        <section>
-          <div className="pk-h-row"><h2 className="pk-h2">Książki</h2><Link className="pk-link" href="/ksiazki">Wszystkie książki <ChevronRight size={14} /></Link></div>
+        <section id="ksiazki" className="pk-kotwica">
+          <h2 className="pk-h2">Książki</h2>
           <p className="pk-lead">Książki czytamy w całości i oceniamy osobno, bo to kompletne wizje przyszłości, postawione w jednym momencie. Ich predykcje wchodzą też do oceny autora.</p>
           <div className="pk-stack">
             {books.map(b => (
