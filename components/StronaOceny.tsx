@@ -5,7 +5,7 @@ import {
   analysts, analystSubject, boldness, books, bookSubject, criteria, dateLabel, metricInfo, palette, pct, signed, statementUrl, predictionUrl,
   type MetricKey, type Outcome, type Prediction, type Subject,
 } from "@/lib/dane";
-import { Avatar, Badge, ciLabel, Crumbs, KindIcon, Meter, fmt, metricKeys, metricMissing, metricValue, SnapshotDate } from "@/components/Widok";
+import { Avatar, Badge, Crumbs, KindIcon, Meter, fmt, metricKeys, metricMissing, metricValue, SnapshotDate } from "@/components/Widok";
 import { Explain } from "@/components/Wzory";
 import { shorten } from "@/lib/tekst";
 
@@ -37,6 +37,33 @@ function PredTable({ list }: { list: Prediction[] }) {
   );
 }
 
+/** Jedna liczba z podpisem i zdaniem, które mówi, co ona znaczy. */
+function Kafelek({ tytul, wartosc, jednostka, children }: { tytul: string; wartosc: string; jednostka?: string; children?: React.ReactNode }) {
+  return (
+    <div>
+      <small>{tytul}</small>
+      <strong className="mono">{wartosc}{jednostka && <i>{jednostka}</i>}</strong>
+      {children && <p>{children}</p>}
+    </div>
+  );
+}
+
+/** Główny wynik jako odejmowanie: ile się sprawdziło, ile można było oczekiwać i co z tego wynika. */
+function Rownanie({ hit, exp, score }: { hit: number; exp: number; score: number }) {
+  const adv = Math.round(10 * (hit - exp)) / 10, sto = Math.abs(score);
+  return (
+    <div className="pk-rownanie">
+      <Kafelek tytul="Sprawdziło się" wartosc={`${fmt(hit, 1)}%`}>Taka część ocenionych tez okazała się trafna.</Kafelek>
+      <b aria-label="minus">−</b>
+      <Kafelek tytul="Można było oczekiwać" wartosc={`${fmt(exp, 1)}%`}>Takie szanse dawał im przeciętnie dobrze poinformowany obserwator w dniu wypowiedzi.</Kafelek>
+      <b aria-label="równa się">=</b>
+      <Kafelek tytul="Przewaga" wartosc={`${adv > 0 ? "+" : adv < 0 ? "−" : ""}${fmt(Math.abs(adv), 1)}`} jednostka="pp">
+        {sto === 0 ? "Tyle trafień, ile można było oczekiwać." : `Na każde 100 prognoz około ${sto} ${sto === 1 ? "trafienie" : sto < 5 ? "trafienia" : "trafień"} ${adv > 0 ? "więcej" : "mniej"}, niż można było oczekiwać.`}
+      </Kafelek>
+    </div>
+  );
+}
+
 function Quality({ a }: { a: Subject }) {
   const q = a.metrics.quality, c = q.counts;
   const preds = a.predictions;
@@ -46,6 +73,7 @@ function Quality({ a }: { a: Subject }) {
   const gain = (p: Prediction) => OUTCOME_Y[p.outcome]![0] - p.prior!;
   const best = [...hardScored].filter(p => gain(p) > 0).sort((x, y) => gain(y) - gain(x)).slice(0, 8);
   const worst = [...hardScored].filter(p => gain(p) < 0).sort((x, y) => gain(x) - gain(y)).slice(0, 8);
+  const [lo, hi] = q.ci;
   const others = (a.type === "book" ? books.map(bookSubject) : analysts.map(analystSubject)).filter(o => o.id !== a.id);
   const overlaps = others.filter(o => {
     const [l1, h1] = q.ci, [l2, h2] = o.metrics.quality.ci;
@@ -53,26 +81,30 @@ function Quality({ a }: { a: Subject }) {
   });
   return (
     <>
+      {q.score != null && q.exact && <Rownanie hit={q.exact[0]} exp={q.exact[1]} score={q.score} />}
       <div className="pk-facts">
-        <div><small>Przewaga nad oczekiwaniami</small><strong className="mono">{signed(q.score)} pp</strong><em>{ciLabel(a)}</em></div>
-        <div><small>Trafność faktyczna</small><strong className="mono">{q.hitRate}%</strong></div>
-        <div><small>Trafność oczekiwana (średnia szansa tez)</small><strong className="mono">{q.expectedRate}%</strong></div>
-        <div><small>Ocenionych predykcji / jednostek</small><strong className="mono">{q.n} / {q.units}</strong><em>scenariusz = 1 jednostka</em></div>
+        {q.score != null && lo != null && hi != null && (
+          <Kafelek tytul="Na ile to pewne" wartosc={`${signed(lo)} do ${signed(hi)}`} jednostka="pp">
+            Prawdziwa przewaga leży w tym zakresie z 90-procentową pewnością. {lo > 0 || hi < 0 ? "Zakres nie obejmuje zera, więc to raczej nie przypadek." : "Zakres obejmuje zero, więc to może być przypadek."}
+          </Kafelek>
+        )}
+        <Kafelek tytul="Ile tez oceniliśmy" wartosc={fmt(q.n)}>
+          {q.units < q.n ? <>Składają się na {fmt(q.units)} osobnych prognoz. Kilka tez o tym samym, na przykład o przebiegu jednej wojny, liczymy razem jak jedną.</> : "Każda jest osobną prognozą i liczy się tak samo."}
+        </Kafelek>
+        <Kafelek tytul="Tylko jednoznaczne wyniki" wartosc={ho.score == null ? "za mało danych" : signed(ho.score)} jednostka={ho.score == null ? undefined : "pp"}>
+          Przewaga w {fmt(ho.n)} tezach, które już na pewno się sprawdziły albo nie. {ho.score != null && ho.ci[0] != null && `Zakres: ${signed(ho.ci[0])} do ${signed(ho.ci[1])}.`}
+        </Kafelek>
+        {uv.share != null && (
+          <Kafelek tytul="Nie da się sprawdzić" wartosc={`${uv.share}%`}>
+            {fmt(uv.n)} z {fmt(uv.of)} tez jest zbyt ogólnych albo zależy od warunku, który nie zaszedł. Nie wpływają na wynik.
+          </Kafelek>
+        )}
       </div>
-      <div className="pk-facts">
-        <div><small>Tylko tezy rozstrzygnięte (bez kierunkowych)</small><strong className="mono">{ho.score == null ? "za mało danych" : `${signed(ho.score)} pp`}</strong><em>{ho.score == null ? "" : `90% przedział: ${signed(ho.ci[0])} … ${signed(ho.ci[1])} · `}n={ho.n}</em></div>
-        {uv.share != null && <div><small>Tezy niesprawdzalne</small><strong className="mono">{uv.share}%</strong><em>{uv.n} z {uv.of} ocenionych – nie dają ani plusa, ani minusa</em></div>}
-      </div>
-      <p className="pk-calc">
-        {a.name}: ocenione tezy miały w dniu wypowiedzi przeciętnie <b>{q.expectedRate}%</b> szans. Sprawdziło się <b>{q.hitRate}%</b> (teza, w której zgadza się na razie tylko kierunek, waży połowę).
-        Różnica <b className="mono">{q.hitRate} − {q.expectedRate} ≈ {signed(q.score)} pp</b> to przewaga nad tym, czego można się było spodziewać bez analityka.
-        {q.bold.n > 0 && <> Śmiałe tezy (szansa ≤ 35%): sprawdziło się {q.bold.hits} z {q.bold.n}.</>}
+      <p className="pk-fine pk-dopisek">
+        Teza, w której na razie zgadza się tylko kierunek zmian, liczy się w połowie.
+        {q.bold.n > 0 && <> Śmiałych tez, którym dawano najwyżej 35% szans, było {q.bold.n}; sprawdziło się {q.bold.hits}.</>}
+        {overlaps.length > 0 && <> Podobny zakres wyniku {overlaps.length > 1 ? "mają" : "ma"} {overlaps.map(o => `${o.name} (${signed(o.metrics.quality.score)} pp)`).join(", ")}, więc nie da się powiedzieć, kto z nich prognozuje trafniej.</>}
       </p>
-      {overlaps.length > 0 && (
-        <p className="pk-fine">
-          Przedział niepewności nakłada się z: {overlaps.map(o => `${o.name} (${signed(o.metrics.quality.score)} pp)`).join(", ")}. Różnicy w trafności między nimi nie da się uznać za rozstrzygniętą.
-        </p>
-      )}
       <table className="pk-table">
         <thead><tr><th>Wynik predykcji</th><th className="r">Liczba</th><th>Jak się liczy</th></tr></thead>
         <tbody>
@@ -130,8 +162,8 @@ function Clarity({ a }: { a: Subject }) {
   return (
     <>
       <div className="pk-facts">
-        <div><small>Wynik</small><strong className="mono">{fmt(m.score)}</strong></div>
-        <div><small>Ocenionych wypowiedzi</small><strong className="mono">{m.statements}</strong></div>
+        <Kafelek tytul="Wynik" wartosc={fmt(m.score)} jednostka="/ 100">Średnia ocena jasności wszystkich wypowiedzi.</Kafelek>
+        <Kafelek tytul="Ile wypowiedzi oceniliśmy" wartosc={fmt(m.statements)}>Każda dostaje punkty za kryteria wymienione niżej.</Kafelek>
       </div>
       <h3 className="pk-h3">Ile wypowiedzi spełnia każde kryterium</h3>
       <ul className="pk-bars">
@@ -165,10 +197,10 @@ function Frequency({ a }: { a: Subject }) {
   return (
     <>
       <div className="pk-facts">
-        <div><small>Wynik</small><strong className="mono">{fmt(f.score, 1)}</strong><em>pkt śmiałości na 100 tys. słów</em></div>
-        <div><small>Suma punktów śmiałości</small><strong className="mono">{fmt(f.boldSum, 1)}</strong></div>
-        <div><small>Słowa analityka</small><strong className="mono">{fmt(f.analystWords)}</strong></div>
-        <div><small>Wszystkie wypowiedzi prognostyczne</small><strong className="mono">{f.statements}</strong><em>{fmt(f.allPer100k, 1)} na 100 tys. słów</em></div>
+        <Kafelek tytul="Wynik" wartosc={fmt(f.score, 1)}>Tyle punktów za śmiałość przypada na 100 tys. słów.</Kafelek>
+        <Kafelek tytul="Wszystkie punkty" wartosc={fmt(f.boldSum, 1)}>Im mniejszą szansę miała teza w dniu wypowiedzi, tym więcej punktów daje.</Kafelek>
+        <Kafelek tytul="Ile słów przeczytaliśmy" wartosc={fmt(f.analystWords)}>Liczymy tylko słowa tego analityka z materiałów czytanych w całości.</Kafelek>
+        <Kafelek tytul="Wszystkie prognozy" wartosc={fmt(f.statements)}>Tyle zapowiedzi padło w tych materiałach, czyli {fmt(f.allPer100k, 1)} na 100 tys. słów.</Kafelek>
       </div>
       <table className="pk-table">
         <thead><tr><th>Rodzaj tezy (predykcje z materiałów czytanych w całości)</th><th className="r">Liczba</th><th>Punkty</th></tr></thead>

@@ -69,6 +69,7 @@ export interface Profile {
 export interface Metrics {
   quality: {
     score: number | null; ci: [number | null, number | null]; hitRate: number | null; expectedRate: number | null;
+    /** [trafność, trafność oczekiwana] z jednym miejscem po przecinku */ exact: [number, number] | null;
     n: number; units: number; counts: Record<Outcome, number>; legacy: number | null;
     bold: { n: number; hits: number }; meanPrior: number | null;
     /** bez tez kierunkowych; główny wynik liczy je z wagą ½ */

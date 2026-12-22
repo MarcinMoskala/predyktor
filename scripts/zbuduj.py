@@ -649,6 +649,7 @@ def metrics(person, predictions, statements, sources, seed=None):
         ci = [round(100 * boots[int(0.05 * len(boots))]), round(100 * boots[int(0.95 * len(boots)) - 1])] if boots else [None, None]
         return {"score": round(100 * adv) if adv is not None else None, "ci": ci,
                 "hitRate": round(100 * hit) if hit is not None else None, "expectedRate": round(100 * exp) if exp is not None else None,
+                "exact": [round(100 * hit, 1), round(100 * exp, 1)] if hit is not None else None,  # z ułamkiem, żeby odejmowanie na stronie się zgadzało
                 "n": sum(len(u) for u in units), "units": len(units)}
     hard = summary(scored_units(bez_powtorzen(preds), hard=True), seed + "-hard")
     withdir = summary(scored_units(bez_powtorzen(preds)), seed)
