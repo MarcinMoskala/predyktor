@@ -65,7 +65,8 @@
 .pk-people { list-style: none; padding: 0; margin: 22px 0 0; display: flex; flex-direction: column; gap: 10px; }
 .pk-people a { display: flex; align-items: center; gap: 16px; padding: 16px 20px; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
 .pk-people a:hover { background: #f6faf9; }
-.pk-people span:nth-of-type(1) { flex: 1; min-width: 0; }
+.pk-people a > :first-child { flex: none; } /* kółko z inicjałami albo okładka zachowuje proporcje */
+.pk-people a > :first-child + span { flex: 1; min-width: 0; }
 .pk-people strong { display: block; font-size: 17px; }
 .pk-people small { color: var(--muted); font-size: 13px; display: block; margin-top: 3px; line-height: 1.4; }
 .pk-stat { text-align: right; font-size: 20px; }
@@ -445,9 +446,7 @@
 
 /* Książki */
 .pk-okladka { display: inline-flex; align-items: flex-end; border-radius: 3px 6px 6px 3px; padding: .7em .6em; font-weight: 700; line-height: 1.1; flex-shrink: 0; box-shadow: inset 3px 0 0 rgb(0 0 0 / .18), 0 1px 3px rgb(20 45 53 / .22); overflow: hidden; overflow-wrap: anywhere; box-sizing: border-box; }
-.pk-people a > .pk-okladka, .pk-card-head > .pk-okladka, .pk-profile > .pk-okladka { flex: none; }
-.pk-people a > .pk-okladka + span { flex: 1; min-width: 0; }
-.pk-people a > .pk-okladka ~ .pk-stat { flex: none; }
+.pk-card-head > .pk-okladka, .pk-profile > .pk-okladka { flex: none; }
 .pk-inline { text-decoration: underline; text-underline-offset: 3px; }
 .pk-tl-book .pk-ctx-main { line-height: 1.65; font-size: 15.5px; max-width: 76ch; }
 .pk-tl-book mark { background: #fbe9a8; color: var(--ink); padding: 1px 2px; border-radius: 3px; }
