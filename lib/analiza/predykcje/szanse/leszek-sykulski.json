@@ -1018,5 +1018,200 @@
     "priorContext": "Trwała wojna w Gazie, wymiana ognia z Hezbollahem i ataki Huti, ale Izrael i Iran walczyły głównie pośrednio. USA i Iran sygnalizowały, że nie chcą otwartego starcia."
    }
   ]
+ },
+ "lss6-brak-pelnego-wsparcia-niemiec-dla-ukrainy": {
+  "thesis": "Niemcy nie udzielą Ukrainie realnego, pełnowartościowego wsparcia.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "Niemcy zaczęły dostarczać Ukrainie broń po latach odmów, ale robiły to powoli i były za to krytykowane. Toczył się spór o ciężki sprzęt, a rząd zapowiadał zasadniczą zmianę polityki bezpieczeństwa."
+   },
+   {
+    "prior": 0.18,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec marca 2022 r. Niemcy zapowiedziały przełom w polityce bezpieczeństwa i zaczęły wysyłać broń, ale były krytykowane za powolność i opór wobec embarga na surowce. Spierano się, jak głęboka będzie ta zmiana."
+   }
+  ]
+ },
+ "lss6-brak-sojuszu-amerykansko-rosyjskiego": {
+  "thesis": "Do sojuszu amerykańsko-rosyjskiego nie dojdzie.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Miesiąc po inwazji na Ukrainę stosunki USA i Rosji były skrajnie wrogie: sankcje, dostawy broni dla Kijowa, ostra retoryka Bidena. Sojuszu nikt poważnie nie oczekiwał."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2022 r. stosunki amerykańsko-rosyjskie były najgorsze od zimnej wojny, a USA nakładały na Rosję szerokie sankcje i zbroiły Ukrainę."
+   }
+  ]
+ },
+ "lss6-bundeswehra-nie-trafi-na-ukraine": {
+  "thesis": "Niemcy nie wezmą udziału w żadnej interwencji wojskowej i nie wyślą Bundeswehry na Ukrainę.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "NATO i rząd niemiecki wprost wykluczały wysłanie wojsk na Ukrainę. Niemcy nawet dostawy broni podejmowały z wahaniem."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2022 r. NATO jednoznacznie odrzucało wysłanie wojsk na Ukrainę, także w formie strefy zakazu lotów. Niemcy należały do najostrożniejszych państw Sojuszu."
+   }
+  ]
+ },
+ "lss6-chiny-nie-porzuca-arktyki-antarktyki": {
+  "thesis": "Chiny nie zrezygnują ze swoich dążeń w Arktyce i Antarktyce.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. Chiny rozwijały obecność polarną: białą księgę o Arktyce, Polarny Jedwabny Szlak, stacje antarktyczne i lodołamacze. Państwa zachodnie patrzyły na to z rosnącą nieufnością."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny w 2018 r. ogłosiły białą księgę o Arktyce, nazywając się państwem „bliskoarktycznym”, a na Antarktydzie prowadziły kilka stacji. Powszechnie oczekiwano dalszego wzrostu ich aktywności w obu regionach."
+   }
+  ]
+ },
+ "lss6-malo-panstw-europy-wysle-wojska": {
+  "thesis": "Na wysłanie wojsk na Ukrainę zdecyduje się mało które państwo europejskie.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W czerwcu 2025 udział w siłach na Ukrainie rozważały głównie Francja i Wielka Brytania. Polska, Włochy i inne państwa odmawiały lub zachowywały rezerwę, a rozejmu nie było."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "W połowie 2025 r. Wielka Brytania i Francja organizowały koalicję chętnych, lecz gotowość do wysłania żołnierzy deklarowało niewiele państw. Polska i Włochy publicznie to wykluczały."
+   }
+  ]
+ },
+ "lss6-niemcy-nie-rezygnuja-z-federalnej-europy": {
+  "thesis": "Niemcy nie zrezygnują z budowy federalnej Europy, a droga do państwa europejskiego jest dziś lepsza niż przed 24 lutego 2022 r.",
+  "rundy": [
+   {
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "Koalicja Scholza zapisała w umowie dążenie do federalnego państwa europejskiego. Po 24 lutego 2022 mówiono o większej jedności UE, ale też o utracie wiarygodności Berlina i wzroście roli NATO; opór wobec zmian traktatów był silny."
+   },
+   {
+    "prior": 0.18,
+    "priorConfidence": "niska",
+    "priorContext": "Nowy niemiecki rząd wpisał do umowy koalicyjnej cel federalnego państwa europejskiego. Po wybuchu wojny Unia działała wyjątkowo zgodnie, ale zmiany traktatów nie miały szerokiego poparcia."
+   }
+  ]
+ },
+ "lss6-niemcy-wroca-do-interesow-z-rosja": {
+  "thesis": "Niemcy wykonają kilka wizerunkowych kroków, przeczekają kryzys i wrócą do interesów z Rosją jak zwykle.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "Niemcy wstrzymały Nord Stream 2, ogłosiły zwrot w polityce obronnej i plan odejścia od rosyjskich surowców. Jednocześnie opierały się embargu na gaz, a wielu obserwatorów obawiało się powrotu do dawnych interesów."
+   },
+   {
+    "prior": 0.09,
+    "priorConfidence": "srednia",
+    "priorContext": "Niemcy przez lata łączyły krytykę Rosji z rozwijaniem handlu i importu gazu. W marcu 2022 r. wstrzymały Nord Stream 2 i zapowiadały uniezależnienie od rosyjskich surowców, choć wielu wątpiło w trwałość zwrotu."
+   }
+  ]
+ },
+ "lss6-plany-wsparcia-i-kontyngentu-nierealne": {
+  "thesis": "Plany koalicji chętnych, dalszego wspierania Ukrainy i ewentualnego polskiego kontyngentu na Ukrainie są nierealnymi mrzonkami.",
+  "rundy": [
+   {
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "Koalicja chętnych planowała siły na wypadek rozejmu i dalszą pomoc dla Ukrainy. Rozejm był odległy, Polska zapowiadała, że wojsk nie wyśle, a udział USA pozostawał niepewny; europejska pomoc jednak płynęła."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "niska",
+    "priorContext": "W czerwcu 2025 r. państwa europejskie nadal finansowały i zbroiły Ukrainę oraz planowały siły na wypadek rozejmu. Rozejmu nie było, a Polska wykluczała wysłanie żołnierzy."
+   }
+  ]
+ },
+ "lss6-przejscia-arktyczne-obniza-koszty-transportu": {
+  "thesis": "Przejścia północno-wschodnie i północno-zachodnie nabiorą w przyszłości dużego znaczenia dla obniżenia kosztów transportu morskiego.",
+  "rundy": [
+   {
+    "prior": 0.35,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. ruch na trasach arktycznych rósł, głównie dzięki rosyjskim ładunkom surowców, lecz tranzyt był znikomy wobec Kanału Sueskiego. Niedawna blokada Suezu ożywiła dyskusję, a wielu armatorów pozostawało sceptycznych."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. ruch na Północnej Drodze Morskiej rósł głównie dzięki wywozowi rosyjskich surowców, a tranzyt międzynarodowy był niewielki. Część dużych armatorów deklarowała, że nie będzie korzystać z tras arktycznych."
+   }
+  ]
+ },
+ "lss6-rosja-nie-wchlonie-calej-ukrainy": {
+  "thesis": "Rosyjska operacja nie ma szans na okupację i wchłonięcie całej Ukrainy, bo byłoby to zbyt kosztowne dla rosyjskiej gospodarki.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec marca 2022 rosyjska ofensywa na Kijów utknęła, a Moskwa zapowiadała skupienie się na Donbasie. Zajęcie i wchłonięcie całej Ukrainy uchodziło za bardzo mało realne."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po pięciu tygodniach wojny Rosja nie zdobyła Kijowa i zapowiadała skupienie się na Donbasie. Ukraina broniła się skutecznie przy rosnącej pomocy Zachodu."
+   }
+  ]
+ },
+ "lss6-rywalizacja-mocarstw-o-antarktyde": {
+  "thesis": "Za około 25 lat (ok. 2046 r.) Antarktyda będzie obszarem bardzo istotnej rywalizacji między mocarstwami.",
+  "rundy": [
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. Antarktydę chronił traktat antarktyczny i zakaz wydobycia. Mówiono o rosnącej aktywności Chin i Rosji i o możliwym przeglądzie protokołu środowiskowego po 2048 r., ale ostra rywalizacja była tam na razie ograniczona."
+   },
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "Antarktyda była objęta Układem Antarktycznym i zakazem wydobycia surowców, a jednocześnie Chiny i Rosja zwiększały tam aktywność. Eksperci różnili się w ocenie, jak trwały okaże się ten porządek."
+   }
+  ]
+ },
+ "lss6-usa-bez-wojsk-na-ukrainie": {
+  "thesis": "Stany Zjednoczone w dającej się przewidzieć perspektywie nie wyślą wojsk na Ukrainę.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W czerwcu 2025 administracja Trumpa dążyła do szybkiego rozejmu i jasno wykluczała wysłanie amerykańskich żołnierzy na Ukrainę. Europejczycy zabiegali jedynie o amerykańskie zabezpieczenie dla swoich sił."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W czerwcu 2025 r. administracja Trumpa dążyła do szybkiego zakończenia wojny i wykluczała udział amerykańskich żołnierzy na Ukrainie."
+   }
+  ]
+ },
+ "lss6-usa-nie-bronia-brytyjczykow-i-francuzow": {
+  "thesis": "Stany Zjednoczone nie zagwarantują Brytyjczykom i Francuzom pomocy zbrojnej i nie będą interweniować, jeśli ich wojska na Ukrainie zetrą się z Rosjanami.",
+  "rundy": [
+   {
+    "prior": 0.91,
+    "priorConfidence": "srednia",
+    "priorContext": "Londyn i Paryż zabiegały o amerykańskie zabezpieczenie dla sił na Ukrainie, a administracja Trumpa go nie obiecywała i podkreślała, że nie chce być wciągnięta w wojnę z Rosją."
+   },
+   {
+    "prior": 0.91,
+    "priorConfidence": "srednia",
+    "priorContext": "W czerwcu 2025 r. Londyn i Paryż planowały siły na wypadek rozejmu i zabiegały o amerykańskie zabezpieczenie. Waszyngton nie chciał go obiecać, a rozejmu nie było."
+   }
+  ]
  }
 }

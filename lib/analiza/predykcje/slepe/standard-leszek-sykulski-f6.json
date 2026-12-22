@@ -1,0 +1,616 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "jw-bachmut-nie-padnie",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "lss6-plany-wsparcia-i-kontyngentu-nierealne": {
+   "person": "leszek-sykulski",
+   "thesis": "Plany koalicji chętnych, dalszego wspierania Ukrainy i ewentualnego polskiego kontyngentu na Ukrainie są nierealnymi mrzonkami.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Wsparcie dla Ukrainy trwało: w 2026 r. UE sfinalizowała pożyczkę 90 mld euro, a koalicja chętnych 6 stycznia 2026 r. zapowiedziała siły po rozejmie. Rozejmu jednak nie ma, więc wojska na Ukrainę nie weszły, a Polska nie zadeklarowała kontyngentu.",
+   "outcomeDate": "2026-04-23",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Council finalises €90 billion support loan to Ukraine",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/council-finalises-%E2%82%AC90-billion-support-loan-ukraine_en"
+    },
+    {
+     "title": "US backs security guarantees for Ukraine, as France and UK pledge troops",
+     "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2025 r. koalicja chętnych planowała siły po rozejmie, Polska odmawiała wysłania wojsk, a dalsze wsparcie Europy dla Ukrainy było oczekiwane mimo zwrotu w polityce USA.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rada UE sfinalizowała pożyczkę dla Ukrainy na 90 mld euro, z czego 45 mld euro dostępne w 2026 r.",
+      "data": "2026-04-23",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/council-finalises-%E2%82%AC90-billion-support-loan-ukraine_en",
+      "title": "Council finalises €90 billion support loan to Ukraine"
+     },
+     {
+      "fakt": "Na szczycie koalicji chętnych w Paryżu 6 stycznia 2026 r. Francja i Wielka Brytania zapowiedziały rozmieszczenie sił na Ukrainie po zawieszeniu broni, a Niemcy były ostrożniejsze, oferując pomoc w monitorowaniu rozejmu z sąsiedniego kraju.",
+      "data": "2026-01-06",
+      "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges",
+      "title": "US backs security guarantees for Ukraine, as France and UK pledge troops"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss6-usa-bez-wojsk-na-ukrainie": {
+   "person": "leszek-sykulski",
+   "thesis": "Stany Zjednoczone w dającej się przewidzieć perspektywie nie wyślą wojsk na Ukrainę.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "20 sierpnia 2025 r. Trump wykluczył wysłanie wojsk USA na Ukrainę. 6 stycznia 2026 r. w Paryżu mówiono o amerykańskim monitoringu rozejmu bez żołnierzy USA.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "No US troops in Ukraine, Trump says",
+     "url": "https://www.aljazeera.com/news/2025/8/20/no-us-troops-in-ukraine-trump-says"
+    },
+    {
+     "title": "US backs security guarantees for Ukraine, as France and UK pledge troops",
+     "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2025 r. administracja Trumpa otwarcie odrzucała udział wojsk USA w siłach na Ukrainie i dążyła do zakończenia wojny. Wysłanie wojsk uważano za praktycznie wykluczone.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "20 sierpnia 2025 r. Trump zapewnił, że nie będzie wojsk USA na Ukrainie jako gwarancji pokoju.",
+      "data": "2025-08-20",
+      "url": "https://www.aljazeera.com/news/2025/8/20/no-us-troops-in-ukraine-trump-says",
+      "title": "No US troops in Ukraine, Trump says"
+     },
+     {
+      "fakt": "Na szczycie w Paryżu 6 stycznia 2026 r. mówiono, że prowadzony przez USA monitoring rozejmu opierałby się na dronach, czujnikach i satelitach, a nie na amerykańskich żołnierzach.",
+      "data": "2026-01-06",
+      "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges",
+      "title": "US backs security guarantees for Ukraine, as France and UK pledge troops"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że USA nie zrobiły tego od 2014 i 2022 r., a Trump nie ma powodu tego zmieniać, co potwierdziły jego deklaracje."
+    }
+   }
+  },
+  "lss6-usa-nie-bronia-brytyjczykow-i-francuzow": {
+   "person": "leszek-sykulski",
+   "thesis": "Stany Zjednoczone nie zagwarantują Brytyjczykom i Francuzom pomocy zbrojnej i nie będą interweniować, jeśli ich wojska na Ukrainie zetrą się z Rosjanami.",
+   "outcome": "otwarta",
+   "outcomeNote": "Wojska brytyjskie i francuskie nie zostały rozmieszczone, więc do starcia nie doszło. W styczniu 2026 r. z końcowej deklaracji paryskiej usunięto amerykańskie zobowiązanie do wsparcia tych sił w razie ataku, choć USA deklarowały gotowość udzielenia gwarancji w ramach przyszłego porozumienia. Sprawa gwarancji pozostaje nierozstrzygnięta.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "US commitment to aid Kyiv against renewed Russian aggression removed from Paris Declaration on Ukraine",
+     "url": "https://www.pravda.com.ua/eng/news/2026/01/07/8015005/"
+    },
+    {
+     "title": "US backs security guarantees for Ukraine, as France and UK pledge troops",
+     "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2025 r. Londyn i Paryż bezskutecznie zabiegały o amerykańskie zabezpieczenie swoich przyszłych sił. Administracja Trumpa nie chciała takiego zobowiązania.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Z końcowej deklaracji paryskiej usunięto zapis z projektu o zobowiązaniu USA do wsparcia sił wielonarodowych w razie ponownego ataku Rosji.",
+      "data": "2026-01-07",
+      "url": "https://www.pravda.com.ua/eng/news/2026/01/07/8015005/",
+      "title": "US commitment to aid Kyiv against renewed Russian aggression removed from Paris Declaration on Ukraine"
+     },
+     {
+      "fakt": "Na tym samym szczycie Zełenski dziękował USA za gotowość bycia zabezpieczeniem, a Kushner mówił o realnych zabezpieczeniach przed atakiem Rosji.",
+      "data": "2026-01-06",
+      "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges",
+      "title": "US backs security guarantees for Ukraine, as France and UK pledge troops"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss6-malo-panstw-europy-wysle-wojska": {
+   "person": "leszek-sykulski",
+   "thesis": "Na wysłanie wojsk na Ukrainę zdecyduje się mało które państwo europejskie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do grudnia 2026 r. wyraźne deklaracje wysłania wojsk lądowych na Ukrainę po zawieszeniu broni dały przede wszystkim Francja i Wielka Brytania. Polska, Włochy i Finlandia odmówiły wysyłania żołnierzy, a Niemcy mówiły w styczniu 2026 r. o stacjonowaniu w państwie sąsiednim. Szersza koalicja 26 państw obejmuje także wkłady inne niż wojska lądowe.",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "US backs security guarantees for Ukraine, as France and UK pledge troops",
+     "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges"
+    },
+    {
+     "title": "Which ‘Coalition of the Willing’ Countries Have Ruled Out Sending Troops to Ukraine?",
+     "url": "https://www.kyivpost.com/amp/post/59502"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2025 r. gotowość do wysłania wojsk deklarowały głównie Wielka Brytania i Francja, a Polska, Włochy i inne państwa odmawiały. Brak wsparcia USA dodatkowo zniechęcał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "6 stycznia 2026 r. Francja i Wielka Brytania zadeklarowały wojska po zawieszeniu broni, a kanclerz Merz mówił, że siły niemieckie mogłyby uczestniczyć w monitoringu, stacjonując w państwie sąsiednim.",
+      "data": "2026-01-06",
+      "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges",
+      "title": "US backs security guarantees for Ukraine, as France and UK pledge troops"
+     },
+     {
+      "fakt": "Włochy, Polska i Finlandia wykluczyły wysłanie swoich żołnierzy na front lub na terytorium Ukrainy, choć 26 państw zgodziło się wnieść jakiś wkład.",
+      "data": "2025",
+      "url": "https://www.kyivpost.com/amp/post/59502",
+      "title": "Which ‘Coalition of the Willing’ Countries Have Ruled Out Sending Troops to Ukraine?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na słabość europejskich armii i ryzyko wciągnięcia w wojnę z Rosją; wiele państw rzeczywiście odmówiło udziału, choć powodem były też względy polityczne."
+    }
+   }
+  },
+  "lss6-misja-pokojowa-bez-wojsk-usa": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeżeli zostanie sformułowana misja pokojowa na Ukrainie, to (jak autor bardzo wątpi) raczej nie wejdą w jej skład pododdziały Sił Zbrojnych USA; na 22 marca 2022 r. uważał to za wykluczone.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczyła składu misji pokojowej na Ukrainie, gdyby taka powstała. Do grudnia 2026 r. nie powstała: siły wielonarodowe pozostają planem na czas po zawieszeniu broni, a w grudniu 2026 r. uzgadniano dopiero krótkie świąteczne przerwy w walkach.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Multinational Force – Ukraine",
+     "url": "https://en.wikipedia.org/wiki/Multinational_Force_%E2%80%93_Ukraine"
+    },
+    {
+     "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Siły wielonarodowe dla Ukrainy nie zostały rozmieszczone; mają trafić tam dopiero po zawieszeniu broni.",
+      "data": "2026",
+      "url": "https://en.wikipedia.org/wiki/Multinational_Force_%E2%80%93_Ukraine",
+      "title": "Multinational Force – Ukraine"
+     },
+     {
+      "fakt": "Wojna trwała; strony popierały jedynie krótkie świąteczne zawieszenia broni.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
+      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss6-rosja-nie-wchlonie-calej-ukrainy": {
+   "person": "leszek-sykulski",
+   "thesis": "Rosyjska operacja nie ma szans na okupację i wchłonięcie całej Ukrainy, bo byłoby to zbyt kosztowne dla rosyjskiej gospodarki.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja nie zajęła ani nie włączyła do siebie całej Ukrainy. W marcu 2022 r. kontrolowała w szczytowym momencie około 27% kraju, a w lutym 2026 r. około 20%.",
+   "outcomeDate": "2026-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Mapping Russian attacks and territorial gains across Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/2/24/mapping-russian-attacks-and-territorial-gains-across-ukraine"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec marca 2022 r. ofensywa na Kijów utknęła, a Rosja zapowiadała ograniczenie działań na tym kierunku; okupację i aneksję całej Ukrainy mało kto uważał już za realną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W lutym 2026 r. Rosja okupowała około 20% terytorium Ukrainy wobec około 27% w szczytowym momencie w marcu 2022 r.",
+      "data": "2026-02-24",
+      "url": "https://www.aljazeera.com/news/2026/2/24/mapping-russian-attacks-and-territorial-gains-across-ukraine",
+      "title": "Mapping Russian attacks and territorial gains across Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss6-brak-sojuszu-amerykansko-rosyjskiego": {
+   "person": "leszek-sykulski",
+   "thesis": "Do sojuszu amerykańsko-rosyjskiego nie dojdzie.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. sojusz USA i Rosji nie powstał. Administracja Trumpa zwiększyła kontakty z Moskwą, ale utrzymuje sankcje, a rozmowy o pokoju utknęły; teza nie ma terminu.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Is Trump wooing Russia again – and why?",
+     "url": "https://aljazeera.com/news/2026/9/1/is-trump-wooing-russia-again-and-why"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r., po pełnoskalowej inwazji, stosunki USA i Rosji były najgorsze od zimnej wojny i sojuszu niemal nikt nie brał pod uwagę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Mimo częstszych kontaktów z Moskwą Waszyngton nadal popiera sankcje, a minister finansów Bessent zapowiedział brak ulg gospodarczych dla Rosji do końca wojny.",
+      "data": "2026-09-01",
+      "url": "https://aljazeera.com/news/2026/9/1/is-trump-wooing-russia-again-and-why",
+      "title": "Is Trump wooing Russia again – and why?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss6-niemcy-nie-rezygnuja-z-federalnej-europy": {
+   "person": "leszek-sykulski",
+   "thesis": "Niemcy nie zrezygnują z budowy federalnej Europy, a droga do państwa europejskiego jest dziś lepsza niż przed 24 lutego 2022 r.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Umowa koalicyjna z 2021 r. zapowiadała przekształcenie UE w federalne państwo europejskie, a umowa CDU, CSU i SPD z 2025 r. tego celu już nie zawiera: chce wyczerpać reformy możliwe bez zmiany traktatów. W maju 2026 r. kanclerz Merz odrzucił też nowe wspólne zadłużenie na konkurencyjność, choć w grudniu 2025 r. UE uzgodniła 90 mld euro wspólnie finansowanej pożyczki dla Ukrainy.",
+   "outcomeDate": "2026-05-15",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Europa: Neue Regierung in Deutschland: Europapolitischer Paukenschlag",
+     "url": "https://www.ipg-journal.de/regionen/europa/artikel/symbolischer-paukenschlag-5614/"
+    },
+    {
+     "title": "Verantwortung für Deutschland. Koalitionsvertrag zwischen CDU, CSU und SPD",
+     "url": "https://www.spd.de/fileadmin/Dokumente/Koalitionsvertrag2025_bf.pdf"
+    },
+    {
+     "title": "„Geradezu planwirtschaftlich“: Merz kritisiert EU-Haushaltspolitik",
+     "url": "https://de.euronews.com/my-europe/2026/05/15/geradezu-planwirtschaftlich-merz-kritisiert-eu-haushaltspolitik"
+    },
+    {
+     "title": "European Council, 18 December 2025, Ukraine",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/european-council-18-december-2025-ukraine_en"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2022 r. nowy rząd Niemiec miał w umowie koalicyjnej cel federalnego państwa europejskiego, a wojna rodziła oczekiwania szybszej integracji, choć zmiany traktatów uchodziły za bardzo trudne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Umowa koalicyjna SPD, Zielonych i FDP z 2021 r. zapowiadała rozwój UE w „föderalen europäischen Bundesstaat”.",
+      "data": "2021-12-16",
+      "url": "https://www.ipg-journal.de/regionen/europa/artikel/symbolischer-paukenschlag-5614/",
+      "title": "Europa: Neue Regierung in Deutschland: Europapolitischer Paukenschlag"
+     },
+     {
+      "fakt": "Umowa koalicyjna CDU, CSU i SPD z 2025 r. nie mówi o federalnym państwie europejskim; zapowiada wyczerpanie reform bez zmiany traktatów, otwartość na zmiany z art. 48 tylko tam, gdzie to konieczne, i „Europę różnych prędkości”.",
+      "data": "2025",
+      "url": "https://www.spd.de/fileadmin/Dokumente/Koalitionsvertrag2025_bf.pdf",
+      "title": "Verantwortung für Deutschland. Koalitionsvertrag zwischen CDU, CSU und SPD"
+     },
+     {
+      "fakt": "Merz w maju 2026 r. odrzucił nowe wspólne zadłużenie UE na finansowanie konkurencyjności.",
+      "data": "2026-05-15",
+      "url": "https://de.euronews.com/my-europe/2026/05/15/geradezu-planwirtschaftlich-merz-kritisiert-eu-haushaltspolitik",
+      "title": "„Geradezu planwirtschaftlich“: Merz kritisiert EU-Haushaltspolitik"
+     },
+     {
+      "fakt": "18 grudnia 2025 r. Rada Europejska zgodziła się na 90 mld euro pożyczki dla Ukrainy na lata 2026–2027, finansowanej długiem UE.",
+      "data": "2025-12-18",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/european-council-18-december-2025-ukraine_en",
+      "title": "European Council, 18 December 2025, Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uznał wojnę za katalizator integracji: przyspieszyła ona wspólne finansowanie pomocy, ale nie przyniosła konstytucji, wspólnego rządu ani federalizacji."
+    }
+   }
+  },
+  "lss6-niemcy-wroca-do-interesow-z-rosja": {
+   "person": "leszek-sykulski",
+   "thesis": "Niemcy wykonają kilka wizerunkowych kroków, przeczekają kryzys i wrócą do interesów z Rosją jak zwykle.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "W I połowie 2026 r. niemiecki import z Rosji był o 96,4% niższy, a eksport o 73,1% niższy niż w I połowie 2021 r., a w 2025 r. Niemcy przekazały Ukrainie 9 mld euro pomocy wojskowej. Do grudnia 2026 r. nie wróciły do dawnych interesów z Rosją, choć wojna nadal trwa.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Deutschland importierte im 1. Halbjahr 2026 gut 96 % weniger Waren aus Russland als im 1. Halbjahr 2021",
+     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_N072_51_46.html"
+    },
+    {
+     "title": "Germany triples, Britain doubles: Kiel data shows who stepped up for Ukraine in 2025",
+     "url": "https://euromaidanpress.com/2026/02/26/germany-triples-britain-doubles-kiel-data-shows-who-stepped-up-for-ukraine-in-2025/"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2022 r. Niemcy ogłosiły zwrot w polityce (Zeitenwende) i wstrzymały Nord Stream 2, ale nadal kupowały rosyjski gaz i ropę, a wielu obserwatorów wątpiło w trwałość zmiany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Import Niemiec z Rosji w I półroczu 2026 r. wyniósł ok. 0,5 mld euro wobec 15,0 mld w I półroczu 2021 r. (-96,4%), a eksport spadł o 73,1%.",
+      "data": "2026-10-21",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_N072_51_46.html",
+      "title": "Deutschland importierte im 1. Halbjahr 2026 gut 96 % weniger Waren aus Russland als im 1. Halbjahr 2021"
+     },
+     {
+      "fakt": "Według danych Instytutu Kilońskiego Niemcy przekazały Ukrainie w 2025 r. 9 mld euro pomocy wojskowej, najwięcej ze wszystkich darczyńców.",
+      "data": "2026-02-26",
+      "url": "https://euromaidanpress.com/2026/02/26/germany-triples-britain-doubles-kiel-data-shows-who-stepped-up-for-ukraine-in-2025/",
+      "title": "Germany triples, Britain doubles: Kiel data shows who stepped up for Ukraine in 2025"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazywał na interes gospodarczy i brak zmiany polityki po 2014 r., tymczasem po 2022 r. handel z Rosją załamał się, a Niemcy zbroiły Ukrainę."
+    }
+   }
+  },
+  "lss6-bundeswehra-nie-trafi-na-ukraine": {
+   "person": "leszek-sykulski",
+   "thesis": "Niemcy nie wezmą udziału w żadnej interwencji wojskowej i nie wyślą Bundeswehry na Ukrainę.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. Niemcy nie wysłały Bundeswehry na Ukrainę. 7 stycznia 2026 r. kanclerz Merz mówił o możliwym rozmieszczeniu sił dopiero po zawieszeniu broni i na terytorium NATO sąsiadującym z Ukrainą.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Merz's Ukraine remarks spark German backlash over troop deployments",
+     "url": "https://www.euronews.com/2026/01/07/merzs-ukraine-remarks-spark-german-backlash-over-troop-deployments"
+    },
+    {
+     "title": "Germany's Merz says G20 mood on Russia shifted despite no rebuke",
+     "url": "https://www.thestar.com.my/news/world/2026/12/16/germany039s-merz-urges-russia-to-engage-in-comprehensive-ukraine-peace-talks"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r. NATO i Niemcy otwarcie wykluczały wejście wojsk na Ukrainę, aby nie doprowadzić do wojny z Rosją.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Merz oświadczył, że po zawieszeniu broni Niemcy mogłyby rozmieścić siły na terytorium NATO sąsiadującym z Ukrainą; o udziale zdecydują rząd i Bundestag, gdy warunki będą jasne.",
+      "data": "2026-01-07",
+      "url": "https://www.euronews.com/2026/01/07/merzs-ukraine-remarks-spark-german-backlash-over-troop-deployments",
+      "title": "Merz's Ukraine remarks spark German backlash over troop deployments"
+     },
+     {
+      "fakt": "15 grudnia 2026 r. Merz wzywał Rosję do rozpoczęcia rozmów pokojowych; wojna trwała, a artykuł nie mówi o zawieszeniu broni.",
+      "data": "2026-12-16",
+      "url": "https://www.thestar.com.my/news/world/2026/12/16/germany039s-merz-urges-russia-to-engage-in-comprehensive-ukraine-peace-talks",
+      "title": "Germany's Merz says G20 mood on Russia shifted despite no rebuke"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss6-brak-pelnego-wsparcia-niemiec-dla-ukrainy": {
+   "person": "leszek-sykulski",
+   "thesis": "Niemcy nie udzielą Ukrainie realnego, pełnowartościowego wsparcia.",
+   "outcome": "chybiona",
+   "outcomeNote": "Niemcy stały się jednym z głównych dostawców pomocy wojskowej: od 2022 r. przeznaczyły na nią łącznie ok. 34 mld euro, z czego 2 mld w 2022 r. i ok. 11,5 mld w 2026 r. Przekazały m.in. systemy obrony powietrznej i czołgi.",
+   "outcomeDate": "2026",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Over €34 billion in aid: how Germany became Ukraine's strongest partner",
+     "url": "https://mod.gov.ua/en/news/german-military-aid-to-ukraine-34-billion"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r. Niemcy ogłosiły zwrot w polityce bezpieczeństwa, ale były krytykowane za powolne i skromne dostawy. Wielu obserwatorów wątpiło, czy pójdą dalej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Niemiecka pomoc wojskowa od 2022 r. wyniosła 34,35 mld euro; rocznie rosła z 2 mld (2022) do 8,3 mld (2025) i 11,55 mld (2026).",
+      "data": "2026-11-23",
+      "url": "https://mod.gov.ua/en/news/german-military-aid-to-ukraine-34-billion",
+      "title": "Over €34 billion in aid: how Germany became Ukraine's strongest partner"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał pierwsze dostawy za gest dla opinii publicznej i grę na przeczekanie, tymczasem pomoc rosła z roku na rok."
+    }
+   }
+  },
+  "lss6-rywalizacja-mocarstw-o-antarktyde": {
+   "person": "leszek-sykulski",
+   "thesis": "Za około 25 lat (ok. 2046 r.) Antarktyda będzie obszarem bardzo istotnej rywalizacji między mocarstwami.",
+   "outcome": "otwarta",
+   "outcomeNote": "Termin przypada dopiero około 2046 r. Do grudnia 2026 r. Chiny otworzyły piątą stację na Antarktydzie (luty 2024), a spory o ochronę wód Antarktyki trwają, ale to za mało, by przesądzić, jak będzie wyglądać rywalizacja za dwie dekady.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China opens fifth Antarctic research station",
+     "url": "https://www.chinadaily.com.cn/a/202402/07/WS65c2f133a3104efcbdaea28e.html"
+    },
+    {
+     "title": "China and Russia Continue to Block Protections for Antarctica",
+     "url": "https://www.scientificamerican.com/article/china-and-russia-continue-to-block-protections-for-antarctica"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "niska",
+   "priorContext": "W 2021 r. traktat antarktyczny zamrażał roszczenia terytorialne, a zakaz eksploatacji surowców obowiązywał bezterminowo z możliwością przeglądu od 2048 r.; Chiny i Rosja blokowały nowe obszary chronione, ale otwartej rywalizacji mocarstw było niewiele.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "7 lutego 2024 r. Chiny otworzyły Qinling, piątą stację badawczą na Antarktydzie.",
+      "data": "2024-02-07",
+      "url": "https://www.chinadaily.com.cn/a/202402/07/WS65c2f133a3104efcbdaea28e.html",
+      "title": "China opens fifth Antarctic research station"
+     },
+     {
+      "fakt": "Już w 2022 r. Chiny i Rosja szósty rok z rzędu zablokowały nowe morskie obszary chronione w Antarktyce.",
+      "data": "2022-11-29",
+      "url": "https://www.scientificamerican.com/article/china-and-russia-continue-to-block-protections-for-antarctica",
+      "title": "China and Russia Continue to Block Protections for Antarctica"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss6-przejscia-arktyczne-obniza-koszty-transportu": {
+   "person": "leszek-sykulski",
+   "thesis": "Przejścia północno-wschodnie i północno-zachodnie nabiorą w przyszłości dużego znaczenia dla obniżenia kosztów transportu morskiego.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Tranzyt Północną Drogą Morską wzrósł z 3,2 mln ton w 2025 r. do 6,29 mln ton w sezonie 2026 (175 rejsów). To wciąż niewielka skala: cały ruch na szlaku w 2025 r. wyniósł 37 mln ton, daleko poniżej rosyjskiego celu 80 mln ton na 2024 r.",
+   "outcomeDate": "2026-12-10",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Arctic Transit Shipping on Russia's Northern Sea Route Doubles as Container Shipping Expands",
+     "url": "https://gcaptain.com/arctic-transit-shipping-on-russias-northern-sea-route-doubles-as-container-shipping-expands/"
+    },
+    {
+     "title": "Russia's Northern Sea Route Cargo Volumes Fall for Second Straight Year",
+     "url": "https://www.themoscowtimes.com/2026/02/09/russias-northern-sea-route-cargo-volumes-fall-for-second-straight-year-a91895"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "niska",
+   "priorContext": "W maju 2021 r., tuż po zablokowaniu Kanału Sueskiego, dużo mówiono o szlaku arktycznym, ale armatorzy kontenerowi w większości podchodzili do niego sceptycznie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W sezonie 2026 odbyło się 175 rejsów tranzytowych z 6,29 mln ton ładunku wobec 103 rejsów i 3,2 mln ton w 2025 r.",
+      "data": "2026-12-10",
+      "url": "https://gcaptain.com/arctic-transit-shipping-on-russias-northern-sea-route-doubles-as-container-shipping-expands/",
+      "title": "Arctic Transit Shipping on Russia's Northern Sea Route Doubles as Container Shipping Expands"
+     },
+     {
+      "fakt": "Całkowite przewozy Północną Drogą Morską w 2025 r. wyniosły 37,02 mln ton, o 2,3% mniej niż rok wcześniej, przy celu 80 mln ton na 2024 r.",
+      "data": "2026-02-09",
+      "url": "https://www.themoscowtimes.com/2026/02/09/russias-northern-sea-route-cargo-volumes-fall-for-second-straight-year-a91895",
+      "title": "Russia's Northern Sea Route Cargo Volumes Fall for Second Straight Year"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss6-chiny-nie-porzuca-arktyki-antarktyki": {
+   "person": "leszek-sykulski",
+   "thesis": "Chiny nie zrezygnują ze swoich dążeń w Arktyce i Antarktyce.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chiny rozwijały obecność w obu rejonach: 7 lutego 2024 r. otworzyły na Antarktydzie piątą stację badawczą Qinling, a w 2026 r. przeprowadziły 16. wyprawę arktyczną z udziałem czterech statków, rekordową pod względem skali.",
+   "outcomeDate": "2026-09-30",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China opens fifth Antarctic research station",
+     "url": "https://www.chinadaily.com.cn/a/202402/07/WS65c2f133a3104efcbdaea28e.html"
+    },
+    {
+     "title": "Chinese icebreakers Xuelong, Xuelong 2 return after fruitful Arctic expedition",
+     "url": "https://en.people.cn/n3/2026/0930/c90000-20505148.html"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2021 r. Chiny miały już białą księgę o Arktyce (2018), określały się jako „państwo bliskie Arktyki” i budowały piątą bazę na Antarktydzie; rezygnacji nikt się nie spodziewał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "7 lutego 2024 r. Chiny otworzyły Qinling, piątą stację badawczą na Antarktydzie.",
+      "data": "2024-02-07",
+      "url": "https://www.chinadaily.com.cn/a/202402/07/WS65c2f133a3104efcbdaea28e.html",
+      "title": "China opens fifth Antarctic research station"
+     },
+     {
+      "fakt": "16. chińska wyprawa na Ocean Arktyczny w 2026 r. użyła czterech statków i osiągnęła rekordową skalę oraz liczbę zadań.",
+      "data": "2026-09-30",
+      "url": "https://en.people.cn/n3/2026/0930/c90000-20505148.html",
+      "title": "Chinese icebreakers Xuelong, Xuelong 2 return after fruitful Arctic expedition"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor mówił o długofalowej, cywilno-wojskowej strategii; rozbudowa obecności to potwierdza, ale przytoczone fakty nie pokazują wojskowego wykorzystania, np. okrętów podwodnych w Arktyce."
+    }
+   }
+  }
+ }
+}

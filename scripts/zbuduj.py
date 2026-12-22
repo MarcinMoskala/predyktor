@@ -42,7 +42,7 @@ PEOPLE = [
      "bio": "Analityk geopolityczny, autor bloga krzysztofwojczal.pl i książek „Trzecia dekada”, „Polska pod rządami Trumpa” oraz „Polska do potęgi”."},
     {"id": "jacek-bartosiak", "name": "Jacek Bartosiak", "key": "bartosiak",
      "bio": "Analityk geopolityczny i strategiczny, założyciel Strategy&Future, autor m.in. „Rzeczpospolitej między lądem a morzem” i „Pacyfiku i Eurazji”.",
-     "scope": "Ocena obejmuje 122 artykuły, analizy, wykłady i wywiady: 18 do 2018 r., 50 z lat 2019–2021, 40 z lat 2022–2023 i 14 od 2024 r. Z części z nich rozliczono tylko pojedyncze prognozy. 16 nagrań z okresu od lutego do maja 2022 r. dobrano celowo, żeby sprawdzić, co mówił zaraz po rosyjskiej inwazji. Z nagrań do końca kwietnia rozliczono wszystkie sprawdzalne prognozy, więc ten okres waży w wyniku więcej niż inne. Kolejne nagrania z 2022 r. są jeszcze oceniane."},
+     "scope": "Ocena obejmuje 129 artykułów, analiz, wykładów i wywiadów: 18 do 2018 r., 50 z lat 2019–2021, 47 z lat 2022–2023 i 14 od 2024 r. Z części z nich rozliczono tylko pojedyncze prognozy. 22 nagrania ze stycznia–października 2022 r. dobrano celowo, żeby sprawdzić, co mówił tuż przed rosyjską inwazją i po niej. Z nagrań z pierwszych dwóch miesięcy wojny rozliczono wszystkie sprawdzalne prognozy, więc ten okres waży w wyniku więcej niż inne. Kolejne nagrania z 2022 r. są jeszcze oceniane."},
     {"id": "jakub-dymek", "name": "Jakub Dymek", "key": "dymek",
      "bio": "Publicysta i komentator polityczny, autor tekstów o polityce krajowej i międzynarodowej.",
      "scope": "Ocena obejmuje 95 tekstów i rozmów: 29 do 2018 r., 22 z lat 2019–2021, 28 z lat 2022–2023 i 16 od 2024 r. Z części z nich rozliczono tylko pojedyncze prognozy."},

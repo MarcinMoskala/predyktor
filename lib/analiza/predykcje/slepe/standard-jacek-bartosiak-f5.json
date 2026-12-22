@@ -1,0 +1,498 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "kw-drony-obrona-przeciwdronowa-6",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "jbs5-pokonanie-rosji-koniec-polityki-bismarckowskiej": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Rosja zostanie militarnie pokonana, skończy się niemiecka bismarckowska polityka oparta na czerpaniu surowców z Rosji.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor uzależnił ten skutek od pokonania Rosji w wojnie. Do grudnia 2026 r. wojna trwa i Rosja nie została pokonana.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. wojna nadal trwała, Rosja okupowała znaczną część Ukrainy (m.in. większość Donbasu) i nie została pokonana.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs5-rozejm-francusko-niemiecki-nie-da-pokoju": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli dojdzie do rozejmu na warunkach proponowanych przez Francję i Niemcy, Ukraina nie zazna pokoju: stanie się państwem kadłubowym bez dobrego dostępu do morza i surowców Donbasu, bez szans na inwestycje, w zamrożonym konflikcie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy tego, co stałoby się po rozejmie narzuconym na warunkach Francji i Niemiec. Takiego rozejmu nie zawarto, a w grudniu 2026 r. wojna nadal trwała.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. wojna trwała i nie było rozejmu ani porozumienia kończącego walki.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs5-jesien-2022-europejczycy-zapomna-o-wartosciach": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jesienią 2022 r., gdy pojawi się strach przed chłodem i brakami, Europejczycy zapomną o wartościach i będą chcieli powrotu do dawnego porządku.",
+   "outcome": "chybiona",
+   "outcomeNote": "W badaniu Eurobarometru z 12 października – 7 listopada 2022 r. 74% mieszkańców UE popierało wsparcie dla Ukrainy, a niemal trzy czwarte także konkretne działania, w tym sankcje na Rosję.",
+   "outcomeDate": "2022-12-14",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Vast majority of Europeans continue to approve EU's support for Ukraine, survey finds",
+     "url": "https://www.euronews.com/2022/12/14/vast-majority-of-europeans-continue-to-approve-eus-support-for-ukraine-survey-finds"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2022 r. poparcie dla Ukrainy i sankcji w UE było bardzo wysokie, choć obawiano się zmęczenia wojną i trudnej zimy z powodu cen energii.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "74% obywateli UE popierało wsparcie Unii dla Ukrainy (26 443 badanych, 12 października – 7 listopada 2022 r.).",
+      "data": "2022-12-14",
+      "url": "https://www.euronews.com/2022/12/14/vast-majority-of-europeans-continue-to-approve-eus-support-for-ukraine-survey-finds",
+      "title": "Vast majority of Europeans continue to approve EU's support for Ukraine, survey finds"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że strach przed chłodem i brakami odwróci nastawienie Europejczyków, a poparcie dla Ukrainy i sankcji pozostało jesienią wysokie."
+    }
+   }
+  },
+  "jbs5-technologie-ogranicza-stala-obecnosc-usa": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rozwój technologii wojskowych będzie coraz bardziej ograniczał stałą ciężką obecność wojsk amerykańskich z rodzinami w Eurazji.",
+   "outcome": "otwarta",
+   "outcomeNote": "Sygnały są sprzeczne: w 2026 r. USA zapowiedziały wycofanie około 5 tys. żołnierzy z Niemiec, ale w Polsce w 2023 r. utworzono stały garnizon, a we wrześniu 2026 r. Trump mówił o planach nowej bazy. Nie widać jeszcze jednego trendu wynikającego z rozwoju technologii.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Army establishes permanent garrison in Poland",
+     "url": "https://www.army.mil/article/265027/army_establishes_permanent_garrison_in_poland"
+    },
+    {
+     "title": "U.S. to withdraw 5,000 troops from Germany in next 6 to12 months",
+     "url": "https://www.pbs.org/newshour/world/u-s-to-withdraw-5000-troops-from-germany-in-next-6-to12-months"
+    },
+    {
+     "title": "Trump touts plan for new Poland base as Pentagon weighs Europe troop cuts",
+     "url": "https://www.stripes.com/branches/army/2026-09-18/trump-poland-base-europe-troop-cuts-22887147.html"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2022 r., po inwazji na Ukrainę, USA szybko zwiększały liczbę wojsk w Europie, a Polska zabiegała o stałą obecność.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W marcu 2023 r. armia USA utworzyła stały garnizon w Polsce.",
+      "data": "2023-03-21",
+      "url": "https://www.army.mil/article/265027/army_establishes_permanent_garrison_in_poland",
+      "title": "Army establishes permanent garrison in Poland"
+     },
+     {
+      "fakt": "Pentagon zapowiedział wycofanie około 5 tys. żołnierzy z Niemiec w ciągu 6–12 miesięcy po przeglądzie rozmieszczenia sił.",
+      "data": "2026-05-02",
+      "url": "https://www.pbs.org/newshour/world/u-s-to-withdraw-5000-troops-from-germany-in-next-6-to12-months",
+      "title": "U.S. to withdraw 5,000 troops from Germany in next 6 to12 months"
+     },
+     {
+      "fakt": "Trump poinformował o zbliżających się planach nowej bazy armii USA w Polsce, która mogłaby gościć żołnierzy wraz z rodzinami.",
+      "data": "2026-09-18",
+      "url": "https://www.stripes.com/branches/army/2026-09-18/trump-poland-base-europe-troop-cuts-22887147.html",
+      "title": "Trump touts plan for new Poland base as Pentagon weighs Europe troop cuts"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs5-ukraina-w-ue-dluga-droga": {
+   "person": "jacek-bartosiak",
+   "thesis": "Przystąpienie Ukrainy do Unii Europejskiej to bardzo długa droga, a status kandydata nie jest przełomem.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Cztery i pół roku po przyznaniu statusu kandydata (czerwiec 2022 r.) Ukraina nie jest członkiem UE i nie ma daty przyjęcia. 18 grudnia 2026 r. otwarto dopiero ostatnie klastry negocjacyjne, a Komisja Europejska oceniła, że tempo reform wyraźnie odstaje od ukraińskich planów.",
+   "outcomeDate": "2026-12-18",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Ukraine and EU officially open final negotiating clusters",
+     "url": "https://www.eurointegration.com.ua/eng/news/2026/12/18/7252430/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2022 r. Ukraina dostała status kandydata w trakcie wojny, a przywódcy UE i eksperci powszechnie mówili, że akcesja potrwa wiele lat, nawet dekady.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 grudnia 2026 r. otwarto ostatnie klastry negocjacyjne (4 i 5); nie podano daty przystąpienia, a Komisja Europejska wskazała, że tempo reform jest znacznie wolniejsze od planów Ukrainy.",
+      "data": "2026-12-18",
+      "url": "https://www.eurointegration.com.ua/eng/news/2026/12/18/7252430/",
+      "title": "Ukraine and EU officially open final negotiating clusters"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na wojnę, straty terytorialne, warunki gospodarcze i oligarchów; członkostwa nadal nie ma, choć znaczenia każdej z tych przeszkód nie da się tu osobno wykazać."
+    }
+   }
+  },
+  "jbs5-ue-nie-przyjmie-okrojonej-destabilizowanej-ukrainy": {
+   "person": "jacek-bartosiak",
+   "thesis": "Trudno sobie wyobrazić, by Unia Europejska zaakceptowała przystąpienie Ukrainy, która straciłaby Donbas, Krym i Chersoń oraz byłaby destabilizowana.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunek w całości nie zaistniał: Rosja trzyma Krym i większość Donbasu, ale według szacunku ISW z grudnia 2026 r. Ukraina nadal ma około 19% Donbasu, a Chersoń pozostaje po stronie ukraińskiej. Unia nie podjęła też jeszcze decyzji o przyjęciu Ukrainy: 18 grudnia 2026 r. otwarto ostatnie klastry negocjacyjne, bez daty akcesji.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Ukraine unlocks all 6 EU membership clusters, as focus shifts to rule of law reforms",
+     "url": "https://kyivindependent.com/ukraine-unlocks-all-six-eu-membership-clusters-as-focus-shifts-to-rule-of-law-reforms/"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 grudnia 2026 r. otwarto dwa ostatnie z sześciu klastrów negocjacyjnych UE–Ukraina; Ukraina nie jest członkiem i nie ma daty akcesji, żaden rozdział nie został zamknięty.",
+      "data": "2026-12-18",
+      "url": "https://kyivindependent.com/ukraine-unlocks-all-six-eu-membership-clusters-as-focus-shifts-to-rule-of-law-reforms/",
+      "title": "Ukraine unlocks all 6 EU membership clusters, as focus shifts to rule of law reforms"
+     },
+     {
+      "fakt": "Według ISW Ukraina w grudniu 2026 r. nadal utrzymuje około 19% Donbasu (rosyjski sztab twierdził, że 8%).",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs5-koniec-na-obecnym-stanie-rosja-zada-stref": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli wojna zakończy się na stanie z czerwca 2022 r., Rosjanie uznają się za zwycięzców, dalej będą żądać strefy wpływów w Europie Środkowo-Wschodniej i mogą destabilizować państwa bałtyckie i Polskę.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor mówił o sytuacji po zakończeniu wojny na ówczesnych liniach. Do grudnia 2026 r. wojna się nie zakończyła.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. wojna nadal trwała, bez rozejmu na żadnej linii.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs5-ukrainie-trudno-stworzyc-armie-odwodowa": {
+   "person": "jacek-bartosiak",
+   "thesis": "Ukraina w trakcie intensywnych walk raczej nie zdoła zreorganizować wojska i stworzyć armii odwodowej zdolnej zaskoczyć Rosjan.",
+   "outcome": "chybiona",
+   "outcomeNote": "We wrześniu 2022 r. ukraińska kontrofensywa w obwodzie charkowskim zaskoczyła Rosjan. Ukraina odzyskała m.in. Bałakliję i Izium, a do 14 września mówiła o około 8 tys. km².",
+   "outcomeDate": "2022-09-10",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia pulls back from Kharkiv area as Ukrainian forces make major gains",
+     "url": "https://www.pbs.org/newshour/world/russia-taken-by-surprise-as-ukrainian-counteroffensive-retakes-areas-in-the-east"
+    },
+    {
+     "title": "Ukrainian flag raised as Zelenskyy visits retaken Izyum",
+     "url": "https://www.aljazeera.com/news/2022/9/14/ukrainian-flag-raised-zelenskyy-visits-retaken-izyum"
+    }
+   ],
+   "prior": 0.5,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2022 r. Ukraina traciła teren w Donbasie pod rosyjskim ogniem artylerii; zapowiadała kontrofensywę dzięki nowym brygadom i zachodniemu sprzętowi, ale jej powodzenie było niepewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja wycofała się z rejonu Bałaklii i Izium; brytyjskie wojsko oceniło, że siły rosyjskie prawdopodobnie zostały zaskoczone.",
+      "data": "2022-09-10",
+      "url": "https://www.pbs.org/newshour/world/russia-taken-by-surprise-as-ukrainian-counteroffensive-retakes-areas-in-the-east",
+      "title": "Russia pulls back from Kharkiv area as Ukrainian forces make major gains"
+     },
+     {
+      "fakt": "Ukraina podała, że od początku września odzyskała około 8 tys. km², głównie w obwodzie charkowskim.",
+      "data": "2022-09-14",
+      "url": "https://www.aljazeera.com/news/2022/9/14/ukrainian-flag-raised-zelenskyy-visits-retaken-izyum",
+      "title": "Ukrainian flag raised as Zelenskyy visits retaken Izyum"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor twierdził, że przy zaangażowaniu całych sił na froncie nie da się odtworzyć i wyposażyć odwodów, tymczasem Ukraina zdołała przeprowadzić zaskakującą ofensywę."
+    }
+   }
+  },
+  "jbs5-usa-beda-wspierac-wojne-do-porazki-rosji": {
+   "person": "jacek-bartosiak",
+   "thesis": "Amerykański establishment będzie nadal wspierał prowadzenie wojny tak, żeby Rosja ją przegrała.",
+   "outcome": "chybiona",
+   "outcomeNote": "Stany Zjednoczone mocno wspierały Ukrainę do końca 2024 r., ale w marcu 2025 r. prezydent Trump wstrzymał pomoc wojskową, by skłonić Kijów do rozmów, a w listopadzie jego administracja zaproponowała plan, w którym Rosja zatrzymywała Krym i Donbas i stopniowo pozbywała się sankcji. Wojny Rosja do grudnia 2026 r. nie przegrała.",
+   "outcomeDate": "2025-03-04",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump's pause on military aid alarms Ukrainians but Kyiv digs in on peace terms",
+     "url": "https://www.pbs.org/newshour/world/trumps-pause-on-military-aid-alarms-ukrainians-but-kyiv-digs-in-on-peace-terms"
+    },
+    {
+     "title": "Here's what's in the Trump administration's proposed 28-point Russia-Ukraine peace plan",
+     "url": "https://www.cbsnews.com/news/trump-administration-proposed-28-point-russia-ukraine-peace-plan/"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2022 r. poparcie obu partii dla Ukrainy było silne (pakiet około 40 mld dol. z maja), ale widać było już sprzeciw części Republikanów i niepewność co do wyborów w 2024 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku marca 2025 r. Trump nakazał wstrzymać pomoc wojskową dla Ukrainy, by wymusić rozmowy pokojowe.",
+      "data": "2025-03-04",
+      "url": "https://www.pbs.org/newshour/world/trumps-pause-on-military-aid-alarms-ukrainians-but-kyiv-digs-in-on-peace-terms",
+      "title": "Trump's pause on military aid alarms Ukrainians but Kyiv digs in on peace terms"
+     },
+     {
+      "fakt": "W listopadzie 2025 r. administracja USA zaproponowała 28-punktowy plan przewidujący m.in. uznanie de facto rosyjskiej kontroli nad Krymem i Donbasem oraz stopniowe znoszenie sankcji.",
+      "data": "2025-11-21",
+      "url": "https://www.cbsnews.com/news/trump-administration-proposed-28-point-russia-ukraine-peace-plan/",
+      "title": "Here's what's in the Trump administration's proposed 28-point Russia-Ukraine peace plan"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs5-sukces-w-donbasie-napor-na-baltow-i-polske": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Rosji uda się w Donbasie i zachowa status mocarstwa, to po przerwie na odbudowę i wyciągnięcie wniosków zacznie napierać na państwa bałtyckie i Polskę, zwłaszcza gdyby Amerykanie odchodzili z Europy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor przewidywał nacisk dopiero po przerwie, którą Rosja zyskałaby po sukcesie w Donbasie. Takiej przerwy nie było: w grudniu 2026 r. wojna nadal trwała, a Ukraina utrzymywała około 19% Donbasu.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. walki trwały, a Ukraina nadal utrzymywała około 19 procent Donbasu (według ISW).",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs5-wojna-nowej-generacji-bardziej-prawdopodobna": {
+   "person": "jacek-bartosiak",
+   "thesis": "Bardziej prawdopodobna od otwartej wojny jak na Ukrainie jest rosyjska wojna nowej generacji przeciw Polsce i państwom bałtyckim: punktowe uderzenia, terror i demonstracje wojskowe poniżej progu artykułu 5.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. Rosja nie rozpoczęła otwartej wojny z Polską ani państwami bałtyckimi, ale doszło do działań poniżej progu wojny: rosyjskie drony nad Polską 10 września 2025 r. i dywersja na linii kolejowej Warszawa–Lublin, o którą Polska obwinia Rosję.",
+   "outcomeDate": "2025",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Airspace Violation Repelled: Poland's Procedures Prove Effective",
+     "url": "https://www.gov.pl/web/primeminister/airspace-violation-repelled-polands-procedures-prove-effective"
+    },
+    {
+     "title": "Tusk Says Railway Explosion Was ‘Act of Sabotage,’ Vows to Catch Perpetrators",
+     "url": "https://www.kyivpost.com/amp/post/64362"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2022 r. Rosja była związana na Ukrainie, otwarty atak na państwo NATO uchodził za mało prawdopodobny, a cyberataki i inne działania hybrydowe za realne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 września 2025 r. rosyjskie drony weszły w polską przestrzeń powietrzną, a te stanowiące zagrożenie zestrzelono.",
+      "data": "2025-09-10",
+      "url": "https://www.gov.pl/web/primeminister/airspace-violation-repelled-polands-procedures-prove-effective",
+      "title": "Airspace Violation Repelled: Poland's Procedures Prove Effective"
+     },
+     {
+      "fakt": "Premier Tusk potwierdził, że ładunek wybuchowy zniszczył odcinek toru na linii Warszawa–Lublin, i nazwał to aktem sabotażu w ramach rosyjskiej wojny hybrydowej.",
+      "data": "2025",
+      "url": "https://www.kyivpost.com/amp/post/64362",
+      "title": "Tusk Says Railway Explosion Was ‘Act of Sabotage,’ Vows to Catch Perpetrators"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał presję poniżej progu artykułu 5, co pasuje do charakteru incydentów, lecz warunek przerwy po wojnie na Ukrainie jeszcze nie zaistniał."
+    }
+   }
+  },
+  "jbs5-nato-zmieni-formule-koalicja-chetnych": {
+   "person": "jacek-bartosiak",
+   "thesis": "Niezależnie od wyniku wojny NATO zmieni formułę, a Amerykanie skupią się na koalicji chętnych państw wschodniej flanki, którą będą wspierać w aktywnej rywalizacji z Rosją.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Zamiast skupić się na takiej koalicji, USA ograniczają obecność w Europie: w październiku 2025 r. ogłosiły redukcję w Europie Wschodniej, a w maju 2026 r. odwołały rotację około 4 tys. żołnierzy do Polski, choć potem Trump zapowiedział wysłanie 5 tys.",
+   "outcomeDate": "2026-05",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Trump administration's Europe troop drawdown fuels concern amid NATO allies, draws fire even from Republicans",
+     "url": "https://www.cbsnews.com/news/trump-us-troop-drawdown-europe-nato-concern-republican-rebuke"
+    },
+    {
+     "title": "Pentagon halts deployments to Poland and Germany to cut troop numbers in Europe, AP sources say",
+     "url": "https://wtop.com/europe/2026/05/pentagon-halts-deployments-to-poland-and-germany-to-cut-troop-numbers-in-europe-ap-sources-say/"
+    },
+    {
+     "title": "In shift, Trump announces deployment of 5,000 US troops to Poland",
+     "url": "https://www.militarytimes.com/news/pentagon-congress/2026/05/22/in-shift-trump-announces-deployment-of-5000-us-troops-to-poland/"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2022 r., tuż przed szczytem w Madrycie, USA i NATO wzmacniały wschodnią flankę jako cały sojusz, a nie jako osobną koalicję chętnych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pentagon ogłosił redukcję wojsk w Europie Wschodniej; około 700 spadochroniarzy wraca bez zastępstwa.",
+      "data": "2025-10-31",
+      "url": "https://www.cbsnews.com/news/trump-us-troop-drawdown-europe-nato-concern-republican-rebuke",
+      "title": "Trump administration's Europe troop drawdown fuels concern amid NATO allies, draws fire even from Republicans"
+     },
+     {
+      "fakt": "Pentagon odwołał rozmieszczenie około 4 tys. żołnierzy w Polsce.",
+      "data": "2026-05-15",
+      "url": "https://wtop.com/europe/2026/05/pentagon-halts-deployments-to-poland-and-germany-to-cut-troop-numbers-in-europe-ap-sources-say/",
+      "title": "Pentagon halts deployments to Poland and Germany to cut troop numbers in Europe, AP sources say"
+     },
+     {
+      "fakt": "Trump zapowiedział wysłanie 5 tys. żołnierzy do Polski; Pentagon mówił o zmniejszaniu liczby brygad w Europie z czterech do trzech.",
+      "data": "2026-05-22",
+      "url": "https://www.militarytimes.com/news/pentagon-congress/2026/05/22/in-shift-trump-announces-deployment-of-5000-us-troops-to-poland/",
+      "title": "In shift, Trump announces deployment of 5,000 US troops to Poland"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że Amerykanie sami będą chcieli budować na wschodniej flance sojusz do rywalizacji z Rosją, a od 2025 r. ograniczali swoją obecność."
+    }
+   }
+  }
+ }
+}

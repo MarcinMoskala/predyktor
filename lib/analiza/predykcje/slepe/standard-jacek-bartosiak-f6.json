@@ -1,0 +1,899 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [],
+ "oceny": {
+  "jbs6-rosja-nie-zdola-zajac-calej-ukrainy": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rosjanie nie są w stanie przeprowadzić naraz wszystkich kierunków uderzenia, okupować Ukrainy ani przy zorganizowanym oporze prowadzić operacji na głębokość ponad 150–200 km.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2022 r. Rosja uderzyła na wielu kierunkach naraz, ale nie dała rady tego utrzymać: do 6 kwietnia całkowicie wycofała się spod Kijowa i Czernihowa, a Ukrainy nie zajęła (na początku 2026 r. okupowała niecałą jedną piątą kraju). Kolumny idące od Sum dotarły wprawdzie aż pod Kijów, głębiej niż 200 km, ale przy problemach z zaopatrzeniem musiały się stamtąd wycofać.",
+   "outcomeDate": "2022-04-06",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Northern front of the Russian invasion of Ukraine",
+     "url": "https://en.wikipedia.org/wiki/Northern_Ukraine_campaign"
+    },
+    {
+     "title": "Russia fully withdraws from Kyiv region, Ukrainians get drone training in US: Pentagon update Day 42",
+     "url": "https://www.goodmorningamerica.com/news/story/russia-fully-withdraws-kyiv-region-ukrainians-drone-training-83914701"
+    },
+    {
+     "title": "Russian Army Makes Biggest Territorial Gains in 2025 Since First Year of Full-Scale Invasion",
+     "url": "https://www.themoscowtimes.com/2026/01/02/russian-army-makes-biggest-territorial-gains-in-2025-since-first-year-of-full-scale-invasion-a91601"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2022 r. Rosja gromadziła duże siły wokół Ukrainy, a wielu analityków i zachodnie wywiady spodziewały się, że w razie inwazji szybko zagrozi Kijowowi i pokona ukraińską armię.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Siły rosyjskie idące od Sum dotarły 4 marca 2022 r. do Browarów pod Kijowem; natarcie hamowały poważne problemy logistyczne, a na przełomie marca i kwietnia Rosja wycofała się z północy Ukrainy.",
+      "data": "2022-04",
+      "url": "https://en.wikipedia.org/wiki/Northern_Ukraine_campaign",
+      "title": "Northern front of the Russian invasion of Ukraine"
+     },
+     {
+      "fakt": "6 kwietnia 2022 r. Pentagon ocenił, że Rosjanie całkowicie wycofali się z okolic Kijowa i Czernihowa.",
+      "data": "2022-04-06",
+      "url": "https://www.goodmorningamerica.com/news/story/russia-fully-withdraws-kyiv-region-ukrainians-drone-training-83914701",
+      "title": "Russia fully withdraws from Kyiv region, Ukrainians get drone training in US: Pentagon update Day 42"
+     },
+     {
+      "fakt": "Na początku 2026 r. Rosja okupowała niecałą jedną piątą terytorium Ukrainy.",
+      "data": "2026-01-02",
+      "url": "https://www.themoscowtimes.com/2026/01/02/russian-army-makes-biggest-territorial-gains-in-2025-since-first-year-of-full-scale-invasion-a91601",
+      "title": "Russian Army Makes Biggest Territorial Gains in 2025 Since First Year of Full-Scale Invasion"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na zbyt małe siły, brak głębi i słabą logistykę; natarcie na północy załamało się właśnie z powodu kłopotów z zaopatrzeniem i zbyt małych sił."
+    }
+   }
+  },
+  "jbs6-wojna-raczej-ograniczona-niz-totalna": {
+   "person": "jacek-bartosiak",
+   "thesis": "Ewentualna wojna Rosji z Ukrainą będzie raczej ograniczona do południowo-wschodniej części kraju niż totalna.",
+   "outcome": "chybiona",
+   "outcomeNote": "24 lutego 2022 r. Rosja uderzyła na pełną skalę, także z Białorusi na Kijów; w szczytowym momencie w marcu 2022 r. zajmowała około 27% Ukrainy.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Northern front of the Russian invasion of Ukraine",
+     "url": "https://en.wikipedia.org/wiki/Kyiv_offensive_(2022)"
+    },
+    {
+     "title": "Mapping Russian attacks and territorial gains across Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/2/24/mapping-russian-attacks-and-territorial-gains-across-ukraine"
+    }
+   ],
+   "prior": 0.5,
+   "priorConfidence": "srednia",
+   "priorContext": "W końcu stycznia 2022 r. USA ostrzegały przed możliwą inwazją, ale wielu ekspertów spodziewało się raczej operacji ograniczonej, np. w Donbasie, albo braku wojny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 lutego 2022 r. wojska rosyjskie wkroczyły na północ Ukrainy z Białorusi i Rosji, kierując się na Kijów.",
+      "data": "2022-02-24",
+      "url": "https://en.wikipedia.org/wiki/Kyiv_offensive_(2022)",
+      "title": "Northern front of the Russian invasion of Ukraine"
+     },
+     {
+      "fakt": "W marcu 2022 r. Rosja zajmowała około 27% terytorium Ukrainy.",
+      "data": "2026-02-24",
+      "url": "https://www.aljazeera.com/news/2026/2/24/mapping-russian-attacks-and-territorial-gains-across-ukraine",
+      "title": "Mapping Russian attacks and territorial gains across Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał, że Rosja nie ma zdolności do wielu operacji naraz i w głębi; mimo braków przeprowadziła właśnie taki atak."
+    }
+   }
+  },
+  "jbs6-putin-zademonstruje-sile-np-w-donbasie": {
+   "person": "jacek-bartosiak",
+   "thesis": "Putin będzie jeszcze musiał zademonstrować przewagę siłową przez eskalację przemocy, np. w Donbasie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Miesiąc po tej wypowiedzi, 24 lutego 2022 r., po uznaniu separatystycznych republik w Donbasie, Rosja rozpoczęła pełnoskalową inwazję na Ukrainę, obejmującą także Donbas.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian forces launch full-scale invasion of Ukraine",
+     "url": "https://www.aljazeera.com/amp/news/2022/2/24/putin-orders-military-operations-in-eastern-ukraine-as-un-meets"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2022 r. Rosja miała ok. 100 tys. żołnierzy przy granicach Ukrainy i jakąś formę użycia siły uważano za prawdopodobną, choć co do pełnej inwazji zdania były podzielone.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję, atakując m.in. z terytorium Białorusi i z Krymu.",
+      "data": "2022-02-24",
+      "url": "https://www.aljazeera.com/amp/news/2022/2/24/putin-orders-military-operations-in-eastern-ukraine-as-un-meets",
+      "title": "Russian forces launch full-scale invasion of Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uzasadniał to tym, że Putin nie może długo trzymać wojsk bezczynnie i stracić twarzy; do użycia siły doszło, ale samego motywu nie da się potwierdzić."
+    }
+   }
+  },
+  "jbs6-rosja-wygra-bez-zacietego-oporu": {
+   "person": "jacek-bartosiak",
+   "thesis": "W razie wojny Rosjanie ją wygrają, chyba że Ukraińcy naprawdę będą się bić i przyjmą taktykę wojny szarpanej – wtedy będą odnosić sukcesy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ukraińcy po 24 lutego 2022 r. stawili zacięty opór, m.in. zasadzkami małych grup na rosyjskie kolumny, i do 6 kwietnia Rosjanie wycofali się spod Kijowa i Czernihowa. W grudniu 2026 r. wojna nadal trwała, a Rosja jej nie wygrała.",
+   "outcomeDate": "2022-04-06",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine's battlefield agility pays off in war with Russia",
+     "url": "https://www.irishtimes.com/world/europe/2022/05/26/ukraines-battlefield-agility-pays-off-in-war-with-russia"
+    },
+    {
+     "title": "Russia fully withdraws from Kyiv region, Ukrainians get drone training in US: Pentagon update Day 42",
+     "url": "https://www.goodmorningamerica.com/news/story/russia-fully-withdraws-kyiv-region-ukrainians-drone-training-83914701"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "niska",
+   "priorContext": "W styczniu 2022 r. przeważało przekonanie, że Rosja w regularnej wojnie szybko pokona Ukrainę, choć liczono się z długim oporem nieregularnym.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W obronie Kijowa Ukraińcy stosowali rozproszony styl walki: małe grupy urządzały zasadzki i działały metodą uderz i uciekaj.",
+      "data": "2022-05-26",
+      "url": "https://www.irishtimes.com/world/europe/2022/05/26/ukraines-battlefield-agility-pays-off-in-war-with-russia",
+      "title": "Ukraine's battlefield agility pays off in war with Russia"
+     },
+     {
+      "fakt": "6 kwietnia 2022 r. Pentagon ocenił, że Rosjanie całkowicie wycofali się z okolic Kijowa i Czernihowa.",
+      "data": "2022-04-06",
+      "url": "https://www.goodmorningamerica.com/news/story/russia-fully-withdraws-kyiv-region-ukrainians-drone-training-83914701",
+      "title": "Russia fully withdraws from Kyiv region, Ukrainians get drone training in US: Pentagon update Day 42"
+     },
+     {
+      "fakt": "W grudniu 2026 r. wojna nadal trwała, a Ukraina prowadziła kontrofensywy.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uzależniał wynik od morale i sposobu walki Ukraińców; to właśnie opór i zasadzki na rosyjskie kolumny przyczyniły się do porażki Rosji pod Kijowem."
+    }
+   }
+  },
+  "jbs6-przed-wojna-przerzut-wojsk-na-bialorus": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rosja nie rozpocznie wojny z Ukrainą bez przerzucenia dużych sił na Białoruś (w rejon Brześcia i Grodna).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przed wojną Rosja przerzuciła na Białoruś wojska na ćwiczenia „Związkowa Stanowczość” (NATO mówiło o ok. 30 tys. żołnierzy), m.in. na poligon pod Brześciem. 24 lutego 2022 r. zaatakowała Ukrainę także z terytorium Białorusi.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "NATO says Russia to have 30K troops on drills in Belarus, north of Ukraine",
+     "url": "https://newsinfo.inquirer.net/1549586/nato-says-russia-to-have-30k-troops-on-drills-in-belarus-north-of-ukraine"
+    },
+    {
+     "title": "Russia’s Military Exercise in Belarus Prepares for War",
+     "url": "https://jamestown.org/russias-military-exercise-in-belarus-prepares-for-war/"
+    },
+    {
+     "title": "Russian forces launch full-scale invasion of Ukraine",
+     "url": "https://www.aljazeera.com/amp/news/2022/2/24/putin-orders-military-operations-in-eastern-ukraine-as-un-meets"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W drugiej połowie stycznia 2022 r. ogłoszono już wspólne ćwiczenia i pierwsze rosyjskie transporty jechały na Białoruś.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "NATO oceniało, że na Białorusi będzie ok. 30 tys. rosyjskich żołnierzy, najwięcej od czasów zimnej wojny.",
+      "data": "2022-02-03",
+      "url": "https://newsinfo.inquirer.net/1549586/nato-says-russia-to-have-30k-troops-on-drills-in-belarus-north-of-ukraine",
+      "title": "NATO says Russia to have 30K troops on drills in Belarus, north of Ukraine"
+     },
+     {
+      "fakt": "Wśród poligonów ćwiczeń 10–20 lutego 2022 r. był poligon brzeski, obok m.in. Gożskiego i Osipowickiego.",
+      "data": "2022-01-26",
+      "url": "https://jamestown.org/russias-military-exercise-in-belarus-prepares-for-war/",
+      "title": "Russia’s Military Exercise in Belarus Prepares for War"
+     },
+     {
+      "fakt": "24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję, atakując m.in. z terytorium Białorusi i z Krymu.",
+      "data": "2022-02-24",
+      "url": "https://www.aljazeera.com/amp/news/2022/2/24/putin-orders-military-operations-in-eastern-ukraine-as-un-meets",
+      "title": "Russian forces launch full-scale invasion of Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor tłumaczył przerzut chęcią związania Polski i zagrożenia Ukrainie od północy; atak z Białorusi nastąpił, lecz celu związania Polski fakty wprost nie potwierdzają."
+    }
+   }
+  },
+  "jbs6-armia-pancerna-przy-polskiej-granicy": {
+   "person": "jacek-bartosiak",
+   "thesis": "Za około miesiąc (od 24 stycznia 2022 r.) ważne elementy rosyjskiej 1. Gwardyjskiej Armii Pancernej bardzo prawdopodobnie znajdą się na Białorusi w pobliżu polskiej granicy.",
+   "outcome": "chybiona",
+   "outcomeNote": "Przed inwazją z 24 lutego 2022 r. siły 1. Gwardyjskiej Armii Pancernej zebrały się na poligonie Pogonowo pod Woroneżem w Rosji, blisko wschodniej części Ukrainy. Po rozpoczęciu wojny armia działała w obwodach sumskim i charkowskim, daleko od polskiej granicy.",
+   "outcomeDate": "2022-02-24",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Tracking Russian deployments near Ukraine – Autumn-Winter 2021-22",
+     "url": "https://rochan-consulting.com/tracking-russian-deployments-near-ukraine-autumn-winter-2021-22/"
+    },
+    {
+     "title": "1st Guards Tank Army",
+     "url": "https://en.wikipedia.org/wiki/1st_Guards_Tank_Army"
+    }
+   ],
+   "prior": 0.08,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec stycznia 2022 r. na Białoruś przerzucano na ćwiczenia głównie wojska ze Wschodniego Okręgu Wojskowego, a 1. Gwardyjską Armię Pancerną widziano w rejonie Woroneża. Przerzut jej ważnych sił pod polską granicę nie był powszechnie oczekiwany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zestawienie rozmieszczenia wojsk rosyjskich z lutego 2022 r. umieszcza batalionowe grupy taktyczne 4. Dywizji Pancernej i 2. Dywizji Zmechanizowanej 1. Gwardyjskiej Armii Pancernej na poligonie Pogonowo, a w Brześciu wymienia inne jednostki (m.in. 36. Brygady Zmechanizowanej i WDW).",
+      "data": "2022-02-20",
+      "url": "https://rochan-consulting.com/tracking-russian-deployments-near-ukraine-autumn-winter-2021-22/",
+      "title": "Tracking Russian deployments near Ukraine – Autumn-Winter 2021-22"
+     },
+     {
+      "fakt": "Przed inwazją armia stała na poligonie Pogonowo na południe od Woroneża, a od lutego 2022 r. działała głównie w północno-wschodniej Ukrainie (kierunek przez Sumy i Charków na Połtawę).",
+      "data": "2022-02-24",
+      "url": "https://en.wikipedia.org/wiki/1st_Guards_Tank_Army",
+      "title": "1st Guards Tank Army"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że Rosja skieruje te siły ku Polsce, aby związać jej uwagę i odizolować Ukrainę, tymczasem armia została użyta bezpośrednio do natarcia na Ukrainę od wschodu."
+    }
+   }
+  },
+  "jbs6-usa-zmontuja-koalicje-regionalna": {
+   "person": "jacek-bartosiak",
+   "thesis": "Amerykanie będą montować w regionie koalicję państw, na którą przerzucą odpowiedzialność za powstrzymywanie Rosji.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W lutym 2025 r. sekretarz obrony USA oświadczył, że to Europa ma dawać przytłaczającą część pomocy Ukrainie, a gwarancje opierać na wojskach europejskich i pozaeuropejskich. Strategia obronna ze stycznia 2026 r. przypisała Europie główną odpowiedzialność za jej obronę konwencjonalną, a w maju 2026 r. USA ogłosiły zmniejszenie wojsk w Europie o 5 tys. Osobnej, zmontowanej przez USA koalicji państw regionu fakty te jednak nie pokazują.",
+   "outcomeDate": "2026",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "US defence chief signals major shift in Ukraine support in first NATO meet",
+     "url": "https://www.aljazeera.com/news/2025/2/12/us-defence-chief-signals-major-shift-in-ukraine-support-in-first-nato-meet"
+    },
+    {
+     "title": "Trump's National Defense Strategy declares 'sharp shift,' tells allies to take care of their own security",
+     "url": "https://fortune.com/2026/01/24/trumps-national-defense-strategy-sharp-shift-america-first/"
+    },
+    {
+     "title": "NATO's top officer doesn't expect more U.S. drawdowns beyond the 5,000 troops Trump announced",
+     "url": "https://www.pbs.org/newshour/politics/natos-top-officer-doesnt-expect-more-u-s-drawdowns-beyond-the-5000-troops-trump-announced"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "niska",
+   "priorContext": "W styczniu 2022 r. USA wzmacniały wschodnią flankę i stawiały na jedność NATO, choć od lat naciskały, by Europa brała większy ciężar obrony.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Hegseth: Europa musi dostarczać przytłaczającą część przyszłej pomocy dla Ukrainy, a gwarancje muszą opierać się na wojskach europejskich i pozaeuropejskich.",
+      "data": "2025-02-12",
+      "url": "https://www.aljazeera.com/news/2025/2/12/us-defence-chief-signals-major-shift-in-ukraine-support-in-first-nato-meet",
+      "title": "US defence chief signals major shift in Ukraine support in first NATO meet"
+     },
+     {
+      "fakt": "Strategia obronna USA uznała, że europejscy sojusznicy mogą przejąć główną odpowiedzialność za konwencjonalną obronę Europy.",
+      "data": "2026-01-24",
+      "url": "https://fortune.com/2026/01/24/trumps-national-defense-strategy-sharp-shift-america-first/",
+      "title": "Trump's National Defense Strategy declares 'sharp shift,' tells allies to take care of their own security"
+     },
+     {
+      "fakt": "USA wycofują z Europy 5 tys. żołnierzy; dowódca sił NATO zapowiedział dalsze przesunięcia w miarę rozbudowy zdolności Europy.",
+      "data": "2026-05-19",
+      "url": "https://www.pbs.org/newshour/politics/natos-top-officer-doesnt-expect-more-u-s-drawdowns-beyond-the-5000-troops-trump-announced",
+      "title": "NATO's top officer doesn't expect more U.S. drawdowns beyond the 5,000 troops Trump announced"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wyjaśniał, że mocarstwo morskie woli przenosić ciężar na innych; USA faktycznie przenoszą ciężar na Europę, lecz raczej na całość sojuszników niż na koalicję w regionie z Polską na czele."
+    }
+   }
+  },
+  "jbs6-wojna-bez-istotnej-pomocy-usa": {
+   "person": "jacek-bartosiak",
+   "thesis": "Może dojść do wojny na Ukrainie, w której Amerykanie nie będą w stanie istotnie pomóc Ukraińcom, chyba że przerzucą odpowiedzialność na państwo w regionie, takie jak Polska.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź była sformułowana jako obawa („może być wojna”) i miała zastrzeżenie: chyba że USA znajdą w regionie państwo, na które przerzucą odpowiedzialność. Wojna wybuchła w lutym 2022 r., a USA wspierały Ukrainę pakietami pomocy wojskowej.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Fact Sheet on U.S. Security Assistance for Ukraine",
+     "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/03/16/fact-sheet-on-u-s-security-assistance-for-ukraine/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W marcu 2022 r. Biały Dom informował o nowym pakiecie pomocy wojskowej dla Ukrainy za 800 mln dolarów, łącznie 2 mld dolarów od początku administracji Bidena.",
+      "data": "2022-03-16",
+      "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/03/16/fact-sheet-on-u-s-security-assistance-for-ukraine/",
+      "title": "Fact Sheet on U.S. Security Assistance for Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs6-rosja-moze-ponowic-presje-za-rok": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeżeli Rosjanie nie osiągną celu tym razem, za rok mogą znowu to robić.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor dopuścił, że Rosja może ponowić presję po roku, ale nie zapowiedział, że tak zrobi ani że jest to prawdopodobne.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jbs6-rosja-chce-rozbic-zachod-bez-wielkiej-wojny": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rosja nie chce wielkiej wojny, lecz samą presją chce doprowadzić do kontynentalnej konsolidacji, która rozbije Zachód.",
+   "outcome": "chybiona",
+   "outcomeNote": "Trzy tygodnie po tej wypowiedzi, 24 lutego 2022 r., Rosja rozpoczęła pełnoskalową inwazję na Ukrainę. Zachód się nie rozpadł: Finlandia weszła do NATO w kwietniu 2023 r., a Szwecja w marcu 2024 r.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "General Assembly Overwhelmingly Adopts Resolution Demanding Russian Federation Immediately End Illegal Use of Force in Ukraine, Withdraw All Troops",
+     "url": "https://press.un.org/en/2022/ga12407.doc.htm"
+    },
+    {
+     "title": "Sweden Joins NATO",
+     "url": "https://www.armscontrol.org/act/2024-04/news-briefs/sweden-joins-nato"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku lutego 2022 r. Rosja miała przy granicach Ukrainy ponad 100 tys. żołnierzy, a USA ostrzegały przed inwazją, lecz wielu ekspertów i rządów europejskich nadal uważało, że to głównie nacisk polityczny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zgromadzenie Ogólne ONZ zażądało, by Rosja natychmiast przestała używać siły przeciw Ukrainie i wycofała wszystkie wojska (141 głosów za, 5 przeciw, 35 wstrzymujących się).",
+      "data": "2022-03-02",
+      "url": "https://press.un.org/en/2022/ga12407.doc.htm",
+      "title": "General Assembly Overwhelmingly Adopts Resolution Demanding Russian Federation Immediately End Illegal Use of Force in Ukraine, Withdraw All Troops"
+     },
+     {
+      "fakt": "Szwecja przystąpiła do NATO 7 marca 2024 r., po Finlandii, która weszła w kwietniu 2023 r.",
+      "data": "2024-03-07",
+      "url": "https://www.armscontrol.org/act/2024-04/news-briefs/sweden-joins-nato",
+      "title": "Sweden Joins NATO"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazywał na presję w ramach „wojny nowej generacji” wykorzystującą różnice interesów w Europie, tymczasem Rosja sięgnęła po otwartą inwazję, a NATO się powiększyło."
+    }
+   }
+  },
+  "jbs6-europa-zachodnia-zaplaci-za-gaz-w-2022": {
+   "person": "jacek-bartosiak",
+   "thesis": "Ograniczanie przez Rosję podaży gazu sprawi, że Europa Zachodnia jeszcze w 2022 r. zapłaci za to ogromną cenę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2022 r. udział Rosji w unijnym zużyciu gazu spadł z 40% do mniej niż 10%, a rachunek UE za import gazu sięgnął prawie 400 mld euro, ponad trzy razy więcej niż rok wcześniej. Przemysł zużył o ok. 25% gazu mniej, a energochłonne zakłady, zwłaszcza nawozowe, ograniczały produkcję.",
+   "outcomeDate": "2022",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Europe’s energy crisis: What factors drove the record fall in natural gas demand in 2022?",
+     "url": "https://www.iea.org/commentaries/europe-s-energy-crisis-what-factors-drove-the-record-fall-in-natural-gas-demand-in-2022"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku lutego 2022 r. gaz w Europie był już bardzo drogi, a Rosja ograniczała dodatkowe dostawy; powszechnie oczekiwano wysokich cen, ale nie ich skali ani niemal całkowitego odcięcia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rachunek UE za import gazu w 2022 r. wyniósł prawie 400 mld euro, ponad trzy razy więcej niż w 2021 r.; udział Rosji w zużyciu spadł z 40% do poniżej 10%; zużycie gazu w przemyśle spadło o ok. 25%.",
+      "data": "2022",
+      "url": "https://www.iea.org/commentaries/europe-s-energy-crisis-what-factors-drove-the-record-fall-in-natural-gas-demand-in-2022",
+      "title": "Europe’s energy crisis: What factors drove the record fall in natural gas demand in 2022?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał ograniczanie dostaw przez Rosję jako źródło kosztów dla przemysłu, a w 2022 r. dostawy rosyjskie ostro spadły i ceny gazu podbiły koszty."
+    }
+   }
+  },
+  "jbs6-test-artykulu-5-w-szarej-strefie": {
+   "person": "jacek-bartosiak",
+   "thesis": "Dojdzie do prawdziwego testu artykułu 5 NATO przez mocarstwo nuklearne: Rosja zrobi to wobec państw bałtyckich lub Polski w szarej strefie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "10 września 2025 r. rosyjskie drony wleciały do Polski i były zestrzeliwane, a sojusznicy przeprowadzili konsultacje z art. 4. 20 listopada 2026 r. na Polskę spadły dwa rosyjskie pociski i dron; premier Tusk nazwał to celową prowokacją, prezydent Trump mówił o pomyłce, a art. 5 nie uruchomiono.",
+   "outcomeDate": "2026-11-20",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "NATO allies held Article 4 consultations after Russian drone incursion. Here's what that means",
+     "url": "https://www.pbs.org/newshour/world/nato-allies-held-article-4-consultations-after-russian-drone-incursion-heres-what-that-means"
+    },
+    {
+     "title": "Russian missiles hit Poland: What happened, and could NATO respond?",
+     "url": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "W lutym 2022 r., tuż przed inwazją, Rosja żądała cofnięcia obecności NATO ze wschodniej flanki, a scenariusz działań hybrydowych wobec państw bałtyckich był szeroko omawiany, choć bezpośredni atak uchodził za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 września 2025 r. po wtargnięciu rosyjskich dronów do Polski, z których część zestrzelono, odbyły się konsultacje NATO z art. 4.",
+      "data": "2025-09-10",
+      "url": "https://www.pbs.org/newshour/world/nato-allies-held-article-4-consultations-after-russian-drone-incursion-heres-what-that-means",
+      "title": "NATO allies held Article 4 consultations after Russian drone incursion. Here's what that means"
+     },
+     {
+      "fakt": "20 listopada 2026 r. na Polskę spadły dwa rosyjskie pociski i dron; Tusk mówił o celowej prowokacji, Trump o pomyłce, nie uruchomiono art. 4 ani 5.",
+      "data": "2026-11-21",
+      "url": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond",
+      "title": "Russian missiles hit Poland: What happened, and could NATO respond?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor zapowiadał działania w szarej strefie z dezinformacją i niejasnością, czy to napaść; incydenty rzeczywiście były sporne, choć jego obawy, że sojusznicy odmówią pomocy po formalnym powołaniu się na art. 5, nie dało się sprawdzić."
+    }
+   }
+  },
+  "jbs6-dzialania-ponizej-progu-wobec-baltow-i-polski": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rosjanie będą prowadzić wobec państw bałtyckich i Polski działania poniżej progu wojny, a Niemcy i Francuzi będą szukali pretekstu, by nie uznać ich za napaść objętą art. 5.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Działania poniżej progu wojny nastąpiły (drony nad Polską we wrześniu 2025 r., sabotaż kolei w listopadzie 2025 r.). Druga część nie została sprawdzona w praktyce: art. 5 nie był przywołany, a Francja i Niemcy zadeklarowały myśliwce dla ochrony Polski.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "NATO allies held Article 4 consultations after Russian drone incursion. Here's what that means",
+     "url": "https://www.pbs.org/newshour/world/nato-allies-held-article-4-consultations-after-russian-drone-incursion-heres-what-that-means"
+    },
+    {
+     "title": "Poland says 2 Ukrainians working for Russia are suspected in weekend railway track explosion",
+     "url": "https://www.pbs.org/newshour/world/poland-says-2-ukrainians-working-for-russia-are-suspected-in-weekend-railway-track-explosion"
+    },
+    {
+     "title": "France, Germany and Denmark pledge jets to boost Poland's defences",
+     "url": "https://www.irishtimes.com/world/europe/2025/09/12/france-germany-and-denmark-pledge-jets-to-boost-polands-defences"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "Na początku 2022 r. rosyjskie działania hybrydowe wobec wschodniej flanki były już znane (m.in. kryzys na granicy z Białorusią), a o postawę Niemiec i Francji wobec Rosji się spierano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 września 2025 r. po wtargnięciu rosyjskich dronów do Polski i ich częściowym zestrzeleniu odbyły się konsultacje NATO z art. 4; art. 5 nie uruchomiono.",
+      "data": "2025-09-10",
+      "url": "https://www.pbs.org/newshour/world/nato-allies-held-article-4-consultations-after-russian-drone-incursion-heres-what-that-means",
+      "title": "NATO allies held Article 4 consultations after Russian drone incursion. Here's what that means"
+     },
+     {
+      "fakt": "W listopadzie 2025 r. doszło do wybuchu na linii kolejowej koło Miki; premier Tusk wskazał dwóch Ukraińców pracujących dla rosyjskich służb.",
+      "data": "2025-11-18",
+      "url": "https://www.pbs.org/newshour/world/poland-says-2-ukrainians-working-for-russia-are-suspected-in-weekend-railway-track-explosion",
+      "title": "Poland says 2 Ukrainians working for Russia are suspected in weekend railway track explosion"
+     },
+     {
+      "fakt": "Po wtargnięciu dronów Francja zadeklarowała trzy myśliwce Rafale, a Niemcy cztery Typhoony do ochrony Polski.",
+      "data": "2025-09-12",
+      "url": "https://www.irishtimes.com/world/europe/2025/09/12/france-germany-and-denmark-pledge-jets-to-boost-polands-defences",
+      "title": "France, Germany and Denmark pledge jets to boost Poland's defences"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał dezinformację i niejasność ataku; niejednoznaczne działania zaszły, lecz do sporu o art. 5 nie doszło."
+    }
+   }
+  },
+  "jbs6-zalamanie-rosji-po-nieudanej-mobilizacji": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli mobilizacja nie zmieni zasadniczo sytuacji na froncie, a zmobilizowani będą masowo ginąć, Rosja może się załamać.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Rosja nie załamała się do grudnia 2026 r. i nadal prowadzi wojnę. Autor mówił jednak tylko o możliwości i uzależniał ją od tego, że mobilizacja nie przyniesie efektu, tymczasem Rosja rozbudowała armię (do 1,5 mln żołnierzy według dekretu z 2024 r.).",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin orders Russia to boost number of active troops in army to total 1.5 million",
+     "url": "https://amp.cbc.ca/lite/story/1.7324811"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2022 r. mobilizacja wywołała w Rosji protesty i ucieczki za granicę, a Ukraina odnosiła sukcesy. Upadek państwa rosyjskiego uważano mimo to za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Dekretem z września 2024 r. Putin zwiększył liczbę żołnierzy w czynnej służbie do 1,5 mln.",
+      "data": "2024-09-16",
+      "url": "https://amp.cbc.ca/lite/story/1.7324811",
+      "title": "Putin orders Russia to boost number of active troops in army to total 1.5 million"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał braki kadr i trudności z wyszkoleniem, które były realne, ale nie doprowadziły do załamania państwa."
+    }
+   }
+  },
+  "jbs6-skuteczna-mobilizacja-presja-na-udzial-polski": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Rosja skutecznie się zmobilizuje, Amerykanie nie odpuszczą i pojawi się presja, by Polska włączyła się w wojnę.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Mobilizacja z 2022 r. nie dała Rosji przełamującej przewagi, a armię powiększała stopniowo przez kolejne lata. Polska nie przystąpiła do wojny, a jej rząd konsekwentnie odmawiał wysłania wojsk na Ukrainę. Warunek autora w zakładanym kształcie się nie spełnił.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Polish PM reiterates that Poland will not send troops to Ukraine, saying they have different role",
+     "url": "https://www.pravda.com.ua/eng/news/2025/09/4/7529389/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W październiku 2022 r. przystąpienie Polski do wojny uważano za skrajnie mało prawdopodobne, a USA wyraźnie unikały bezpośredniego starcia NATO z Rosją.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "4 września 2025 r. premier Tusk powtórzył, że Polska nie planuje wysyłać wojsk na Ukrainę, także po wojnie.",
+      "data": "2025-09-04",
+      "url": "https://www.pravda.com.ua/eng/news/2025/09/4/7529389/",
+      "title": "Polish PM reiterates that Poland will not send troops to Ukraine, saying they have different role"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs6-rozbudowa-polskiego-kompleksu-rozpoznawczo-uderzeniowego": {
+   "person": "jacek-bartosiak",
+   "thesis": "Polska na pewno rozbuduje kompleks rozpoznawczo-uderzeniowy pozwalający razić cele w głębi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Polska zamówiła pociski JASSM-ER o zasięgu około 1000 km (umowa z maja 2024 r. za 735 mln dolarów), a 22 maja 2026 r. do kraju przyleciały pierwsze trzy myśliwce F-35.",
+   "outcomeDate": "2026-05-22",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland and U.S. seal $735M deal on air-to-surface missiles",
+     "url": "https://tvn24.pl/tvn24-news-in-english/poland-signs-735-mln-missile-contract-with-us-st7938152"
+    },
+    {
+     "title": "Poland's first three F-35 fighter jets arrive from US",
+     "url": "https://www.polskieradio.pl/395/7784/Artykul/3690289,poland%E2%80%99s-first-three-f35-fighter-jets-arrive-from-us"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2022 r. trwała wojna, a Polska ogłaszała już wielkie zamówienia zbrojeniowe (m.in. HIMARS, F-35, FA-50) i miała wcześniej kupione pociski JASSM.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W maju 2024 r. Polska i USA podpisały umowę za 735 mln dolarów na pociski JASSM-ER o zasięgu około 1000 km.",
+      "data": "2024-05-28",
+      "url": "https://tvn24.pl/tvn24-news-in-english/poland-signs-735-mln-missile-contract-with-us-st7938152",
+      "title": "Poland and U.S. seal $735M deal on air-to-surface missiles"
+     },
+     {
+      "fakt": "22 maja 2026 r. do Polski przyleciały pierwsze trzy myśliwce F-35.",
+      "data": "2026-05-22",
+      "url": "https://www.polskieradio.pl/395/7784/Artykul/3690289,poland%E2%80%99s-first-three-f35-fighter-jets-arrive-from-us",
+      "title": "Poland's first three F-35 fighter jets arrive from US"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał potrzebę odstraszania Rosji i zakupów za granicą; Polska rozbudowuje te zdolności zakupami w USA."
+    }
+   }
+  },
+  "jbs6-rosja-kleska-albo-uzycie-atomu": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeżeli Rosja nie zmobilizuje się sprawnie i nie przeprowadzi efektywnej ofensywy, to autor nie widzi, jak bez użycia broni jądrowej miałaby zapobiec klęsce i upadkowi państwa.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczyła sytuacji, w której Rosji nie uda się mobilizacja. Tymczasem Rosja jesienią 2022 r. powołała około 300 tys. ludzi i ogłosiła zakończenie mobilizacji 28 października 2022 r., więc ten scenariusz nie został sprawdzony.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "2022 Russian mobilization",
+     "url": "https://en.wikipedia.org/wiki/2022_Russian_mobilization"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja zmobilizowała około 300 tys. ludzi; 28 października 2022 r. Putin ogłosił zakończenie mobilizacji.",
+      "data": "2022-10-28",
+      "url": "https://en.wikipedia.org/wiki/2022_Russian_mobilization",
+      "title": "2022 Russian mobilization"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs6-najwyzej-kilka-uderzen-jadrowych": {
+   "person": "jacek-bartosiak",
+   "thesis": "Gdyby Rosja użyła przeciw Ukrainie broni jądrowej, nie byłaby w stanie zrobić tego wielokrotnie, najwyżej kilka razy, bo doprowadziłoby to do kaskady strategicznej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza mówiła, ile razy Rosja mogłaby uderzyć bronią jądrową, gdyby po nią sięgnęła. Do grudnia 2026 r. nie odnotowano żadnego takiego uderzenia.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Nuclear risk during the Russian invasion of Ukraine",
+     "url": "https://en.wikipedia.org/wiki/Nuclear_risk_during_the_Russian_invasion_of_Ukraine"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W wojnie nie odnotowano użycia broni jądrowej przez Rosję; były tylko groźby.",
+      "data": "2026",
+      "url": "https://en.wikipedia.org/wiki/Nuclear_risk_during_the_Russian_invasion_of_Ukraine",
+      "title": "Nuclear risk during the Russian invasion of Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs6-polska-w-nastepnej-turze-wojny": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeżeli Rosja przegra tę wojnę, ale się nie załamie, to przy następnej turze wielkiej wojny Eurazji Polska może w niej uczestniczyć.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor dopuścił, że w kolejnej odsłonie konfliktu Polska może wziąć udział w wojnie, i sam się nad tym zastanawiał. Nie zapowiedział, że tak się stanie.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jbs6-zly-pokoj-i-dogrywka-za-2-3-lata": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeżeli mocarstwa europejskie przymuszą Ukrainę do krzywego pokoju bez Krymu i Donbasu i Rosjanie odpoczną, będzie jakaś dogrywka za dwa–trzy lata.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem był narzucony Ukrainie pokój bez Krymu i Donbasu. Do grudnia 2026 r. żadnego pokoju nie zawarto, więc nie było też przerwy, po której mogłaby nastąpić dogrywka.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Do 11 grudnia 2026 r. nie było pokoju: wojna trwała, a strony popierały jedynie krótkie świąteczne zawieszenia broni.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
+      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs6-udana-ofensywa-ukraincy-pojda-po-krym": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeżeli ofensywa będzie się Ukraińcom rozwijać tak dobrze jak w październiku 2022 r., to autorowi wydaje się, że pójdą po Krym.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem były dalsze sukcesy ofensywy takie jak jesienią 2022 r. Ukraińska kontrofensywa z 2023 r. zakończyła się niepowodzeniem i nie dotarła nawet do Morza Azowskiego.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "2023 Ukrainian counteroffensive",
+     "url": "https://en.wikipedia.org/wiki/2023_Ukrainian_counteroffensive"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Kontrofensywa rozpoczęta 4 czerwca 2023 r. zakończyła się niepowodzeniem; wojska ukraińskie nie dotarły do Morza Azowskiego ani na Krym.",
+      "data": "2023",
+      "url": "https://en.wikipedia.org/wiki/2023_Ukrainian_counteroffensive",
+      "title": "2023 Ukrainian counteroffensive"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbs6-bez-nord-stream-koniec-wspolpracy-niemiec-z-rosja": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli zniszczone zostaną wszystkie nitki Nord Stream i ustanie transport rosyjskich surowców do Europy Zachodniej, współpraca niemiecko-rosyjska zostanie zamknięta na dobre.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunki się nie spełniły: jedna z czterech nitek (Nord Stream 2, nitka B) nie została rozerwana, a rosyjski gaz skroplony nadal trafiał do Unii, która całkowity zakaz jego importu zaplanowała od początku 2027 r.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Nord Stream pipelines sabotage",
+     "url": "https://en.wikipedia.org/wiki/2022_Nord_Stream_pipeline_sabotage"
+    },
+    {
+     "title": "Russian gas imports: Council gives final greenlight to a stepwise ban",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W październiku 2022 r., po wybuchach, dostawy przez Nord Stream były wstrzymane, a Niemcy deklarowały uniezależnienie od rosyjskich surowców. Nie było pewne, czy to zerwanie trwałe.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Uszkodzone zostały trzy z czterech nitek gazociągów; nitka B Nord Stream 2 nie została rozerwana.",
+      "data": "2022-09-26",
+      "url": "https://en.wikipedia.org/wiki/2022_Nord_Stream_pipeline_sabotage",
+      "title": "Nord Stream pipelines sabotage"
+     },
+     {
+      "fakt": "26 stycznia 2026 r. Rada UE zatwierdziła stopniowy zakaz importu rosyjskiego gazu; pełny zakaz LNG ma obowiązywać od początku 2027 r.",
+      "data": "2026-01-26",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en",
+      "title": "Russian gas imports: Council gives final greenlight to a stepwise ban"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}
