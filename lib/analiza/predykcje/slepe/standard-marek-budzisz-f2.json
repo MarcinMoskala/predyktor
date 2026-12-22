@@ -1,0 +1,862 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "kw-td-problemy-wewnetrzne-panstw-afrykanskich",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jd-usa-biden-prawa-czlowieka-kloptem-dla-pis",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "mbs2-lukaszenka-porozumie-sie-z-moskwa": {
+   "person": "marek-budzisz",
+   "thesis": "Łukaszenka będzie musiał porozumieć się z Moskwą, płacąc za to odejściem albo, co bardziej prawdopodobne, znaczną faktyczną rezygnacją z uprawnień związanych z suwerennością.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Łukaszenka utrzymał władzę, ale wyraźnie uzależnił Białoruś od Rosji: w 2022 r. rosyjskie wojska uderzyły na Ukrainę z jej terytorium, w 2023 r. uzgodniono rozmieszczenie rosyjskiej broni jądrowej pod kontrolą Moskwy, a w 2024 r. podpisano umowę pozwalającą Rosji interweniować w razie zagrożenia porządku konstytucyjnego. Państwo formalnie pozostało niepodległe i nie doszło do jego wcielenia do Rosji.",
+   "outcomeDate": "2022",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarus votes to give up non-nuclear status",
+     "url": "https://www.aljazeera.com/news/2022/2/27/belarus-holds-referendum-to-renounce-non-nuclear-status"
+    },
+    {
+     "title": "Russia signs deal to deploy tactical nuclear weapons in Belarus",
+     "url": "https://www.aljazeera.com/news/2023/5/25/russia-signs-deal-to-deploy-tactical-nuclear-weapons-in-belarus"
+    },
+    {
+     "title": "Security above all: A revised Belarus–Russia alliance",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2024-12-09/security-above-all-a-revised-belarus-russia-alliance"
+    },
+    {
+     "title": "Belarus's Progressing Economic Dependence on Russia and Its Implications",
+     "url": "https://freepolicybriefs.org/2024/10/21/economic-dependence/"
+    }
+   ],
+   "prior": 0.5,
+   "priorConfidence": "srednia",
+   "priorContext": "W lipcu 2020 r., przed wyborami prezydenckimi, Mińsk był w sporze z Moskwą o ceny surowców i pogłębioną integrację, a Łukaszenka od lat skutecznie opierał się oddawaniu suwerenności. Gospodarka słabła i rosła mobilizacja opozycji, więc dalsze uzależnienie od Rosji było realne, lecz nieprzesądzone.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjskie wojska sprowadzone na Białoruś pod pretekstem ćwiczeń weszły z jej terytorium na Ukrainę; 27 lutego 2022 r. referendum zniosło bezatomowy status kraju.",
+      "data": "2022-02-27",
+      "url": "https://www.aljazeera.com/news/2022/2/27/belarus-holds-referendum-to-renounce-non-nuclear-status",
+      "title": "Belarus votes to give up non-nuclear status"
+     },
+     {
+      "fakt": "Rosja i Białoruś podpisały umowę o rozmieszczeniu na Białorusi rosyjskiej taktycznej broni jądrowej; kontrolę i decyzję o jej użyciu zachowuje Moskwa.",
+      "data": "2023-05-25",
+      "url": "https://www.aljazeera.com/news/2023/5/25/russia-signs-deal-to-deploy-tactical-nuclear-weapons-in-belarus",
+      "title": "Russia signs deal to deploy tactical nuclear weapons in Belarus"
+     },
+     {
+      "fakt": "6 grudnia 2024 r. w Mińsku podpisano umowę o gwarancjach bezpieczeństwa, która daje Rosji podstawę do interwencji przy zagrożeniu porządku konstytucyjnego Białorusi.",
+      "data": "2024-12-06",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2024-12-09/security-above-all-a-revised-belarus-russia-alliance",
+      "title": "Security above all: A revised Belarus–Russia alliance"
+     },
+     {
+      "fakt": "Udział Rosji w białoruskim eksporcie wzrósł z około 35–40% przed 2022 r. do około 60–65%.",
+      "data": "2024-10-21",
+      "url": "https://freepolicybriefs.org/2024/10/21/economic-dependence/",
+      "title": "Belarus's Progressing Economic Dependence on Russia and Its Implications"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał pogarszającą się gospodarkę, twardą politykę Rosji i brak możliwości gry z Zachodem; uzależnienie nastąpiło, ale przełomem okazały się protesty po wyborach w sierpniu 2020 r., ich tłumienie i zerwanie z Zachodem."
+    }
+   }
+  },
+  "mbs2-wybory-2020-nie-koncza-ery-lukaszenki": {
+   "person": "marek-budzisz",
+   "thesis": "Wybory 9 sierpnia 2020 r. nie zakończą epoki politycznej Łukaszenki na Białorusi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Łukaszenka mimo masowych protestów utrzymał władzę po wyborach z sierpnia 2020 r. W marcu 2025 r. został zaprzysiężony na kolejną, siódmą kadencję.",
+   "outcomeDate": "2025-03-25",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'",
+     "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lipcu 2020 r. Łukaszenka kontrolował aparat siłowy i liczenie głosów, a czołowych rywali aresztowano lub nie dopuszczono do startu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Łukaszenka został zaprzysiężony na kolejną kadencję prezydencką.",
+      "data": "2025-03-25",
+      "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future",
+      "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs2-wybory-za-lukaszenki-nieuczciwe": {
+   "person": "marek-budzisz",
+   "thesis": "Za rządów Łukaszenki wybory nie będą uczciwe, a walka opozycji o zmianę władzy będzie długim marszem, o ile nie zajdzie coś nieprzewidywalnego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Protesty po wyborach z sierpnia 2020 r. nie odsunęły Łukaszenki od władzy. W styczniu 2025 r. ogłoszono, że zdobył 86,82% głosów; UE uznała głosowanie za ani wolne, ani uczciwe, a przeciwnicy władzy pozostawali w więzieniach lub na emigracji.",
+   "outcomeDate": "2025-01-27",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Lukashenko wins 7th term in Belarus presidential election that the opposition calls a farce",
+     "url": "https://www.pbs.org/newshour/amp/world/lukashenko-set-to-win-a-7th-term-in-belarus-presidential-election-that-the-opposition-calls-a-farce"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lipcu 2020 r. trwała mobilizacja wokół Cichanouskiej, a władze usunęły z wyścigu głównych rywali; fałszerstwa były powszechnie oczekiwane, choć skala późniejszych protestów była niepewna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Łukaszenka ogłosił zwycięstwo z 86,82% głosów; UE uznała wybory za ani wolne, ani uczciwe, czołowi oponenci byli uwięzieni lub na emigracji, a po protestach 2020 r. zatrzymano ponad 65 tys. osób.",
+      "data": "2025-01-27",
+      "url": "https://www.pbs.org/newshour/amp/world/lukashenko-set-to-win-a-7th-term-in-belarus-presidential-election-that-the-opposition-calls-a-farce",
+      "title": "Lukashenko wins 7th term in Belarus presidential election that the opposition calls a farce"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs2-bialorus-nie-wejdzie-nagle-do-rosji": {
+   "person": "marek-budzisz",
+   "thesis": "Białoruś nie stanie się z dnia na dzień częścią Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Białoruś nie została włączona do Rosji. W marcu 2025 r. Łukaszenka został zaprzysiężony jako prezydent osobnego państwa, choć oba kraje zacieśniły związki wojskowe i gospodarcze.",
+   "outcomeDate": "2025-03-25",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'",
+     "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2019 r. trwały negocjacje o pogłębieniu Państwa Związkowego i spekulacje o zjednoczeniu, ale Łukaszenka otwarcie je odrzucał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Łukaszenka został zaprzysiężony na kolejną kadencję jako prezydent Białorusi.",
+      "data": "2025-03-25",
+      "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future",
+      "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Mińsk potrafi prowadzić grę z Moskwą i podkreśla niezależność; wchłonięcia nie było, choć zależność od Rosji wzrosła."
+    }
+   }
+  },
+  "mbs2-brak-rozejmu-po-4-marca-2022": {
+   "person": "marek-budzisz",
+   "thesis": "W najbliższym czasie po 4 marca 2022 r. nie dojdzie do zawieszenia broni między Rosją a Ukrainą.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2022 r. nie zawarto żadnego zawieszenia broni. Pierwsze krótkie rozejmy były jednostronne i ogłaszane przez Kreml (36 godzin w styczniu 2023 r.), a walki trwają do dziś.",
+   "outcomeDate": "2023-01-05",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "A handful of attempts at a ceasefire in Russia's war in Ukraine have proven futile",
+     "url": "https://www.yahoo.com/news/articles/handful-attempts-ceasefire-russias-war-155336625.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku marca 2022 r. trwały pierwsze rozmowy delegacji, ale stanowiska były bardzo odległe i szybkiego zawieszenia broni raczej nie oczekiwano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zestawienie prób rozejmu wymienia jako pierwszą w tym okresie jednostronną 36-godzinną przerwę ogłoszoną przez Putina 5 stycznia 2023 r., której Kijów nie przyjął; kolejne próby w latach 2025–2026 były krótkie lub częściowe.",
+      "data": "2026-01-30",
+      "url": "https://www.yahoo.com/news/articles/handful-attempts-ceasefire-russias-war-155336625.html",
+      "title": "A handful of attempts at a ceasefire in Russia's war in Ukraine have proven futile"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na zbyt dużą rozbieżność warunków obu stron, co potwierdził brak porozumienia."
+    }
+   }
+  },
+  "mbs2-wojna-brutalniejsza-i-dluzsza": {
+   "person": "marek-budzisz",
+   "thesis": "Wojna na Ukrainie będzie coraz brutalniejsza i będzie się przedłużać.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wojna trwa już prawie pięć lat. Według ONZ pierwsze dziesięć miesięcy 2026 r. przyniosło więcej ofiar cywilnych niż cały 2025 r., a od 2022 r. zginęło prawie 18 tys. cywilów.",
+   "outcomeDate": "2026-11-17",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine: Civilian casualties in 2026 already far exceed previous years' tolls",
+     "url": "https://news.un.org/en/story/2026/11/1168828"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku marca 2022 r. rosyjski atak utknął pod Kijowem i nasilał się ostrzał miast; wielu obserwatorów spodziewało się brutalizacji, mniej pewne było, jak długo potrwa wojna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pierwsze dziesięć miesięcy 2026 r. przyniosło więcej zabitych cywilów niż cały 2025 r.; od lutego 2022 r. zginęło prawie 18 tys., a rannych zostało prawie 58 tys. cywilów.",
+      "data": "2026-11-17",
+      "url": "https://news.un.org/en/story/2026/11/1168828",
+      "title": "Ukraine: Civilian casualties in 2026 already far exceed previous years' tolls"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na przerzucanie przez Rosję nowych oddziałów i brak zbliżenia stanowisk, a wojna faktycznie się przeciągnęła."
+    }
+   }
+  },
+  "mbs2-brak-rychlego-rozwiazania-rosja-zwieksza-sily": {
+   "person": "marek-budzisz",
+   "thesis": "Nie będzie rychłego politycznego rozwiązania konfliktu; Rosja będzie kontynuować działania i zwiększać zaangażowanie wojskowe na Ukrainie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wojna nie skończyła się szybko: w maju 2022 r. rozmowy zawieszono, a 21 września 2022 r. Putin ogłosił częściową mobilizację około 300 tys. rezerwistów.",
+   "outcomeDate": "2022-09-21",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine and Russia suspend peace talks",
+     "url": "https://novayagazeta.eu/amp/articles/2022/05/17/ukraine-and-russia-suspend-peace-talks-news"
+    },
+    {
+     "title": "Putin orders partial call-up of reservists, first since World War II",
+     "url": "https://www.pbs.org/newshour/world/putin-orders-partial-call-up-of-reservists-first-since-world-war-ii"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "4 marca 2022 r. rosyjskie natarcie grzęzło, a pierwsze rundy rozmów na Białorusi nie przyniosły porozumienia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 maja 2022 r. poinformowano o zawieszeniu rozmów pokojowych Ukrainy i Rosji.",
+      "data": "2022-05-17",
+      "url": "https://novayagazeta.eu/amp/articles/2022/05/17/ukraine-and-russia-suspend-peace-talks-news",
+      "title": "Ukraine and Russia suspend peace talks"
+     },
+     {
+      "fakt": "21 września 2022 r. Putin ogłosił pierwszą od II wojny światowej częściową mobilizację rezerwistów.",
+      "data": "2022-09-21",
+      "url": "https://www.pbs.org/newshour/world/putin-orders-partial-call-up-of-reservists-first-since-world-war-ii",
+      "title": "Putin orders partial call-up of reservists, first since World War II"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs2-dostawy-broni-zmienia-uklad-sil": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli Ukraina utrzyma zaopatrzenie i zachodnie dostawy nie zmaleją, układ sił na froncie zacznie się powoli zmieniać na niekorzyść Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ukraina utrzymała zaopatrzenie z Zachodu, a jesienią 2022 r. przeszła do kontrofensywy: odbiła dużą część obwodu charkowskiego, a 11 listopada 2022 r. wyzwoliła Chersoń.",
+   "outcomeDate": "2022-11-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Mapping Ukraine's counteroffensive",
+     "url": "https://www.aljazeera.com/news/longform/2022/10/14/mapping-one-month-of-ukraines-counteroffensive"
+    },
+    {
+     "title": "2022 Kherson counteroffensive",
+     "url": "https://en.wikipedia.org/wiki/2022_Kherson_counteroffensive"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku marca 2022 r. Rosja wciąż nacierała na wielu kierunkach; choć opór Ukrainy zaskoczył, wielu ekspertów spodziewało się, że przewaga Rosji w końcu przeważy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2022 r. Ukraina odzyskała według Zełenskiego ok. 6000 km², w tym ponad 3000 km² w obwodzie charkowskim w niecały tydzień.",
+      "data": "2022-10-14",
+      "url": "https://www.aljazeera.com/news/longform/2022/10/14/mapping-one-month-of-ukraines-counteroffensive",
+      "title": "Mapping Ukraine's counteroffensive"
+     },
+     {
+      "fakt": "Wojska ukraińskie weszły do Chersonia 11 listopada 2022 r. po rosyjskim wycofaniu z prawego brzegu Dniepru.",
+      "data": "2022-11-11",
+      "url": "https://en.wikipedia.org/wiki/2022_Kherson_counteroffensive",
+      "title": "2022 Kherson counteroffensive"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na utrzymane zaopatrzenie i dostawy broni jako czynnik zmieniający układ sił, co potwierdziły jesienne kontrofensywy."
+    }
+   }
+  },
+  "mbs2-czolgi-zostana-z-bezzalogowcami": {
+   "person": "marek-budzisz",
+   "thesis": "Czołgi i transportery opancerzone nie znikną z pola walki, lecz będą walczyły inaczej, zintegrowane z systemami bezzałogowymi.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "We wrześniu 2026 r. analiza z West Point, opisana przez Stars and Stripes, wskazywała, że broń pancerna pozostaje potrzebna, ale musi zmienić sposób działania w otoczeniu dronów. Teza nie ma terminu, a przebudowa wojsk pancernych dopiero trwa.",
+   "outcomeDate": null,
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "The tank isn't dead, but its old battlefield playbook may be",
+     "url": "https://www.stripes.com/branches/army/2026-09-03/army-tank-future-relevance-ukraine-22740786.html"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lipcu 2025 r. drony niszczyły na Ukrainie wiele czołgów, ale większość armii nadal je zamawiała i uczyła się łączyć z bezzałogowcami.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Opublikowany w sierpniu 2026 r. raport Modern War Institute stwierdza, że drony utrudniają działanie czołgów, a armia USA inwestuje w drony i obronę przeciwlotniczą, aby broń pancerna mogła działać inaczej.",
+      "data": "2026-09-03",
+      "url": "https://www.stripes.com/branches/army/2026-09-03/army-tank-future-relevance-ukraine-22740786.html",
+      "title": "The tank isn't dead, but its old battlefield playbook may be"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał potrzebę włączenia czołgów w system świadomości sytuacyjnej i bezzałogowców; dyskusja i doświadczenia z Ukrainy idą w tym kierunku."
+    }
+   }
+  },
+  "mbs2-rozmowy-z-niemcami-nie-koncza-atakow": {
+   "person": "marek-budzisz",
+   "thesis": "Rozmowy Białorusi i Rosji z Niemcami o rozwiązaniu kryzysu nie oznaczają, że ataki przeciwko Polsce ustaną.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ataki na granicy nie ustały po rozmowach z listopada 2021 r. W maju 2024 r. migrant ugodził nożem przez barierę polskiego żołnierza, który zmarł 6 czerwca 2024 r.",
+   "outcomeDate": "2024-06-06",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Polish soldier dies after being stabbed at Belarus border",
+     "url": "https://www.voanews.com/amp/polish-soldier-dies-after-being-stabbed-at-belarus-border-/7646031.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "18 listopada 2021 r., tuż po telefonach Merkel do Łukaszenki i starciach w Kuźnicy, kryzys był w szczytowej fazie i mało kto spodziewał się jego szybkiego końca.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Polski żołnierz zmarł po ugodzeniu nożem przez migranta próbującego przekroczyć granicę z Białorusi; presja na granicy trwa od 2021 r.",
+      "data": "2024-06-06",
+      "url": "https://www.voanews.com/amp/polish-soldier-dies-after-being-stabbed-at-belarus-border-/7646031.html",
+      "title": "Polish soldier dies after being stabbed at Belarus border"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Wschód rozmawia z Niemcami, a jednocześnie eskaluje wobec Polski; kryzys graniczny rzeczywiście trwał mimo kontaktów z Berlinem."
+    }
+   }
+  },
+  "mbs2-lukaszenka-nie-ustapi-bez-presji": {
+   "person": "marek-budzisz",
+   "thesis": "Bez wsparcia Niemiec i unijnych sankcji Łukaszenka raczej nie zrezygnuje długofalowo z działań na granicy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Przewidywanie dotyczyło sytuacji, w której Polska zostałaby sama. Tak się nie stało: już w listopadzie 2021 r. Unia rozszerzyła sankcje wobec Białorusi o osoby i firmy wykorzystujące migrantów, więc nie da się sprawdzić, co byłoby bez tego wsparcia.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "EU expands sanctions against Belarus to include airlines amid mounting tensions",
+     "url": "https://www.pbs.org/newshour/world/eu-expands-sanctions-against-belarus-to-include-airlines-amid-mounting-tensions"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W listopadzie 2021 r. kryzys na granicy był w szczycie, Merkel rozmawiała z Łukaszenką, a UE przygotowywała kolejne sankcje.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "UE uzgodniła sankcje wymierzone m.in. w linie lotnicze i biura podróży przewożące migrantów na granicę białoruską.",
+      "data": "2021-11-15",
+      "url": "https://www.pbs.org/newshour/world/eu-expands-sanctions-against-belarus-to-include-airlines-amid-mounting-tensions",
+      "title": "EU expands sanctions against Belarus to include airlines amid mounting tensions"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs2-granica-z-bialorusia-zmieniona-na-stale": {
+   "person": "marek-budzisz",
+   "thesis": "Granica polsko-białoruska nigdy nie będzie już taka jak przed sierpniem 2021 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Granica zmieniła się trwale: w 2025 r. w ramach Tarczy Wschód zabezpieczono 60 km wschodniej granicy, a na 2026 r. zaplanowano kolejne 200 km. Przejście w Kuźnicy, zamknięte w 2021 r., otwarto dopiero w listopadzie 2025 r.",
+   "outcomeDate": "2025",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland steps up border fortifications under 'Eastern Shield' plan",
+     "url": "https://www.polskieradio.pl/395/7784/Artykul/3639277,poland-steps-up-border-fortifications-under-%E2%80%98eastern-shield%E2%80%99-plan"
+    },
+    {
+     "title": "Poland reopens 2 border crossings with Belarus after their years-long closure",
+     "url": "https://kyivindependent.com/poland-reopens-2-border-crossings-with-belarus-citing-business-security-grounds"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2021 r. trwały szturmy migrantów, przy granicy stały tysiące żołnierzy, a Sejm przyjął już ustawę o budowie zapory.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W ramach Tarczy Wschód w 2025 r. zabezpieczono 60 km granicy wschodniej, a na 2026 r. zaplanowano 200 km, w tym zapory przeciwczołgowe i systemy rozpoznania.",
+      "data": "2026-01-26",
+      "url": "https://www.polskieradio.pl/395/7784/Artykul/3639277,poland-steps-up-border-fortifications-under-%E2%80%98eastern-shield%E2%80%99-plan",
+      "title": "Poland steps up border fortifications under 'Eastern Shield' plan"
+     },
+     {
+      "fakt": "Przejście w Kuźnicy, zamknięte w 2021 r., i przejście w Bobrownikach otwarto ponownie dopiero w listopadzie 2025 r.",
+      "data": "2025-11-17",
+      "url": "https://kyivindependent.com/poland-reopens-2-border-crossings-with-belarus-citing-business-security-grounds",
+      "title": "Poland reopens 2 border crossings with Belarus after their years-long closure"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs2-kampania-historyczna-nie-zapowiada-agresji": {
+   "person": "marek-budzisz",
+   "thesis": "Rosyjska kampania historyczna przeciw Polsce nie jest na razie przygotowaniem nowej agresji militarnej na Polskę, Mołdawię ani inny kraj regionu, lecz próbą rozbicia sojuszu utrzymującego sankcje.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2020 r. Rosja nie zaatakowała Polski ani Mołdawii; w listopadzie 2020 r. spór z Mołdawią dotyczył obecności rosyjskich wojsk w Naddniestrzu, które stacjonowały tam już wcześniej. Pełnoskalowa inwazja na Ukrainę nastąpiła dopiero w lutym 2022 r., ponad dwa lata po wypowiedzi.",
+   "outcomeDate": "2020-12-31",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Pull Russian Troops Out of Moldova, New President Says",
+     "url": "https://www.themoscowtimes.com/2020/11/30/pull-russian-troops-out-of-moldova-new-president-says-a72184/pdf"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec 2019 r. trwały rozmowy w formacie normandzkim (szczyt w Paryżu) i mało kto spodziewał się w najbliższym czasie nowej rosyjskiej agresji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2020 r. prezydent elekt Mołdawii domagała się wycofania rosyjskich wojsk z Naddniestrza; chodziło o wojska już tam stacjonujące, nie o nowy atak.",
+      "data": "2020-11-30",
+      "url": "https://www.themoscowtimes.com/2020/11/30/pull-russian-troops-out-of-moldova-new-president-says-a72184/pdf",
+      "title": "Pull Russian Troops Out of Moldova, New President Says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs2-kampania-przeciw-polsce-do-9-maja": {
+   "person": "marek-budzisz",
+   "thesis": "Do 9 maja 2020 r. Rosja będzie prowadzić powtarzającą się, wielogłosową kampanię, m.in. z wybiórczym ujawnianiem dokumentów, dyskredytującą Polskę i Europę Środkową, a wybielającą Rosję.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W styczniu 2020 r. rosyjskie ministerstwo obrony opublikowało wybrane odtajnione dokumenty o Warszawie z lat 1944–1945, oskarżając polskie podziemie o zbrodnie. W czerwcu 2020 r. Putin w obszernym artykule obarczył polskich przywódców częścią winy za wybuch wojny.",
+   "outcomeDate": "2020-01-17",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Information from the Institute of National Remembrance on documents published by the Ministry of Defense",
+     "url": "https://eng.ipn.gov.pl/en/news/3543,Information-from-the-Institute-of-National-Remembrance-on-documents-published-by.html"
+    },
+    {
+     "title": "The statement of the Institute of National Remembrance in relation to the article by President Putin",
+     "url": "https://www.gov.pl/web/unitedkingdom/the-statement-of-the-institute-of-national-remembrance-in-relation-to-the-article-by-president-putin"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec grudnia 2019 r. Putin kilkakrotnie publicznie atakował przedwojenną Polskę, więc dalszy ciąg kampanii przed 75. rocznicą był powszechnie oczekiwany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 stycznia 2020 r. rosyjskie ministerstwo obrony opublikowało wybrane dokumenty o wkroczeniu Armii Czerwonej do Warszawy; IPN uznał wybór za tendencyjny, przedstawiający AK jako bandytów i pomijający zbrodnie sowieckie.",
+      "data": "2020-01-18",
+      "url": "https://eng.ipn.gov.pl/en/news/3543,Information-from-the-Institute-of-National-Remembrance-on-documents-published-by.html",
+      "title": "Information from the Institute of National Remembrance on documents published by the Ministry of Defense"
+     },
+     {
+      "fakt": "IPN odpowiedział na artykuł Putina z czerwca 2020 r. o 75. rocznicy zakończenia wojny, w którym pojawiły się zarzuty wobec Polski.",
+      "data": "2020-06-24",
+      "url": "https://www.gov.pl/web/unitedkingdom/the-statement-of-the-institute-of-national-remembrance-in-relation-to-the-article-by-president-putin",
+      "title": "The statement of the Institute of National Remembrance in relation to the article by President Putin"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał zbliżające się rocznice i plany Putina wobec obchodów 9 maja; kampania historyczna wokół tych dat faktycznie miała miejsce."
+    }
+   }
+  },
+  "mbs2-grozba-wojny-z-rosja-w-3-5-lat": {
+   "person": "marek-budzisz",
+   "thesis": "Polsce realnie grozi wojna z Rosją w perspektywie trzech, a może pięciu lat.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Była to przestroga, że wojna Rosji z Polską jest realnym zagrożeniem w ciągu 3–5 lat i że trzeba się do niej przygotować. Nie padła zapowiedź, że do tej wojny na pewno albo prawdopodobnie dojdzie.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "mbs2-zawieszenie-broni-przyniesie-powtorke-z-polska": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli wojna na Ukrainie zakończy się nierozstrzygniętym zawieszeniem broni, należy się liczyć z powtórką, w której celem rosyjskiej agresji będzie także Polska.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy tego, co stanie się po nierozstrzygniętym zawieszeniu broni na Ukrainie. Do grudnia 2026 r. wojna się nie skończyła, a uzgodniono jedynie krótkie świąteczne przerwy w walkach.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming",
+     "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
+    },
+    {
+     "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na 18 grudnia 2026 uzgodnione były tylko krótkie świąteczne przerwy w walkach; Rosja wcześniej wielokrotnie odrzucała pełne zawieszenie broni.",
+      "data": "2026-12-18",
+      "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/",
+      "title": "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming"
+     },
+     {
+      "fakt": "Putin zgodził się jedynie na tymczasowe świąteczne zawieszenia ognia, a wojna trwa piąty rok.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
+      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs2-trudna-droga-ukrainy-do-ue": {
+   "person": "marek-budzisz",
+   "thesis": "Droga Ukrainy do Unii Europejskiej nie będzie prosta, łatwa ani szybka, głównie z powodu interesów Francji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W grudniu 2026 r., cztery i pół roku po wypowiedzi, Ukraina wciąż negocjuje członkostwo, a otwieranie rozdziałów latami blokowały Węgry. Francja zgłaszała zastrzeżenia m.in. do części rolnej, ale nie była główną przeszkodą.",
+   "outcomeDate": "2026-12-17",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Ukraine and Moldova inch toward opening all EU negotiation clusters",
+     "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W połowie czerwca 2022 r. spodziewano się nadania Ukrainie statusu kandydata, ale powszechnie mówiono, że członkostwo zajmie wiele lat; Macron mówił nawet o dekadach.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Unia dopiero kończyła otwierać ostatnie klastry negocjacji z Ukrainą; przez lata blokowały to Węgry, a Francja i kilka innych państw zgłaszały zastrzeżenia do klastra rolnego, które Francja wycofała po zaostrzeniu zabezpieczeń.",
+      "data": "2026-12-17",
+      "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters",
+      "title": "Ukraine and Moldova inch toward opening all EU negotiation clusters"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał Francję działającą także rękami innych państw, a fakty pokazują przede wszystkim weto Węgier przy drugorzędnych zastrzeżeniach Francji."
+    }
+   }
+  },
+  "mbs2-rosja-szybciej-odbuduje-wojsko": {
+   "person": "marek-budzisz",
+   "thesis": "Po wojnie Rosja będzie w stanie szybciej niż Ukraina odbudować swój potencjał wojskowy.",
+   "outcome": "otwarta",
+   "outcomeNote": "Wojna w grudniu 2026 r. wciąż trwa, więc powojennej odbudowy obu armii nie da się jeszcze porównać. Rosja wydaje na wojsko bardzo dużo: w 2026 r. ok. 18,6 bln rubli, czyli ok. 8% PKB.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "The Rising Cost of Russia's War: Moscow Overshoots Its 2026 Military Budget by 54%",
+     "url": "https://armyinform.com.ua/en/2026/12/18/the-rising-cost-of-russias-war-moscow-overshoots-its-2026-military-budget-by-54/"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2022 r. Rosja miała wielokrotnie większą gospodarkę i przemysł zbrojeniowy od Ukrainy, która była silnie zniszczona i zależna od pomocy Zachodu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjskie wydatki wojskowe w 2026 r. mają sięgnąć 18,6 bln rubli (ok. 223 mld dolarów), o 54% ponad plan, czyli ok. 8% PKB.",
+      "data": "2026-12-18",
+      "url": "https://armyinform.com.ua/en/2026/12/18/the-rising-cost-of-russias-war-moscow-overshoots-its-2026-military-budget-by-54/",
+      "title": "The Rising Cost of Russia's War: Moscow Overshoots Its 2026 Military Budget by 54%"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs2-brak-szybkiego-przelomu-w-rokowaniach": {
+   "person": "marek-budzisz",
+   "thesis": "W rokowaniach rosyjsko-ukraińskich nie należy oczekiwać szybkiego przełomu; porozumienie pozostaje odległe.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przełomu nie było. 17 maja 2022 r. obie strony mówiły o zawieszeniu rozmów, a porozumienia pokojowego nie ma także w grudniu 2026 r.",
+   "outcomeDate": "2022-05-17",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine and Russia suspend peace talks",
+     "url": "https://novayagazeta.eu/amp/articles/2022/05/17/ukraine-and-russia-suspend-peace-talks-news"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku kwietnia 2022 r. po rozmowach w Stambule pojawiały się nadzieje, ale ujawnienie zbrodni w Buczy i rozbieżne żądania czyniły szybkie porozumienie mało prawdopodobnym.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 maja 2022 r. poinformowano o zawieszeniu rozmów pokojowych Ukrainy i Rosji.",
+      "data": "2022-05-17",
+      "url": "https://novayagazeta.eu/amp/articles/2022/05/17/ukraine-and-russia-suspend-peace-talks-news",
+      "title": "Ukraine and Russia suspend peace talks"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że obie strony wierzą w wojskowe zwycięstwo i inaczej oceniają sytuację; rozmowy rzeczywiście utknęły, a walki trwały."
+    }
+   }
+  },
+  "mbs2-po-zamrozeniu-strony-szykuja-dogrywke": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli konflikt zostanie zamrożony lub dojdzie do kompromisu, obie strony będą odbudowywać potencjał wojskowy, przygotowując się na dogrywkę.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zakłada zamrożenie wojny albo kompromis między Rosją i Ukrainą. Do grudnia 2026 r. nie doszło do żadnego z nich; uzgodniono tylko krótkie świąteczne zawieszenia ognia.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming",
+     "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
+    },
+    {
+     "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na 18 grudnia 2026 uzgodnione były tylko krótkie świąteczne przerwy w walkach; Rosja wcześniej wielokrotnie odrzucała pełne zawieszenie broni.",
+      "data": "2026-12-18",
+      "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/",
+      "title": "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming"
+     },
+     {
+      "fakt": "Putin zgodził się jedynie na tymczasowe świąteczne zawieszenia ognia, a wojna trwa piąty rok.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
+      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs2-konflikt-rosja-polska-predzej-czy-pozniej": {
+   "person": "marek-budzisz",
+   "thesis": "Prędzej czy później dojdzie do zbrojnego starcia Rosji i Polski.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. nie doszło do zbrojnego konfliktu Rosji z Polską. Napięcie jednak rosło: we wrześniu 2025 r. nad Polską zestrzelono rosyjskie drony, a 20 listopada 2026 r. na terytorium Polski spadły rosyjskie pociski; termin przepowiedni nie jest określony.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "NATO Downs Russian Drones over Poland",
+     "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland"
+    },
+    {
+     "title": "Russian missiles hit Poland: What happened, and could NATO respond?",
+     "url": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond"
+    }
+   ],
+   "prior": 0.12,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2022 r. bezpośrednie starcie Rosji z państwem NATO uważano za mało prawdopodobne, mimo głębokiego kryzysu po inwazji na Ukrainę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 września 2025 r. polskie i sojusznicze samoloty zestrzeliły rosyjskie drony nad Polską; Polska uruchomiła konsultacje z art. 4.",
+      "data": "2025-09-10",
+      "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland",
+      "title": "NATO Downs Russian Drones over Poland"
+     },
+     {
+      "fakt": "20 listopada 2026 r. dwa rosyjskie pociski i dron spadły w południowo-wschodniej Polsce bez ofiar; nie uruchomiono art. 5.",
+      "data": "2026-11-20",
+      "url": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond",
+      "title": "Russian missiles hit Poland: What happened, and could NATO respond?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs2-brak-spektakularnego-zblizenia-usa-rosja": {
+   "person": "marek-budzisz",
+   "thesis": "W najbliższych latach nie dojdzie do spektakularnego zbliżenia USA i Rosji na miarę otwarcia Kissingera i Nixona wobec Chin.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Takiego przełomu nie było. Szczyt Trumpa z Putinem na Alasce w sierpniu 2025 r. skończył się bez porozumienia, a w maju 2026 r. Rosja wciąż demonstrowała bliskie związki z Chinami.",
+   "outcomeDate": "2026-05-20",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "'No deal' at Trump-Putin meeting: Key takeaways from Alaska summit",
+     "url": "https://aljazeera.com/news/2025/8/16/no-deal-at-trump-putin-meeting-key-takeaways-from-alaska-summit"
+    },
+    {
+     "title": "China, Russia offer veiled US critique during Putin visit",
+     "url": "https://www.semafor.com/article/05/20/2026/china-russia-offer-veiled-us-critique-during-putin-visit"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2020 r. stosunki USA–Rosja były złe, obowiązywały sankcje, a w Kongresie panowała ponadpartyjna niechęć do Rosji; o „odwróconym Kissingerze” mówiono głównie jako o koncepcji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Spotkanie Trumpa i Putina w Anchorage 15 sierpnia 2025 r. trwało niespełna trzy godziny i nie przyniosło porozumienia.",
+      "data": "2025-08-16",
+      "url": "https://aljazeera.com/news/2025/8/16/no-deal-at-trump-putin-meeting-key-takeaways-from-alaska-summit",
+      "title": "'No deal' at Trump-Putin meeting: Key takeaways from Alaska summit"
+     },
+     {
+      "fakt": "20 maja 2026 r. Xi Jinping przyjął Putina w Pekinie, a oba państwa w zawoalowany sposób krytykowały politykę USA.",
+      "data": "2026-05-20",
+      "url": "https://www.semafor.com/article/05/20/2026/china-russia-offer-veiled-us-critique-during-putin-visit",
+      "title": "China, Russia offer veiled US critique during Putin visit"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

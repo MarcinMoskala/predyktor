@@ -1,0 +1,994 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "kw-td-opor-wobec-reform-we-francji",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-budowa-chlonnego-rynku-w-chinach",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "lss1-prawa-czlowieka-napiecia-ue-chiny": {
+   "person": "leszek-sykulski",
+   "thesis": "Kwestia praw człowieka i promowania wartości będzie wywoływać napięcia w relacjach UE z Chinami.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Prawa człowieka były stałym źródłem sporów: 25. szczyt UE–Chiny w lipcu 2025 r. UE wykorzystała, by ponownie wyrazić głębokie zaniepokojenie Sinciangiem, Tybetem i Hongkongiem.",
+   "outcomeDate": "2025-07-24",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "25th EU-China summit - EU press release",
+     "url": "https://www.eeas.europa.eu/delegations/china/25th-eu-china-summit-eu-press-release_en"
+    },
+    {
+     "title": "EU and China agree to take action on climate change and nothing else at tense summit",
+     "url": "https://www.pbs.org/newshour/world/eu-and-china-agree-to-take-action-on-climate-change-and-nothing-else-at-tense-summit"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "We wrześniu 2021 r. obowiązywały wzajemne sankcje UE i Chin w sprawie Sinciangu, a Parlament Europejski wstrzymał ratyfikację umowy inwestycyjnej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na szczycie UE–Chiny 24 lipca 2025 r. UE powtórzyła głębokie zaniepokojenie prawami człowieka w Sinciangu i Tybecie oraz ograniczaniem swobód w Hongkongu.",
+      "data": "2025-07-24",
+      "url": "https://www.eeas.europa.eu/delegations/china/25th-eu-china-summit-eu-press-release_en",
+      "title": "25th EU-China summit - EU press release"
+     },
+     {
+      "fakt": "Szczyt był napięty, a jedynym istotnym wynikiem było wspólne oświadczenie klimatyczne.",
+      "data": "2025-07-24",
+      "url": "https://www.pbs.org/newshour/world/eu-and-china-agree-to-take-action-on-climate-change-and-nothing-else-at-tense-summit",
+      "title": "EU and China agree to take action on climate change and nothing else at tense summit"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na podkreślanie wartości i praw człowieka w strategii UE, i UE rzeczywiście konsekwentnie podnosiła te sprawy."
+    }
+   }
+  },
+  "lss1-li-keqiang-przejdzie-na-emeryture": {
+   "person": "leszek-sykulski",
+   "thesis": "Li Keqiang przejdzie na emeryturę (przestanie być premierem i członkiem ścisłego kierownictwa).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Li Keqiang nie wszedł do nowych władz partii w październiku 2022 r., a 11 marca 2023 r. premierem został Li Qiang. Li Keqiang odszedł po dwóch kadencjach.",
+   "outcomeDate": "2023-03-11",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Xi Appoints Li Qiang as China's Premier, Succeeding Li Keqiang",
+     "url": "https://www.caixinglobal.com/2023-03-11/li-qiang-elected-as-chinas-premier-succeeding-li-keqiang-102007196.html"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po XX zjeździe KPCh (październik 2022) Li nie znalazł się w Komitecie Centralnym, a jako premier kończył drugą, ostatnią kadencję.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Li Qiang został premierem Chin, zastępując Li Keqianga",
+      "data": "2023-03-11",
+      "url": "https://www.caixinglobal.com/2023-03-11/li-qiang-elected-as-chinas-premier-succeeding-li-keqiang-102007196.html",
+      "title": "Xi Appoints Li Qiang as China's Premier, Succeeding Li Keqiang"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał brak Li na liście nowego Komitetu Centralnego, co faktycznie oznaczało emeryturę."
+    }
+   }
+  },
+  "lss1-li-qiang-nowym-premierem-chin": {
+   "person": "leszek-sykulski",
+   "thesis": "Sekretarz partii w Szanghaju Li Qiang zostanie nowym premierem Chin.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "11 marca 2023 r. chiński parlament powołał Li Qianga na premiera.",
+   "outcomeDate": "2023-03-11",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China’s parliament names Xi Jinping ally Li Qiang as new premier",
+     "url": "https://www.aljazeera.com/news/2023/3/11/china-parliament-names-xi-jinping-ally-li-qiang-as-new-premier"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "Dzień przed wypowiedzią Li Qiang został drugą osobą w Stałym Komitecie Biura Politycznego, co powszechnie odczytano jako zapowiedź objęcia funkcji premiera.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 marca 2023 r. Ogólnochińskie Zgromadzenie Przedstawicieli Ludowych zatwierdziło Li Qianga na premiera Chin.",
+      "data": "2023-03-11",
+      "url": "https://www.aljazeera.com/news/2023/3/11/china-parliament-names-xi-jinping-ally-li-qiang-as-new-premier",
+      "title": "China’s parliament names Xi Jinping ally Li Qiang as new premier"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał zaufanie Xi po twardym wdrażaniu polityki zero covid; Li rzeczywiście awansował jako bliski współpracownik Xi."
+    }
+   }
+  },
+  "lss1-xi-odrzuca-krytyke-zachodu": {
+   "person": "leszek-sykulski",
+   "thesis": "Xi Jinping (Chiny) będzie nadal zdecydowanie odrzucał krytykę Zachodu dotyczącą m.in. Morza Południowochińskiego, Ujgurów i Hongkongu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chiny konsekwentnie odrzucają tę krytykę. W grudniu 2026 r. w ONZ potępiły wspólne oświadczenie USA i innych państw o prawach człowieka, a wraz z 88 krajami uznały Sinciang, Hongkong i Tybet za swoje sprawy wewnętrzne.",
+   "outcomeDate": "2026-12-06",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China refutes US human rights accusations",
+     "url": "https://news.cgtn.com/news/2026-12-06/China-refutes-US-human-rights-accusations-1SEt5v4iDp6/p.html"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2022 r., po XX zjeździe KPCh i trzeciej kadencji Xi, nic nie zapowiadało złagodzenia stanowiska Pekinu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rzecznik misji Chin przy ONZ odrzucił zarzuty USA i innych państw; Chiny z 88 krajami oświadczyły, że Sinciang, Hongkong i Tybet to sprawy wewnętrzne Chin.",
+      "data": "2026-12-06",
+      "url": "https://news.cgtn.com/news/2026-12-06/China-refutes-US-human-rights-accusations-1SEt5v4iDp6/p.html",
+      "title": "China refutes US human rights accusations"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na sprzeciw Chin wobec ingerencji i amerykańskiej hegemonii, a Chiny rzeczywiście odpierały zarzuty jako ingerencję w sprawy wewnętrzne."
+    }
+   }
+  },
+  "lss1-chiny-uodparniaja-sie-na-sankcje": {
+   "person": "leszek-sykulski",
+   "thesis": "W ciągu pięciu lat od października 2022 r. Chiny będą intensywnie rozwijać środki zmniejszające wpływ ewentualnych zachodnich sankcji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chiny wyraźnie rozbudowały takie narzędzia: w 2026 r. przyjęły przepisy przeciw eksterytorialnym sankcjom i wydały pierwszy nakaz blokujący sankcje USA (wobec pięciu rafinerii), a własny system płatności CIPS obsłużył w 2025 r. 180,2 bln juanów.",
+   "outcomeDate": "2026-05-02",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Developments of China's Counter-Sanctions Regime in 2026",
+     "url": "https://www.mofo.com/resources/insights/260713-developments-of-china-s-counter-sanctions-regime-in-2026"
+    },
+    {
+     "title": "MNCs drive expansion of China's CIPS",
+     "url": "https://global.chinadaily.com.cn/a/202603/03/WS69a642bea310d6866eb3b485.html"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2022 r. Chiny miały już ustawę przeciw zagranicznym sankcjom z 2021 r. i system CIPS, a zamrożenie rosyjskich rezerw wzmocniło oczekiwanie, że Pekin będzie zwiększał odporność.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "2 maja 2026 r. resort handlu Chin wydał pierwszy nakaz blokujący wykonywanie sankcji USA wobec pięciu rafinerii; w kwietniu 2026 r. przyjęto przepisy przeciw eksterytorialnej jurysdykcji.",
+      "data": "2026-05-02",
+      "url": "https://www.mofo.com/resources/insights/260713-developments-of-china-s-counter-sanctions-regime-in-2026",
+      "title": "Developments of China's Counter-Sanctions Regime in 2026"
+     },
+     {
+      "fakt": "Chiński system płatności CIPS obsłużył w 2025 r. 180,2 bln juanów (wobec 175 bln w 2024 r.).",
+      "data": "2025",
+      "url": "https://global.chinadaily.com.cn/a/202603/03/WS69a642bea310d6866eb3b485.html",
+      "title": "MNCs drive expansion of China's CIPS"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że lekcją dla Chin są sankcje nałożone na Rosję, a Pekin rzeczywiście budował po 2022 r. narzędzia obrony przed sankcjami."
+    }
+   }
+  },
+  "lss1-chiny-zaostrza-retoryke-wobec-tajwanu": {
+   "person": "leszek-sykulski",
+   "thesis": "W najbliższym czasie po październiku 2022 r. Chiny zaostrzą retorykę wobec Tajwanu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W kwietniu 2023 r. Chiny przez trzy dni ćwiczyły okrążenie Tajwanu i przedstawiły manewry jako ostrzeżenie dla separatystów, a w czerwcu 2024 r. wydały wytyczne dopuszczające karę śmierci dla najbardziej zatwardziałych zwolenników niepodległości wyspy.",
+   "outcomeDate": "2023-04-10",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China rehearses 'sealing off' Taiwan, US deploys naval destroyer",
+     "url": "https://www.dawn.com/news/1746918/china-rehearses-sealing-off-taiwan-us-deploys-naval-destroyer"
+    },
+    {
+     "title": "China warns against Taiwan independence as it ends military drill",
+     "url": "https://www.aljazeera.com/news/2023/4/10/china-to-stage-live-fire-drills-around-taiwan-for-third-day"
+    },
+    {
+     "title": "China threatens 'diehard' Taiwan separatists with death penalty",
+     "url": "https://www.irishtimes.com/world/asia-pacific/2024/06/22/china-threatens-diehard-taiwan-separatists-with-death-penalty"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2022 r., po wizycie Nancy Pelosi, sierpniowych manewrach i XX zjeździe KPCh, który potwierdził władzę Xi, powszechnie spodziewano się dalszego nacisku na Tajwan.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "8–10 kwietnia 2023 r. chińska armia ćwiczyła „odcięcie” Tajwanu; jej rzecznik nazwał manewry Joint Sword ostrzeżeniem przed zmową sił separatystycznych z zewnętrznymi.",
+      "data": "2023-04-10",
+      "url": "https://www.dawn.com/news/1746918/china-rehearses-sealing-off-taiwan-us-deploys-naval-destroyer",
+      "title": "China rehearses 'sealing off' Taiwan, US deploys naval destroyer"
+     },
+     {
+      "fakt": "10 kwietnia 2023 r. rzecznik chińskiego MSZ oświadczył, że pokój w Cieśninie i niepodległość Tajwanu wzajemnie się wykluczają.",
+      "data": "2023-04-10",
+      "url": "https://www.aljazeera.com/news/2023/4/10/china-to-stage-live-fire-drills-around-taiwan-for-third-day",
+      "title": "China warns against Taiwan independence as it ends military drill"
+     },
+     {
+      "fakt": "21 czerwca 2024 r. Chiny ogłosiły wytyczne o surowym karaniu zwolenników niepodległości Tajwanu, z karą śmierci w skrajnych przypadkach.",
+      "data": "2024-06-22",
+      "url": "https://www.irishtimes.com/world/asia-pacific/2024/06/22/china-threatens-diehard-taiwan-separatists-with-death-penalty",
+      "title": "China threatens 'diehard' Taiwan separatists with death penalty"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał to z umocnieniem władzy Xi i mocarstwowymi aspiracjami; bezpośrednim impulsem do manewrów z 2023 r. była wizyta prezydent Tajwanu w USA."
+    }
+   }
+  },
+  "lss1-koniec-wojny-na-ukrainie-bliski": {
+   "person": "leszek-sykulski",
+   "thesis": "Koniec wojny na Ukrainie jest bardzo bliski (stan na sierpień 2024 r.).",
+   "outcome": "chybiona",
+   "outcomeNote": "Wojna nie skończyła się ani w kolejnych miesiącach, ani w ciągu dwóch lat. W sierpniu 2026 r. walki o Donbas trwały, a Rosja kontrolowała ok. 80% obwodu donieckiego.",
+   "outcomeDate": "2026-08-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia grinds up the eastern approach to Sloviansk after its northeastern push stalled",
+     "url": "https://euromaidanpress.com/2026/08/24/russia-grinds-up-the-eastern-approach-to-sloviansk-after-its-northeastern-push-stalled/"
+    },
+    {
+     "title": "Russia Grinds Ahead in Donetsk, Testing Ukraine's 'Fortress Belt'",
+     "url": "https://www.themoscowtimes.com/2025/08/29/russia-grinds-ahead-in-donetsk-testing-ukraines-fortress-belt-a90375/pdf"
+    }
+   ],
+   "prior": 0.12,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2024 r. trwała ukraińska operacja w obwodzie kurskim i ofensywa Rosji pod Pokrowskiem; rozmów pokojowych nie było, a ewentualnego przełomu spodziewano się najwcześniej po wyborach w USA.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 sierpnia 2026 r. trwały walki na podejściach do Słowiańska; według ISW Rosja kontrolowała ok. 79,89% obwodu donieckiego.",
+      "data": "2026-08-24",
+      "url": "https://euromaidanpress.com/2026/08/24/russia-grinds-up-the-eastern-approach-to-sloviansk-after-its-northeastern-push-stalled/",
+      "title": "Russia grinds up the eastern approach to Sloviansk after its northeastern push stalled"
+     },
+     {
+      "fakt": "Pod koniec sierpnia 2025 r. Rosja kontrolowała ok. 70% obwodu donieckiego.",
+      "data": "2025-08-29",
+      "url": "https://www.themoscowtimes.com/2025/08/29/russia-grinds-ahead-in-donetsk-testing-ukraines-fortress-belt-a90375/pdf",
+      "title": "Russia Grinds Ahead in Donetsk, Testing Ukraine's 'Fortress Belt'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wnioskował z przecieków o Nord Stream, że elity Zachodu szykują zakończenie wojny; koniec nie nadszedł."
+    }
+   }
+  },
+  "lss1-ksiazka-o-burmistrzach-w-niemczech": {
+   "person": "leszek-sykulski",
+   "thesis": "Książka G. Rossolińskiego-Liebego o polskich burmistrzach i Holokauście będzie omawiana w niemieckich mediach, instytucjach kultury i ośrodkach politycznych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Książka była w Niemczech szeroko dyskutowana. W listopadzie 2025 r. „Berliner Zeitung” opisywała przełożenie jej prezentacji w berlińskiej Topografii Terroru (autor wskazywał na naciski polskiej ambasady), a w lutym 2026 r. recenzję opublikowała „Jüdische Allgemeine”.",
+   "outcomeDate": "2025-11-19",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Forscher nach verschobener Holocaust-Veranstaltung: „Ein Verstoß gegen die Wissenschaftsfreiheit“",
+     "url": "https://www.berliner-zeitung.de/kultur-vergnuegen/verschobene-holocaust-veranstaltung-in-berlin-verstoss-gegen-die-wissenschaftsfreiheit-li.10006108"
+    },
+    {
+     "title": "Streit um die Deutungshoheit",
+     "url": "https://www.juedische-allgemeine.de/kultur/streit-um-die-deutungshoheit/"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2024 r. obszerna, 1100-stronicowa monografia o Holokauście właśnie ukazała się w dużym niemieckim wydawnictwie naukowym, więc można było spodziewać się recenzji i dyskusji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Prezentacja książki w Gedenkstätte Topographie des Terrors w Berlinie, planowana na 25 listopada 2025 r., została przełożona; autor mówił o nacisku polskiej ambasady.",
+      "data": "2025-11-19",
+      "url": "https://www.berliner-zeitung.de/kultur-vergnuegen/verschobene-holocaust-veranstaltung-in-berlin-verstoss-gegen-die-wissenschaftsfreiheit-li.10006108",
+      "title": "Forscher nach verschobener Holocaust-Veranstaltung: „Ein Verstoß gegen die Wissenschaftsfreiheit“"
+     },
+     {
+      "fakt": "„Jüdische Allgemeine” opublikowała recenzję książki i opisała spór wokół niej, w tym ingerencję polskiego ambasadora w Berlinie.",
+      "data": "2026-02-26",
+      "url": "https://www.juedische-allgemeine.de/kultur/streit-um-die-deutungshoheit/",
+      "title": "Streit um die Deutungshoheit"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss1-terroryzm-w-nigerii-po-shekau": {
+   "person": "leszek-sykulski",
+   "thesis": "Śmierć Abubakara Shekau nie zakończy problemu terroryzmu w północnej Nigerii.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po śmierci Shekau w 2021 r. ataki Boko Haram i filii Państwa Islamskiego trwały. W 2026 r. m.in. w październiku bojownicy zajęli bazę w Mairari i zabili 15 żołnierzy, a według danych ACLED drugi kwartał 2026 r. był najkrwawszy od początku pomiarów.",
+   "outcomeDate": "2026",
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "Nigeria's Army Chief of Staff visits troops in Borno after deaths of 15 soliders",
+     "url": "https://www.africanews.com/2026/10/18/nigerias-army-chief-of-staff-visits-troops-in-borno-after-deaths-of-15-soliders/"
+    },
+    {
+     "title": "Nigerian troops repelled simultaneous assaults by Islamist terrorists on military bases in Borno",
+     "url": "https://jpost.com/international/islamic-terrorism/article-886834"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2021 r. ISWAP przejmowała struktury Boko Haram i nikt poważny nie spodziewał się końca rebelii.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Bojownicy powiązani z Państwem Islamskim zabili 15 żołnierzy w Borno; dane ACLED wskazują II kwartał 2026 r. jako najbardziej krwawy od 1997 r.",
+      "data": "2026-10-18",
+      "url": "https://www.africanews.com/2026/10/18/nigerias-army-chief-of-staff-visits-troops-in-borno-after-deaths-of-15-soliders/",
+      "title": "Nigeria's Army Chief of Staff visits troops in Borno after deaths of 15 soliders"
+     },
+     {
+      "fakt": "W lutym 2026 r. ISWAP i Boko Haram zaatakowały jednocześnie dwie bazy wojskowe w Borno",
+      "data": "2026-02-16",
+      "url": "https://jpost.com/international/islamic-terrorism/article-886834",
+      "title": "Nigerian troops repelled simultaneous assaults by Islamist terrorists on military bases in Borno"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na rywalizację i trwałość organizacji dżihadystycznych; ISWAP rzeczywiście pozostała silna."
+    }
+   }
+  },
+  "lss1-nigeria-sama-nie-pokona-terrorystow": {
+   "person": "leszek-sykulski",
+   "thesis": "Państwo nigeryjskie jest zbyt słabe, by samo poradzić sobie z grupami terrorystycznymi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do 2026 r. Nigeria nie pokonała tych grup: ataki trwały, w grudniu 2025 r. USA przeprowadziły naloty na bojowników w Nigerii, a w lutym 2026 r. przysłały żołnierzy do szkolenia i wsparcia wywiadowczego.",
+   "outcomeDate": "2026-02-16",
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "US deploys 100 soldiers to Nigeria as attacks by armed groups surge",
+     "url": "https://www.aljazeera.com/news/2026/2/16/us-deploys-100-soldiers-to-nigeria-for-training-mission-nigerian-military"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2021 r., po śmierci Shekau, rebelia trwała od ponad dekady, a ISWAP się umacniał; szybkiego samodzielnego zwycięstwa armii nie oczekiwano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "16 lutego 2026 r. do Bauczi przybyło 100 amerykańskich wojskowych do szkolenia i doradzania armii Nigerii, w czasie nasilonych ataków zbrojnych grup.",
+      "data": "2026-02-16",
+      "url": "https://www.aljazeera.com/news/2026/2/16/us-deploys-100-soldiers-to-nigeria-for-training-mission-nigerian-military",
+      "title": "US deploys 100 soldiers to Nigeria as attacks by armed groups surge"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał podziały etniczne i religijne oraz wiele równoległych konfliktów; państwo rzeczywiście nie opanowało przemocy, choć fakty nie rozstrzygają wagi poszczególnych przyczyn."
+    }
+   }
+  },
+  "lss1-ukraina-nie-odzyska-donbasu": {
+   "person": "leszek-sykulski",
+   "thesis": "Szanse na odzyskanie Donbasu przez Ukrainę są praktycznie zerowe.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Ukraina nie odzyskała Donbasu, a wręcz traciła kolejne tereny: Rosja kontrolowała ok. 70% obwodu donieckiego w sierpniu 2025 r. i ok. 80% w sierpniu 2026 r. Wojna trwa, więc sprawa nie jest ostatecznie rozstrzygnięta.",
+   "outcomeDate": "2026-08-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia Grinds Ahead in Donetsk, Testing Ukraine's 'Fortress Belt'",
+     "url": "https://www.themoscowtimes.com/2025/08/29/russia-grinds-ahead-in-donetsk-testing-ukraines-fortress-belt-a90375/pdf"
+    },
+    {
+     "title": "Russia grinds up the eastern approach to Sloviansk after its northeastern push stalled",
+     "url": "https://euromaidanpress.com/2026/08/24/russia-grinds-up-the-eastern-approach-to-sloviansk-after-its-northeastern-push-stalled/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2024 r. Rosja szybko posuwała się w Donbasie, a Zełenski przyznał w wywiadzie dla „Le Parisien”, że Ukraina nie ma sił, by odzyskać te tereny zbrojnie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pod koniec sierpnia 2025 r. Rosja kontrolowała ok. 70% obwodu donieckiego.",
+      "data": "2025-08-29",
+      "url": "https://www.themoscowtimes.com/2025/08/29/russia-grinds-ahead-in-donetsk-testing-ukraines-fortress-belt-a90375/pdf",
+      "title": "Russia Grinds Ahead in Donetsk, Testing Ukraine's 'Fortress Belt'"
+     },
+     {
+      "fakt": "W sierpniu 2026 r. Rosja kontrolowała według ISW ok. 79,89% obwodu donieckiego.",
+      "data": "2026-08-24",
+      "url": "https://euromaidanpress.com/2026/08/24/russia-grinds-up-the-eastern-approach-to-sloviansk-after-its-northeastern-push-stalled/",
+      "title": "Russia grinds up the eastern approach to Sloviansk after its northeastern push stalled"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss1-polska-nie-odbuduje-doniecka": {
+   "person": "leszek-sykulski",
+   "thesis": "Polska nie będzie odbudowywać Doniecka.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Donieck pozostaje pod kontrolą Rosji, która w grudniu 2025 r. trzymała około 70% obwodu donieckiego i żądała reszty. Nic nie wskazuje, by Polska mogła tam cokolwiek odbudowywać, choć termin takiej prognozy nie jest określony.",
+   "outcomeDate": "2025-12-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Zelenskyy says he's open to withdrawing troops and creating a free economic zone in Ukraine's east",
+     "url": "https://www.pbs.org/newshour/amp/world/zelenskyy-says-hes-open-to-withdrawing-troops-and-creating-a-free-economic-zone-in-ukraines-east"
+    },
+    {
+     "title": "The U.S. proposes a demilitarized zone in Donbas. Kyiv refuses to surrender territory. Putin insists it was Russia's all along.",
+     "url": "https://meduza.io/en/feature/2026/10/23/the-u-s-proposes-a-demilitarized-zone-in-donbas-kyiv-refuses-to-surrender-territory-putin-insists-it-was-russia-s-all-along"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2024 r. Donieck był od 2014 r. pod kontrolą Rosji, która posuwała się naprzód, a Zełenski przyznawał, że Ukraina nie ma sił, by odzyskać te tereny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja zajęła około 70% obwodu donieckiego i żąda oddania reszty Donbasu.",
+      "data": "2025-12-24",
+      "url": "https://www.pbs.org/newshour/amp/world/zelenskyy-says-hes-open-to-withdrawing-troops-and-creating-a-free-economic-zone-in-ukraines-east",
+      "title": "Zelenskyy says he's open to withdrawing troops and creating a free economic zone in Ukraine's east"
+     },
+     {
+      "fakt": "Rosja nadal żąda uznania jej kontroli nad okupowanymi regionami, a USA proponują strefę zdemilitaryzowaną w Donbasie.",
+      "data": "2026-10-23",
+      "url": "https://meduza.io/en/feature/2026/10/23/the-u-s-proposes-a-demilitarized-zone-in-donbas-kyiv-refuses-to-surrender-territory-putin-insists-it-was-russia-s-all-along",
+      "title": "The U.S. proposes a demilitarized zone in Donbas. Kyiv refuses to surrender territory. Putin insists it was Russia's all along."
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uzasadnił to tym, że Ukraina praktycznie nie ma szans odzyskać Donbasu, i Rosja rzeczywiście utrzymała tam kontrolę i posunęła się dalej."
+    }
+   }
+  },
+  "lss1-polska-bez-najlepszych-kontraktow": {
+   "person": "leszek-sykulski",
+   "thesis": "Polska nie dostanie najatrakcyjniejszych kontraktów na odbudowę Ukrainy.",
+   "outcome": "otwarta",
+   "outcomeNote": "Wojna trwa i właściwa odbudowa jeszcze się nie rozstrzygnęła. Na konferencji w Gdańsku w czerwcu 2026 r. ważne umowy energetyczne przypadły m.in. firmom i instytucjom z USA, Wielkiej Brytanii i Holandii, a polski Orlen rozszerzył współpracę z Naftohazem.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Miliard euro na energetykę dla Ukrainy. Kluczowe umowy nie z Polską",
+     "url": "https://www.money.pl/gospodarka/miliard-euro-na-energetyke-dla-ukrainy-kluczowe-umowy-nie-z-polska-7300937119115424a.html"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2024 r. polskie media pisały o obawach, że najbardziej lukratywne projekty przypadną większym darczyńcom: USA, Niemcom i innym.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na URC 2026 w Gdańsku umowy energetyczne objęły m.in. 300 mln USD z US EXIM, kontrakt Urenco na 210 mln funtów i holenderski sprzęt za 178 mln euro; Orlen rozszerzył współpracę z Naftohazem",
+      "data": "2026-06-26",
+      "url": "https://www.money.pl/gospodarka/miliard-euro-na-energetyke-dla-ukrainy-kluczowe-umowy-nie-z-polska-7300937119115424a.html",
+      "title": "Miliard euro na energetykę dla Ukrainy. Kluczowe umowy nie z Polską"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss1-handel-z-chinami-bez-poprawy": {
+   "person": "leszek-sykulski",
+   "thesis": "Z powodu polskiej polityki wschodniej nie należy się spodziewać poprawy perspektyw handlu Polski z Chinami opartego na tranzycie kolejowym.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Kolejowy szlak z Chin przez Polskę nie wszedł na trwałą ścieżkę wzrostu: w Małaszewiczach odprawiono ok. 190 tys. chińskich kontenerów w 2021 r., ok. 70 tys. w 2023 r. i ponad 150 tys. w 2024 r., a w 2025 r. ruch z Chin północnym szlakiem do Europy spadł o 17,7%. Na początku 2026 r. przewozy z Chin do Polski znów mocno wzrosły (o prawie 40% w I kwartale), więc obraz nie jest jednoznaczny.",
+   "outcomeDate": "2025",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Rozkwit Jedwabnego Szlaku. Rośnie liczba odprawianych chińskich kontenerów",
+     "url": "https://www.rmf24.pl/fakty/polska/news-rozkwit-jedwabnego-szlaku-rosnie-liczba-odprawianych-chinski,nId,7934469"
+    },
+    {
+     "title": "Czarne chmury nad Małaszewiczami. Firmy mogą nie przetrwać",
+     "url": "https://obserwatorlogistyczny.pl/2026/11/27/czarne-chmury-nad-malaszewiczami-firmy-moga-nie-przetrwac/"
+    },
+    {
+     "title": "China-EU rail freight volumes fell again in 2025",
+     "url": "https://market-insights.upply.com/en/china-eu-rail-freight-volumes-fell-again-in-2025"
+    },
+    {
+     "title": "Transport recovery on the New Silk Road",
+     "url": "https://www.uirr.com/web-news/transport-recovery-on-new-silk-road"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "niska",
+   "priorContext": "W grudniu 2021 r. kolejowe przewozy Chiny–Europa były rekordowe i Małaszewicze obsługiwały ich większość, ale trwał kryzys na granicy z Białorusią i rosło napięcie wokół Ukrainy. Dalszy wzrost uchodził za prawdopodobny, choć zagrożony ryzykiem politycznym.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W Małaszewiczach odprawiono ok. 190 tys. kontenerów z Chin w roku przed rosyjską inwazją (2021), 70 tys. w 2023 r. i ponad 150 tys. w 2024 r.",
+      "data": "2025-03-20",
+      "url": "https://www.rmf24.pl/fakty/polska/news-rozkwit-jedwabnego-szlaku-rosnie-liczba-odprawianych-chinski,nId,7934469",
+      "title": "Rozkwit Jedwabnego Szlaku. Rośnie liczba odprawianych chińskich kontenerów"
+     },
+     {
+      "fakt": "W 2025 r. przez Terespol wjechało do Polski ok. 149,5 tys. kontenerów (112,8 tys. z Chin) wobec ponad 178 tys. w 2024 r.",
+      "data": "2026-11-27",
+      "url": "https://obserwatorlogistyczny.pl/2026/11/27/czarne-chmury-nad-malaszewiczami-firmy-moga-nie-przetrwac/",
+      "title": "Czarne chmury nad Małaszewiczami. Firmy mogą nie przetrwać"
+     },
+     {
+      "fakt": "W 2025 r. kolejowe przewozy z Chin do Europy szlakiem północnym spadły o 17,7% do 272 157 TEU, a na trasie Chiny–Polska o 12,7% do 255 869 TEU.",
+      "data": "2025",
+      "url": "https://market-insights.upply.com/en/china-eu-rail-freight-volumes-fell-again-in-2025",
+      "title": "China-EU rail freight volumes fell again in 2025"
+     },
+     {
+      "fakt": "W I kwartale 2026 r. z Chin do Polski przewieziono koleją 73 782 TEU, prawie 40% więcej niż rok wcześniej.",
+      "data": "2026-04-27",
+      "url": "https://www.uirr.com/web-news/transport-recovery-on-new-silk-road",
+      "title": "Transport recovery on the New Silk Road"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał polską politykę wschodnią i relacje z Białorusią; dane o załamaniu w latach 2022–2023 zbiegają się głównie z rosyjską inwazją na Ukrainę, której skutków nie da się przypisać samej polityce Polski."
+    }
+   }
+  },
+  "lss1-ukraina-w-ue-problemy-rolnictwa": {
+   "person": "leszek-sykulski",
+   "thesis": "Przyjęcie Ukrainy do UE i otwarcie rynku dla jej produktów rolno-spożywczych przyniosłoby potężne problemy polskiemu rolnictwu i konsumentom.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza mówiła, co by się stało po przyjęciu Ukrainy do UE i otwarciu rynku dla jej żywności. Na 18 grudnia 2026 Ukraina nie jest członkiem Unii: dopiero otwarto ostatnie rozdziały negocjacji akcesyjnych.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "EU opens negotiations with Ukraine and Moldova on the final accession clusters",
+     "url": "https://europeanwesternbalkans.com/2026/12/18/eu-opens-negotiations-with-ukraine-and-moldova-on-the-final-accession-clusters/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 grudnia 2026 UE otworzyła z Ukrainą ostatnie dwa klastry negocjacji akcesyjnych (w tym rolny); Ukraina pozostaje kandydatem i nie ma wyznaczonej daty przystąpienia.",
+      "data": "2026-12-18",
+      "url": "https://europeanwesternbalkans.com/2026/12/18/eu-opens-negotiations-with-ukraine-and-moldova-on-the-final-accession-clusters/",
+      "title": "EU opens negotiations with Ukraine and Moldova on the final accession clusters"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss1-wiekszosc-uchodzcow-nie-wroci": {
+   "person": "leszek-sykulski",
+   "thesis": "Większość Ukraińców, którzy wyjechali z kraju, raczej nie wróci na Ukrainę.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Wielkiego powrotu nie widać: pod ochroną czasową w UE było w styczniu 2026 r. 4,38 mln osób. W badaniu z maja 2026 r. zamiar powrotu deklarowało 53% Ukraińców w UE wobec 68% rok wcześniej; ostatecznie nie da się tego rozstrzygnąć przed końcem wojny.",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Temporary protection for 4.38 million in January 2026",
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260310-1"
+    },
+    {
+     "title": "Barely half of Ukrainians abroad still plan to go home",
+     "url": "https://www.intellinews.com/barely-half-of-ukrainians-abroad-still-plan-to-go-home-461197/"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2025 r. wojna trwała czwarty rok, sondaże pokazywały malejącą chęć powrotu, a wielu ekspertów spodziewało się, że duża część uchodźców zostanie za granicą.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pod ochroną czasową w UE było 31 stycznia 2026 r. 4,38 mln osób uciekających z Ukrainy.",
+      "data": "2026-01-31",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260310-1",
+      "title": "Temporary protection for 4.38 million in January 2026"
+     },
+     {
+      "fakt": "Badanie Gradus Research z maja 2026 r.: zamiar powrotu spadł z 68% do 53%, a całkowity brak zamiaru powrotu wzrósł z 17% do 34%.",
+      "data": "2026-05",
+      "url": "https://www.intellinews.com/barely-half-of-ukrainians-abroad-still-plan-to-go-home-461197/",
+      "title": "Barely half of Ukrainians abroad still plan to go home"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss1-ambasador-rose-twardy-kurs": {
+   "person": "leszek-sykulski",
+   "thesis": "Ambasador USA Thomas Rose będzie w czasie kadencji prowadził bardzo twardy kurs w sprawie mienia bezspadkowego i napięć polsko-izraelskich.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Rose objął urząd w listopadzie 2025 r. i dwa tygodnie później w Warszawie nazwał obwinianie Polaków za Holokaust „groteskowym fałszem”, broniąc Polski; w grudniu 2026 r. bronił też prezydenta w sporze o Chanukę. Nie znaleziono żadnych jego żądań w sprawie mienia bezspadkowego, choć kadencja jeszcze trwa.",
+   "outcomeDate": "2025-11-21",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "New US ambassador condemns 'grotesque falsehood' that Poles responsible for Holocaust",
+     "url": "https://notesfrompoland.com/2025/11/21/new-us-ambassador-condemns-grotesque-falsehood-that-poles-responsible-for-the-holocaust/"
+    },
+    {
+     "title": "US ambassador defends Polish president over Hanukkah row",
+     "url": "https://www.euronews.com/2026/12/08/us-ambassador-defends-polish-president-over-hanukkah-row"
+    }
+   ],
+   "prior": 0.15,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2025 r. nominat był znany jako konserwatysta i przyjaciel Izraela, który jednak publicznie chwalił Polskę; restytucja nie była wśród priorytetów administracji Trumpa.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rose w Warszawie odrzucił obwinianie Polaków za Holokaust jako „oszczerstwo” i bronił Polski; o restytucji mienia w relacji nie ma mowy",
+      "data": "2025-11-21",
+      "url": "https://notesfrompoland.com/2025/11/21/new-us-ambassador-condemns-grotesque-falsehood-that-poles-responsible-for-the-holocaust/",
+      "title": "New US ambassador condemns 'grotesque falsehood' that Poles responsible for Holocaust"
+     },
+     {
+      "fakt": "Rose publicznie bronił prezydenta Nawrockiego krytykowanego za brak obchodów Chanuki",
+      "data": "2026-12-08",
+      "url": "https://www.euronews.com/2026/12/08/us-ambassador-defends-polish-president-over-hanukkah-row",
+      "title": "US ambassador defends Polish president over Hanukkah row"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss1-litwa-chiny-skutki-gospodarcze": {
+   "person": "leszek-sykulski",
+   "thesis": "Obniżenie rangi relacji dyplomatycznych z Litwą przez Chiny będzie miało też konsekwencje gospodarcze.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od grudnia 2021 r. chińskie cła odrzucały litewskie towary i ograniczano import produktów z litewskimi komponentami. Eksport z Litwy do Chin spadł w okresie styczeń–październik 2022 r. o 80%, a UE wszczęła spór w WTO.",
+   "outcomeDate": "2021-12",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "WT/DS610 - China – Measures concerning trade in goods and services",
+     "url": "https://policy.trade.ec.europa.eu/enforcement-and-protection/dispute-settlement/wto-dispute-settlement/wto-disputes-cases-involving-eu/wtds610-china-measures-concerning-trade-goods-and-services_en"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec listopada 2021 r. po otwarciu przedstawicielstwa Tajwanu w Wilnie powszechnie oczekiwano chińskiej presji gospodarczej; pojawiały się już zakłócenia w handlu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od grudnia 2021 r. Chiny stosowały ograniczenia wobec litewskiego eksportu; handel z Litwy do Chin spadł o 80% w I–X 2022, UE złożyła wniosek o konsultacje w WTO 27 stycznia 2022 r.",
+      "data": "2022-01-27",
+      "url": "https://policy.trade.ec.europa.eu/enforcement-and-protection/dispute-settlement/wto-dispute-settlement/wto-disputes-cases-involving-eu/wtds610-china-measures-concerning-trade-goods-and-services_en",
+      "title": "WT/DS610 - China – Measures concerning trade in goods and services"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Pekin uznał ruch Litwy za naruszenie suwerenności i sięgnie dalej niż po środki dyplomatyczne; tak się stało."
+    }
+   }
+  },
+  "lss1-litwa-chiny-dalsze-nieprzyjazne-dzialania": {
+   "person": "leszek-sykulski",
+   "thesis": "Obniżenie relacji do poziomu chargé d’affaires to dopiero początek wzajemnych nieprzyjaznych działań Litwy i Chin.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od grudnia 2021 r. Chiny zaczęły blokować litewski eksport, w lutym 2022 r. zakazały importu m.in. wołowiny i nabiału, a UE wniosła w sprawie Litwy skargę do WTO.",
+   "outcomeDate": "2022-02",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "WT/DS610 - China – Measures concerning trade in goods and services",
+     "url": "https://policy.trade.ec.europa.eu/enforcement-and-protection/dispute-settlement/wto-dispute-settlement/wto-disputes-cases-involving-eu/wtds610-china-measures-concerning-trade-goods-and-services_en"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2021 r. Chiny właśnie obniżyły rangę relacji w reakcji na otwarcie przedstawicielstwa Tajwanu w Wilnie i zapowiadały dalsze konsekwencje.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od grudnia 2021 r. chińskie cło odrzucało litewskie towary, od lutego 2022 r. obowiązywały zakazy importu, a 27 stycznia 2022 r. UE wszczęła spór w WTO; eksport Litwy do Chin spadł o 80% w styczniu–październiku 2022 r.",
+      "data": "2022-12-07",
+      "url": "https://policy.trade.ec.europa.eu/enforcement-and-protection/dispute-settlement/wto-dispute-settlement/wto-disputes-cases-involving-eu/wtds610-china-measures-concerning-trade-goods-and-services_en",
+      "title": "WT/DS610 - China – Measures concerning trade in goods and services"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał stanowczą reakcję Pekinu i spodziewał się skutków gospodarczych; dokładnie tak się stało."
+    }
+   }
+  },
+  "lss1-usa-krzyzuja-format-17-plus-1": {
+   "person": "leszek-sykulski",
+   "thesis": "Stany Zjednoczone będą kontynuować politykę przeciwdziałania chińskiej inicjatywie 17+1 w Europie Środkowo-Wschodniej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "USA dalej przeciwdziałały wpływom Chin w regionie: w styczniu 2022 r. poparły Litwę przeciw chińskim naciskom, w czerwcu 2024 r. ambasador w Budapeszcie publicznie krytykował węgierskie związki z Chinami, a w kwietniu 2025 r., już za Trumpa, przedstawiciel USA ostrzegał Węgry przed chińskimi inwestycjami.",
+   "outcomeDate": "2025-04-15",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Readout of Ambassador Katherine Tai's Call With Lithuanian Foreign Minister Gabrielius Landsbergis",
+     "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2022/january/readout-ambassador-katherine-tais-call-lithuanian-foreign-minister-gabrielius-landsbergis"
+    },
+    {
+     "title": "US envoy warns Hungary that close ties with China 'come with strings attached'",
+     "url": "https://au.news.yahoo.com/us-envoy-warns-hungary-close-190303318.html"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2021 r. w USA panował ponadpartyjny konsensus w sprawie rywalizacji z Chinami, a Waszyngton wspierał Litwę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA zadeklarowały silne poparcie dla Litwy wobec chińskiego przymusu ekonomicznego",
+      "data": "2022-01-05",
+      "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2022/january/readout-ambassador-katherine-tais-call-lithuanian-foreign-minister-gabrielius-landsbergis",
+      "title": "Readout of Ambassador Katherine Tai's Call With Lithuanian Foreign Minister Gabrielius Landsbergis"
+     },
+     {
+      "fakt": "Ambasador USA na Węgrzech David Pressman publicznie ostrzegał przed związkami z Chinami",
+      "data": "2024-06-11",
+      "url": "https://au.news.yahoo.com/us-envoy-warns-hungary-close-190303318.html",
+      "title": "US envoy warns Hungary that close ties with China 'come with strings attached'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na rywalizację USA–Chiny i wsparcie sojuszników takich jak Litwa, co potwierdziły dalsze działania."
+    }
+   }
+  },
+  "lss1-moskwa-zastapi-lukaszenke": {
+   "person": "leszek-sykulski",
+   "thesis": "Moskwa prędzej czy później zastąpi Łukaszenkę innym politykiem.",
+   "outcome": "otwarta",
+   "outcomeNote": "Łukaszenka nadal rządzi: w styczniu 2025 r. ogłosił zwycięstwo w wyborach, a Putin mu pogratulował; w marcu 2025 r. zaczął siódmą kadencję. Rosja go nie zastąpiła, ale prognoza nie ma terminu.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'",
+     "url": "https://www.euronews.com/my-europe/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "niska",
+   "priorContext": "Po protestach 2020 r. spekulowano, że Kreml wymusi reformę konstytucji i z czasem poszuka wygodniejszego następcy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Łukaszenka został zaprzysiężony na siódmą kadencję po wyborach z 26 stycznia 2025 r.",
+      "data": "2025-03-25",
+      "url": "https://www.euronews.com/my-europe/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future",
+      "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał słabnące pole manewru Łukaszenki wobec Rosji; uzależnienie wzrosło, lecz Kreml woli go utrzymywać."
+    }
+   }
+  },
+  "lss1-bialorus-nie-przejdzie-na-zachod": {
+   "person": "leszek-sykulski",
+   "thesis": "Przeciągnięcie Białorusi na stronę Zachodu nie nastąpi w dającej się przewidzieć przyszłości.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przez ponad sześć lat Białoruś pozostała sojusznikiem Rosji: w 2022 r. udostępniła jej terytorium do inwazji na Ukrainę, przyjęła rosyjskie rakiety Oresznik, a w październiku 2026 r. Łukaszenka potwierdził trzymanie się wspólnego kursu z Moskwą. Odwilż z USA (zwolnienia więźniów za łagodzenie sankcji) nie zmieniła tej orientacji.",
+   "outcomeDate": "2026-10-02",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Lukashenko Vows Belarus’ Full Support for Putin on Ukraine",
+     "url": "https://www.themoscowtimes.com/2026/10/02/lukashenko-vows-belarus-full-support-for-putin-on-ukraine-a93858"
+    },
+    {
+     "title": "Belarus hosts nuclear-capable Russian missiles despite talk of US thaw",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/belarus-hosts-nuclear-capable-russian-missiles-despite-talk-of-us-thaw/"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2020 r. po sfałszowanych wyborach i protestach Łukaszenka oparł się na Moskwie, a UE i USA nie miały narzędzi ani planu przyciągnięcia Białorusi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Łukaszenka zapewnił Putina, że Białoruś zawsze pozostanie wierna wspólnemu kursowi w sprawie Ukrainy",
+      "data": "2026-10-02",
+      "url": "https://www.themoscowtimes.com/2026/10/02/lukashenko-vows-belarus-full-support-for-putin-on-ukraine-a93858",
+      "title": "Lukashenko Vows Belarus’ Full Support for Putin on Ukraine"
+     },
+     {
+      "fakt": "Na Białorusi rozmieszczono rosyjskie rakiety Oresznik zdolne do przenoszenia głowic jądrowych; kraj był też zapleczem inwazji w 2022 r.",
+      "data": "2026-01-11",
+      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/belarus-hosts-nuclear-capable-russian-missiles-despite-talk-of-us-thaw/",
+      "title": "Belarus hosts nuclear-capable Russian missiles despite talk of US thaw"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał uzależnienie gospodarcze i służbowe od Rosji; dalsza integracja wojskowa to potwierdziła."
+    }
+   }
+  },
+  "lss1-lukaszenka-oddaje-suwerennosc-bialorusi": {
+   "person": "leszek-sykulski",
+   "thesis": "Łukaszenka będzie stopniowo rezygnował z suwerenności Białorusi na rzecz integracji z Rosją.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po 2020 r. Białoruś coraz mocniej wiązała się z Rosją, zwłaszcza wojskowo: w grudniu 2024 r. podpisała traktat o gwarancjach bezpieczeństwa dopuszczający rosyjskie obiekty i wojska, a potem przyjęła rakiety Oresznik. Formalnie pozostaje jednak odrębnym państwem i prowadzi własne rozmowy z USA.",
+   "outcomeDate": "2025",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "New Security Arrangements Between Moscow and Minsk Cement Russia's Influence (Part 1)",
+     "url": "https://jamestown.org/program/new-security-arrangements-between-moscow-and-minsk-cement-russias-influence-part-1/"
+    },
+    {
+     "title": "Belarus hosts nuclear-capable Russian missiles despite talk of US thaw",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/belarus-hosts-nuclear-capable-russian-missiles-despite-talk-of-us-thaw/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2020 r. osłabiony protestami Łukaszenka zależał od kredytów i poparcia Kremla, więc oczekiwano dalszego nacisku na integrację.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Łukaszenka i Putin podpisali traktat o gwarancjach bezpieczeństwa, który przewiduje rosyjskie obiekty wojskowe na Białorusi",
+      "data": "2024-12-06",
+      "url": "https://jamestown.org/program/new-security-arrangements-between-moscow-and-minsk-cement-russias-influence-part-1/",
+      "title": "New Security Arrangements Between Moscow and Minsk Cement Russia's Influence (Part 1)"
+     },
+     {
+      "fakt": "Rosyjskie rakiety Oresznik rozmieszczono na Białorusi",
+      "data": "2026-01-11",
+      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/belarus-hosts-nuclear-capable-russian-missiles-despite-talk-of-us-thaw/",
+      "title": "Belarus hosts nuclear-capable Russian missiles despite talk of US thaw"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał uzależnienie gospodarcze i brak pola manewru po protestach; integracja, głównie wojskowa, rzeczywiście się pogłębiła."
+    }
+   }
+  }
+ }
+}

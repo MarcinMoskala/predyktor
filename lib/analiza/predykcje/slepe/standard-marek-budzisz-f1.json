@@ -1,0 +1,1122 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "kw-td-armenia-w-obozie-nato",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jbs-firmy-rozwaza-przeniesienie-zakladow-z-europy",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-ograniczenie-rosyjskiego-eksportu-surowcow-energetycznych",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-wymiana-hornetow-finskiego-lotnictwa",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "mbs1-ukraina-bez-ustepstw-terytorialnych": {
+   "person": "marek-budzisz",
+   "thesis": "Ukraina w niedalekiej przyszłości nie przyjmie rosyjskich warunków i nie odda terenów zajętych po 24 lutego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W listopadzie 2022 r. Ukraina przedstawiła własny plan pokojowy, który zakładał wycofanie wojsk rosyjskich i przywrócenie integralności terytorialnej. Również w grudniu 2025 i 2026 r. odmawiała oddania Donbasu i nie przyjęła warunków Rosji.",
+   "outcomeDate": "2026-12-16",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Zelenskyy outlines Ukraine's 10-point 'formula for peace' at G20 summit",
+     "url": "https://www.pravda.com.ua/eng/news/2022/11/15/7376378/"
+    },
+    {
+     "title": "'Any format of Donbas under Russian control is unacceptable' — Ukraine hails 'real progress' but holds firm on territory after Berlin talks",
+     "url": "https://kyivindependent.com/zelensky-us-envoys-resume-peace-plan-discussions-in-berlin"
+    },
+    {
+     "title": "Zelenskyy says he would step down if it meant Russia would end the war",
+     "url": "https://www.koreatimes.co.kr/world/20261216/zelenskyy-says-he-would-step-down-if-it-meant-russia-would-end-the-war"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2022 r., po kontrofensywie pod Charkowem i aneksji czterech obwodów przez Rosję, Ukraina odrzucała ustępstwa terytorialne i miała szerokie poparcie Zachodu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zełenski przedstawił na szczycie G20 10-punktową formułę pokoju, obejmującą przywrócenie integralności terytorialnej Ukrainy i wycofanie wojsk rosyjskich.",
+      "data": "2022-11-15",
+      "url": "https://www.pravda.com.ua/eng/news/2022/11/15/7376378/",
+      "title": "Zelenskyy outlines Ukraine's 10-point 'formula for peace' at G20 summit"
+     },
+     {
+      "fakt": "Po rozmowach w Berlinie Zełenski uznał za niedopuszczalną każdą formę rosyjskiej kontroli nad Donbasem.",
+      "data": "2025-12-15",
+      "url": "https://kyivindependent.com/zelensky-us-envoys-resume-peace-plan-discussions-in-berlin",
+      "title": "'Any format of Donbas under Russian control is unacceptable' — Ukraine hails 'real progress' but holds firm on territory after Berlin talks"
+     },
+     {
+      "fakt": "Zełenski oświadczył, że Ukraina nie odda reszty Donbasu, której żąda Rosja; proponował zamrożenie walk na obecnej linii frontu.",
+      "data": "2026-12-16",
+      "url": "https://www.koreatimes.co.kr/world/20261216/zelenskyy-says-he-would-step-down-if-it-meant-russia-would-end-the-war",
+      "title": "Zelenskyy says he would step down if it meant Russia would end the war"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał rosyjskie żądania za niemożliwe do spełnienia przez Ukraińców i nic później temu nie zaprzeczyło."
+    }
+   }
+  },
+  "mbs1-rosja-szykuje-ofensywe-zimowa": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja przygotowuje zimą (w grudniu–styczniu, ewentualnie do lutego) ofensywę, którą uważa za decydującą, opartą na masie zmobilizowanych żołnierzy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na początku lutego 2023 r. Rosja rozpoczęła zimową ofensywę, m.in. na linii Kupiańsk–Swatowe–Kreminna i w obwodzie donieckim, z celem zajęcia obwodów donieckiego i ługańskiego do końca marca. Ofensywa nie osiągnęła celu, ale została podjęta.",
+   "outcomeDate": "2023-02",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian winter offensive failed to reach Donetsk and Luhansk borders by March 31 – ISW",
+     "url": "https://euromaidanpress.com/2023/04/02/russian-winter-offensive-failed-to-reach-donetsk-and-luhansk-borders-by-march-31-isw/"
+    },
+    {
+     "title": "Ukraine Situation Report: Russia's Offensive Has Begun Says NATO Chief",
+     "url": "https://www.twz.com/ukraine-situation-report-russias-offensive-has-begun-says-nato-chief"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2022 r., po częściowej mobilizacji i atakach na energetykę, zachodni i ukraińscy przedstawiciele powszechnie spodziewali się nowego rosyjskiego uderzenia zimą lub na wiosnę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjska ofensywa zimowa ruszyła na początku lutego 2023 r.; miała dojść do granic obwodów donieckiego i ługańskiego do 31 marca i tego nie osiągnęła.",
+      "data": "2023-04-02",
+      "url": "https://euromaidanpress.com/2023/04/02/russian-winter-offensive-failed-to-reach-donetsk-and-luhansk-borders-by-march-31-isw/",
+      "title": "Russian winter offensive failed to reach Donetsk and Luhansk borders by March 31 – ISW"
+     },
+     {
+      "fakt": "13 lutego 2023 r. sekretarz generalny NATO oświadczył, że rosyjska ofensywa już się zaczęła i Rosja wysyła na front tysiące nowych żołnierzy.",
+      "data": "2023-02-13",
+      "url": "https://www.twz.com/ukraine-situation-report-russias-offensive-has-begun-says-nato-chief",
+      "title": "Ukraine Situation Report: Russia's Offensive Has Begun Says NATO Chief"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wiązał ofensywę z mobilizacją 300 tys. ludzi i liczebną masą; Rosja faktycznie atakowała dużą liczbą żołnierzy przy wysokich stratach."
+    }
+   }
+  },
+  "mbs1-ofensywa-zimowa-zle-dla-rosji": {
+   "person": "marek-budzisz",
+   "thesis": "Zapowiadana rosyjska ofensywa zimowa prawdopodobnie skończy się dla Rosji źle.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosyjska ofensywa z zimy 2022/2023 nie osiągnęła celu zajęcia obwodów donieckiego i ługańskiego do końca marca. Według szacunków USA z maja 2023 r. Rosja od grudnia miała ponad 100 tys. zabitych i rannych, w tym ponad 20 tys. zabitych, przy niewielkich zdobyczach, głównie w rejonie Bachmutu.",
+   "outcomeDate": "2023-05-01",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine war: Russian winter offensive falling short of Kremlin's goals, Rosgvardia admits",
+     "url": "https://www.euronews.com/2023/04/03/ukraine-war-russian-winter-offensive-falling-short-of-kremlins-goals-rosgvardia-admits"
+    },
+    {
+     "title": "20,000 Russians killed, 80,000 wounded in 'failed' 5-month winter offensive in Ukraine, U.S. says",
+     "url": "https://theweek.com/russo-ukrainian-war/1023157/20000-russians-killed-80000-wounded-in-failed-5-month-winter-offensive"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2022 r. Rosja prowadziła mobilizację po porażkach pod Charkowem, a opinie o tym, czy nowe siły pozwolą jej odzyskać inicjatywę zimą, były podzielone.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjska ofensywa zimowa nie osiągnęła celu dojścia do granic obwodów donieckiego i ługańskiego do 31 marca 2023 r.",
+      "data": "2023-04-03",
+      "url": "https://www.euronews.com/2023/04/03/ukraine-war-russian-winter-offensive-falling-short-of-kremlins-goals-rosgvardia-admits",
+      "title": "Ukraine war: Russian winter offensive falling short of Kremlin's goals, Rosgvardia admits"
+     },
+     {
+      "fakt": "Rzecznik Rady Bezpieczeństwa Narodowego USA podał, że od grudnia Rosja straciła ponad 100 tys. zabitych i rannych, w tym ponad 20 tys. zabitych, i nie zajęła znaczącego strategicznie terenu.",
+      "data": "2023-05-02",
+      "url": "https://theweek.com/russo-ukrainian-war/1023157/20000-russians-killed-80000-wounded-in-failed-5-month-winter-offensive",
+      "title": "20,000 Russians killed, 80,000 wounded in 'failed' 5-month winter offensive in Ukraine, U.S. says"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał słabe dowodzenie, łączność, rozpoznanie i niską motywację zmobilizowanych; ofensywa przyniosła minimalne zdobycze przy ogromnych stratach."
+    }
+   }
+  },
+  "mbs1-usa-rosja-rozmowy-na-szczycie": {
+   "person": "marek-budzisz",
+   "thesis": "Gdy zacznie się licytacja nuklearna, przywódcy Rosji i USA (Putin i najpewniej Biden) będą musieli zacząć ze sobą bezpośrednio rozmawiać.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Biden po inwazji nie rozmawiał z Putinem; w listopadzie 2022 r. ostrzeżenie nuklearne przekazał Rosjanom szef CIA szefowi rosyjskiego wywiadu. Bezpośrednie rozmowy na szczycie wróciły dopiero za Trumpa: telefon 12 lutego 2025 r. i spotkanie na Alasce 15 sierpnia 2025 r. Kierunek się potwierdził, ale z innym prezydentem USA i nie w szczycie kryzysu jądrowego.",
+   "outcomeDate": "2025-08-15",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "CIA chief William Burns meets Russian spy boss Sergey Naryshkin",
+     "url": "https://www.aljazeera.com/news/2022/11/14/cia-director-meets-russian-counterpart-in-ankara"
+    },
+    {
+     "title": "Trump says he has renewed U.S. contact with Russia after talk with Putin",
+     "url": "https://www.nhpr.org/2025-02-12/trump-says-he-has-renewed-u-s-contact-with-russia-after-talk-with-putin"
+    },
+    {
+     "title": "Trump, Putin end short summit without ceasefire deal in Ukraine",
+     "url": "https://www.aljazeera.com/news/2025/8/16/trump-putin-end-short-summit-without-ceasefire-deal-in-ukraine"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "W październiku 2022 r. po rosyjskich groźbach jądrowych Biden mówił o największym ryzyku „armagedonu” od 1962 r. i nie utrzymywał kontaktu z Putinem. Powrót rozmów na szczycie w ciągu wojny lub po niej uchodził za prawdopodobny, ale za kadencji Bidena raczej nie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "14 listopada 2022 r. szef CIA William Burns spotkał się w Ankarze z szefem rosyjskiego wywiadu Siergiejem Naryszkinem i przekazał ostrzeżenie przed użyciem broni jądrowej; nie był to kontakt przywódców.",
+      "data": "2022-11-14",
+      "url": "https://www.aljazeera.com/news/2022/11/14/cia-director-meets-russian-counterpart-in-ankara",
+      "title": "CIA chief William Burns meets Russian spy boss Sergey Naryshkin"
+     },
+     {
+      "fakt": "12 lutego 2025 r. Trump rozmawiał z Putinem; była to pierwsza rozmowa urzędującego prezydenta USA z Putinem od inwazji z 2022 r.",
+      "data": "2025-02-12",
+      "url": "https://www.nhpr.org/2025-02-12/trump-says-he-has-renewed-u-s-contact-with-russia-after-talk-with-putin",
+      "title": "Trump says he has renewed U.S. contact with Russia after talk with Putin"
+     },
+     {
+      "fakt": "15 sierpnia 2025 r. Trump i Putin spotkali się w Anchorage; nie uzgodnili zawieszenia broni.",
+      "data": "2025-08-15",
+      "url": "https://www.aljazeera.com/news/2025/8/16/trump-putin-end-short-summit-without-ceasefire-deal-in-ukraine",
+      "title": "Trump, Putin end short summit without ceasefire deal in Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazywał na licytację jądrową jako to, co zmusi przywódców do rozmów, tymczasem doszło do nich po zmianie władzy w USA."
+    }
+   }
+  },
+  "mbs1-eskalacja-zamiast-rozmow-pokojowych": {
+   "person": "marek-budzisz",
+   "thesis": "Wojna będzie eskalować, a nie zmierzać ku rozmowom pokojowym z powodu wyczerpywania się potencjałów.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po październiku 2022 r. wojna się zaostrzała: Rosja atakowała ukraińską energetykę, a w styczniu 2023 r. USA i Niemcy obiecały Ukrainie nowoczesne czołgi. Pierwsze bezpośrednie rozmowy rosyjsko-ukraińskie od 2022 r. odbyły się dopiero 16 maja 2025 r.",
+   "outcomeDate": "2023",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia plays down West's supply of tanks to Ukraine, renews attacks",
+     "url": "https://www.pbs.org/newshour/world/russia-plays-down-wests-supply-of-tanks-to-ukraine-renews-attacks"
+    },
+    {
+     "title": "After Zelensky signs decree ruling out talks with Putin, Russia resolves to wait for new Ukrainian leader",
+     "url": "https://meduza.io/en/news/2022/10/04/after-zelensky-signs-decree-ruling-out-talks-with-putin-russia-resolves-to-wait-for-new-ukrainian-leader"
+    },
+    {
+     "title": "Russia and Ukraine Agree to Prisoner Swap After First Direct Talks Since 2022 — The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2025/05/16/russia-and-ukraine-resume-direct-talks-for-first-time-since-2022-a89098"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2022 r., po aneksji czterech obwodów, mobilizacji w Rosji i dekrecie wykluczającym rozmowy z Putinem, powszechnie oczekiwano dalszych walk.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W styczniu 2023 r. Niemcy zapowiedziały 14 czołgów Leopard 2, a USA 31 czołgów Abrams; 26 stycznia Rosja przeprowadziła nową falę ataków rakietowych i dronowych, w tym na energetykę.",
+      "data": "2023-01-26",
+      "url": "https://www.pbs.org/newshour/world/russia-plays-down-wests-supply-of-tanks-to-ukraine-renews-attacks",
+      "title": "Russia plays down West's supply of tanks to Ukraine, renews attacks"
+     },
+     {
+      "fakt": "4 października 2022 r. opublikowano dekret Zełenskiego stwierdzający niemożność negocjacji z Putinem; Kreml zapowiedział, że poczeka na zmianę stanowiska.",
+      "data": "2022-10-04",
+      "url": "https://meduza.io/en/news/2022/10/04/after-zelensky-signs-decree-ruling-out-talks-with-putin-russia-resolves-to-wait-for-new-ukrainian-leader",
+      "title": "After Zelensky signs decree ruling out talks with Putin, Russia resolves to wait for new Ukrainian leader"
+     },
+     {
+      "fakt": "Pierwsze bezpośrednie rozmowy Rosji i Ukrainy od 2022 r. odbyły się 16 maja 2025 r. w Stambule.",
+      "data": "2025-05-16",
+      "url": "https://www.themoscowtimes.com/2025/05/16/russia-and-ukraine-resume-direct-talks-for-first-time-since-2022-a89098",
+      "title": "Russia and Ukraine Agree to Prisoner Swap After First Direct Talks Since 2022 — The Moscow Times"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że obie strony liczą na zwycięstwo i będą eskalować, i rzeczywiście żadna nie podjęła wtedy rozmów, a obie zwiększały zaangażowanie."
+    }
+   }
+  },
+  "mbs1-polska-armia-250-tysiecy": {
+   "person": "marek-budzisz",
+   "thesis": "W najbliższych latach Polska zapewne zrealizuje plany rozbudowy wojska do docelowych stanów (w tym ok. 250 tys. żołnierzy oraz WOT).",
+   "outcome": "otwarta",
+   "outcomeNote": "Wojsko rośnie: w czerwcu 2024 r. liczyło łącznie ok. 199 tys. żołnierzy, a w styczniu 2026 r. ok. 216,6 tys., w tym ok. 38 tys. w WOT. Do planowanych stanów wciąż brakuje dużo, ale okres „najbliższych lat” jeszcze trwa.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Jak rośnie armia. Wiemy, ilu żołnierzy ma Wojsko Polskie [ANALIZA]",
+     "url": "https://defence24.pl/sily-zbrojne/jak-rosnie-armia-wiemy-ilu-zolnierzy-ma-wojsko-polskie-analiza"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2024 r. wojsko liczyło ok. 200 tys. żołnierzy, a plany mówiły o ok. 300 tys. łącznie z WOT, co wielu ekspertów uważało za trudne do osiągnięcia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Łączna liczebność wojska wyniosła 199,3 tys. w czerwcu 2024 r. i ponad 216,6 tys. 21 stycznia 2026 r. (WOT ponad 38 tys.); do 300 tys. w czynnej służbie brakowało ponad 83 tys.",
+      "data": "2026-01-21",
+      "url": "https://defence24.pl/sily-zbrojne/jak-rosnie-armia-wiemy-ilu-zolnierzy-ma-wojsko-polskie-analiza",
+      "title": "Jak rośnie armia. Wiemy, ilu żołnierzy ma Wojsko Polskie [ANALIZA]"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs1-polska-armia-problemy-demograficzne-2040": {
+   "person": "marek-budzisz",
+   "thesis": "Ze względu na trendy demograficzne w 2040 r. Polska będzie mieć dramatyczne problemy z ukompletowaniem tworzonych związków taktycznych.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do 2040 r. jeszcze daleko. W sierpniu 2026 r. wojsko liczyło ponad 220 tys. żołnierzy, a jednocześnie w 2025 r. urodziło się rekordowo mało dzieci, około 238 tys., więc na rozstrzygnięcie trzeba poczekać.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland's fertility rate fell to new low in 2025",
+     "url": "https://notesfrompoland.com/2026/05/28/polands-fertility-rate-fell-to-new-low-in-2025/"
+    },
+    {
+     "title": "Wojsko Polskie to ponad 220 tys. żołnierzy. Armia ma się powiększyć dwukrotnie",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-08-15/wojsko-polskie-to-ponad-220-tys-zolnierzy-armia-ma-sie-powiekszyc-dwukrotnie/"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "niska",
+   "priorContext": "We wrześniu 2024 r. armia szybko rosła, ale prognozy demograficzne zapowiadały wyraźny spadek liczby młodych mężczyzn do 2040 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. urodziło się w Polsce około 238 tys. dzieci, powojenne minimum; współczynnik dzietności spadł do 1,068.",
+      "data": "2026-05-28",
+      "url": "https://notesfrompoland.com/2026/05/28/polands-fertility-rate-fell-to-new-low-in-2025/",
+      "title": "Poland's fertility rate fell to new low in 2025"
+     },
+     {
+      "fakt": "Siły Zbrojne RP liczyły w sierpniu 2026 r. ponad 220 tys. żołnierzy, a celem jest około 500 tys. łącznie z rezerwą.",
+      "data": "2026-08-15",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-08-15/wojsko-polskie-to-ponad-220-tys-zolnierzy-armia-ma-sie-powiekszyc-dwukrotnie/",
+      "title": "Wojsko Polskie to ponad 220 tys. żołnierzy. Armia ma się powiększyć dwukrotnie"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs1-rosyjska-armia-poltora-miliona": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja zrealizuje plan rozbudowy sił zbrojnych do 1,5 miliona żołnierzy.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Etatowa liczba wojskowych w Rosji przekroczyła 1,5 mln: dekret z 18 grudnia 2026 r. ustala ją na 1 552 700. To jednak limit na papierze, a faktycznego stanu Rosja nie ujawnia; szacunek Military Balance na początek 2025 r. wynosił około 1,13 mln (wobec 900 tys. w 2021 r.).",
+   "outcomeDate": "2026-12-18",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin expands Russia’s military for the fifth time this year, saying more troops are needed because new NATO members have appeared",
+     "url": "https://meduza.io/en/news/2026/12/18/putin-expands-russia-s-military-for-the-fifth-time-this-year-saying-more-troops-are-needed-because-new-nato-members-have-appeared"
+    },
+    {
+     "title": "4. Military Service",
+     "url": "http://www.euaa.europa.eu/russian-federation-country-focus/4-military-service/"
+    },
+    {
+     "title": "Андрей Белоусов: более 400 тыс. человек заключили контракт с Минобороны в 2026 году",
+     "url": "https://expert.ru/news/andrey-belousov-bolee-400-tys-chelovek-zaklyuchili-kontrakt-s-minoborony-v-2026-godu"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "niska",
+   "priorContext": "We wrześniu 2024 r. Putin nakazał zwiększyć etat do 1,5 mln wojskowych od grudnia; Rosja prowadziła intensywny nabór kontraktowy, choć wątpiono, czy zdoła faktycznie obsadzić wszystkie etaty.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Dekret z 18 grudnia 2026 r. ustala etat sił zbrojnych Rosji na 2 443 830 osób, w tym 1 552 700 wojskowych.",
+      "data": "2026-12-18",
+      "url": "https://meduza.io/en/news/2026/12/18/putin-expands-russia-s-military-for-the-fifth-time-this-year-saying-more-troops-are-needed-because-new-nato-members-have-appeared",
+      "title": "Putin expands Russia’s military for the fifth time this year, saying more troops are needed because new NATO members have appeared"
+     },
+     {
+      "fakt": "Według Military Balance czynnych żołnierzy Rosji było na początku 2025 r. około 1 134 000, wobec 900 000 w 2021 r.",
+      "data": "2025",
+      "url": "http://www.euaa.europa.eu/russian-federation-country-focus/4-military-service/",
+      "title": "4. Military Service"
+     },
+     {
+      "fakt": "W 2026 r. kontrakty wojskowe podpisało ponad 400 tys. osób (według ministra obrony Biełousowa).",
+      "data": "2026-12-17",
+      "url": "https://expert.ru/news/andrey-belousov-bolee-400-tys-chelovek-zaklyuchili-kontrakt-s-minoborony-v-2026-godu",
+      "title": "Андрей Белоусов: более 400 тыс. человек заключили контракт с Минобороны в 2026 году"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs1-sily-rosji-na-flanke-nato": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli wojna na Ukrainie się zakończy, część zaangażowanych tam rosyjskich sił będzie mogła zostać przeniesiona na wschodnią flankę NATO.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź dotyczy sytuacji po zakończeniu wojny, a do 22 grudnia 2026 wojna nadal trwa: rozmowy pokojowe nie przyniosły porozumienia, ogłaszano jedynie krótkie świąteczne przerwy w walkach.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Kushner says 'considerable' work left to end Ukraine war | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    },
+    {
+     "title": "«Перспективы в тумане». Глава ГРУ заявил, что Украина на переговорах с Россией выдвигает «неприемлемые» требования",
+     "url": "https://ru.themoscowtimes.com/2026/12/20/perspektivy-v-tumane-glava-gru-zayavil-chto-ukraina-na-peregovorah-s-rossiey-a814693"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wysłannik USA Jared Kushner oświadczył, że do zakończenia wojny pozostaje jeszcze dużo pracy i nie ma ostatecznych zobowiązań.",
+      "data": "2026-12-11",
+      "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says 'considerable' work left to end Ukraine war | Russia-Ukraine war News | Al Jazeera"
+     },
+     {
+      "fakt": "Rozmowy o zakończeniu wojny utknęły, od rundy w Abu Zabi 10–11 listopada nie wyznaczono kolejnej.",
+      "data": "2026-12-20",
+      "url": "https://ru.themoscowtimes.com/2026/12/20/perspektivy-v-tumane-glava-gru-zayavil-chto-ukraina-na-peregovorah-s-rossiey-a814693",
+      "title": "«Перспективы в тумане». Глава ГРУ заявил, что Украина на переговорах с Россией выдвигает «неприемлемые» требования"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs1-polska-powszechne-przeszkolenie-wojskowe": {
+   "person": "marek-budzisz",
+   "thesis": "Wyzwania bezpieczeństwa prędzej czy później doprowadzą Polskę do decyzji o wprowadzeniu powszechnego przeszkolenia wojskowego, podobnie jak w państwach bałtyckich i skandynawskich.",
+   "outcome": "otwarta",
+   "outcomeNote": "W marcu 2025 r. rząd zapowiedział szeroki program szkoleń, a w listopadzie 2025 r. ruszył system powszechnych szkoleń, ale są one dobrowolne. Decyzji o obowiązkowym przeszkoleniu, jakie mają wskazane przez autora państwa, dotąd nie było, a termin pozostaje otwarty.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "More Military Training, Less Bureaucracy - Poland Ramps Up National Security",
+     "url": "https://www.gov.pl/web/primeminister/more-military-training-less-bureaucracy---poland-ramps-up-national-security"
+    },
+    {
+     "title": "Rusza system powszechnych szkoleń wojskowych. \"Do obrony powołany jest każdy\"",
+     "url": "https://www.polsatnews.pl/wiadomosc/2025-11-05/rusza-system-powszechnych-szkolen-wojskowych-do-obrony-powolany-jest-kazdy/"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "We wrześniu 2024 r. w Polsce pobór był zawieszony, politycy odżegnywali się od jego przywrócenia, a dyskusja o powszechnym szkoleniu dopiero nabierała tempa.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W marcu 2025 r. rząd ogłosił rozbudowę dobrowolnych szkoleń wojskowych z celem 100 tys. przeszkolonych rocznie od 2027 r.",
+      "data": "2025-03-11",
+      "url": "https://www.gov.pl/web/primeminister/more-military-training-less-bureaucracy---poland-ramps-up-national-security",
+      "title": "More Military Training, Less Bureaucracy - Poland Ramps Up National Security"
+     },
+     {
+      "fakt": "W listopadzie 2025 r. ruszył system powszechnych, lecz dobrowolnych szkoleń wojskowych.",
+      "data": "2025-11-05",
+      "url": "https://www.polsatnews.pl/wiadomosc/2025-11-05/rusza-system-powszechnych-szkolen-wojskowych-do-obrony-powolany-jest-kazdy/",
+      "title": "Rusza system powszechnych szkoleń wojskowych. \"Do obrony powołany jest każdy\""
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał pogarszające się bezpieczeństwo i przykład sąsiadów; rząd rzeczywiście zareagował programem szkoleń, ale dobrowolnych."
+    }
+   }
+  },
+  "mbs1-zachod-nie-zwiekszy-pomocy-wystarczajaco": {
+   "person": "marek-budzisz",
+   "thesis": "Zachód nie zdecyduje się zwiększyć wsparcia wojskowego dla Ukrainy w stopniu, jakiego życzą sobie ukraińscy przywódcy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wielkiego zwiększenia pomocy nie było. W 2025 r. amerykańska pomoc wojskowa spadła o 99%, a całość wsparcia wojskowego była o 13% niższa niż średnio w latach 2022–2024, mimo wzrostu pomocy europejskiej o 67%.",
+   "outcomeDate": "2025",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "US military aid to Ukraine dropped 99% in 2025, report finds",
+     "url": "https://kyivindependent.com/us-military-aid-to-ukraine-dropped-99-in-2025-report-finds/"
+    },
+    {
+     "title": "Ukraine Support Tracker: Europe fails to offset US aid drop",
+     "url": "https://nachrichten.idw-online.de/2025/12/10/ukraine-support-tracker-europe-fails-to-offset-us-aid-drop"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2024 r. Zełenski przedstawiał w USA „plan zwycięstwa” z zaproszeniem do NATO i większą pomocą, a sojusznicy reagowali powściągliwie; zbliżały się wybory w USA.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. pomoc wojskowa dla Ukrainy była o 13% niższa od średniej rocznej 2022–2024; amerykańska spadła o 99%, europejska wzrosła o 67%.",
+      "data": "2026-02-11",
+      "url": "https://kyivindependent.com/us-military-aid-to-ukraine-dropped-99-in-2025-report-finds/",
+      "title": "US military aid to Ukraine dropped 99% in 2025, report finds"
+     },
+     {
+      "fakt": "Do października 2025 r. przydzielono 32,5 mld euro pomocy wojskowej wobec średnio około 41,6 mld rocznie w latach 2022–2024.",
+      "data": "2025-12-10",
+      "url": "https://nachrichten.idw-online.de/2025/12/10/ukraine-support-tracker-europe-fails-to-offset-us-aid-drop",
+      "title": "Ukraine Support Tracker: Europe fails to offset US aid drop"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor mówił o przewadze strategii ostrożności na Zachodzie; wsparcie spadło głównie przez zmianę polityki USA, podczas gdy Europa je zwiększyła."
+    }
+   }
+  },
+  "mbs1-rubel-bedzie-dalej-slabl": {
+   "person": "marek-budzisz",
+   "thesis": "Rubel najprawdopodobniej będzie się dalej osłabiał, a skutki odczuje w portfelu każdy Rosjanin, choć nie w ciągu godzin.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W pierwszych tygodniach po wypowiedzi rubel dalej tracił: 4 marca 2022 r. kurs zamknął się na 121 rublach za dolara, a 7 marca w handlu zagranicznym sięgał 133–141. Ceny w Rosji wzrosły w samym marcu o 7,61%. Później, od wiosny, rubel mocno odrobił straty.",
+   "outcomeDate": "2022-03-07",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russian rouble drops to fresh record low in thin offshore trade",
+     "url": "https://www.rte.ie/news/business/2022/0307/1284841-rouble-falling"
+    },
+    {
+     "title": "Russian inflation accelerates to its highest since 1999; Chile inflation hits almost 30-year high — Macro Snapshot",
+     "url": "https://arabnews.com/node/2060451/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "28 lutego 2022 r. rubel runął po sankcjach na bank centralny, a bank centralny podniósł stopę do 20%; powszechnie spodziewano się dalszej presji na kurs i wzrostu cen.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "7 marca 2022 r. rubel osłabił się do 133,5 za dolara (na platformie EBS do 141) wobec piątkowego zamknięcia 121,037.",
+      "data": "2022-03-07",
+      "url": "https://www.rte.ie/news/business/2022/0307/1284841-rouble-falling",
+      "title": "Russian rouble drops to fresh record low in thin offshore trade"
+     },
+     {
+      "fakt": "Ceny konsumpcyjne w Rosji wzrosły w marcu 2022 r. o 7,61% miesiąc do miesiąca, najwięcej od 1999 r.; rubel po rekordowym dołku w marcu odbił w kwietniu.",
+      "data": "2022-04-10",
+      "url": "https://arabnews.com/node/2060451/",
+      "title": "Russian inflation accelerates to its highest since 1999; Chile inflation hits almost 30-year high — Macro Snapshot"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał sankcje, w tym odcięcie banków od SWIFT, i wycofywanie się firm; spadek kursu i skok inflacji nastąpiły, choć kontrole kapitałowe i eksport surowców później odwróciły kurs."
+    }
+   }
+  },
+  "mbs1-sankcje-nie-zatrzymaja-szybko-putina": {
+   "person": "marek-budzisz",
+   "thesis": "Sankcje nie zatrzymają szybko Putina, ale w dłuższej perspektywie odbiorą Rosji możliwość prowadzenia przedłużającej się wojny.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Sankcje nie skłoniły Rosji do wycofania wojsk i pod koniec 2026 r. wojna nadal trwała. Rosyjskie finanse są coraz bardziej obciążone (dochody z ropy i gazu w 11 miesiącach 2026 r. spadły o 10,2%), ale Rosja nie utraciła zdolności do walki i planuje dalsze duże wydatki na obronę.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's Economy Is in Big Trouble: Oil and Gas Revenue Fell 10.2 Percent as Government Spending Jumped 12.9 Percent",
+     "url": "https://nationalsecurityjournal.org/russias-economy-is-in-big-trouble-oil-and-gas-revenue-fell-10-2-percent-as-government-spending-jumped-12-9-percent/"
+    },
+    {
+     "title": "Zelenskyy says he would step down if it meant Russia would end the war",
+     "url": "https://www.koreatimes.co.kr/world/20261216/zelenskyy-says-he-would-step-down-if-it-meant-russia-would-end-the-war"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "niska",
+   "priorContext": "Pod koniec lutego 2022 r. nałożono bezprecedensowe sankcje, rubel się załamał; powszechnie sądzono, że nie zatrzymają one szybko inwazji, a długofalowy skutek był niepewny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od stycznia do listopada 2026 r. dochody Rosji z ropy i gazu spadły rok do roku o 10,2%, a wydatki budżetu wzrosły o 12,9%; na 2027 r. zaplanowano na obronę ok. 208,9 mld dol.",
+      "data": "2026-12-11",
+      "url": "https://nationalsecurityjournal.org/russias-economy-is-in-big-trouble-oil-and-gas-revenue-fell-10-2-percent-as-government-spending-jumped-12-9-percent/",
+      "title": "Russia's Economy Is in Big Trouble: Oil and Gas Revenue Fell 10.2 Percent as Government Spending Jumped 12.9 Percent"
+     },
+     {
+      "fakt": "Zełenski oświadczył, że Ukraina nie odda reszty Donbasu, której żąda Rosja; proponował zamrożenie walk na obecnej linii frontu.",
+      "data": "2026-12-16",
+      "url": "https://www.koreatimes.co.kr/world/20261216/zelenskyy-says-he-would-step-down-if-it-meant-russia-would-end-the-war",
+      "title": "Zelenskyy says he would step down if it meant Russia would end the war"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na długofalowe osłabianie gospodarki przez sankcje i wyjście firm, co częściowo widać, ale nie odebrało to Rosji możliwości prowadzenia wojny."
+    }
+   }
+  },
+  "mbs1-poszukiwanie-pokoju-gdy-ukraina-wytrzyma": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli Ukraina wytrzyma rosyjski napór i Rosjanie nie osiągną spektakularnych sukcesów, zacznie się poszukiwanie rozwiązania pokojowego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ukraina wytrzymała pierwsze uderzenie, a rozmowy o pokoju ruszyły: 29 marca 2022 r. w Stambule Ukraina przedstawiła propozycję neutralności, a Rosja zapowiedziała ograniczenie działań pod Kijowem i Czernihowem. Porozumienia jednak nie osiągnięto.",
+   "outcomeDate": "2022-03-29",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine and Russia make 'most meaningful progress' since start of peace talks",
+     "url": "https://www.euronews.com/2022/03/29/ukraine-and-russia-make-most-meaningful-progress-since-start-of-peace-talks"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "28 lutego 2022 r. właśnie zaczynały się pierwsze rozmowy przy granicy białoruskiej, a przebieg wojny w kolejnych dniach był bardzo niepewny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "29 marca 2022 r. rozmowy w Stambule przyniosły według relacji największy dotąd postęp w negocjacjach Ukrainy i Rosji.",
+      "data": "2022-03-29",
+      "url": "https://www.euronews.com/2022/03/29/ukraine-and-russia-make-most-meaningful-progress-since-start-of-peace-talks",
+      "title": "Ukraine and Russia make 'most meaningful progress' since start of peace talks"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że bez spektakularnych sukcesów Rosja będzie szukać wyjścia z twarzą; po niepowodzeniu pod Kijowem rozmowy przyspieszyły."
+    }
+   }
+  },
+  "mbs1-ukraina-bez-szybkiej-akcesji-ue": {
+   "person": "marek-budzisz",
+   "thesis": "Ukraina nie zostanie szybko przyjęta do UE w specjalnym trybie; osiągalna jest co najwyżej deklaracja otwierająca drogę, a akcesja potrwa.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ukraina dostała w czerwcu 2022 r. status kraju kandydującego, ale nie została przyjęta w przyspieszonym trybie. W grudniu 2026 r., prawie pięć lat później, wciąż negocjuje członkostwo.",
+   "outcomeDate": "2026-12-18",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "European Council grants EU candidate status to Ukraine",
+     "url": "https://www.eeas.europa.eu/delegations/australia/european-council-grants-eu-candidate-status-ukraine_en"
+    },
+    {
+     "title": "EU opens negotiations with Ukraine and Moldova on the final accession clusters",
+     "url": "https://europeanwesternbalkans.com/2026/12/18/eu-opens-negotiations-with-ukraine-and-moldova-on-the-final-accession-clusters/"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec lutego 2022 r. Zełenski prosił o przyjęcie w trybie specjalnym, ale w Unii takiej procedury nie było, a część państw otwarcie studziła oczekiwania.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rada Europejska przyznała Ukrainie status kraju kandydującego (decyzja z 23 czerwca 2022 r.).",
+      "data": "2022-06-24",
+      "url": "https://www.eeas.europa.eu/delegations/australia/european-council-grants-eu-candidate-status-ukraine_en",
+      "title": "European Council grants EU candidate status to Ukraine"
+     },
+     {
+      "fakt": "18 grudnia 2026 r. UE otworzyła dwa ostatnie klastry negocjacyjne z Ukrainą; negocjacje nadal trwają i żaden rozdział nie jest jeszcze zamknięty.",
+      "data": "2026-12-18",
+      "url": "https://europeanwesternbalkans.com/2026/12/18/eu-opens-negotiations-with-ukraine-and-moldova-on-the-final-accession-clusters/",
+      "title": "EU opens negotiations with Ukraine and Moldova on the final accession clusters"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na długą procedurę i konieczność zgód państw członkowskich; akcesja rzeczywiście idzie zwykłym, wieloletnim trybem."
+    }
+   }
+  },
+  "mbs1-rosja-zaatakuje-szlaki-dostaw-broni": {
+   "person": "marek-budzisz",
+   "thesis": "Rosjanie prędzej czy później będą atakować szlaki dostaw broni dla Ukrainy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Stało się tak po niecałych dwóch miesiącach: 25 kwietnia 2022 r. rosyjskie rakiety uderzyły w pięć stacji kolejowych w środkowej i zachodniej Ukrainie, a rosyjskie ministerstwo obrony mówiło, że zniszczyło obiekty zasilające koleje dowożące zagraniczną broń.",
+   "outcomeDate": "2022-04-25",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia-Ukraine latest updates: Moscow targets arms supply routes",
+     "url": "https://www.aljazeera.com/news/2022/4/24/russia-ukraine-live-news-blinken-meets-zelenskyy-says-adviser"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "28 lutego 2022 r. trwała pełnoskalowa inwazja, a kraje Zachodu ogłaszały dostawy broni przez Polskę; ataki na trasy przerzutu były powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "25 kwietnia 2022 r. Rosja ostrzelała pięć stacji kolejowych i obiekty zasilające linie, którymi dostarczano zagraniczną broń.",
+      "data": "2022-04-25",
+      "url": "https://www.aljazeera.com/news/2022/4/24/russia-ukraine-live-news-blinken-meets-zelenskyy-says-adviser",
+      "title": "Russia-Ukraine latest updates: Moscow targets arms supply routes"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Rosja chcąc wygrać musi odciąć ukraińskie wojsko od zaopatrzenia, i dokładnie tym celem uzasadniano ataki na koleje."
+    }
+   }
+  },
+  "mbs1-polska-celem-rosyjskiej-dywersji": {
+   "person": "marek-budzisz",
+   "thesis": "Polska jako hub dostaw dla Ukrainy stanie się celem wrogich działań Rosji, raczej dywersji niż uderzeń rakietowych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Polska stała się celem rosyjskiej dywersji: rząd przypisał rosyjskim służbom podpalenie centrum handlowego Marywilska w 2024 r. oraz wysadzenie torów na trasie, którą idzie pomoc dla Ukrainy, w listopadzie 2025 r. Rosja nie przeprowadziła na Polskę uderzenia rakietowego.",
+   "outcomeDate": "2025-11-18",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland blames Russian intelligence for blast on railway line to Ukraine",
+     "url": "https://www.euronews.com/2025/11/18/poland-suggests-russia-is-responsible-for-railway-blast-on-ukraine-delivery-line"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec lutego 2022 r. Polska stawała się głównym korytarzem pomocy wojskowej, a eksperci spodziewali się rosyjskich działań hybrydowych, uderzenie na państwo NATO uważano za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Premier Tusk oskarżył rosyjskie służby o zorganizowanie wybuchu na linii kolejowej służącej do transportu pomocy dla Ukrainy.",
+      "data": "2025-11-18",
+      "url": "https://www.euronews.com/2025/11/18/poland-suggests-russia-is-responsible-for-railway-blast-on-ukraine-delivery-line",
+      "title": "Poland blames Russian intelligence for blast on railway line to Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Rosja będzie chciała odciąć Ukrainę od zaopatrzenia idącego przez Polskę, i atak na linię kolejową pasuje do tego mechanizmu."
+    }
+   }
+  },
+  "mbs1-szersza-zgoda-na-ataki-w-rosji": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli Rosja będzie kontynuować wojnę, sojusznicy będą rozszerzać zakres zgody na ataki zachodnią bronią na cele w Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja kontynuowała wojnę, a 17 listopada 2024 r. USA zezwoliły Ukrainie na głębsze uderzenia w Rosji dostarczonymi przez siebie pociskami, czyli szerzej niż w czerwcu 2024 r.",
+   "outcomeDate": "2024-11-17",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Biden gives Ukraine permission to use U.S.-supplied missiles for deeper strikes inside Russia",
+     "url": "https://www.pbs.org/newshour/amp/world/biden-gives-ukraine-permission-to-use-u-s-supplied-missiles-for-deeper-strikes-inside-russia"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2024 r. USA i Francja właśnie pozwoliły na ograniczone uderzenia w przygraniczne obwody, a Kijów naciskał na dalsze zgody.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Biden zezwolił Ukrainie na głębsze uderzenia w Rosji pociskami dostarczonymi przez USA.",
+      "data": "2024-11-17",
+      "url": "https://www.pbs.org/newshour/amp/world/biden-gives-ukraine-permission-to-use-u-s-supplied-missiles-for-deeper-strikes-inside-russia",
+      "title": "Biden gives Ukraine permission to use U.S.-supplied missiles for deeper strikes inside Russia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał dotychczasową praktykę stopniowego znoszenia ograniczeń przez sojuszników i tak stało się również tym razem."
+    }
+   }
+  },
+  "mbs1-wojna-siegnie-glebiej-w-rosje": {
+   "person": "marek-budzisz",
+   "thesis": "Z dużym prawdopodobieństwem wojna dotrze głębiej na terytorium Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wojna sięgnęła dużo głębiej: w listopadzie 2024 r. USA zgodziły się na uderzenia rakietami ATACMS w głąb Rosji, a w lipcu 2026 r. ukraińskie drony trafiły rafinerię w Omsku, około 2700 km od terenów kontrolowanych przez Ukrainę.",
+   "outcomeDate": "2024-11-17",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Biden gives Ukraine permission to use U.S.-supplied missiles for deeper strikes inside Russia",
+     "url": "https://www.pbs.org/newshour/amp/world/biden-gives-ukraine-permission-to-use-u-s-supplied-missiles-for-deeper-strikes-inside-russia"
+    },
+    {
+     "title": "Ukrainian drones hit Russia's largest refinery, in one of deepest strikes yet",
+     "url": "https://www.thestar.com.my/news/world/2026/07/07/ukrainian-drones-hit-russia039s-largest-refinery-in-one-of-deepest-strikes-yet"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2024 r. sojusznicy właśnie pozwolili na ograniczone uderzenia zachodnią bronią w przygranicznych obwodach, a ukraińskie drony atakowały już rafinerie w Rosji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Biden zezwolił Ukrainie na głębsze uderzenia w Rosji pociskami dostarczonymi przez USA.",
+      "data": "2024-11-17",
+      "url": "https://www.pbs.org/newshour/amp/world/biden-gives-ukraine-permission-to-use-u-s-supplied-missiles-for-deeper-strikes-inside-russia",
+      "title": "Biden gives Ukraine permission to use U.S.-supplied missiles for deeper strikes inside Russia"
+     },
+     {
+      "fakt": "Ukraińskie drony uderzyły w rafinerię w Omsku, około 2700 km od terytorium kontrolowanego przez Ukrainę.",
+      "data": "2026-07-06",
+      "url": "https://www.thestar.com.my/news/world/2026/07/07/ukrainian-drones-hit-russia039s-largest-refinery-in-one-of-deepest-strikes-yet",
+      "title": "Ukrainian drones hit Russia's largest refinery, in one of deepest strikes yet"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał rozszerzanie zgód sojuszników na uderzenia; tak się stało, a dodatkowo duży udział miały ukraińskie drony dalekiego zasięgu."
+    }
+   }
+  },
+  "mbs1-przeciagajaca-wojna-rodzi-ryzyka-dla-rosji": {
+   "person": "marek-budzisz",
+   "thesis": "Wojna będzie się przeciągać, a po stronie rosyjskiej zaczną się pojawiać ryzyka.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W grudniu 2026 r. wojna nadal trwa. Po stronie rosyjskiej problemy się pojawiły: w listopadzie 2026 r. ukraińskie ataki na rafinerie wywołały poważny kryzys paliwowy, a zdolności przerobowe spadły według szacunków o ok. 30% od końca października.",
+   "outcomeDate": "2026-11-13",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "\"The situation is very serious\": Ukraine may have knocked out half of Russia's petrol production",
+     "url": "https://www.pravda.com.ua/eng/news/2026/11/13/8062778/"
+    },
+    {
+     "title": "EU opens negotiations with Ukraine and Moldova on the final accession clusters",
+     "url": "https://europeanwesternbalkans.com/2026/12/18/eu-opens-negotiations-with-ukraine-and-moldova-on-the-final-accession-clusters/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W połowie 2024 r. Rosja miała inicjatywę na froncie, ale powszechnie oczekiwano długiej wojny na wyczerpanie i narastających kosztów dla rosyjskiej gospodarki.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po serii ataków na duże rafinerie (Omsk, Kiriszi, Riazań i inne) rosyjskie zdolności przerobu ropy miały spaść o ok. 30% od końca października, a Rosnieft ograniczył sprzedaż paliw na stacjach we wszystkich regionach.",
+      "data": "2026-11-13",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/13/8062778/",
+      "title": "\"The situation is very serious\": Ukraine may have knocked out half of Russia's petrol production"
+     },
+     {
+      "fakt": "18 grudnia 2026 r. UE otworzyła dwa ostatnie klastry negocjacyjne z Ukrainą; negocjacje nadal trwają i żaden rozdział nie jest jeszcze zamknięty.",
+      "data": "2026-12-18",
+      "url": "https://europeanwesternbalkans.com/2026/12/18/eu-opens-negotiations-with-ukraine-and-moldova-on-the-final-accession-clusters/",
+      "title": "EU opens negotiations with Ukraine and Moldova on the final accession clusters"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał długą wojnę, pomoc Zachodu i sankcje; wojna się przeciągnęła i problemy narosły, choć ich widocznym źródłem są też ukraińskie uderzenia w rafinerie, o których nie mówił."
+    }
+   }
+  },
+  "mbs1-o-pokoju-rozstrzygna-duze-mocarstwa": {
+   "person": "marek-budzisz",
+   "thesis": "O negocjacjach pokojowych nie rozstrzygną wielkie konferencje jak ta w Szwajcarii, lecz gra ograniczonej liczby dużych mocarstw.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po szwajcarskim szczycie z czerwca 2024 r. rozmowy o pokoju przeniosły się do wąskiego grona: w sierpniu 2025 r. Trump spotkał się z Putinem na Alasce, a w 2026 r. w Abu Zabi prowadzono rozmowy Ukrainy i Rosji z udziałem USA. Do grudnia 2026 r. porozumienia nie ma, ale ciężar negocjacji nie spoczął na wielkich konferencjach.",
+   "outcomeDate": "2025-08-15",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "'No deal' at Trump-Putin meeting: Key takeaways from Alaska summit",
+     "url": "https://aljazeera.com/news/2025/8/16/no-deal-at-trump-putin-meeting-key-takeaways-from-alaska-summit"
+    },
+    {
+     "title": "Ukraine-Russia-US hold talks in Abu Dhabi with territory as key issue",
+     "url": "https://aljazeera.com/news/2026/1/23/ukraine-russia-us-talks-open-in-abu-dhabi-with-territory-as-key-issue"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2024 r. odbywał się szczyt w Szwajcarii bez Rosji i bez udziału Chin na wysokim szczeblu, więc powszechnie uznawano, że sam nie doprowadzi do pokoju.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Spotkanie Trumpa z Putinem na Alasce o wojnie na Ukrainie zakończyło się bez porozumienia.",
+      "data": "2025-08-16",
+      "url": "https://aljazeera.com/news/2025/8/16/no-deal-at-trump-putin-meeting-key-takeaways-from-alaska-summit",
+      "title": "'No deal' at Trump-Putin meeting: Key takeaways from Alaska summit"
+     },
+     {
+      "fakt": "W Abu Zabi odbyły się trójstronne rozmowy delegacji Ukrainy, Rosji i USA.",
+      "data": "2026-01-23",
+      "url": "https://aljazeera.com/news/2026/1/23/ukraine-russia-us-talks-open-in-abu-dhabi-with-territory-as-key-issue",
+      "title": "Ukraine-Russia-US hold talks in Abu Dhabi with territory as key issue"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że państwa zarabiające na handlu z Rosją nie będą jej naciskać, więc o rozmowach zdecydują najwięksi gracze, i negocjacje faktycznie przejęło wąskie grono."
+    }
+   }
+  },
+  "mbs1-brak-rozmow-w-poltora-miesiaca": {
+   "person": "marek-budzisz",
+   "thesis": "Rozmowy pokojowe, do których dąży Zachód, nie rozpoczną się w ciągu miesiąca czy półtora od czerwca 2024 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do końca lipca 2024 r. rozmowy pokojowe się nie zaczęły. Pierwsze bezpośrednie rozmowy Rosji i Ukrainy od 2022 r. odbyły się dopiero w maju 2025 r. w Stambule.",
+   "outcomeDate": "2024-07-31",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia and Ukraine Agree to Prisoner Swap After First Direct Talks Since 2022",
+     "url": "https://www.themoscowtimes.com/2025/05/16/russia-and-ukraine-resume-direct-talks-for-first-time-since-2022-a89098"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2024 r. Putin stawiał warunki nie do przyjęcia dla Kijowa, a szczyt w Szwajcarii odbywał się bez Rosji; szybkie rozmowy uważano za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W maju 2025 r. w Stambule odbyły się pierwsze od 2022 r. bezpośrednie rozmowy Rosji i Ukrainy.",
+      "data": "2025-05-16",
+      "url": "https://www.themoscowtimes.com/2025/05/16/russia-and-ukraine-resume-direct-talks-for-first-time-since-2022-a89098",
+      "title": "Russia and Ukraine Agree to Prisoner Swap After First Direct Talks Since 2022"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor mówił, że Zachód dopiero buduje warunki polityczne do rozmów, i rzeczywiście negocjacje ruszyły znacznie później."
+    }
+   }
+  },
+  "mbs1-kompromis-terytorialny-w-negocjacjach": {
+   "person": "marek-budzisz",
+   "thesis": "Negocjacje o zakończeniu wojny będą wymagały szukania kompromisu w sprawie terytoriów.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W rozmowach prowadzonych od 2025 r. z udziałem USA sprawa terytoriów, zwłaszcza Donbasu, stała się jednym z głównych punktów spornych i szukano tu rozwiązań pośrednich, np. strefy wolnego handlu. Porozumienia dotąd nie ma.",
+   "outcomeDate": "2026-01-23",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine, Russia and U.S. to discuss fraught issue of territorial concessions",
+     "url": "https://www.pbs.org/newshour/world/ukraine-russia-and-u-s-to-discuss-fraught-issue-of-territorial-concessions"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2024 r. Putin żądał wycofania Ukrainy z czterech obwodów, Ukraina – pełnego wycofania Rosji; wielu obserwatorów uważało, że ewentualne rozmowy i tak będą dotyczyć terytoriów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Przed rozmowami Ukrainy, Rosji i USA w Abu Zabi Zełenski mówił, że kluczowa będzie przyszłość Donbasu; proponował tam strefę wolnego handlu pod kontrolą Ukrainy, a Kreml żądał wycofania wojsk ukraińskich.",
+      "data": "2026-01-23",
+      "url": "https://www.pbs.org/newshour/world/ukraine-russia-and-u-s-to-discuss-fraught-issue-of-territorial-concessions",
+      "title": "Ukraine, Russia and U.S. to discuss fraught issue of territorial concessions"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor zauważył, że ani oddanie przez Ukrainę dalszych ziem, ani zwrot wszystkich przez Rosję nie są do przyjęcia dla drugiej strony, więc negocjować trzeba to, co pomiędzy; spór tak właśnie wygląda."
+    }
+   }
+  },
+  "mbs1-armenia-proba-obalenia-paszyniana-nieudana": {
+   "person": "marek-budzisz",
+   "thesis": "Rosyjska próba destabilizacji Armenii i obalenia Paszyniana będzie nieskuteczna.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Paszynian utrzymał władzę: w czerwcu 2025 r. władze ogłosiły wykrycie spisku mającego go obalić, a w czerwcu 2026 r. jego partia wygrała wybory parlamentarne z wynikiem blisko 50%.",
+   "outcomeDate": "2026-06-07",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Armenia's pro-Europe party wins election and confirms move away from Russia",
+     "url": "https://www.irishtimes.com/world/europe/2026/06/08/armenias-pro-europe-party-wins-election-and-confirms-move-away-from-russia/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2024 r. w Erywaniu trwały protesty przeciw ustępstwom wobec Azerbejdżanu pod przewodnictwem arcybiskupa Galstaniana, ale rząd miał większość w parlamencie i kontrolę nad służbami.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Partia Paszyniana wygrała wybory parlamentarne 7 czerwca 2026 r., potwierdzając kurs na oddalanie się od Rosji.",
+      "data": "2026-06-08",
+      "url": "https://www.irishtimes.com/world/europe/2026/06/08/armenias-pro-europe-party-wins-election-and-confirms-move-away-from-russia/",
+      "title": "Armenia's pro-Europe party wins election and confirms move away from Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs1-partnerzy-handlowi-nie-nacisna-rosji": {
+   "person": "marek-budzisz",
+   "thesis": "Państwa zarabiające na handlu z Rosją na razie raczej nie zaryzykują własnych interesów, by naciskać ją w sprawie pokoju.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na szwajcarskim szczycie w czerwcu 2024 r. Indie, Brazylia, RPA i Arabia Saudyjska nie podpisały komunikatu. Chiny i Indie pozostały głównymi odbiorcami rosyjskiej ropy: w 2024 r. kupowały odpowiednio ok. 2,2 i 1,7 mln baryłek dziennie.",
+   "outcomeDate": "2025-08-07",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's oil exports have decreased modestly since 2022, shifting toward Asia",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=65885"
+    },
+    {
+     "title": "Russia's BRICS partners refuse to sign Ukraine peace summit declaration",
+     "url": "https://novayagazeta.eu/articles/2024/06/16/russias-brics-partners-refuse-to-sign-ukraine-peace-summit-declaration-en-news"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2024 r. Chiny i Indie masowo kupowały rosyjską ropę, Chiny nie przyjechały na szczyt, a niewielu spodziewało się zmiany tego podejścia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2024 r. Chiny importowały z Rosji ok. 2,2 mln baryłek ropy i kondensatu dziennie, a Indie ok. 1,7 mln.",
+      "data": "2025-08-07",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=65885",
+      "title": "Russia's oil exports have decreased modestly since 2022, shifting toward Asia"
+     },
+     {
+      "fakt": "12 z 92 państw uczestniczących w szczycie pokojowym w Szwajcarii nie podpisało komunikatu końcowego, m.in. Indie, Brazylia, RPA i Arabia Saudyjska.",
+      "data": "2024-06-16",
+      "url": "https://novayagazeta.eu/articles/2024/06/16/russias-brics-partners-refuse-to-sign-ukraine-peace-summit-declaration-en-news",
+      "title": "Russia's BRICS partners refuse to sign Ukraine peace summit declaration"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał zyski z handlu jako hamulec nacisku; duże zakupy rosyjskiej ropy rzeczywiście trwały."
+    }
+   }
+  }
+ }
+}
