@@ -1,0 +1,622 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-22",
+ "kontrola": [
+  {
+   "id": "kw-td-napiecie-miedzy-wegrami-a-unia",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "lss8-zaangazowanie-moze-sciagnac-odwet-na-polske": {
+   "person": "leszek-sykulski",
+   "thesis": "Zaangażowanie Polski po stronie Ukrainy może, i jest to prawdopodobne, doprowadzić do rosyjsko-białoruskiego odwetu na terytorium Polski.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Otwartego uderzenia zbrojnego Rosji i Białorusi na Polskę nie było, ale wrogie działania na jej terytorium się nasiliły: naruszenie przestrzeni powietrznej przez rosyjskie drony we wrześniu 2025 r., sabotaż kolei przypisany rosyjskim służbom w listopadzie 2025 r. i upadek dwóch rakiet oraz drona w listopadzie 2026 r., nazwany przez premiera celową prowokacją.",
+   "outcomeDate": "2026-11-20",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland shoots down Russian drones: Will NATO enter war in Ukraine?",
+     "url": "https://www.aljazeera.com/news/2025/9/10/poland-shoots-down-russian-drones-will-nato-enter-war-in-ukraine"
+    },
+    {
+     "title": "PM Tusk in Parliament: Russia Behind Sabotage Attacks in Poland",
+     "url": "https://www.gov.pl/web/primeminister/pm-tusk-in-parliament-russia-behind-sabotage-attacks-in-poland"
+    },
+    {
+     "title": "Russian objects in Polish airspace. PM Tusk: Not an accident",
+     "url": "https://www.gov.pl/web/primeminister/russian-objects-in-polish-airspace-pm-tusk-not-an-accident"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2023 r. spodziewano się rosyjskich działań hybrydowych i szpiegostwa, a zbrojny atak na państwo NATO uchodził za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Podczas ataku na Ukrainę rosyjskie drony 19 razy naruszyły polską przestrzeń powietrzną; część zestrzelono.",
+      "data": "2025-09-10",
+      "url": "https://www.aljazeera.com/news/2025/9/10/poland-shoots-down-russian-drones-will-nato-enter-war-in-ukraine",
+      "title": "Poland shoots down Russian drones: Will NATO enter war in Ukraine?"
+     },
+     {
+      "fakt": "Premier poinformował o sabotażu na linii Warszawa–Lublin dokonanym przez osoby pracujące dla rosyjskich służb.",
+      "data": "2025-11-18",
+      "url": "https://www.gov.pl/web/primeminister/pm-tusk-in-parliament-russia-behind-sabotage-attacks-in-poland",
+      "title": "PM Tusk in Parliament: Russia Behind Sabotage Attacks in Poland"
+     },
+     {
+      "fakt": "Rosyjskie obiekty spadły w trzech miejscowościach; Tusk ocenił to jako prawdopodobnie celową prowokację; ofiar nie było.",
+      "data": "2026-11-20",
+      "url": "https://www.gov.pl/web/primeminister/russian-objects-in-polish-airspace-pm-tusk-not-an-accident",
+      "title": "Russian objects in Polish airspace. PM Tusk: Not an accident"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał odwet z polską pomocą dla Ukrainy; wrogie działania Rosji nastąpiły, ale zapowiadanego uderzenia lotniczego z ofiarami nie było."
+    }
+   }
+  },
+  "lss8-ciezar-odwetu-poniosa-cywile": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli Rosja zaatakuje Polskę w odwecie, główny ciężar tego ataku poniesie ludność cywilna.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy skutków rosyjskiego ataku odwetowego na Polskę, a do takiego ataku do grudnia 2026 r. nie doszło. We wrześniu 2025 r. drony naruszyły polską przestrzeń powietrzną, a we wrześniu 2026 r. premier mówił o zagrożeniu atakami dopiero w przyszłości.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "NATO allies held Article 4 consultations after Russian drone incursion. Here's what that means",
+     "url": "https://www.pbs.org/newshour/world/nato-allies-held-article-4-consultations-after-russian-drone-incursion-heres-what-that-means"
+    },
+    {
+     "title": "Tusk: intelligence sees Russian plan for drone strikes on Poland, allies",
+     "url": "https://www.euronews.com/2026/09/17/tusk-intelligence-sees-russian-plan-for-drone-strikes-on-poland-allies"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 września 2025 r. rosyjskie drony wleciały nad Polskę, część zestrzelono, a sojusznicy przeprowadzili konsultacje z art. 4 NATO.",
+      "data": "2025-09-10",
+      "url": "https://www.pbs.org/newshour/world/nato-allies-held-article-4-consultations-after-russian-drone-incursion-heres-what-that-means",
+      "title": "NATO allies held Article 4 consultations after Russian drone incursion. Here's what that means"
+     },
+     {
+      "fakt": "17 września 2026 r. Donald Tusk ostrzegł w Sejmie, że Rosja planuje hybrydowe uderzenia dronami i rakietami m.in. na Polskę, jako scenariusz na najbliższe miesiące.",
+      "data": "2026-09-17",
+      "url": "https://www.euronews.com/2026/09/17/tusk-intelligence-sees-russian-plan-for-drone-strikes-on-poland-allies",
+      "title": "Tusk: intelligence sees Russian plan for drone strikes on Poland, allies"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss8-podzial-stref-wplywow-kosztem-polski": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli w perspektywie roku do trzech lat USA, Chiny i Rosja porozumieją się co do podziału stref wpływów, bardzo prawdopodobnie odbędzie się to kosztem Polski.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zakładała, że trzy mocarstwa w ciągu roku do trzech lat podzielą strefy wpływów, a takiego porozumienia w tym czasie nie zawarto. Także szczyt w Shenzhen w listopadzie 2026 r. nie przyniósł takiego podziału.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Trump, Xi and Putin meet as global alliances hang in the balance",
+     "url": "https://www.kunc.org/npr-news/2026-11-19/trump-xi-and-putin-meet-as-global-alliances-hang-in-the-balance"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Szczyt Trumpa, Xi i Putina w Shenzhen w listopadzie 2026 r. zakończył się deklaracją o ryzyku jądrowym, ropie i reformie ONZ, bez rozstrzygnięć o strefach wpływów i bez porozumienia w sprawie Ukrainy.",
+      "data": "2026-11-19",
+      "url": "https://www.kunc.org/npr-news/2026-11-19/trump-xi-and-putin-meet-as-global-alliances-hang-in-the-balance",
+      "title": "Trump, Xi and Putin meet as global alliances hang in the balance"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss8-oboz-dla-przeciwnikow-wladzy-w-polsce": {
+   "person": "leszek-sykulski",
+   "thesis": "Stworzenie w Polsce czegoś na kształt obozu w Berezie Kartuskiej dla przeciwników władzy jest tylko kwestią czasu.",
+   "outcome": "chybiona",
+   "outcomeNote": "Taki obóz nie powstał. Rząd PiS, o którym mówił autor, stracił władzę po wyborach z 15 października 2023 r., a 13 grudnia 2023 r. zaprzysiężono rząd Donalda Tuska.",
+   "outcomeDate": "2023-12-13",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "New Polish government under Donald Tusk sworn into office",
+     "url": "https://www.polskieradio.pl/395/7784/artykul/3299212,new-polish-government-under-donald-tusk-sworn-into-office"
+    }
+   ],
+   "prior": 0.02,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2023 r. trwały spory o praworządność, ale zbliżały się wybory, a utworzenie obozu dla przeciwników władzy uchodziło za skrajnie nieprawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zaprzysiężenie rządu Tuska zakończyło osiem lat rządów PiS.",
+      "data": "2023-12-13",
+      "url": "https://www.polskieradio.pl/395/7784/artykul/3299212,new-polish-government-under-donald-tusk-sworn-into-office",
+      "title": "New Polish government under Donald Tusk sworn into office"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor przewidywał szybkie przejście do dyktatury, tymczasem władza zmieniła się w drodze wyborów."
+    }
+   }
+  },
+  "lss8-masowe-aresztowania-kolejnym-etapem-represji": {
+   "person": "leszek-sykulski",
+   "thesis": "Kolejnym etapem represji w Polsce będą masowe aresztowania lub internowania opozycjonistów (internowania w razie stanu nadzwyczajnego).",
+   "outcome": "chybiona",
+   "outcomeNote": "Do końca rządów ówczesnej władzy nie doszło w Polsce do masowych aresztowań ani internowań. W grudniu 2023 r., po październikowych wyborach, premierem został Donald Tusk, a raport Freedom House za 2024 r. ocenia Polskę jako kraj wolny (82/100) i nie wspomina o masowych zatrzymaniach.",
+   "outcomeDate": "2023-12",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Poland: Freedom in the World 2025 Country Report",
+     "url": "https://freedomhouse.org/country/poland/freedom-world/2025"
+    }
+   ],
+   "prior": 0.02,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku 2023 r. Polska szykowała się do wyborów jesiennych i nie było planów stanu nadzwyczajnego ani masowych zatrzymań opozycji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wyborach z października 2023 r. poprzedni rząd przegrał głosowanie nad wotum zaufania i w grudniu 2023 r. premierem został Donald Tusk; Polska ma ocenę 82/100, status „wolna”, bez wzmianki o masowych aresztowaniach.",
+      "data": "2023-12",
+      "url": "https://freedomhouse.org/country/poland/freedom-world/2025",
+      "title": "Poland: Freedom in the World 2025 Country Report"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wiązał represje z głębszym zaangażowaniem w wojnę i naciskiem na służby; pomoc wojskowa trwała, a masowych represji nie było."
+    }
+   }
+  },
+  "lss8-wojna-braki-lekow-wody-i-zywnosci": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeżeli Polska znajdzie się w wojnie, będą problemy z lekami, wodą pitną i żywnością, a ludzie będą się chronić w piwnicach przed nalotami, dronami i rakietami.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza opisuje, co stanie się, jeśli Polska znajdzie się w wojnie, a do grudnia 2026 r. tak się nie stało. We wrześniu 2026 r. premier ostrzegał przed możliwymi uderzeniami dopiero w kolejnych miesiącach.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Tusk: intelligence sees Russian plan for drone strikes on Poland, allies",
+     "url": "https://www.euronews.com/2026/09/17/tusk-intelligence-sees-russian-plan-for-drone-strikes-on-poland-allies"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 września 2026 r. Donald Tusk mówił w Sejmie o ryzyku rosyjskich uderzeń hybrydowych na Polskę w nadchodzących miesiącach; Polska nie była w stanie wojny.",
+      "data": "2026-09-17",
+      "url": "https://www.euronews.com/2026/09/17/tusk-intelligence-sees-russian-plan-for-drone-strikes-on-poland-allies",
+      "title": "Tusk: intelligence sees Russian plan for drone strikes on Poland, allies"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss8-ropa-i-gaz-nie-uchronia-gospodarki-usa": {
+   "person": "leszek-sykulski",
+   "thesis": "Własna ropa i gaz nie uchronią gospodarki USA przed skutkami wojny z Iranem, w tym skokami cen.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po ataku z 28 lutego 2026 r. średnia cena benzyny w USA wzrosła z 2,98 do 4,50 dolara za galon (12 maja), a roczna inflacja sięgnęła w kwietniu 3,8%, przy energii droższej o 17,9%.",
+   "outcomeDate": "2026-05-12",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "US faces rising costs with Iran war driving energy prices, inflation higher",
+     "url": "https://www.aljazeera.com/economy/2026/5/12/us-faces-rising-costs-with-iran-war-driving-energy-prices-inflation-higher"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W połowie marca 2026 r. ceny paliw w USA już szybko rosły po wybuchu wojny i zakłóceniach w cieśninie Ormuz.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Benzyna zdrożała z 2,98 dol. (28 lutego) do 4,50 dol. za galon; inflacja CPI w kwietniu 3,8% rok do roku, energia +17,9%.",
+      "data": "2026-05-12",
+      "url": "https://www.aljazeera.com/economy/2026/5/12/us-faces-rising-costs-with-iran-war-driving-energy-prices-inflation-higher",
+      "title": "US faces rising costs with Iran war driving energy prices, inflation higher"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że własne wydobycie nie izoluje USA od wstrząsu na rynku ropy; skok cen po blokadzie cieśniny Ormuz to potwierdził."
+    }
+   }
+  },
+  "lss8-integracja-obronna-rosji-i-bialorusi-niejawna": {
+   "person": "leszek-sykulski",
+   "thesis": "Integracja obronna Rosji i Białorusi będzie omawiana osobno i pozostanie w dużej mierze niejawna.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Nową doktrynę wojskową Państwa Związkowego przyjęto 4 listopada 2021 r. obok pakietu 28 programów gospodarczych, a jej tekst upubliczniono przed ćwiczeniami w lutym 2022 r. Nie da się sprawdzić, jaka część uzgodnień obronnych pozostała tajna.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "На заседании Высшего госсовета Союзного государства утверждены 28 союзных программ",
+     "url": "https://www.bfm.ru/news/485268"
+    },
+    {
+     "title": "New Belarus-Russia Military Doctrine 2021 and Allied Resolve 2022 (Part One)",
+     "url": "https://jamestown.org/?p=91785"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "We wrześniu 2021 r. ogłaszano pakiet 28 programów gospodarczych, a współpraca wojskowa Rosji i Białorusi była z natury w dużej części niejawna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zatwierdzono 28 programów, głównie gospodarczych, a osobno wymieniono nową doktrynę wojskową.",
+      "data": "2021-11-04",
+      "url": "https://www.bfm.ru/news/485268",
+      "title": "На заседании Высшего госсовета Союзного государства утверждены 28 союзных программ"
+     },
+     {
+      "fakt": "Tekst doktryny wojskowej upubliczniono przed ćwiczeniami Allied Resolve 2022.",
+      "data": "2022-02-09",
+      "url": "https://jamestown.org/?p=91785",
+      "title": "New Belarus-Russia Military Doctrine 2021 and Allied Resolve 2022 (Part One)"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss8-jedna-rosja-wygra-wybory-do-dumy": {
+   "person": "leszek-sykulski",
+   "thesis": "Wybory do Dumy w 2021 r. wygra Jedna Rosja, bez wielkich niespodzianek.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Jedna Rosja wygrała wybory z września 2021 r. i zdobyła 324 z 450 mandatów, zachowując większość konstytucyjną, mimo oskarżeń o fałszerstwa.",
+   "outcomeDate": "2021-09-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin's Party Keeps Parliament Supermajority in Controversial Election – Final Results",
+     "url": "https://www.themoscowtimes.com/2021/09/24/putins-party-keeps-parliament-supermajority-in-controversial-election-final-results-a75139"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "Kilka dni po głosowaniu rozpoczętym we wrześniu 2021 r. i przy kontrolowanym systemie politycznym zwycięstwo Jednej Rosji uchodziło za pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według ostatecznych wyników Jedna Rosja zdobyła 324 mandaty, o 19 mniej niż w 2016 r.",
+      "data": "2021-09-24",
+      "url": "https://www.themoscowtimes.com/2021/09/24/putins-party-keeps-parliament-supermajority-in-controversial-election-final-results-a75139",
+      "title": "Putin's Party Keeps Parliament Supermajority in Controversial Election – Final Results"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał Dumę za organ o ograniczonej roli i nie spodziewał się zmian w układzie sił, co potwierdził wynik."
+    }
+   }
+  },
+  "lss8-komunisci-wejda-do-dumy-2021": {
+   "person": "leszek-sykulski",
+   "thesis": "Komunistyczna Partia Federacji Rosyjskiej wejdzie do Dumy w wyborach 2021 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W wyborach z 17–19 września 2021 r. komuniści zdobyli prawie 19% głosów z list i 57 mandatów.",
+   "outcomeDate": "2021-09-19",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "It's official Meduza dissects Russia's election results, the success of the Communists and 'New People,'",
+     "url": "https://meduza.io/en/feature/2021/09/22/it-s-official"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "KPRF od lat była drugą siłą w Dumie, a sondaże dawały jej wyraźnie więcej niż 5-procentowy próg.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "KPRF dostała prawie 19% głosów z list partyjnych i 57 mandatów w Dumie.",
+      "data": "2021-09",
+      "url": "https://meduza.io/en/feature/2021/09/22/it-s-official",
+      "title": "It's official Meduza dissects Russia's election results, the success of the Communists and 'New People,'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss8-ldpr-i-sprawiedliwa-rosja-w-dumie": {
+   "person": "leszek-sykulski",
+   "thesis": "Do Dumy w 2021 r. wejdą także LDPR Żyrinowskiego i Sprawiedliwa Rosja Mironowa.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Obie partie weszły do Dumy wybranej we wrześniu 2021 r.: LDPR zdobyła 21 mandatów, a Sprawiedliwa Rosja 27.",
+   "outcomeDate": "2021-09-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin's Party Keeps Parliament Supermajority in Controversial Election – Final Results",
+     "url": "https://www.themoscowtimes.com/2021/09/24/putins-party-keeps-parliament-supermajority-in-controversial-election-final-results-a75139"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Obie partie zasiadały w Dumie, a sondaże z września 2021 r. dawały im poparcie powyżej progu 5%.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ostateczne wyniki: LDPR 21 mandatów, Sprawiedliwa Rosja – Za Prawdę 27 mandatów.",
+      "data": "2021-09-24",
+      "url": "https://www.themoscowtimes.com/2021/09/24/putins-party-keeps-parliament-supermajority-in-controversial-election-final-results-a75139",
+      "title": "Putin's Party Keeps Parliament Supermajority in Controversial Election – Final Results"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss8-protesty-uliczne-nie-obala-wladzy-rosji": {
+   "person": "leszek-sykulski",
+   "thesis": "Władzy w Rosji nie obalą protesty uliczne; mógłby to zrobić jedynie spisek pałacowy ludzi ze służb specjalnych.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. żadne protesty nie zagroziły władzy w Rosji, a zatrzymań na akcjach publicznych jest coraz mniej: 1244 w 2024 r. i 362 w 2025 r. według OVD-Info, po masowych zatrzymaniach w 2022 r. Organizację OVD-Info uznano w czerwcu 2026 r. za „ekstremistyczną”.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Repression in Russia in 2025. Overview by OVD-Info",
+     "url": "https://reports.ovd.info/en/repression-russia-2025-overview-ovd-info"
+    },
+    {
+     "title": "Россия: правозащитная организация «ОВД-Инфо» признана «экстремистской»",
+     "url": "https://www.hrw.org/ru/news/2026/06/09/russia-rights-group-ovd-info-designated-extremist"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2022 r. protesty przeciw wojnie i mobilizacji były szybko tłumione, a obalenie władzy przez ulicę uważano za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na akcjach publicznych zatrzymano 362 osoby w 2025 r. wobec 1244 w 2024 r.",
+      "data": "2026-01-30",
+      "url": "https://reports.ovd.info/en/repression-russia-2025-overview-ovd-info",
+      "title": "Repression in Russia in 2025. Overview by OVD-Info"
+     },
+     {
+      "fakt": "4 czerwca 2026 r. władze wpisały OVD-Info na listę organizacji ekstremistycznych.",
+      "data": "2026-06-04",
+      "url": "https://www.hrw.org/ru/news/2026/06/09/russia-rights-group-ovd-info-designated-extremist",
+      "title": "Россия: правозащитная организация «ОВД-Инфо» признана «экстремистской»"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał kontrolę służb specjalnych nad państwem i społeczeństwem; dalsze represje i zanik protestów są z tym zgodne."
+    }
+   }
+  },
+  "lss8-szczyt-w-dubrowniku-bez-konkretow": {
+   "person": "leszek-sykulski",
+   "thesis": "Szczyt w Dubrowniku w październiku 2024 r. może przynieść deklaracje zacieśnienia długoterminowej współpracy Chorwacji z Ukrainą, ale nie przyniesie konkretów.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Szczyt w Dubrowniku odbył się 9 października 2024 r., czyli dzień przed datą wypowiedzi: przyjęto deklarację, a Plenković i Zełenski podpisali porozumienie o długoterminowej współpracy. Późniejszych zdarzeń, które mogłyby rozliczyć tę zapowiedź, nie ma.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Dubrovnik Declaration summarizes the strong political will of the countries of this part of Europe to help Ukraine",
+     "url": "https://vlada.gov.hr/news/dubrovnik-declaration-summarizes-the-strong-political-will-of-the-countries-of-this-part-of-europe-to-help-ukraine/43250"
+    },
+    {
+     "title": "Zelenskyy signs agreement on long-term support and cooperation with Croatian Prime Minister",
+     "url": "https://www.pravda.com.ua/eng/news/2024/10/09/7478887/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "Porozumienie i deklaracja były znane już 9 października 2024 r., więc szansy w dniu wypowiedzi nie da się sensownie oszacować.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "9 października 2024 r. w Dubrowniku przyjęto deklarację szczytu, a Plenković i Zełenski podpisali porozumienie o długoterminowej współpracy i wsparciu; komunikat nie podaje kwot ani dostaw.",
+      "data": "2024-10-09",
+      "url": "https://vlada.gov.hr/news/dubrovnik-declaration-summarizes-the-strong-political-will-of-the-countries-of-this-part-of-europe-to-help-ukraine/43250",
+      "title": "Dubrovnik Declaration summarizes the strong political will of the countries of this part of Europe to help Ukraine"
+     },
+     {
+      "fakt": "Informację o podpisaniu porozumienia opublikowano 9 października 2024 r. o 15:29.",
+      "data": "2024-10-09",
+      "url": "https://www.pravda.com.ua/eng/news/2024/10/09/7478887/",
+      "title": "Zelenskyy signs agreement on long-term support and cooperation with Croatian Prime Minister"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss8-ukraina-bez-szans-na-wygrana": {
+   "person": "leszek-sykulski",
+   "thesis": "Ukraina nie ma żadnych szans na wygranie wojny z Rosją.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Wojna trwa, więc ostatecznego wyniku nie ma, ale Ukraina jest dalej od odzyskania ziem niż w październiku 2024 r.: wtedy Zełenski odrzucał zamrożenie konfliktu, a w październiku 2026 r. deklarował gotowość do wstrzymania walk na obecnej linii frontu, przy 19,3% kraju pod kontrolą Rosji. W 2025 r. Rosja zajęła 4336 km²; w 2026 r. jej postępy prawie jednak stanęły, a Ukraina prowadziła kontrofensywę.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Zelenskyy says 'victory plan' to end Russia war includes NATO membership",
+     "url": "https://www.aljazeera.com/news/2024/10/16/zelenskyy-says-victory-plan-to-end-russia-war-includes-nato-membership"
+    },
+    {
+     "title": "Russia occupied more than 4,000 sq km of Ukrainian territory in 2025 – military analysts",
+     "url": "https://www.pravda.com.ua/eng/news/2026/01/01/8014292/"
+    },
+    {
+     "title": "Zelenskyy: We are ready to end this war as quickly as possible",
+     "url": "https://www.pravda.com.ua/eng/news/2026/10/24/8059494/"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2024 r. Rosja posuwała się w Donbasie w stronę Pokrowska, po nieudanej ukraińskiej kontrofensywie z 2023 r., a pełne zwycięstwo Ukrainy większość obserwatorów uważała za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "16 października 2024 r. Zełenski przedstawił „plan zwycięstwa”, odrzucając zamrożenie konfliktu i handel terytorium.",
+      "data": "2024-10-16",
+      "url": "https://www.aljazeera.com/news/2024/10/16/zelenskyy-says-victory-plan-to-end-russia-war-includes-nato-membership",
+      "title": "Zelenskyy says 'victory plan' to end Russia war includes NATO membership"
+     },
+     {
+      "fakt": "Według DeepState Rosja zajęła w 2025 r. 4336 km² i kontrolowała łącznie 19,25% Ukrainy.",
+      "data": "2026-01-01",
+      "url": "https://www.pravda.com.ua/eng/news/2026/01/01/8014292/",
+      "title": "Russia occupied more than 4,000 sq km of Ukrainian territory in 2025 – military analysts"
+     },
+     {
+      "fakt": "W październiku 2026 r. Zełenski zadeklarował gotowość do zamrożenia walk na obecnej linii styku i mówił, że Rosja kontroluje 19,3% Ukrainy.",
+      "data": "2026-10-24",
+      "url": "https://www.pravda.com.ua/eng/news/2026/10/24/8059494/",
+      "title": "Zelenskyy: We are ready to end this war as quickly as possible"
+     },
+     {
+      "fakt": "Według ISW Rosja w 2026 r. zyskała netto tylko ok. 83 km², a Ukraina podaje, że w kontrofensywie odzyskała 875 km²; wojna trwa.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss8-samodzielna-polityka-bez-unijnych-pieniedzy": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli Polska będzie prowadzić zbyt samodzielną politykę, unijne pieniądze nie zostaną jej wypłacone pod pretekstem zbyt niskiego poziomu demokracji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W czasie sporu ówczesnego rządu z Unią pieniądze z KPO (do 59,8 mld euro) i z funduszy spójności były wstrzymane z powodu zastrzeżeń do praworządności i Karty praw podstawowych. Dostęp do nich otwarto dopiero 29 lutego 2024 r., po zmianie rządu.",
+   "outcomeDate": "2024-02-29",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Poland must enact judicial reform to get recovery funds, says Von der Leyen",
+     "url": "https://www.irishtimes.com/world/europe/2022/06/02/poland-must-enact-judicial-reform-to-get-recovery-funds-says-von-der-leyen"
+    },
+    {
+     "title": "Poland's efforts to restore rule of law pave the way for accessing up to €137 billion in EU funds",
+     "url": "https://ec.europa.eu/regional_policy/whats-new/newsroom/29-02-2024-poland-s-efforts-to-restore-rule-of-law-pave-the-way-for-accessing-up-to-eur137-billion-in-eu-funds_en"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2021 r. zatwierdzenie polskiego KPO już się opóźniało z powodu sporu o sądownictwo, a tuż potem zapadł wyrok TK o prymacie konstytucji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-22",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "KE uzależniła pierwszą wypłatę z KPO od reformy systemu dyscyplinarnego sędziów.",
+      "data": "2022-06-02",
+      "url": "https://www.irishtimes.com/world/europe/2022/06/02/poland-must-enact-judicial-reform-to-get-recovery-funds-says-von-der-leyen",
+      "title": "Poland must enact judicial reform to get recovery funds, says Von der Leyen"
+     },
+     {
+      "fakt": "Wypłaty z KPO były wstrzymane ze względu na niezależność sądów, a fundusze spójności (do 76,5 mld euro) z powodu niespełnienia warunku dotyczącego Karty praw podstawowych; w lutym 2024 r. blokady zniesiono.",
+      "data": "2024-02-29",
+      "url": "https://ec.europa.eu/regional_policy/whats-new/newsroom/29-02-2024-poland-s-efforts-to-restore-rule-of-law-pave-the-way-for-accessing-up-to-eur137-billion-in-eu-funds_en",
+      "title": "Poland's efforts to restore rule of law pave the way for accessing up to €137 billion in EU funds"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Uzasadnieniem blokady była praworządność, ale fakty nie pokazują, że prawdziwym powodem była zbyt samodzielna polityka zagraniczna Polski."
+    }
+   }
+  }
+ }
+}

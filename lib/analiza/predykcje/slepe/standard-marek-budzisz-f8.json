@@ -1,0 +1,1228 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "kw-td-niemieckie-zapotrzebowanie-na-gaz-ziemny",
+   "wzorzec": "kierunek-niezgodny",
+   "ocena": "kierunek-niezgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-tajwan-bez-inwazji",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "mbs8-brak-kompromisu-w-sprawie-zadan-rosji": {
+   "person": "marek-budzisz",
+   "thesis": "W drodze negocjacji nie uda się osiągnąć kompromisu w sprawie rosyjskich żądań dotyczących Ukrainy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rozmowy w styczniu 2022 r. nie przyniosły porozumienia, a 24 lutego Rosja zaatakowała Ukrainę.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "NATO and Russia fail to resolve \"significant differences\" on Ukraine but may continue talks",
+     "url": "https://www.cbsnews.com/news/nato-russia-talks-ukraine-significant-differences"
+    },
+    {
+     "title": "Russian forces launch full-scale invasion of Ukraine",
+     "url": "https://www.aljazeera.com/amp/news/2022/2/24/putin-orders-military-operations-in-eastern-ukraine-as-un-meets"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2021 r. Rosja wysunęła daleko idące żądania wobec NATO, które Zachód uznawał w dużej części za nie do przyjęcia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rada NATO–Rosja 12 stycznia 2022 r. nie przyniosła przełomu; były to drugie z trzech rozmów w tym tygodniu, a Rosja nie zobowiązała się do deeskalacji.",
+      "data": "2022-01-12",
+      "url": "https://www.cbsnews.com/news/nato-russia-talks-ukraine-significant-differences",
+      "title": "NATO and Russia fail to resolve \"significant differences\" on Ukraine but may continue talks"
+     },
+     {
+      "fakt": "24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję na Ukrainę.",
+      "data": "2022-02-24",
+      "url": "https://www.aljazeera.com/amp/news/2022/2/24/putin-orders-military-operations-in-eastern-ukraine-as-un-meets",
+      "title": "Russian forces launch full-scale invasion of Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na zbyt dużą rozbieżność żądań Rosji i stanowiska Ukrainy; rozmowy rzeczywiście utknęły na sprawie członkostwa w NATO."
+    }
+   }
+  },
+  "mbs8-rosja-raczej-ograniczone-dzialanie-zamiast-wielkiej-wojny": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja raczej nie rozpocznie wojny z Ukrainą na wielką skalę; bardziej prawdopodobne jest ograniczone działanie, np. pod pozorem misji humanitarnej lub stabilizacyjnej.",
+   "outcome": "chybiona",
+   "outcomeNote": "24 lutego 2022 r., dwa miesiące po wypowiedzi, Rosja rozpoczęła pełnoskalową inwazję z uderzeniami rakietowymi i atakiem lądowym z północy (także z Białorusi), wschodu i południa.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia invades Ukraine on multiple fronts in 'brutal act of war'",
+     "url": "https://www.pbs.org/newshour/world/russia-invades-ukraine-on-multiple-fronts-in-brutal-act-of-war"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2021 r. Rosja koncentrowała wojska, a USA ostrzegały przed inwazją, lecz wielu ekspertów w Europie spodziewało się raczej nacisku lub ograniczonej operacji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję na Ukrainę z trzech kierunków, w tym z Białorusi.",
+      "data": "2022-02-24",
+      "url": "https://www.pbs.org/newshour/world/russia-invades-ukraine-on-multiple-fronts-in-brutal-act-of-war",
+      "title": "Russia invades Ukraine on multiple fronts in 'brutal act of war'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs8-eskalacja-jako-lokalny-konflikt-w-donbasie": {
+   "person": "marek-budzisz",
+   "thesis": "Rosyjska eskalacja przybierze raczej formę lokalnego konfliktu: wznowienia walk w Donbasie, być może ofensywy separatystów wspieranej przez Rosję.",
+   "outcome": "chybiona",
+   "outcomeNote": "24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję, atakując z trzech kierunków, także od strony Białorusi i Krymu. Konflikt nie ograniczył się do Donbasu.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia invades Ukraine on multiple fronts in 'brutal act of war'",
+     "url": "https://www.pbs.org/newshour/world/russia-invades-ukraine-on-multiple-fronts-in-brutal-act-of-war"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2021 r. USA ostrzegały przed inwazją na dużą skalę, ale wielu ekspertów uważało za bardziej prawdopodobne działania ograniczone do Donbasu lub sam nacisk dyplomatyczny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja uderzyła rakietami i wojskami lądowymi z północy, wschodu i południa; to największa wojna lądowa w Europie od II wojny światowej.",
+      "data": "2022-02-24",
+      "url": "https://www.pbs.org/newshour/world/russia-invades-ukraine-on-multiple-fronts-in-brutal-act-of-war",
+      "title": "Russia invades Ukraine on multiple fronts in 'brutal act of war'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że Rosja będzie działać ostrożnie; wybrała działanie na pełną skalę."
+    }
+   }
+  },
+  "mbs8-nato-nie-wysle-zolnierzy-na-ukraine": {
+   "person": "marek-budzisz",
+   "thesis": "Ani Stany Zjednoczone, ani żadne państwo NATO nie wyśle swoich żołnierzy na Ukrainę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Żadne państwo NATO nie wysłało wojsk do walki w obronie Ukrainy. Są tam nieliczni wojskowi, np. brytyjski spadochroniarz zginął w grudniu 2025 r. podczas testów daleko od frontu, a siły wielonarodowe mają wejść dopiero po zawieszeniu broni (stan z planów ze stycznia 2026 r.).",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "US backs security guarantees for Ukraine, as France and UK pledge troops",
+     "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges"
+    },
+    {
+     "title": "Ministry of Defence confirms the death of Lance Corporal George Thomas Hooley",
+     "url": "https://www.gov.uk/government/fatalities/ministry-of-defence-confirms-the-death-of-lance-corporal-george-thomas-hooley"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2021 r. Biden i sojusznicy publicznie wykluczali wysłanie wojsk do obrony Ukrainy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Francja i Wielka Brytania zapowiedziały wysłanie wojsk dopiero po zawieszeniu broni z Rosją.",
+      "data": "2026-01-06",
+      "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges",
+      "title": "US backs security guarantees for Ukraine, as France and UK pledge troops"
+     },
+     {
+      "fakt": "Brytyjski żołnierz zginął na Ukrainie, obserwując testy nowej zdolności obronnej z dala od frontu.",
+      "data": "2025-12-09",
+      "url": "https://www.gov.uk/government/fatalities/ministry-of-defence-confirms-the-death-of-lance-corporal-george-thomas-hooley",
+      "title": "Ministry of Defence confirms the death of Lance Corporal George Thomas Hooley"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor powołał się na jednoznaczne deklaracje Zachodu; państwa NATO rzeczywiście trzymały się ich w sprawie wojsk bojowych."
+    }
+   }
+  },
+  "mbs8-bez-doradcow-i-duzych-dostaw-broni": {
+   "person": "marek-budzisz",
+   "thesis": "Na Ukrainę nie trafią zachodni doradcy wojskowi ani znaczący napływ broni.",
+   "outcome": "chybiona",
+   "outcomeNote": "Po inwazji Rosji w lutym 2022 r. Zachód zaczął masowo zbroić Ukrainę: same USA od lutego 2022 r. do września 2026 r. przekazały uzbrojenie i usługi warte ponad 65,6 mld dolarów, w tym systemy Patriot, HIMARS i czołgi Abrams.",
+   "outcomeDate": "2022",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "U.S. Security Assistance to Ukraine Since 2022",
+     "url": "https://www.everycrsreport.com/files/2026-12-11_IF12040_2f205736cd424ef71c8c65b43bb8f3b630b10877.html"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2021 r. USA i Wielka Brytania miały już na Ukrainie instruktorów i przekazywały m.in. Javeliny, a na wypadek inwazji zapowiadano zwiększenie pomocy; Niemcy odmawiały dostaw broni.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od lutego 2022 r. do września 2026 r. pomoc wojskowa USA dla Ukrainy przekroczyła 65,6 mld USD i objęła m.in. Javeliny, Patrioty, HIMARS, czołgi Abrams i wozy Bradley.",
+      "data": "2026-12-11",
+      "url": "https://www.everycrsreport.com/files/2026-12-11_IF12040_2f205736cd424ef71c8c65b43bb8f3b630b10877.html",
+      "title": "U.S. Security Assistance to Ukraine Since 2022"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uzasadniał to ostrożnością Zachodu, zwłaszcza Niemiec, i wolą rozmów z Rosją, a po inwazji państwa zachodnie, także Niemcy, dostarczały broń na dużą skalę."
+    }
+   }
+  },
+  "mbs8-jakies-rozmowy-z-rosja": {
+   "person": "marek-budzisz",
+   "thesis": "Dojdzie do jakiegoś rodzaju rozmów z Rosją, co jednak nie wyklucza eskalacji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W styczniu 2022 r. odbyły się rozmowy USA–Rosja w Genewie, posiedzenie Rady NATO–Rosja i spotkanie w OBWE, a 24 lutego Rosja rozpoczęła inwazję.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "NATO and Russia fail to resolve \"significant differences\" on Ukraine but may continue talks",
+     "url": "https://www.cbsnews.com/news/nato-russia-talks-ukraine-significant-differences"
+    },
+    {
+     "title": "Russian forces launch full-scale invasion of Ukraine",
+     "url": "https://www.aljazeera.com/amp/news/2022/2/24/putin-orders-military-operations-in-eastern-ukraine-as-un-meets"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec grudnia 2021 r. rozmowy USA–Rosja były już zapowiadane, a groźba ataku otwarcie dyskutowana.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rada NATO–Rosja 12 stycznia 2022 r. nie przyniosła przełomu; były to drugie z trzech rozmów w tym tygodniu, a Rosja nie zobowiązała się do deeskalacji.",
+      "data": "2022-01-12",
+      "url": "https://www.cbsnews.com/news/nato-russia-talks-ukraine-significant-differences",
+      "title": "NATO and Russia fail to resolve \"significant differences\" on Ukraine but may continue talks"
+     },
+     {
+      "fakt": "24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję na Ukrainę.",
+      "data": "2022-02-24",
+      "url": "https://www.aljazeera.com/amp/news/2022/2/24/putin-orders-military-operations-in-eastern-ukraine-as-un-meets",
+      "title": "Russian forces launch full-scale invasion of Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor przewidywał stopniowe podnoszenie napięcia bez otwartej agresji; rozmowy były, lecz eskalacja okazała się nagłą pełnoskalową wojną."
+    }
+   }
+  },
+  "mbs8-fundusz-stoltenberga-wymusi-wzrost-wydatkow": {
+   "person": "marek-budzisz",
+   "thesis": "Jeżeli fundusz wsparcia Ukrainy proponowany przez Stoltenberga zostanie przyjęty w formule proporcjonalnej do PKB, wymusi to szybki wzrost wydatków państw europejskich i przełamie dotychczasowy model finansowania w NATO.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Proponowanego pięcioletniego funduszu o wartości 100 mld nie przyjęto: w czerwcu 2024 r. Stoltenberg porzucił ten pomysł. Zamiast niego sojusznicy zapowiedzieli co najmniej 40 mld euro wsparcia na rok, więc warunek prognozy się nie spełnił.",
+   "outcomeDate": "2024-06-08",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Stoltenberg abandons idea of €100 billion fund for Ukraine",
+     "url": "https://www.pravda.com.ua/eng/news/2024/06/8/7459816/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2024 r. propozycja funduszu była świeża i budziła opór części sojuszników.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Stoltenberg porzucił plan pięcioletniego funduszu 100 mld z powodu oporu sojuszników; zastąpiono go propozycją co najmniej 40 mld euro rocznie, z udziałami liczonymi według PKB i bez nowych pieniędzy.",
+      "data": "2024-06-08",
+      "url": "https://www.pravda.com.ua/eng/news/2024/06/8/7459816/",
+      "title": "Stoltenberg abandons idea of €100 billion fund for Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs8-bez-mobilizacji-spokojniejsza-faza-wojny": {
+   "person": "marek-budzisz",
+   "thesis": "Jeżeli Rosja nie ogłosi kolejnej mobilizacji, wojna wejdzie w spokojniejszą fazę, bez jednorazowego i szybkiego załamania którejś ze stron.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja nie ogłosiła w 2024 r. nowej mobilizacji i żadna strona się nie załamała. Walki były ciężkie, a Rosja posuwała się naprzód (według danych DeepState ponad 3600 km² w 2024 r.), lecz front się nie rozpadł.",
+   "outcomeDate": "2024",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "В Кремле заявили, что новой мобилизации не будет",
+     "url": "https://ru.themoscowtimes.com/2024/11/23/vkremle-zayavili-chto-novoi-mobilizatsii-nebudet-a148498"
+    },
+    {
+     "title": "Ukraine is losing up to 20 sq km of territory per day, Russians have seized 3,600 sq km in past year – Militarnyi",
+     "url": "https://www.pravda.com.ua/eng/news/2025/01/4/7492042/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2024 r., tuż po przyjęciu pakietu pomocy USA, obawiano się postępów Rosji, ale szybkie całkowite załamanie którejś strony uchodziło za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "23 listopada 2024 r. rzecznik Kremla oświadczył, że o mobilizacji nie ma mowy, bo wystarczają kontraktowi ochotnicy.",
+      "data": "2024-11-23",
+      "url": "https://ru.themoscowtimes.com/2024/11/23/vkremle-zayavili-chto-novoi-mobilizatsii-nebudet-a148498",
+      "title": "В Кремле заявили, что новой мобилизации не будет"
+     },
+     {
+      "fakt": "Według danych DeepState przytoczonych przez Militarnyj Rosja zajęła w 2024 r. ponad 3600 km².",
+      "data": "2025-01-04",
+      "url": "https://www.pravda.com.ua/eng/news/2025/01/4/7492042/",
+      "title": "Ukraine is losing up to 20 sq km of territory per day, Russians have seized 3,600 sq km in past year – Militarnyi"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uznał, że bez mobilizacji zachowana zostanie względna równowaga sił; załamania nie było, ale Rosja utrzymała inicjatywę i zyskiwała teren."
+    }
+   }
+  },
+  "mbs8-amunicja-z-usa-dotrze-szybko": {
+   "person": "marek-budzisz",
+   "thesis": "Amerykańska amunicja z przyjętego pakietu dotrze na Ukrainę dość szybko.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "24 kwietnia 2024 r., po podpisaniu ustawy, Biden zapowiedział dostawy w ciągu godzin, a Pentagon ogłosił pakiet z pociskami artyleryjskimi. W czerwcu 2024 r. agencja Reuters informowała, że nowe dostawy pocisków zaczęły docierać do jednostek na froncie.",
+   "outcomeDate": "2024-06-25",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "U.S. Rushes Ammo, Key Military Supplies to Ukraine",
+     "url": "https://www.themoscowtimes.com/2024/04/24/us-rushes-ammo-key-military-supplies-to-ukraine-a84947"
+    },
+    {
+     "title": "Western arms reach Ukraine front lines, relieving some pressure",
+     "url": "https://www.swissinfo.ch/eng/western-arms-reach-ukraine-front-lines%2c-relieving-some-pressure/81734396"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec kwietnia 2024 r. Kongres właśnie przyjął pakiet, a Pentagon zapowiadał natychmiastowe wysyłki z przygotowanych zapasów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Biden zapowiedział rozpoczęcie wysyłek w ciągu godzin; Pentagon ogłosił pakiet 1 mld dol. z amunicją artyleryjską, do HIMARS i przeciwlotniczą.",
+      "data": "2024-04-24",
+      "url": "https://www.themoscowtimes.com/2024/04/24/us-rushes-ammo-key-military-supplies-to-ukraine-a84947",
+      "title": "U.S. Rushes Ammo, Key Military Supplies to Ukraine"
+     },
+     {
+      "fakt": "Nowe dostawy pocisków artyleryjskich zaczęły docierać do jednostek frontowych.",
+      "data": "2024-06-25",
+      "url": "https://www.swissinfo.ch/eng/western-arms-reach-ukraine-front-lines%2c-relieving-some-pressure/81734396",
+      "title": "Western arms reach Ukraine front lines, relieving some pressure"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs8-ciezki-sprzet-z-pakietu-trafi-szybko": {
+   "person": "marek-budzisz",
+   "thesis": "Pierwsze dostawy sprzętu, w tym cięższego pancernego, z amerykańskiego pakietu z kwietnia 2024 r. trafią na Ukrainę dość szybko.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Broń z nowej pomocy zaczęła docierać na Ukrainę w ciągu trzech tygodni od 24 kwietnia 2024 r.: 14 maja artyleria, pociski przeciwlotnicze i rakiety dalekiego zasięgu były już dostarczone, częściowo na front, a USA zapewniały, że przyspieszają też wozy opancerzone. Nie udało się ustalić daty dotarcia pierwszych wozów Bradley z tego pakietu, a całość dostaw szła wolno (na to 1 czerwca skarżył się Zełenski).",
+   "outcomeDate": "2024-05-14",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Blinken says U.S. arms are helping Ukraine as nation faces a new Russian offensive",
+     "url": "https://www.pbs.org/newshour/world/blinken-says-u-s-arms-are-helping-ukraine-as-nation-faces-a-new-russian-offensive"
+    },
+    {
+     "title": "Pentagon vows to keep weapons moving to Ukraine as Kyiv faces a renewed assault from Russia",
+     "url": "https://www.pbs.org/newshour/politics/pentagon-vows-to-keep-weapons-moving-to-ukraine-as-kyiv-faces-a-renewed-assault-by-russia"
+    },
+    {
+     "title": "Zelenskyy: US aid has been slow to arrive so far – video",
+     "url": "https://www.pravda.com.ua/eng/news/2024/06/01/7458707/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "25 kwietnia 2024 r., tuż po podpisaniu pakietu, Pentagon zapowiadał, że sprzęt ze składów w Europie może dotrzeć w ciągu dni lub tygodni, i powszechnie oczekiwano szybkich pierwszych dostaw.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "14 maja 2024 r. urzędnik USA informował, że artyleria, pociski przeciwlotnicze i rakiety balistyczne dalekiego zasięgu zostały już dostarczone, częściowo na linię frontu.",
+      "data": "2024-05-14",
+      "url": "https://www.pbs.org/newshour/world/blinken-says-u-s-arms-are-helping-ukraine-as-nation-faces-a-new-russian-offensive",
+      "title": "Blinken says U.S. arms are helping Ukraine as nation faces a new Russian offensive"
+     },
+     {
+      "fakt": "Broń zmagazynowana w Europie zaczęła płynąć na Ukrainę wkrótce po zatwierdzeniu pieniędzy; w trzy tygodnie USA przekazały pakiety z zapasów Pentagonu warte 1,4 mld dolarów, choć nie było jasne, ile dotarło na front.",
+      "data": "2024-05-20",
+      "url": "https://www.pbs.org/newshour/politics/pentagon-vows-to-keep-weapons-moving-to-ukraine-as-kyiv-faces-a-renewed-assault-by-russia",
+      "title": "Pentagon vows to keep weapons moving to Ukraine as Kyiv faces a renewed assault from Russia"
+     },
+     {
+      "fakt": "1 czerwca 2024 r. Zełenski mówił, że z przyznanej kwoty dotarła dotąd niewielka część i że pomoc płynie wolno.",
+      "data": "2024-06-01",
+      "url": "https://www.pravda.com.ua/eng/news/2024/06/01/7458707/",
+      "title": "Zelenskyy: US aid has been slow to arrive so far – video"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że część sprzętu jest już w Europie, i rzeczywiście zapasy zgromadzone w Europie ruszyły na Ukrainę zaraz po przyjęciu pakietu."
+    }
+   }
+  },
+  "mbs8-ukraina-bedzie-prowadzic-mobilizacje": {
+   "person": "marek-budzisz",
+   "thesis": "Ukraina będzie przeprowadzać mobilizację: na razie częściową, a być może później większą.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "18 maja 2024 r. weszła w życie zaostrzona ustawa mobilizacyjna, a Zełenski poinformował 31 maja, że liczba wcielanych żołnierzy wzrosła. Mężczyźni w wieku poborowym musieli zaktualizować dane w ciągu 60 dni.",
+   "outcomeDate": "2024-05-31",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Mobilization in Ukraine ramps up as new law comes into effect, Zelensky says",
+     "url": "https://kyivindependent.com/mobilization-in-ukraine-ramps-up-after-law-was-passed-zelensky-says/"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2024 r. ustawa mobilizacyjna była już przyjęta i podpisana, a Ukraina otwarcie mówiła o brakach ludzi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wejściu w życie nowej ustawy mobilizacyjnej liczba wcielanych wzrosła; wiek służby obowiązkowej obniżono z 27 do 25 lat.",
+      "data": "2024-05-31",
+      "url": "https://kyivindependent.com/mobilization-in-ukraine-ramps-up-after-law-was-passed-zelensky-says/",
+      "title": "Mobilization in Ukraine ramps up as new law comes into effect, Zelensky says"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał braki kadrowe i wyścig z czasem; Ukraina rzeczywiście zwiększyła tempo mobilizacji."
+    }
+   }
+  },
+  "mbs8-realna-rosyjska-operacja-zaczepna-latem-2024": {
+   "person": "marek-budzisz",
+   "thesis": "Latem 2024 r. realne jest, że Rosjanie przystąpią do większej operacji zaczepnej (ostrzeżenie).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "10 maja 2024 r. Rosja rozpoczęła nową ofensywę lądową w obwodzie charkowskim, a latem mocno naciskała w Donbasie w kierunku Pokrowska. W sierpniu zajęła 477 km², najwięcej w miesiącu od października 2022 r.",
+   "outcomeDate": "2024",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian Army Claims Sweeping Battlefield Gains So Far in 2024",
+     "url": "https://www.themoscowtimes.com/2024/05/31/russian-army-claims-sweeping-battlefield-gains-so-far-in-2024-a85279"
+    },
+    {
+     "title": "Russia’s August Advances in Ukraine Biggest Since October 2022",
+     "url": "https://www.themoscowtimes.com/2024/09/02/russias-august-advances-in-ukraine-biggest-since-october-2022-a86232"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2024 r. ukraińscy i zachodni przedstawiciele powszechnie ostrzegali przed rosyjską ofensywą pod koniec wiosny lub latem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 maja 2024 r. wojska rosyjskie rozpoczęły z zaskoczenia ofensywę lądową w obwodzie charkowskim.",
+      "data": "2024-05-31",
+      "url": "https://www.themoscowtimes.com/2024/05/31/russian-army-claims-sweeping-battlefield-gains-so-far-in-2024-a85279",
+      "title": "Russian Army Claims Sweeping Battlefield Gains So Far in 2024"
+     },
+     {
+      "fakt": "W sierpniu 2024 r. Rosja zajęła 477 km², głównie w obwodzie donieckim; był to największy miesięczny przyrost od października 2022 r.",
+      "data": "2024-09-02",
+      "url": "https://www.themoscowtimes.com/2024/09/02/russias-august-advances-in-ukraine-biggest-since-october-2022-a86232",
+      "title": "Russia’s August Advances in Ukraine Biggest Since October 2022"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Rosjanie będą chcieli wykorzystać osłabienie Ukrainy przed dotarciem pomocy; ofensywa ruszyła właśnie w tym okresie."
+    }
+   }
+  },
+  "mbs8-ukraina-zapewne-straci-lokalnie-teren": {
+   "person": "marek-budzisz",
+   "thesis": "Ukraina zapewne poniesie lokalne straty terytorialne w rosyjskich operacjach zaczepnych latem 2024 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "10 maja 2024 r. Rosja uderzyła w obwodzie charkowskim, zajmując kilka miejscowości i posuwając się do około 10 km od granicy, zanim Ukraińcy ją zatrzymali.",
+   "outcomeDate": "2024-05",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "'We took out so many of them:' Ukraine stabilizes Kharkiv front after brutal Russian offensive",
+     "url": "https://kyivindependent.com/we-took-out-so-many-of-them-ukraine-stabilizes-kharkiv-front-after-brutal-russian-offensive/"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2024 r. Rosjanie już posuwali się pod Awdijiwką i Czasiw Jarem, a Ukrainie brakowało amunicji i ludzi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosjanie zajęli kilka miejscowości koło Wołczańska i w kierunku Łypców, do 10 km od granicy.",
+      "data": "2024-05-31",
+      "url": "https://kyivindependent.com/we-took-out-so-many-of-them-ukraine-stabilizes-kharkiv-front-after-brutal-russian-offensive/",
+      "title": "'We took out so many of them:' Ukraine stabilizes Kharkiv front after brutal Russian offensive"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał osłabienie Ukrainy i wyścig z czasem przed pełnym dotarciem pomocy; rosyjskie postępy przyszły właśnie w tym okresie."
+    }
+   }
+  },
+  "mbs8-rekonstrukcja-rzadu-rosji-po-wyborach": {
+   "person": "marek-budzisz",
+   "thesis": "Po wyborach prezydenckich w Rosji dość prawdopodobna jest rekonstrukcja rządu, a aresztowanie zastępcy Szojgu osłabia ministra i może zapowiadać jego odejście.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W maju 2024 r. powstał nowy rząd: Miszustin pozostał premierem, zmieniono m.in. ministrów energetyki, transportu, przemysłu i rolnictwa, a Szojgu zastąpił w resorcie obrony Andriej Biełousow i przeszedł do Rady Bezpieczeństwa.",
+   "outcomeDate": "2024-05-14",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin signs decree naming new Russian government, including defense minister replacement",
+     "url": "https://www.pbs.org/newshour/world/putin-signs-decree-naming-new-russian-government-including-defense-minister-replacement"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "Rosyjska konstytucja wymaga dymisji rządu przed inauguracją prezydenta, więc zmiany personalne były powszechnie oczekiwane, choć odejście Szojgu nie było przesądzone.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Putin podpisał dekret o nowym składzie rządu; Biełousow zastąpił Szojgu, który został sekretarzem Rady Bezpieczeństwa; Miszustin powołany ponownie.",
+      "data": "2024-05-14",
+      "url": "https://www.pbs.org/newshour/world/putin-signs-decree-naming-new-russian-government-including-defense-minister-replacement",
+      "title": "Putin signs decree naming new Russian government, including defense minister replacement"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał aresztowanie Timura Iwanowa za uderzenie w Szojgu; minister kilka tygodni później stracił stanowisko."
+    }
+   }
+  },
+  "mbs8-szojgu-wyjdzie-z-afery-oslabiony": {
+   "person": "marek-budzisz",
+   "thesis": "Odejście Szojgu nie jest przesądzone, ale z pewnością wyjdzie on z tej sprawy politycznie osłabiony.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Niecałe trzy tygodnie później, 12 maja 2024 r., Putin odwołał Szojgu ze stanowiska ministra obrony i przeniósł go na sekretarza Rady Bezpieczeństwa; resort objął Andriej Biełousow.",
+   "outcomeDate": "2024-05-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's Putin to remove Sergei Shoigu as defence minister",
+     "url": "https://www.aljazeera.com/news/2024/5/12/russias-putin-to-remove-shoigu-as-defence-minister"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "Po aresztowaniu Iwanowa w kwietniu 2024 r. i przed przebudową rządu spekulowano o słabnącej pozycji Szojgu, choć jego dymisji nie uważano za pewną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Putin usunął Szojgu z funkcji ministra obrony i mianował sekretarzem Rady Bezpieczeństwa; wcześniej aresztowano jego zastępcę Timura Iwanowa.",
+      "data": "2024-05-12",
+      "url": "https://www.aljazeera.com/news/2024/5/12/russias-putin-to-remove-shoigu-as-defence-minister",
+      "title": "Russia's Putin to remove Sergei Shoigu as defence minister"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że uderzenie w zastępcę osłabia ministra i może zapowiadać jego odejście; Szojgu faktycznie stracił resort."
+    }
+   }
+  },
+  "mbs8-kontrolowana-demokratyzacja-bialorusi": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja przeprowadzi na Białorusi kontrolowaną demokratyzację: zmieni system władzy i uruchomi proces odejścia Łukaszenki.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Łukaszenka nie odszedł: 26 stycznia 2025 r. ogłoszono jego kolejne zwycięstwo z prawie 87% głosów, 25 marca 2025 r. został zaprzysiężony, a we wrześniu 2026 r. nadal rządził. Nie było żadnej demokratyzacji, a wybory z 2025 r. opozycja nazwała farsą.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'",
+     "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future"
+    },
+    {
+     "title": "Belarus frees 25 political prisoners in return for US sanctions relief",
+     "url": "https://www.aljazeera.com/news/2026/9/16/belarus-frees-25-political-prisoners-in-return-for-us-sanctions-relief"
+    }
+   ],
+   "prior": 0.12,
+   "priorConfidence": "srednia",
+   "priorContext": "W lipcu 2021 r., po stłumieniu protestów i przejęciu samolotu Ryanair, Łukaszenka mocno trzymał władzę przy wsparciu Kremla, a jego szybkiego odejścia mało kto oczekiwał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W wyborach 26 stycznia 2025 r. Łukaszence przypisano prawie 87% głosów przy czterech nieznaczących kontrkandydatach; 25 marca został zaprzysiężony.",
+      "data": "2025-03-25",
+      "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future",
+      "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'"
+     },
+     {
+      "fakt": "16 września 2026 r. Łukaszenka, wciąż prezydent, uwolnił 25 więźniów politycznych w zamian za zniesienie części sankcji USA.",
+      "data": "2026-09-16",
+      "url": "https://www.aljazeera.com/news/2026/9/16/belarus-frees-25-political-prisoners-in-return-for-us-sanctions-relief",
+      "title": "Belarus frees 25 political prisoners in return for US sanctions relief"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor sądził, że izolacja reżimu pozwoli Moskwie przeprowadzić zmianę władzy za przyzwoleniem Zachodu; Łukaszenka utrzymał władzę."
+    }
+   }
+  },
+  "mbs8-trudno-odbudowac-samodzielnosc-bialorusi": {
+   "person": "marek-budzisz",
+   "thesis": "Nawet jeśli na Białorusi nastąpią zmiany wolnościowe, bardzo trudno będzie odbudować samodzielność oddaną przez reżim Moskwie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczyła tego, co będzie po zmianach wolnościowych na Białorusi. Do 22 grudnia 2026 r. one nie nastąpiły: 17 grudnia 2026 r. Łukaszenka nadal występował jako prezydent kraju.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarus tired of Ukraine conflict, Lukashenko calls for decisive action",
+     "url": "https://www.azernews.az/region/269422.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Łukaszenka jako prezydent Białorusi wygłosił w grudniu 2026 r. orędzie do narodu i parlamentu.",
+      "data": "2026-12-17",
+      "url": "https://www.azernews.az/region/269422.html",
+      "title": "Belarus tired of Ukraine conflict, Lukashenko calls for decisive action"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs8-rosja-bliska-wymuszenia-zmian-na-bialorusi": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja jest bliska wymuszenia na Białorusi zmian politycznych, przedstawiając się jako gwarant reform i demokratyzacji.",
+   "outcome": "chybiona",
+   "outcomeNote": "Rosja nie wymusiła na Białorusi reform ani zmiany władzy. Referendum z lutego 2022 r. pozwoliło Łukaszence dalej kandydować i zniosło neutralność, a w styczniu 2025 r. ogłoszono go zwycięzcą siódmych z rzędu wyborów.",
+   "outcomeDate": "2025-01-27",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarus sheds neutral status in vote critics call rigged",
+     "url": "https://www.opb.org/article/2022/02/28/belarus-sheds-neutral-status-in-vote-critics-call-rigged/"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "W połowie 2021 r. Moskwa zachęcała Łukaszenkę do reformy konstytucji, ale ten zwlekał i nic nie wskazywało na szybką zmianę władzy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Poprawki z referendum przywróciły limit kadencji działający dopiero na przyszłość i zniosły neutralność; Łukaszenka utrzymał władzę.",
+      "data": "2022-02-28",
+      "url": "https://www.opb.org/article/2022/02/28/belarus-sheds-neutral-status-in-vote-critics-call-rigged/",
+      "title": "Belarus sheds neutral status in vote critics call rigged"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor trafnie wskazał rosnącą zależność Białorusi od Rosji, ale nie przełożyła się ona na wymuszone reformy."
+    }
+   }
+  },
+  "mbs8-rosja-chce-ustroju-parlamentarnego-na-bialorusi": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja będzie dążyć do odejścia Łukaszenki i zmiany ustroju Białorusi z prezydenckiego na parlamentarny.",
+   "outcome": "chybiona",
+   "outcomeNote": "Referendum w lutym 2022 r. nie wprowadziło systemu parlamentarnego i pozwoliło Łukaszence rządzić do 2035 r. W styczniu 2025 r. zdobył siódmą kadencję, a Putin mu pogratulował i go poparł.",
+   "outcomeDate": "2025-01",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "2022 Belarusian constitutional referendum",
+     "url": "https://en.wikipedia.org/wiki/2022_Belarusian_constitutional_referendum"
+    },
+    {
+     "title": "Alexander Lukashenko wins seventh straight term in 'sham' Belarus election",
+     "url": "https://www.aljazeera.com/news/2025/1/27/alexander-lukashenko-wins-seventh-straight-term-in-sham-belarus-election"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "niska",
+   "priorContext": "W połowie 2021 r. spekulowano, że Moskwa chce reformy konstytucyjnej i z czasem zmiany lidera, ale po proteście z 2020 r. nadal wspierała Łukaszenkę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Referendum konstytucyjne nie zmieniło Białorusi w republikę parlamentarną; Łukaszenka może rządzić do 2035 r.",
+      "data": "2022-02-27",
+      "url": "https://en.wikipedia.org/wiki/2022_Belarusian_constitutional_referendum",
+      "title": "2022 Belarusian constitutional referendum"
+     },
+     {
+      "fakt": "Łukaszenka zdobył siódmą kadencję, a Putin pogratulował mu „przekonującego zwycięstwa”.",
+      "data": "2025-01-27",
+      "url": "https://www.aljazeera.com/news/2025/1/27/alexander-lukashenko-wins-seventh-straight-term-in-sham-belarus-election",
+      "title": "Alexander Lukashenko wins seventh straight term in 'sham' Belarus election"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że Rosja chce rozproszyć władzę, by zabezpieczyć zbliżenie; po 2021 r. opierała się jednak właśnie na Łukaszence."
+    }
+   }
+  },
+  "mbs8-prorosyjski-zwrot-moldawii-uderzy-w-logistyke": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli w Mołdawii dojdzie do politycznego zwrotu ku Rosji, pojawią się problemy z eksportem i logistyką ukraińskich towarów, choć raczej nie ich całkowite zablokowanie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem był zwrot Mołdawii ku Rosji. Nie nastąpił: w wyborach parlamentarnych 28 września 2025 r. proeuropejska partia PAS utrzymała samodzielną większość.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Moldova's pro-EU party wins clear parliamentary majority, defeating pro-Russian groups",
+     "url": "https://www.pbs.org/newshour/world/moldovas-pro-eu-party-wins-clear-parliamentary-majority-defeating-pro-russian-groups"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Proeuropejska partia PAS zdobyła ok. 50,1% głosów i większość w parlamencie Mołdawii.",
+      "data": "2025-09-29",
+      "url": "https://www.pbs.org/newshour/world/moldovas-pro-eu-party-wins-clear-parliamentary-majority-defeating-pro-russian-groups",
+      "title": "Moldova's pro-EU party wins clear parliamentary majority, defeating pro-Russian groups"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs8-nikt-w-europie-nie-podwoi-wydatkow": {
+   "person": "marek-budzisz",
+   "thesis": "W ciągu roku żadne państwo europejskie nie podwoi swoich wydatków wojskowych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Według danych SIPRI za 2024 r. wydatki wojskowe w Europie wzrosły o 17%, w tym Rosji o 38% i Ukrainy o 2,9%; żadne państwo europejskie ich nie podwoiło.",
+   "outcomeDate": "2025-04",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Global military spending jumped more in 2024 than any year since Cold War, think tank says",
+     "url": "https://www.cbsnews.com/news/global-military-spending-2024-highest-since-cold-war-sipri-data"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2024 r. europejskie budżety obronne szybko rosły, ale zwykle o kilkanaście lub kilkadziesiąt procent rocznie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2024 r. wydatki w Europie wzrosły o 17% do 693 mld dol.; Rosja +38%, Ukraina +2,9%, największy wymieniony wzrost krajowy to 65% (Izrael).",
+      "data": "2025-04-30",
+      "url": "https://www.cbsnews.com/news/global-military-spending-2024-highest-since-cold-war-sipri-data",
+      "title": "Global military spending jumped more in 2024 than any year since Cold War, think tank says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs8-europa-musi-zwiekszyc-wydatki-wojskowe": {
+   "person": "marek-budzisz",
+   "thesis": "Europa będzie musiała zwiększyć wydatki wojskowe, chyba że zgodzi się na porozumienie z Putinem dla zyskania czasu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wydatki obronne państw UE wzrosły do 418 mld euro w 2025 r. (o ok. 20% w rok, 2,2% PKB), a na 2026 r. prognozowano 454 mld euro. Europa nie zawarła z Putinem porozumienia, które zwolniłoby ją z tych wydatków.",
+   "outcomeDate": "2025",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "EU defence spending: €418 billion in 2025, projected to €454 billion in 2026",
+     "url": "https://eda.europa.eu/news-and-events/news/2026/07/16/eu-defence-spending---418-billion-in-2025--projected-to--454-billion-in-2026"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2024 r. wydatki obronne w Europie już rosły, a dalszy wzrost był powszechnie zapowiadany; niepewne było głównie jego tempo.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wydatki obronne państw UE wyniosły 418 mld euro w 2025 r., ok. 20% więcej niż w 2024 r.; prognoza na 2026 r. to 454 mld euro.",
+      "data": "2026-07-16",
+      "url": "https://eda.europa.eu/news-and-events/news/2026/07/16/eu-defence-spending---418-billion-in-2025--projected-to--454-billion-in-2026",
+      "title": "EU defence spending: €418 billion in 2025, projected to €454 billion in 2026"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że bez układu z Putinem Europa nie uniknie większych wydatków, i tak się stało przy trwającym zagrożeniu ze strony Rosji."
+    }
+   }
+  },
+  "mbs8-zaniedbana-logistyka-i-cpk-groza-wojna": {
+   "person": "marek-budzisz",
+   "thesis": "Zaniedbanie logistyki wojskowej, w tym zablokowanie budowy CPK, stwarza ryzyko wojny, bo Putin może uznać, że krótką operacją zajmie teren i osiągnie cele polityczne.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Wskazano tu ryzyko i niebezpieczny scenariusz: Putin może uznać, że krótka operacja mu się opłaci. Nie padła zapowiedź, że do wojny dojdzie.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "mbs8-mur-nie-rozwiaze-kryzysu-granicznego": {
+   "person": "marek-budzisz",
+   "thesis": "Budowa muru na granicy z Białorusią nie rozwiąże kryzysu granicznego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Fizyczną zaporę (ok. 187 km) ukończono 30 czerwca 2022 r., a mimo to próby przekroczenia granicy trwały latami: ok. 30,4 tys. w 2024 r. i 29,6 tys. w 2025 r. Wyraźny spadek przyszedł dopiero w 2026 r. (blisko 360 prób na podlaskim odcinku do połowy sierpnia).",
+   "outcomeDate": "2025",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Zakończenie budowy fizycznej części zapory na granicy polsko-białoruskiej – wydarzenie z udziałem kierownictwa MSWiA",
+     "url": "https://www.gov.pl/web/mswia/zakonczenie-budowy-fizycznej-czesci-zapory-na-granicy-polsko-bialoruskiej--wydarzenie-z-udzialem-kierownictwa-mswia"
+    },
+    {
+     "title": "Zaskakująca sytuacja z migrantami na granicy polsko-białoruskiej. To cisza przed burzą?",
+     "url": "https://www.wprost.pl/kraj/12229896/nowy-trend-na-granicy-polsko-bialoruskiej-dane-nie-klamia.html"
+    },
+    {
+     "title": "Raport z granicy polsko-białoruskiej",
+     "url": "https://podlaski.strazgraniczna.pl/pod/aktualnosci/73044,Raport-z-granicy-polsko-bialoruskiej.pdf"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2021 r. kryzys narastał, a wielu obserwatorów uważało, że sama zapora, której jeszcze nie było, nie zakończy presji sterowanej z Mińska.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 czerwca 2022 r. ogłoszono zakończenie budowy fizycznej części zapory o długości ok. 187 km.",
+      "data": "2022-06-30",
+      "url": "https://www.gov.pl/web/mswia/zakonczenie-budowy-fizycznej-czesci-zapory-na-granicy-polsko-bialoruskiej--wydarzenie-z-udzialem-kierownictwa-mswia",
+      "title": "Zakończenie budowy fizycznej części zapory na granicy polsko-białoruskiej – wydarzenie z udziałem kierownictwa MSWiA"
+     },
+     {
+      "fakt": "Straż Graniczna odnotowała ponad 29,6 tys. prób przekroczenia granicy z Białorusią w 2025 r. i ponad 30,4 tys. w 2024 r.",
+      "data": "2026-01-22",
+      "url": "https://www.wprost.pl/kraj/12229896/nowy-trend-na-granicy-polsko-bialoruskiej-dane-nie-klamia.html",
+      "title": "Zaskakująca sytuacja z migrantami na granicy polsko-białoruskiej. To cisza przed burzą?"
+     },
+     {
+      "fakt": "Na podlaskim odcinku od początku 2026 r. do połowy sierpnia było blisko 360 prób wobec ponad 19,3 tys. rok wcześniej.",
+      "data": "2026-08-13",
+      "url": "https://podlaski.strazgraniczna.pl/pod/aktualnosci/73044,Raport-z-granicy-polsko-bialoruskiej.pdf",
+      "title": "Raport z granicy polsko-białoruskiej"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor przewidywał powtarzające się użycie migracji jako narzędzia nacisku przez Białoruś i Rosję, co w kolejnych latach się działo."
+    }
+   }
+  },
+  "mbs8-kryzys-graniczny-raczej-bedzie-eskalowal": {
+   "person": "marek-budzisz",
+   "thesis": "Kryzys na granicy polsko-białoruskiej będzie raczej eskalował.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Trzy tygodnie później kryzys się zaostrzył: tysiące migrantów utknęły przy przejściu w Kuźnicy, a 16 listopada 2021 r. doszło do starć, w których na polskich funkcjonariuszy leciały kamienie, a ci użyli armatek wodnych i gazu łzawiącego.",
+   "outcomeDate": "2021-11-16",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Clashes erupt at Belarus-Poland border as refugee crisis worsens",
+     "url": "https://www.aljazeera.com/news/2021/11/16/chaos-at-belarus-poland-border-as-migrants-attempt-to-enter-eu"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2021 r. liczba prób przekroczenia granicy rosła, w Polsce obowiązywał stan wyjątkowy, a Mińsk nie zapowiadał ustępstw.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Starcia przy przejściu w Kuźnicy: kamienie w stronę polskich służb, armatki wodne i gaz; tysiące osób na granicy.",
+      "data": "2021-11-16",
+      "url": "https://www.aljazeera.com/news/2021/11/16/chaos-at-belarus-poland-border-as-migrants-attempt-to-enter-eu",
+      "title": "Clashes erupt at Belarus-Poland border as refugee crisis worsens"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że Łukaszenka powtarza operację nacisku migracyjnego na UE i jeszcze nie przegrał; dalszy przebieg kryzysu to potwierdził, choć motywów nie da się w pełni udowodnić."
+    }
+   }
+  },
+  "mbs8-lukaszenka-musi-rozstrzygnac-kryzys-do-stycznia": {
+   "person": "marek-budzisz",
+   "thesis": "Łukaszenka będzie musiał doprowadzić do rozstrzygnięcia kryzysu granicznego do końca 2021 r., najpóźniej w styczniu 2022 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ostra faza kryzysu wygasła przed końcem roku: liczba prób nielegalnego przekroczenia granicy z Białorusią spadła z 17 447 w październiku do 8917 w listopadzie i 1740 w grudniu 2021 r. Presja migracyjna nie zniknęła jednak całkowicie.",
+   "outcomeDate": "2021-12",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Nielegalne przekroczenia granicy z Białorusią w 2021 r.",
+     "url": "https://www.strazgraniczna.pl/pl/aktualnosci/9689,Nielegalne-przekroczenia-granicy-z-Bialorusia-w-2021-r.pdf"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "niska",
+   "priorContext": "W październiku 2021 r. liczba prób przekroczenia granicy rosła lawinowo, a zbliżająca się zima utrudniała utrzymywanie migrantów przy granicy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Próby przekroczenia granicy: 17 447 w październiku, 8917 w listopadzie, 1740 w grudniu 2021 r.",
+      "data": "2022-01-12",
+      "url": "https://www.strazgraniczna.pl/pl/aktualnosci/9689,Nielegalne-przekroczenia-granicy-z-Bialorusia-w-2021-r.pdf",
+      "title": "Nielegalne przekroczenia granicy z Białorusią w 2021 r."
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uznał, że czas gra przeciw Łukaszence; kryzys rzeczywiście szybko przygasł, ale przyczyn nie da się z liczb ustalić."
+    }
+   }
+  },
+  "mbs8-wiecej-prob-przekroczenia-granicy": {
+   "person": "marek-budzisz",
+   "thesis": "Do końca 2021 r. (ewentualnie stycznia 2022 r.) należy spodziewać się jeszcze większej liczby osób chcących przekroczyć granicę Polski z Białorusią.",
+   "outcome": "chybiona",
+   "outcomeNote": "Liczba prób przekroczenia granicy spadła z 17 447 w październiku 2021 r. do 8917 w listopadzie i 1740 w grudniu. Na początku listopada doszło do głośnych masowych prób sforsowania granicy w Kuźnicy, ale potem napór wyraźnie osłabł.",
+   "outcomeDate": "2021-12-31",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Komenda Główna Straży Granicznej - Drukuj",
+     "url": "https://www.strazgraniczna.pl/pl/aktualnosci/9689,Nielegalne-przekroczenia-granicy-z-Bialorusia-w-2021-r.pdf"
+    },
+    {
+     "title": "Kuźnica. Migranci próbowali przedrzeć się przez granicę. \"Rozbili obóz w rejonie Kuźnicy\"",
+     "url": "https://www.polsatnews.pl/wiadomosc/2021-11-08/kuznica-migranci-probowali-przedrzec-sie-przez-granice-sytuacja-zostala-opanowana/"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2021 r. liczba prób była rekordowa, a Białoruś wciąż sprowadzała migrantów, więc dalsza eskalacja wydawała się prawdopodobna, choć zbliżała się zima.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Próby nielegalnego przekroczenia granicy z Białorusią: październik 2021 r. – 17 447, listopad – 8917, grudzień – 1740.",
+      "data": "2022-01-12",
+      "url": "https://www.strazgraniczna.pl/pl/aktualnosci/9689,Nielegalne-przekroczenia-granicy-z-Bialorusia-w-2021-r.pdf",
+      "title": "Komenda Główna Straży Granicznej - Drukuj"
+     },
+     {
+      "fakt": "8 listopada 2021 r. duża grupa migrantów próbowała sforsować granicę w rejonie Kuźnicy.",
+      "data": "2021-11-08",
+      "url": "https://www.polsatnews.pl/wiadomosc/2021-11-08/kuznica-migranci-probowali-przedrzec-sie-przez-granice-sytuacja-zostala-opanowana/",
+      "title": "Kuźnica. Migranci próbowali przedrzeć się przez granicę. \"Rozbili obóz w rejonie Kuźnicy\""
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał wzrost z potrzebą Łukaszenki, by przed końcem roku wymusić rozstrzygnięcie; doszło do eskalacji w listopadzie, lecz potem presja szybko spadła."
+    }
+   }
+  },
+  "mbs8-dlugie-procedury-zapelnia-miejsca-przejsciowe": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli procedury dla wpuszczonych (w ograniczonej liczbie, ze względów humanitarnych) migrantów będą trwały rok lub półtora, miejsca przejściowe szybko się wypełnią.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Opisany przez autora wariant kontrolowanego wpuszczania wybranych osób z dokumentami nie został wprowadzony, więc nie da się sprawdzić jego skutków. Strzeżone ośrodki dla cudzoziemców, do których trafiali zatrzymani, były na przełomie 2021 i 2022 r. przepełnione, ale to inna sytuacja.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Ośrodek dla cudzoziemców w Wędrzynie nie spełnia standardów ochrony ich praw. Wnioski po trzeciej wizytacji BRPO",
+     "url": "https://bip.brpo.gov.pl/pl/content/rpo-wedrzyn-cudzoziemcy-osrodek-standardy"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W październiku 2021 r. Polska zawracała migrantów na granicy, a ośrodki dla cudzoziemców szybko się zapełniały.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W ośrodku w Wędrzynie w styczniu 2022 r. przebywało 593 cudzoziemców, a RPO wskazywał przeludnienie jako największy problem.",
+      "data": "2022-01-24",
+      "url": "https://bip.brpo.gov.pl/pl/content/rpo-wedrzyn-cudzoziemcy-osrodek-standardy",
+      "title": "Ośrodek dla cudzoziemców w Wędrzynie nie spełnia standardów ochrony ich praw. Wnioski po trzeciej wizytacji BRPO"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs8-brak-porozumienia-o-polityce-zagranicznej": {
+   "person": "marek-budzisz",
+   "thesis": "W najbliższym czasie nie uda się osiągnąć porozumienia rządu i opozycji o wyłączeniu polityki zagranicznej z walki partyjnej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do takiego porozumienia nie doszło. Jeszcze w listopadzie 2022 r., już w czasie wojny, rząd i opozycja ostro spierały się o odrzucenie niemieckiej oferty baterii Patriot i o unijne pieniądze.",
+   "outcomeDate": "2022-11",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Poland upsets some by rebuffing German air defense system",
+     "url": "https://www.clickondetroit.com/news/world/2022/11/24/poland-upsets-some-by-rebuffing-german-air-defense-system/"
+    },
+    {
+     "title": "Domestic politics may lead Poland to reject Germany's Patriot offer",
+     "url": "https://breakingdefense.com/2022/11/domestic-politics-may-lead-poland-to-reject-germanys-patriot-offer/"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2021 r. rząd i opozycja były w głębokim konflikcie, m.in. o praworządność, KPO i kryzys graniczny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Poseł opozycyjnej PO ostro zaatakował Kaczyńskiego za odrzucenie niemieckich Patriotów i utratę funduszy UE.",
+      "data": "2022-11-24",
+      "url": "https://www.clickondetroit.com/news/world/2022/11/24/poland-upsets-some-by-rebuffing-german-air-defense-system/",
+      "title": "Poland upsets some by rebuffing German air defense system"
+     },
+     {
+      "fakt": "PiS oskarżał PO o zmowę z obcymi państwami, a krytycy zarzucali rządowi poświęcanie bezpieczeństwa dla polityki krajowej.",
+      "data": "2022-11-29",
+      "url": "https://breakingdefense.com/2022/11/domestic-politics-may-lead-poland-to-reject-germanys-patriot-offer/",
+      "title": "Domestic politics may lead Poland to reject Germany's Patriot offer"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że ani rząd, ani opozycja nie chcą wykonać potrzebnych gestów; dalsze ostre spory są z tym zgodne."
+    }
+   }
+  },
+  "mbs8-kontyngent-europejski-to-podzial-na-trzy-strefy": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli europejski kontyngent wejdzie na Ukrainę po zawieszeniu broni, nastąpi faktyczny podział Ukrainy na trzy strefy: rosyjską, ukraińską i europejską.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem było wejście europejskich wojsk na Ukrainę po zawieszeniu broni. W grudniu 2026 r. ogólnego zawieszenia broni nie ma, uzgodniono jedynie krótkie świąteczne rozejmy, więc ten warunek się nie spełnił.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+     "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja i Ukraina uzgodniły tylko krótkie świąteczne rozejmy; wojna trwa.",
+      "data": "2026-12-12",
+      "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+      "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs8-nie-bedzie-zawieszenia-broni": {
+   "person": "marek-budzisz",
+   "thesis": "Nie będzie zawieszenia broni na Ukrainie (w najbliższym czasie), bo Putin chce przedłużenia wojny.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Przez ponad 15 miesięcy od wypowiedzi (do 22 grudnia 2026 r.) nie doszło do ogólnego zawieszenia broni. Były tylko krótkie, ograniczone przerwy, m.in. lokalna wokół Oleszek (27 października–1 listopada 2026 r.) i zapowiedziane przerwy świąteczne. Autor nie podał twardego terminu, a zawieszenie broni nadal może kiedyś nastąpić.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia agrees additional holiday pause in hostilities against Ukraine | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2025 r., po szczycie na Alasce, Rosja odrzucała bezwarunkowe zawieszenie broni i nasilała ataki, więc szybki rozejm uchodził za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "14 grudnia 2026 r. Rosja ogłosiła tylko krótkie świąteczne przerwy w walkach (24–26 grudnia, 31 grudnia–2 stycznia, 6–8 stycznia); pełnego zawieszenia broni nie ma, a amerykańskie mediacje niewiele w tej sprawie osiągnęły.",
+      "data": "2026-12-14",
+      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
+      "title": "Russia agrees additional holiday pause in hostilities against Ukraine | Russia-Ukraine war News | Al Jazeera"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że Putin chce przedłużenia wojny; Rosja rzeczywiście zgadza się tylko na krótkie przerwy, choć samej intencji nie da się w pełni sprawdzić."
+    }
+   }
+  }
+ }
+}

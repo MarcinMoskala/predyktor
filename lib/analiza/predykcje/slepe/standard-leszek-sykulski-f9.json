@@ -1,0 +1,890 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "kw-rosja-baltowie-nacisk",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "lss9-rosja-bez-rozpadu-ukraina-nie-na-moskwe": {
+   "person": "leszek-sykulski",
+   "thesis": "Rosja nie rozpadnie się ani nie utraci zdolności do prowadzenia wojny, a Ukraińcy nie ruszą wkrótce na Moskwę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ponad cztery lata później Rosja się nie rozpadła i nadal prowadziła działania ofensywne, a wojska ukraińskie nie ruszyły na Moskwę. W grudniu 2026 r. mówiono o strategicznym pacie, nie o załamaniu Rosji.",
+   "outcomeDate": "2026-12-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2022 r., po ukraińskich sukcesach, mówiono o słabości Rosji, ale jej rozpad czy marsz na Moskwę uchodziły za skrajnie mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. Rosja wciąż walczyła m.in. pod Orichowem; szef CIA mówił o strategicznym pacie.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał tezy o wyczerpaniu rosyjskich rezerw i uzbrojenia za przesadzone; Rosja rzeczywiście zdołała prowadzić wojnę przez kolejne lata."
+    }
+   }
+  },
+  "lss9-armia-300-tys-wymaga-poboru": {
+   "person": "leszek-sykulski",
+   "thesis": "Nie da się stworzyć zapowiadanej 300-tysięcznej armii bez przywrócenia powszechnego poboru.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Bez przywrócenia poboru armia urosła z ok. 163 tys. osób pod koniec 2022 r. do ok. 220 tys. w połowie 2026 r. Celu 300 tys. jeszcze nie osiągnięto, a przyrost liczby żołnierzy zawodowych w 2026 r. zwolnił.",
+   "outcomeDate": "2026-06",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Polskie wojsko rośnie w siłę. Ilu żołnierzy mamy pod bronią? [AKTUALIZACJA]",
+     "url": "https://demagog.org.pl/wypowiedzi/polskie-wojsko-rosnie-w-sile-ilu-zolnierzy-mamy-pod-bronia/"
+    },
+    {
+     "title": "Mamy najnowsze dane. Tylu żołnierzy ma Polska [NEWS DEFENCE24]",
+     "url": "https://defence24.pl/sily-zbrojne/mamy-najnowsze-dane-tylu-zolnierzy-ma-polska-news-defence24"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "niska",
+   "priorContext": "W październiku 2022 r. armia miała nieco ponad 100 tys. żołnierzy zawodowych i ok. 30 tys. w WOT, a wielu ekspertów wątpiło w cel 300 tys. ze względów demograficznych i finansowych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na koniec 2022 r. stan wynosił 163,1 tys., w tym 115,5 tys. żołnierzy zawodowych.",
+      "data": "2023-08-18",
+      "url": "https://demagog.org.pl/wypowiedzi/polskie-wojsko-rosnie-w-sile-ilu-zolnierzy-mamy-pod-bronia/",
+      "title": "Polskie wojsko rośnie w siłę. Ilu żołnierzy mamy pod bronią? [AKTUALIZACJA]"
+     },
+     {
+      "fakt": "Pod koniec czerwca 2026 r. było ok. 220 tys. żołnierzy, w tym ok. 156 tys. zawodowych.",
+      "data": "2026-07-24",
+      "url": "https://defence24.pl/sily-zbrojne/mamy-najnowsze-dane-tylu-zolnierzy-ma-polska-news-defence24",
+      "title": "Mamy najnowsze dane. Tylu żołnierzy ma Polska [NEWS DEFENCE24]"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na odejścia i mało chętnych; odejścia hamują wzrost, ale chętnych okazało się znacznie więcej, niż zakładał."
+    }
+   }
+  },
+  "lss9-wot-nie-przekroczy-50-tysiecy": {
+   "person": "leszek-sykulski",
+   "thesis": "Liczebność Wojsk Obrony Terytorialnej w dającej się przewidzieć przyszłości nie przekroczy 50 tysięcy żołnierzy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Według MON WOT liczyły ok. 36 tys. żołnierzy w 2022 r. i ok. 44 tys. w 2025 r., a w czerwcu 2026 r. samą terytorialną służbę wojskową pełniło ok. 40 tys. osób. Ponad cztery lata po wypowiedzi granica 50 tys. nie została przekroczona, choć formacja powoli rośnie.",
+   "outcomeDate": "2026",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Odpowiedź MON na interpelację nr 15995 w sprawie liczebności oraz funkcjonowania Wojsk Obrony Terytorialnej",
+     "url": "https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDSWJ58/i15995-o1.pdf"
+    },
+    {
+     "title": "Mamy najnowsze dane. Tylu żołnierzy ma Polska [NEWS DEFENCE24]",
+     "url": "https://defence24.pl/sily-zbrojne/mamy-najnowsze-dane-tylu-zolnierzy-ma-polska-news-defence24"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2022 r. WOT liczyły trzydzieści kilka tysięcy żołnierzy, wcześniejsze plany dojścia do ok. 50 tys. się opóźniały, a MON jednocześnie zapowiadał dużą rozbudowę całej armii.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "MON: WOT liczyły ok. 36 tys. żołnierzy w 2022 r., ok. 40 tys. w 2023 r., ok. 42 tys. w 2024 r. i ok. 44 tys. w 2025 r.",
+      "data": "2026-03-26",
+      "url": "https://api.sejm.gov.pl/sejm/term10/interpellations/attachment/ATTDSWJ58/i15995-o1.pdf",
+      "title": "Odpowiedź MON na interpelację nr 15995 w sprawie liczebności oraz funkcjonowania Wojsk Obrony Terytorialnej"
+     },
+     {
+      "fakt": "Na koniec czerwca 2026 r. terytorialną służbę wojskową pełniło ok. 40 tys. żołnierzy.",
+      "data": "2026-07-24",
+      "url": "https://defence24.pl/sily-zbrojne/mamy-najnowsze-dane-tylu-zolnierzy-ma-polska-news-defence24",
+      "title": "Mamy najnowsze dane. Tylu żołnierzy ma Polska [NEWS DEFENCE24]"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss9-rzad-przeforsuje-ustawe-ochrona-ludnosci": {
+   "person": "leszek-sykulski",
+   "thesis": "Rząd wkrótce prawdopodobnie będzie chciał przeforsować w parlamencie ustawę o ochronie ludności i stanie klęski żywiołowej.",
+   "outcome": "chybiona",
+   "outcomeNote": "Rząd Zjednoczonej Prawicy pracował nad projektem, ale do końca kadencji w 2023 r. go nie dopracował i nie przeforsował w parlamencie. Ustawę o ochronie ludności i obronie cywilnej Sejm przyjął dopiero w grudniu 2024 r., za kolejnego rządu.",
+   "outcomeDate": "2023",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Ochrona ludności przerosła rząd PiS. Ministerstwo nie przygotowało ważnej ustawy",
+     "url": "https://www.rp.pl/polityka/art39844831-ochrona-ludnosci-przerosla-rzad-pis-ministerstwo-nie-przygotowalo-waznej-ustawy"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "niska",
+   "priorContext": "We wrześniu 2022 r. rząd opublikował projekt ustawy o ochronie ludności i stanie klęski żywiołowej, który krytykowano; do wyborów został rok.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ministerstwo spraw wewnętrznych za rządów PiS nie przygotowało ostatecznej wersji ustawy o ochronie ludności, mimo kilku lat prac.",
+      "data": "2024-02-15",
+      "url": "https://www.rp.pl/polityka/art39844831-ochrona-ludnosci-przerosla-rzad-pis-ministerstwo-nie-przygotowalo-waznej-ustawy",
+      "title": "Ochrona ludności przerosła rząd PiS. Ministerstwo nie przygotowało ważnej ustawy"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss9-wejscie-polski-do-wojny-hekatomba": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli Polska włączy się do wojny na Ukrainie i narazi się na uderzenia rakietowe i lotnicze, dojdzie do hekatomby na miarę najczarniejszych kart polskiej historii.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy skutków włączenia się Polski do wojny, a do grudnia 2026 r. tak się nie stało. We wrześniu 2026 r. premier mówił o możliwych rosyjskich uderzeniach dopiero w kolejnych miesiącach.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Tusk: intelligence sees Russian plan for drone strikes on Poland, allies",
+     "url": "https://www.euronews.com/2026/09/17/tusk-intelligence-sees-russian-plan-for-drone-strikes-on-poland-allies"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 września 2026 r. Donald Tusk ostrzegał w Sejmie przed możliwymi rosyjskimi uderzeniami hybrydowymi na Polskę w nadchodzących miesiącach; Polska nie brała udziału w wojnie.",
+      "data": "2026-09-17",
+      "url": "https://www.euronews.com/2026/09/17/tusk-intelligence-sees-russian-plan-for-drone-strikes-on-poland-allies",
+      "title": "Tusk: intelligence sees Russian plan for drone strikes on Poland, allies"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss9-koniec-wojny-wymaga-decyzji-waszyngtonu": {
+   "person": "leszek-sykulski",
+   "thesis": "Wojna na Ukrainie nie zakończy się, dopóki decyzja o rozejmie lub pokoju nie zapadnie także, i przede wszystkim, w Waszyngtonie.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. wojna trwa. USA odgrywają w rozmowach pokojowych główną rolę, ale dopiero sposób zakończenia wojny pokaże, czy decyzja Waszyngtonu była niezbędna.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2022 r. Ukraina zależała od amerykańskiej broni i pieniędzy, więc rolę USA w zakończeniu wojny powszechnie uznawano za kluczową.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 grudnia 2026 r. toczyły się rozmowy z udziałem wysłannika USA, który mówił o poważnych przeszkodach; wojna się nie zakończyła.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss9-rezim-wojenny-ograniczy-swobody": {
+   "person": "leszek-sykulski",
+   "thesis": "Przechodzenie na reżim wojenny będzie oznaczać bardziej restrykcyjne zarządzanie państwem i ograniczanie swobód obywatelskich.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Teza jest zbyt ogólna: nie wskazuje państwa, terminu ani rodzaju ograniczeń. Pojedyncze przykłady, jak niemiecki wymóg zgody na dłuższy wyjazd mężczyzn w wieku 17–45 lat, nie wystarczają, by ją potwierdzić lub obalić.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2025 r. UE ogłosiła plan 800 mld euro na obronność i dyskutowano o gospodarce wojennej oraz powrocie poboru.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "lss9-unijne-pieniadze-dla-koncernow-niemiec-francji": {
+   "person": "leszek-sykulski",
+   "thesis": "Pieniądze z unijnego programu dozbrojenia trafią w dużej mierze do wielkich koncernów zbrojeniowych z Niemiec i Francji.",
+   "outcome": "otwarta",
+   "outcomeNote": "Umowy z programu SAFE zaczęto podpisywać w 2026 r. i pieniądze nie są jeszcze w większości wydane. Niemcy nie wzięli pożyczki, a Polska, największy odbiorca (43,7 mld euro), zapowiada wydanie ok. 90% w kraju; z drugiej strony niemiecki Rheinmetall dostał w Rumunii umowy na 5,7 mld euro, a Francja ma przyznane 16,2 mld euro.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Security Action for Europe (SAFE) update—financial assistance tentative allocation",
+     "url": "https://www.aoshearman.com/en/insights/safe-update-financial-assistance-tentative-allocation"
+    },
+    {
+     "title": "Poland signs first defence contracts under EU's SAFE programme",
+     "url": "https://notesfrompoland.com/2026/05/29/poland-signs-first-defence-contracts-under-eus-safe-programme/"
+    },
+    {
+     "title": "Rheinmetall locks in wide-ranging $6.6 billion weapons package with Romania",
+     "url": "https://breakingdefense.com/2026/06/rheinmetall-locks-in-wide-ranging-6-6-billion-weapons-package-with-romania/"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2025 r. program dopiero proponowano; przewidywał preferencję dla europejskich producentów, a największe koncerny miały Niemcy i Francja.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wstępny podział SAFE: Polska 43,7 mld euro, Rumunia 16,7 mld, Francja 16,2 mld; Niemcy nie złożyły wniosku o pożyczkę.",
+      "data": "2025-09-12",
+      "url": "https://www.aoshearman.com/en/insights/safe-update-financial-assistance-tentative-allocation",
+      "title": "Security Action for Europe (SAFE) update—financial assistance tentative allocation"
+     },
+     {
+      "fakt": "W maju 2026 r. Polska podpisała pierwsze umowy z SAFE; rząd deklaruje, że ok. 90% środków wyda w kraju.",
+      "data": "2026-05-29",
+      "url": "https://notesfrompoland.com/2026/05/29/poland-signs-first-defence-contracts-under-eus-safe-programme/",
+      "title": "Poland signs first defence contracts under EU's SAFE programme"
+     },
+     {
+      "fakt": "Rumunia przyznała Rheinmetallowi w ramach SAFE umowy o wartości 5,7 mld euro.",
+      "data": "2026-06-02",
+      "url": "https://breakingdefense.com/2026/06/rheinmetall-locks-in-wide-ranging-6-6-billion-weapons-package-with-romania/",
+      "title": "Rheinmetall locks in wide-ranging $6.6 billion weapons package with Romania"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss9-lukaszenka-zmuszony-do-glebszej-integracji": {
+   "person": "leszek-sykulski",
+   "thesis": "Łukaszenka zostanie zmuszony do podpisania układów pogłębiających integrację Białorusi z Rosją zgodnie z życzeniem Kremla, a sprawa Białorusi jest dla Polski przegrana.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "4 listopada 2021 r. zatwierdzono 28 programów integracyjnych i nową doktrynę wojskową, a w grudniu 2024 r. Łukaszenka podpisał traktat o gwarancjach bezpieczeństwa, który dopuszcza rozmieszczanie rosyjskich wojsk i obiektów na Białorusi.",
+   "outcomeDate": "2021-11-04",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "На заседании Высшего госсовета Союзного государства утверждены 28 союзных программ",
+     "url": "https://www.bfm.ru/news/485268"
+    },
+    {
+     "title": "Госдума ратифицировала договор между РФ и Белоруссией о гарантиях безопасности",
+     "url": "https://www.interfax.ru/russia/1009514"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku września 2021 r. zapowiadano przyjęcie pakietu programów integracyjnych, a izolowany Łukaszenka był mocno zależny od Kremla.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zatwierdzono 28 programów o wspólnych rynkach i harmonizacji przepisów oraz nową doktrynę wojskową.",
+      "data": "2021-11-04",
+      "url": "https://www.bfm.ru/news/485268",
+      "title": "На заседании Высшего госсовета Союзного государства утверждены 28 союзных программ"
+     },
+     {
+      "fakt": "Ratyfikowano traktat z 6 grudnia 2024 r. o gwarancjach bezpieczeństwa, z możliwością stacjonowania rosyjskich sił na Białorusi.",
+      "data": "2025-02-18",
+      "url": "https://www.interfax.ru/russia/1009514",
+      "title": "Госдума ратифицировала договор между РФ и Белоруссией о гарантиях безопасности"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że po protestach 2020 r. Łukaszenka nie ma alternatywy wobec Moskwy, i kolejne porozumienia to potwierdziły."
+    }
+   }
+  },
+  "lss9-rosja-nie-zamierza-okupowac-calej-ukrainy": {
+   "person": "leszek-sykulski",
+   "thesis": "Celem rosyjskiej inwazji nie będzie okupacja całej Ukrainy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja atakowała z kilku kierunków, w tym na Kijów, ale nie próbowała zająć zachodniej części kraju. 25 marca 2022 r. ogłosiła skupienie się na Donbasie, a w październiku 2026 r. kontrolowała 19,3% Ukrainy.",
+   "outcomeDate": "2022-03-25",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian focus on 'liberating' Donbas hints at shift in strategy",
+     "url": "https://www.aljazeera.com/news/2022/3/25/russian-army-says-will-focus-on-liberation-of-donbas-region"
+    },
+    {
+     "title": "Zelenskyy says Ukraine is ready to freeze war along current line of contact",
+     "url": "https://www.pravda.com.ua/eng/news/2026/10/24/8059494/"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "5 marca 2022 r. trwał atak na Kijów i Charków; wielu obserwatorów sądziło, że Rosja chce podporządkować całą Ukrainę, ale jej pełną okupację uważano za mało realną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjski Sztab Generalny ogłosił koncentrację na zdobyciu Donbasu.",
+      "data": "2022-03-25",
+      "url": "https://www.aljazeera.com/news/2022/3/25/russian-army-says-will-focus-on-liberation-of-donbas-region",
+      "title": "Russian focus on 'liberating' Donbas hints at shift in strategy"
+     },
+     {
+      "fakt": "Rosja kontrolowała 19,3% terytorium Ukrainy.",
+      "data": "2026-10-24",
+      "url": "https://www.pravda.com.ua/eng/news/2026/10/24/8059494/",
+      "title": "Zelenskyy says Ukraine is ready to freeze war along current line of contact"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na zbyt małe siły i koszty gospodarcze; siły rzeczywiście nie wystarczyły nawet do zajęcia Kijowa."
+    }
+   }
+  },
+  "lss9-putin-nie-zawroci-z-drogi": {
+   "person": "leszek-sykulski",
+   "thesis": "Putin nie zawróci z drogi rozpoczętej 24 lutego 2022 r.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. Rosja nie zakończyła wojny: ogłaszała tylko krótkie świąteczne przerwy w walkach, a amerykańskie mediacje niewiele przyniosły. Teza nie ma terminu, a wojna wciąż trwa.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia agrees additional holiday pause in hostilities against Ukraine | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W pierwszych dniach inwazji trwały pierwsze rozmowy, ale Rosja stawiała maksymalistyczne żądania i eskalowała działania.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "14 grudnia 2026 r. Rosja ogłosiła tylko krótkie świąteczne przerwy w walkach; pełnego zawieszenia broni nie ma.",
+      "data": "2026-12-14",
+      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
+      "title": "Russia agrees additional holiday pause in hostilities against Ukraine | Russia-Ukraine war News | Al Jazeera"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uważał, że cofnięcie się kłóciłoby się z ambicjami mocarstwowymi; wojna trwa, lecz motywów nie da się sprawdzić."
+    }
+   }
+  },
+  "lss9-upadek-kijowa-lub-kotly-walka-nieregularna": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli Rosjanie zdobędą Kijów lub zamkną wojska ukraińskie w kotłach, Ukraińcy przejdą do walki nieregularnej, bardzo niebezpiecznej dla Rosji.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor mówił o sytuacji, w której regularna obrona zostaje rozbita, a Rosjanie nie zdobyli Kijowa i na początku kwietnia 2022 r. wycofali się z całego obwodu kijowskiego. Armia ukraińska nadal walczy jako regularne wojsko.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine 'retakes whole Kyiv region' as Russia looks east",
+     "url": "https://www.aljazeera.com/news/2022/4/3/ukraine-retakes-whole-kyiv-region-as-russian-troops-pull-back"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku kwietnia 2022 r. Ukraina odzyskała cały obwód kijowski po odwrocie wojsk rosyjskich.",
+      "data": "2022-04-03",
+      "url": "https://www.aljazeera.com/news/2022/4/3/ukraine-retakes-whole-kyiv-region-as-russian-troops-pull-back",
+      "title": "Ukraine 'retakes whole Kyiv region' as Russia looks east"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss9-putin-zechce-brutalnie-zrusyfikowac-wschod": {
+   "person": "leszek-sykulski",
+   "thesis": "Putin będzie chciał utopić we krwi przynajmniej wschodnią Ukrainę i brutalnie ją zrusyfikować.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Oblężenie Mariupola w 2022 r. kosztowało co najmniej 8 tys. ofiar (szacunek HRW, obejmujący też niecywilne), a miasto w dużej części zniszczono. Na okupowanych terenach Rosja narzuciła język, obywatelstwo, prawo i programy szkolne, a odmawiających przyjęcia paszportów pozbawiała m.in. świadczeń (raport ONZ z marca 2024 r.).",
+   "outcomeDate": "2024-03-20",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine: New Findings on Russia's Devastation of Mariupol",
+     "url": "https://www.hrw.org/news/2024/02/08/ukraine-new-findings-russias-devastation-mariupol"
+    },
+    {
+     "title": "UN report details ‘climate of fear’ in Russian occupied areas of Ukraine",
+     "url": "https://news.un.org/en/node/1147776"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W dziewiątym dniu inwazji Rosja ostrzeliwała Charków i oblegała Mariupol, a jej plany wobec okupowanych terenów nie były jeszcze w pełni widoczne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "HRW i partnerzy szacują, że w Mariupolu od marca 2022 r. do lutego 2023 r. zginęło co najmniej 8 tys. osób z powodu walk i przyczyn związanych z wojną; okupanci narzucają rosyjskie programy szkolne i paszporty.",
+      "data": "2024-02-08",
+      "url": "https://www.hrw.org/news/2024/02/08/ukraine-new-findings-russias-devastation-mariupol",
+      "title": "Ukraine: New Findings on Russia's Devastation of Mariupol"
+     },
+     {
+      "fakt": "Raport biura praw człowieka ONZ opisał narzucanie na okupowanych terenach rosyjskiego języka, obywatelstwa, prawa i programów szkolnych oraz tłumienie ukraińskiej kultury.",
+      "data": "2024-03-20",
+      "url": "https://news.un.org/en/node/1147776",
+      "title": "UN report details ‘climate of fear’ in Russian occupied areas of Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss9-bez-dalszej-eskalacji-putin-straci-wladze": {
+   "person": "leszek-sykulski",
+   "thesis": "Jeśli Putin nie będzie dalej eskalował żądań i napięcia, straci władzę, a Rosję czeka jakaś forma smuty.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczyła sytuacji, w której Putin przestaje eskalować, a stało się odwrotnie: 21 września 2022 r. ogłosił mobilizację i zagroził użyciem wszelkiej posiadanej broni.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "“This is no bluff.” Transcript of Vladimir Putin’s announcement of ‘partial mobilisation’ laced with nuclear threats",
+     "url": "https://en.zona.media/article/2022/09/21/Putin"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "21 września 2022 r. Putin ogłosił częściową mobilizację i zagroził użyciem wszelkiej posiadanej broni.",
+      "data": "2022-09-21",
+      "url": "https://en.zona.media/article/2022/09/21/Putin",
+      "title": "“This is no bluff.” Transcript of Vladimir Putin’s announcement of ‘partial mobilisation’ laced with nuclear threats"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss9-niemcy-nieodciete-od-surowcow-w-rok": {
+   "person": "leszek-sykulski",
+   "thesis": "W ciągu roku nie da się odciąć Niemiec od rosyjskich surowców energetycznych.",
+   "outcome": "chybiona",
+   "outcomeNote": "Rosyjski gaz rurociągowy przestał płynąć do Niemiec pod koniec sierpnia 2022 r. (dostawy przerwała Rosja), a w styczniu 2023 r. import ropy z Rosji był o 99,9% niższy niż rok wcześniej. Niemcy w niecały rok w praktyce obyły się bez tych dostaw i w listopadzie 2022 r. miały pełne magazyny gazu.",
+   "outcomeDate": "2023-01",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Germany: how the gas sector changed in the crisis year of 2022",
+     "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2023-01-12/germany-how-gas-sector-changed-crisis-year-2022"
+    },
+    {
+     "title": "Crude oil imports from Russia down to 3,500 tonnes in January 2023",
+     "url": "https://www.destatis.de/EN/Press/2023/03/PE23_098_51.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku marca 2022 r. rząd Niemiec i większość ekspertów uważali szybką rezygnację z rosyjskiego gazu za bardzo trudną i mówili o kilku latach.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjskie dostawy gazu rurociągami wstrzymano całkowicie pod koniec sierpnia 2022 r.; magazyny napełniono do 100% w połowie listopada.",
+      "data": "2023-01-12",
+      "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2023-01-12/germany-how-gas-sector-changed-crisis-year-2022",
+      "title": "Germany: how the gas sector changed in the crisis year of 2022"
+     },
+     {
+      "fakt": "Import ropy z Rosji spadł z 2,8 mln t w styczniu 2022 r. do 3,5 tys. t w styczniu 2023 r.",
+      "data": "2023-03-13",
+      "url": "https://www.destatis.de/EN/Press/2023/03/PE23_098_51.html",
+      "title": "Crude oil imports from Russia down to 3,500 tonnes in January 2023"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazywał na uzależnienie i zapasy gazu na mniej niż 18 dni; Niemcy zastąpiły dostawy importem z innych źródeł i oszczędnościami, choć dużo drożej."
+    }
+   }
+  },
+  "lss9-brak-niemieckiego-gazoportu-w-kilka-miesiecy": {
+   "person": "leszek-sykulski",
+   "thesis": "Niemcy nie zbudują i nie oddadzą do użytku gazoportu w ciągu kilku miesięcy.",
+   "outcome": "chybiona",
+   "outcomeNote": "17 grudnia 2022 r. Niemcy otworzyli pływający terminal LNG w Wilhelmshaven. Od planowania do uruchomienia minęło niecałe 200 dni, a od wypowiedzi niespełna dziesięć miesięcy.",
+   "outcomeDate": "2022-12-17",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Liquefied natural gas (LNG) terminal opens in Wilhelmshaven",
+     "url": "https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/scholz-wilhelmshaven-2154424"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r. Niemcy nie miały żadnego terminalu LNG, a duże inwestycje infrastrukturalne trwały tam zwykle latami; rząd dopiero ogłosił plany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Otwarcie terminalu LNG w Wilhelmshaven; od planowania do uruchomienia minęło mniej niż 200 dni.",
+      "data": "2022-12-17",
+      "url": "https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/scholz-wilhelmshaven-2154424",
+      "title": "Liquefied natural gas (LNG) terminal opens in Wilhelmshaven"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazał ogromne nakłady i logistykę; pływający terminal i przyspieszone procedury pozwoliły je pokonać w rekordowym czasie."
+    }
+   }
+  },
+  "lss9-zielony-lad-ograniczy-wplywy-gospodarcze-rosji": {
+   "person": "leszek-sykulski",
+   "thesis": "Szybkie wprowadzenie zielonego ładu w Europie w perspektywie 2030 r. bardzo mocno ograniczy zdolności Rosji do oddziaływania gospodarczego.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Możliwości gospodarczego nacisku Rosji na UE mocno zmalały: udział rosyjskiego gazu w unijnym imporcie spadł z ponad 40% w 2021 r. do ok. 13% w 2025 r., a ropy poniżej 3%. Zawdzięczamy to głównie wojnie, sankcjom i zakazom importu; zielona transformacja idzie wolniej (25,2% energii ze źródeł odnawialnych w 2024 r. przy celu 42,5%), a rok 2030 jeszcze nie nadszedł.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "European Union demand reduction needs to cope with Russian gas cuts",
+     "url": "https://www.bruegel.org/2022/07/european-union-demand-reduction-needs-to-cope-with-russian-gas-cuts"
+    },
+    {
+     "title": "Russian gas imports: Council gives final greenlight to a stepwise ban",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en"
+    },
+    {
+     "title": "25.2% of energy EU used in 2024 came from renewables",
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251218-2"
+    }
+   ],
+   "prior": 0.83,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r. UE miała już cel ograniczenia emisji o 55% do 2030 r., a po inwazji zapowiadała uniezależnienie od rosyjskich paliw; przyjmowano, że mniejsze zużycie paliw kopalnych osłabi Rosję.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2021 r. Rosja dostarczała ponad 40% gazu dla UE.",
+      "data": "2022-07-07",
+      "url": "https://www.bruegel.org/2022/07/european-union-demand-reduction-needs-to-cope-with-russian-gas-cuts",
+      "title": "European Union demand reduction needs to cope with Russian gas cuts"
+     },
+     {
+      "fakt": "W 2025 r. rosyjski gaz stanowił ok. 13% importu gazu UE, a ropa mniej niż 3%; 26 stycznia 2026 r. Rada UE przyjęła stopniowy zakaz importu rosyjskiego gazu.",
+      "data": "2026-01-26",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en",
+      "title": "Russian gas imports: Council gives final greenlight to a stepwise ban"
+     },
+     {
+      "fakt": "W 2024 r. źródła odnawialne dały 25,2% energii zużytej w UE; cel na 2030 r. to 42,5%.",
+      "data": "2025-12-18",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251218-2",
+      "title": "25.2% of energy EU used in 2024 came from renewables"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał osłabienie Rosji z zielonym ładem, a dotychczasowy spadek jej wpływów wynikał przede wszystkim z wojny i sankcji."
+    }
+   }
+  },
+  "lss9-atom-taktyczny-nie-sciagnie-wojsk-nato": {
+   "person": "leszek-sykulski",
+   "thesis": "Nawet jeśli Rosja użyje taktycznej broni jądrowej na Ukrainie, bardzo mało prawdopodobne, by NATO wysłało tam wojska.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunek się nie spełnił: Rosja groziła bronią jądrową, ale do grudnia 2026 r. jej na Ukrainie nie użyła.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's Nuclear Weapons",
+     "url": "https://www.everycrsreport.com/files/2026-05-27_IF12672_25c6e3a8d3ac199781b27c13fe5da5547ce070b7.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Raport Służby Badawczej Kongresu z maja 2026 r. opisuje rosyjskie groźby jądrowe i przytacza ocenę wywiadu z 2025 r., że użycie tej broni w tym konflikcie jest bardzo mało prawdopodobne; użycia nie odnotowuje.",
+      "data": "2026-05-27",
+      "url": "https://www.everycrsreport.com/files/2026-05-27_IF12672_25c6e3a8d3ac199781b27c13fe5da5547ce070b7.html",
+      "title": "Russia's Nuclear Weapons"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss9-daleko-do-konca-wojny": {
+   "person": "leszek-sykulski",
+   "thesis": "Do zakończenia wojny na Ukrainie jest jeszcze sporo czasu, bo Rosja jest daleko od osiągnięcia swoich celów.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wojna trwała jeszcze w grudniu 2026 r., czyli cztery lata po tej wypowiedzi: we wrześniu 2026 r. toczyły się walki na froncie, a w grudniu donoszono, że Kreml bada w sondażach przyzwolenie na użycie broni jądrowej przeciw Ukrainie.",
+   "outcomeDate": "2026-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "No tanks, lone soldiers — Ukraine details new Russian assault tactics",
+     "url": "https://kyivindependent.com/no-tanks-lone-soldiers-ukraine-details-new-russian-assault-tactics/"
+    },
+    {
+     "title": "Bloomberg: Kremlin begins gauging Russians' views on using nuclear weapons against Ukraine",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068228/"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2022 r. po obu stronach nie było gotowości do rozmów i powszechnie spodziewano się, że wojna potrwa przez 2023 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2026 r. Rosja nadal prowadziła szturmy na froncie.",
+      "data": "2026-09-20",
+      "url": "https://kyivindependent.com/no-tanks-lone-soldiers-ukraine-details-new-russian-assault-tactics/",
+      "title": "No tanks, lone soldiers — Ukraine details new Russian assault tactics"
+     },
+     {
+      "fakt": "W grudniu 2026 r. donoszono, że VTsIOM na zlecenie Kremla pytał o użycie broni jądrowej dla zwycięstwa nad Ukrainą.",
+      "data": "2026-12-17",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068228/",
+      "title": "Bloomberg: Kremlin begins gauging Russians' views on using nuclear weapons against Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Rosja jest daleko od swoich celów, a więc nie skończy wojny szybko; walki rzeczywiście trwają nadal."
+    }
+   }
+  },
+  "lss9-kryzys-zywnosciowy-wiosna-2023": {
+   "person": "leszek-sykulski",
+   "thesis": "Wiosną 2023 r. nadejdzie kryzys żywnościowy (dotykający także całej ludzkości).",
+   "outcome": "chybiona",
+   "outcomeNote": "Wiosną 2023 r. nie wybuchł nowy kryzys: w maju indeks cen żywności FAO był o 22,1% niższy od rekordu z marca 2022 r., a FAO prognozowała wzrost światowych zbiorów zbóż. Ostry głód pozostawał jednak bardzo wysoki (prawie 282 mln osób w 2023 r.), bez nagłego wiosennego załamania.",
+   "outcomeDate": "2023-06",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "FAO Food Price Index declines in May",
+     "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-may/en"
+    },
+    {
+     "title": "Global Report on Food Crises: Acute hunger remains persistently high in 59 countries with 1 in 5 people assessed in need of critical urgent action",
+     "url": "https://www.fao.org/newsroom/detail/global-report-on-food-crises---acute-hunger-remains-persistently-high-in-59-countries-with-1-in-5-people-assessed-in-need-of-critical-urgent-action/en"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2022 r. ONZ ostrzegała, że drogie nawozy mogą w 2023 r. ograniczyć dostępność żywności, ale ceny żywności spadały już od kilku miesięcy, a eksport zbóż z Ukrainy trwał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Indeks cen żywności FAO wyniósł w maju 2023 r. 124,3 pkt, o 22,1% mniej niż w rekordowym marcu 2022 r.; prognoza zbiorów zbóż na 2023 r. to wzrost o ok. 1%.",
+      "data": "2023-06-02",
+      "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-may/en",
+      "title": "FAO Food Price Index declines in May"
+     },
+     {
+      "fakt": "W 2023 r. ostry brak bezpieczeństwa żywnościowego dotyczył prawie 282 mln osób w 59 krajach, o 24 mln więcej niż rok wcześniej, częściowo z powodu szerszego zakresu badania.",
+      "data": "2024-04-24",
+      "url": "https://www.fao.org/newsroom/detail/global-report-on-food-crises---acute-hunger-remains-persistently-high-in-59-countries-with-1-in-5-people-assessed-in-need-of-critical-urgent-action/en",
+      "title": "Global Report on Food Crises: Acute hunger remains persistently high in 59 countries with 1 in 5 people assessed in need of critical urgent action"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wiązał kryzys z wojną i ostrzeżeniami sekretarza generalnego ONZ; ceny żywności jednak spadały od wiosny 2022 r."
+    }
+   }
+  },
+  "lss9-ukraina-bez-granic-sprzed-2014": {
+   "person": "leszek-sykulski",
+   "thesis": "Ukraina po wojnie nie zachowa granic sprzed lutego 2014 r.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Wojna do grudnia 2026 r. się nie skończyła, ale powrót do granic z 2014 r. się oddalił: w 2025 r. Rosja zajęła dalsze 4336 km², a w grudniu 2025 r. sam Kijów proponował wstrzymanie walk na obecnej linii frontu.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia occupied more than 4,000 sq km of Ukrainian territory in 2025 – military analysts",
+     "url": "https://www.pravda.com.ua/eng/news/2026/01/01/8014292/"
+    },
+    {
+     "title": "Zelenskyy unveils details of new peace plan, seeks Trump talks on territory",
+     "url": "https://www.aljazeera.com/news/2025/12/24/zelenskyy-unveils-details-of-new-peace-plan-seeks-trump-talks-on-territory"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec 2022 r. Ukraina po udanych kontrofensywach mówiła o odzyskaniu wszystkich ziem z Krymem, ale większość ekspertów uważała to za bardzo trudne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. Rosja zajęła dalsze 4336 km² Ukrainy (ok. 0,72% terytorium).",
+      "data": "2026-01-01",
+      "url": "https://www.pravda.com.ua/eng/news/2026/01/01/8014292/",
+      "title": "Russia occupied more than 4,000 sq km of Ukrainian territory in 2025 – military analysts"
+     },
+     {
+      "fakt": "Plan przedstawiony przez Zełenskiego zakładał zatrzymanie walk na obecnej linii frontu; sprawa Donbasu pozostała nierozstrzygnięta.",
+      "data": "2025-12-24",
+      "url": "https://www.aljazeera.com/news/2025/12/24/zelenskyy-unveils-details-of-new-peace-plan-seeks-trump-talks-on-territory",
+      "title": "Zelenskyy unveils details of new peace plan, seeks Trump talks on territory"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "lss9-usa-nie-daza-do-rozpadu-rosji": {
+   "person": "leszek-sykulski",
+   "thesis": "Stany Zjednoczone nie będą dążyć do rozpadu Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Amerykańska polityka nie przyjęła celu rozbicia Rosji: strategia bezpieczeństwa z grudnia 2025 r. mówi o przywróceniu strategicznej stabilności z Moskwą, a Kreml uznał ją za w dużej mierze zgodną ze swoją wizją.",
+   "outcomeDate": "2025-12",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Russia welcomes Trump’s revised US security strategy",
+     "url": "https://www.aljazeera.com/news/2025/12/7/russia-welcomes-trumps-revised-us-security-strategy"
+    },
+    {
+     "title": "U.S. not trying to topple Putin, Blinken says",
+     "url": "https://fortune.com/2022/03/27/us-not-trying-to-topple-putin-blinken-biden-russia-ukraine-poland/"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2022 r. administracja Bidena wspierała Ukrainę, ale unikała eskalacji i nie deklarowała zmiany władzy ani rozbicia Rosji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Strategia bezpieczeństwa USA z grudnia 2025 r. zapowiada przywrócenie strategicznej stabilności z Rosją; Pieskow ją pochwalił.",
+      "data": "2025-12-07",
+      "url": "https://www.aljazeera.com/news/2025/12/7/russia-welcomes-trumps-revised-us-security-strategy",
+      "title": "Russia welcomes Trump’s revised US security strategy"
+     },
+     {
+      "fakt": "Blinken mówił w marcu 2022 r., że USA nie dążą do obalenia Putina (wypowiedź sprzed prognozy, jako tło).",
+      "data": "2022-03-27",
+      "url": "https://fortune.com/2022/03/27/us-not-trying-to-topple-putin-blinken-biden-russia-ukraine-poland/",
+      "title": "U.S. not trying to topple Putin, Blinken says"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że rozpad Rosji wzmocniłby Chiny; USA nie dążyły do rozpadu, ale ten motyw nie jest faktami wprost potwierdzony."
+    }
+   }
+  }
+ }
+}

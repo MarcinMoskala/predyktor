@@ -2068,5 +2068,380 @@
     "priorContext": "Na szczycie w Hadze w czerwcu 2025 r. sojusznicy zobowiązali się do 5% PKB do 2035 r., w tym 3,5% na obronę i 1,5% na wydatki powiązane. Wiele państw Europy Zachodniej dopiero zbliżało się do 2%."
    }
   ]
+ },
+ "mbs8-amunicja-z-usa-dotrze-szybko": {
+  "thesis": "Amerykańska amunicja z przyjętego pakietu dotrze na Ukrainę dość szybko.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Prezydent USA podpisał pakiet pomocy, a Pentagon ogłosił pilną transzę, w tym amunicję. Ukraina pilnie jej potrzebowała."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Kongres przyjął właśnie pakiet pomocy, a Pentagon zapowiadał, że dostawy z przygotowanych zapasów, w tym amunicji, ruszą w ciągu dni."
+   }
+  ]
+ },
+ "mbs8-bez-doradcow-i-duzych-dostaw-broni": {
+  "thesis": "Na Ukrainę nie trafią zachodni doradcy wojskowi ani znaczący napływ broni.",
+  "rundy": [
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "Zachodni instruktorzy szkolili ukraińskie wojsko, a USA i Wielka Brytania przekazywały pomoc wojskową. W Waszyngtonie rozważano dodatkowe dostawy."
+   },
+   {
+    "prior": 0.07,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2021 r. na Ukrainie działały zachodnie misje szkoleniowe, USA dostarczały m.in. Javeliny, a w Waszyngtonie i Londynie rozważano dalszą pomoc wobec koncentracji wojsk rosyjskich."
+   }
+  ]
+ },
+ "mbs8-bez-mobilizacji-spokojniejsza-faza-wojny": {
+  "thesis": "Jeżeli Rosja nie ogłosi kolejnej mobilizacji, wojna wejdzie w spokojniejszą fazę, bez jednorazowego i szybkiego załamania którejś ze stron.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Wojna miała charakter pozycyjny, Rosja powoli zyskiwała teren. USA właśnie przyjęły duży pakiet pomocy, a o nowej rosyjskiej mobilizacji spekulowano."
+   },
+   {
+    "prior": 0.8,
+    "priorConfidence": "niska",
+    "priorContext": "Wiosną 2024 r. Rosja uzupełniała wojsko głównie ochotnikami, front przesuwał się powoli, a Ukraina właśnie otrzymała nowe wsparcie z USA."
+   }
+  ]
+ },
+ "mbs8-brak-kompromisu-w-sprawie-zadan-rosji": {
+  "thesis": "W drodze negocjacji nie uda się osiągnąć kompromisu w sprawie rosyjskich żądań dotyczących Ukrainy.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja przedstawiła projekty traktatów z żądaniem zakazu rozszerzania NATO i wycofania infrastruktury Sojuszu. Zachód sygnalizował, że kluczowych punktów nie przyjmie."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja zażądała m.in. zakazu dalszego rozszerzania NATO i wycofania sił z państw przyjętych po 1997 r. Zachód uznawał kluczowe punkty za niemożliwe do przyjęcia."
+   }
+  ]
+ },
+ "mbs8-brak-porozumienia-o-polityce-zagranicznej": {
+  "thesis": "W najbliższym czasie nie uda się osiągnąć porozumienia rządu i opozycji o wyłączeniu polityki zagranicznej z walki partyjnej.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Spór rządu z opozycją był głęboki i obejmował politykę wobec UE oraz kryzys na granicy. Nic nie wskazywało na rozmowy o wspólnej polityce zagranicznej."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Jesienią 2021 r. spór rządu z opozycją był bardzo ostry, także wokół kryzysu granicznego i relacji z UE."
+   }
+  ]
+ },
+ "mbs8-ciezki-sprzet-z-pakietu-trafi-szybko": {
+  "thesis": "Pierwsze dostawy sprzętu, w tym cięższego pancernego, z amerykańskiego pakietu z kwietnia 2024 r. trafią na Ukrainę dość szybko.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Kongres USA po miesiącach zwłoki przyjął pakiet pomocy, a prezydent go podpisał. Pentagon zapowiadał bardzo szybkie pierwsze dostawy."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "Po podpisaniu pakietu w kwietniu 2024 r. Pentagon ogłosił pierwszą transzę, obejmującą także pojazdy opancerzone, i zapowiadał szybkie dostawy."
+   }
+  ]
+ },
+ "mbs8-eskalacja-jako-lokalny-konflikt-w-donbasie": {
+  "thesis": "Rosyjska eskalacja przybierze raczej formę lokalnego konfliktu: wznowienia walk w Donbasie, być może ofensywy separatystów wspieranej przez Rosję.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "Rosja zgromadziła duże siły przy granicach Ukrainy i przedstawiła Zachodowi daleko idące żądania. USA ostrzegały przed inwazją, a wielu komentatorów spodziewało się raczej blefu lub ograniczonej operacji."
+   },
+   {
+    "prior": 0.22,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2021 r. Rosja gromadziła wokół Ukrainy duże siły. Wywiad USA ostrzegał przed inwazją na szeroką skalę, a część ekspertów uważała bardziej ograniczone działania lub blef za prawdopodobniejsze."
+   }
+  ]
+ },
+ "mbs8-europa-musi-zwiekszyc-wydatki-wojskowe": {
+  "thesis": "Europa będzie musiała zwiększyć wydatki wojskowe, chyba że zgodzi się na porozumienie z Putinem dla zyskania czasu.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Od 2022 r. państwa europejskie zwiększały budżety obronne. Dyskutowano o możliwym powrocie Trumpa i słabszym zaangażowaniu USA."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2024 r. wojna trwała trzeci rok, pomoc USA dla Ukrainy utknęła w Kongresie, a większość państw europejskich już podnosiła budżety obronne."
+   }
+  ]
+ },
+ "mbs8-jakies-rozmowy-z-rosja": {
+  "thesis": "Dojdzie do jakiegoś rodzaju rozmów z Rosją, co nie wykluczy eskalacji, a nawet ją uprawdopodobni.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja gromadziła wojska przy Ukrainie i przedstawiła USA oraz NATO żądania gwarancji bezpieczeństwa. Zapowiadano rozmowy na początku stycznia."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2021 r. Rosja koncentrowała wojska przy Ukrainie i przedstawiła żądania wobec USA i NATO. Zapowiadano rozmowy na początku nowego roku."
+   }
+  ]
+ },
+ "mbs8-kontrolowana-demokratyzacja-bialorusi": {
+  "thesis": "Rosja przeprowadzi na Białorusi kontrolowaną demokratyzację: zmieni system władzy i uruchomi proces odejścia Łukaszenki.",
+  "rundy": [
+   {
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "Białoruskie władze brutalnie tłumiły opozycję przy poparciu Rosji. Zapowiadana reforma konstytucji była kontrolowana przez samego Łukaszenkę."
+   },
+   {
+    "prior": 0.05,
+    "priorConfidence": "srednia",
+    "priorContext": "W połowie 2021 r. Łukaszenka tłumił opozycję, a Rosja udzielała mu poparcia. Zapowiadana reforma konstytucji miała być przez niego kontrolowana."
+   }
+  ]
+ },
+ "mbs8-kryzys-graniczny-raczej-bedzie-eskalowal": {
+  "thesis": "Kryzys na granicy polsko-białoruskiej będzie raczej eskalował.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "wysoka",
+    "priorContext": "Od lata rosła liczba prób przekroczenia granicy z Białorusi, w Polsce obowiązywał stan wyjątkowy. Mińsk nie wykazywał chęci ustępstw."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W październiku 2021 r. liczba prób przekroczenia granicy była wysoka, loty z Bliskiego Wschodu do Mińska trwały, a Polska wprowadziła stan wyjątkowy i szykowała budowę zapory."
+   }
+  ]
+ },
+ "mbs8-lukaszenka-musi-rozstrzygnac-kryzys-do-stycznia": {
+  "thesis": "Łukaszenka będzie musiał doprowadzić do rozstrzygnięcia kryzysu granicznego do końca 2021 r., najpóźniej w styczniu 2022 r.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "Na granicy narastał kryzys z migrantami sprowadzanymi przez Białoruś. UE przygotowywała kolejne sankcje, a Mińsk nie ustępował."
+   },
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "Jesienią 2021 r. trwał kryzys na granicy Białorusi z Polską i Litwą, a UE zapowiadała kolejne sankcje. Zbliżała się zima, która utrudniała przeprawy, ale Mińsk nie sygnalizował ustępstw."
+   }
+  ]
+ },
+ "mbs8-mur-nie-rozwiaze-kryzysu-granicznego": {
+  "thesis": "Budowa muru na granicy z Białorusią nie rozwiąże kryzysu granicznego.",
+  "rundy": [
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "Rząd ogłosił plan budowy zapory na granicy z Białorusią. Próby przekroczenia granicy były coraz liczniejsze."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W październiku 2021 r. Sejm przyjmował ustawę o budowie zapory na granicy. Jej ukończenie planowano najwcześniej na 2022 r., a kryzys miał podłoże polityczne."
+   }
+  ]
+ },
+ "mbs8-nato-nie-wysle-zolnierzy-na-ukraine": {
+  "thesis": "Ani Stany Zjednoczone, ani żadne państwo NATO nie wyśle swoich żołnierzy na Ukrainę.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Biden w grudniu powiedział, że jednostronne użycie wojsk USA na Ukrainie nie wchodzi w grę. Sojusznicy zapowiadali sankcje i wsparcie, nie interwencję."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2021 r. prezydent Biden publicznie wykluczył jednostronne użycie wojsk USA na Ukrainie, a sojusznicy nie deklarowali gotowości do walki."
+   }
+  ]
+ },
+ "mbs8-nie-bedzie-zawieszenia-broni": {
+  "thesis": "Nie będzie zawieszenia broni na Ukrainie (w najbliższym czasie), bo Putin chce przedłużenia wojny.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po szczycie Trump–Putin na Alasce nie doszło do rozejmu ani do spotkania Putina z Zełenskim. Rosja nasilała ataki i nie wycofywała swoich warunków."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2025 r., po szczycie na Alasce, rozmowy nie przyniosły rozejmu, a Rosja stawiała daleko idące warunki i prowadziła naloty."
+   }
+  ]
+ },
+ "mbs8-nikt-w-europie-nie-podwoi-wydatkow": {
+  "thesis": "W ciągu roku żadne państwo europejskie nie podwoi swoich wydatków wojskowych.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "Europa zwiększała wydatki obronne po inwazji na Ukrainę, najsilniej państwa wschodniej flanki. Dyskutowano o ryzyku zmniejszenia zaangażowania USA."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "Po 2022 r. wydatki obronne w Europie rosły szybko, lecz roczne wzrosty rzędu kilkudziesięciu procent należały już do największych."
+   }
+  ]
+ },
+ "mbs8-realna-rosyjska-operacja-zaczepna-latem-2024": {
+  "thesis": "Latem 2024 r. realne jest, że Rosjanie przystąpią do większej operacji zaczepnej (ostrzeżenie).",
+  "rundy": [
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "Ukraińskie władze ostrzegały przed rosyjską ofensywą późną wiosną lub latem. Rosjanie posuwali się w Donbasie."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "Wiosną 2024 r. władze Ukrainy i zachodni analitycy ostrzegali przed rosyjską ofensywą na przełomie wiosny i lata."
+   }
+  ]
+ },
+ "mbs8-rekonstrukcja-rzadu-rosji-po-wyborach": {
+  "thesis": "Po wyborach prezydenckich w Rosji dość prawdopodobna jest rekonstrukcja rządu, a aresztowanie zastępcy Szojgu osłabia ministra i może zapowiadać jego odejście.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "Putin wygrał wybory i czekała go inauguracja, po której formuje się nowy rząd. Właśnie zatrzymano wiceministra obrony Timura Iwanowa pod zarzutem korupcji."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Tuż przed tą wypowiedzią aresztowano pod zarzutem korupcji wiceministra obrony Timura Iwanowa. W maju Putin miał rozpocząć nową kadencję, co oznaczało powołanie rządu, choć dotąd unikał gwałtownych zmian kadrowych."
+   }
+  ]
+ },
+ "mbs8-rosja-bliska-wymuszenia-zmian-na-bialorusi": {
+  "thesis": "Rosja jest bliska wymuszenia na Białorusi zmian politycznych, przedstawiając się jako gwarant reform i demokratyzacji.",
+  "rundy": [
+   {
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "Łukaszenka tłumił opozycję i po incydencie z samolotem Ryanaira był jeszcze bardziej zależny od Rosji. Moskwa okazywała mu poparcie."
+   },
+   {
+    "prior": 0.07,
+    "priorConfidence": "srednia",
+    "priorContext": "Latem 2021 r. Łukaszenka był izolowany przez Zachód i zależny od Moskwy, ale kontrolował sytuację w kraju i miał poparcie Putina."
+   }
+  ]
+ },
+ "mbs8-rosja-chce-ustroju-parlamentarnego-na-bialorusi": {
+  "thesis": "Rosja będzie dążyć do odejścia Łukaszenki i zmiany ustroju Białorusi z prezydenckiego na parlamentarny.",
+  "rundy": [
+   {
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "Po protestach z 2020 r. i przymusowym lądowaniu samolotu Ryanaira Łukaszenka był izolowany i zależny od Rosji. Zapowiadano reformę konstytucji, a Kreml publicznie go wspierał."
+   },
+   {
+    "prior": 0.1,
+    "priorConfidence": "srednia",
+    "priorContext": "Latem 2021 r., po protestach z 2020 r., Kreml wspierał Łukaszenkę finansowo i politycznie. W Mińsku trwały prace nad zmianą konstytucji, a o rosyjskich naciskach w tej sprawie spekulowano."
+   }
+  ]
+ },
+ "mbs8-rosja-raczej-ograniczone-dzialanie-zamiast-wielkiej-wojny": {
+  "thesis": "Rosja raczej nie rozpocznie wojny z Ukrainą na wielką skalę; bardziej prawdopodobne jest ograniczone działanie, np. pod pozorem misji humanitarnej lub stabilizacyjnej.",
+  "rundy": [
+   {
+    "prior": 0.53,
+    "priorConfidence": "niska",
+    "priorContext": "Rosja koncentrowała wojska przy Ukrainie i żądała gwarancji bezpieczeństwa. USA ostrzegały przed inwazją, a opinie o zamiarach Kremla były podzielone."
+   },
+   {
+    "prior": 0.48,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2021 r. Rosja koncentrowała wojska i stawiała Zachodowi żądania. USA ostrzegały przed inwazją, a wielu ekspertów wątpiło, by Kreml zdecydował się na wojnę na wielką skalę."
+   }
+  ]
+ },
+ "mbs8-szojgu-wyjdzie-z-afery-oslabiony": {
+  "thesis": "Odejście Szojgu nie jest przesądzone, ale z pewnością wyjdzie on z tej sprawy politycznie osłabiony.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "Zatrzymano wiceministra obrony Iwanowa, uważanego za człowieka Szojgu. Los samego ministra był przedmiotem spekulacji."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "Aresztowanie wiceministra Iwanowa, uważanego za człowieka Szojgu, powszechnie odczytywano jako uderzenie w ministra obrony."
+   }
+  ]
+ },
+ "mbs8-ukraina-bedzie-prowadzic-mobilizacje": {
+  "thesis": "Ukraina będzie przeprowadzać mobilizację: na razie częściową, a być może później większą.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Ukraina w kwietniu przyjęła nowe przepisy mobilizacyjne i obniżyła wiek poboru. Braki kadrowe w armii były powszechnie znane."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W kwietniu 2024 r. Ukraina przyjęła nową ustawę mobilizacyjną i obniżyła wiek mobilizacji do 25 lat, a wojsko zgłaszało poważne braki ludzi."
+   }
+  ]
+ },
+ "mbs8-ukraina-zapewne-straci-lokalnie-teren": {
+  "thesis": "Ukraina zapewne poniesie lokalne straty terytorialne w rosyjskich operacjach zaczepnych latem 2024 r.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po upadku Awdijiwki Rosjanie posuwali się w Donbasie, a Ukrainie brakowało amunicji i żołnierzy. Pakiet z USA dopiero przyjęto."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wiosną 2024 r. Rosja miała inicjatywę i posuwała się na zachód od Awdijiwki. Pakiet pomocy USA dopiero co przyjęto, a Ukrainie brakowało ludzi i amunicji."
+   }
+  ]
+ },
+ "mbs8-wiecej-prob-przekroczenia-granicy": {
+  "thesis": "Do końca 2021 r. (ewentualnie stycznia 2022 r.) należy spodziewać się jeszcze większej liczby osób chcących przekroczyć granicę Polski z Białorusią.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "Liczba prób przekroczenia granicy rosła od lata, a z Bliskiego Wschodu przylatywały do Mińska kolejne osoby. Zbliżała się zima."
+   },
+   {
+    "prior": 0.5,
+    "priorConfidence": "srednia",
+    "priorContext": "W październiku 2021 r. do Białorusi przybywało coraz więcej migrantów, a próby przekroczenia granicy były liczne. UE zaczynała naciskać na przewoźników i państwa pochodzenia."
+   }
+  ]
  }
 }

@@ -20,6 +20,8 @@ Wyniki analityków da się porównywać tylko wtedy, gdy stoją na podobnym mate
 
 Nie rozliczamy opisu stanu obecnego, relacji z cudzych słów, cudzych zamiarów bez zapowiedzi skutku ani rad, co należałoby zrobić. „Może”, „obawiam się” i „nie wykluczam” to sama możliwość, więc nie liczy się ani jako trafienie, ani jako pudło. Czy zapisana teza zgadza się z nagraniem, sprawdzają niezależnie dwie osoby, a wycofane wpisy z powodami są w `lib/analiza/predykcje/nie-prognoza.json`.
 
+Jeśli sens zdania zależy od niepewnego słowa albo przecinka w automatycznych napisach (np. „czy w ciągu roku nie da się tego zrobić oczywiście można”), wypowiedzi nie rozliczamy: nie trafia do ocenianych, a jeśli już trafiła, dostaje ocenę „nierozstrzygalna”.
+
 ## Typ materiału
 
 Bierzemy:
