@@ -42,7 +42,7 @@ export default async function Page({ params }: Props) {
         {b.pending > 0 && <p><b>Wynik jest częściowy.</b> {b.pending} prognoz warunkowych i ostrożnych czeka jeszcze na ocenę. Nie ma ich na liście i nie wchodzą do wyników, więc oceny mogą się zmienić.</p>}
         {b.frame && <p>{b.frame}</p>}
         <p>Prognozy, w których autor tylko dopuszcza możliwość („może”, „niewykluczone”) albo stawia warunek, który się nie spełnił, mają wynik „nierozstrzygalna”: nie są ani trafieniem, ani pudłem.</p>
-        <p className="pk-fine">{b.trimmed ? "Ocenialiśmy pełne akapity, ale tu pokazujemy tylko zdania z prognozą, bo wszystkie akapity byłyby zbyt dużą częścią książki. Przytaczamy je" : "Akapity przytaczamy"} na prawach cytatu, w celu analizy każdej prognozy; prawa do tekstu mają autor i wydawca. {b.dateNote ?? `Datą prognoz jest data wydania: ${dateLabel(b.date, true)}.`} ISBN {b.isbn}, {b.publisher}.</p>
+        <p className="pk-fine">{b.trimmed ? "Ocenialiśmy pełne akapity, ale pokazujemy z nich tylko zdania potrzebne do zrozumienia prognozy, a „[…]” oznacza pominięte miejsca. Przytaczamy je" : "Akapity przytaczamy"} na prawach cytatu, w celu analizy każdej prognozy; prawa do tekstu mają autor i wydawca. {b.dateNote ?? `Datą prognoz jest data wydania: ${dateLabel(b.date, true)}.`} ISBN {b.isbn}, {b.publisher}.</p>
       </section>
 
       <ProfilPrognoz a={{ ...b, name: `„${b.title}”` }} person={b.person} />

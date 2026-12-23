@@ -1828,5 +1828,215 @@
     "priorContext": "Pod koniec kwietnia 2020 Chiny otwierały gospodarkę, a Europa i USA były w lockdownie. MFW prognozował dla Chin niewielki wzrost, a dla państw rozwiniętych głęboką recesję."
    }
   ]
+ },
+ "brv-administracja-trumpa-retoryka-swiata-zachodniego": {
+  "thesis": "W drugiej kadencji administracja Trumpa będzie dużo i ciepło mówić o świecie Zachodu i partnerstwie cywilizacyjnym.",
+  "rundy": [
+   {
+    "prior": 0.62,
+    "priorConfidence": "niska",
+    "priorContext": "W pierwszej kadencji Trump mówił w Warszawie w 2017 roku o obronie cywilizacji Zachodu. Przed drugą zapowiadał cła i naciski na sojuszników."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "Trump wracał do władzy z hasłem „America First” i sporami z sojusznikami o wydatki i handel. W pierwszej kadencji mówił m.in. w Warszawie o obronie cywilizacji Zachodu."
+   }
+  ]
+ },
+ "brv-chiny-raczej-nie-zagwarantuja-bezpieczenstwa-ukrainy": {
+  "thesis": "Chiny raczej nie zostaną gwarantem bezpieczeństwa Ukrainy.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "USA właśnie otworzyły rozmowy z Rosją, a kwestia gwarancji dla Ukrainy była otwarta. Chiny utrzymywały bliskie partnerstwo z Moskwą i nie deklarowały roli gwaranta."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny utrzymywały bliskie relacje z Rosją i nie potępiły inwazji. W dyskusjach o gwarancjach mówiono głównie o Europie i USA."
+   }
+  ]
+ },
+ "brv-ciecia-pentagonu-kosztem-europy": {
+  "thesis": "Przy zapowiedzianych cięciach budżetu Pentagonu środki na rywalizację z Chinami nie zmaleją, a na Europę zmaleją.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W lutym 2025 media pisały o poleceniu szefa Pentagonu, by przygotować przesunięcia rzędu 8 procent rocznie, z priorytetem dla Indo-Pacyfiku. Ostateczny budżet zależał od Kongresu."
+   },
+   {
+    "prior": 0.66,
+    "priorConfidence": "niska",
+    "priorContext": "Szef Pentagonu polecił przesunąć część budżetu na nowe priorytety, a administracja mówiła, że Europa ma sama zadbać o obronę. Priorytetem miały być Chiny."
+   }
+  ]
+ },
+ "brv-cla-usa-uderza-w-europejska-motoryzacje": {
+  "thesis": "Amerykańskie cła uderzą rykoszetem w Polskę jako podwykonawcę, ale o wiele mocniej w producentów samochodów z Niemiec, Francji i innych krajów Europy.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "Dzień wcześniej Trump ogłosił 25-procentowe cła na importowane samochody. Polska eksportowała do USA niewiele, ale dostarczała części niemieckim producentom."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "Dzień wcześniej Trump ogłosił 25-procentowe cła na importowane samochody. Polska jest ważnym dostawcą części dla niemieckiego przemysłu motoryzacyjnego."
+   }
+  ]
+ },
+ "brv-niechec-europejskich-liberalow-do-trumpa": {
+  "thesis": "Niechęć europejskiego liberalnego głównego nurtu wobec Trumpa utrzyma się i będzie duża; może wpływać na politykę Tuska.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trump właśnie objął urząd, zapowiadając cła i wyjście z porozumienia paryskiego. Europejskie partie głównego nurtu odnosiły się do niego z wyraźną rezerwą."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Większość europejskich liberalnych elit i mediów była wobec Trumpa bardzo krytyczna. Jego powrót budził obawy o handel i NATO."
+   }
+  ]
+ },
+ "brv-reindustrializacja-usa-minimum-20-lat": {
+  "thesis": "Reindustrializacji USA nie da się przeprowadzić w jednej czteroletniej kadencji; to proces na co najmniej 20 lat.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "srednia",
+    "priorContext": "Trump zapowiadał powrót przemysłu dzięki cłom i ulgom. Udział przemysłu w zatrudnieniu w USA spadał od dekad, a ekonomiści wskazywali na braki kadr i długi czas budowy zdolności."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Udział przemysłu w amerykańskiej gospodarce i zatrudnieniu spadał od dekad. Nowa administracja zapowiadała jego odbudowę cłami i ulgami."
+   }
+  ]
+ },
+ "brv-rosji-nie-stac-na-nowa-wojne": {
+  "thesis": "Rosji nie stać obecnie na rozpoczęcie nowej wojny, choć stać ją na kontynuowanie obecnej.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja od trzech lat prowadziła wojnę na Ukrainie z dużymi stratami, przy wysokiej inflacji i stopach procentowych. Wywiady europejskie mówiły o zagrożeniu dla NATO raczej w perspektywie kilku lat."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja prowadziła trzeci rok pełnoskalowej wojny, z wysokimi stratami, wysoką inflacją i stopami procentowymi. Jej siły były w większości związane na Ukrainie."
+   }
+  ]
+ },
+ "brv-trump-nie-zastapi-niemiec-polska": {
+  "thesis": "Trump w drugiej kadencji nie zastąpi Niemiec Polską jako głównym partnerem USA w Europie.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trump zaczynał drugą kadencję; w pierwszej krytykował Niemcy i chwalił Polskę za wydatki obronne. Niemcy pozostawały największą gospodarką Europy i gospodarzem głównych baz USA."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Relacje Trumpa z Niemcami były w pierwszej kadencji napięte, a Polska wydawała dużo na obronę. Niemcy pozostawały jednak kluczowym partnerem gospodarczym i wojskowym USA."
+   }
+  ]
+ },
+ "brv-ukraina-odda-usa-udzial-w-surowcach": {
+  "thesis": "Ukraina ostatecznie będzie musiała zgodzić się na umowę dającą USA udział w jej bogactwach naturalnych, żeby mieć Stany po swojej stronie.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po kłótni w Gabinecie Owalnym w lutym strony wróciły do rozmów, a w marcu Waszyngton przedstawił szerszy projekt umowy surowcowej. Kijów deklarował gotowość do porozumienia, choć krytykował część warunków."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu Ukraina i USA negocjowały umowę o surowcach, a Waszyngton przedstawił nową, szerszą wersję. Kijów deklarował chęć porozumienia, choć krytykował część warunków."
+   }
+  ]
+ },
+ "brv-unijne-800-mld-czesciowo-wykorzystane": {
+  "thesis": "Unijne możliwości finansowania zbrojeń z planu na 800 mld euro zostaną wykorzystane przynajmniej w kilku–kilkunastu procentach.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Komisja Europejska ogłosiła w marcu 2025 plan do 800 mld euro, w tym 150 mld pożyczek i poluzowanie reguł fiskalnych. Wiele stolic zapowiadało wyższe wydatki, część zadłużonych państw była ostrożna."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Komisja Europejska przedstawiła plan ReArm Europe: do 150 mld euro pożyczek i poluzowanie reguł fiskalnych na wydatki obronne. Wiele państw już zwiększało budżety wojskowe."
+   }
+  ]
+ },
+ "brv-usa-pokoj-przez-sile-wobec-rosji": {
+  "thesis": "USA pod rządami Trumpa prawdopodobnie zastosują wobec wojny na Ukrainie zasadę „pokoju przez siłę” i przycisną Putina, zamiast dążyć do szybkiego pokoju kosztem Ukrainy.",
+  "rundy": [
+   {
+    "prior": 0.18,
+    "priorConfidence": "srednia",
+    "priorContext": "Trump dopiero objął urząd, zagroził Rosji cłami i sankcjami, jeśli nie zawrze porozumienia. Wcześniej jednak krytykował pomoc dla Kijowa i obiecywał szybkie zakończenie wojny."
+   },
+   {
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "Kilka dni po inauguracji Trump zagroził Rosji sankcjami, jeśli nie zgodzi się na porozumienie. Wcześniej obiecywał szybko zakończyć wojnę i krytykował skalę pomocy dla Ukrainy."
+   }
+  ]
+ },
+ "brv-usa-zwina-parasol-nad-europa": {
+  "thesis": "Docelowo grozi całkowite zwinięcie amerykańskiego parasola bezpieczeństwa nad Europą i trzeba się z tym liczyć.",
+  "rundy": [
+   {
+    "prior": 0.07,
+    "priorConfidence": "srednia",
+    "priorContext": "Kilka dni po kłótni Trumpa z Zełenskim w Białym Domu i wstrzymaniu amerykańskiej pomocy wojskowej dla Ukrainy w Europie głośno pytano o trwałość gwarancji USA. Spodziewano się ograniczania amerykańskiego zaangażowania i większych wydatków Europy, ale Stany Zjednoczone formalnie pozostawały w NATO i utrzymywały wojska na kontynencie."
+   },
+   {
+    "prior": 0.07,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku marca 2025 r., po sporze w Białym Domu z prezydentem Ukrainy i wstrzymaniu amerykańskiej pomocy wojskowej, w Europie szeroko obawiano się osłabienia gwarancji USA i zapowiadano większe wydatki na obronę. Stacjonowanie wojsk USA w Europie, parasol nuklearny i członkostwo w NATO formalnie pozostawały jednak bez zmian."
+   }
+  ]
+ },
+ "brv-wstrzymanie-pomocy-bez-szybkiej-katastrofy-frontu": {
+  "thesis": "Wstrzymanie amerykańskiej pomocy wojskowej w krótkim okresie nic nie zmieni na froncie i nie spowoduje od razu katastrofy; skutki przyszłyby dopiero po jakimś czasie.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "USA wstrzymały dostawy na początku marca. Analitycy oceniali, że Ukraina ma zapasy na kilka miesięcy, a braki najszybciej dotkną obronę przeciwrakietową."
+   },
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "USA właśnie wstrzymały dostawy broni. Szacowano, że ukraińskich zapasów wystarczy na kilka miesięcy walk."
+   }
+  ]
+ },
+ "brv-zelenski-ustapi-i-usa-wznowia-dostawy": {
+  "thesis": "Zełenski w najbliższym czasie ustąpi presji Trumpa i podpisze umowę, a USA wznowią dostawy broni.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po kłótni w Białym Domu USA wstrzymały pomoc wojskową. 4 marca Zełenski zadeklarował gotowość do rozmów i podpisania umowy surowcowej."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po kłótni w Białym Domu z 28 lutego USA wstrzymały dostawy broni. 4 marca Zełenski zadeklarował gotowość do podpisania umowy o surowcach i do rozmów pokojowych."
+   }
+  ]
  }
 }

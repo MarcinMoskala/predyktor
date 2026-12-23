@@ -64,7 +64,7 @@ export default async function Page({ params }: Props) {
         </section>
       )}
 
-      <h2 className="pk-h2">{s.chapter ? "Akapity, w których padła prognoza" : "Cytat w kontekście"}</h2>
+      <h2 className="pk-h2">{s.chapter ? "Fragment, w którym padła prognoza" : "Cytat w kontekście"}</h2>
       {embed && src && (
         <div className="pk-video">
           <div className="pk-embed"><iframe src={embed} title={src.title} loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" /></div>

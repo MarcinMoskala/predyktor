@@ -133,36 +133,61 @@ def book_context(bid, ids, quote):
     return {"before": "", "paragraph": tekst, "after": "", "index": ak[ids[0]][0], "exact": True} if norm(quote) in norm(tekst) else None
 
 
-# Z książki publikujemy tylko tyle, ile trzeba do sprawdzenia prognoz. Gdy pełne akapity przekroczyłyby tę część tekstu,
-# pokazujemy cytat z sąsiednimi zdaniami, a gdy i to za dużo – same zdania z cytatem. „pelneAkapity” w opisie książki wyłącza skracanie.
+# Z książki publikujemy tylko tyle, ile trzeba do zrozumienia i sprawdzenia prognoz. Które zdania są potrzebne, wybiera krok
+# „fragmenty” w ksiazka.py (lib/analiza/fragmenty/<książka>.json). Bez takiego wyboru pokazujemy pełne akapity, dopóki
+# nie przekroczą tej części tekstu książki, a potem cytat z sąsiednimi zdaniami.
 LIMIT_CYTATU = 0.25
+SKROTY = {"gen", "prof", "dr", "św", "im", "np", "tzw", "tj", "por", "ang", "łac", "ros", "niem", "płk", "ppłk", "mjr", "kpt", "adm", "ks", "red", "hab", "inż", "ok", "nt", "ws", "ww", "m.in", "r", "w", "zob", "wyd"}
 
 
-def skroc_akapit(tekst, cytat, obok):
-    """Pełne zdania z cytatem i „obok” zdań przed i po, w granicach akapitu; „[…]” znaczy miejsca pominięte."""
+def zdania(tekst):
+    """Granice kolejnych zdań (początek, koniec); zdanie nie przechodzi przez granicę akapitu."""
+    out, pocz = [], 0
+    for m in re.finditer(r"\n\n+|[.!?…][”)\]\d]*\s+(?=[„(–]?\s?[A-ZĄĆĘŁŃÓŚŹŻ])", tekst):
+        slowo = re.search(r"[\w.]*$", tekst[pocz:m.start()])[0]
+        if tekst[m.start()] == "." and (slowo.lower() in SKROTY or len(slowo) == 1 and slowo.isupper()):
+            continue
+        if tekst[pocz:m.end()].strip():
+            out.append((pocz, m.end()))
+        pocz = m.end()
+    return out + ([(pocz, len(tekst))] if tekst[pocz:].strip() else [])
+
+
+def zdania_cytatu(tekst, cytat):
+    """Numery (od 1) zdań, w których leży cytat."""
     m = re.search(r"\s+".join(map(re.escape, cytat.split())), tekst)
-    if not m:
-        return tekst
-    pocz, kon = tekst.rfind("\n\n", 0, m.start()) + 2 if "\n\n" in tekst[:m.start()] else 0, tekst.find("\n\n", m.end())
-    kon = len(tekst) if kon < 0 else kon
-    granice = [pocz, *(pocz + g.end() for g in re.finditer(r"[.!?…][”)]?\s+(?=[„(–]?\s?[A-ZĄĆĘŁŃÓŚŹŻ])", tekst[pocz:kon])), kon]
-    a = max((i for i, g in enumerate(granice) if g <= m.start()), default=0)
-    b = min((i for i, g in enumerate(granice) if g >= m.end()), default=len(granice) - 1)
-    od, do = granice[max(0, a - obok)], granice[min(len(granice) - 1, b + obok)]
-    return ("[…] " if od > 0 else "") + tekst[od:do].strip() + (" […]" if do < len(tekst) else "")
+    return [i for i, (a, z) in enumerate(zdania(tekst), 1) if a < m.end() and z > m.start()] if m else []
+
+
+def fragment(tekst, numery):
+    """Wybrane zdania w kolejności z książki; „[…]” znaczy miejsca pominięte."""
+    zd, out, poprz = zdania(tekst), "", 0
+    for n in sorted(numery):
+        if n > poprz + 1:
+            nowy_akapit = out and "\n\n" in tekst[zd[poprz - 1][0]:zd[n - 1][0]]
+            out = (out.rstrip() + (" […]\n\n" if nowy_akapit else " […] ")).lstrip()
+        out += tekst[slice(*zd[n - 1])]
+        poprz = n
+    return out.strip() + (" […]" if poprz < len(zd) else "")
 
 
 def ogranicz_cytaty(m, wypowiedzi):
-    """Skraca akapity książki, jeśli wszystkie razem przekraczają LIMIT_CYTATU. Zwraca True, gdy skrócono."""
+    """Skraca akapity książki do zdań potrzebnych do zrozumienia prognozy. Zwraca True, gdy skrócono."""
     ctx = [(s, s["context"]) for s in wypowiedzi if s.get("context")]
-    pelne = [c["paragraph"] for _, c in ctx]
-    for obok in (None, 1, 0):
-        if obok is not None:
-            for (s, c), tekst in zip(ctx, pelne):
-                c["paragraph"] = skroc_akapit(tekst, s["quote"], obok)
-        if m.get("pelneAkapity") or sum(len(a.split()) for a in {c["paragraph"] for _, c in ctx}) <= LIMIT_CYTATU * m["slow"]:
-            break
-    return obok is not None
+    wybor = load_json(AN / "fragmenty" / f"{m['id']}.json", {})
+    if not wybor and sum(len(a.split()) for a in {c["paragraph"] for _, c in ctx}) <= LIMIT_CYTATU * m["slow"]:
+        return False
+    if not book_text(m["id"]):
+        return True  # bez pełnego tekstu książki mamy zapisane fragmenty, już skrócone
+    for s, c in ctx:
+        ile, cyt, w = len(zdania(c["paragraph"])), zdania_cytatu(c["paragraph"], s["quote"]), wybor.get(s["id"])
+        if w and w["zdan"] != ile:
+            WARN.append(f"nieaktualny wybór zdań: {s['id']}")
+            w = None
+        numery = set(cyt) | set(w["pokaz"] if w else [n + d for n in cyt for d in (-1, 1) if 1 <= n + d <= ile])
+        if cyt:
+            c["paragraph"] = fragment(c["paragraph"], numery)
+    return True
 
 
 # ---------- kontekst cytatu: wideo ----------

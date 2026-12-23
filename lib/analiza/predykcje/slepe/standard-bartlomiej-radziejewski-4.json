@@ -1,0 +1,794 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "kw-usa-chiny-wojna-handlowa-czas-11",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "brv-usa-pokoj-przez-sile-wobec-rosji": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "USA pod rządami Trumpa prawdopodobnie zastosują wobec wojny na Ukrainie zasadę „pokoju przez siłę” i przycisną Putina, zamiast dążyć do szybkiego pokoju kosztem Ukrainy.",
+   "outcome": "chybiona",
+   "outcomeNote": "W marcu 2025 r. USA wstrzymały pomoc wojskową dla Ukrainy, by skłonić ją do rozmów. W październiku 2025 r. nałożyły sankcje na Rosnieft i Łukoil, ale w marcu 2026 r. poluzowały sankcje na rosyjską ropę, a 16 października 2026 r. bezterminowo zawiesiły nowe, ustawowe sankcje i cła, aby nie zrazić Rosji do rozmów. Trwałego nacisku na Moskwę nie było.",
+   "outcomeDate": "2026-10-16",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "What to know about Trump's halt on military aid to Ukraine",
+     "url": "https://www.pbs.org/newshour/world/what-to-know-about-trumps-halt-on-military-aid-to-ukraine"
+    },
+    {
+     "title": "Ukraine, EU allies slam US decision to roll back Russia oil sanctions",
+     "url": "https://www.aljazeera.com/news/2026/3/13/ukraine-eu-allies-slam-us-decision-to-roll-back-russia-oil-sanctions"
+    },
+    {
+     "title": "Trump waives Russia oil sanctions to preserve Ukraine peace talks",
+     "url": "https://www.hellenicshippingnews.com/trump-waives-russia-oil-sanctions-to-preserve-ukraine-peace-talks/"
+    },
+    {
+     "title": "‘Energy ceasefire’: What’s behind Trump’s love-hate ties to Russian oil?",
+     "url": "https://www.aljazeera.com/news/2026/10/12/energy-ceasefire-whats-behind-trumps-love-hate-ties-to-russian-oil"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2025 r. otoczenie Trumpa mówiło o „pokoju przez siłę” i o dłuższych niż 24 godziny rozmowach, ale panowały duże obawy, że nowa administracja wymusi ustępstwa na Ukrainie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA wstrzymały pomoc wojskową dla Ukrainy do czasu, aż Trump uzna, że Kijów chce negocjować pokój.",
+      "data": "2025-03-04",
+      "url": "https://www.pbs.org/newshour/world/what-to-know-about-trumps-halt-on-military-aid-to-ukraine",
+      "title": "What to know about Trump's halt on military aid to Ukraine"
+     },
+     {
+      "fakt": "USA wydały 30-dniowe zwolnienie pozwalające kupować objętą sankcjami rosyjską ropę będącą już na morzu.",
+      "data": "2026-03-13",
+      "url": "https://www.aljazeera.com/news/2026/3/13/ukraine-eu-allies-slam-us-decision-to-roll-back-russia-oil-sanctions",
+      "title": "Ukraine, EU allies slam US decision to roll back Russia oil sanctions"
+     },
+     {
+      "fakt": "Trump 16 października 2026 r. bezterminowo zawiesił wymagane ustawą sankcje i cła wobec największych nabywców rosyjskiej ropy, by nie narazić negocjacji pokojowych.",
+      "data": "2026-10-16",
+      "url": "https://www.hellenicshippingnews.com/trump-waives-russia-oil-sanctions-to-preserve-ukraine-peace-talks/",
+      "title": "Trump waives Russia oil sanctions to preserve Ukraine peace talks"
+     },
+     {
+      "fakt": "W październiku 2025 r. USA objęły sankcjami Rosnieft i Łukoil; w 2026 r. poluzowały sankcje, a we wrześniu 2026 r. Trump wezwał Ukrainę do zaprzestania ataków na rosyjskie rafinerie.",
+      "data": "2026-10-12",
+      "url": "https://www.aljazeera.com/news/2026/10/12/energy-ceasefire-whats-behind-trumps-love-hate-ties-to-russian-oil",
+      "title": "‘Energy ceasefire’: What’s behind Trump’s love-hate ties to Russian oil?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor oparł się na zapowiedziach otoczenia Trumpa, że Putina trzeba najpierw przycisnąć, a późniejsze decyzje w większości poszły w przeciwną stronę."
+    }
+   }
+  },
+  "brv-administracja-trumpa-retoryka-swiata-zachodniego": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W drugiej kadencji administracja Trumpa będzie dużo i ciepło mówić o świecie Zachodu i partnerstwie cywilizacyjnym.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W lutym 2026 r. w Monachium sekretarz stanu Marco Rubio mówił o jednej zachodniej cywilizacji i nowym partnerstwie z Europą, a Biały Dom opisał to jako obronę cywilizacji zachodniej.",
+   "outcomeDate": "2026-02-14",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "In Munich, Secretary Rubio Calls on Allies to Embrace Shared Heritage, Meet Challenges of New Era",
+     "url": "https://www.whitehouse.gov/releases/2026/02/in-munich-secretary-rubio-calls-on-allies-to-embrace-shared-heritage-meet-challenges-of-new-era"
+    },
+    {
+     "title": "Marco Rubio wants to build a ‘new Western century’. Will Europe join?",
+     "url": "https://www.aljazeera.com/news/2026/2/16/marco-rubio-wants-to-build-a-new-western-century-will-europe-join"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2025 r. retoryka o cywilizacji zachodniej z pierwszej kadencji (np. przemówienie w Warszawie w 2017 r.) była znana, choć nowa administracja częściej mówiła językiem transakcji i interesów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "14 lutego 2026 r. Rubio w Monachium wezwał sojuszników do przyjęcia wspólnego dziedzictwa; komunikat Białego Domu mówił o obronie cywilizacji zachodniej.",
+      "data": "2026-02-14",
+      "url": "https://www.whitehouse.gov/releases/2026/02/in-munich-secretary-rubio-calls-on-allies-to-embrace-shared-heritage-meet-challenges-of-new-era",
+      "title": "In Munich, Secretary Rubio Calls on Allies to Embrace Shared Heritage, Meet Challenges of New Era"
+     },
+     {
+      "fakt": "Rubio powiedział w Monachium, że USA i Europa są częścią jednej cywilizacji zachodniej, i mówił o nowym sojuszu.",
+      "data": "2026-02-16",
+      "url": "https://www.aljazeera.com/news/2026/2/16/marco-rubio-wants-to-build-a-new-western-century-will-europe-join",
+      "title": "Marco Rubio wants to build a ‘new Western century’. Will Europe join?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brv-trump-nie-zastapi-niemiec-polska": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Trump w drugiej kadencji nie zastąpi Niemiec Polską jako głównym partnerem USA w Europie.",
+   "outcome": "otwarta",
+   "outcomeNote": "Kadencja trwa do stycznia 2029 r. W 2026 r. Pentagon zapowiedział wycofanie ok. 5 tys. żołnierzy z Niemiec (z ok. 36 tys.), a Trump obiecał Polsce dodatkowe 5 tys., jednak nie wiadomo, czy to trwałe przesunięcie, a decyzja o stałej bazie w Polsce nie zapadła.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "U.S. to withdraw 5,000 troops from Germany in next 6-12 months",
+     "url": "https://www.opb.org/article/2026/05/02/u-s-to-withdraw-5000-troops-from-germany/"
+    },
+    {
+     "title": "Trump pledges an additional 5,000 troops for Poland in apparent u-turn",
+     "url": "https://www.irishexaminer.com/world/arid-41849322.html"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2025 r. Niemcy były największą gospodarką UE i głównym miejscem stacjonowania wojsk USA w Europie, więc zastąpienie ich Polską mało kto uważał za realne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pentagon zapowiedział wycofanie ok. 5 tys. z ok. 36 tys. żołnierzy USA z Niemiec w ciągu 6–12 miesięcy.",
+      "data": "2026-05-02",
+      "url": "https://www.opb.org/article/2026/05/02/u-s-to-withdraw-5000-troops-from-germany/",
+      "title": "U.S. to withdraw 5,000 troops from Germany in next 6-12 months"
+     },
+     {
+      "fakt": "21–22 maja 2026 r. Trump zapowiedział wysłanie dodatkowych 5 tys. żołnierzy do Polski; nie było jasne, czy rotacyjnie, czy na stałe.",
+      "data": "2026-05-22",
+      "url": "https://www.irishexaminer.com/world/arid-41849322.html",
+      "title": "Trump pledges an additional 5,000 troops for Poland in apparent u-turn"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brv-reindustrializacja-usa-minimum-20-lat": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Reindustrializacji USA nie da się przeprowadzić w jednej czteroletniej kadencji; to proces na co najmniej 20 lat.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po niemal dwóch latach kadencji przełomu nie ma: zatrudnienie w przemyśle wynosiło 12,673 mln w styczniu 2025 r. i 12,697 mln w listopadzie 2026 r., po spadku w 2025 r. i odbiciu w 2026 r. Kadencja trwa jednak do stycznia 2029 r.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Manufacturing: NAICS 31-33 : U.S. Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/iag/tgs/iag31-33.htm"
+    },
+    {
+     "title": "All Employees, Manufacturing (MANEMP) | FRED | St. Louis Fed",
+     "url": "https://fred.stlouisfed.org/series/MANEMP"
+    },
+    {
+     "title": "Federal Reserve G.17 Annual Revision",
+     "url": "https://www.federalreserve.gov/releases/g17/revisions/20261124/g17rev.txt"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2025 r. ekonomiści powszechnie uważali, że odbudowa bazy przemysłowej USA wymaga wielu lat inwestycji i kadr, choć Trump zapowiadał szybki zwrot.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zatrudnienie w przetwórstwie przemysłowym: 12 697 tys. w listopadzie 2026 r. (dane wstępne).",
+      "data": "2026-11",
+      "url": "https://www.bls.gov/iag/tgs/iag31-33.htm",
+      "title": "Manufacturing: NAICS 31-33 : U.S. Bureau of Labor Statistics"
+     },
+     {
+      "fakt": "Zatrudnienie w przemyśle w styczniu 2025 r. wynosiło 12 673 tys., a w grudniu 2025 r. 12 580 tys.",
+      "data": "2025-01",
+      "url": "https://fred.stlouisfed.org/series/MANEMP",
+      "title": "All Employees, Manufacturing (MANEMP) | FRED | St. Louis Fed"
+     },
+     {
+      "fakt": "Moce produkcyjne przemysłu wzrosły w 2025 r. o 0,3%, a w 2026 r. mają wzrosnąć o 1%.",
+      "data": "2026-11-24",
+      "url": "https://www.federalreserve.gov/releases/g17/revisions/20261124/g17rev.txt",
+      "title": "Federal Reserve G.17 Annual Revision"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uzasadniał to długotrwałością samego procesu; powolne tempo zmian mocy i zatrudnienia jest z tym zgodne, choć 20-letniego horyzontu nie da się jeszcze sprawdzić."
+    }
+   }
+  },
+  "brv-niechec-europejskich-liberalow-do-trumpa": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Niechęć europejskiego liberalnego głównego nurtu wobec Trumpa utrzyma się i będzie duża; może wpływać na politykę Tuska.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Według Pew z wiosny 2026 r. większość badanych we wszystkich 10 krajach Europy nie ufała Trumpowi, a w ośmiu zaufanie wyraźnie spadło od 2025 r. Tusk w lutym 2026 r. odmówił udziału w Radzie Pokoju Trumpa, podkreślając zarazem lojalność sojuszniczą.",
+   "outcomeDate": "2026-06-23",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "European views of Trump and the U.S. are especially negative",
+     "url": "https://www.pewresearch.org/global/2026/06/23/european-views-of-trump-and-the-u-s-are-especially-negative/"
+    },
+    {
+     "title": "Poland is a loyal US ally but 'will not be a vassal': PM rejects Trump's Board of Peace invitation",
+     "url": "https://tvpworld.com/91547671/poland-will-not-be-a-vassal-tusk-rejects-us-board-of-peace-invitation"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2025 r., tuż po zaprzysiężeniu Trumpa, elity i opinia publiczna w Europie Zachodniej były wobec niego wyraźnie nieufne i mało kto spodziewał się zmiany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Badanie Pew: we wszystkich 10 badanych krajach Europy większość nie ufa Trumpowi w sprawach światowych; w ośmiu zaufanie istotnie spadło od 2025 r.",
+      "data": "2026-06-23",
+      "url": "https://www.pewresearch.org/global/2026/06/23/european-views-of-trump-and-the-u-s-are-especially-negative/",
+      "title": "European views of Trump and the U.S. are especially negative"
+     },
+     {
+      "fakt": "Tusk odrzucił zaproszenie do Rady Pokoju Trumpa, mówiąc, że Polska jest lojalnym sojusznikiem, ale nie będzie wasalem.",
+      "data": "2026-02-12",
+      "url": "https://tvpworld.com/91547671/poland-will-not-be-a-vassal-tusk-rejects-us-board-of-peace-invitation",
+      "title": "Poland is a loyal US ally but 'will not be a vassal': PM rejects Trump's Board of Peace invitation"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brv-sily-reasekuracyjne-na-ukrainie-wymagaja-usa": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Europejskich sił reasekuracyjnych na Ukrainie po wojnie nie da się zastosować bez udziału USA.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Do grudnia 2026 r. wojna się nie skończyła i europejskich sił nie wysłano, więc nie dało się sprawdzić, czy mogą działać bez USA. Planowane siły wielonarodowe mają wejść na Ukrainę dopiero po zakończeniu walk, a paryskie ustalenia ze stycznia 2026 r. przewidują też amerykańską rolę w monitorowaniu rozejmu.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "The Multinational Force-Ukraine",
+     "url": "https://www.gov.uk/guidance/the-multinational-force-ukraine"
+    },
+    {
+     "title": "US backs security guarantees for Ukraine, as France and UK pledge troops",
+     "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2025 r. Wielka Brytania uzależniała swój udział od amerykańskiego zabezpieczenia, a USA go nie obiecywały; Francja mówiła o gotowości działania także bez USA.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Siły wielonarodowe dla Ukrainy mają zostać rozmieszczone dopiero po zakończeniu działań wojennych; zobowiązania wojskowe zadeklarowały 24 państwa.",
+      "data": "2026-11-03",
+      "url": "https://www.gov.uk/guidance/the-multinational-force-ukraine",
+      "title": "The Multinational Force-Ukraine"
+     },
+     {
+      "fakt": "Na szczycie w Paryżu Francja i Wielka Brytania zapowiedziały wojska po rozejmie, a USA miały kierować mechanizmem monitorowania zawieszenia broni.",
+      "data": "2026-01-06",
+      "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges",
+      "title": "US backs security guarantees for Ukraine, as France and UK pledge troops"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brv-ukraina-odda-usa-udzial-w-surowcach": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Ukraina ostatecznie będzie musiała zgodzić się na umowę dającą USA udział w jej bogactwach naturalnych, żeby mieć Stany po swojej stronie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "30 kwietnia 2025 r. Ukraina podpisała z USA umowę o wspólnym funduszu inwestycyjnym obejmującym minerały, ropę i gaz, a 8 maja Rada Najwyższa ją ratyfikowała. Warunki były łagodniejsze od pierwotnych: własność zasobów została przy Ukrainie.",
+   "outcomeDate": "2025-05-08",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "U.S. and Ukraine sign minerals deal, Treasury Department announces",
+     "url": "https://www.cbsnews.com/news/u-s-and-ukraine-sign-mineral-deal-treasury-says"
+    },
+    {
+     "title": "Ukraine's parliament ratifies landmark minerals deal with US",
+     "url": "https://www.aljazeera.com/amp/news/2025/5/8/ukraines-parliament-ratifies-landmark-minerals-deal-with-us"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec marca 2025 r. Kijów zgadzał się już co do zasady na umowę surowcową, a spór dotyczył warunków nowego, szerszego projektu USA.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 kwietnia 2025 r. USA i Ukraina podpisały umowę o funduszu inwestycyjnym dającym USA udział w projektach surowcowych (minerały, ropa, gaz) na zasadzie 50/50; Ukraina zachowuje własność zasobów.",
+      "data": "2025-04-30",
+      "url": "https://www.cbsnews.com/news/u-s-and-ukraine-sign-mineral-deal-treasury-says",
+      "title": "U.S. and Ukraine sign minerals deal, Treasury Department announces"
+     },
+     {
+      "fakt": "8 maja 2025 r. Rada Najwyższa ratyfikowała umowę (338 głosów za, 0 przeciw).",
+      "data": "2025-05-08",
+      "url": "https://www.aljazeera.com/amp/news/2025/5/8/ukraines-parliament-ratifies-landmark-minerals-deal-with-us",
+      "title": "Ukraine's parliament ratifies landmark minerals deal with US"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na brak alternatywy dla amerykańskiego wsparcia; Ukraina umowę przyjęła, ale wynegocjowała łagodniejsze warunki, bez oddania portów czy elektrowni."
+    }
+   }
+  },
+  "brv-unijne-800-mld-czesciowo-wykorzystane": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Unijne możliwości finansowania zbrojeń z planu na 800 mld euro zostaną wykorzystane przynajmniej w kilku–kilkunastu procentach.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Same umowy pożyczkowe SAFE Polski (43,7 mld euro) i Rumunii (16,7 mld euro) z maja 2026 r. to 60,4 mld euro, czyli ponad 7% z 800 mld. Wydatki obronne państw UE wyniosły w 2025 r. 418 mld euro, o 20% więcej niż rok wcześniej, a na 2026 r. prognozowano 454 mld.",
+   "outcomeDate": "2026-05",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Poland signs agreement with EU for €44 billion in SAFE defence loans",
+     "url": "https://notesfrompoland.com/2026/05/08/poland-signs-agreement-with-eu-for-e44-billion-in-safe-defence-loans/"
+    },
+    {
+     "title": "Romania signs €16.7bn SAFE financing agreement with European Commission",
+     "url": "https://www.intellinews.com/romania-signs-16-7bn-safe-financing-agreement-with-european-commission-444426/"
+    },
+    {
+     "title": "EU defence spending: €418 billion in 2025, projected to €454 billion in 2026",
+     "url": "https://eda.europa.eu/news-and-events/news/2026/07/16/eu-defence-spending---418-billion-in-2025--projected-to--454-billion-in-2026"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2025 r. Komisja Europejska przedstawiła ReArm Europe: 150 mld euro pożyczek i poluzowanie reguł fiskalnych; wykorzystanie choćby kilku procent uchodziło za niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Polska podpisała umowę pożyczkową SAFE na 43,7 mld euro.",
+      "data": "2026-05-08",
+      "url": "https://notesfrompoland.com/2026/05/08/poland-signs-agreement-with-eu-for-e44-billion-in-safe-defence-loans/",
+      "title": "Poland signs agreement with EU for €44 billion in SAFE defence loans"
+     },
+     {
+      "fakt": "Rumunia podpisała umowę finansowania SAFE na 16,7 mld euro.",
+      "data": "2026-05-22",
+      "url": "https://www.intellinews.com/romania-signs-16-7bn-safe-financing-agreement-with-european-commission-444426/",
+      "title": "Romania signs €16.7bn SAFE financing agreement with European Commission"
+     },
+     {
+      "fakt": "Wydatki obronne państw UE wyniosły 418 mld euro w 2025 r. (+20%), prognoza na 2026 r. to 454 mld euro.",
+      "data": "2026-07-16",
+      "url": "https://eda.europa.eu/news-and-events/news/2026/07/16/eu-defence-spending---418-billion-in-2025--projected-to--454-billion-in-2026",
+      "title": "EU defence spending: €418 billion in 2025, projected to €454 billion in 2026"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brv-cla-usa-uderza-w-europejska-motoryzacje": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Amerykańskie cła uderzą rykoszetem w Polskę jako podwykonawcę, ale o wiele mocniej w producentów samochodów z Niemiec, Francji i innych krajów Europy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Niemiecki eksport aut do USA spadł w trzech kwartałach 2025 r. o prawie 14%, a zysk operacyjny Volkswagena w 2025 r. spadł o ponad połowę, m.in. przez cła. Polska odczuła to słabiej: eksport motoryzacyjny spadł o 3,73%, sprzedaż do Niemiec o 5,45%, a eksport części nawet wzrósł o 1,07%. Na spadki w Polsce wpływały też inne czynniki.",
+   "outcomeDate": "2025",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "German auto exports hit hard by Trump tariffs, study shows",
+     "url": "https://finance.yahoo.com/news/german-auto-exports-hit-hard-063844479.html"
+    },
+    {
+     "title": "Volkswagen stung by tariffs, China battle as profit halves",
+     "url": "https://www.rte.ie/news/business/2026/0310/1562546-volkswagen-annual-results"
+    },
+    {
+     "title": "To był trudny rok dla polskiej motoryzacji. W 2025 pojawiły się nowe zagrożenia",
+     "url": "https://biznes.interia.pl/gospodarka/news-to-byl-trudny-rok-dla-polskiej-motoryzacji-w-2025-pojawily-s,nId,23479652"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec marca 2025 r. USA ogłosiły 25-procentowe cła na importowane auta; powszechnie oczekiwano strat niemieckich producentów i pośrednich skutków dla polskich dostawców.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Niemiecki eksport samochodów do USA spadł w pierwszych trzech kwartałach 2025 r. o prawie 14%, najmocniej ze wszystkich branż.",
+      "data": "2025-12-22",
+      "url": "https://finance.yahoo.com/news/german-auto-exports-hit-hard-063844479.html",
+      "title": "German auto exports hit hard by Trump tariffs, study shows"
+     },
+     {
+      "fakt": "Zysk operacyjny Volkswagena w 2025 r. spadł o ponad połowę, do 8,9 mld euro, pod wpływem m.in. ceł i sytuacji w Chinach.",
+      "data": "2026-03-10",
+      "url": "https://www.rte.ie/news/business/2026/0310/1562546-volkswagen-annual-results",
+      "title": "Volkswagen stung by tariffs, China battle as profit halves"
+     },
+     {
+      "fakt": "W 2025 r. polski eksport motoryzacyjny spadł o 3,73% do 43,8 mld euro, do Niemiec o 5,45%, a eksport części wzrósł o 1,07%.",
+      "data": "2026",
+      "url": "https://biznes.interia.pl/gospodarka/news-to-byl-trudny-rok-dla-polskiej-motoryzacji-w-2025-pojawily-s,nId,23479652",
+      "title": "To był trudny rok dla polskiej motoryzacji. W 2025 pojawiły się nowe zagrożenia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Polska dostarcza podzespoły do europejskich aut eksportowanych do USA, więc ucierpi pośrednio i słabiej niż producenci; dane o producentach to potwierdzają, a wpływ na Polskę trudno wydzielić."
+    }
+   }
+  },
+  "brv-zelenski-moze-stracic-wladze-po-wyborach": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli po jakimś czasie dojdzie na Ukrainie do wyborów, są duże szanse, że Zełenski zostanie odsunięty od władzy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczyła sytuacji po wyborach na Ukrainie, a te do 23 grudnia 2026 r. się nie odbyły: stan wojenny, który je wstrzymuje, przedłużono w październiku 2026 r. do 29 stycznia 2027 r.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Parliament prolongs martial law and mobilisation for another 90 days",
+     "url": "https://www.pravda.com.ua/eng/news/2026/10/26/8059735/"
+    },
+    {
+     "title": "Next Ukrainian presidential election - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Next_Ukrainian_presidential_election"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "26 października 2026 r. Rada Najwyższa przedłużyła stan wojenny o 90 dni, do 29 stycznia 2027 r.",
+      "data": "2026-10-26",
+      "url": "https://www.pravda.com.ua/eng/news/2026/10/26/8059735/",
+      "title": "Parliament prolongs martial law and mobilisation for another 90 days"
+     },
+     {
+      "fakt": "Wyborów prezydenckich na Ukrainie nie przeprowadzono i nie wyznaczono ich terminu, ponieważ prawo zakazuje ich w czasie stanu wojennego.",
+      "data": "2026",
+      "url": "https://en.wikipedia.org/wiki/Next_Ukrainian_presidential_election",
+      "title": "Next Ukrainian presidential election - Wikipedia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brv-zelenski-ustapi-i-usa-wznowia-dostawy": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Zełenski w najbliższym czasie ustąpi presji Trumpa i podpisze umowę, a USA wznowią dostawy broni.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Tydzień po wypowiedzi, 11 marca 2025 r., Ukraina w Dżuddzie przystała na propozycję 30-dniowego rozejmu, a USA wznowiły pomoc wojskową. Umowę o surowcach Ukraina podpisała 30 kwietnia 2025 r.",
+   "outcomeDate": "2025-04-30",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "U.S. will immediately resume military aid as Ukraine says it is open to 30-day ceasefire",
+     "url": "https://www.pbs.org/newshour/world/u-s-will-immediately-resume-military-aid-to-ukraine-trump-administration-says"
+    },
+    {
+     "title": "U.S. and Ukraine sign minerals deal, Treasury Department announces",
+     "url": "https://www.cbsnews.com/news/u-s-and-ukraine-sign-mineral-deal-treasury-says"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "5 marca 2025 r., po kłótni w Gabinecie Owalnym i wstrzymaniu pomocy, Zełenski sygnalizował już gotowość do podpisania umowy, więc szybkie porozumienie uchodziło za bardzo prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 marca 2025 r., po rozmowach w Dżuddzie, USA natychmiast wznowiły pomoc wojskową i przekazywanie wywiadu, a Ukraina zadeklarowała gotowość do 30-dniowego rozejmu.",
+      "data": "2025-03-11",
+      "url": "https://www.pbs.org/newshour/world/u-s-will-immediately-resume-military-aid-to-ukraine-trump-administration-says",
+      "title": "U.S. will immediately resume military aid as Ukraine says it is open to 30-day ceasefire"
+     },
+     {
+      "fakt": "30 kwietnia 2025 r. USA i Ukraina podpisały umowę o funduszu inwestycyjnym dającym USA udział w projektach surowcowych (minerały, ropa, gaz) na zasadzie 50/50; Ukraina zachowuje własność zasobów.",
+      "data": "2025-04-30",
+      "url": "https://www.cbsnews.com/news/u-s-and-ukraine-sign-mineral-deal-treasury-says",
+      "title": "U.S. and Ukraine sign minerals deal, Treasury Department announces"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że wstrzymanie broni to element gry dyplomatycznej mającej wymusić ustępstwo, i pomoc rzeczywiście wróciła po zgodzie Kijowa na amerykańską propozycję."
+    }
+   }
+  },
+  "brv-rosji-nie-stac-na-nowa-wojne": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Rosji nie stać obecnie na rozpoczęcie nowej wojny, choć stać ją na kontynuowanie obecnej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do 23 grudnia 2026 r. Rosja nie rozpoczęła nowej wojny, a wojnę z Ukrainą prowadziła dalej; w grudniu 2026 r. Putin nadal ogłaszał zdobycze na tym froncie.",
+   "outcomeDate": "2026-12-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2025 r. armia rosyjska była związana na Ukrainie, a zachodnie wywiady mówiły o możliwym zagrożeniu dla NATO raczej w perspektywie kilku lat po zakończeniu tej wojny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. Rosja nadal prowadziła wojnę z Ukrainą; Putin ogłosił zdobycze terytorialne za 2026 r., a ISW szacował je na znacznie mniejsze (ok. 83 km²).",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/amp/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na ogromne problemy z zasobami; wolne postępy na Ukrainie są z tym zgodne, ale sam brak nowej wojny nie dowodzi, że to one o nim zdecydowały."
+    }
+   }
+  },
+  "brv-wstrzymanie-pomocy-bez-szybkiej-katastrofy-frontu": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Wstrzymanie amerykańskiej pomocy wojskowej w krótkim okresie nic nie zmieni na froncie i nie spowoduje od razu katastrofy; skutki przyszłyby dopiero po jakimś czasie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przerwa w pomocy trwała około tygodnia (do 11 marca 2025 r.). Ukraińcy stracili wtedy Sudżę w obwodzie kurskim, ale frontu to nie załamało i do katastrofy nie doszło.",
+   "outcomeDate": "2025-03-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "US agrees to resume military aid, intel sharing with Ukraine",
+     "url": "https://www.defensenews.com/global/europe/2025/03/11/us-agrees-to-resume-military-aid-intel-sharing-with"
+    },
+    {
+     "title": "Russians occupy Sudzha. Day 1119 of the war",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2025-03-18/russians-occupy-sudzha-day-1119-war"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku marca 2025 r. powszechnie oceniano, że Ukraina ma zapasy na co najmniej kilka tygodni lub miesięcy, a przerwa może być narzędziem nacisku i szybko się skończyć.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 marca 2025 r. USA wznowiły pomoc wojskową i wymianę wywiadowczą z Ukrainą, wstrzymane w poprzednim tygodniu.",
+      "data": "2025-03-11",
+      "url": "https://www.defensenews.com/global/europe/2025/03/11/us-agrees-to-resume-military-aid-intel-sharing-with",
+      "title": "US agrees to resume military aid, intel sharing with Ukraine"
+     },
+     {
+      "fakt": "W dniach 11–18 marca 2025 r. Rosjanie zajęli Sudżę; Ukraińcy ustabilizowali obronę przy granicy, a pod Pokrowskiem i Torećkiem sytuacja się względnie ustabilizowała.",
+      "data": "2025-03-18",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2025-03-18/russians-occupy-sudzha-day-1119-war",
+      "title": "Russians occupy Sudzha. Day 1119 of the war"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brv-usa-zwina-parasol-nad-europa": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Docelowo USA całkowicie zwiną parasol bezpieczeństwa nad Europą.",
+   "outcome": "otwarta",
+   "outcomeNote": "USA ograniczają obecność w Europie: w 2026 r. nowa strategia obronna przerzuciła główny ciężar obrony na sojuszników i ogłoszono wycofanie ok. 5 tys. żołnierzy z Niemiec. Do zwinięcia parasola jednak daleko: w Europie jest ok. 80 tys. amerykańskich żołnierzy, prawo utrudnia zejście poniżej 76 tys., a w lipcu 2026 r. przywódcy NATO, w tym USA, potwierdzili zobowiązanie z art. 5.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "U.S. to withdraw 5,000 troops from Germany in next 6 to 12 months | PBS News",
+     "url": "https://www.pbs.org/newshour/world/u-s-to-withdraw-5000-troops-from-germany-in-next-6-to12-months"
+    },
+    {
+     "title": "The US National Defense Strategy | German Marshall Fund of the United States",
+     "url": "https://www.gmfus.org/news/us-national-defense-strategy"
+    },
+    {
+     "title": "Congressional defense bill could bolster NATO's eastern flank amid withdrawal threats",
+     "url": "https://www.stripes.com/theaters/europe/2026-12-09/ndaa-eucom-troop-levels-23710517.html"
+    },
+    {
+     "title": "The Ankara Summit Declaration",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration"
+    }
+   ],
+   "prior": 0.08,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2025 r., po sporze z Zełenskim i wstrzymaniu pomocy dla Ukrainy, obawiano się wycofywania USA z Europy, ale całkowity koniec gwarancji uchodził za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "1 maja 2026 r. Pentagon ogłosił wycofanie ok. 5 tys. żołnierzy z Niemiec w ciągu 6–12 miesięcy.",
+      "data": "2026-05-01",
+      "url": "https://www.pbs.org/newshour/world/u-s-to-withdraw-5000-troops-from-germany-in-next-6-to12-months",
+      "title": "U.S. to withdraw 5,000 troops from Germany in next 6 to 12 months | PBS News"
+     },
+     {
+      "fakt": "Strategia obronna USA ze stycznia 2026 r. przypisuje europejskim sojusznikom główną odpowiedzialność za ich obronę, przy istotnym, lecz bardziej ograniczonym wsparciu USA.",
+      "data": "2026-01-26",
+      "url": "https://www.gmfus.org/news/us-national-defense-strategy",
+      "title": "The US National Defense Strategy | German Marshall Fund of the United States"
+     },
+     {
+      "fakt": "W grudniu 2026 r. w Europie jest ok. 80 tys. żołnierzy USA, a prawo ogranicza możliwość zejścia poniżej 76 tys.",
+      "data": "2026-12-09",
+      "url": "https://www.stripes.com/theaters/europe/2026-12-09/ndaa-eucom-troop-levels-23710517.html",
+      "title": "Congressional defense bill could bolster NATO's eastern flank amid withdrawal threats"
+     },
+     {
+      "fakt": "8 lipca 2026 r. szczyt NATO w Ankarze w deklaracji odwołał się do art. 5 i zasady, że atak na jednego jest atakiem na wszystkich.",
+      "data": "2026-07-08",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration",
+      "title": "The Ankara Summit Declaration"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brv-ciecia-pentagonu-kosztem-europy": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Przy zapowiedzianych cięciach budżetu Pentagonu środki na rywalizację z Chinami nie zmaleją, a na Europę zmaleją.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Pieniędzy na Pacyfik nie ubyło: wniosek na 2027 r. przewiduje ok. 11,7 mld dol. na Inicjatywę Odstraszania na Pacyfiku, o blisko 1,7 mld więcej niż rok wcześniej. W Europie USA zmniejszają siły (z ok. 90 tys. do 78 tys. żołnierzy) i nie przewidziały dalszych pieniędzy na program dla państw bałtyckich, choć pełnej, porównywalnej kwoty wydatków na Europę nie ma, a cały budżet obronny ostatecznie nie został obcięty.",
+   "outcomeDate": "2026",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "FY27 budget request negates need for INDOPACOM spending wishlist: Commander - Breaking Defense",
+     "url": "https://breakingdefense.com/?p=82215"
+    },
+    {
+     "title": "Pentagon review of US troop levels in Europe delayed, reports say",
+     "url": "https://www.stripes.com/theaters/europe/2026-11-27/europe-force-posture-review-delayed-23593261.html"
+    },
+    {
+     "title": "Consequences of the discontinuation of the Baltic Security Initiative by the Trump administration | OSW Centre for Eastern Studies",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2025-09-09/consequences-discontinuation-baltic-security-initiative-trump"
+    },
+    {
+     "title": "U.S. to withdraw 5,000 troops from Germany in next 6 to 12 months | PBS News",
+     "url": "https://www.pbs.org/newshour/world/u-s-to-withdraw-5000-troops-from-germany-in-next-6-to12-months"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2025 r. Hegseth polecił przygotować przesunięcia po 8% rocznie z wyłączeniem m.in. Indo-Pacyfiku, a administracja otwarcie zapowiadała przeniesienie uwagi z Europy na Chiny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wniosek na Pacific Deterrence Initiative na rok budżetowy 2027 to ok. 11,7 mld dol., o prawie 1,7 mld więcej niż w 2026 r.",
+      "data": "2026",
+      "url": "https://breakingdefense.com/?p=82215",
+      "title": "FY27 budget request negates need for INDOPACOM spending wishlist: Commander - Breaking Defense"
+     },
+     {
+      "fakt": "Liczba żołnierzy USA przypisanych do dowództwa europejskiego spadła z ok. 90 tys. na początku roku budżetowego 2025 do ok. 78 tys. 30 września 2026 r.",
+      "data": "2026-11-27",
+      "url": "https://www.stripes.com/theaters/europe/2026-11-27/europe-force-posture-review-delayed-23593261.html",
+      "title": "Pentagon review of US troop levels in Europe delayed, reports say"
+     },
+     {
+      "fakt": "Projekt budżetu na 2026 r. nie przewidywał dalszego finansowania Baltic Security Initiative.",
+      "data": "2025-09-09",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2025-09-09/consequences-discontinuation-baltic-security-initiative-trump",
+      "title": "Consequences of the discontinuation of the Baltic Security Initiative by the Trump administration | OSW Centre for Eastern Studies"
+     },
+     {
+      "fakt": "1 maja 2026 r. Pentagon ogłosił wycofanie ok. 5 tys. żołnierzy z Niemiec w ciągu 6–12 miesięcy.",
+      "data": "2026-05-01",
+      "url": "https://www.pbs.org/newshour/world/u-s-to-withdraw-5000-troops-from-germany-in-next-6-to12-months",
+      "title": "U.S. to withdraw 5,000 troops from Germany in next 6 to 12 months | PBS News"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał plan cięć po 8% rocznie z wyłączeniem Indo-Pacyfiku; priorytet dla Pacyfiku się potwierdził, ale budżet obronny jako całość nie został obcięty."
+    }
+   }
+  },
+  "brv-chiny-raczej-nie-zagwarantuja-bezpieczenstwa-ukrainy": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Chiny raczej nie zostaną gwarantem bezpieczeństwa Ukrainy.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Rosja proponowała w sierpniu 2025 r. udział Chin w gwarancjach, ale Zełenski to odrzucił. Deklaracja paryska z 6 stycznia 2026 r. oparła planowane gwarancje na koalicji chętnych i USA, bez Chin. Ostatecznego porozumienia pokojowego jeszcze nie ma.",
+   "outcomeDate": "2026-01-06",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine's Zelenskyy rules out China as security guarantor in any peace deal",
+     "url": "https://www.aljazeera.com/news/2025/8/22/ukraines-zelenskyy-rules-out-china-as-security-guarantor-in-any-peace-deal"
+    },
+    {
+     "title": "Paris Declaration - Robust Security Guarantees for a Solid and Lasting Peace in Ukraine",
+     "url": "https://www.elysee.fr/en/emmanuel-macron/2026/01/06/robust-security-guarantees-for-a-solid-and-lasting-peace-in-ukraine"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2025 r. dyskusja o gwarancjach dotyczyła Europy i USA; udział Chin jako gwaranta uchodził za bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zełenski wykluczył Chiny jako gwaranta bezpieczeństwa w jakimkolwiek porozumieniu pokojowym.",
+      "data": "2025-08-22",
+      "url": "https://www.aljazeera.com/news/2025/8/22/ukraines-zelenskyy-rules-out-china-as-security-guarantor-in-any-peace-deal",
+      "title": "Ukraine's Zelenskyy rules out China as security guarantor in any peace deal"
+     },
+     {
+      "fakt": "Deklaracja paryska opisuje gwarancje koalicji chętnych z udziałem USA; Chin w niej nie ma.",
+      "data": "2026-01-06",
+      "url": "https://www.elysee.fr/en/emmanuel-macron/2026/01/06/robust-security-guarantees-for-a-solid-and-lasting-peace-in-ukraine",
+      "title": "Paris Declaration - Robust Security Guarantees for a Solid and Lasting Peace in Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

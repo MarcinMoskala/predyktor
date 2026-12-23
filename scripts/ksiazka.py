@@ -11,10 +11,12 @@
   python3 scripts/ksiazka.py trzecia-dekada arbitraz     # rozbieżne opinie rozstrzyga trzeci ślepy oceniający
   python3 scripts/ksiazka.py trzecia-dekada linki        # odrzuca źródła, których nie ma pod podanym adresem
   python3 scripts/ksiazka.py trzecia-dekada scal         # → pliki, z których korzysta zbuduj.py
+  python3 scripts/ksiazka.py trzecia-dekada fragmenty    # które zdania strona pokaże pod prognozą zamiast całych akapitów (z kontrolą drugiej osoby)
 
 Każdy krok pomija to, co już zrobione, więc po limicie subskrypcji wystarczy uruchomić go ponownie.
 Metadane książki: lib/analiza/ksiazki/<id>.json. Pełny tekst zostaje na dysku, bo to cudzy utwór;
-do repozytorium trafiają tylko akapity będące podstawą ocenianych prognoz.
+do repozytorium trafiają tylko akapity będące podstawą ocenianych prognoz, a po kroku „fragmenty” same zdania
+potrzebne do ich zrozumienia. Uruchom go, gdy akapity to ponad jedna czwarta książki (scal podaje, ile).
 """
 import argparse
 import concurrent.futures as cf
@@ -627,6 +629,80 @@ def krok_scal(k):
     save(AN / "ksiazki" / f"{k.id}.json", {**k.meta, "akapitow": len(ak), "slow": slow, "czeka": len(brak)})
     print(f"{len(preds)} predykcji, {len(gotowe)} wypowiedzi, {len(sc)} scenariuszy; bez oceny: {len(brak)}", *[x for x in brak if "martwe" in x])
     print(f"akapity-podstawy: {len(uz)} z {len(ak)}, {sum(ile_slow(ak[p]['tekst']) for p in uz) / slow:.0%} słów książki")
+
+
+# ---------- fragmenty na stronę ----------
+def krok_fragmenty(k):
+    """Wybór zdań, które strona pokazuje pod prognozą zamiast całych akapitów, i kontrola drugiej osoby. Uruchom po „scal”."""
+    plik = AN / "fragmenty" / f"{k.id}.json"
+    stan, rek = load(plik, {}), {}
+    for i, s in enumerate(load(AN / "wypowiedzi" / k.osoba / f"{k.sid}.json")["statements"]):
+        c = None if s.get("czeka") else b.book_context(k.id, s["paragraphs"], s["quote"])
+        if c:
+            t = c["paragraph"]
+            rek[f"{k.sid}--{i}"] = {"tekst": t, "teza": s["claim"], "zd": [t[x:y].strip() for x, y in b.zdania(t)], "cytat": b.zdania_cytatu(t, s["quote"])}
+    stan = {i: v for i, v in stan.items() if i in rek and v["zdan"] == len(rek[i]["zd"])}
+
+    def zapisz(nowe):
+        with lock:
+            stan.update(nowe)
+            save(plik, {i: stan[i] for i in rek if i in stan})
+
+    def porcje(ids, limit=4500):
+        """Prognozy z tego samego akapitu idą razem."""
+        ak = {}
+        for i in ids:
+            ak.setdefault(rek[i]["tekst"], []).append(i)
+        cur, n = [], 0
+        for t, x in ak.items():
+            w = ile_slow(t) + 25 * len(x)
+            if cur and n + w > limit:
+                yield (cur,)
+                cur, n = [], 0
+            cur.append(x)
+            n += w
+        if cur:
+            yield (cur,)
+
+    def wybierz(grupy):
+        ids, bl = [i for g in grupy for i in g], []
+        for g in grupy:
+            bl.append("## AKAPIT\n" + "\n".join(f"[{n}] {z}" for n, z in enumerate(rek[g[0]]["zd"], 1)) + "\nPROGNOZY:\n"
+                      + "\n".join(f"- {i} | TEZA: {rek[i]['teza']} | CYTAT: {', '.join(map(str, rek[i]['cytat']))}" for i in g))
+
+        def zle(i, v):
+            if not isinstance(v, list) or any(not isinstance(n, int) or not 1 <= n <= len(rek[i]["zd"]) for n in v):
+                return "lista numerów zdań z tego akapitu"
+            return "brakuje zdań z cytatu" if set(rek[i]["cytat"]) - set(v) else None
+        r, _ = k.zadanie(prompt("fragmenty"), {"akapity.txt": "\n\n".join(bl)}, "wynik.json",
+                         lambda r: [f"brak {i}" for i in ids if i not in r] + [f"{i}: {zle(i, r[i])}" for i in ids if i in r and zle(i, r[i])])
+        zapisz({i: {"zdan": len(rek[i]["zd"]), "pokaz": sorted(set(r[i]))} for i in ids if i in (r or {}) and not zle(i, r[i])})
+        print(f"  wybrano {len(stan)}/{len(rek)}", flush=True)
+
+    def sprawdz_wybor(grupy):
+        ids, bl = [i for g in grupy for i in g], []
+        for i in ids:
+            uk = [f"[{n}] {z}" for n, z in enumerate(rek[i]["zd"], 1) if n not in stan[i]["pokaz"]]
+            bl.append(f"### {i}\nTEZA: {rek[i]['teza']}\nWIDOCZNE: {b.fragment(rek[i]['tekst'], stan[i]['pokaz'])}\nUKRYTE:\n" + "\n".join(uk))
+
+        def zle(i, v):
+            if not isinstance(v, dict) or not isinstance(v.get("przywroc"), list) or any(not isinstance(n, int) or not 1 <= n <= len(rek[i]["zd"]) for n in v["przywroc"]):
+                return "przywroc: lista numerów zdań"
+            return "brak powodu" if v["przywroc"] and not v.get("powod") else None
+        r, _ = k.zadanie(prompt("fragmenty-kontrola"), {"fragmenty.txt": "\n\n".join(bl)}, "wynik.json",
+                         lambda r: [f"brak {i}" for i in ids if i not in r] + [f"{i}: {zle(i, r[i])}" for i in ids if i in r and zle(i, r[i])])
+        zapisz({i: {**stan[i], "pokaz": sorted({*stan[i]["pokaz"], *r[i]["przywroc"]}), "kontrola": DZIS} for i in ids if i in (r or {}) and not zle(i, r[i])})
+        print(f"  sprawdzono {sum('kontrola' in v for v in stan.values())}/{len(rek)}", flush=True)
+    k.rownolegle(wybierz, porcje([i for i in rek if i not in stan]))
+    for i, v in stan.items():
+        if len(v["pokaz"]) == v["zdan"]:
+            v["kontrola"] = DZIS  # nic nie ukryto
+    k.rownolegle(sprawdz_wybor, porcje([i for i in rek if i in stan and "kontrola" not in stan[i]]))
+    zapisz({})
+    widac = {}
+    for i, v in stan.items():
+        widac.setdefault(rek[i]["tekst"], set()).update(v["pokaz"])
+    print(f"Fragmenty: {len(stan)}/{len(rek)}, na stronie {sum(ile_slow(rek_zd) for t, ns in widac.items() for n, (x, y) in enumerate(b.zdania(t), 1) if n in ns for rek_zd in [t[x:y]]) / k.meta['slow']:.0%} tekstu książki")
 
 
 KROKI = {n[5:]: f for n, f in list(globals().items()) if n.startswith("krok_")}
