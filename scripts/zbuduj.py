@@ -421,7 +421,7 @@ def build():
                     continue
                 cl = s.get("clarity") or {}
                 statements[sid] = {
-                    "id": sid, "person": p["id"], "sourceId": sid0, "date": src["date"], "quote": s["quote"],
+                    "id": sid, "person": p["id"], "sourceId": sid0, "date": s.get("date") or src["date"], "quote": s["quote"],
                     "claim": s.get("claim"), "context": ctx, "time": ctx.get("start"), "type": s.get("type", "prognoza"),
                     "horizon": s.get("horizon"), "certainty": s.get("certainty"), "certaintyWords": s.get("certaintyWords"),
                     "clarity": {k: [bool((cl.get(k) or [False, ""])[0]), (cl.get(k) or [False, ""])[1]] for k in CRITERIA},
@@ -467,6 +467,12 @@ def build():
             "outcomeNote": "Wypowiedź nie została jeszcze oceniona przez redakcję.", "evidence": [], "horizon": s.get("horizon"),
             "statementNotes": {sid: {"stance": "pierwsza", "interpretation": ""}}, "unreviewed": True,
         })
+
+    # zbiór artykułów: prognozy z tekstów ogłoszonych też osobno są już ocenione, więc tylko przypisujemy je i do książki
+    for bid, d in book_preds.items():
+        for pr in predictions:
+            if pr["id"] in (d.get("przedruki") or []):
+                pr["bookIds"] = [*(pr.get("bookIds") or []), bid]
 
     # --- 4. ślepa ocena (teza, rozstrzygnięcie, tło w dniu wypowiedzi) i scenariusze ---
     blind = load_json(AN / "predykcje" / "slepa-ocena.json", {})

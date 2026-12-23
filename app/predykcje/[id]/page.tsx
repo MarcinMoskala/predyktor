@@ -73,7 +73,7 @@ export default async function Page({ params }: Props) {
           {p.outcomeDate && <p className="pk-fine">Data rozstrzygnięcia: {p.outcomeDate}</p>}
           {p.correction && (
             <p className="pk-fine pk-correction">
-              Ocena poprawiona {dateLabel(p.correction.date)} po {p.correction.recheck ? "ponownej kontroli" : "zgłoszeniu czytelnika"}: {p.correction.reason}
+              {p.outcomeBeforeCorrection && p.outcomeBeforeCorrection !== p.outcome ? "Ocena zmieniona" : "Wpis uzupełniony"} {dateLabel(p.correction.date)} po {p.correction.recheck ? "ponownej kontroli" : "zgłoszeniu czytelnika"}: {p.correction.reason}
               {p.outcomeBeforeCorrection && <> Wcześniej: <b>{outcomeInfo[p.outcomeBeforeCorrection].label}</b>.</>}
             </p>
           )}
