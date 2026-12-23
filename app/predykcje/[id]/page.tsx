@@ -31,7 +31,7 @@ export default async function Page({ params }: Props) {
     .map(sid => ({ sid, s: statements[sid] }))
     .filter(x => x.s)
     .sort((x, y) => (x.s.date ?? "9999").localeCompare(y.s.date ?? "9999"));
-  const same = predictions.filter(q => q.id === p.sameAs || q.sameAs === p.id);
+  const pierwsza = p.sameAs ?? p.id, same = predictions.filter(q => q.id !== p.id && (q.sameAs ?? q.id) === pierwsza);
   const thesis = p.thesis ?? p.title, ocena = celPredykcji(p.id, thesis, a.id), sporny = spor(p.id);
   return (
     <div className="pk-page" {...dk(ocena)}>

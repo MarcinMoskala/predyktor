@@ -704,6 +704,21 @@
    }
   ]
  },
+ "jb-rz-nowa-architektura-bezpieczenstwa-swiata": {
+  "thesis": "Z nadchodzących zawirowań na świecie wyłoni się nowa architektura bezpieczeństwa.",
+  "rundy": [
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "Trwały spory handlowe USA–Chiny, konflikt z Rosją i napięcia wewnątrz NATO wokół polityki Trumpa. Wielu ekspertów mówiło o kryzysie liberalnego ładu międzynarodowego."
+   },
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "We wrześniu 2018 roku trwał spór handlowy USA–Chiny, a relacje z Rosją były złe. Wielu ekspertów mówiło o kryzysie ładu liberalnego, ale NATO i ONZ funkcjonowały bez zmian."
+   }
+  ]
+ },
  "jb-rz-obawa-usa-o-ladowa-ekspansje-chin": {
   "thesis": "Długoterminowo obawa USA będzie zapewne dotyczyć poszerzania chińskich wpływów w głąb mas lądowych Eurazji, poza zasięgiem amerykańskiej potęgi morskiej.",
   "rundy": [
@@ -735,17 +750,17 @@
   ]
  },
  "jb-rz-okrety-niezastapione-w-transporcie-wojsk": {
-  "thesis": "W przewidywalnej przyszłości nic poza ograniczonymi możliwościami sił powietrznych nie zastąpi okrętów i statków w transporcie znacznej liczby wojska, sprzętu i zasobów.",
+  "thesis": "W przewidywalnej przyszłości nic poza ograniczonymi możliwościami lotnictwa nie zastąpi okrętów i statków w transporcie dużej liczby wojska, sprzętu i zasobów.",
   "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Zdecydowaną większość ciężkiego sprzętu i zaopatrzenia dla sił ekspedycyjnych przewożono morzem, a lotnictwo transportowe miało ograniczoną pojemność."
+   },
    {
     "prior": 0.96,
     "priorConfidence": "wysoka",
-    "priorContext": "W 2018 r. przytłaczającą większość ciężkiego sprzętu i zaopatrzenia wojskowego na duże odległości przewożono morzem."
-   },
-   {
-    "prior": 0.97,
-    "priorConfidence": "wysoka",
-    "priorContext": "W 2018 r. zdecydowana większość ciężkiego sprzętu i zaopatrzenia na duże odległości szła drogą morską, a nic nie zapowiadało przełomu technicznego."
+    "priorContext": "We wrześniu 2018 roku zdecydowaną większość ciężkiego sprzętu przy operacjach zamorskich przewożono statkami. Nie było zapowiedzi technologii, która mogłaby to szybko zmienić."
    }
   ]
  },
@@ -1095,17 +1110,17 @@
   ]
  },
  "jb-rz-rozmontowanie-ladu-usa-proliferacja-jadrowa": {
-  "thesis": "W razie dalszego rozmontowywania ładu z dominującą pozycją USA w sposób nieunikniony pojawi się proliferacja broni jądrowej.",
+  "thesis": "Jeśli ład z dominującą pozycją USA będzie dalej rozmontowywany, nieuchronnie nastąpi proliferacja broni jądrowej.",
   "rundy": [
    {
-    "prior": 0.35,
-    "priorConfidence": "niska",
-    "priorContext": "W 2018 r. USA wyszły z porozumienia z Iranem, trwały rozmowy z Koreą Północną, a w Azji i Europie pojawiały się pytania o trwałość amerykańskich gwarancji."
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "USA wyszły w maju 2018 r. z porozumienia nuklearnego z Iranem, a Korea Północna miała już broń jądrową. Od dziesięcioleci liczba państw z bronią jądrową rosła bardzo powoli."
    },
    {
-    "prior": 0.3,
-    "priorConfidence": "niska",
-    "priorContext": "We wrześniu 2018 r. Korea Północna miała broń jądrową, USA wyszły z porozumienia z Iranem, a w części państw sojuszniczych pojawiały się dyskusje o własnym arsenale."
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "We wrześniu 2018 roku broń jądrową miało dziewięć państw, a ta liczba od dawna rosła bardzo wolno. Niepokój budziły Korea Północna, los porozumienia z Iranem i pytania o amerykańskie gwarancje."
    }
   ]
  },
@@ -1290,17 +1305,17 @@
   ]
  },
  "jb-rz-swiadczenia-spoleczne-usa-bez-ciec": {
-  "thesis": "W dającej się przewidzieć przyszłości wypłata świadczeń społecznych w USA na poziomie określonym prawem nie zostanie zmniejszona bez dużej rewolucji społeczno-prawno-ustrojowej.",
+  "thesis": "W dającej się przewidzieć przyszłości USA nie zmniejszą wypłat ustawowych świadczeń społecznych bez dużej rewolucji społeczno-prawno-ustrojowej.",
   "rundy": [
-   {
-    "prior": 0.93,
-    "priorConfidence": "wysoka",
-    "priorContext": "W 2018 r. prognozowano wyczerpanie rezerw funduszu emerytalnego w USA w połowie lat 30. Żadna z partii nie forsowała wtedy obniżek przyznanych świadczeń."
-   },
    {
     "prior": 0.95,
     "priorConfidence": "wysoka",
-    "priorContext": "W 2018 r. deficyt USA rósł, ale żadna z głównych partii nie proponowała obniżenia należnych świadczeń emerytalnych, a fundusz powierniczy miał wystarczać na kilkanaście lat."
+    "priorContext": "W USA deficyt rósł po obniżce podatków z 2017 r., a świadczenia ustawowe stanowiły dużą część budżetu. Prezydent Trump obiecał nie ciąć Social Security i Medicare."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2018 roku wydatki na Social Security i Medicare rosły wraz ze starzeniem się społeczeństwa. Prezydent obiecywał ich nie ciąć, a reformy od lat nie przechodziły przez Kongres."
    }
   ]
  },

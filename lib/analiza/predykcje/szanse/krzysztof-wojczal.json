@@ -3745,17 +3745,17 @@
   ]
  },
  "kw-zachodni-blok": {
-  "thesis": "Należy się raczej spodziewać ponownego odtworzenia jednolitego bloku zachodniego Ameryki Północnej i Europy.",
+  "thesis": "Należy się raczej spodziewać odtworzenia jednolitego bloku zachodniego (Ameryka Północna i Europa), który wspólnie może postawić pod ścianą Rosję i Chiny.",
   "rundy": [
    {
-    "prior": 0.22,
-    "priorConfidence": "niska",
-    "priorContext": "We wrześniu 2024 r. trwała wyrównana kampania Harris i Trumpa. W Europie obawiano się osłabienia więzi z USA w razie zwycięstwa Trumpa."
+    "prior": 0.1,
+    "priorConfidence": "wysoka",
+    "priorContext": "Do wyborów w USA zostało sześć tygodni, sondaże pokazywały wyrównany wyścig Harris i Trumpa. Zachód wspólnie wspierał Ukrainę, ale spierał się o handel i politykę wobec Chin."
    },
    {
-    "prior": 0.18,
+    "prior": 0.2,
     "priorConfidence": "srednia",
-    "priorContext": "Przed wyborami prezydenckimi w USA sondaże były wyrównane. Europa obawiała się powrotu Trumpa i sporów o handel oraz NATO."
+    "priorContext": "We wrześniu 2024 roku sojusz transatlantycki był po rozszerzeniu NATO dość zwarty. Zbliżały się jednak wybory w USA z wyrównanymi sondażami, a jeden z kandydatów zapowiadał cła także wobec Europy."
    }
   ]
  },
@@ -8976,6 +8976,1461 @@
     "prior": 0.96,
     "priorConfidence": "wysoka",
     "priorContext": "21 września 2022 r. Rosja ogłosiła częściową mobilizację po porażce w obwodzie charkowskim. Braki piechoty na froncie były powszechnie opisywane."
+   }
+  ]
+ },
+ "kwv-afganistan-da-chinom-droge-do-iranu": {
+  "thesis": "Jeśli Chiny przejmą wpływy w Afganistanie, zyskają dodatkowy dostęp do Iranu i bliskowschodnich surowców.",
+  "rundy": [
+   {
+    "prior": 0.12,
+    "priorConfidence": "niska",
+    "priorContext": "W Afganistanie stacjonowały wojska USA i trwała wojna z talibami. Chiny wykazywały ostrożne zainteresowanie surowcami i stabilnością kraju."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "niska",
+    "priorContext": "W 2018 r. w Afganistanie trwała wojna, a chińskie inwestycje postępowały powoli. Chiny kupowały irańską ropę głównie drogą morską."
+   }
+  ]
+ },
+ "kwv-bankructwo-grecji-do-2022": {
+  "thesis": "Bankructwo Grecji ujawni się najpóźniej około lat 2021–2022.",
+  "rundy": [
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "Grecja latem 2018 r. zakończyła trzeci program pomocowy i otrzymała wydłużenie spłat oraz bufor gotówkowy. Spierano się o długoterminową spłacalność długu."
+   },
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "Jesienią 2018 Grecja po zakończeniu programu pomocowego miała nadwyżkę pierwotną, rezerwę gotówki i długie terminy spłaty długu wobec instytucji europejskich."
+   }
+  ]
+ },
+ "kwv-baskowie-pojda-w-slady-katalonii": {
+  "thesis": "Jeśli 1 października 2017 r. Katalończycy poprą niepodległość, Baskowie natychmiast pójdą w ich ślady.",
+  "rundy": [
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "Przed referendum w Katalonii Madryt próbował je zablokować. W Kraju Basków rządziła umiarkowana PNV, a poparcie dla niepodległości było wyraźnie mniejsze niż w Katalonii."
+   },
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "Przed referendum z 1 października 2017 rząd kraju Basków, kierowany przez PNV, unikał konfrontacji z Madrytem i miał korzystny ustrój fiskalny; organizacja ETA się rozbrajała."
+   }
+  ]
+ },
+ "kwv-bez-zachodu-lukaszenka-ustapi-lub-upadnie": {
+  "thesis": "Bez alternatywy ze strony Zachodu Łukaszenko albo ustąpi Rosji, albo zostanie obalony i zastąpiony przywódcą bardziej uległym wobec Moskwy.",
+  "rundy": [
+   {
+    "prior": 0.25,
+    "priorConfidence": "niska",
+    "priorContext": "Mińsk spierał się z Moskwą o surowce i jednocześnie poprawiał relacje z Zachodem. Łukaszenka rządził od ponad dwóch dekad."
+   },
+   {
+    "prior": 0.22,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2018 roku Białoruś była mocno uzależniona od rosyjskich surowców i kredytów, ale Łukaszenko od lat opierał się głębszej integracji i ostrożnie ocieplał stosunki z Zachodem."
+   }
+  ]
+ },
+ "kwv-bialorus-jako-podstawa-uderzenia-na-kijow": {
+  "thesis": "Putin prawdopodobnie potrzebuje Białorusi, by w krytycznej sytuacji móc z jej terytorium zagrozić atakiem na Kijów lub nawet na niego uderzyć.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "Trwała wojna w Donbasie, a Rosja i Białoruś przygotowywały ćwiczenia Zapad 2017. Łukaszenka deklarował, że z białoruskiego terytorium nie wyjdzie atak na Ukrainę, i unikał zgody na rosyjską bazę lotniczą."
+   },
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W sierpniu 2017 roku trwała wojna w Donbasie, a przed ćwiczeniami Zapad obawiano się rosyjskich zamiarów wobec sąsiadów. Łukaszenka utrzymywał wtedy dystans i pośredniczył w rozmowach o Ukrainie."
+   }
+  ]
+ },
+ "kwv-blokada-referendum-wymusi-stan-wyjatkowy": {
+  "thesis": "Jeśli Madryt postanowi fizycznie nie dopuścić do referendum w Katalonii, będzie musiał wprowadzić stan wojenny lub wyjątkowy i wyprowadzić wojsko na ulice katalońskich miast.",
+  "rundy": [
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trybunał Konstytucyjny zawiesił referendum, a rząd hiszpański aresztował urzędników i przerzucał do Katalonii dodatkowe siły policyjne. Spierano się, jak daleko posunie się Madryt."
+   },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2017 r. władze centralne zatrzymywały urzędników, konfiskowały materiały wyborcze i ściągały do Katalonii dodatkowe siły policji i Gwardii Cywilnej. Rząd nie zapowiadał użycia wojska."
+   }
+  ]
+ },
+ "kwv-brak-starcia-z-rosja-w-polsce": {
+  "thesis": "W ciągu 10–20 lat od 2018 roku prawdopodobnie nie dojdzie do starcia polsko-rosyjskiego na terytorium Polski.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2018 r. Polska była członkiem NATO z wysuniętą obecnością sojuszników. Po aneksji Krymu mówiono o zagrożeniu, ale bezpośredni atak na państwo sojuszu uchodził za bardzo mało prawdopodobny."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2018 roku Polska była członkiem NATO z wielonarodową obecnością wojsk na wschodniej flance; otwarte starcie z Rosją uznawano za mało prawdopodobne."
+   }
+  ]
+ },
+ "kwv-brytyjscy-ministrowie-rozporzadzenia-bez-parlamentu": {
+  "thesis": "Po przyjęciu ustawy brexitowej w opisywanym kształcie brytyjscy ministrowie będą mogli rozporządzeniami, bez ingerencji parlamentu, stanowić prawo o mocy ustawy i uchylać wcześniejsze ustawy wdrażające prawo unijne.",
+  "rundy": [
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "Rząd mniejszościowy wniósł European Union (Withdrawal) Bill z szerokimi uprawnieniami delegowanymi, które krytykowała opozycja i część konserwatystów. Projekt przewidywał procedury parlamentarne dla rozporządzeń i czekały go poprawki."
+   },
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "We wrześniu 2017 r. Izba Gmin przyjęła w drugim czytaniu projekt ustawy o wyjściu z UE. Krytykowano szerokie uprawnienia dla ministrów, przy czym rozporządzenia miały przechodzić przez procedury parlamentarne."
+   }
+  ]
+ },
+ "kwv-brytyjscy-zolnierze-na-wschodniej-flance": {
+  "thesis": "Wielka Brytania najprawdopodobniej wyśle dodatkowych żołnierzy na wschodnią flankę NATO.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "Wielka Brytania dowodziła batalionową grupą NATO w Estonii i miała pododdział w Polsce. Po otruciu Skripala relacje z Rosją gwałtownie się zaostrzyły, a budżet obronny był pod presją."
+   },
+   {
+    "prior": 0.35,
+    "priorConfidence": "niska",
+    "priorContext": "W marcu 2018 po ataku w Salisbury trwał ostry spór Londynu z Moskwą. Brytyjczycy dowodzili batalionem NATO w Estonii i mieli żołnierzy w Polsce."
+   }
+  ]
+ },
+ "kwv-chiny-nie-wywolaja-wojny-usa-rosja": {
+  "thesis": "Chinom prawdopodobnie nie uda się doprowadzić do wojny na wyniszczenie między USA a Rosją.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2018 roku relacje USA z Rosją były bardzo złe, a z Chinami zaczynała się wojna handlowa. Bezpośrednią wojnę mocarstw jądrowych powszechnie uważano za skrajnie mało prawdopodobną."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2018 r. relacje USA–Rosja były napięte, obowiązywały sankcje, ale oba państwa utrzymywały kanały dekonfliktacji. Bezpośrednią wojnę między mocarstwami jądrowymi uważano za skrajnie mało prawdopodobną."
+   }
+  ]
+ },
+ "kwv-chiny-oficjalnie-zazadaja-tajwanu": {
+  "thesis": "Chiny prawdopodobnie w sposób stanowczy i oficjalny upomną się o Tajwan.",
+  "rundy": [
+   {
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "Po objęciu władzy przez Tsai Ing-wen Pekin zawiesił kontakty i zwiększał presję wojskową. Zbliżał się zjazd partii komunistycznej."
+   },
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2017 r. Pekin ograniczył kontakty z Tajpej po objęciu władzy przez Tsai Ing-wen. Zbliżał się zjazd partii umacniający pozycję Xi Jinpinga."
+   }
+  ]
+ },
+ "kwv-chiny-przetrwaja-kryzys-lat-dwudziestych": {
+  "thesis": "Chiny przetrwają nadchodzący kryzys lat 20. XXI wieku i nie rozpadną się.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny były drugą gospodarką świata, władza Xi się umacniała, a mimo obaw o zadłużenie i demografię nie było sił zdolnych rozbić państwo."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lutym 2018 r. Chiny szybko rosły, a władza Xi Jinpinga się umacniała. Mówiono o ryzyku zadłużenia, lecz rozpadu państwa prawie nikt się nie spodziewał."
+   }
+  ]
+ },
+ "kwv-chrzescijanie-nie-popra-religijnej-wojny-swiatowej": {
+  "thesis": "W ciągu najbliższych kilku–kilkunastu lat nikt nie przekona społeczeństw chrześcijańskich do wywołania w imię religii wojny światowej z użyciem broni masowego rażenia.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Kraje o chrześcijańskich tradycjach były w większości zsekularyzowane, a główne kościoły sprzeciwiały się broni masowego rażenia. Religijna przemoc była kojarzona głównie z małymi grupami."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W październiku 2017 roku religia bywała elementem konfliktów, ale żadne państwo chrześcijańskie nie nawoływało do wojny religijnej. Kościoły głównego nurtu sprzeciwiały się broni masowego rażenia."
+   }
+  ]
+ },
+ "kwv-dalekosiezne-bankructwo-rosji": {
+  "thesis": "Rosji w niedługim czasie skończą się pieniądze i stanie się bankrutem.",
+  "rundy": [
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja wychodziła z recesji po spadku cen ropy. Fundusz rezerwowy się wyczerpywał, ale dług publiczny był niski, a rezerwy walutowe duże."
+   },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2017 r. Rosja wychodziła z recesji, miała niski dług publiczny i rezerwy rzędu 400 mld dolarów, a ceny ropy odbiły."
+   }
+  ]
+ },
+ "kwv-demilitaryzacja-korei-po-porozumieniu-usa-chiny": {
+  "thesis": "W wyniku porozumienia Xi–Trump (obejmującego też zjednoczenie Korei) nastąpi demilitaryzacja Półwyspu Koreańskiego.",
+  "rundy": [
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2018 r. właśnie zapowiedziano spotkanie Trumpa z Kimem po roku prób rakietowych i jądrowych. Demilitaryzacja półwyspu uchodziła za bardzo odległą."
+   },
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2018 r. ogłoszono gotowość do spotkania Trumpa z Kim Dzong Unem po roku gróźb. Na półwyspie stały duże armie, a wcześniejsze porozumienia rozbrojeniowe upadały."
+   }
+  ]
+ },
+ "kwv-demokracje-nie-porwa-sie-na-wojne-swiatowa": {
+  "thesis": "Wśród społeczeństw demokratycznych raczej nie wyłoni się przywódca, który przekona je do wojny światowej z użyciem broni masowego rażenia.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W październiku 2017 r. trwała ostra wymiana gróźb między USA a Koreą Północną, ale żaden przywódca demokracji nie nawoływał do wojny światowej."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Mimo wzrostu nastrojów populistycznych w demokracjach żadna licząca się siła nie głosiła potrzeby wojny światowej."
+   }
+  ]
+ },
+ "kwv-dostawcy-z-usa-zarobia-na-rumunii": {
+  "thesis": "Na modernizacji rumuńskiej armii w ciągu 9–10 lat najwięcej zarobią dostawcy z USA.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Rumunia podniosła wydatki obronne do 2% PKB i ogłosiła wieloletni plan zakupów. Największym z planowanych kontraktów był amerykański system Patriot."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2017 roku Rumunia ogłosiła wieloletni plan modernizacji armii, w tym zakup systemów Patriot; USA były jej głównym partnerem obronnym."
+   }
+  ]
+ },
+ "kwv-formalna-wojna-w-donbasie-po-ato": {
+  "thesis": "Po zakończeniu operacji antyterrorystycznej Ukraina będzie prowadzić w Donbasie działania wojenne.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "2 maja 2018 r. było świeżo po zastąpieniu ATO Operacją Połączonych Sił pod dowództwem wojska, na podstawie ustawy o reintegracji Donbasu. Walki trwały."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "Wiosną 2018 r. Ukraina zastąpiła ATO Operacją Połączonych Sił pod dowództwem wojskowym. Na linii rozgraniczenia nadal dochodziło do walk."
+   }
+  ]
+ },
+ "kwv-francja-utrzyma-stan-nadzwyczajny": {
+  "thesis": "Francja raczej nie zniesie szybko stanu nadzwyczajnego obowiązującego od listopada 2015 r.",
+  "rundy": [
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "We wrześniu 2017 r. stan nadzwyczajny obowiązywał do 1 listopada, a rząd zapowiadał, że go nie przedłuży, przenosząc część uprawnień do zwykłego prawa."
+   },
+   {
+    "prior": 0.07,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2017 r. rząd Macrona zapowiadał zakończenie stanu nadzwyczajnego 1 listopada i procedował ustawę antyterrorystyczną przenoszącą część uprawnień do prawa zwykłego."
+   }
+  ]
+ },
+ "kwv-grecja-przywroci-drachme": {
+  "thesis": "Grecja zrezygnuje z euro i przywróci drachmę, najpewniej w związku z kryzysem przypadającym najdalej na lata 2021–2022.",
+  "rundy": [
+   {
+    "prior": 0.01,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2018 r. Grecja zakończyła trzeci program pomocowy, miała bufor gotówkowy i złagodzone warunki spłaty długu. Większość Greków i główne partie opowiadały się za pozostaniem w strefie euro."
+   },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2018 Grecja zakończyła trzeci program pomocowy, miała bufor gotówkowy i wydłużone terminy spłat; poparcie społeczne dla euro było wysokie."
+   }
+  ]
+ },
+ "kwv-grecja-wroci-do-sprawy-reparacji": {
+  "thesis": "Grecja będzie ponownie podnosić wobec Niemiec sprawę reparacji wojennych.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2018 r. greccy politycy, w tym prezydent i premier, wracali do sprawy reparacji, a parlament miał zająć się raportem w tej sprawie. Niemcy uznawały temat za zamknięty."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "Greccy politycy od lat poruszali sprawę reparacji; komisja parlamentu przygotowała raport o roszczeniach, który czekał na debatę. Niemcy uznawały sprawę za zamkniętą."
+   }
+  ]
+ },
+ "kwv-grecji-zabraknie-pieniedzy-w-2019": {
+  "thesis": "Bez wpływów z unijnej pomocy Grecji w 2019 roku znów zacznie brakować pieniędzy.",
+  "rundy": [
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "Grecja zakończyła trzeci program pomocowy w sierpniu 2018 r. z buforem gotówkowym sięgającym ponad 20 mld euro i planowała budżet 2019 z nadwyżką pierwotną."
+   },
+   {
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2018 r. Grecja zakończyła program pomocowy z buforem rzędu dwudziestu kilku miliardów euro i nadwyżką pierwotną w budżecie. Obawiano się raczej o dłuższy okres."
+   }
+  ]
+ },
+ "kwv-grozby-kima-bez-korzysci-od-usa": {
+  "thesis": "Kim Dzong Un nie uzyska od USA korzyści dzięki groźbom kierowanym pod ich adresem.",
+  "rundy": [
+   {
+    "prior": 0.7,
+    "priorConfidence": "srednia",
+    "priorContext": "Napięcie wokół Korei Północnej rosło po próbach rakietowych, a USA wysyłały w region lotniskowiec i wykluczały ustępstwa bez rozbrojenia."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "W kwietniu 2017 r. napięcie wokół Korei Północnej było wysokie, a nowa administracja USA zapowiadała presję i nie wykluczała użycia siły."
+   }
+  ]
+ },
+ "kwv-imran-khan-zostanie-premierem-pakistanu": {
+  "thesis": "Imran Khan zostanie premierem Pakistanu po wyborach z lipca 2018 r.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W wyborach 25 lipca PTI zdobyła najwięcej mandatów, lecz bez samodzielnej większości. Rozmawiała z niezależnymi i mniejszymi partiami, a opozycja zarzucała nieprawidłowości."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Dwa dni po wyborach z 25 lipca 2018 PTI zdecydowanie prowadziła, choć bez samodzielnej większości; rywale zarzucali fałszerstwa, a partia prowadziła rozmowy o koalicji."
+   }
+  ]
+ },
+ "kwv-iran-nie-rozpocznie-wojny-poza-granicami": {
+  "thesis": "Iran nie podejmie wojny poza swoimi granicami, lecz ograniczy się do wspierania sojuszników i straszenia rakietami.",
+  "rundy": [
+   {
+    "prior": 0.91,
+    "priorConfidence": "srednia",
+    "priorContext": "W listopadzie 2018 r. wracały sankcje USA wobec Iranu. Teheran działał w Syrii, Iraku i Jemenie głównie przez sojuszników i doradców."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "srednia",
+    "priorContext": "W listopadzie 2018 r. Iran był pod nowymi sankcjami USA, wspierał sojuszników w Syrii, Libanie, Iraku i Jemenie i unikał bezpośredniego starcia z silniejszymi przeciwnikami."
+   }
+  ]
+ },
+ "kwv-iran-priorytetem-przewaga-w-powietrzu": {
+  "thesis": "Iran będzie przede wszystkim starał się zneutralizować przewagę przeciwników w powietrzu, choć powodzenie tych starań jest niepewne.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W listopadzie 2018 r. Iran miał przestarzałe lotnictwo, a rozwijał obronę przeciwlotniczą, w tym rosyjskie S-300, oraz rakiety balistyczne i drony."
+   },
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "W 2018 r. Iran miał przestarzałe lotnictwo, kupił rosyjskie S-300 i rozwijał własną obronę przeciwlotniczą. Mocno inwestował też w rakiety i sojusznicze formacje w regionie."
+   }
+  ]
+ },
+ "kwv-izrael-nadal-ogranicza-interwencje-w-syrii": {
+  "thesis": "Izrael będzie kontynuował ograniczone interwencje w Syrii przeciw wpływom Iranu, bez kosztownej pełnoskalowej inwazji.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Izrael od lat prowadził naloty w Syrii na cele irańskie i Hezbollahu. We wrześniu 2018 r., po zestrzeleniu rosyjskiego samolotu, Rosja zapowiedziała dostawę S-300 dla Syrii."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Jesienią 2018 r. Izrael regularnie atakował irańskie cele w Syrii, choć po zestrzeleniu rosyjskiego samolotu relacje z Moskwą się ochłodziły."
+   }
+  ]
+ },
+ "kwv-katalonia-podtrzyma-zadanie-niepodleglosci": {
+  "thesis": "Rząd Katalonii z przyczyn politycznych nie zrezygnuje z dotychczasowych postulatów niepodległościowych.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W listopadzie 2018 r. rządzili w Katalonii zwolennicy niepodległości, a przywódcy z 2017 r. czekali na proces w areszcie lub przebywali za granicą."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Jesienią 2018 rząd Quima Torry nadal domagał się samostanowienia i uwolnienia uwięzionych liderów; jego większość zależała od ugrupowań niepodległościowych."
+   }
+  ]
+ },
+ "kwv-kim-nie-odda-wladzy-i-atomu": {
+  "thesis": "Kim Dzong Un raczej nie zgodzi się dobrowolnie oddać władzy i jednocześnie pozbyć się broni jądrowej.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2018 r. zapowiedziano szczyt Trump–Kim, ale eksperci byli przekonani, że Pjongjang nie odda władzy ani łatwo nie zrezygnuje z arsenału."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2018 r. ogłoszono, że Trump spotka się z Kimem, który deklarował gotowość do rozmów o denuklearyzacji. Eksperci byli jednak bardzo sceptyczni wobec pełnego rozbrojenia, a tym bardziej oddania władzy."
+   }
+  ]
+ },
+ "kwv-kimowi-grozi-uderzenie-lub-izolacja": {
+  "thesis": "Jeśli Kim Dzong Un zacznie łamać obietnice wobec USA, Korea Północna może się spodziewać uderzenia albo kolejnych kilkudziesięciu lat izolacji.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "Po szczycie koreańskim w kwietniu przygotowywano spotkanie Trumpa z Kimem. Wcześniejsze porozumienia z Pjongjangiem kończyły się fiaskiem."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Wiosną 2018 Kim Dzong Un zapowiadał denuklearyzację przed spotkaniem z Trumpem; wcześniejsze porozumienia z Koreą Płn. kończyły się fiaskiem, a kraj był objęty surowymi sankcjami."
+   }
+  ]
+ },
+ "kwv-kolejne-referendum-niepodleglosciowe-szkocji": {
+  "thesis": "Szkoci zorganizują kolejne referendum w sprawie niepodległości.",
+  "rundy": [
+   {
+    "prior": 0.15,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2017 r. parlament szkocki poparł nowe referendum, ale Londyn odmówił, a po utracie przez SNP mandatów w czerwcowych wyborach Sturgeon odłożyła plany. Poprzednie referendum z 2014 r. zakończyło się odrzuceniem niepodległości."
+   },
+   {
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2017 r. Nicola Sturgeon odłożyła plany drugiego referendum po słabszym wyniku SNP w wyborach. Rząd w Londynie odmawiał zgody."
+   }
+  ]
+ },
+ "kwv-koniec-dobrej-koniunktury-w-europie": {
+  "thesis": "Okres dobrej koniunktury prawdopodobnie się skończy, przynajmniej w Europie.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "W czerwcu 2018 r. strefa euro była po mocnym 2017 r., ale wskaźniki koniunktury słabły. Niepokój budziły nowy rząd Włoch i cła USA."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W czerwcu 2018 r. strefa euro po bardzo dobrym 2017 r. zaczynała zwalniać, a groziły jej cła i niepewność we Włoszech."
+   }
+  ]
+ },
+ "kwv-koniec-porozumienia-nuklearnego-mimo-europy": {
+  "thesis": "Jeżeli Iran wznowi badania nad bronią jądrową lub jego konflikt z USA się zaostrzy, porozumienie nuklearne przestanie obowiązywać bez względu na wolę Europy.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2018 r. USA wycofały się z porozumienia nuklearnego. Europa próbowała je ratować, a pierwsza transza amerykańskich sankcji miała wejść w sierpniu."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2018 r. USA po wystąpieniu z porozumienia przywracały sankcje, Europa próbowała je ratować, a Iran nadal deklarował przestrzeganie limitów."
+   }
+  ]
+ },
+ "kwv-kontrofensywa-talibow-po-zblizeniu-z-chinami": {
+  "thesis": "Jeśli Imran Khan zbliży Pakistan do Chin, można się spodziewać nagłego zwrotu w wojnie w Afganistanie z kontrofensywami talibów, a może nawet Państwa Islamskiego.",
+  "rundy": [
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "Imran Khan właśnie wygrał wybory w Pakistanie. W Afganistanie talibowie kontrolowali lub kwestionowali dużą część kraju, a USA realizowały zwiększoną misję i szukały drogi do rozmów."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2018 roku wojna w Afganistanie była w impasie z rosnącą przewagą talibów w terenie, a USA sygnalizowały gotowość do bezpośrednich rozmów z nimi. Państwo Islamskie miało tam ograniczone enklawy."
+   }
+  ]
+ },
+ "kwv-kryzys-poludnia-poglebi-zalamanie-unii": {
+  "thesis": "Kryzysy w Grecji, Włoszech, Hiszpanii i Portugalii będą kulminacją gospodarczego załamania UE i pociągną całą Unię na dno.",
+  "rundy": [
+   {
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "Strefa euro rosła po kryzysie zadłużeniowym, a Grecja zbliżała się do końca programu pomocowego. We Włoszech trwały wybory z silnymi partiami eurosceptycznymi."
+   },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2018 r. gospodarka UE rosła najszybciej od dekady, a Hiszpania i Portugalia wyraźnie się odbudowały. Niepokój budziły wybory we Włoszech."
+   }
+  ]
+ },
+ "kwv-lukaszenka-publicznie-skrytykuje-rosje": {
+  "thesis": "Łukaszenka prawdopodobnie jeszcze publicznie skrytykuje postępowanie Rosji wobec Białorusi.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2018 roku Mińsk i Moskwa spierały się o dostawy surowców i handel żywnością. Łukaszenka wielokrotnie w przeszłości publicznie wypominał Rosji jej postępowanie."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2018 r. Białoruś i Rosja spierały się o ceny surowców i handel, a Łukaszenka wielokrotnie publicznie krytykował Moskwę."
+   }
+  ]
+ },
+ "kwv-lukaszenko-musi-wybrac-strone": {
+  "thesis": "Jeśli Rosja i Zachód będą rywalizować o władzę na Białorusi, Łukaszenka będzie musiał jasno opowiedzieć się po jednej ze stron.",
+  "rundy": [
+   {
+    "prior": 0.22,
+    "priorConfidence": "srednia",
+    "priorContext": "Białoruś była sojusznikiem Rosji, a po wojnie na Ukrainie ostrożnie ocieplała relacje z Zachodem. Łukaszenka od lat uchodził za mistrza balansowania."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2017 r. Białoruś balansowała między Rosją a Zachodem: pozostawała sojusznikiem Moskwy, a jednocześnie poprawiała relacje z UE i USA."
+   }
+  ]
+ },
+ "kwv-macron-poprze-rozszerzone-porozumienie-z-iranem": {
+  "thesis": "Emmanuel Macron prawdopodobnie poparłby nowe, poszerzone porozumienie z Iranem, obejmujące także jego działania w regionie.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec kwietnia 2018 r. Macron w USA proponował uzupełnienie porozumienia z 2015 r. o nowe ustalenia dotyczące rakiet i działań Iranu w regionie. Trump miał wkrótce zdecydować o losie umowy."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "wysoka",
+    "priorContext": "Tuż przed decyzją USA o przyszłości umowy z Iranem Macron odwiedził Waszyngton i mówił o uzupełnieniu jej o kwestie rakiet i działań Iranu w regionie. Teheran odrzucał renegocjację."
+   }
+  ]
+ },
+ "kwv-madryt-uzyje-sily-w-sporze-o-referendum": {
+  "thesis": "Madryt najpewniej użyje siły w sporze o referendum w Katalonii.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "Trybunał Konstytucyjny zawiesił referendum, a 20 września Guardia Civil zatrzymała katalońskich urzędników i przeszukała urzędy. Do Katalonii kierowano dodatkowe siły policyjne."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec września 2017 r. hiszpańska policja przeprowadzała zatrzymania i przeszukania w Katalonii, a rząd centralny zapowiadał, że nie dopuści do referendum."
+   }
+  ]
+ },
+ "kwv-maloprawdopodobny-atak-rosji-na-polske": {
+  "thesis": "Rosja w najbliższym czasie nie zaatakuje bezpośrednio Polski.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2017 r. w Polsce rozmieszczono batalion NATO i wojska USA. Manewry Zapad budziły obawy, ale bezpośredni atak uchodził za bardzo mało prawdopodobny."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Latem 2017 r. przed ćwiczeniami Zapad rosły obawy, ale w Polsce stacjonowały już wojska NATO. Bezpośredni atak Rosji na państwo sojuszu uchodził za bardzo mało prawdopodobny."
+   }
+  ]
+ },
+ "kwv-most-ulatwi-zaopatrywanie-krymu": {
+  "thesis": "Po otwarciu mostu Krymskiego Rosji będzie znacznie łatwiej zaopatrywać Krym.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2018 roku Rosja otworzyła drogową część mostu przez Cieśninę Kerczeńską; ciężarówki i kolej miały ruszyć później. Wcześniej Krym zaopatrywano głównie promami i statkami."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2018 r. otwarto drogową część mostu przez Cieśninę Kerczeńską, a część kolejowa była w budowie. Wcześniej Krym zaopatrywano głównie promami i statkami."
+   }
+  ]
+ },
+ "kwv-nie-bedzie-nowej-jalty": {
+  "thesis": "Nie dojdzie do nowej „Jałty”, czyli porozumienia mocarstw o podziale stref wpływów.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "Wiosną 2018 r. stosunki Zachodu z Rosją były bardzo złe po sprawie Skripala i nowych sankcjach, a USA wchodziły w spór handlowy z Chinami. Obawy przed wielkim układem mocarstw z początku prezydentury Trumpa osłabły."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "srednia",
+    "priorContext": "Wiosną 2018 r. relacje USA z Rosją były bardzo złe, a z Chinami narastał spór handlowy. Formalnego podziału stref wpływów powszechnie nie oczekiwano."
+   }
+  ]
+ },
+ "kwv-niemcy-dotknie-kryzys-gospodarczy": {
+  "thesis": "Niemcy z dużym prawdopodobieństwem dotknie kryzys gospodarczy.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W marcu 2018 r. niemiecka gospodarka rosła mocno przy niskim bezrobociu, a zagrożeniem były zapowiadane przez USA cła. O bliskim kryzysie mówiło niewielu."
+   },
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "Na początku 2018 r. Niemcy notowały silny wzrost i rekordowo niskie bezrobocie. Pojawiały się obawy przed cłami USA, ale kryzysu w bliskim terminie większość prognoz nie zakładała."
+   }
+  ]
+ },
+ "kwv-nowa-jednostka-na-poludniowym-wschodzie-polski": {
+  "thesis": "Przy południowo-wschodniej granicy Polski powstanie nowa jednostka bojowa, być może złożona z jednostek już istniejących.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "srednia",
+    "priorContext": "Polska rozbudowywała wojska obrony terytorialnej i w 2018 r. ogłaszano tworzenie nowej dywizji na wschód od Wisły. Południowo-wschodnia część kraju miała stosunkowo mało wojsk operacyjnych."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2018 r. polskie siły lądowe stacjonowały w dużej części na zachodzie kraju, a po 2014 r. mówiono o przesunięciu potencjału na wschód i tworzono wojska obrony terytorialnej."
+   }
+  ]
+ },
+ "kwv-obrona-baltow-przez-polske-malo-prawdopodobna": {
+  "thesis": "Scenariusz z około 2027 r., w którym Polska i ewentualnie NATO bronią państw bałtyckich i przesmyku suwalskiego przed Rosją, jest bardzo mało prawdopodobny.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "Po 2014 r. NATO rozmieściło grupy bojowe w Polsce i państwach bałtyckich. Gry wojenne o przesmyku suwalskim były częste, ale otwarty atak Rosji na NATO uznawano za mało prawdopodobny."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2018 r. NATO miało wielonarodowe grupy bojowe w Polsce i państwach bałtyckich. Analitycy rozważali scenariusze ataku na przesmyk suwalski, lecz otwartą wojnę uważano za mało prawdopodobną."
+   }
+  ]
+ },
+ "kwv-ocena-bankructwa-rosji-zbyt-pesymistyczna": {
+  "thesis": "Prognoza, że przy niskich cenach surowców i izolacji Rosja zbankrutuje do końca 2017 r., jest zbyt pesymistyczna.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2017 r. Rosja wyszła z recesji, miała ponad 400 mld dolarów rezerw i niski dług publiczny."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2017 r. rosyjska gospodarka wróciła do wzrostu, a bank centralny miał kilkaset miliardów dolarów rezerw."
+   }
+  ]
+ },
+ "kwv-polacy-na-ukrainie-zamiast-amerykanow": {
+  "thesis": "Jeśli dojdzie do sprowokowanej przez USA rosyjskiej inwazji na Ukrainę, wkroczą tam nie amerykańscy, lecz polscy żołnierze.",
+  "rundy": [
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na wschodzie Ukrainy trwał zamrożony konflikt. Polska wspierała Kijów politycznie i nie rozważała wysyłania tam wojsk."
+   },
+   {
+    "prior": 0.04,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2017 roku trwał konflikt w Donbasie. Polska popierała Ukrainę politycznie, a żadne państwo NATO nie deklarowało wysłania wojsk bojowych."
+   }
+  ]
+ },
+ "kwv-polska-i-inni-bez-paktu-migracyjnego": {
+  "thesis": "Polska, Włochy, Szwajcaria i Japonia prawdopodobnie też nie podpiszą paktu migracyjnego ONZ.",
+  "rundy": [
+   {
+    "prior": 0.45,
+    "priorConfidence": "srednia",
+    "priorContext": "W listopadzie 2018 r. kilka państw zapowiedziało, że nie przyjmie paktu migracyjnego ONZ, a w Polsce, Włoszech i Szwajcarii trwała krytyczna debata. Stanowisko Japonii nie było szeroko dyskutowane."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "W listopadzie 2018 r. USA, Węgry, Austria i kilka innych państw odrzuciły pakt, Polska ogłosiła sprzeciw, Włochy i Szwajcaria odkładały decyzję. Japonia nie deklarowała wycofania się."
+   }
+  ]
+ },
+ "kwv-porozumienie-usa-chiny-korea-tajwan": {
+  "thesis": "USA i Chiny prędzej czy później zawrą porozumienie w sprawie Korei i Tajwanu.",
+  "rundy": [
+   {
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "W połowie 2017 r. relacje USA–Chiny były napięte wokół północnokoreańskich testów rakietowych i handlu. Nie toczyły się rozmowy o całościowym porozumieniu obejmującym Koreę i Tajwan, a USA podtrzymywały zobowiązania wobec Tajpej i Seulu."
+   },
+   {
+    "prior": 0.04,
+    "priorConfidence": "srednia",
+    "priorContext": "Latem 2017 r. Korea Północna testowała rakiety międzykontynentalne, a Trump naciskał na Chiny. Poważni eksperci nie spodziewali się układu, w którym USA oddałyby cokolwiek w sprawie Tajwanu."
+   }
+  ]
+ },
+ "kwv-porozumienie-usa-rosja-malo-prawdopodobne": {
+  "thesis": "Administracji Trumpa trudno będzie porozumieć się z Rosją i do porozumienia może w ogóle nie dojść.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Kongres przytłaczającą większością przyjął nowe sankcje wobec Rosji, które Trump podpisał z niechęcią. Trwało śledztwo specjalnego prokuratora, a obie strony wydalały dyplomatów i zamykały placówki."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2017 roku Kongres niemal jednomyślnie przyjął nowe sankcje na Rosję, a Moskwa nakazała zmniejszyć personel amerykańskich placówek. Śledztwo w sprawie kontaktów otoczenia Trumpa z Rosją trwało."
+   }
+  ]
+ },
+ "kwv-prokuratura-wzmocni-katalonski-separatyzm": {
+  "thesis": "Po ostrych działaniach hiszpańskich władz wobec katalońskich burmistrzów wola separatyzmu w Katalonii z pewnością wzrośnie.",
+  "rundy": [
+   {
+    "prior": 0.7,
+    "priorConfidence": "srednia",
+    "priorContext": "Władze hiszpańskie groziły burmistrzom popierającym referendum odpowiedzialnością karną. Sondaże pokazywały podzieloną Katalonię."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "srednia",
+    "priorContext": "We wrześniu 2017 r. prokuratura wezwała burmistrzów popierających referendum. Sondaże katalońskie pokazywały wówczas poparcie dla niepodległości nieco poniżej połowy."
+   }
+  ]
+ },
+ "kwv-protesty-przeciw-wojsku-w-pakistanie": {
+  "thesis": "Jeśli Imran Khan wybierze współpracę z Chinami, można się spodziewać protestów przeciw roli wojska w polityce, oskarżających go o bycie marionetką junty.",
+  "rundy": [
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "Przegrane partie zarzucały wojsku manipulowanie wyborami na rzecz Khana. Od początku 2018 r. działał ruch Pasztunów PTM otwarcie krytykujący armię."
+   },
+   {
+    "prior": 0.65,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2018 roku przegrane partie oskarżały armię o ingerencję w wybory na korzyść Imrana Khana. Zapowiadały protesty, choć wojsko miało w Pakistanie bardzo silną pozycję."
+   }
+  ]
+ },
+ "kwv-puigdemont-w-areszcie-do-orzeczenia": {
+  "thesis": "Niemcy zatrzymają Puigdemonta w areszcie do wydania sądowego orzeczenia w sprawie ekstradycji.",
+  "rundy": [
+   {
+    "prior": 0.35,
+    "priorConfidence": "srednia",
+    "priorContext": "Puigdemont został zatrzymany w Niemczech 25 marca na podstawie europejskiego nakazu aresztowania i osadzony w areszcie. Sąd w Szlezwiku-Holsztynie miał rozstrzygnąć o ekstradycji, a zarzut rebelii nie ma prostego odpowiednika w niemieckim prawie."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec marca 2018 r. Puigdemont został zatrzymany w Niemczech na podstawie europejskiego nakazu i trafił do aresztu. O ekstradycji i ewentualnym zwolnieniu miał zdecydować sąd w Szlezwiku."
+   }
+  ]
+ },
+ "kwv-putin-siegnie-po-sile-militarna": {
+  "thesis": "Przyparty do muru pod presją międzynarodową Putin sięgnie po siłę militarną, być może uderzając na Kijów z terytorium Białorusi.",
+  "rundy": [
+   {
+    "prior": 0.15,
+    "priorConfidence": "niska",
+    "priorContext": "W sierpniu 2017 roku trwały przygotowania do ćwiczeń Zapad na Białorusi, które budziły obawy w regionie. Konflikt w Donbasie toczył się w ograniczonej skali i mało kto oczekiwał ataku na Kijów."
+   },
+   {
+    "prior": 0.1,
+    "priorConfidence": "srednia",
+    "priorContext": "W sierpniu 2017 r. przed ćwiczeniami Zapad pojawiały się obawy o rosyjskie wojska na Białorusi. Większość ekspertów nie spodziewała się jednak pełnoskalowego ataku na Kijów."
+   }
+  ]
+ },
+ "kwv-represje-jako-cena-spojnosci-chin": {
+  "thesis": "Chiny przetrwają kryzys lat 20. XXI wieku jako spójne państwo, ale zostanie to okupione ofiarami i bezwzględną polityką wewnętrzną.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "W lutym 2018 r. Xi Jinping umacniał władzę, a w Xinjiangu zaostrzano represje. Chiny rosły szybko, choć mówiono o ryzykach zadłużenia i starzenia się społeczeństwa."
+   },
+   {
+    "prior": 0.91,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2018 r. Chiny były silnie scentralizowane, a Xi Jinping umacniał władzę i kontrolę nad społeczeństwem. Dyskutowano o zadłużeniu i napięciach, lecz rozpadu państwa raczej nie oczekiwano."
+   }
+  ]
+ },
+ "kwv-rosja-nie-przeszkodzi-izraelowi-w-syrii": {
+  "thesis": "Netanjahu najwyraźniej uzgodnił z Putinem, że Rosja nie będzie przeszkadzać w wypieraniu z Syrii sił i bojówek Iranu.",
+  "rundy": [
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "Izrael w maju 2018 r. przeprowadził duże uderzenia na irańskie cele w Syrii bez sprzeciwu Rosji. Trwały rozmowy o wycofaniu sił irańskich z południa kraju przy granicy z Izraelem."
+   },
+   {
+    "prior": 0.35,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku czerwca 2018 roku Izrael bombardował irańskie cele w Syrii, a Rosja na to w praktyce nie reagowała. Mówiono o porozumieniu w sprawie odsunięcia sił irańskich od Golanu, ale Teheran pozostawał sojusznikiem Moskwy w Syrii."
+   }
+  ]
+ },
+ "kwv-rosja-przed-agresja-przejmie-bialorus": {
+  "thesis": "Przed kolejnym agresywnym posunięciem przeciw Ukrainie lub państwom bałtyckim Rosja będzie musiała uzyskać kontrolę nad Białorusią.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W sierpniu 2018 r. Białoruś była sojusznikiem Rosji, lecz Łukaszenka zachowywał pewną samodzielność i nie uznał aneksji Krymu. Obawiano się, że Moskwa będzie dążyć do ściślejszej integracji."
+   },
+   {
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2018 roku Białoruś była sojusznikiem Rosji, lecz zachowywała neutralność w sprawie Ukrainy. Rosja prowadziła działania wobec Ukrainy od 2014 roku z własnego terytorium."
+   }
+  ]
+ },
+ "kwv-rosja-usa-unikna-oficjalnego-starcia": {
+  "thesis": "W razie konfliktu na Ukrainie Rosja i USA raczej nie dopuszczą do otwartego, oficjalnego starcia i ograniczą się do ograniczonej wojny hybrydowej.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2018 r. wojna w Donbasie tliła się, a Rosja zaprzeczała udziałowi regularnych wojsk. USA wspierały Ukrainę sprzętem i szkoleniem, bez zapowiedzi własnego udziału w walkach."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na Donbasie od 2014 r. trwał konflikt z ukrytym udziałem Rosji, a USA wspierały Ukrainę szkoleniem i sprzętem bez udziału w walkach. Mocarstwa jądrowe unikały bezpośredniego starcia."
+   }
+  ]
+ },
+ "kwv-rosja-uzyska-dostep-wojskowy-do-bialorusi": {
+  "thesis": "Następnym ruchem Rosji w regionie będzie podporządkowanie sobie Mińska w sprawie wojskowego dostępu do terytorium Białorusi.",
+  "rundy": [
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "W sierpniu 2018 r. Mińsk od lat odmawiał rosyjskiej bazy lotniczej i balansował między Rosją a Zachodem. Rosło napięcie na Morzu Azowskim."
+   },
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2018 r. Mińsk nie zgodził się na rosyjską bazę lotniczą i podkreślał suwerenność. Napięcie rosło wówczas także na Morzu Azowskim."
+   }
+  ]
+ },
+ "kwv-rosja-zabiega-o-wojska-na-bialorusi": {
+  "thesis": "Jeśli Trump i Putin nie osiągną porozumienia, Rosja będzie zabiegać o obecność wojskową na Białorusi, choćby w postaci baz.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Rosja od kilku lat proponowała bazę lotniczą na Białorusi, a Łukaszenka się opierał. Porozumienie USA–Rosja uchodziło jesienią 2018 r. za mało realne."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Rosja proponowała bazę lotniczą na Białorusi od kilku lat, a Łukaszenka ją odrzucał. Moskwa zwiększała nacisk gospodarczy, a relacje z Zachodem były napięte."
+   }
+  ]
+ },
+ "kwv-rosji-zostaje-malo-czasu-na-rezerwy": {
+  "thesis": "Przy utrzymującej się presji gospodarczej Rosji zostało niewiele czasu, zanim wyczerpie rezerwy finansowe.",
+  "rundy": [
+   {
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "Wiosną 2017 r. rosyjski Fundusz Rezerwowy był na wyczerpaniu, ale pozostawał Fundusz Dobrobytu Narodowego i duże rezerwy banku centralnego. Ceny ropy odbiły, a gospodarka wychodziła z recesji."
+   },
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2017 roku rosyjski Fundusz Rezerwowy się kończył, ale ropa odbiła po porozumieniu OPEC+, a rezerwy banku centralnego sięgały kilkuset miliardów dolarów."
+   }
+  ]
+ },
+ "kwv-rosyjskie-wojska-przy-granicy-z-polska": {
+  "thesis": "Jeśli Łukaszenka ulegnie Kremlowi albo zastąpi go ktoś uległy wobec Moskwy, rosyjskie wojska znajdą się pod polską granicą.",
+  "rundy": [
+   {
+    "prior": 0.65,
+    "priorConfidence": "niska",
+    "priorContext": "Łukaszenka opierał się rosyjskim planom bazy lotniczej i balansował między Moskwą a Zachodem, ale gospodarka i obronność Białorusi silnie zależały od Rosji."
+   },
+   {
+    "prior": 0.65,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2018 r. Rosja naciskała na Białoruś w sprawie integracji i bazy lotniczej, a Mińsk się opierał. Stałych dużych rosyjskich zgrupowań bojowych przy granicy z Polską tam nie było."
+   }
+  ]
+ },
+ "kwv-rzad-nie-odrzuci-roszczen-o-mienie": {
+  "thesis": "Rząd PiS prawdopodobnie nie odważy się twardo odrzucić roszczeń o odszkodowania za mienie żydowskie.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2018 roku trwał kryzys dyplomatyczny z Izraelem i USA wokół ustawy o IPN, a w Kongresie procedowano ustawę 447. Poprzednie rządy unikały jednoznacznych deklaracji w sprawie roszczeń."
+   },
+   {
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "W lutym 2018 r. trwał ostry kryzys z Izraelem i USA wokół ustawy o IPN. Sprawa mienia żydowskiego od lat pozostawała nierozwiązana."
+   }
+  ]
+ },
+ "kwv-sankcje-na-iran-obejma-panstwa-trzecie": {
+  "thesis": "Amerykańskie sankcje wobec Iranu wpłyną także na transakcje prowadzone między innymi państwami.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W listopadzie 2018 r. USA przywróciły sankcje na ropę i banki, a wiele europejskich i azjatyckich firm już wycofywało się z Iranu z obawy przed karami."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po wyjściu z porozumienia nuklearnego USA przywróciły sankcje, także wobec firm z państw trzecich. Wiele europejskich przedsiębiorstw wycofywało się z Iranu, choć UE próbowała je chronić."
+   }
+  ]
+ },
+ "kwv-spojne-chiny-dzieki-rozbiciu-rosji": {
+  "thesis": "Jeśli Chiny zyskają kosztem rozbitej Rosji, przetrwają kryzys lat 20. XXI wieku jako spójne państwo.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "niska",
+    "priorContext": "W 2018 roku Chiny umacniały władzę centralną i Xi Jinping zniósł limit kadencji. Część komentatorów przewidywała jednak poważny kryzys w latach dwudziestych."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "niska",
+    "priorContext": "W lutym 2018 r. Chiny były spójnym państwem pod umacniającą się władzą Xi Jinpinga. Niektórzy analitycy przewidywali jednak wstrząsy w latach 20. z powodu długu i demografii."
+   }
+  ]
+ },
+ "kwv-spor-sojusznikow-o-pomoc-ukrainie": {
+  "thesis": "W razie rosyjskiej inwazji na Ukrainę prawdopodobnie dojdzie do rozdźwięku wśród potencjalnych sojuszników Kijowa, czy mu pomagać.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Po 2014 r. kraje Zachodu różniły się co do dostaw broni dla Ukrainy i sankcji. Niemcy budowały z Rosją Nord Stream 2."
+   },
+   {
+    "prior": 0.6,
+    "priorConfidence": "srednia",
+    "priorContext": "Od 2014 r. Zachód utrzymywał sankcje wobec Rosji, ale państwa różniły się co do ich zakresu i dostaw broni; trwał spór o Nord Stream 2. Ukraina nie miała gwarancji sojuszniczych."
+   }
+  ]
+ },
+ "kwv-spor-wegier-z-ue-o-artykul-7": {
+  "thesis": "Między Węgrami a instytucjami UE dojdzie do walki formalno-prawnej o uruchomienie wobec Węgier procedury z art. 7.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2018 r. Parlament Europejski wezwał do uruchomienia art. 7 wobec Węgier, a rząd w Budapeszcie zakwestionował sposób liczenia głosów i zapowiedział kroki prawne."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2018 r. Parlament Europejski uruchomił wobec Węgier procedurę z art. 7. Rząd w Budapeszcie kwestionował ważność głosowania i zapowiadał kroki prawne."
+   }
+  ]
+ },
+ "kwv-spotkanie-trump-kim-maj-2018": {
+  "thesis": "Donald Trump i Kim Dzong Un prawdopodobnie spotkają się w maju 2018 r.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "8 marca ogłoszono, że Trump przyjął zaproszenie Kima i że spotkanie może odbyć się do maja. Miejsce i dokładna data nie były ustalone, a wcześniej miał się odbyć szczyt międzykoreański pod koniec kwietnia."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2018 r. Donald Trump przyjął zaproszenie Kim Dzong Una, a pierwotnie mówiono o spotkaniu do maja. Termin i miejsce nie były ustalone, a sceptycyzm co do szczytu był duży."
+   }
+  ]
+ },
+ "kwv-szczyt-korei-przygotowaniem-do-spotkania-z-trumpem": {
+  "thesis": "Szczyt przywódców obu Korei jest etapem przygotowań do spotkania Kim Dzong Una z Donaldem Trumpem (i do układu Chiny–USA).",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "Na początku maja 2018 r. po szczycie międzykoreańskim spotkanie Trumpa z Kimem było już zapowiedziane, a ustalano miejsce i datę. Stosunki USA–Chiny psuły się na tle handlu."
+   },
+   {
+    "prior": 0.87,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec kwietnia 2018 odbył się szczyt obu Korei, a Trump przyjął wcześniej zaproszenie do spotkania z Kimem, planowanego na maj lub czerwiec. Trwał też spór handlowy USA–Chiny."
+   }
+  ]
+ },
+ "kwv-tajny-uklad-stopniowe-jednoczenie-korei": {
+  "thesis": "USA i Chiny prawdopodobnie zawrą tajny układ, w ramach którego Korea będzie się stopniowo jednoczyć, a proces zakończy się dopiero ze śmiercią Kim Dzong Una.",
+  "rundy": [
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lipcu 2017 r. Korea Północna testowała rakiety międzykontynentalne, a napięcie było bardzo wysokie. Chiny sprzeciwiały się upadkowi reżimu i nic nie wskazywało na plan zjednoczenia."
+   },
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "Latem 2017 roku Korea Północna testowała rakiety międzykontynentalne, a napięcie z USA rosło. Zjednoczenie Korei nie było przedmiotem żadnych poważnych negocjacji."
+   }
+  ]
+ },
+ "kwv-tajwan-pod-kontrole-chin": {
+  "thesis": "Coraz bardziej prawdopodobne jest porozumienie USA–Chiny, w którego ramach Tajwan zostanie poddany Chinom.",
+  "rundy": [
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2018 r. Trump podpisał ustawę zachęcającą do oficjalnych kontaktów z Tajwanem, a USA rozpoczynały spór celny z Chinami. Nic nie wskazywało na gotowość Waszyngtonu do ustępstw w sprawie wyspy."
+   },
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2018 roku zaczynała się wojna handlowa z Chinami, a w marcu podpisano ustawę ułatwiającą oficjalne wizyty na Tajwanie. Nic oficjalnie nie wskazywało na gotowość USA do jego oddania."
+   }
+  ]
+ },
+ "kwv-talibowie-moga-pokonac-usa": {
+  "thesis": "Talibowie mają całkiem spore szanse pokonać USA w Afganistanie jeszcze za życia obecnego pokolenia.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "Wojna trwała od 2001 r., talibowie kontrolowali lub kwestionowali znaczną część kraju. Administracja Trumpa w 2017 r. zwiększyła kontyngent i zaostrzyła naloty."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2018 roku, po 16 latach wojny, talibowie kontrolowali lub kwestionowali znaczną część kraju, a administracja Trumpa zwiększała kontyngent bez terminu wycofania."
+   }
+  ]
+ },
+ "kwv-twardy-brexit-byc-moze-bez-umowy": {
+  "thesis": "Wielka Brytania prawdopodobnie opuści UE w wariancie twardego brexitu, być może nawet bez umowy handlowej.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "srednia",
+    "priorContext": "Na pół roku przed planowanym wyjściem rząd May negocjował z UE na podstawie planu z Chequers, krytykowanego z obu stron. Scenariusz braku umowy był szeroko dyskutowany, a kierunek zapowiadał opuszczenie jednolitego rynku."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "srednia",
+    "priorContext": "W październiku 2018 r. negocjacje utknęły na granicy irlandzkiej, plan z Chequers odrzucono w Salzburgu, a rząd zapowiadał wyjście z jednolitego rynku i unii celnej."
+   }
+  ]
+ },
+ "kwv-ukraina-bedzie-bronic-sie-z-trzech-stron": {
+  "thesis": "Jeśli dojdzie do wojny, a rosyjska armia będzie na Białorusi, Ukraina będzie musiała bronić się z trzech stron: od Krymu, od Donbasu i Rosji oraz od Białorusi.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2018 r. trwała wojna w Donbasie, a Krym był zmilitaryzowany. Białoruś deklarowała, że nie pozwoli użyć swojego terytorium przeciw Ukrainie, lecz była związana sojuszem z Rosją."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2018 r. Rosja kontrolowała Krym i wspierała separatystów w Donbasie. Białoruś była jej sojusznikiem, ale deklarowała, że nie pozwoli na atak na Ukrainę ze swojej ziemi."
+   }
+  ]
+ },
+ "kwv-ukraina-poza-nato-bez-rozwiazania-donbasu": {
+  "thesis": "Ukraina nie wejdzie do NATO, dopóki nie zostanie ostatecznie rozwiązana kwestia Krymu i Donbasu.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2018 roku Ukraina deklarowała dążenie do NATO, ale Sojusz nie dawał jej mapy drogowej. Krym był anektowany, a w Donbasie trwała wojna."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2018 roku Ukraina deklarowała dążenie do NATO, ale przy okupowanym Krymie i wojnie w Donbasie Sojusz nie oferował ścieżki członkostwa."
+   }
+  ]
+ },
+ "kwv-ukraina-przyjmie-pierwsze-uderzenie-i-opozni": {
+  "thesis": "W razie inwazji Rosji na Ukrainę wspieraną przez sojuszników Ukraińcy przyjmą na siebie pierwsze uderzenie i będą opóźniać rosyjskie natarcie.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "Ukraina od 2014 r. walczyła w Donbasie i rozbudowywała armię przy szkoleniowym wsparciu Zachodu."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2018 r. trwał konflikt w Donbasie, a Ukraina odbudowywała armię. Sojusznicy szkolili jej żołnierzy, ale nie mieli zobowiązania, by walczyć w jej obronie."
+   }
+  ]
+ },
+ "kwv-unia-traci-wplywy-po-brexicie": {
+  "thesis": "Po wyjściu Wielkiej Brytanii Unia Europejska straci wpływy budżetowe od jednego z największych płatników.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rząd May właśnie uzgodnił projekt umowy wyjścia, przewidujący rozliczenie finansowe i okres przejściowy. W UE dyskutowano, jak wypełnić lukę po brytyjskiej składce w budżecie po 2020 r."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W listopadzie 2018 roku brexit był wyznaczony na marzec 2019 roku, a Londyn należał do największych płatników netto. W Unii dyskutowano, jak wypełnić lukę w nowym budżecie."
+   }
+  ]
+ },
+ "kwv-unia-wroci-do-izolowania-iranu": {
+  "thesis": "Jeśli Iran sam przestanie przestrzegać porozumienia nuklearnego, UE wróci do polityki izolowania Iranu.",
+  "rundy": [
+   {
+    "prior": 0.65,
+    "priorConfidence": "srednia",
+    "priorContext": "USA wystąpiły z porozumienia nuklearnego w maju 2018 r. i przywracały sankcje. UE broniła umowy i szukała sposobów utrzymania handlu z Iranem."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "srednia",
+    "priorContext": "Latem 2018 r., po wyjściu USA z porozumienia nuklearnego, UE starała się je ratować i chronić handel z Iranem. Iran wciąż wypełniał swoje zobowiązania."
+   }
+  ]
+ },
+ "kwv-unie-czeka-kryzys-gospodarczy": {
+  "thesis": "Unię Europejską czeka niemal nieuchronny kryzys gospodarczy, wywołany przez kryzysy w Grecji, Włoszech, Hiszpanii i Portugalii, z którego Unia się nie podniesie i prawdopodobnie się rozpadnie.",
+  "rundy": [
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2018 r. strefa euro rosła najszybciej od dekady, choć Włochy czekały niepewne wybory. Rozpad UE uchodził za scenariusz skrajny."
+   },
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2018 roku strefa euro rosła w najszybszym tempie od lat, choć zadłużenie Grecji i Włoch pozostawało wysokie, a we Włoszech zbliżały się wybory z silnymi partiami eurosceptycznymi."
+   }
+  ]
+ },
+ "kwv-usa-i-ue-wznowia-rozmowy-handlowe": {
+  "thesis": "Należy się spodziewać, że USA i UE w najbliższym czasie wznowią rozmowy o umowie handlowej.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Kilka dni wcześniej Trump i Juncker ogłosili w Waszyngtonie rozejm handlowy i powołanie grupy roboczej do rozmów o obniżeniu ceł."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "Kilka dni wcześniej Trump i Juncker ogłosili rozejm handlowy i zapowiedzieli rozmowy o obniżeniu ceł na towary przemysłowe."
+   }
+  ]
+ },
+ "kwv-usa-nie-podpisza-paktu-migracyjnego": {
+  "thesis": "USA nie podpiszą Światowego Paktu w sprawie Migracji.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Administracja Trumpa wycofała się z negocjacji paktu migracyjnego w 2017 roku. Jesienią 2018 roku kolejne państwa zapowiadały, że go nie przyjmą."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Administracja Trumpa w grudniu 2017 r. wycofała się z negocjacji paktu i zapowiadała, że go nie przyjmie."
+   }
+  ]
+ },
+ "kwv-usa-nie-zaatakuja-korei-polnocnej": {
+  "thesis": "Wojna USA z Koreą Północną nie wybuchnie, bo to być może nuklearna puszka Pandory, której nikt nie będzie chciał otworzyć.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2017 r. Korea Północna przeprowadziła szósty test jądrowy, a Trump groził jej całkowitym zniszczeniem. Większość ekspertów uważała wojnę za mało prawdopodobną ze względu na jej koszty."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2017 roku Korea Północna przeprowadziła szóstą próbę jądrową i testy rakiet, a Trump i Kim wymieniali groźby. Większość analityków uważała wojnę za mało prawdopodobną, choć ryzyko oceniano wyżej niż zwykle."
+   }
+  ]
+ },
+ "kwv-usa-przeciagaja-chiny-przeciw-rosji": {
+  "thesis": "Waszyngton spróbuje „odwrócić” Pekin, czyli przeciągnąć Chiny na swoją stronę.",
+  "rundy": [
+   {
+    "prior": 0.07,
+    "priorConfidence": "srednia",
+    "priorContext": "USA nakładały cła na chińskie towary, a strategia bezpieczeństwa i obrony z przełomu 2017 i 2018 r. nazywała Chiny rywalem. Konsensus w Waszyngtonie przesuwał się ku twardej polityce wobec Pekinu."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2018 roku USA nakładały cła na chińskie towary, a nowe dokumenty strategiczne nazywały Chiny rywalem. Niektórzy komentatorzy wciąż liczyli na wielką umowę przywódców."
+   }
+  ]
+ },
+ "kwv-usa-rozstrzygna-handel-z-unia": {
+  "thesis": "Po porozumieniu z Kanadą i Meksykiem następną dużą sprawą, którą USA definitywnie załatwią, będzie prawdopodobnie umowa handlowa z UE.",
+  "rundy": [
+   {
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po zawarciu USMCA Waszyngton prowadził wojnę celną z Chinami. Z UE uzgodniono w lipcu rozejm i wstępne rozmowy, ale spierano się o zakres, zwłaszcza o rolnictwo."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku listopada 2018 roku uzgodniono już nową umowę z Meksykiem i Kanadą. Z UE obowiązywał rozejm z lipca, ale formalne negocjacje jeszcze się nie zaczęły, a głównym frontem były Chiny."
+   }
+  ]
+ },
+ "kwv-wegry-moga-wypasc-z-ue-i-nato": {
+  "thesis": "Jeśli wyjdzie na jaw, że Węgry grają na rzecz większych państw, to przy najmniejszym błędzie UE i NATO wykluczą je ze swoich struktur.",
+  "rundy": [
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "Jesienią 2018 r. Parlament Europejski wszczął wobec Węgier procedurę z art. 7. Ani UE, ani NATO nie mają trybu usunięcia państwa członkowskiego."
+   },
+   {
+    "prior": 0.01,
+    "priorConfidence": "wysoka",
+    "priorContext": "Węgry były w ostrym sporze z instytucjami UE i utrzymywały bliskie relacje z Rosją. Ani traktaty unijne, ani traktat waszyngtoński nie przewidują usunięcia państwa."
+   }
+  ]
+ },
+ "kwv-wiecej-starc-w-kaszmirze": {
+  "thesis": "Jeśli Imran Khan postawi na współpracę z Chinami, można się spodziewać częstszych starć między żołnierzami Pakistanu i Indii w Kaszmirze.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2017 i w pierwszej połowie 2018 r. na Linii Kontroli doszło do rekordowej liczby naruszeń zawieszenia broni. W maju 2018 r. armie obu państw uzgodniły powrót do rozejmu z 2003 r."
+   },
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "Pod koniec lipca 2018 roku Imran Khan wygrał wybory i deklarował zarówno bliskość z Chinami, jak i gotowość do rozmów z Indiami. Wymiany ognia w Kaszmirze były częste, a w Indiach zbliżały się wybory."
+   }
+  ]
+ },
+ "kwv-wlochy-opuszcza-ue-z-przyczyn-gospodarczych": {
+  "thesis": "Jeśli dotychczasowe tendencje się utrzymają, Włochy z dużym prawdopodobieństwem opuszczą UE z przyczyn gospodarczych.",
+  "rundy": [
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "Jesienią 2018 roku rząd Ligi i Ruchu Pięciu Gwiazd spierał się z Komisją Europejską o deficyt, a rentowności obligacji rosły. Koalicja nie miała w programie wyjścia z Unii."
+   },
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "Jesienią 2018 rząd Ligi i Ruchu Pięciu Gwiazd szedł na spór z Brukselą o deficyt, ale deklarował, że nie zamierza opuszczać UE ani strefy euro."
+   }
+  ]
+ },
+ "kwv-wojna-domowa-w-somalii-potrwa": {
+  "thesis": "Wojna domowa w Somalii nie zakończy się rychło.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W listopadzie 2017 r., niedługo po wielkim zamachu w Mogadiszu, Asz-Szabab kontrolował znaczne obszary kraju, a rząd zależał od wojsk Unii Afrykańskiej."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Somalia od początku lat 90. była w stanie wojny; Al-Szabab kontrolował duże obszary, a w październiku 2017 dokonał w Mogadiszu bardzo krwawego zamachu."
+   }
+  ]
+ },
+ "kwv-wojna-rosji-z-usa-skrajnie-nieprawdopodobna": {
+  "thesis": "W układzie sił z 2018 r. wojna Rosji ze Stanami Zjednoczonymi jest skrajnie mało prawdopodobna.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2018 roku relacje były napięte z powodu sankcji, Ukrainy i Syrii. Bezpośrednią wojnę mocarstw jądrowych uważano jednak za skrajnie mało prawdopodobną."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2018 r. relacje Rosji i USA były bardzo napięte, z sankcjami i oskarżeniami o ingerencję, ale bezpośrednia wojna była powszechnie uważana za skrajnie mało prawdopodobną."
+   }
+  ]
+ },
+ "kwv-wsparcie-sojusznikow-chroni-ukraine-przed-porazka": {
+  "thesis": "Jeśli Ukraina będzie miała wsparcie Polski, Rumunii, USA i zapewne Wielkiej Brytanii, jej porażka w wojnie z Rosją jest bardzo mało prawdopodobna.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "W marcu 2018 r. armia ukraińska była wzmocniona po 2014 r., ale wciąż wyraźnie słabsza od rosyjskiej. USA właśnie zgodziły się sprzedać jej pociski Javelin."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "niska",
+    "priorContext": "Ukraina rozbudowała armię po 2014 r., ale Rosja miała dużą przewagę. Zachód dostarczał szkolenia i ograniczony sprzęt."
+   }
+  ]
+ },
+ "kwv-wybory-w-pakistanie-15-lipca": {
+  "thesis": "Wybory parlamentarne w Pakistanie odbędą się 15 lipca 2018 r.",
+  "rundy": [
+   {
+    "prior": 0.12,
+    "priorConfidence": "wysoka",
+    "priorContext": "Kadencja Zgromadzenia Narodowego upływała z końcem maja 2018 r., a wybory miały się odbyć w konstytucyjnym terminie później tego lata. Trwały spory o wytyczenie okręgów po spisie, a daty głosowania nie ogłoszono."
+   },
+   {
+    "prior": 0.4,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2018 roku kadencja Zgromadzenia Narodowego Pakistanu dobiegała końca w połowie roku, a konstytucja wymagała wyborów w określonym terminie po jej upływie. Oficjalnej daty jeszcze nie było."
+   }
+  ]
+ },
+ "kwv-zapad-2017-grozba-zamiast-wojny": {
+  "thesis": "W czasie ćwiczeń Zapad 2017 Rosja raczej poprzestanie na zasugerowaniu groźby i nie rozpocznie otwartej wojny.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Przed ćwiczeniami Zapad 2017 w Polsce, krajach bałtyckich i na Ukrainie wyrażano obawy o ich charakter. Większość analityków nie spodziewała się jednak otwartego konfliktu."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Przed wrześniowymi ćwiczeniami Zapad 2017 pojawiały się obawy, że Rosja użyje ich jako przykrywki. Większość analityków nie spodziewała się otwartych działań zbrojnych."
+   }
+  ]
+ },
+ "kwv-zapad-2017-liczne-wojska-na-bialorusi": {
+  "thesis": "Na ćwiczenia Zapad 2017 trafią na Białoruś olbrzymie ilości sprzętu wojskowego i żołnierzy, bo wszystko wskazuje, że doniesienia o nich są prawdziwe.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "Przed wrześniowymi ćwiczeniami Zapad 2017 Mińsk i Moskwa deklarowały około 12,7 tys. uczestników. Media i politycy z regionu ostrzegali, opierając się m.in. na zamówieniach tysięcy wagonów, że skala może być znacznie większa."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec sierpnia 2017 roku Rosja i Białoruś zapowiadały ćwiczenia z około 12,7 tys. uczestników. Na Zachodzie i Ukrainie ostrzegano, że faktyczna skala może być wielokrotnie większa."
+   }
+  ]
+ },
+ "kwv-zapad-test-logistyki-poza-krajem": {
+  "thesis": "We wrześniu 2017 r. w ramach manewrów Zapad Rosjanie będą budować, zabezpieczać i testować zdolności logistyczne armii potrzebne do działań na obcym terenie.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2017 r. tuż przed rozpoczęciem ćwiczeń Zapad-2017 zapowiadano duże przerzuty wojsk i sprzętu, w tym na Białoruś."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Manewry Zapad 2017 w Rosji i na Białorusi były zapowiedziane na wrzesień; spodziewano się dużego przerzutu wojsk, także koleją na Białoruś."
+   }
+  ]
+ },
+ "kwv-zblizenie-z-chinami-rozbudzi-separatyzm-beludzow": {
+  "thesis": "Jeśli Pakistan pod rządami Khana pójdzie w stronę Chin, można się spodziewać protestów i narastania separatystycznych nastrojów wśród Beludżów.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Khan wygrał wybory w lipcu 2018 r. Pakistan był mocno związany z Chinami przez korytarz CPEC, a w Beludżystanie od lat trwała rebelia i niezadowolenie wokół Gwadaru."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2018 r. Imran Khan wygrał wybory, a w Beludżystanie od lat działali separatyści sprzeciwiający się m.in. chińskim inwestycjom w Gwadarze."
+   }
+  ]
+ },
+ "kwv-zjednoczenie-korei-po-porozumieniu-mocarstw": {
+  "thesis": "W ramach porozumienia USA z Chinami rozpocznie się zjednoczenie i demilitaryzacja Korei.",
+  "rundy": [
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wiosną 2018 r. przywódcy Korei ogłosili w Panmundżomie cel pokoju i denuklearyzacji. Zjednoczenia w bliskim czasie nikt poważnie nie zapowiadał."
+   },
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po szczycie przywódców obu Korei w kwietniu 2018 r. czekano na spotkanie Trump–Kim. Panował optymizm co do rozmów, lecz szybkiego zjednoczenia nie oczekiwano."
+   }
+  ]
+ },
+ "kwv-zwyciestwo-niepodleglosci-w-referendum-katalonskim": {
+  "thesis": "W referendum w Katalonii 1 października 2017 r. zwycięży opcja niepodległościowa.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Referendum uznano w Hiszpanii za nielegalne, a partie unionistyczne wzywały do niegłosowania. Sondaże wskazywały, że wśród chętnych do udziału zdecydowanie przeważają zwolennicy niepodległości."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Dzień przed głosowaniem Madryt uznawał referendum za nielegalne i próbował je udaremnić. Przeciwnicy niepodległości w większości zapowiadali, że nie wezmą udziału."
    }
   ]
  }

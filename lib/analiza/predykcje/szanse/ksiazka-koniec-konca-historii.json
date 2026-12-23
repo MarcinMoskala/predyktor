@@ -315,32 +315,32 @@
   ]
  },
  "jb-kk-druk-pieniadza-wywola-wielka-inflacje": {
-  "thesis": "Finansowanie ratowania gospodarki drukiem pieniądza powinno zgodnie z doświadczeniem zamienić się w wielką inflację.",
+  "thesis": "Dodruk pieniądza finansujący amerykańskie ratowanie gospodarki powinien, jak uczy doświadczenie, skończyć się wielką inflacją.",
   "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "Fed skupował aktywa na ogromną skalę, a rząd wypłacił biliony dolarów pomocy. Inflacja była poniżej 2%, a większość ekonomistów nie spodziewała się jej gwałtownego wzrostu."
+   },
    {
     "prior": 0.2,
     "priorConfidence": "srednia",
-    "priorContext": "Jesienią 2020 r. banki centralne masowo skupowały aktywa, a inflacja w większości krajów rozwiniętych była niska i prognozy przewidywały, że taka pozostanie."
-   },
-   {
-    "prior": 0.45,
-    "priorConfidence": "srednia",
-    "priorContext": "Jesienią 2020 r. banki centralne masowo skupowały obligacje, a rządy wydawały na walkę ze skutkami pandemii. Większość ekonomistów i rynki oczekiwały niskiej inflacji, choć część ostrzegała przed jej wzrostem."
+    "priorContext": "W listopadzie 2020 roku inflacja w USA była nieco powyżej 1 procent mimo ogromnych programów pomocowych. Fed i większość prognostów spodziewali się, że przez kilka lat pozostanie umiarkowana."
    }
   ]
  },
  "jb-kk-dualizm-na-labie-blokuje-zmiane": {
-  "thesis": "Bez złamania „dualizmu na Łabie” położenie Polski się nie zmieni, a jej obywatele będą dalej wyjeżdżać z kraju w poszukiwaniu sukcesu życiowego lub bezpieczeństwa.",
+  "thesis": "Bez przełamania „dualizmu na Łabie”, czyli gospodarczej zależności od Zachodu, położenie Polski się nie zmieni, a jej obywatele będą dalej wyjeżdżać z kraju za sukcesem życiowym lub bezpieczeństwem.",
   "rundy": [
    {
-    "prior": 0.2,
+    "prior": 0.25,
     "priorConfidence": "srednia",
-    "priorContext": "W 2017 r. Polska rozwijała się szybko, a bezrobocie było najniższe od lat. Po brytyjskim referendum coraz częściej mówiono o powrotach emigrantów, choć różnica płac wobec Zachodu pozostawała duża."
+    "priorContext": "Polska gospodarka silnie zależała od rynków i kapitału z Zachodu, a za granicą przebywało ponad 2 mln obywateli. Bezrobocie było wtedy bardzo niskie, a do kraju licznie przyjeżdżali pracownicy z Ukrainy."
    },
    {
-    "prior": 0.2,
+    "prior": 0.15,
     "priorConfidence": "srednia",
-    "priorContext": "W 2017 r. polska gospodarka rosła szybko, bezrobocie było najniższe od lat, a po referendum brexitowym mówiono o powrotach emigrantów."
+    "priorContext": "Jesienią 2017 roku polska gospodarka rosła w tempie bliskim 5 procent, a pracodawcy narzekali na brak rąk do pracy. Jednocześnie wielu Polaków nadal pracowało za granicą."
    }
   ]
  },
@@ -555,32 +555,32 @@
   ]
  },
  "jb-kk-miejsca-rywalizacji-o-przeplywy": {
-  "thesis": "Miejscami rywalizacji o przepływy strategiczne będą m.in. Khorgos, Gwadar, Malakka, Ormuz, Morze Południowochińskie, Azja Środkowa oraz porty i węzły europejskie, jak Pireus, Duisburg, Gdańsk i Małaszewicze.",
+  "thesis": "Rywalizacja o przepływy handlowe będzie się toczyć o porty, cieśniny i lądowe węzły od Azji po Europę, w tym o Gdańsk i Małaszewicze.",
   "rundy": [
+   {
+    "prior": 0.87,
+    "priorConfidence": "srednia",
+    "priorContext": "Trwała wojna handlowa USA–Chiny, a Chiny rozwijały Pas i Szlak, inwestując m.in. w porty w Gwadarze i Pireusie. Przez Małaszewicze szła duża część kolejowych przewozów z Chin do UE."
+   },
    {
     "prior": 0.85,
     "priorConfidence": "srednia",
-    "priorContext": "W 2019 r. spory toczyły się o Morze Południowochińskie i Ormuz, a chińskie inwestycje w Gwadarze, Pireusie i na szlakach lądowych budziły zainteresowanie i obawy Zachodu."
-   },
-   {
-    "prior": 0.88,
-    "priorConfidence": "srednia",
-    "priorContext": "We wrześniu 2019 r. spory dotyczyły już Ormuzu, Morza Południowochińskiego i chińskich inwestycji w portach, m.in. w Pireusie i Gwadarze."
+    "priorContext": "We wrześniu 2019 roku Pas i Szlak budził spory o porty i koleje, a w Zatoce Ormuz dochodziło do incydentów. Polska była punktem wejścia kolejowego z Chin do UE."
    }
   ]
  },
  "jb-kk-mocarstwa-morskie-z-rosja-przeciw-chinom": {
-  "thesis": "Jeśli chiński szlak lądowy będzie powstawał, a Chiny wcześniej się nie wywrócą, mocarstwa morskie sprzymierzą się z Rosją, by zablokować Chiny.",
+  "thesis": "Jeśli chiński szlak lądowy będzie powstawał, a Chiny wcześniej się nie załamią, mocarstwa morskie sprzymierzą się z Rosją, by zablokować Chiny.",
   "rundy": [
    {
-    "prior": 0.06,
-    "priorConfidence": "srednia",
-    "priorContext": "W grudniu 2015 r. na Rosję nałożone były zachodnie sankcje, a Kreml zacieśniał relacje z Chinami, które rozwijały projekt Pasa i Szlaku."
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny ogłosiły inicjatywę Pasa i Szlaku, a Zachód utrzymywał sankcje wobec Rosji po aneksji Krymu. Moskwa w tym czasie zacieśniała współpracę z Pekinem."
    },
    {
-    "prior": 0.04,
-    "priorConfidence": "wysoka",
-    "priorContext": "Pod koniec 2015 r. obowiązywały sankcje za aneksję Krymu, a Rosja zacieśniała relacje z Chinami, które ogłosiły inicjatywę Nowego Jedwabnego Szlaku."
+    "prior": 0.07,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2015 roku Zachód utrzymywał sankcje na Rosję za Ukrainę, a Moskwa zacieśniała stosunki z Pekinem. Chiny rozwijały projekt Pasa i Szlaku."
    }
   ]
  },

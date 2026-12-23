@@ -13,6 +13,7 @@
                                            w publicznym repozytorium, bo to cudze utwory
   lib/analiza/ksiazki/<id>.json          – metadane książek analizowanych w całości (scripts/ksiazka.py)
   lib/analiza/predykcje/ksiazki/<id>.json – ich predykcje; należą i do autora, i do książki (bookIds)
+  lib/analiza/predykcje/powtorzenia.json – „lacz”: ta sama prognoza w dwóch materiałach (liczy się raz); „rozdziel”: tezy mylnie uznane za tę samą
   lib/analiza/zrodla-glowne.json         – kanały, blogi i redakcje: nazwa, rodzaj, adres i warianty nazwy wydawcy; `autor` mają
                                            tylko te, które w całości prowadzi jeden analityk, i tylko one trafiają na listę źródeł
   lib/analiza/spis.json                  – ile materiałów z kanałów i blogów jeszcze nie przeczytano (scripts/spis.py)
@@ -645,6 +646,7 @@ def build():
         pr["firstDate"] = statements[pr["statementIds"][0]]["date"]
         pr["lastDate"] = statements[pr["statementIds"][-1]]["date"]
     predictions.sort(key=lambda pr: (pr["person"], pr["firstDate"] or ""))
+    polacz_powtorzenia(predictions, load_json(AN / "predykcje" / "powtorzenia.json", {}))
 
     for s in statements.values():
         s["clarityScore"] = statement_clarity(s)
@@ -873,16 +875,41 @@ def advantage(units):
     return hit - exp, hit, exp
 
 
+def polacz_powtorzenia(predictions, pary):
+    """sameAs każdej powtórzonej tezy wskazuje na najwcześniejszą z tej samej grupy, także gdy połączono je łańcuchem."""
+    wg, grupa = {p["id"]: p for p in predictions}, {}
+
+    def korzen(i):
+        while grupa.get(i, i) != i:
+            i = grupa[i]
+        return i
+
+    rozne = {frozenset(x["tezy"]) for x in pary.get("rozdziel", [])}
+    for a, b in [*((p["id"], p.get("sameAs")) for p in predictions), *((k, x["taSama"]) for k, x in pary.get("lacz", {}).items())]:
+        if a in wg and b in wg and frozenset((a, b)) not in rozne:
+            grupa[korzen(a)] = korzen(b)
+    czlonkowie = {}
+    for p in predictions:
+        czlonkowie.setdefault(korzen(p["id"]), []).append(p)
+    for g in czlonkowie.values():
+        pierwsza = min(g, key=lambda p: p["firstDate"] or "9999")
+        for p in g:
+            p.pop("sameAs", None)
+            if p is not pierwsza:
+                p["sameAs"] = pierwsza["id"]
+
+
 def bez_powtorzen(preds):
-    """Ta sama teza w książce i we wcześniejszym (lub późniejszym) materiale autora liczy się raz: z datą i tłem pierwszej wypowiedzi."""
-    wg = {p["id"]: p for p in preds}
-    liczy = lambda p: p["outcome"] in OUTCOME_Y and p.get("prior") is not None
-    pomin = set()
-    for p in preds:
-        q = wg.get(p.get("sameAs"))
-        if q and liczy(p) and liczy(q):
-            pomin.add(max((p, q), key=lambda x: x["firstDate"] or "9999")["id"])
-    return [p for p in preds if p["id"] not in pomin]
+    """Ta sama teza w książce i w innym materiale autora liczy się raz: z datą i tłem pierwszej wypowiedzi, którą da się rozliczyć."""
+    liczone, wynik = set(), []
+    for p in sorted(preds, key=lambda p: p["firstDate"] or "9999"):
+        if p["outcome"] in OUTCOME_Y and p.get("prior") is not None:
+            pierwsza = p.get("sameAs") or p["id"]
+            if pierwsza in liczone:
+                continue
+            liczone.add(pierwsza)
+        wynik.append(p)
+    return wynik
 
 
 def materialy_z_losu(osoba):
