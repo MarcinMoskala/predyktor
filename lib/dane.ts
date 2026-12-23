@@ -38,6 +38,8 @@ export interface Prediction {
   /** Co analityk mówił o tej tezie później (cytaty); nie wpływa na wynik. */
   later?: { stance: "podtrzymuje" | "precyzuje" | "zmienil" | "przyznaje-blad"; summary: string; quotes: { date: string; quote: string; source: string; url: string }[] };
   outcomeBeforeCorrection?: Outcome; correction?: { date: string; reason: string; recheck?: boolean };
+  /** Data, kiedy osoba nieznająca autora sprawdziła ocenę w niezależnym źródle. */
+  verified?: string;
   /** Szansa tezy w oczach dobrze poinformowanego obserwatora w dniu pierwszej wypowiedzi. */
   /** priorBlind: oszacowana osobno, bez znajomości wyniku. */
   priorBlind?: boolean;

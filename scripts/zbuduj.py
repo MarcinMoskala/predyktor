@@ -552,6 +552,9 @@ def build():
             for pid in g["predykcje"]:
                 scen[pid] = {"id": f"{books[bid]['prefiks']}-{g['id']}", "label": g["opis"], "size": len(g["predykcje"])}
     szanse, bez_szansy = szanse_osobno.wszystkie(), []
+    weryfikacje = {}
+    for f in sorted((AN / "predykcje" / "weryfikacje").glob("*.json")):
+        weryfikacje.update(load_json(f))
     for pr in predictions:
         pr["question"] = pr["title"]
         b = blind.get(pr["id"])
@@ -621,6 +624,17 @@ def build():
                 if (k.get("przyczyny") or {}).get("ocena") in ("trafne", "czesciowo", "bledne"):
                     pr["audit"]["causes"] = {"verdict": k["przyczyny"]["ocena"], "note": k["przyczyny"]["opis"]}
             pr["correction"] = {"date": k["date"], "reason": k["reason"], **({"recheck": True} if k.get("zrodlo") == "kontrola" else {})}
+        # Weryfikacja: osoba, która nie zna autora, otworzyła źródła oceny i dołożyła niezależne. Obowiązuje, dopóki teza i ocena się nie zmienią.
+        v = weryfikacje.get(pr["id"])
+        if v and (v["teza"], v["ocena"]) == (pr.get("thesis"), pr["outcome"]):
+            fakty = pr.setdefault("audit", {"date": v["data"], "facts": []})["facts"]
+            if not fakty:  # inaczej nowe fakty zasłoniłyby na stronie dotychczasowe źródła
+                fakty += [{"fact": e["title"], "date": None, "title": "źródło", "url": e["url"]} for e in pr.get("evidence", [])]
+            znane = {f["url"] for f in fakty}
+            fakty += [{"fact": f["fakt"], "date": f.get("data"), "title": f.get("title"), "url": f["url"]} for f in v["fakty"] if f["url"] not in znane]
+            znane = {e.get("url") for e in pr.get("evidence", [])}
+            pr["evidence"] = pr.get("evidence", []) + [{"title": f["title"], "url": f["url"]} for f in v["fakty"] if f["url"] not in znane]
+            pr["verified"] = v["data"]
     for pr in predictions:
         if pr.get("prior") is not None:
             pr["priorRaw"], pr["prior"] = pr["prior"], popraw_szanse(pr["prior"])

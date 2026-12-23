@@ -39,3 +39,15 @@ Każdy tekst ma 3–5 zdań. Każdy fakt pochodzi z uzasadnienia albo z otwartej
 ```
 
 `przedtem` tylko wtedy, gdy spór zmienił ocenę. Strona pokazuje spór, dopóki `teza` i `ocena` zgadzają się z obecnymi. Po ich zmianie trzeba go napisać od nowa.
+
+## Weryfikacja w niezależnych źródłach
+
+Osobny krok po sporze, zaczynany od ocen opartych na jednym źródle i od prognoz nierozstrzygalnych z braku danych.
+
+1. Osoba, która nie zna autora ani sporu, otwiera wszystkie podane źródła i sprawdza, czy podają ten fakt, tę liczbę i tę datę.
+2. Szuka co najmniej jednego źródła z innej domeny, najlepiej danych pierwotnych. Przedruk tej samej depeszy nie jest niezależny.
+3. Szuka faktu przeciwnego, tak samo przy trafieniach i pudłach.
+4. Gdy fakty dają inną ocenę albo w uzasadnieniu jest błąd, sprawę rozstrzyga druga osoba, a zmiana trafia do `korekty.json` razem z nowym sporem.
+5. Potwierdzone oceny dostają wpis w `lib/analiza/predykcje/weryfikacje/<osoba>.json`: `{"<id>": {"teza", "ocena", "data", "fakty": [{"fakt", "data", "title", "url"}]}}`. Obowiązuje, dopóki teza i ocena się nie zmienią.
+
+Do paczek dokładamy kilka celowo zepsutych ocen, żeby zmierzyć czujność sprawdzających.

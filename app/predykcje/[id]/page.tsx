@@ -112,6 +112,7 @@ export default async function Page({ params }: Props) {
               </ul>
             </>
           )}
+          {p.verified && <p className="pk-fine">Sprawdzone jeszcze raz w niezależnym źródle: {dateLabel(p.verified)}. Sprawdzający nie wiedział, kto jest autorem prognozy.</p>}
         </section>
         <section className="pk-box">
           <div className="pk-h-row"><h2 className="pk-h3">Parametry</h2>
