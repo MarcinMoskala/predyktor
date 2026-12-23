@@ -15,7 +15,7 @@
   lib/analiza/predykcje/ksiazki/<id>.json – ich predykcje; należą i do autora, i do książki (bookIds)
   lib/analiza/zrodla-glowne.json         – kanały, blogi i redakcje: nazwa, rodzaj, adres i warianty nazwy wydawcy; `autor` mają
                                            tylko te, które w całości prowadzi jeden analityk, i tylko one trafiają na listę źródeł
-  lib/analiza/spis.json                  – ile materiałów znamy ze spisów, a ile z nich przeczytano (scripts/spis.py)
+  lib/analiza/spis.json                  – ile materiałów z kanałów i blogów jeszcze nie przeczytano (scripts/spis.py)
   lib/analiza/konteksty/<osoba>.json     – zapisany kontekst cytatów; z niego budujemy, gdy brak tekstu
 
 Uruchom: python3 scripts/zbuduj.py
@@ -612,7 +612,7 @@ def build():
     materialy += [{"id": s["id"], "osoba": s["person"], "rodzaj": s["kind"], "tytul": s["title"], "data": s["date"], "wydawca": s["publisher"]}
                   for s in sources.values() if s["id"] not in w_rejestrze]
     outlets = glowne_zrodla(predictions, statements, sources, materialy, analysts, ksiazki)
-    znane = spis.odswiez(sources)
+    znane = {(x["osoba"], x["zrodlo"]): x for x in spis.odswiez(materialy)}
     for a in analysts:
         a["insights"] = wnioski(a["id"], predictions)
         a["coverage"] = pokrycie(a["id"], predictions, statements, sources, materialy, znane)
@@ -742,16 +742,17 @@ def pokrycie(osoba, predictions, statements, sources, materialy, znane):
         else:
             for i, x in enumerate((1, z_prognozami, oceniony)):
                 w["periods"][okresy.index(o)][i] += x
+    for w in wiersze.values():  # „N z M”: M to przeczytane i te, które wciąż czekają na kanale albo blogu
+        if z := znane.get((osoba, w.get("outlet"))):
+            w["all"] = {"total": w["read"] + z["nieprzeczytane"], "periods": [p[0] + n for p, n in zip(w["periods"], z["okresy"])], "date": z["data"],
+                        **({"partial": z["niepelne"]} if z.get("niepelne") else {}), **({"note": z["uwaga"]} if z.get("uwaga") else {})}
     ma_wlasne = {w["kind"] for w in wiersze.values() if w["own"]}
     for w in wiersze.values():
         if not w["own"]:
             w["label"] = ("Wywiady i rozmowy na innych kanałach" if "video" in ma_wlasne else "Wywiady i komentarze na różnych kanałach") if w["kind"] == "video" \
                 else ("Teksty w innych serwisach i redakcjach" if "article" in ma_wlasne else "Teksty w różnych redakcjach")
     return {"places": [{"name": n, "read": i} for n, i in sorted(inne.items(), key=lambda x: (-x[1], x[0])) if n and i >= MIN_W_MIEJSCU][:MAX_MIEJSC],
-            "rows": sorted(wiersze.values(), key=lambda w: (w["kind"] == "book", not w["own"], -w["read"])), "exceptions": wyjatki,
-            "known": [{"what": s["co"], "name": s["nazwa"], "outlet": s.get("zrodlo"), "date": s["data"], "known": s["znane"], "read": s["przeczytane"],
-                       **({"partial": s["fragmenty"]} if s.get("fragmenty") else {}), **({"note": s["uwaga"]} if s.get("uwaga") else {})}
-                      for s in znane if s["osoba"] == osoba]}
+            "rows": sorted(wiersze.values(), key=lambda w: (w["kind"] == "book", not w["own"], -w["read"])), "exceptions": wyjatki}
 
 
 def statement_clarity(s):

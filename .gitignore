@@ -13,6 +13,8 @@ korpus/youtube/kolejka.log
 korpus/**/*.txt
 !korpus/youtube/kolejka-*.txt
 !korpus/youtube/*/*-lista.txt
+# same tytuły, daty i długości
+!korpus/spisy/*.txt
 korpus/youtube/*/*.json
 !korpus/youtube/*/index.json
 !korpus/youtube/*/wybor*.json

@@ -92,10 +92,10 @@ export interface Metrics {
 export interface CoverageRow {
   label: string; kind: SourceKind; own: boolean; outlet?: string; read: number; withForecasts: number; graded: number; /** bez ustalonej daty */ undated: number;
   periods: [read: number, withForecasts: number, graded: number][];
+  /** Wszystkie materiały z tego kanału lub blogu, także nieprzeczytane; brak, gdy nie da się ich policzyć. `partial`: ile z nieprzeczytanych znamy tylko z fragmentu, bo są płatne. */
+  all?: { total: number; periods: number[]; date: string; partial?: number; note?: string };
 }
-/** Spis znanych materiałów: ile ich jest, ile przeczytano, a ile (`partial`) znamy tylko z fragmentu. */
-export interface KnownList { what: "nagrania" | "teksty"; name: string; outlet: string | null; date: string; known: number; read: number; partial?: number; note?: string }
-export interface Coverage { /** redakcje i cudze kanały, z których pochodzi najwięcej materiałów */ places: { name: string; read: number }[]; rows: CoverageRow[]; known: KnownList[]; /** materiały pomijanego typu, które zostały w wyniku */ exceptions: number }
+export interface Coverage { /** redakcje i cudze kanały, z których pochodzi najwięcej materiałów */ places: { name: string; read: number }[]; rows: CoverageRow[]; /** materiały pomijanego typu, które zostały w wyniku */ exceptions: number }
 /** Wzorzec w prognozach jednej osoby: `support` i `against` to identyfikatory prognoz, które go potwierdzają i które mu przeczą. */
 export interface Insight { title: string; text: string; kind: "mocna-strona" | "powtarzany-blad" | "warunek"; support: string[]; against: string[]; date: string }
 export interface Analyst { id: string; name: string; bio: string; /** Jak wybrano materiały i na co uważać. */ scope?: string;

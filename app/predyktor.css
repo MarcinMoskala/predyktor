@@ -496,6 +496,7 @@
 .pk-zakres tbody th, .pk-zakres tfoot th { background: none; color: var(--ink); font-size: 14px; font-weight: 550; letter-spacing: 0; text-transform: none; }
 .pk-zakres thead th { white-space: nowrap; }
 .pk-zakres td b { font-size: 16px; font-weight: 500; }
+.pk-zakres .pk-zakres-z { color: var(--muted); font-family: var(--font-sans, inherit); font-size: 13px; white-space: nowrap; }
 .pk-zakres .pk-zakres-podpisy { display: none; } /* tylko na wąskim ekranie: podpisy raz, a w kolumnach same liczby */
 .pk-zakres td small { display: block; color: var(--muted); font-size: 11.5px; font-weight: 400; white-space: nowrap; }
 .pk-zakres tfoot th, .pk-zakres tfoot td { background: #f6f8f8; border-top: 2px solid var(--line); border-bottom: 0; font-weight: 650; }
@@ -513,7 +514,8 @@
   .pk-zakres th, .pk-zakres td { padding-inline: 2px; }
   .pk-zakres td:last-child, .pk-zakres thead th:last-child { padding-right: 8px; }
   .pk-zakres td b, .pk-zakres td small { display: block; font-size: 13px; line-height: 20px; }
-  .pk-zakres td small span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .pk-zakres .pk-zakres-z { display: block; font-size: 13px; line-height: 20px; }
+  .pk-zakres td small span, .pk-zakres .pk-zakres-z span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .pk-zakres .pk-zakres-podpisy { display: block; padding-left: 10px; text-align: left; }
   .pk-zakres .pk-zakres-podpisy b, .pk-zakres .pk-zakres-podpisy small { color: var(--muted); font-size: 11.5px; font-weight: 400; }
   .pk-zrodlo { gap: 12px; padding: 13px 14px; }
