@@ -1,0 +1,1112 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "lss7-polska-prawdopodobnie-dalej-wesprze-ukraine",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "bru-stara-unia-obumrze-przy-unii-strefy-euro": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli Komisja Europejska i Francja zbudują nową Unię w oparciu o strefę euro, stara Unia Europejska, zapewne z Polską w składzie, obumrze.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależała od powstania nowej Unii opartej na strefie euro, a taka Unia nie powstała: w lutym 2026 r. przywódcy dopiero rozważali współpracę w węższym gronie w ramach obecnych traktatów.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Leaders embrace two-speed Europe to break impasse as Macron sets June deadline for economic reset",
+     "url": "https://www.euronews.com/my-europe/2026/02/12/leaders-embrace-two-speed-europe-to-break-impasse-as-macron-sets-june-deadline-for-economi"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W lutym 2026 r. przywódcy UE jedynie rozważali model dwóch prędkości przez wzmocnioną współpracę; nie utworzono osobnej unii opartej na strefie euro.",
+      "data": "2026-02-12",
+      "url": "https://www.euronews.com/my-europe/2026/02/12/leaders-embrace-two-speed-europe-to-break-impasse-as-macron-sets-june-deadline-for-economi",
+      "title": "Leaders embrace two-speed Europe to break impasse as Macron sets June deadline for economic reset"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bru-zapasc-w-chinach-lagodniejsza-niz-zachod": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Zapaść gospodarcza w Chinach po pandemii będzie mniej dotkliwa niż na Zachodzie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2020 r. PKB Chin wzrósł o 2,3%, podczas gdy w Unii Europejskiej spadł o 5,6%, a w USA według pierwszych pełnych szacunków o 3,5%.",
+   "outcomeDate": "2020",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Statistical Communiqué of the People's Republic of China on the 2020 National Economic and Social Development",
+     "url": "https://www.stats.gov.cn/english/PressRelease/202102/t20210228_1814177.html"
+    },
+    {
+     "title": "National accounts and GDP",
+     "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=National_accounts_and_GDP"
+    },
+    {
+     "title": "Gross Domestic Product, (Third Estimate), GDP by Industry, and Corporate Profits, Fourth Quarter and Year 2020",
+     "url": "https://bea.gov/news/2021/gross-domestic-product-third-estimate-gdp-industry-and-corporate-profits-4th-quarter-and"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec kwietnia 2020 r. Chiny po spadku PKB w I kwartale otwierały gospodarkę, a Europa i USA były w lockdownach; prognozy MFW dawały Chinom wzrost, a Zachodowi głęboki spadek.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKB Chin w 2020 r. wzrósł o 2,3% (szacunek wstępny).",
+      "data": "2021-02-28",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202102/t20210228_1814177.html",
+      "title": "Statistical Communiqué of the People's Republic of China on the 2020 National Economic and Social Development"
+     },
+     {
+      "fakt": "Realny PKB Unii Europejskiej spadł w 2020 r. o 5,6%.",
+      "data": "2020",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=National_accounts_and_GDP",
+      "title": "National accounts and GDP"
+     },
+     {
+      "fakt": "Realny PKB USA spadł w 2020 r. o 3,5% (trzeci szacunek).",
+      "data": "2021-03-25",
+      "url": "https://bea.gov/news/2021/gross-domestic-product-third-estimate-gdp-industry-and-corporate-profits-4th-quarter-and",
+      "title": "Gross Domestic Product, (Third Estimate), GDP by Industry, and Corporate Profits, Fourth Quarter and Year 2020"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bru-kryzys-ekonomiczny-po-pandemii": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Po wybuchu pandemii nadejdzie kryzys ekonomiczny.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W II kwartale 2020 r. PKB Unii Europejskiej spadł o 11,7% wobec poprzedniego kwartału (wstępny szacunek), najmocniej od początku serii danych w 1995 r. Cały rok Unia zakończyła spadkiem PKB o 5,6%.",
+   "outcomeDate": "2020-08-14",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "GDP and employment flash estimates for the second quarter of 2020",
+     "url": "https://ec.europa.eu/eurostat/documents/2995521/10545332/2-14082020-AP-EN.pdf"
+    },
+    {
+     "title": "National accounts and GDP",
+     "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=National_accounts_and_GDP"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec kwietnia 2020 r. trwały lockdowny, a MFW w kwietniu zapowiadał najgłębszą recesję od Wielkiego Kryzysu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKB UE spadł w II kw. 2020 r. o 11,7% kwartał do kwartału, a strefy euro o 12,1% – najmocniej od 1995 r.",
+      "data": "2020-08-14",
+      "url": "https://ec.europa.eu/eurostat/documents/2995521/10545332/2-14082020-AP-EN.pdf",
+      "title": "GDP and employment flash estimates for the second quarter of 2020"
+     },
+     {
+      "fakt": "Realny PKB UE spadł w 2020 r. o 5,6%.",
+      "data": "2020",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=National_accounts_and_GDP",
+      "title": "National accounts and GDP"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bru-majowe-wybory-zniwecza-walke-z-epidemia": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Przeprowadzenie w Polsce wyborów prezydenckich w maju 2020 r. zniweczy wcześniejsze wysiłki w walce z epidemią.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunek się nie spełnił: wybory zaplanowane na 10 maja 2020 r. nie odbyły się i przeniesiono je na 28 czerwca.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "PKW: Nie będzie ciszy wyborczej. Wybory 10 maja nie odbędą się",
+     "url": "https://www.rmf24.pl/raporty/raport-wybory-prezydenckie2020/najnowsze-fakty/news-pkw-nie-bedzie-ciszy-wyborczej-wybory-10-maja-nie-odbeda-sie,nId,4482418"
+    },
+    {
+     "title": "Marszałek Sejmu: Wybory prezydenckie odbędą się w niedzielę, 28 czerwca",
+     "url": "https://www.money.pl/gielda/marszalek-sejmu-wybory-prezydenckie-odbeda-sie-w-niedziele-28-czerwca-6517465024181889a.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKW ogłosiła, że wybory prezydenckie zaplanowane na 10 maja 2020 r. nie mogą się odbyć.",
+      "data": "2020-05-07",
+      "url": "https://www.rmf24.pl/raporty/raport-wybory-prezydenckie2020/najnowsze-fakty/news-pkw-nie-bedzie-ciszy-wyborczej-wybory-10-maja-nie-odbeda-sie,nId,4482418",
+      "title": "PKW: Nie będzie ciszy wyborczej. Wybory 10 maja nie odbędą się"
+     },
+     {
+      "fakt": "Marszałek Sejmu wyznaczyła nowy termin wyborów prezydenckich na 28 czerwca 2020 r.; głosowanie 10 maja się nie odbyło.",
+      "data": "2020-06-03",
+      "url": "https://www.money.pl/gielda/marszalek-sejmu-wybory-prezydenckie-odbeda-sie-w-niedziele-28-czerwca-6517465024181889a.html",
+      "title": "Marszałek Sejmu: Wybory prezydenckie odbędą się w niedzielę, 28 czerwca"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bru-mandat-prezydenta-z-maja-kwestionowany": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Mandat prezydenta wybranego w wyborach w maju 2020 r. będzie masowo kwestionowany.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczyła prezydenta wybranego w maju 2020 r., a głosowanie 10 maja się nie odbyło; wybory przeprowadzono dopiero od 28 czerwca.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "PKW: Nie będzie ciszy wyborczej. Wybory 10 maja nie odbędą się",
+     "url": "https://www.rmf24.pl/raporty/raport-wybory-prezydenckie2020/najnowsze-fakty/news-pkw-nie-bedzie-ciszy-wyborczej-wybory-10-maja-nie-odbeda-sie,nId,4482418"
+    },
+    {
+     "title": "Marszałek Sejmu: Wybory prezydenckie odbędą się w niedzielę, 28 czerwca",
+     "url": "https://www.money.pl/gielda/marszalek-sejmu-wybory-prezydenckie-odbeda-sie-w-niedziele-28-czerwca-6517465024181889a.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKW ogłosiła, że wybory prezydenckie zaplanowane na 10 maja 2020 r. nie mogą się odbyć.",
+      "data": "2020-05-07",
+      "url": "https://www.rmf24.pl/raporty/raport-wybory-prezydenckie2020/najnowsze-fakty/news-pkw-nie-bedzie-ciszy-wyborczej-wybory-10-maja-nie-odbeda-sie,nId,4482418",
+      "title": "PKW: Nie będzie ciszy wyborczej. Wybory 10 maja nie odbędą się"
+     },
+     {
+      "fakt": "Marszałek Sejmu wyznaczyła nowy termin wyborów prezydenckich na 28 czerwca 2020 r.; głosowanie 10 maja się nie odbyło.",
+      "data": "2020-06-03",
+      "url": "https://www.money.pl/gielda/marszalek-sejmu-wybory-prezydenckie-odbeda-sie-w-niedziele-28-czerwca-6517465024181889a.html",
+      "title": "Marszałek Sejmu: Wybory prezydenckie odbędą się w niedzielę, 28 czerwca"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bru-cla-trumpa-z-maja-nie-blef": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Groźby Trumpa z maja 2019 r. dotyczące ceł na chińskie towary prawdopodobnie nie są blefem i zostaną zrealizowane.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "10 maja 2019 r. USA podniosły cła z 10% do 25% na chińskie towary warte 200 mld dolarów. 1 września 2019 r. weszły też w życie nowe 15-procentowe cła na towary warte około 112 mld dolarów.",
+   "outcomeDate": "2019-05-10",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "China retaliates by raising tariffs, and stock markets go into a slide",
+     "url": "https://www.pbs.org/newshour/economy/china-retaliates-by-raising-tariffs-on-60-billion-of-u-s-goods"
+    },
+    {
+     "title": "Trump's 15% tariffs on $112 billion in Chinese goods take effect",
+     "url": "https://www.cnbc.com/2019/09/01/trumps-15percent-tariffs-on-112-billion-in-chinese-goods-take-effect.html"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "5 maja 2019 r. Trump zagroził podwyżką ceł od 10 maja, a rozmowy z Chinami trwały; część rynku liczyła na porozumienie w ostatniej chwili, ale podwyżkę przygotowywano formalnie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W piątek 10 maja 2019 r. USA podniosły cła z 10% do 25% na chiński import wart 200 mld dolarów.",
+      "data": "2019-05-10",
+      "url": "https://www.pbs.org/newshour/economy/china-retaliates-by-raising-tariffs-on-60-billion-of-u-s-goods",
+      "title": "China retaliates by raising tariffs, and stock markets go into a slide"
+     },
+     {
+      "fakt": "1 września 2019 r. weszły w życie 15-procentowe cła na chiński import wart około 112 mld dolarów.",
+      "data": "2019-09-01",
+      "url": "https://www.cnbc.com/2019/09/01/trumps-15percent-tariffs-on-112-billion-in-chinese-goods-take-effect.html",
+      "title": "Trump's 15% tariffs on $112 billion in Chinese goods take effect"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał, że Trump potrzebuje sukcesu i ma w cłach przewagę; cła wprowadzono, ale same motywy trudno sprawdzić faktami."
+    }
+   }
+  },
+  "bru-chinom-trudno-o-symetryczna-odpowiedz": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli USA zrealizują groźby celne, Chinom trudno będzie odpowiedzieć symetrycznie bez rozszerzenia konfliktu na nowe pola, na przykład walutowe.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po podniesieniu amerykańskich ceł na towary warte 200 mld dolarów Chiny odpowiedziały w maju 2019 r. cłami na towary warte tylko ok. 60 mld, bo całość ich importu z USA to 154 mld wobec 540 mld w drugą stronę. W sierpniu 2019 r. pozwoliły juanowi osłabić się powyżej 7 za dolara, a USA uznały je za manipulatora walutowego.",
+   "outcomeDate": "2019-08-05",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China raises tariffs on US goods amid esclating tensions",
+     "url": "https://www.dawn.com/news/1485901"
+    },
+    {
+     "title": "U.S. Trade Friction with China Intensifies",
+     "url": "https://www.everycrsreport.com/reports/IN11135.html"
+    },
+    {
+     "title": "The Administration's Designation of China as a Currency Manipulator",
+     "url": "https://www.everycrsreport.com/reports/IN11154.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2019 r. powszechnie zauważano, że Chiny importują z USA znacznie mniej, niż tam sprzedają, więc nie mogą oclić równie dużej puli.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chiny podniosły cła na amerykańskie towary o wartości ok. 60 mld dolarów, mniej niż objęta amerykańską podwyżką pula 200 mld.",
+      "data": "2019-05",
+      "url": "https://www.dawn.com/news/1485901",
+      "title": "China raises tariffs on US goods amid esclating tensions"
+     },
+     {
+      "fakt": "W 2018 r. import USA z Chin wyniósł 540 mld dolarów, a import Chin z USA 154 mld.",
+      "data": "2018",
+      "url": "https://www.everycrsreport.com/reports/IN11135.html",
+      "title": "U.S. Trade Friction with China Intensifies"
+     },
+     {
+      "fakt": "Na początku sierpnia 2019 r. juan przekroczył 7 za dolara, a 5 sierpnia USA uznały Chiny za manipulatora walutowego.",
+      "data": "2019-08-05",
+      "url": "https://www.everycrsreport.com/reports/IN11154.html",
+      "title": "The Administration's Designation of China as a Currency Manipulator"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na nierównowagę handlu, która daje USA większe pole manewru, co potwierdziły liczby."
+    }
+   }
+  },
+  "bru-relacje-usa-chiny-beda-sie-zaostrzac": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Relacje USA–Chiny będą się dalej zaostrzać.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "10 maja 2019 r. USA ogłosiły podniesienie ceł na kolejną pulę chińskich towarów z 10 do 25%, a Chiny odpowiedziały własnymi cłami. 15 maja Huawei trafił na amerykańską czarną listę eksportową.",
+   "outcomeDate": "2019-05-15",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "U.S. Trade Friction with China Intensifies",
+     "url": "https://www.everycrsreport.com/reports/IN11135.html"
+    },
+    {
+     "title": "U.S. Trade Friction with China Intensifies",
+     "url": "https://www.everycrsreport.com/reports/IN11135.html"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku maja 2019 r. rozmowy handlowe załamywały się, a Trump groził podniesieniem ceł; wielu nadal liczyło jednak na porozumienie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 maja 2019 r. USA zarządziły podniesienie ceł na trzecią pulę chińskich towarów z 10 do 25%, a 13 maja Chiny ogłosiły cła odwetowe.",
+      "data": "2019-05-10",
+      "url": "https://www.everycrsreport.com/reports/IN11135.html",
+      "title": "U.S. Trade Friction with China Intensifies"
+     },
+     {
+      "fakt": "15 maja 2019 r. USA zapowiedziały wpisanie Huawei na listę podmiotów objętych ograniczeniami eksportu.",
+      "data": "2019-05-15",
+      "url": "https://www.everycrsreport.com/reports/IN11135.html",
+      "title": "U.S. Trade Friction with China Intensifies"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał presję celną i spór o irańską ropę; eskalacja przyszła głównie przez cła i technologię."
+    }
+   }
+  },
+  "bru-korea-polnocna-nie-odda-broni-jadrowej": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Korea Północna nie odda broni jądrowej, więc denuklearyzacja Półwyspu Koreańskiego jest mało realna.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Korea Północna nie zrezygnowała z broni jądrowej. We wrześniu 2023 r. wpisała jej rozwój do konstytucji, a według SIPRI jej arsenał wzrósł z szacowanych 20–30 głowic w styczniu 2019 r. do około 60 w 2026 r.",
+   "outcomeDate": "2023-09-27",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "North Korean parliament enshrines nuclear ambitions in constitution",
+     "url": "https://www.aljazeera.com/news/2023/9/27/north-korean-parliament-enshrines-nuclear-ambitions-in-constitution"
+    },
+    {
+     "title": "Modernization of world nuclear forces continues despite overall decrease in number of warheads: New SIPRI Yearbook out now",
+     "url": "https://sipri.org/media/press-release/2019/modernization-world-nuclear-forces-continues-despite-overall-decrease-number-warheads-new-sipri"
+    },
+    {
+     "title": "Increasing focus on nuclear weapons amid heightened escalation risks—new SIPRI Yearbook out now",
+     "url": "https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "Tuż po fiasku szczytu w Hanoi (luty 2019) większość ekspertów uważała pełną denuklearyzację za bardzo mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Parlament Korei Północnej wpisał politykę rozwoju broni jądrowej do konstytucji.",
+      "data": "2023-09-27",
+      "url": "https://www.aljazeera.com/news/2023/9/27/north-korean-parliament-enshrines-nuclear-ambitions-in-constitution",
+      "title": "North Korean parliament enshrines nuclear ambitions in constitution"
+     },
+     {
+      "fakt": "SIPRI szacował arsenał Korei Północnej na 20–30 głowic w styczniu 2019 r.",
+      "data": "2019-06-17",
+      "url": "https://sipri.org/media/press-release/2019/modernization-world-nuclear-forces-continues-despite-overall-decrease-number-warheads-new-sipri",
+      "title": "Modernization of world nuclear forces continues despite overall decrease in number of warheads: New SIPRI Yearbook out now"
+     },
+     {
+      "fakt": "W 2026 r. SIPRI szacował, że Korea Północna ma około 60 głowic i przyspiesza produkcję materiału rozszczepialnego.",
+      "data": "2026-06-08",
+      "url": "https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now",
+      "title": "Increasing focus on nuclear weapons amid heightened escalation risks—new SIPRI Yearbook out now"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor mówił, że Kim nie odda najcenniejszego atutu, a Korea Północna faktycznie rozbudowała arsenał i uznała go za trwały element ustroju."
+    }
+   }
+  },
+  "bru-chiny-odpowiedza-na-eskalacje-celna": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli USA podniosą cła z 10% do 25%, Chiny w jakiś sposób odpowiedzą.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po podniesieniu przez USA ceł do 25% 10 maja 2019 r. Chiny trzy dni później ogłosiły odwet: cła od 5% do 25% na amerykańskie towary warte około 60 mld dolarów, obowiązujące od 1 czerwca.",
+   "outcomeDate": "2019-05-13",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China retaliates by raising tariffs, and stock markets go into a slide",
+     "url": "https://www.pbs.org/newshour/economy/china-retaliates-by-raising-tariffs-on-60-billion-of-u-s-goods"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2018 r. Chiny odpowiadały cłami na każdą rundę amerykańskich ceł, więc kolejny odwet był powszechnie oczekiwany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "13 maja 2019 r. Chiny ogłosiły cła od 5% do 25% na amerykańskie towary warte około 60 mld dolarów, od 1 czerwca, po amerykańskiej podwyżce do 25% z 10 maja.",
+      "data": "2019-05-13",
+      "url": "https://www.pbs.org/newshour/economy/china-retaliates-by-raising-tariffs-on-60-billion-of-u-s-goods",
+      "title": "China retaliates by raising tariffs, and stock markets go into a slide"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał, że Chiny nie mogą odpowiedzieć symetrycznie, bo importują z USA mniej, i ich odwet objął rzeczywiście mniejszą wartość (60 mld wobec 200 mld dolarów)."
+    }
+   }
+  },
+  "bru-nowe-przesilenie-usa-iran-i-konfrontacja": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Wkrótce dojdzie do nowego przesilenia w relacjach z Iranem, a Amerykanie pójdą w stronę jakiejś formy konfrontacji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W maju 2019 r. USA wysłały na Bliski Wschód lotniskowiec i bombowce. W czerwcu Iran zestrzelił amerykańskiego drona, a Donald Trump odwołał planowany atak. 3 stycznia 2020 r. USA zabiły w Bagdadzie generała Sulejmaniego.",
+   "outcomeDate": "2020-01-03",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "US-Iran tensions: Timeline of events leading to Soleimani killing | Soleimani assassination News | Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2020/1/8/us-iran-tensions-timeline-of-events-leading-to-soleimani-killing"
+    },
+    {
+     "title": "US-Iran tensions: Timeline of events leading to Soleimani killing | Soleimani assassination News | Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2020/1/8/us-iran-tensions-timeline-of-events-leading-to-soleimani-killing"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2019 r. USA wyszły już z układu nuklearnego i przywróciły sankcje, więc dalsze napięcie było oczekiwane, choć otwarte starcie uważano za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "5 maja 2019 r. USA ogłosiły wysłanie grupy lotniskowcowej i bombowców na Bliski Wschód.",
+      "data": "2019-05-05",
+      "url": "https://www.aljazeera.com/news/2020/1/8/us-iran-tensions-timeline-of-events-leading-to-soleimani-killing",
+      "title": "US-Iran tensions: Timeline of events leading to Soleimani killing | Soleimani assassination News | Al Jazeera"
+     },
+     {
+      "fakt": "20 czerwca 2019 r. Iran zestrzelił amerykańskiego drona, a 21 czerwca Trump poinformował, że odwołał uderzenie.",
+      "data": "2019-06-20",
+      "url": "https://www.aljazeera.com/news/2020/1/8/us-iran-tensions-timeline-of-events-leading-to-soleimani-killing",
+      "title": "US-Iran tensions: Timeline of events leading to Soleimani killing | Soleimani assassination News | Al Jazeera"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na wypowiedzenie układu nuklearnego, naciski Izraela i chęć podporządkowania Iranu; kryzys rzeczywiście wyrósł z kampanii nacisku po wyjściu USA z układu."
+    }
+   }
+  },
+  "bru-sieci-5g-wypra-dotychczasowy-internet": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Sieci 5G prawdopodobnie będą wypierać dotychczasowy internet.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Internet nie został wyparty: w 2019 r. korzystało z niego ok. 4,1 mld ludzi, a w 2025 r. ok. 6 mld. Sieci 5G (w 2025 r. ok. 3 mld abonamentów i zasięg obejmujący 55% ludności świata) są liczone przez ITU jako część mobilnego dostępu szerokopasmowego, czyli sposób łączenia się z internetem.",
+   "outcomeDate": "2025-11-17",
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "New ITU data reveal growing Internet uptake but a widening digital gender divide",
+     "url": "https://www.itu.int/en/mediacentre/Pages/2019-PR19.aspx"
+    },
+    {
+     "title": "Global number of Internet users increases, but disparities deepen key digital divides",
+     "url": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx"
+    }
+   ],
+   "prior": 0.05,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2019 r. 5G dopiero ruszało i opisywano je jako nową generację sieci komórkowej, a nie zamiennik internetu; spór dotyczył udziału Huawei w jej budowie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2019 r. z internetu korzystało ok. 4,1 mld ludzi (53,6% populacji).",
+      "data": "2019-11-05",
+      "url": "https://www.itu.int/en/mediacentre/Pages/2019-PR19.aspx",
+      "title": "New ITU data reveal growing Internet uptake but a widening digital gender divide"
+     },
+     {
+      "fakt": "W 2025 r. z internetu korzystało ok. 6 mld ludzi; 5G miało ok. 3 mld abonamentów (jedna trzecia mobilnych szerokopasmowych) i 55% zasięgu ludności.",
+      "data": "2025-11-17",
+      "url": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx",
+      "title": "Global number of Internet users increases, but disparities deepen key digital divides"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor widział w 5G nowy, naziemny system łączności zastępujący internet; w praktyce 5G służy do łączenia się z internetem."
+    }
+   }
+  },
+  "bru-chinska-organizacja-handlu-jako-wolny-handel": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Zapowiedziana przez Chiny budowa nowego kształtu organizacji handlu będzie zapewne przedstawiana jako działanie na rzecz wolnego handlu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chiny przedstawiały swoje inicjatywy handlowe jako obronę wolnego handlu. 15 listopada 2020 r., przy podpisaniu układu RCEP z 14 państwami Azji i Pacyfiku, premier Li Keqiang nazwał go zwycięstwem multilateralizmu i wolnego handlu.",
+   "outcomeDate": "2020-11-15",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Signing of RCEP 'a victory of multilateralism, free trade': Chinese Premier Li Keqiang",
+     "url": "https://news.cgtn.com/news/2020-11-15/RCEP-signing-victory-of-multilateralism-free-trade-Chinese-premier-Vr5py7BiNi/index.html"
+    },
+    {
+     "title": "China submits proposal for WTO reform",
+     "url": "https://www.chinadaily.com.cn/a/201905/15/WS5cdb46b5a3104842260bb9a0.html"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Od wystąpienia Xi w Davos w 2017 r. Chiny konsekwentnie przedstawiały się jako obrońca wolnego handlu, a w maju 2019 r. trwała wojna celna z USA.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Premier Li Keqiang nazwał podpisanie RCEP zwycięstwem multilateralizmu i wolnego handlu.",
+      "data": "2020-11-15",
+      "url": "https://news.cgtn.com/news/2020-11-15/RCEP-signing-victory-of-multilateralism-free-trade-Chinese-premier-Vr5py7BiNi/index.html",
+      "title": "Signing of RCEP 'a victory of multilateralism, free trade': Chinese Premier Li Keqiang"
+     },
+     {
+      "fakt": "Chiny złożyły w WTO propozycję reformy, uzasadniając ją obroną wolnego i opartego na regułach handlu przed unilateralizmem i protekcjonizmem.",
+      "data": "2019-05-15",
+      "url": "https://www.chinadaily.com.cn/a/201905/15/WS5cdb46b5a3104842260bb9a0.html",
+      "title": "China submits proposal for WTO reform"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bru-miliony-imigrantow-i-kolejne-fale": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W perspektywie lat pracodawcy będą ściągać do Polski miliony imigrantów z różnych krajów, a kolejnych fal imigracji nie da się powstrzymać.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po 2019 r. Polska przyjęła kolejne duże fale cudzoziemców: w samym 2021 r. wydała obywatelom spoza UE 790 tys. pierwszych zezwoleń pobytowych związanych z pracą, najwięcej w UE. Liczba cudzoziemców ubezpieczonych w ZUS wzrosła z ok. 651,5 tys. na koniec 2019 r. do 1,289 mln na koniec 2025 r., a w 2026 r. ważne zezwolenia na pobyt miało ok. 2 mln osób, w tym ok. 960 tys. Ukraińców objętych ochroną czasową po wybuchu wojny, więc nie cały ten napływ to zasługa pracodawców.",
+   "outcomeDate": "2026",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "First residence permits reached pre-pandemic levels",
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/-/ddn-20220809-2"
+    },
+    {
+     "title": "GUS: Pandemia wymiotła z Polski 10 proc. obcokrajowców",
+     "url": "https://www.rp.pl/ekonomia/art8917971-gus-pandemia-wymiotla-z-polski-10-proc-obcokrajowcow"
+    },
+    {
+     "title": "ZUS odkrył karty. Tyle miliardów płynęło od Ukraińców. Prezes ZUS: zbawienie",
+     "url": "https://www.money.pl/emerytury/zus-pokazal-najnowsze-dane-cudzoziemcy-wplacili-miliardy-7327807579433056a.html"
+    },
+    {
+     "title": "Two million foreigners now legally resident in Poland, making up 5% of the population",
+     "url": "https://notesfrompoland.com/2026/04/26/two-million-foreigners-now-legally-resident-in-poland-making-up-5-of-the-population/"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2019 r. Polska od kilku lat była w unijnej czołówce wydawanych zezwoleń pobytowych, pracowało w niej już wielu Ukraińców, a pracodawcy głośno mówili o braku pracowników. Dalszy duży napływ był powszechnie oczekiwany, choć jego skala była niepewna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2021 r. Polska wydała cudzoziemcom spoza UE 967,3 tys. pierwszych zezwoleń pobytowych, w tym 790,1 tys. związanych z pracą.",
+      "data": "2021",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/-/ddn-20220809-2",
+      "title": "First residence permits reached pre-pandemic levels"
+     },
+     {
+      "fakt": "Na koniec 2019 r. w ZUS ubezpieczonych było ok. 651,5 tys. cudzoziemców.",
+      "data": "2019",
+      "url": "https://www.rp.pl/ekonomia/art8917971-gus-pandemia-wymiotla-z-polski-10-proc-obcokrajowcow",
+      "title": "GUS: Pandemia wymiotła z Polski 10 proc. obcokrajowców"
+     },
+     {
+      "fakt": "Na koniec 2025 r. w ZUS ubezpieczonych było 1 mln 289 tys. cudzoziemców.",
+      "data": "2025",
+      "url": "https://www.money.pl/emerytury/zus-pokazal-najnowsze-dane-cudzoziemcy-wplacili-miliardy-7327807579433056a.html",
+      "title": "ZUS odkrył karty. Tyle miliardów płynęło od Ukraińców. Prezes ZUS: zbawienie"
+     },
+     {
+      "fakt": "Ok. 2 mln cudzoziemców ma ważne zezwolenia na pobyt w Polsce (ponad 5% ludności), w tym ok. 960 tys. Ukraińców z ochroną czasową.",
+      "data": "2026-04-26",
+      "url": "https://notesfrompoland.com/2026/04/26/two-million-foreigners-now-legally-resident-in-poland-making-up-5-of-the-population/",
+      "title": "Two million foreigners now legally resident in Poland, making up 5% of the population"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał brak rąk do pracy i działania pracodawców, co potwierdzają masowe zezwolenia związane z pracą, ale dużą część napływu wywołała wojna w Ukrainie, o której nie mówił."
+    }
+   }
+  },
+  "bru-pracownicy-tymczasowi-zostana-jako-mniejszosci": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Pracownicy tymczasowi w dużej mierze zostaną w Polsce na dłużej i powstaną duże, prawdopodobnie zintegrowane mniejszości.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Liczba cudzoziemców ubezpieczonych w ZUS wzrosła z ok. 651,5 tys. na koniec 2019 r. do 1,289 mln na koniec 2025 r. Ok. 2 mln osób ma ważne dokumenty pobytowe, z czego 191 tys. pobyt stały lub rezydenta długoterminowego. To za wcześnie, by stwierdzić, ilu zostanie na stałe i na ile się zintegrują.",
+   "outcomeDate": "2025",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "GUS: Pandemia wymiotła z Polski 10 proc. obcokrajowców",
+     "url": "https://www.rp.pl/ekonomia/art8917971-gus-pandemia-wymiotla-z-polski-10-proc-obcokrajowcow"
+    },
+    {
+     "title": "ZUS odkrył karty. Tyle miliardów płynęło od Ukraińców. Prezes ZUS: zbawienie",
+     "url": "https://www.money.pl/emerytury/zus-pokazal-najnowsze-dane-cudzoziemcy-wplacili-miliardy-7327807579433056a.html"
+    },
+    {
+     "title": "Two million foreigners now legally resident in Poland, making up 5% of the population",
+     "url": "https://notesfrompoland.com/2026/04/26/two-million-foreigners-now-legally-resident-in-poland-making-up-5-of-the-population/"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2019 r. w Polsce pracowało już kilkaset tysięcy cudzoziemców, głównie z Ukrainy i na krótkich zezwoleniach; wielu zakładało ich rotację lub wyjazdy do Niemiec.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na koniec 2019 r. w ZUS ubezpieczonych było ok. 651,5 tys. cudzoziemców.",
+      "data": "2019-12-31",
+      "url": "https://www.rp.pl/ekonomia/art8917971-gus-pandemia-wymiotla-z-polski-10-proc-obcokrajowcow",
+      "title": "GUS: Pandemia wymiotła z Polski 10 proc. obcokrajowców"
+     },
+     {
+      "fakt": "Na koniec 2025 r. w ZUS było 1 mln 289 tys. cudzoziemców.",
+      "data": "2025-12-31",
+      "url": "https://www.money.pl/emerytury/zus-pokazal-najnowsze-dane-cudzoziemcy-wplacili-miliardy-7327807579433056a.html",
+      "title": "ZUS odkrył karty. Tyle miliardów płynęło od Ukraińców. Prezes ZUS: zbawienie"
+     },
+     {
+      "fakt": "Ok. 2 mln cudzoziemców ma ważne dokumenty pobytowe, w tym 191 tys. pobyt stały lub długoterminowy.",
+      "data": "2026-04-26",
+      "url": "https://notesfrompoland.com/2026/04/26/two-million-foreigners-now-legally-resident-in-poland-making-up-5-of-the-population/",
+      "title": "Two million foreigners now legally resident in Poland, making up 5% of the population"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor powołał się na doświadczenia Zachodu, gdzie pracownicy tymczasowi zostają; w Polsce liczba cudzoziemców rośnie, lecz duży udział ma też wojna w Ukrainie."
+    }
+   }
+  },
+  "bru-indie-po-stronie-usa-w-wojnie": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W razie wojny USA na dwa fronty z Chinami i Rosją Indie dołączą po stronie amerykańskiej jako czynnik równoważący.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunek się nie spełnił: do wojny USA na dwa fronty z Chinami i Rosją nie doszło, a we wrześniu 2026 r. przywódca Chin składał w USA wizytę państwową.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Trump-Xi summit: Here's what's on the agenda, and why it matters",
+     "url": "https://aljazeera.com/news/2026/9/24/trump-xi-summit-whats-on-the-agenda-why-it-matters"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2026 r. Xi Jinping złożył wizytę państwową w USA; obie strony deklarują dążenie do „konstruktywnej stabilności strategicznej”.",
+      "data": "2026-09-24",
+      "url": "https://aljazeera.com/news/2026/9/24/trump-xi-summit-whats-on-the-agenda-why-it-matters",
+      "title": "Trump-Xi summit: Here's what's on the agenda, and why it matters"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bru-udzial-dolara-bedzie-dalej-spadal": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Udział dolara w skali globalnej (w rezerwach walutowych) będzie dalej spadał.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Według MFW udział dolara w światowych rezerwach walutowych wynosił 57,8% w IV kwartale 2024 r. i 56,7% w II kwartale 2026 r. (kwartał wcześniej 57,18%). Spadek jest powolny, a prognoza nie miała terminu.",
+   "outcomeDate": "2026-09-30",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "IMF Data Brief: Currency Composition of Official Foreign Exchange Reserves",
+     "url": "https://data.imf.org/en/news/4225global"
+    },
+    {
+     "title": "IMF Data Brief: Currency Composition of Official Foreign Exchange Reserves",
+     "url": "https://data.imf.org/en/news/imf-data-brief-september-30"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W połowie 2024 r. udział dolara w rezerwach od lat stopniowo malał (MFW pisał o „gradual decline”), a o dedolaryzacji szeroko dyskutowano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Udział dolara w alokowanych rezerwach walutowych w IV kw. 2024 r. wyniósł 57,80% (w III kw. 57,30%).",
+      "data": "2025-04-02",
+      "url": "https://data.imf.org/en/news/4225global",
+      "title": "IMF Data Brief: Currency Composition of Official Foreign Exchange Reserves"
+     },
+     {
+      "fakt": "Udział dolara w II kw. 2026 r. spadł do 56,70% z 57,18% w I kw.",
+      "data": "2026-09-30",
+      "url": "https://data.imf.org/en/news/imf-data-brief-september-30",
+      "title": "IMF Data Brief: Currency Composition of Official Foreign Exchange Reserves"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał spadek z dywersyfikacją, m.in. przez Arabię Saudyjską; udział dolara spadł, ale kwartalne zmiany zależą też od kursów walut."
+    }
+   }
+  },
+  "bru-supermocarstwo-usa-niezagrozone-na-krotko": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Supermocarstwowa pozycja USA nie jest na krótką metę zagrożona, o ile nie dojdzie do rozpadu państwa lub totalnego załamania systemu finansowego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2025 r. USA wydały na wojsko 954 mld dolarów, prawie trzy razy więcej niż drugie Chiny (336 mld). Dolar nadal stanowił 56,7% światowych rezerw walutowych w drugim kwartale 2026 r. Stany Zjednoczone nie rozpadły się i nie doszło do załamania finansów.",
+   "outcomeDate": "2026",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Global military spending rise continues as European and Asian expenditures surge",
+     "url": "https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge"
+    },
+    {
+     "title": "IMF Data Brief: Currency Composition of Official Foreign Exchange Reserves",
+     "url": "https://data.imf.org/en/news/imf-data-brief-september-30"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W połowie 2024 r. mówiono o relatywnym słabnięciu USA i dedolaryzacji, ale utraty statusu supermocarstwa w ciągu kilku lat prawie nikt nie oczekiwał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. wydatki wojskowe USA wyniosły 954 mld dolarów, a Chin 336 mld.",
+      "data": "2025",
+      "url": "https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge",
+      "title": "Global military spending rise continues as European and Asian expenditures surge"
+     },
+     {
+      "fakt": "Udział dolara w światowych rezerwach walutowych w II kwartale 2026 r. wyniósł 56,70%.",
+      "data": "2026",
+      "url": "https://data.imf.org/en/news/imf-data-brief-september-30",
+      "title": "IMF Data Brief: Currency Composition of Official Foreign Exchange Reserves"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor oparł się na tym, że mimo spadku względnej potęgi USA tylko gwałtowne załamanie mogłoby szybko odebrać im pozycję, a takiego nie było."
+    }
+   }
+  },
+  "bru-arabia-saudyjska-siegnie-po-unit-brics": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Arabia Saudyjska prawdopodobnie sięgnie po walutę rozliczeniową BRICS (unit), która ma być gotowa w 2025 r., odchodząc od dolara.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Do końca 2026 r. BRICS nie przyjął wspólnej waluty: szczyt w New Delhi we wrześniu 2026 r. jej nie zaproponował. Arabia Saudyjska w maju 2025 r. wciąż nie przystąpiła formalnie do bloku, nie chcąc drażnić USA.",
+   "outcomeDate": "2026-09",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "BRICS Could Move Beyond Dollar, But Not Towards A Single Currency",
+     "url": "https://www.outlookbusiness.com/news/brics-could-move-beyond-dollar-but-not-towards-a-single-currency"
+    },
+    {
+     "title": "Saudi Arabia sits on fence over BRICS with eye on vital ties with US",
+     "url": "https://www.yahoo.com/news/saudi-arabia-sits-fence-over-104620855.html"
+    }
+   ],
+   "prior": 0.06,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2024 r. „unit” był tylko koncepcją badawczą bez zatwierdzenia przez państwa BRICS, a Arabia Saudyjska nie potwierdziła nawet członkostwa.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Deklaracja z New Delhi (szczyt BRICS, wrzesień 2026) nie zaproponowała wspólnej waluty BRICS ani połączenia walut cyfrowych banków centralnych.",
+      "data": "2026-09-15",
+      "url": "https://www.outlookbusiness.com/news/brics-could-move-beyond-dollar-but-not-towards-a-single-currency",
+      "title": "BRICS Could Move Beyond Dollar, But Not Towards A Single Currency"
+     },
+     {
+      "fakt": "Arabia Saudyjska wstrzymywała się z formalnym przystąpieniem do BRICS, nie chcąc narażać się USA.",
+      "data": "2025-05-08",
+      "url": "https://www.yahoo.com/news/saudi-arabia-sits-fence-over-104620855.html",
+      "title": "Saudi Arabia sits on fence over BRICS with eye on vital ties with US"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor liczył na saudyjską dywersyfikację od dolara w ramach BRICS, tymczasem Rijad wstrzymał się z przystąpieniem ze względu na relacje z USA."
+    }
+   }
+  },
+  "bru-chiny-dorownaja-arsenalem-jadrowym-usa-rosji": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Chiny dołączą do USA i Rosji pod względem wielkości arsenału nuklearnego, prawdopodobnie szybciej, niż zapowiadają.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Chiny szybko rozbudowują arsenał: SIPRI szacował go na 410 głowic w styczniu 2023 r., 500 w styczniu 2024 r. i około 620 w styczniu 2026 r. Do USA i Rosji, które razem mają około 83% głowic w zapasach wojskowych, wciąż bardzo daleko.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Role of nuclear weapons grows as geopolitical relations deteriorate—new SIPRI Yearbook out now",
+     "url": "https://www.sipri.org/media/press-release/2024/role-nuclear-weapons-grows-geopolitical-relations-deteriorate-new-sipri-yearbook-out-now"
+    },
+    {
+     "title": "Increasing focus on nuclear weapons amid heightened escalation risks—new SIPRI Yearbook out now",
+     "url": "https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2024 r. Chiny miały około 500 głowic wobec kilku tysięcy u USA i Rosji; Pentagon prognozował ponad 1000 do 2030 r. Pełne zrównanie uchodziło za możliwe najwcześniej w latach 30.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "SIPRI: chiński arsenał wzrósł z 410 głowic (styczeń 2023) do 500 (styczeń 2024).",
+      "data": "2024-06-17",
+      "url": "https://www.sipri.org/media/press-release/2024/role-nuclear-weapons-grows-geopolitical-relations-deteriorate-new-sipri-yearbook-out-now",
+      "title": "Role of nuclear weapons grows as geopolitical relations deteriorate—new SIPRI Yearbook out now"
+     },
+     {
+      "fakt": "SIPRI: w styczniu 2026 r. Chiny miały około 620 głowic i rozbudowywały arsenał najszybciej na świecie; nawet ponad 1000 głowic w 2030 r. to około jedna czwarta zapasów Rosji lub USA.",
+      "data": "2026-06-08",
+      "url": "https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now",
+      "title": "Increasing focus on nuclear weapons amid heightened escalation risks—new SIPRI Yearbook out now"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bru-indie-z-opoznieniem-problemy-demograficzne-chin": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Indie z opóźnieniem doświadczą tych samych problemów demograficznych co Chiny (niskiej dzietności i coraz mniej licznych roczników).",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Dzietność w Indiach spadła z 2,0 dziecka na kobietę w 2021 r. do 1,9 w 2024 r., czyli poniżej poziomu zastępowalności pokoleń. Udział osób w wieku 60+ wzrósł w tym czasie z 9% do 9,7%. Indie są jednak wciąż na wczesnym etapie tego procesu, więc pełne skutki dopiero mogą przyjść.",
+   "outcomeDate": "2026",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "India’s Total Fertility Rate Remains Steady at 2.0 in 2021: Key Demographic Trends",
+     "url": "https://vajiramandravi.com/current-affairs/indias-total-fertility-rate-remains-steady-at-20-in-2021/"
+    },
+    {
+     "title": "Sample Registration System (SRS) Statistical Report 2024",
+     "url": "https://visionias.in/current-affairs/monthly-magazine/2026-06-30/society/sample-registration-system-srs-statistical-report-2024"
+    }
+   ],
+   "prior": 0.94,
+   "priorConfidence": "wysoka",
+   "priorContext": "W połowie 2024 r. dzietność w Indiach była już według badań poniżej zastępowalności, a prognozy demograficzne przewidywały starzenie się kraju i szczyt ludności w drugiej połowie wieku.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2021 r. dzietność w Indiach wynosiła 2,0, udział osób 60+ 9%, a dzieci 0–14 lat 24,8%.",
+      "data": "2021",
+      "url": "https://vajiramandravi.com/current-affairs/indias-total-fertility-rate-remains-steady-at-20-in-2021/",
+      "title": "India’s Total Fertility Rate Remains Steady at 2.0 in 2021: Key Demographic Trends"
+     },
+     {
+      "fakt": "Według raportu SRS za 2024 r. dzietność wyniosła 1,9, poniżej poziomu 2,1, a udział osób 60+ 9,7%.",
+      "data": "2024",
+      "url": "https://visionias.in/current-affairs/monthly-magazine/2026-06-30/society/sample-registration-system-srs-statistical-report-2024",
+      "title": "Sample Registration System (SRS) Statistical Report 2024"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że te same zjawiska co w Chinach już występują, tylko z przesunięciem w czasie, co potwierdzają spadająca dzietność i rosnący udział starszych."
+    }
+   }
+  },
+  "bru-ukraina-mobilizacja-mlodszych-rocznikow": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Ukraina może wkrótce być zmuszona objąć mobilizacją roczniki młodsze niż 25 lat.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Próg mobilizacji pozostał na poziomie 25 lat, także w 2026 r. Zamiast go obniżać, w lutym 2025 r. wprowadzono dla osób w wieku 18–24 lat dobrowolne roczne kontrakty, a w sierpniu 2025 r. pozwolono mężczyznom w wieku 18–22 lat wyjeżdżać z kraju.",
+   "outcomeDate": "2026-05-16",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine's mobilisation crisis: a new minister, old challenges",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-04-03/ukraines-mobilisation-crisis-a-new-minister-old-challenges"
+    },
+    {
+     "title": "Zelenskyy's office head is against mobilisation of men under 25: We would destroy country's future",
+     "url": "https://www.pravda.com.ua/eng/news/2026/05/16/8035004/"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "Wiek obniżono z 27 do 25 lat w kwietniu 2024 r. po wielu miesiącach sporu, więc szybkie kolejne obniżenie uchodziło za politycznie trudne mimo nacisków części zachodnich polityków.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W lutym 2025 r. dla osób w wieku 18–24 lat uruchomiono dobrowolny roczny kontrakt, a minimalny wiek mobilizacji pozostał na poziomie 25 lat.",
+      "data": "2026-04-03",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-04-03/ukraines-mobilisation-crisis-a-new-minister-old-challenges",
+      "title": "Ukraine's mobilisation crisis: a new minister, old challenges"
+     },
+     {
+      "fakt": "W maju 2026 r. mobilizacja obejmowała mężczyzn w wieku 25–60 lat, a szef Biura Prezydenta sprzeciwiał się mobilizowaniu osób w wieku 18–25 lat.",
+      "data": "2026-05-16",
+      "url": "https://www.pravda.com.ua/eng/news/2026/05/16/8035004/",
+      "title": "Zelenskyy's office head is against mobilisation of men under 25: We would destroy country's future"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Niedobór rekrutów i kryzys mobilizacji rzeczywiście wystąpiły, ale władze nie odpowiedziały na nie obniżeniem wieku."
+    }
+   }
+  },
+  "bru-ukraincy-w-polsce-zwarta-mniejszoscia": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Ukraińcy w Polsce nie staną się Polakami, lecz zachowają silną ukraińską tożsamość i będą zwartą mniejszością etniczną.",
+   "outcome": "otwarta",
+   "outcomeNote": "Coraz więcej Ukraińców planuje dłuższy pobyt: 44% mówi o co najmniej kilku latach wobec 22% w 2022 r., a w 2025 r. polskie obywatelstwo dostało 10 295 z nich. Czy zachowają odrębną tożsamość i staną się zwartą mniejszością, okaże się dopiero po wielu latach.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Number of foreigners granted Polish citizenship rose to new record high in 2025",
+     "url": "https://notesfrompoland.com/2026/05/15/number-of-foreigners-granted-polish-citizenship-rose-to-new-record-high-in-2025/"
+    },
+    {
+     "title": "Losy Ukraińców w Polsce. Pracują poniżej kwalifikacji, ale chcą tu zostać",
+     "url": "https://www.money.pl/praca/losy-ukraincow-w-polsce-pracuja-ponizej-kwalifikacji-ale-chca-tu-zostac-7312336500357504a.html"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "niska",
+   "priorContext": "W 2024 r. w Polsce przebywało na stałe lub czasowo ponad milion Ukraińców, a spójnej polityki integracyjnej nie było; los ich tożsamości był przedmiotem dyskusji bez jasnego konsensusu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. polskie obywatelstwo otrzymało 10 295 Ukraińców, a ok. 1,55 mln Ukraińców miało w Polsce dokumenty pobytowe.",
+      "data": "2025",
+      "url": "https://notesfrompoland.com/2026/05/15/number-of-foreigners-granted-polish-citizenship-rose-to-new-record-high-in-2025/",
+      "title": "Number of foreigners granted Polish citizenship rose to new record high in 2025"
+     },
+     {
+      "fakt": "44% badanych Ukraińców planuje zostać w Polsce co najmniej kilka lat, wobec 22% w 2022 r.",
+      "data": "2026",
+      "url": "https://www.money.pl/praca/losy-ukraincow-w-polsce-pracuja-ponizej-kwalifikacji-ale-chca-tu-zostac-7312336500357504a.html",
+      "title": "Losy Ukraińców w Polsce. Pracują poniżej kwalifikacji, ale chcą tu zostać"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bru-polska-dlugo-bez-ustepstw-ws-ekshumacji": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Polska długo nie uzyska od Ukrainy nic istotnego w sprawie ekshumacji ofiar rzezi wołyńskiej.",
+   "outcome": "chybiona",
+   "outcomeNote": "Już w listopadzie 2024 r., pięć miesięcy po tej wypowiedzi, Ukraina zniosła trwający od 2017 r. zakaz ekshumacji, a w kwietniu 2025 r. ruszyły prace w Puźnikach. W 2026 r. przeprowadzono kolejne ekshumacje w Ostrówkach i Woli Ostrowieckiej oraz wydano następne zgody.",
+   "outcomeDate": "2024-11",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "‘We will not haggle over the dead,’ Polish FM says as Poland, Ukraine resume Volhynia exhumations",
+     "url": "https://www.polskieradio.pl/395/7784/Artykul/3515365,‘we-will-not-haggle-over-the-dead’-polish-fm-says-as-poland-ukraine-resume-volhynia-exhumations"
+    },
+    {
+     "title": "Ekshumacje na Wołyniu. Jest decyzja władz Ukrainy",
+     "url": "https://www.polsatnews.pl/wiadomosc/2026-08-08/ekshumacje-na-wolyniu-jest-decyzja-wladz-ukrainy/"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2024 r. obowiązywał ukraiński zakaz ekshumacji z 2017 r. i spór trwał bez przełomu; Polska coraz mocniej naciskała, wiążąc sprawę z relacjami i akcesją Ukrainy do UE.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2024 r. Kijów zniósł moratorium na ekshumacje, a w kwietniu 2025 r. polsko-ukraiński zespół rozpoczął ekshumacje w Puźnikach.",
+      "data": "2025-04-25",
+      "url": "https://www.polskieradio.pl/395/7784/Artykul/3515365,‘we-will-not-haggle-over-the-dead’-polish-fm-says-as-poland-ukraine-resume-volhynia-exhumations",
+      "title": "‘We will not haggle over the dead,’ Polish FM says as Poland, Ukraine resume Volhynia exhumations"
+     },
+     {
+      "fakt": "W Ostrówkach i Woli Ostrowieckiej (13 lipca – 7 sierpnia 2026) wydobyto szczątki 55 osób; Ukraina zatwierdziła też ekshumacje w Hucie Pieniackiej i Ugłach.",
+      "data": "2026-08-08",
+      "url": "https://www.polsatnews.pl/wiadomosc/2026-08-08/ekshumacje-na-wolyniu-jest-decyzja-wladz-ukrainy/",
+      "title": "Ekshumacje na Wołyniu. Jest decyzja władz Ukrainy"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że strona ukraińska nie wyjdzie poza oficjalne stanowisko rządu, tymczasem rząd w Kijowie sam je zmienił."
+    }
+   }
+  }
+ }
+}
