@@ -1,0 +1,3748 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "jbs-rosja-zarobi-na-drogim-gazie",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-opor-wobec-reform-we-francji",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jw-zachodnie-samoloty-na-ukrainie-jesienia-2022",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "mbs3-bialorus-niespokojna-po-wyborach-2020",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jws-brak-ofensywy-ukrainy-pod-chersoniem",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-biden-nie-przywroci-porozumienia-z-iranem",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "brs-mniejsza-unia-przyciagnie-europe-srodkowa": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli powstanie ściślej zintegrowana mniejsza Unia, wiele krajów Europy Środkowej zapewne zdecyduje się do niej przystąpić.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależała od powstania mniejszej, ściślej zintegrowanej Unii. Do grudnia 2026 taka Unia nie powstała; w lutym 2026 trwała dopiero dyskusja o współpracy w węższym gronie.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "António Costa dials back two-speed Europe debate, says it's a 'non-issue'",
+     "url": "https://www.euronews.com/2026/02/13/antonio-costa-dials-back-two-speed-europe-debate-says-its-a-non-issue"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W lutym 2026 przywódcy UE dopiero spierali się o „Europę dwóch prędkości”; przewodniczący Rady Europejskiej uznał to za temat bez znaczenia i nie utworzono nowej grupy.",
+      "data": "2026-02-13",
+      "url": "https://www.euronews.com/2026/02/13/antonio-costa-dials-back-two-speed-europe-debate-says-its-a-non-issue",
+      "title": "António Costa dials back two-speed Europe debate, says it's a 'non-issue'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-brak-sankcji-z-art-7": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Unia Europejska nie nałoży na Polskę sankcji w procedurze z art. 7, bo nie uda się uzyskać wymaganej jednomyślności.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Komisja Europejska zamknęła 29 maja 2024 r. uruchomioną w grudniu 2017 r. procedurę z art. 7 wobec Polski. Żadnych sankcji nie nałożono i nie zawieszono praw Polski w UE.",
+   "outcomeDate": "2024-05-29",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "EU closes Article 7 rule-of-law proceedings against Poland after seven years",
+     "url": "https://notesfrompoland.com/2024/05/29/eu-closes-article-7-rule-of-law-proceedings-against-poland-after-seven-years/"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2017 r. Komisja uruchomiła art. 7, a Węgry zapowiadały weto, więc sankcje powszechnie uznawano za praktycznie niemożliwe.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "29 maja 2024 r. Komisja Europejska zamknęła procedurę z art. 7 wobec Polski, uruchomioną w grudniu 2017 r.; sankcji nie nałożono, choć teoretycznie mogły wymagać jednomyślności pozostałych państw.",
+      "data": "2024-05-29",
+      "url": "https://notesfrompoland.com/2024/05/29/eu-closes-article-7-rule-of-law-proceedings-against-poland-after-seven-years/",
+      "title": "EU closes Article 7 rule-of-law proceedings against Poland after seven years"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał wymóg jednomyślności i sprzeciw sojuszników; procedura nie doszła do etapu głosowania nad sankcjami, a ostatecznie zamknięto ją po zmianie rządu w Polsce."
+    }
+   }
+  },
+  "brs-sojusznicy-polski-przy-art-7": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W sprawie sankcji z art. 7 Polskę poprą Węgry, a zapewne także Litwa i Austria.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Do głosowania nad sankcjami wobec Polski nigdy nie doszło, a w maju 2024 r. Komisja Europejska zamknęła procedurę z art. 7. Nie da się więc sprawdzić, jak zagłosowałyby Węgry, Litwa i Austria.",
+   "outcomeDate": "2024-05-29",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Conclusion of the procedure under Article 7 of the Treaty on the EU against Poland",
+     "url": "https://www.gov.pl/web/justice/conclusion-of-the-procedure-under-article-7-of-the-treaty-on-the-eu-against-poland"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "29 maja 2024 r. Komisja Europejska zamknęła procedurę z art. 7 wobec Polski.",
+      "data": "2024-05-29",
+      "url": "https://www.gov.pl/web/justice/conclusion-of-the-procedure-under-article-7-of-the-treaty-on-the-eu-against-poland",
+      "title": "Conclusion of the procedure under Article 7 of the Treaty on the EU against Poland"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-polska-bez-koalicji-blokujacych": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Polsce raczej nie uda się zbudować koalicji blokujących w Parlamencie i Radzie UE, a dołączanie kolejnych państw i instytucji do krytyków pogorszy jej wizerunek i pozycję w Unii.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W marcu 2018 r. Parlament Europejski poparł uruchomienie art. 7 wobec Polski (422 do 147), a w październiku 2021 r. TSUE nałożył na nią karę 1 mln euro dziennie. Głosowania w Radzie UE stwierdzającego zagrożenie praworządności jednak nie było, a procedurę zamknięto w maju 2024 r.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Resolution on the Commission's decision to activate Article 7(1) TEU as regards the situation in Poland",
+     "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1525326"
+    },
+    {
+     "title": "Poland must pay €1 million daily over judiciary reforms, ECJ rules",
+     "url": "https://www.euronews.com/my-europe/2021/10/27/poland-must-pay-daily-fines-of-1-million-over-its-controversial-judiciary-reforms-ecj-rule"
+    },
+    {
+     "title": "EU closes Article 7 rule-of-law proceedings against Poland after seven years",
+     "url": "https://notesfrompoland.com/2024/05/29/eu-closes-article-7-rule-of-law-proceedings-against-poland-after-seven-years/"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2017 r. Komisja Europejska właśnie uruchomiła art. 7, a Węgry zapowiadały sprzeciw wobec sankcji; spór z Polską wyglądał na długi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Parlament Europejski poparł uruchomienie art. 7 wobec Polski: 422 za, 147 przeciw, 48 wstrzymujących się.",
+      "data": "2018-03-01",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1525326",
+      "title": "Resolution on the Commission's decision to activate Article 7(1) TEU as regards the situation in Poland"
+     },
+     {
+      "fakt": "TSUE nałożył na Polskę karę 1 mln euro dziennie w sporze o sądownictwo.",
+      "data": "2021-10-27",
+      "url": "https://www.euronews.com/my-europe/2021/10/27/poland-must-pay-daily-fines-of-1-million-over-its-controversial-judiciary-reforms-ecj-rule",
+      "title": "Poland must pay €1 million daily over judiciary reforms, ECJ rules"
+     },
+     {
+      "fakt": "Komisja Europejska zamknęła w maju 2024 r. procedurę z art. 7 wobec Polski po siedmiu latach.",
+      "data": "2024-05-29",
+      "url": "https://notesfrompoland.com/2024/05/29/eu-closes-article-7-rule-of-law-proceedings-against-poland-after-seven-years/",
+      "title": "EU closes Article 7 rule-of-law proceedings against Poland after seven years"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na rosnącą liczbę krytyków; potwierdziło się to w Parlamencie i sporach sądowych, a w Radzie sprawa utknęła bez głosowania."
+    }
+   }
+  },
+  "brs-wniosek-z-art-7-odrzucony": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Wniosek z art. 7 zostanie prawdopodobnie odrzucony w głosowaniu w Radzie Europejskiej, a jeśli stanie się to dzięki jednemu lub kilku sojusznikom, będzie to upokorzenie Polski.",
+   "outcome": "chybiona",
+   "outcomeNote": "Do głosowania, w którym wniosek zostałby odrzucony, nigdy nie doszło. Komisja Europejska sama wycofała wniosek i zamknęła procedurę 29 maja 2024 r., po zmianie rządu w Polsce i przedstawieniu planu reform.",
+   "outcomeDate": "2024-05-29",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Zakończenie procedury z art. 7 Traktatu o UE wobec Polski",
+     "url": "https://www.gov.pl/web/sprawiedliwosc/zakonczenie-procedury-z-art-7-traktatu-o-ue-wobec-polski"
+    },
+    {
+     "title": "EU closes Article 7 rule-of-law proceedings against Poland after seven years",
+     "url": "https://notesfrompoland.com/2024/05/29/eu-closes-article-7-rule-of-law-proceedings-against-poland-after-seven-years/"
+    }
+   ],
+   "prior": 0.15,
+   "priorConfidence": "niska",
+   "priorContext": "W grudniu 2017 r. Węgry zapowiadały zablokowanie sankcji, a wielu spodziewało się, że Rada będzie przeciągać sprawę wysłuchaniami bez głosowania.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "29 maja 2024 r. Komisja Europejska wycofała uzasadniony wniosek i zakończyła procedurę z art. 7 wobec Polski.",
+      "data": "2024-05-29",
+      "url": "https://www.gov.pl/web/sprawiedliwosc/zakonczenie-procedury-z-art-7-traktatu-o-ue-wobec-polski",
+      "title": "Zakończenie procedury z art. 7 Traktatu o UE wobec Polski"
+     },
+     {
+      "fakt": "Procedura trwała siedem lat; sankcje wymagałyby jednomyślności, a zakończenie ogłosiła Komisja.",
+      "data": "2024-05-29",
+      "url": "https://notesfrompoland.com/2024/05/29/eu-closes-article-7-rule-of-law-proceedings-against-poland-after-seven-years/",
+      "title": "EU closes Article 7 rule-of-law proceedings against Poland after seven years"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że sprawa przejdzie do głosowania i upadnie dzięki sojusznikom, tymczasem Rada nie głosowała, a o zamknięciu przesądziła zmiana władzy w Polsce."
+    }
+   }
+  },
+  "brs-konflikt-z-komisja-bedzie-trwal": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Konflikt Polski z Komisją Europejską będzie trwał lub się zaostrzał, coraz trudniej będzie z niego wyjść, a niechęć zwolenników PiS do UE będzie rosła.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Spór trwał przez lata i się zaostrzał: w grudniu 2021 r. Komisja wszczęła kolejne postępowanie, a w 2022 r. potrącała Polsce kary z funduszy. Niechęć wyborców PiS do UE wzrosła: w 2017 r. przeciw członkostwu było około 10% z nich, a w styczniu 2026 r. już 26%.",
+   "outcomeDate": "2026-02",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Jakiej Unii chcą Polacy? (CBOS, komunikat nr 50/2017)",
+     "url": "https://cbos.pl/PL/publikacje/raporty/open_file.php?id=5568"
+    },
+    {
+     "title": "Polacy o integracji europejskiej (CBOS, komunikat nr 19/2026)",
+     "url": "https://www.cbos.pl/PL/publikacje/raporty/open_file.php?id=7158"
+    },
+    {
+     "title": "European Commission launches action against Poland for constitutional court violating EU law",
+     "url": "https://notesfrompoland.com/2021/12/22/european-commission-launches-action-against-poland-for-constitutional-court-violating-eu-law/"
+    },
+    {
+     "title": "In unprecedented step, EU to deduct funds from Poland for unpaid fines",
+     "url": "https://notesfrompoland.com/2022/02/08/in-unprecedented-step-eu-to-deduct-funds-from-poland-for-unpaid-fines/"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2017 r. Komisja właśnie uruchomiła art. 7, a wyborcy PiS w większości popierali członkostwo w UE.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "CBOS w 2017 r.: w elektoracie PiS 86% popierało członkostwo w UE, 10% było przeciw.",
+      "data": "2017",
+      "url": "https://cbos.pl/PL/publikacje/raporty/open_file.php?id=5568",
+      "title": "Jakiej Unii chcą Polacy? (CBOS, komunikat nr 50/2017)"
+     },
+     {
+      "fakt": "CBOS w styczniu 2026 r.: w elektoracie PiS 70% popierało członkostwo, 26% było przeciw.",
+      "data": "2026-02",
+      "url": "https://www.cbos.pl/PL/publikacje/raporty/open_file.php?id=7158",
+      "title": "Polacy o integracji europejskiej (CBOS, komunikat nr 19/2026)"
+     },
+     {
+      "fakt": "Komisja Europejska wszczęła w grudniu 2021 r. nowe postępowanie w sprawie Trybunału Konstytucyjnego.",
+      "data": "2021-12-22",
+      "url": "https://notesfrompoland.com/2021/12/22/european-commission-launches-action-against-poland-for-constitutional-court-violating-eu-law/",
+      "title": "European Commission launches action against Poland for constitutional court violating EU law"
+     },
+     {
+      "fakt": "Komisja zapowiedziała potrącenie z funduszy unijnych niezapłaconych przez Polskę kar.",
+      "data": "2022-02-08",
+      "url": "https://notesfrompoland.com/2022/02/08/in-unprecedented-step-eu-to-deduct-funds-from-poland-for-unpaid-fines/",
+      "title": "In unprecedented step, EU to deduct funds from Poland for unpaid fines"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor przewidywał, że obie strony sporu zyskują na eskalacji; spór rzeczywiście się przeciągał, choć sam mechanizm trudno sprawdzić."
+    }
+   }
+  },
+  "brs-kompromis-francji-i-niemiec": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Francja i Niemcy raczej osiągną kompromis w sprawie przyszłości UE, niż ich sojusz trwale się rozpadnie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Sojusz się nie rozpadł: 22 stycznia 2019 r. oba państwa podpisały traktat z Akwizgranu o pogłębieniu współpracy, a 18 maja 2020 r. przedstawiły wspólny plan funduszu odbudowy UE o wartości 500 mld euro.",
+   "outcomeDate": "2020-05-18",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Aachen Treaty",
+     "url": "https://en.wikipedia.org/wiki/Aachen_Treaty"
+    },
+    {
+     "title": "French-German Initiative for the European Recovery from the Coronavirus Crisis",
+     "url": "https://www.elysee.fr/en/emmanuel-macron/2020/05/18/french-german-initiative-for-the-european-recovery-from-the-coronavirus-crisis"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku 2018 r. Macron zabiegał o reformę UE, w Niemczech powstawał rząd deklarujący nowe otwarcie w Europie, a trwałego rozpadu tandemu prawie nikt poważnie nie oczekiwał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Traktat z Akwizgranu o współpracy francusko-niemieckiej podpisano 22 stycznia 2019 r., a wszedł w życie 22 stycznia 2020 r.",
+      "data": "2019-01-22",
+      "url": "https://en.wikipedia.org/wiki/Aachen_Treaty",
+      "title": "Aachen Treaty"
+     },
+     {
+      "fakt": "18 maja 2020 r. Francja i Niemcy ogłosiły wspólną inicjatywę funduszu odbudowy UE o wartości 500 mld euro, finansowanego wspólnymi pożyczkami.",
+      "data": "2020-05-18",
+      "url": "https://www.elysee.fr/en/emmanuel-macron/2020/05/18/french-german-initiative-for-the-european-recovery-from-the-coronavirus-crisis",
+      "title": "French-German Initiative for the European Recovery from the Coronavirus Crisis"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor powołał się na to, że w tej relacji różnice wielokrotnie kończyły się kompromisem, i tak stało się także tym razem."
+    }
+   }
+  },
+  "brs-unia-niekorzystnie-dla-polski": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Sytuacja w UE będzie się rozwijać niekorzystnie dla Polski, choć rozpad Unii i radykalna reforma w stylu francuskim są najmniej prawdopodobne.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Unia się nie rozpadła i nie przeszła radykalnej przebudowy w Nową Unię, ale to, czy rozwój UE był dla Polski niekorzystny, pozostaje oceną. Polska pula polityki spójności na 2021–2027 to ok. 76 mld euro, a w projekcie budżetu na 2028–2034 Polska miała być największym beneficjentem.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Partnership Agreement is a record EUR 76 billion, which is about PLN 350 billion for Poland",
+     "url": "https://www.gov.pl/web/funds-regional-policy/partnership-agreement-is-a-record-eur-76-billion-which-is-about-pln-350-billion-for-poland"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Umowa partnerstwa na lata 2021–2027 przyznała Polsce ok. 76 mld euro.",
+      "data": "2022-06-30",
+      "url": "https://www.gov.pl/web/funds-regional-policy/partnership-agreement-is-a-record-eur-76-billion-which-is-about-pln-350-billion-for-poland",
+      "title": "Partnership Agreement is a record EUR 76 billion, which is about PLN 350 billion for Poland"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-rosnacy-protekcjonizm-w-unii": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Tendencja do ograniczania czterech swobód i protekcjonizmu wewnątrz UE będzie się dalej nasilać.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po kwietniu 2018 r. UE zaostrzyła zasady delegowania pracowników (czerwiec 2018 r.) i przyjęła pakiet mobilności dla transportu drogowego (lipiec 2020 r.), a w marcu 2020 r. Niemcy i Francja ograniczyły wywóz sprzętu ochronnego także do innych państw UE. Pod koniec 2026 r. kontrole na granicach wewnętrznych utrzymywało kilka państw strefy Schengen. Część z tych ograniczeń cofnięto lub uchylono.",
+   "outcomeDate": "2026",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Directive (EU) 2018/957 of the European Parliament and of the Council",
+     "url": "https://www.legislation.gov.uk/eudr/2018/957/introduction/data.html"
+    },
+    {
+     "title": "Mobility Package I: The changes at a glance",
+     "url": "https://www.bmv.de/SharedDocs/EN/Articles/StV/mobility-package-part-1-improvement-social-legislation.html"
+    },
+    {
+     "title": "COVID-19: EU Imposes Export Restrictions on Protective Gear for Healthcare Providers; Additional Restrictions on a Range of Healthcare Products Likely to Follow",
+     "url": "https://www.wilmerhale.com/insights/client-alerts/20200324-eu-imposes-export-restrictions-on-protective-gear-for-healthcare-providers-additional-restrictions-on-a-range-of-healthcare-products-likely-to-follow"
+    },
+    {
+     "title": "Temporary Reintroduction of Border Control",
+     "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area/temporary-reintroduction-border-control_en"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2018 r. trwały spory o delegowanie pracowników i pakiet mobilności, kilka państw utrzymywało kontrole graniczne, a Francja naciskała na „Europę, która chroni”.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "28 czerwca 2018 r. przyjęto dyrektywę 2018/957 zaostrzającą zasady delegowania pracowników",
+      "data": "2018-06-28",
+      "url": "https://www.legislation.gov.uk/eudr/2018/957/introduction/data.html",
+      "title": "Directive (EU) 2018/957 of the European Parliament and of the Council"
+     },
+     {
+      "fakt": "W lipcu 2020 r. przyjęto pakiet mobilności z zasadami delegowania kierowców; TSUE w 2024 r. uchylił tylko obowiązek powrotu pojazdu co osiem tygodni",
+      "data": "2020-07-15",
+      "url": "https://www.bmv.de/SharedDocs/EN/Articles/StV/mobility-package-part-1-improvement-social-legislation.html",
+      "title": "Mobility Package I: The changes at a glance"
+     },
+     {
+      "fakt": "W marcu 2020 r. Niemcy i Francja ograniczyły eksport sprzętu ochronnego, także do państw UE; potem zgodziły się te środki znieść",
+      "data": "2020-03-24",
+      "url": "https://www.wilmerhale.com/insights/client-alerts/20200324-eu-imposes-export-restrictions-on-protective-gear-for-healthcare-providers-additional-restrictions-on-a-range-of-healthcare-products-likely-to-follow",
+      "title": "COVID-19: EU Imposes Export Restrictions on Protective Gear for Healthcare Providers; Additional Restrictions on a Range of Healthcare Products Likely to Follow"
+     },
+     {
+      "fakt": "Kontrole na granicach wewnętrznych na przełomie 2026 i 2027 r. mają m.in. Włochy, Dania, Norwegia, Szwecja, Francja, Austria, Polska i Niemcy",
+      "data": "2026",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area/temporary-reintroduction-border-control_en",
+      "title": "Temporary Reintroduction of Border Control"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał narodowy lobbing protekcjonistyczny przez przepisy unijne; przyjęcie przepisów o delegowaniu i transporcie mimo sprzeciwu części państw jest z tym zbieżne, ale ograniczenia z pandemii i kontrole graniczne miały inne przyczyny."
+    }
+   }
+  },
+  "brs-krotkotrwale-wzmocnienie-usa-na-flance": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Wzmocnienie amerykańskiej obecności w Europie Środkowo-Wschodniej może okazać się krótkotrwałe, bo długofalowe interesy USA przemawiają za jej ograniczaniem.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Obecność USA w regionie nie okazała się krótkotrwała: w Polsce w czerwcu 2019 r. było ok. 4,5 tys. żołnierzy USA, a w maju 2026 r. ok. 10 tys. W 2026 r. USA wstrzymały rotację brygady, lecz w maju Trump zapowiedział wysłanie 5 tys. żołnierzy do Polski.",
+   "outcomeDate": "2026-05-22",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "U.S. Military Presence in Poland",
+     "url": "https://www.everycrsreport.com/files/2019-08-01_IF11280_14b0cfc7f00eb753a344d7ca7b8a7c9e75287723.html"
+    },
+    {
+     "title": "Why is Trump deploying 5,000 troops to Poland?",
+     "url": "https://www.aljazeera.com/amp/news/2026/5/22/why-is-trump-deploying-5000-troops-to-poland"
+    },
+    {
+     "title": "In shift, Trump announces deployment of 5,000 US troops to Poland",
+     "url": "https://www.militarytimes.com/news/pentagon-congress/2026/05/22/in-shift-trump-announces-deployment-of-5000-us-troops-to-poland/"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2018 r. trwało wzmacnianie flanki wschodniej, popierane przez Kongres i Pentagon, choć sceptycyzm Trumpa wobec NATO budził obawy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W czerwcu 2019 r. w Polsce przebywało rotacyjnie ok. 4,5 tys. żołnierzy USA.",
+      "data": "2019-08-01",
+      "url": "https://www.everycrsreport.com/files/2019-08-01_IF11280_14b0cfc7f00eb753a344d7ca7b8a7c9e75287723.html",
+      "title": "U.S. Military Presence in Poland"
+     },
+     {
+      "fakt": "W maju 2026 r. w Polsce było ok. 10 tys. żołnierzy USA, głównie rotacyjnie.",
+      "data": "2026-05-22",
+      "url": "https://www.aljazeera.com/amp/news/2026/5/22/why-is-trump-deploying-5000-troops-to-poland",
+      "title": "Why is Trump deploying 5,000 troops to Poland?"
+     },
+     {
+      "fakt": "Po wstrzymaniu rotacji brygady Trump 21 maja 2026 r. zapowiedział wysłanie 5 tys. żołnierzy do Polski.",
+      "data": "2026-05-22",
+      "url": "https://www.militarytimes.com/news/pentagon-congress/2026/05/22/in-shift-trump-announces-deployment-of-5000-us-troops-to-poland/",
+      "title": "In shift, Trump announces deployment of 5,000 US troops to Poland"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał rywalizację z Chinami i koszt obrony regionu; naciski na ograniczenie obecności się pojawiły, ale wojna w Ukrainie przeważyła na rzecz wzmocnienia."
+    }
+   }
+  },
+  "brs-flanka-pierwsza-do-ciec": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli USA, tracąc przewagę nad Chinami, będą musiały wybierać, skąd się wycofać, wschodnia flanka NATO będzie jednym z pierwszych obszarów cięć.",
+   "outcome": "otwarta",
+   "outcomeNote": "Sygnały są sprzeczne. W październiku 2025 r. USA zakończyły rotację brygady m.in. w Rumunii, ale w maju 2026 r., po nagłym odwołaniu rotacji do Polski, Trump zapowiedział wysłanie tam 5 tys. żołnierzy; zapowiedziano też wycofanie ok. 5 tys. z Niemiec.",
+   "outcomeDate": "2026-05-22",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "The US draws down some troops on NATO's eastern flank",
+     "url": "https://www.militarytimes.com/global/europe/2025/10/29/the-us-draws-down-some-troops-on-natos-eastern-flank/"
+    },
+    {
+     "title": "In shift, Trump announces deployment of 5,000 US troops to Poland",
+     "url": "https://www.militarytimes.com/news/pentagon-congress/2026/05/22/in-shift-trump-announces-deployment-of-5000-us-troops-to-poland/"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2018 r. USA wzmacniały wschodnią flankę, choć spory Trumpa z sojusznikami rodziły pytania o trwałość zaangażowania.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "29 października 2025 r. USA zmniejszyły obecność na wschodniej flance: rotacja brygady, m.in. w Rumunii, nie zostanie zastąpiona, w Rumunii zostaje ok. 1000 żołnierzy.",
+      "data": "2025-10-29",
+      "url": "https://www.militarytimes.com/global/europe/2025/10/29/the-us-draws-down-some-troops-on-natos-eastern-flank/",
+      "title": "The US draws down some troops on NATO's eastern flank"
+     },
+     {
+      "fakt": "22 maja 2026 r. Trump ogłosił wysłanie 5 tys. żołnierzy do Polski, tydzień po odwołaniu rotacji ok. 4 tys.",
+      "data": "2026-05-22",
+      "url": "https://www.militarytimes.com/news/pentagon-congress/2026/05/22/in-shift-trump-announces-deployment-of-5000-us-troops-to-poland/",
+      "title": "In shift, Trump announces deployment of 5,000 US troops to Poland"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-jedwabny-szlak-przywroci-handel-ladowy": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli Nowy Jedwabny Szlak się powiedzie, handel lądowy wróci do łask w międzynarodowej wymianie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależała od powodzenia Nowego Jedwabnego Szlaku jako drogi wielkiej wymiany lądowej. Do tego nie doszło: w 2025 roku przewozy kolejowe między Chinami a UE znów spadły.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "China-EU rail freight volumes fell again in 2025",
+     "url": "https://market-insights.upply.com/en/china-eu-rail-freight-volumes-fell-again-in-2025"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Przewozy kolejowe Chiny–UE korytarzem północnym spadły w 2025 roku o 14,1%, do 310 579 TEU.",
+      "data": "2026-01-30",
+      "url": "https://market-insights.upply.com/en/china-eu-rail-freight-volumes-fell-again-in-2025",
+      "title": "China-EU rail freight volumes fell again in 2025"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-europa-srodkowa-wrotami-szlaku": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli Nowy Jedwabny Szlak się powiedzie, Europie Środkowo-Wschodniej przypadnie ważna, choć pośrednicza rola wrót do i z Europy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależała od powodzenia Nowego Jedwabnego Szlaku jako drogi wielkiej wymiany lądowej. Do tego nie doszło: w 2025 roku przewozy kolejowe między Chinami a UE znów spadły.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "China-EU rail freight volumes fell again in 2025",
+     "url": "https://market-insights.upply.com/en/china-eu-rail-freight-volumes-fell-again-in-2025"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Przewozy kolejowe Chiny–UE korytarzem północnym spadły w 2025 roku o 14,1%, do 310 579 TEU.",
+      "data": "2026-01-30",
+      "url": "https://market-insights.upply.com/en/china-eu-rail-freight-volumes-fell-again-in-2025",
+      "title": "China-EU rail freight volumes fell again in 2025"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-rosnaca-przewaga-chin-nad-rosja": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Przewaga gospodarki Chin nad rosyjską będzie się dalej powiększać.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W cenach stałych gospodarka Chin była w 2017 r. ok. 9,3 raza większa od rosyjskiej, a w 2025 r. ok. 11,8 raza. W cenach bieżących różnica wzrosła z ok. 11 do ok. 17 bln dolarów, choć sam stosunek wahał się wraz z kursem rubla (ok. 8 w 2017 r., ok. 7,6 w 2025 r.).",
+   "outcomeDate": "2025",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "GDP (constant 2015 US$)",
+     "url": "https://api.worldbank.org/v2/country/CHN;RUS/indicator/NY.GDP.MKTP.KD?date=2017:2025&format=json&per_page=50"
+    },
+    {
+     "title": "GDP (current US$)",
+     "url": "https://api.worldbank.org/v2/country/CHN;RUS/indicator/NY.GDP.MKTP.CD?date=2017:2025&format=json&per_page=50"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2018 r. Chiny rosły ok. 6–7% rocznie, a Rosja po recesji 2015–2016 ok. 1–2%; prognozy instytucji międzynarodowych zakładały utrzymanie tej różnicy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKB w cenach stałych 2015 r.: Chiny 12,87 bln USD w 2017 r. i 19,40 bln w 2025 r.; Rosja 1,39 bln i 1,64 bln.",
+      "data": "2025",
+      "url": "https://api.worldbank.org/v2/country/CHN;RUS/indicator/NY.GDP.MKTP.KD?date=2017:2025&format=json&per_page=50",
+      "title": "GDP (constant 2015 US$)"
+     },
+     {
+      "fakt": "PKB w cenach bieżących: Chiny 12,54 bln USD w 2017 r. i 19,50 bln w 2025 r.; Rosja 1,57 bln i 2,56 bln.",
+      "data": "2025",
+      "url": "https://api.worldbank.org/v2/country/CHN;RUS/indicator/NY.GDP.MKTP.CD?date=2017:2025&format=json&per_page=50",
+      "title": "GDP (current US$)"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-stlumienie-protestow-uzalezni-bialorus": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli Łukaszenka krwawo stłumi protesty, Białoruś niemal na pewno znajdzie się w międzynarodowej izolacji, spadną na nią ostrzejsze sankcje i będzie jeszcze bardziej zdana na łaskę Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Władze stłumiły protesty przemocą: raport ONZ opisuje bezprawne pozbawianie życia, tortury i masowe zatrzymania. UE nie uznała wyniku wyborów i nałożyła sankcje, a Łukaszenka we wrześniu 2020 r. dostał od Putina obietnicę pożyczki 1,5 mld dolarów i zapowiadał zacieśnienie więzi.",
+   "outcomeDate": "2020-09-14",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "UN rights chief urges Belarus to promptly release political detainees",
+     "url": "https://news.un.org/en/story/2023/03/1134702"
+    },
+    {
+     "title": "Putin Backs Lukashenko as Belarus Leader Vows Closer Ties",
+     "url": "https://www.themoscowtimes.com/2020/09/14/putin-backs-lukashenko-as-belarus-leader-vows-closer-ties-a71439/pdf"
+    },
+    {
+     "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'",
+     "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2020 r. Łukaszenka tracił poparcie w kraju, a Zachód zapowiadał reakcję; dość powszechnie uważano, że brutalne represje popchną go ku Rosji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Raport ONZ za okres maj 2020 – grudzień 2022 opisuje bezprawne pozbawianie życia, tortury i liczne arbitralne zatrzymania na Białorusi",
+      "data": "2023-03-17",
+      "url": "https://news.un.org/en/story/2023/03/1134702",
+      "title": "UN rights chief urges Belarus to promptly release political detainees"
+     },
+     {
+      "fakt": "Putin obiecał Białorusi pożyczkę 1,5 mld USD, a Łukaszenka zapowiedział bliższe więzi",
+      "data": "2020-09-14",
+      "url": "https://www.themoscowtimes.com/2020/09/14/putin-backs-lukashenko-as-belarus-leader-vows-closer-ties-a71439/pdf",
+      "title": "Putin Backs Lukashenko as Belarus Leader Vows Closer Ties"
+     },
+     {
+      "fakt": "W 2025 r. Łukaszenka nadal opierał się na poparciu Putina; w 2022 r. pozwolił Rosji użyć Białorusi do inwazji na Ukrainę",
+      "data": "2025-03-25",
+      "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future",
+      "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że im słabszy i bardziej odrzucany przez Zachód Łukaszenka, tym bardziej musi zabiegać o Kreml; tak się stało."
+    }
+   }
+  },
+  "brs-slabszy-lukaszenka-bardziej-zalezny": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Im słabszy będzie Łukaszenka, tym głębiej uzależni się od Putina.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po protestach 2020 r. osłabiony Łukaszenka oparł się na Rosji: dostał 1,5 mld dolarów pożyczki, w 2023 r. Rosja miała ok. 70% handlu Białorusi i rozmieściła tam broń jądrową.",
+   "outcomeDate": "2023",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin Grants Belarus $1.5 Billion Loan",
+     "url": "https://www.voanews.com/a/europe_putin-grants-belarus-15-billion-loan/6195875.html"
+    },
+    {
+     "title": "Towards a dependence with no alternative: Russia's increased role in the Belarusian economy",
+     "url": "https://osw.waw.pl/en/publikacje/osw-commentary/2023-08-18/towards-a-dependence-no-alternative-russias-increased-role"
+    },
+    {
+     "title": "Russian Weapons Transfer Said Complete",
+     "url": "https://www.armscontrol.org/act/2024-01/news-briefs/russian-weapons-transfer-said-complete"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2020 r. Łukaszenka stracił legitymację i szukał pomocy w Moskwie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "14 września 2020 r. Putin przyznał Łukaszence w Soczi 1,5 mld dolarów pożyczki w trakcie masowych protestów.",
+      "data": "2020-09-14",
+      "url": "https://www.voanews.com/a/europe_putin-grants-belarus-15-billion-loan/6195875.html",
+      "title": "Putin Grants Belarus $1.5 Billion Loan"
+     },
+     {
+      "fakt": "W 2023 r. na Rosję przypadało ok. 70% handlu towarowego Białorusi, a udział UE w białoruskim eksporcie spadł do ok. 5% z 40–50% trzy lata wcześniej.",
+      "data": "2023-08-18",
+      "url": "https://osw.waw.pl/en/publikacje/osw-commentary/2023-08-18/towards-a-dependence-no-alternative-russias-increased-role",
+      "title": "Towards a dependence with no alternative: Russia's increased role in the Belarusian economy"
+     },
+     {
+      "fakt": "W 2023 r. Rosja rozmieściła na Białorusi taktyczną broń jądrową, zachowując nad nią kontrolę.",
+      "data": "2023",
+      "url": "https://www.armscontrol.org/act/2024-01/news-briefs/russian-weapons-transfer-said-complete",
+      "title": "Russian Weapons Transfer Said Complete"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że niepopularny w kraju i izolowany na Zachodzie dyktator musi zabiegać o wsparcie Kremla, i tak się stało."
+    }
+   }
+  },
+  "brs-rosja-podporzadkuje-zagrozona-bialorus": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli Rosji będzie grozić utrata Białorusi, zrobi wszystko, by ją sobie ostatecznie podporządkować.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W czasie protestów 2020 r. Rosja wsparła Łukaszenkę m.in. pożyczką. Potem uzależniła Białoruś gospodarczo, a w 2023 r. rozmieściła tam taktyczną broń jądrową.",
+   "outcomeDate": "2023",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin Grants Belarus $1.5 Billion Loan",
+     "url": "https://www.voanews.com/a/europe_putin-grants-belarus-15-billion-loan/6195875.html"
+    },
+    {
+     "title": "Towards a dependence with no alternative: Russia's increased role in the Belarusian economy",
+     "url": "https://osw.waw.pl/en/publikacje/osw-commentary/2023-08-18/towards-a-dependence-no-alternative-russias-increased-role"
+    },
+    {
+     "title": "Russian Weapons Transfer Said Complete",
+     "url": "https://www.armscontrol.org/act/2024-01/news-briefs/russian-weapons-transfer-said-complete"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2020 r. protesty po wyborach zagrażały władzy Łukaszenki, a spodziewano się, że Rosja nie dopuści do zwrotu Białorusi na Zachód.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "14 września 2020 r. Putin przyznał Łukaszence w Soczi 1,5 mld dolarów pożyczki w trakcie masowych protestów.",
+      "data": "2020-09-14",
+      "url": "https://www.voanews.com/a/europe_putin-grants-belarus-15-billion-loan/6195875.html",
+      "title": "Putin Grants Belarus $1.5 Billion Loan"
+     },
+     {
+      "fakt": "W 2023 r. na Rosję przypadało ok. 70% handlu towarowego Białorusi, a udział UE w białoruskim eksporcie spadł do ok. 5% z 40–50% trzy lata wcześniej.",
+      "data": "2023-08-18",
+      "url": "https://osw.waw.pl/en/publikacje/osw-commentary/2023-08-18/towards-a-dependence-no-alternative-russias-increased-role",
+      "title": "Towards a dependence with no alternative: Russia's increased role in the Belarusian economy"
+     },
+     {
+      "fakt": "W 2023 r. Rosja rozmieściła na Białorusi taktyczną broń jądrową, zachowując nad nią kontrolę.",
+      "data": "2023",
+      "url": "https://www.armscontrol.org/act/2024-01/news-briefs/russian-weapons-transfer-said-complete",
+      "title": "Russian Weapons Transfer Said Complete"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Moskwa nie pozwoli na utratę Białorusi; działania Rosji po 2020 r. to potwierdzają."
+    }
+   }
+  },
+  "brs-kreml-zablokuje-zwrot-na-zachod": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Kreml będzie przeciwdziałał zwrotowi Białorusi na Zachód po ewentualnym przejęciu władzy przez opozycję.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem było przejęcie władzy przez białoruską opozycję. To nie nastąpiło: Łukaszenka rządzi nadal, a w styczniu 2025 ogłoszono jego siódmą kadencję.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarus strongman wins a 7th term in an election the opposition calls a farce",
+     "url": "https://www.yahoo.com/news/belarus-strongman-set-win-7th-050133324.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według oficjalnych wyników Łukaszenka wygrał wybory 26 stycznia 2025 i objął siódmą kadencję; opozycja i UE uznały je za fikcję.",
+      "data": "2025-01-27",
+      "url": "https://www.yahoo.com/news/belarus-strongman-set-win-7th-050133324.html",
+      "title": "Belarus strongman wins a 7th term in an election the opposition calls a farce"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-rosnaca-pomoc-rosji-dla-rezimu": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli kryzys na Białorusi będzie trwał, rola Rosji jako dostawcy pomocy dla reżimu będzie dalej rosła.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Kryzys trwał, a już we wrześniu 2020 r. Rosja przyznała Łukaszence 1,5 mld dolarów pożyczki. W 2023 r. na Rosję przypadało ok. 70% handlu Białorusi.",
+   "outcomeDate": "2023",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin Grants Belarus $1.5 Billion Loan",
+     "url": "https://www.voanews.com/a/europe_putin-grants-belarus-15-billion-loan/6195875.html"
+    },
+    {
+     "title": "Towards a dependence with no alternative: Russia's increased role in the Belarusian economy",
+     "url": "https://osw.waw.pl/en/publikacje/osw-commentary/2023-08-18/towards-a-dependence-no-alternative-russias-increased-role"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "We wrześniu 2020 r. trwały masowe protesty, a Łukaszenka szukał wsparcia w Moskwie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "14 września 2020 r. Putin przyznał Łukaszence w Soczi 1,5 mld dolarów pożyczki w trakcie masowych protestów.",
+      "data": "2020-09-14",
+      "url": "https://www.voanews.com/a/europe_putin-grants-belarus-15-billion-loan/6195875.html",
+      "title": "Putin Grants Belarus $1.5 Billion Loan"
+     },
+     {
+      "fakt": "W 2023 r. na Rosję przypadało ok. 70% handlu towarowego Białorusi, a udział UE w białoruskim eksporcie spadł do ok. 5% z 40–50% trzy lata wcześniej.",
+      "data": "2023-08-18",
+      "url": "https://osw.waw.pl/en/publikacje/osw-commentary/2023-08-18/towards-a-dependence-no-alternative-russias-increased-role",
+      "title": "Towards a dependence with no alternative: Russia's increased role in the Belarusian economy"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że osłabiony i izolowany reżim nie ma innego sponsora niż Rosja; sankcje i utrata rynku UE to potwierdziły."
+    }
+   }
+  },
+  "brs-kreml-broni-wplywow-na-bialorusi": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Kreml, nawet zmuszony do współpracy z osłabionym Łukaszenką, przeznaczy wszelkie dostępne środki na utrzymanie swoich wpływów na Białorusi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja postawiła na Łukaszenkę: we wrześniu 2020 r. przyznała mu 1,5 mld dolarów pożyczki, a potem zacieśniła zależność gospodarczą i wojskową, w tym przez rozmieszczenie broni jądrowej w 2023 r.",
+   "outcomeDate": "2023",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin Grants Belarus $1.5 Billion Loan",
+     "url": "https://www.voanews.com/a/europe_putin-grants-belarus-15-billion-loan/6195875.html"
+    },
+    {
+     "title": "Towards a dependence with no alternative: Russia's increased role in the Belarusian economy",
+     "url": "https://osw.waw.pl/en/publikacje/osw-commentary/2023-08-18/towards-a-dependence-no-alternative-russias-increased-role"
+    },
+    {
+     "title": "Russian Weapons Transfer Said Complete",
+     "url": "https://www.armscontrol.org/act/2024-01/news-briefs/russian-weapons-transfer-said-complete"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "We wrześniu 2020 r. Kreml uznał Łukaszenkę za prawowitego prezydenta i szykował spotkanie w Soczi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "14 września 2020 r. Putin przyznał Łukaszence w Soczi 1,5 mld dolarów pożyczki w trakcie masowych protestów.",
+      "data": "2020-09-14",
+      "url": "https://www.voanews.com/a/europe_putin-grants-belarus-15-billion-loan/6195875.html",
+      "title": "Putin Grants Belarus $1.5 Billion Loan"
+     },
+     {
+      "fakt": "W 2023 r. na Rosję przypadało ok. 70% handlu towarowego Białorusi, a udział UE w białoruskim eksporcie spadł do ok. 5% z 40–50% trzy lata wcześniej.",
+      "data": "2023-08-18",
+      "url": "https://osw.waw.pl/en/publikacje/osw-commentary/2023-08-18/towards-a-dependence-no-alternative-russias-increased-role",
+      "title": "Towards a dependence with no alternative: Russia's increased role in the Belarusian economy"
+     },
+     {
+      "fakt": "W 2023 r. Rosja rozmieściła na Białorusi taktyczną broń jądrową, zachowując nad nią kontrolę.",
+      "data": "2023",
+      "url": "https://www.armscontrol.org/act/2024-01/news-briefs/russian-weapons-transfer-said-complete",
+      "title": "Russian Weapons Transfer Said Complete"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Rosja nie zrezygnuje z Białorusi mimo własnych kłopotów gospodarczych, i tak się stało."
+    }
+   }
+  },
+  "brs-brak-asertywnego-przywodztwa-bialorusi": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Na Białorusi raczej nie wyłoni się nowe, asertywne wobec Moskwy przywództwo, nawet przy dopuszczalnym wariancie problemów Rosji lub zwycięstwa opozycji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Protesty z 2020 r. nie przyniosły zmiany władzy: Łukaszenka został, a 25 marca 2025 r. zaprzysiężono go na siódmą kadencję. W grudniu 2025 r. Rosja rozmieściła na Białorusi rakiety Oriesznik, więc władze w Mińsku nie odsunęły się od Moskwy.",
+   "outcomeDate": "2025-03-25",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future' | Euronews",
+     "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future"
+    },
+    {
+     "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2020 r. trwały masowe protesty, ale Łukaszenka utrzymywał aparat siłowy i dostał poparcie Kremla; antyrosyjskiego zwrotu mało kto oczekiwał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "25 marca 2025 r. Łukaszenka został zaprzysiężony na siódmą kadencję; po protestach 2020 r. aresztowano ponad 65 tys. osób, a w 2022 r. udostępnił Rosji terytorium do inwazji na Ukrainę.",
+      "data": "2025-03-25",
+      "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future",
+      "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future' | Euronews"
+     },
+     {
+      "fakt": "W grudniu 2025 r. Rosja i Białoruś potwierdziły rozmieszczenie na Białorusi rosyjskiego systemu rakietowego Oriesznik.",
+      "data": "2025-12-31",
+      "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions",
+      "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions | Russia-Ukraine war News | Al Jazeera"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na zasoby i zręczne działania Rosji oraz mniejsze zainteresowanie Zachodu; Mińsk rzeczywiście pozostał przy Moskwie."
+    }
+   }
+  },
+  "brs-bialorus-co-najwyzej-status-quo": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W kryzysie białoruskim Polska może liczyć co najwyżej na zachowanie geopolitycznego status quo z pewnym otwarciem na wpływy zachodnie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Białoruś nie przeszła na stronę Zachodu: w 2022 r. udostępniła terytorium do pełnoskalowej inwazji Rosji na Ukrainę i pozostała przy Moskwie. Częściowe otwarcie przyszło dopiero w latach 2025–2026, gdy USA znosiły część sankcji w zamian za zwolnienia więźniów.",
+   "outcomeDate": "2022-02-24",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Belarus' authoritarian leader Lukashenko meets U.S. envoy to push for lifting remaining sanctions",
+     "url": "https://pbs.org/newshour/world/belarus-authoritarian-leader-lukashenko-meets-u-s-envoy-to-push-for-lifting-remaining-sanctions"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2020 r. trwały protesty, a Rosja już zaoferowała Łukaszence wsparcie; wyrwanie Białorusi spod wpływu Rosji uważano za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Białoruś pozwoliła Rosji użyć swojego terytorium do inwazji w 2022 r.; od 2025 r. USA znoszą część sankcji za zwolnienia więźniów, a w marcu 2026 r. uwolniono 250 osób.",
+      "data": "2026-09-15",
+      "url": "https://pbs.org/newshour/world/belarus-authoritarian-leader-lukashenko-meets-u-s-envoy-to-push-for-lifting-remaining-sanctions",
+      "title": "Belarus' authoritarian leader Lukashenko meets U.S. envoy to push for lifting remaining sanctions"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał zręczną i mocno zaangażowaną Rosję, poparcie Chin i podzielony Zachód; Moskwa istotnie utrzymała Białoruś przy sobie."
+    }
+   }
+  },
+  "brs-porozumienie-mocarstw-o-bialorusi": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "O przyszłości Białorusi prawdopodobnie zdecyduje porozumienie mocarstw, którego stronami będą m.in. USA, Niemcy, Francja i UE.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Przez ponad sześć lat od kryzysu 2020 r. żadne takie wielostronne porozumienie nie powstało. Rosja rozmieściła na Białorusi system rakietowy Oresznik, a USA układały się z Łukaszenką dwustronnie, wymieniając ulgi w sankcjach na zwalnianie więźniów.",
+   "outcomeDate": "2025-12-31",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions",
+     "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions"
+    },
+    {
+     "title": "Belarus frees 123 prisoners including Ales Bialiatski as US lifts sanctions",
+     "url": "https://www.aljazeera.com/news/2025/12/13/belarus-frees-123-prisoners-including-ales-bialiatski-as-us-lifts-sanctions"
+    }
+   ],
+   "prior": 0.08,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2020 r. trwały masowe protesty, Kreml poparł Łukaszenkę i odrzucał zachodnie pośrednictwo, więc układ mocarstw w sprawie Białorusi wydawał się mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2025 r. Rosja ogłosiła, że jej system Oresznik wszedł do dyżuru bojowego na Białorusi.",
+      "data": "2025-12-31",
+      "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions",
+      "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions"
+     },
+     {
+      "fakt": "13 grudnia 2025 r. po rozmowach w Mińsku wysłannika USA z Łukaszenką uwolniono 123 więźniów, a USA zniosły sankcje na potas; stronami porozumienia były tylko USA i Białoruś.",
+      "data": "2025-12-13",
+      "url": "https://www.aljazeera.com/news/2025/12/13/belarus-frees-123-prisoners-including-ales-bialiatski-as-us-lifts-sanctions",
+      "title": "Belarus frees 123 prisoners including Ales Bialiatski as US lifts sanctions"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-europa-nie-zostanie-supermocarstwem": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Europa w dającej się przewidzieć przyszłości nie stanie się supermocarstwem.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Prawie siedem lat później Europa nadal zależy od USA w obronie: w latach 2021–2025 import broni przez państwa europejskie więcej niż się potroił, z czego 48% pochodziło z USA, a w grudniu 2026 r. w Europie stacjonowało ok. 80 tys. żołnierzy USA.",
+   "outcomeDate": "2026-12-09",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Europe becoming arms powerhouse despite increased imports, says SIPRI",
+     "url": "https://aljazeera.com/news/2026/3/9/europe-becoming-arms-powerhouse-despite-increased-imports-says-sipri"
+    },
+    {
+     "title": "Congressional defense bill could bolster NATO's eastern flank amid withdrawal threats",
+     "url": "https://www.stripes.com/theaters/europe/2026-12-09/ndaa-eucom-troop-levels-23710517.html"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2020 r., po brexicie i przy sporach w UE, mało kto spodziewał się, że Europa stanie się w przewidywalnym czasie supermocarstwem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Import broni państw europejskich w latach 2021–2025 był ponad trzy razy większy niż w 2016–2020, a 48% pochodziło z USA.",
+      "data": "2026-03-09",
+      "url": "https://aljazeera.com/news/2026/3/9/europe-becoming-arms-powerhouse-despite-increased-imports-says-sipri",
+      "title": "Europe becoming arms powerhouse despite increased imports, says SIPRI"
+     },
+     {
+      "fakt": "W grudniu 2026 r. w Europie było ok. 80 tys. żołnierzy USA, a Kongres chronił ten poziom przed cięciami.",
+      "data": "2026-12-09",
+      "url": "https://www.stripes.com/theaters/europe/2026-12-09/ndaa-eucom-troop-levels-23710517.html",
+      "title": "Congressional defense bill could bolster NATO's eastern flank amid withdrawal threats"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał podziały polityczne państw UE; trudności z jednością i zależność od USA są z tym zgodne, ale same dane obronne nie izolują tej przyczyny."
+    }
+   }
+  },
+  "brs-usa-chiny-bez-goracej-wojny": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Rywalizacja USA z Chinami raczej nie przerodzi się w gorącą wojnę.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. wojny nie było: we wrześniu 2026 r. Xi odwiedził Waszyngton, w listopadzie spotkał się z Trumpem i Putinem w Shenzhen, a strony pracują nad przedłużeniem rozejmu handlowego.",
+   "outcomeDate": "2026-12-18",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China confirms it's working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline",
+     "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/"
+    },
+    {
+     "title": "China, Russia, U.S. to Discuss Nuclear Risk Reduction",
+     "url": "https://www.armscontrol.org/node/15586"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2020 r. trwała wojna handlowa i napięcia na Pacyfiku, lecz otwartą wojnę USA–Chiny w przewidywalnym czasie uważano za mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2026 r. podczas wizyty Xi w Waszyngtonie przedłużono rozejm handlowy, a w grudniu strony pracowały nad kolejnym przedłużeniem.",
+      "data": "2026-12-18",
+      "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/",
+      "title": "China confirms it's working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline"
+     },
+     {
+      "fakt": "19 listopada 2026 r. w Shenzhen Trump, Putin i Xi spotkali się i uzgodnili dialog o ograniczaniu ryzyka jądrowego.",
+      "data": "2026-11-19",
+      "url": "https://www.armscontrol.org/node/15586",
+      "title": "China, Russia, U.S. to Discuss Nuclear Risk Reduction"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-malejaca-przewaga-militarna-usa": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Przewaga militarna USA nad Chinami będzie z każdym miesiącem maleć.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W 2020 r. chińska flota liczyła ok. 360 okrętów przy 296 amerykańskich, a w raporcie z 2025 r. ponad 370 przy 296. Chiny zwiększały też wydatki wojskowe (w 2025 r. o 7,4%, gdy amerykańskie spadły o 7,5%) i arsenał jądrowy (ok. 620 głowic na początku 2026 r.).",
+   "outcomeDate": "2026",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China Naval Modernization: Implications for U.S. Navy Capabilities—Background and Issues for Congress",
+     "url": "https://www.everycrsreport.com/reports/RL33153.html"
+    },
+    {
+     "title": "Global military spending surges and reaches record high",
+     "url": "https://www.defensenews.com/global/2026/04/27/global-military-spending-surges-and-reaches-record-high/"
+    },
+    {
+     "title": "Nuclear risks rise as powers expand and modernise arsenals: SIPRI study",
+     "url": "https://www.aljazeera.com/news/2026/6/8/nuclear-risks-rise-as-powers-expand-and-modernise-arsenals-study-finds"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2020 r. szybka modernizacja armii chińskiej była dobrze udokumentowana i powszechnie spodziewano się dalszego zmniejszania przewagi USA.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Marynarka Chin miała 360 okrętów bojowych w 2020 r. (USA 296) i ponad 370 według nowszych danych Pentagonu (USA 296 we wrześniu 2024 r.).",
+      "data": "2025-04-24",
+      "url": "https://www.everycrsreport.com/reports/RL33153.html",
+      "title": "China Naval Modernization: Implications for U.S. Navy Capabilities—Background and Issues for Congress"
+     },
+     {
+      "fakt": "W 2025 r. wydatki wojskowe Chin wzrosły o 7,4% do ok. 336 mld dolarów, a USA spadły o 7,5% do 954 mld.",
+      "data": "2026-04-27",
+      "url": "https://www.defensenews.com/global/2026/04/27/global-military-spending-surges-and-reaches-record-high/",
+      "title": "Global military spending surges and reaches record high"
+     },
+     {
+      "fakt": "Chiński arsenał urósł do ok. 620 głowic, szybciej niż jakikolwiek inny.",
+      "data": "2026-06-08",
+      "url": "https://www.aljazeera.com/news/2026/6/8/nuclear-risks-rise-as-powers-expand-and-modernise-arsenals-study-finds",
+      "title": "Nuclear risks rise as powers expand and modernise arsenals: SIPRI study"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-brak-francuskiego-parasola-dla-regionu": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Również w dłuższej perspektywie Francja raczej nie zaoferuje Europie Środkowo-Wschodniej większych gwarancji nuklearnych niż zobowiązania w NATO.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "W marcu 2026 r. Macron ogłosił „wysunięte odstraszanie” z udziałem Polski i siedmiu innych państw, z możliwością czasowego rozmieszczania u nich francuskich samolotów zdolnych przenosić broń jądrową, a w lipcu 2026 r. Francja i Polska zebrały pierwszą grupę sterującą ds. nuklearnych. Formalnej gwarancji nie dano, a decyzję o użyciu broni nadal podejmuje wyłącznie Francja.",
+   "outcomeDate": "2026-07-10",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "France to increase nuclear warheads, lend nuclear aircraft to Europe allies",
+     "url": "https://www.aljazeera.com/news/2026/3/2/france-to-increase-nuclear-warheads-lend-nuclear-aircraft-to-europe-allies"
+    },
+    {
+     "title": "France and Poland held their first Nuclear Steering Group meeting in Paris.",
+     "url": "https://www.elysee.fr/en/emmanuel-macron/2026/07/10/france-and-poland-held-their-first-nuclear-steering-group-meeting-in-paris"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2020 r., po przemówieniu Macrona o europejskim wymiarze odstraszania, Niemcy i Polska reagowały chłodno i nie spodziewano się realnych gwarancji francuskich dla regionu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Macron zapowiedział więcej głowic i czasowe rozmieszczanie francuskich sił jądrowych w ośmiu państwach, w tym w Polsce, w ramach struktury odrębnej od NATO.",
+      "data": "2026-03-02",
+      "url": "https://www.aljazeera.com/news/2026/3/2/france-to-increase-nuclear-warheads-lend-nuclear-aircraft-to-europe-allies",
+      "title": "France to increase nuclear warheads, lend nuclear aircraft to Europe allies"
+     },
+     {
+      "fakt": "Francja i Polska odbyły pierwsze posiedzenie grupy sterującej ds. nuklearnych i przyjęły mapę drogową.",
+      "data": "2026-07-10",
+      "url": "https://www.elysee.fr/en/emmanuel-macron/2026/07/10/france-and-poland-held-their-first-nuclear-steering-group-meeting-in-paris",
+      "title": "France and Poland held their first Nuclear Steering Group meeting in Paris."
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał mały arsenał, zapowiadane redukcje i zwrot ku Rosji; po 2022 r. Francja zerwała z Rosją i zapowiedziała zwiększenie arsenału."
+    }
+   }
+  },
+  "brs-brak-trzeciej-wojny-swiatowej": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W najbliższej przyszłości rywalizacja USA z Chinami nie przerodzi się w III wojnę światową; ryzyko jest niskie, a duża wojna między nimi bardzo mało prawdopodobna.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do grudnia 2026 r. nie wybuchła ani wojna światowa, ani wojna między USA a Chinami. W maju 2026 r. Trump i Xi spotkali się w Pekinie, a we wrześniu 2026 r. ponownie w Waszyngtonie.",
+   "outcomeDate": "2026-12-23",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "In China summit, Trump touts 'fantastic trade deals' with Xi as nations try to stabilize relationship",
+     "url": "https://www.cbsnews.com/news/trump-wraps-up-visit-with-xi-in-china/"
+    },
+    {
+     "title": "White House Announces Product Lists for Potential Tariff Cuts under U.S.-China Board of Trade Mechanism",
+     "url": "https://www.cov.com/en/news-and-insights/insights/2026/10/white-house-announces-product-lists-for-potential-tariff-cuts-under-us-china-board-of-trade-mechanism"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2020 r. napięcie USA–Chiny rosło i pojawiały się alarmistyczne głosy, ale mało kto uważał wojnę światową w ciągu kilku lat za realną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "14–15 maja 2026 r. Trump i Xi spotkali się w Pekinie, rozmawiając o handlu i stabilizacji relacji",
+      "data": "2026-05-15",
+      "url": "https://www.cbsnews.com/news/trump-wraps-up-visit-with-xi-in-china/",
+      "title": "In China summit, Trump touts 'fantastic trade deals' with Xi as nations try to stabilize relationship"
+     },
+     {
+      "fakt": "24–25 września 2026 r. Trump i Xi spotkali się w Waszyngtonie, po czym ogłoszono listy towarów do obniżki ceł",
+      "data": "2026-10-05",
+      "url": "https://www.cov.com/en/news-and-insights/insights/2026/10/white-house-announces-product-lists-for-potential-tariff-cuts-under-us-china-board-of-trade-mechanism",
+      "title": "White House Announces Product Lists for Potential Tariff Cuts under U.S.-China Board of Trade Mechanism"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że obie strony znają ryzyko eskalacji i jej przeciwdziałają; kolejne spotkania na szczycie są z tym zgodne."
+    }
+   }
+  },
+  "brs-dluzsza-pandemia-pogorszy-zadluzenie": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Pandemia prawdopodobnie potrwa dłużej, a wtedy problem zadłużenia stanie się jeszcze cięższy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Pandemia trwała jeszcze długo: WHO zakończyła stan zagrożenia zdrowia publicznego dopiero 5 maja 2023 r. Zadłużenie urosło: w 2020 r. globalny dług sięgnął 256% PKB (rekordowe 99% dla długu publicznego), a w 2025 r. dług publiczny wynosił niemal 94% PKB i ma dojść do 100% w 2029 r.",
+   "outcomeDate": "2021-12-15",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Global Debt Reaches a Record $226 Trillion",
+     "url": "https://www.imf.org/en/Blogs/Articles/2021/12/15/blog-global-debt-reaches-a-record-226-trillion"
+    },
+    {
+     "title": "COVID-19 no longer constitutes a public health emergency of international concern",
+     "url": "https://www.paho.org/en/news/8-5-2023-covid-19-no-longer-constitutes-public-health-emergency-international-concern"
+    },
+    {
+     "title": "Fiscal Policy under Pressure: High Debt, Rising Risks",
+     "url": "https://www.imf.org/en/publications/fm/issues/2026/04/15/fiscal-monitor-april-2026"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2020 r. rządy uruchamiały ogromne pakiety pomocowe, a MFW prognozował skokowy wzrost długu; spodziewano się kolejnych fal zakażeń.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2020 r. globalny dług wzrósł o 28 pkt proc. do 256% PKB, a dług publiczny do rekordowych 99% PKB.",
+      "data": "2021-12-15",
+      "url": "https://www.imf.org/en/Blogs/Articles/2021/12/15/blog-global-debt-reaches-a-record-226-trillion",
+      "title": "Global Debt Reaches a Record $226 Trillion"
+     },
+     {
+      "fakt": "5 maja 2023 r. WHO uznała, że COVID-19 nie jest już stanem zagrożenia zdrowia publicznego o zasięgu międzynarodowym.",
+      "data": "2023-05-08",
+      "url": "https://www.paho.org/en/news/8-5-2023-covid-19-no-longer-constitutes-public-health-emergency-international-concern",
+      "title": "COVID-19 no longer constitutes a public health emergency of international concern"
+     },
+     {
+      "fakt": "Globalny dług publiczny wynosił w 2025 r. niemal 94% PKB i według MFW osiągnie 100% w 2029 r.",
+      "data": "2026-04-15",
+      "url": "https://www.imf.org/en/publications/fm/issues/2026/04/15/fiscal-monitor-april-2026",
+      "title": "Fiscal Policy under Pressure: High Debt, Rising Risks"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał, że dług rośnie z konieczności i dłuższa zaraza pogłębi problem; dług w czasie pandemii rzeczywiście rekordowo wzrósł."
+    }
+   }
+  },
+  "brs-usa-przegraja-rywalizacje-z-chinami": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "USA przegrają rywalizację z Chinami; amerykańskie zwycięstwo jest bardzo mało prawdopodobne.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. rywalizacja trwa i nie ma rozstrzygnięcia, a teza nie ma terminu. Żadna ze stron nie zdobyła przewagi, którą można by uznać za koniec tej rywalizacji.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "W maju 2020 r., w czasie pandemii, spór o to, kto zyska przewagę, był żywy, ale wielu obserwatorów nadal uważało przewagę USA za trwałą.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "brs-dluga-rywalizacja-usa-z-chinami": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Rywalizacja USA z Chinami będzie długa, bez rychłego rozstrzygnięcia, z wieloma konfliktami na różnych polach, które będą przygasać i wracać.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. rywalizacja nie została rozstrzygnięta i przebiegała falami: w 2025 r. cła USA sięgnęły 145%, potem zawarto rozejm, który obowiązuje do 10 stycznia 2027 r. O tym, jak długo potrwa całość, będzie wiadomo dopiero po latach.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China confirms it's working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline",
+     "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/"
+    },
+    {
+     "title": "Trump Raises Tariffs on China to 145% – Overview and Trade Implications",
+     "url": "https://www.china-briefing.com/news/trump-raises-tariffs-on-china-to-145-overview-and-trade-implications/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2020 r., w czasie sporu o handel i pandemię, długa rywalizacja USA z Chinami była powszechnie oczekiwana.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Cła USA na chińskie towary sięgały w 2025 r. 145%; rozejm z października 2025 r. obowiązuje do 10 stycznia 2027 r. i trwały rozmowy o jego przedłużeniu.",
+      "data": "2026-12-18",
+      "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/",
+      "title": "China confirms it's working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline"
+     },
+     {
+      "fakt": "W kwietniu 2025 r. łączne cło USA na chińskie towary sięgnęło 145%.",
+      "data": "2025-04-11",
+      "url": "https://www.china-briefing.com/news/trump-raises-tariffs-on-china-to-145-overview-and-trade-implications/",
+      "title": "Trump Raises Tariffs on China to 145% – Overview and Trade Implications"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na zbliżoną potęgę rywali i brak sposobu szybkiego rozstrzygnięcia; kolejne starcia handlowe i rozejmy to potwierdzają."
+    }
+   }
+  },
+  "brs-utrata-prymatu-bez-powstrzymania-chin": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli USA nie powstrzymają wzrostu potęgi Chin, trwale utracą status mocarstwa numer jeden.",
+   "outcome": "otwarta",
+   "outcomeNote": "Wzrost Chin trwa: w 2025 r. PKB urósł o 5%, a nadwyżka w handlu towarami wzrosła o 20,4%, do ok. 8,5 bln juanów. USA do grudnia 2026 r. nie utraciły jednak w sposób jednoznaczny i trwały pozycji pierwszego mocarstwa, więc o skutku na razie nie można rozstrzygnąć.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "STATISTICAL COMMUNIQUÉ OF THE PEOPLE'S REPUBLIC OF CHINA ON THE 2025 NATIONAL ECONOMIC AND SOCIAL DEVELOPMENT",
+     "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html"
+    }
+   ],
+   "prior": 0.5,
+   "priorConfidence": "niska",
+   "priorContext": "W maju 2020 r. wielu komentatorów spodziewało się, że Chiny dogonią USA gospodarczo w ciągu dekady, ale o utracie pierwszeństwa trwał spór.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKB Chin w 2025 r. wyniósł 140,2 bln juanów, o 5,0% więcej niż rok wcześniej, a nadwyżka w handlu towarami 8,5 bln juanów (+20,4%).",
+      "data": "2026-02-28",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html",
+      "title": "STATISTICAL COMMUNIQUÉ OF THE PEOPLE'S REPUBLIC OF CHINA ON THE 2025 NATIONAL ECONOMIC AND SOCIAL DEVELOPMENT"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-chiny-nie-ulegna-presji-usa": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Chiny nie ulegną presji, jakiej USA je ostatnio poddają.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Presja z pierwszej kadencji Trumpa nie złamała Chin: z obiecanych w umowie zakupów towarów i usług z USA na lata 2020–2021 wykonały tylko 58%. Także cła z 2025 r., sięgające 145%, skończyły się rozejmem z obniżonymi stawkami, a nie ustępstwem jednej strony.",
+   "outcomeDate": "2022-02-08",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China bought none of the extra $200 billion of US exports in Trump's trade deal",
+     "url": "https://www.piie.com/blogs/realtime-economics/china-bought-none-extra-200-billion-us-exports-trumps-trade-deal"
+    },
+    {
+     "title": "China confirms it's working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline",
+     "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2020 r. trwały wojna handlowa i spór o pandemię, a mało kto oczekiwał, że Pekin ustąpi w zasadniczych sprawach.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chiny kupiły w latach 2020–2021 tylko 58% amerykańskiego eksportu, do którego się zobowiązały w umowie pierwszej fazy.",
+      "data": "2022-07-19",
+      "url": "https://www.piie.com/blogs/realtime-economics/china-bought-none-extra-200-billion-us-exports-trumps-trade-deal",
+      "title": "China bought none of the extra $200 billion of US exports in Trump's trade deal"
+     },
+     {
+      "fakt": "Cła USA na chińskie towary w 2025 r. sięgały 145%, a potem rozejm ograniczył je do 20% i jest przedłużany.",
+      "data": "2026-12-18",
+      "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/",
+      "title": "China confirms it's working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-usa-bez-ryzyka-wojny-nuklearnej": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "USA nie będą skłonne zaryzykować wojny nuklearnej z Chinami, by ocalić swój globalny prymat.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Do grudnia 2026 r. nie doszło do sytuacji, w której USA musiałyby wybierać między ryzykiem wojny nuklearnej z Chinami a utratą prymatu. Gotowości do takiego ryzyka nie da się sprawdzić na zdarzeniach.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "brs-wygrana-wojna-nie-zlamie-chin": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Zwycięska dla USA wojna powietrzno-morska na Indo-Pacyfiku raczej nie złamałaby Chin, ale mogłaby je poważnie osłabić.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Teza opisuje skutki zwycięskiej wojny USA z Chinami. Takiej wojny nie było; w grudniu 2026 przywódcy obu państw szykowali się do kolejnego spotkania.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Trump, Xi prepare to meet again as Nvidia fallout leaves rockier path for US-China relations",
+     "url": "https://www.bostonglobe.com/2026/12/13/nation/trump-xi-to-meet-again-nvidia-fallout-us-china-relations/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 Trump i Xi przygotowywali się do czwartego spotkania w ciągu niespełna siedmiu miesięcy; spory trwały, ale wojny nie było.",
+      "data": "2026-12-13",
+      "url": "https://www.bostonglobe.com/2026/12/13/nation/trump-xi-to-meet-again-nvidia-fallout-us-china-relations/",
+      "title": "Trump, Xi prepare to meet again as Nvidia fallout leaves rockier path for US-China relations"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-szybki-spadek-potegi-usa": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Względna potęga USA będzie nadal szybko spadać.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Po 2020 r. udział USA w światowym PKB w cenach bieżących wzrósł z 24,5% do 25,9% w 2024 r., a gospodarka Chin, która w 2020 r. miała wielkość 70% amerykańskiej, w 2025 r. miała już tylko około 63%. Lekko spadł udział USA liczony parytetem siły nabywczej (z 15,2% do 14,7%), ale nie był to szybki spadek. To miary gospodarcze, nie całej potęgi.",
+   "outcomeDate": "2025",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "United States GDP 2025 - StatisticsTimes.com",
+     "url": "http://statisticstimes.com/economy/country/usa-gdp.php"
+    },
+    {
+     "title": "United States vs China Economy",
+     "url": "https://m.statisticstimes.com/economy/united-states-vs-china-economy.php"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "niska",
+   "priorContext": "W maju 2020 r. trwała pandemia i powszechnie oczekiwano, że Chiny wyjdą z niej szybciej niż USA i będą dalej zmniejszać dystans.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Udział USA w światowym PKB: nominalnie 24,5% w 2020 r. i 25,9% w 2024 r.; według parytetu siły nabywczej 15,2% i 14,7%.",
+      "data": "2025",
+      "url": "http://statisticstimes.com/economy/country/usa-gdp.php",
+      "title": "United States GDP 2025 - StatisticsTimes.com"
+     },
+     {
+      "fakt": "PKB nominalny USA i Chin: 21 375 i 14 996 mld USD w 2020 r. (Chiny 70% USA), 30 770 i 19 498 mld USD w 2025 r. (63%).",
+      "data": "2025",
+      "url": "https://m.statisticstimes.com/economy/united-states-vs-china-economy.php",
+      "title": "United States vs China Economy"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-usa-w-europie-do-porazki": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "USA pozostaną w Europie tylko do czasu prawdopodobnej ostatecznej porażki w rywalizacji z Chinami.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Rywalizacja USA z Chinami trwa i nie została rozstrzygnięta. Teza dotyczy skutków ostatecznej porażki, która nie nastąpiła i nie ma określonego terminu.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "brs-powrot-dazen-do-resetu-z-rosja": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W USA powrócą dążenia do resetu w relacjach z Rosją.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Administracja Trumpa podjęła taką próbę: 18 lutego 2025 r. w Rijadzie USA i Rosja uzgodniły pracę nad poprawą stosunków dyplomatycznych i gospodarczych, a 15 sierpnia 2025 r. Trump spotkał się z Putinem na Alasce.",
+   "outcomeDate": "2025-02-18",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Russian and U.S. officials meet in Saudi Arabia without Ukraine to discuss improving ties and ending war",
+     "url": "https://www.pbs.org/newshour/world/russian-and-u-s-officials-meet-in-saudi-arabia-without-ukraine-to-discuss-improving-ties-and-ending-war"
+    },
+    {
+     "title": "'No deal' at Trump-Putin meeting: Key takeaways from Alaska summit",
+     "url": "https://www.aljazeera.com/news/2025/8/16/no-deal-at-trump-putin-meeting-key-takeaways-from-alaska-summit"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2020 r. Trump od dawna zapowiadał lepsze relacje z Rosją, ale Kongres i sankcje to blokowały, a kandydat Demokratów Biden był wobec Rosji twardy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 lutego 2025 r. USA i Rosja uzgodniły w Rijadzie prace nad poprawą stosunków dyplomatycznych i gospodarczych.",
+      "data": "2025-02-18",
+      "url": "https://www.pbs.org/newshour/world/russian-and-u-s-officials-meet-in-saudi-arabia-without-ukraine-to-discuss-improving-ties-and-ending-war",
+      "title": "Russian and U.S. officials meet in Saudi Arabia without Ukraine to discuss improving ties and ending war"
+     },
+     {
+      "fakt": "15 sierpnia 2025 r. Trump i Putin spotkali się na Alasce; porozumienia w sprawie Ukrainy nie osiągnięto.",
+      "data": "2025-08-16",
+      "url": "https://www.aljazeera.com/news/2025/8/16/no-deal-at-trump-putin-meeting-key-takeaways-from-alaska-summit",
+      "title": "'No deal' at Trump-Putin meeting: Key takeaways from Alaska summit"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-polska-bez-amerykanskiej-ochrony": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Polska prawdopodobnie będzie musiała obyć się bez amerykańskiej ochrony.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Od 2020 r. USA nie wycofały się z Polski. W 2022 r. zapowiedziały stałe wysunięte dowództwo V Korpusu, a w listopadzie 2026 r. polski minister obrony mówił o zgodzie Pentagonu na stałą bazę (decyzji Białego Domu jeszcze nie było).",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "FACT SHEET: The 2022 NATO Summit in Madrid",
+     "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/06/29/fact-sheet-the-2022-nato-summit-in-madrid/"
+    },
+    {
+     "title": "Poland says Pentagon has approved new US base",
+     "url": "https://www.stripes.com/theaters/europe/2026-11-11/american-poland-military-base-plan-23431315.html"
+    }
+   ],
+   "prior": 0.08,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2020 r. w Polsce stacjonowali żołnierze USA i trwały rozmowy o zwiększeniu ich obecności, choć obawiano się nieprzewidywalności Trumpa.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA ogłosiły utworzenie w Polsce stałego wysuniętego stanowiska dowodzenia V Korpusu.",
+      "data": "2022-06-29",
+      "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/06/29/fact-sheet-the-2022-nato-summit-in-madrid/",
+      "title": "FACT SHEET: The 2022 NATO Summit in Madrid"
+     },
+     {
+      "fakt": "Według polskiego ministra obrony Pentagon dał zielone światło dla stałej bazy USA w Polsce; ostateczna decyzja należy do Trumpa.",
+      "data": "2026-11-11",
+      "url": "https://www.stripes.com/theaters/europe/2026-11-11/american-poland-military-base-plan-23431315.html",
+      "title": "Poland says Pentagon has approved new US base"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał dążenie USA do resetu z Rosją i redukcji zaangażowania w Europie; próby resetu i cięcia w Europie się pojawiły, lecz Polska nie straciła ochrony."
+    }
+   }
+  },
+  "brs-eskalacja-sporu-polski-z-unia": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Spór Polski z Unią Europejską może się jeszcze zaostrzyć, a polityka PiS prawdopodobnie doprowadzi do dalszej eskalacji konfliktów z głównym nurtem i wzrostu eurosceptycyzmu w Polsce.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "22 grudnia 2021 r. Komisja Europejska wszczęła nowe postępowanie wobec Polski w sprawie Trybunału Konstytucyjnego, a w 2022 r. zaczęła potrącać Polsce z funduszy niezapłacone kary. Poparcie dla członkostwa w UE spadło w sondażach CBOS z około 90% w latach 2021–2022 do 82% w styczniu 2026 r., a w elektoracie PiS przeciwnicy członkostwa sięgnęli jednej czwartej (w 2017 r. było ich ok. 10%).",
+   "outcomeDate": "2026-02",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "European Commission launches action against Poland for constitutional court violating EU law",
+     "url": "https://notesfrompoland.com/2021/12/22/european-commission-launches-action-against-poland-for-constitutional-court-violating-eu-law/"
+    },
+    {
+     "title": "In unprecedented step, EU to deduct funds from Poland for unpaid fines",
+     "url": "https://notesfrompoland.com/2022/02/08/in-unprecedented-step-eu-to-deduct-funds-from-poland-for-unpaid-fines/"
+    },
+    {
+     "title": "Polacy o integracji europejskiej (CBOS, komunikat nr 19/2026)",
+     "url": "https://www.cbos.pl/PL/publikacje/raporty/open_file.php?id=7158"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "Jesienią 2021 r., po wyroku Trybunału Konstytucyjnego i nałożeniu kar przez TSUE, spór był w ostrej fazie, a poparcie dla członkostwa w UE bardzo wysokie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Komisja Europejska wszczęła postępowanie przeciwko Polsce za orzeczenia Trybunału Konstytucyjnego podważające pierwszeństwo prawa UE.",
+      "data": "2021-12-22",
+      "url": "https://notesfrompoland.com/2021/12/22/european-commission-launches-action-against-poland-for-constitutional-court-violating-eu-law/",
+      "title": "European Commission launches action against Poland for constitutional court violating EU law"
+     },
+     {
+      "fakt": "Komisja zapowiedziała pierwsze w historii potrącenie funduszy unijnych na poczet niezapłaconych przez Polskę kar.",
+      "data": "2022-02-08",
+      "url": "https://notesfrompoland.com/2022/02/08/in-unprecedented-step-eu-to-deduct-funds-from-poland-for-unpaid-fines/",
+      "title": "In unprecedented step, EU to deduct funds from Poland for unpaid fines"
+     },
+     {
+      "fakt": "CBOS: członkostwo w UE popierało w styczniu 2026 r. 82% badanych (w czerwcu 2022 r. 92%), a w elektoracie PiS 70% popierało, 26% było przeciw.",
+      "data": "2026-02",
+      "url": "https://www.cbos.pl/PL/publikacje/raporty/open_file.php?id=7158",
+      "title": "Polacy o integracji europejskiej (CBOS, komunikat nr 19/2026)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na kontestowanie głównego nurtu przez PiS bez własnej wizji; konflikt i niechęć do UE rosły, choć fakty nie przesądzają, że z tej przyczyny."
+    }
+   }
+  },
+  "brs-aktywizm-sedziow-unijnych-dotknie-inne-panstwa": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli zachodnioeuropejscy przywódcy nie okiełznają aktywizmu sędziów unijnych, niedługo także inne państwa niż Polska odczują jego poważniejsze skutki.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W następnych latach dalekosiężne wyroki TSUE dotknęły innych państw: w kwietniu 2025 r. Malta przegrała sprawę o sprzedaż obywatelstwa, w sierpniu 2025 r. wyrok Alace uderzył w włoską politykę azylową, a w kwietniu 2026 r. Węgry uznano za naruszające wartości traktatowe.",
+   "outcomeDate": "2025-04-29",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Malta's 'golden passport' breaches EU law",
+     "url": "https://www.lawsociety.ie/gazette/top-stories/2025/april/maltas-golden-passport-breaches-eu-law/"
+    },
+    {
+     "title": "One Step Forward, Three Steps Back? The Alace Judgment and the Future of the 'Safe Country of Origin' Practice",
+     "url": "https://eulawanalysis.blogspot.com/2025/08/one-step-forward-three-steps-back-alace.html"
+    },
+    {
+     "title": "Hungarian law 'breached values of EU'",
+     "url": "https://www.lawsociety.ie/gazette/top-stories/2026/april/hungarian-law-breached-values-of-eu/"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "niska",
+   "priorContext": "W październiku 2021 r. trwał spór po wyroku polskiego Trybunału Konstytucyjnego, a wcześniej niemiecki trybunał podważył orzeczenie TSUE w sprawie PSPP; dalsze konflikty z kolejnymi państwami były spodziewane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "29 kwietnia 2025 r. TSUE uznał, że maltański program przyznawania obywatelstwa za inwestycje łamie prawo UE",
+      "data": "2025-04-29",
+      "url": "https://www.lawsociety.ie/gazette/top-stories/2025/april/maltas-golden-passport-breaches-eu-law/",
+      "title": "Malta's 'golden passport' breaches EU law"
+     },
+     {
+      "fakt": "1 sierpnia 2025 r. TSUE w sprawie z Włoch ograniczył możliwość uznawania państw trzecich za bezpieczne",
+      "data": "2025-08-01",
+      "url": "https://eulawanalysis.blogspot.com/2025/08/one-step-forward-three-steps-back-alace.html",
+      "title": "One Step Forward, Three Steps Back? The Alace Judgment and the Future of the 'Safe Country of Origin' Practice"
+     },
+     {
+      "fakt": "21 kwietnia 2026 r. TSUE po raz pierwszy uznał, że państwo (Węgry) naruszyło wartości z art. 2 Traktatu o UE",
+      "data": "2026-04-21",
+      "url": "https://www.lawsociety.ie/gazette/top-stories/2026/april/hungarian-law-breached-values-of-eu/",
+      "title": "Hungarian law 'breached values of EU'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał próżnię przywództwa i brak hamulca ze strony państw Zachodu; wyroki nastąpiły, ale nie da się sprawdzić, że wynikały z tej próżni."
+    }
+   }
+  },
+  "brs-sankcje-moga-poglebic-zaleznosc-bialorusi": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Odpowiadanie na eskalację na granicy sankcjami gospodarczymi niesie ryzyko pogłębienia uzależnienia Białorusi od Rosji.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Wskazano jedynie ryzyko, że sankcje mogą pogłębić zależność Białorusi od Rosji. Nie było zapowiedzi, że tak się stanie.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "brs-ofensywne-dzialania-na-granicy-grozba-eskalacji": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Ofensywność Polski w przepychankach na granicy z Białorusią grozi nadmierną eskalacją.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Wskazano jedynie, że ofensywne działania na granicy mogłyby doprowadzić do nadmiernej eskalacji. Nie było zapowiedzi, że do niej dojdzie.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "brs-pandemia-przesunie-bogactwo-na-daleki-wschod": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W wyniku pandemii COVID-19 nastąpi kolejny transfer globalnego bogactwa ze świata euroatlantyckiego na Daleki Wschód.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "W cenach bieżących udział Azji Wschodniej i Pacyfiku w światowym PKB wzrósł z 31,0% w 2019 r. do 32,2% w 2021 r., po czym spadł do 28,4% w 2025 r., a udział USA wzrósł z 24,2% do 25,9%. Według parytetu siły nabywczej Azja nadal lekko zyskiwała (32,0% do 33,1%), więc obraz zależy od miary, ale trwałego przepływu bogactwa po pandemii dane pieniężne nie pokazują.",
+   "outcomeDate": "2025",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "GDP (current US$)",
+     "url": "https://api.worldbank.org/v2/country/WLD;USA;EUU;GBR;CHN;JPN;EAS/indicator/NY.GDP.MKTP.CD?date=2019:2025&format=json&per_page=200"
+    },
+    {
+     "title": "GDP, PPP (current international $)",
+     "url": "https://api.worldbank.org/v2/country/WLD;USA;EUU;GBR;CHN;JPN;EAS/indicator/NY.GDP.MKTP.PP.CD?date=2019:2025&format=json&per_page=200"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2021 r. Chiny jako jedyna duża gospodarka rosły w 2020 r., a Zachód był w recesji; powszechnie oczekiwano przyspieszenia przesunięcia ciężaru gospodarczego do Azji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKB w cenach bieżących, udział w świecie 2019→2025: Azja Wschodnia i Pacyfik 31,0%→28,4%, Chiny 16,4%→16,4%, USA 24,2%→25,9%, UE 17,8%→18,0% (wyliczenie z danych Banku Światowego).",
+      "data": "2025",
+      "url": "https://api.worldbank.org/v2/country/WLD;USA;EUU;GBR;CHN;JPN;EAS/indicator/NY.GDP.MKTP.CD?date=2019:2025&format=json&per_page=200",
+      "title": "GDP (current US$)"
+     },
+     {
+      "fakt": "PKB według parytetu siły nabywczej, udział w świecie 2019→2025: Azja Wschodnia i Pacyfik 32,0%→33,1%, USA 15,3%→14,5%, UE 15,4%→14,0% (wyliczenie z danych Banku Światowego).",
+      "data": "2025",
+      "url": "https://api.worldbank.org/v2/country/WLD;USA;EUU;GBR;CHN;JPN;EAS/indicator/NY.GDP.MKTP.PP.CD?date=2019:2025&format=json&per_page=200",
+      "title": "GDP, PPP (current international $)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Lepsze radzenie sobie Azji z pandemią dało przewagę tylko na krótko; późniejsze lata przyniosły silny wzrost USA i słabość Chin i Japonii w przeliczeniu na dolary."
+    }
+   }
+  },
+  "brs-turcja-bedzie-dalej-podwazac-spojnosc-zachodu": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Turcja będzie nadal podważać spójność świata transatlantyckiego, grając własną grę o mocarstwowość.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Turcja dalej prowadziła własną politykę wbrew części sojuszników: członkostwo Szwecji w NATO zatwierdziła dopiero 23 stycznia 2024 r., po ponad roku zwlekania, nie przyłączyła się do sankcji na Rosję i nadal ma rosyjskie S-400.",
+   "outcomeDate": "2024-01-23",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Turkey Ratifies Sweden’s NATO Membership After Protracted Delay",
+     "url": "https://thedefensepost.com/2024/01/24/turkey-ratifies-sweden-nato/"
+    },
+    {
+     "title": "Turkey (Türkiye): Major Issues and U.S. Relations",
+     "url": "https://www.everycrsreport.com/files/2026-08-20_R44000_5fd5c825150eed9e0d2b7493f99332cfe285fdd5.html"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2021 r. Turcja była w sporze z Grecją i Francją, objęta sankcjami USA za S-400 i blokowała plany obronne NATO; dalsze tarcia uważano za bardzo prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Turecki parlament zatwierdził członkostwo Szwecji w NATO 23 stycznia 2024 r., po długim opóźnieniu.",
+      "data": "2024-01-24",
+      "url": "https://thedefensepost.com/2024/01/24/turkey-ratifies-sweden-nato/",
+      "title": "Turkey Ratifies Sweden’s NATO Membership After Protracted Delay"
+     },
+     {
+      "fakt": "Do sierpnia 2026 r. Turcja nie dołączyła do sankcji gospodarczych wobec Rosji i nie pozbyła się S-400.",
+      "data": "2026-08-20",
+      "url": "https://www.everycrsreport.com/files/2026-08-20_R44000_5fd5c825150eed9e0d2b7493f99332cfe285fdd5.html",
+      "title": "Turkey (Türkiye): Major Issues and U.S. Relations"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-turcja-przestanie-blokowac-szwecje-w-nato": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Sprzeciw Turcji wobec przyjęcia Szwecji do NATO jest tymczasowy i taktyczny i zostanie przezwyciężony.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Parlament Turcji zatwierdził akcesję Szwecji w styczniu 2024 r., a 7 marca 2024 r. Szwecja została 32. członkiem NATO.",
+   "outcomeDate": "2024-03-07",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Sweden officially joins NATO alliance, ending decades of neutrality",
+     "url": "https://www.aljazeera.com/amp/news/2024/3/7/sweden-officially-becomes-32nd-member-of-nato-military-alliance"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2023 r. Turcja blokowała Szwecję przed wyborami, ale powszechnie spodziewano się, że po nich i po ustępstwach w końcu się zgodzi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Turcja zatwierdziła wniosek Szwecji w styczniu 2024 r., a 7 marca 2024 r. Szwecja oficjalnie przystąpiła do NATO.",
+      "data": "2024-03-07",
+      "url": "https://www.aljazeera.com/amp/news/2024/3/7/sweden-officially-becomes-32nd-member-of-nato-military-alliance",
+      "title": "Sweden officially joins NATO alliance, ending decades of neutrality"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor widział w blokadzie targ o korzyści, co zgadza się z tym, że Turcja ostatecznie ustąpiła po rokowaniach, choć motywów nie da się w pełni udowodnić."
+    }
+   }
+  },
+  "brs-bez-potencjalu-regionu-unijne-instytucje-urosna": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli Europie Środkowo-Wschodniej i krajom skandynawskim nadal będzie brakować potencjału, zdolności koalicyjnych i woli mocy, unijni sędziowie i brukselski establishment będą dalej rozszerzać swoje kompetencje.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po wrześniu 2022 r. Trybunał Sprawiedliwości UE wydał wyroki sięgające dalej niż wcześniej: w listopadzie 2025 r. nakazał Polsce uznawać małżeństwa jednopłciowe zawarte w innym państwie UE, a w kwietniu 2026 r. po raz pierwszy stwierdził samodzielne naruszenie wartości z art. 2 traktatu (przez Węgry). Nie ma jednej miary zakresu kompetencji.",
+   "outcomeDate": "2026-04-21",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "EU court orders Poland to recognise same-sex marriages conducted in other member states",
+     "url": "https://notesfrompoland.com/2025/11/25/eu-court-orders-poland-to-recognise-same-sex-marriages-conducted-in-other-member-states/"
+    },
+    {
+     "title": "Hungarian law 'breached values of EU'",
+     "url": "https://www.lawsociety.ie/gazette/top-stories/2026/april/hungarian-law-breached-values-of-eu/"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2022 r. TSUE miał za sobą wyrok o mechanizmie warunkowości i spory z Polską o sądownictwo; dalsze rozszerzanie orzecznictwa było powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "25 listopada 2025 r. TSUE orzekł, że Polska musi uznawać małżeństwa jednopłciowe zawarte w innych państwach członkowskich",
+      "data": "2025-11-25",
+      "url": "https://notesfrompoland.com/2025/11/25/eu-court-orders-poland-to-recognise-same-sex-marriages-conducted-in-other-member-states/",
+      "title": "EU court orders Poland to recognise same-sex marriages conducted in other member states"
+     },
+     {
+      "fakt": "21 kwietnia 2026 r. TSUE po raz pierwszy uznał, że państwo (Węgry) naruszyło wartości z art. 2 Traktatu o UE",
+      "data": "2026-04-21",
+      "url": "https://www.lawsociety.ie/gazette/top-stories/2026/april/hungarian-law-breached-values-of-eu/",
+      "title": "Hungarian law 'breached values of EU'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-pelzajaca-federalizacja-moze-wywolac-bunt": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Gdy skutki cichej, pełzającej federalizacji Europy staną się widoczne dla wszystkich, grozi nam masowy bunt i wywrócenie integracji europejskiej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To ostrzeżenie przed możliwym buntem i rozpadem integracji. Nie było zapowiedzi, że tak się stanie, ani terminu.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "brs-v4-i-weimar-nie-zastapia-unii": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Grupa Wyszehradzka i Trójkąt Weimarski nie staną się żadną alternatywą dla integracji w ramach Unii Europejskiej.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Oba formaty działają wewnątrz Unii. Wskrzeszona w czerwcu 2026 r. Grupa Wyszehradzka zapowiedziała koordynowanie stanowisk na forum UE, a Trójkąt Weimarski we wrześniu 2026 r. nazwał Unię niezbędnymi ramami współpracy.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "New Hungarian PM Magyar “relaunches” Visegrád Group with Poland, Slovak and Czech Republic",
+     "url": "https://notesfrompoland.com/2026/06/24/new-hungarian-pm-magyar-relaunches-visegrad-group-with-poland-slovak-and-czech-republic/"
+    },
+    {
+     "title": "Joint Declaration of the Foreign Ministers of the Weimar Triangle Johann Wadephul, Jean-Noël Barrot and Radosław Sikorski on the occasion of the 35th anniversary of the format",
+     "url": "https://www.diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/declaration-conjointe-des-ministres-des-affaires-etrangeres-du-triangle-de-weimar-johann-wadephul"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2022 r. Grupa Wyszehradzka była podzielona w sprawie Rosji, a żadna poważna siła w regionie nie proponowała zastąpienia nią Unii.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "23 czerwca 2026 r. premierzy V4 spotkali się po ponad dwuletniej przerwie i uzgodnili koordynowanie stanowisk na forach UE.",
+      "data": "2026-06-23",
+      "url": "https://notesfrompoland.com/2026/06/24/new-hungarian-pm-magyar-relaunches-visegrad-group-with-poland-slovak-and-czech-republic/",
+      "title": "New Hungarian PM Magyar “relaunches” Visegrád Group with Poland, Slovak and Czech Republic"
+     },
+     {
+      "fakt": "3 września 2026 r. ministrowie spraw zagranicznych Trójkąta Weimarskiego zadeklarowali, że UE jest niezbędnymi ramami wolności, dobrobytu i bezpieczeństwa.",
+      "data": "2026-09-03",
+      "url": "https://www.diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/declaration-conjointe-des-ministres-des-affaires-etrangeres-du-triangle-de-weimar-johann-wadephul",
+      "title": "Joint Declaration of the Foreign Ministers of the Weimar Triangle Johann Wadephul, Jean-Noël Barrot and Radosław Sikorski on the occasion of the 35th anniversary of the format"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na martwotę Trójkąta i rozbicie Grupy przez postawę Węgier; po zmianie władzy na Węgrzech w 2026 r. formaty ożyły, lecz nadal w ramach Unii."
+    }
+   }
+  },
+  "brs-wojna-bedzie-coraz-bardziej-brutalna": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Wojna na Ukrainie pozostanie niezwykle brutalna, a nawet stanie się jeszcze brutalniejsza, z dalszym nasileniem rosyjskiego terroru wobec ludności cywilnej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W następnych tygodniach liczba ofiar cywilnych szybko rosła, m.in. 8 kwietnia 2022 r. w ataku na dworzec w Kramatorsku zginęło 60 osób. Wojna pozostała brutalna także lata później: w 2025 r. ofiar cywilnych było o 31% więcej niż rok wcześniej.",
+   "outcomeDate": "2022-04",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Bachelet urges respect for international humanitarian law amid growing evidence of war crimes in Ukraine",
+     "url": "https://ukraine.un.org/en/node/178935"
+    },
+    {
+     "title": "Civilian casualties in Ukraine up sharply in 2025, UN monitor says",
+     "url": "https://www.aljazeera.com/news/2026/1/12/civilian-casualties-in-ukraine-up-sharply-in-2025-un-monitor-says"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku marca 2022 r. trwały już ostrzały Charkowa i Kijowa oraz oblężenie Mariupola, więc powszechnie spodziewano się dalszej eskalacji przeciw miastom.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Do 20 kwietnia 2022 r. ONZ potwierdziła 5264 ofiary cywilne, w tym 2345 zabitych; 8 kwietnia atak kasetowy na dworzec w Kramatorsku zabił 60 cywilów i ranił 111.",
+      "data": "2022-04-22",
+      "url": "https://ukraine.un.org/en/node/178935",
+      "title": "Bachelet urges respect for international humanitarian law amid growing evidence of war crimes in Ukraine"
+     },
+     {
+      "fakt": "W 2025 r. zginęło co najmniej 2514 cywilów, a 12 142 zostało rannych, o 31% więcej ofiar niż w 2024 r. i o 70% więcej niż w 2023 r.",
+      "data": "2026-01-12",
+      "url": "https://www.aljazeera.com/news/2026/1/12/civilian-casualties-in-ukraine-up-sharply-in-2025-un-monitor-says",
+      "title": "Civilian casualties in Ukraine up sharply in 2025, UN monitor says"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał, że po niepowodzeniu szybkiego natarcia Rosja sięgnie po artylerię, lotnictwo i rakiety przeciw miastom, i tak się stało."
+    }
+   }
+  },
+  "brs-rosja-przejdzie-do-ciezkich-ostrzalow-i-lotnictwa": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Zamiast szybkich ataków sił specjalnych Rosja będzie prowadzić coraz więcej ostrzałów artyleryjskich, także ciężką artylerią, i coraz szerzej używać lotnictwa.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W marcu 2022 r. liczba rosyjskich lotów bojowych wzrosła z około 200 do ponad 300 na dobę, a wiosną i latem Rosja prowadziła w Donbasie wojnę artyleryjską, wystrzeliwując według ukraińskich szacunków nawet 60 tys. pocisków i rakiet dziennie.",
+   "outcomeDate": "2022-06",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia increasing air strikes in Ukraine, Pentagon says",
+     "url": "https://www.thenationalnews.com/world/us-news/2022/03/31/russia-increasing-air-strikes-in-ukraine-pentagon-says"
+    },
+    {
+     "title": "Russia is hammering Ukraine with up to 60,000 artillery shells and rockets every day",
+     "url": "https://taskandpurpose.com/news/russia-artillery-rocket-strikes-east-ukraine/"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "1 marca 2022 r. Rosja ostrzeliwała już Charków, a analitycy powszechnie spodziewali się, że po porażce błyskawicznego ataku użyje masowego ognia i lotnictwa.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "31 marca 2022 r. przedstawiciel Pentagonu mówił o ponad 300 rosyjskich lotach bojowych w ciągu doby.",
+      "data": "2022-03-31",
+      "url": "https://www.thenationalnews.com/world/us-news/2022/03/31/russia-increasing-air-strikes-in-ukraine-pentagon-says",
+      "title": "Russia increasing air strikes in Ukraine, Pentagon says"
+     },
+     {
+      "fakt": "Rosja miała wystrzeliwać w Donbasie do 60 tys. pocisków i rakiet dziennie (szacunek ukraińskiego doradcy wojskowego).",
+      "data": "2022-06-13",
+      "url": "https://taskandpurpose.com/news/russia-artillery-rocket-strikes-east-ukraine/",
+      "title": "Russia is hammering Ukraine with up to 60,000 artillery shells and rockets every day"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że po niepowodzeniu szybkiego uderzenia Rosja sięgnie po niewykorzystane atuty, i tak się stało, choć pełnej swobody w powietrzu nie uzyskała."
+    }
+   }
+  },
+  "brs-pierwsze-rozmowy-nie-zakoncza-wojny": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Pierwsze rozmowy rosyjsko-ukraińskie na tym etapie nie doprowadzą do zakończenia wojny ani do pokoju.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Tury rozmów na Białorusi (od 28 lutego 2022 r.) i w Stambule (29 marca 2022 r.) nie zakończyły wojny. Walki trwały przez kolejne lata, także w grudniu 2026 r.",
+   "outcomeDate": "2022-03-29",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukrainian, Russian Delegations Send Positive Messages After Istanbul Talks",
+     "url": "https://www.voanews.com/a/ukrainian-russian-delegations-send-positive-messages-after-istanbul-talks/6506651.html"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "1 marca 2022 r., po pierwszej turze na Białorusi, Rosja bombardowała miasta i stawiała żądania nie do przyjęcia dla Kijowa; szybkiego pokoju mało kto się spodziewał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "29 marca 2022 r. rozmowy w Stambule zakończyły się sygnałami gotowości do kompromisu, ale bez porozumienia kończącego wojnę.",
+      "data": "2022-03-29",
+      "url": "https://www.voanews.com/a/ukrainian-russian-delegations-send-positive-messages-after-istanbul-talks/6506651.html",
+      "title": "Ukrainian, Russian Delegations Send Positive Messages After Istanbul Talks"
+     },
+     {
+      "fakt": "W grudniu 2026 r. wojna nadal trwała: Rosja i Ukraina prowadziły działania zbrojne, a zawieszenia broni nie ogłoszono.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał skrajnie rozbieżne żądania i wiarę obu stron w przewagę siłową; porozumienia rzeczywiście nie osiągnięto i walki trwały."
+    }
+   }
+  },
+  "brs-uchodzcow-w-polsce-duzo-wiecej-niz-300-tys": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Liczba uchodźców z Ukrainy w Polsce może wkrótce być dużo większa niż 300 tys.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po trzech tygodniach wojny, 18 marca 2022 r., granicę z Ukrainy do Polski przekroczyło ponad 2 mln osób, a rząd szacował, że w kraju pozostało ich około 1,5 mln.",
+   "outcomeDate": "2022-03-18",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Over two million have fled from Ukraine to Poland since Russian invasion",
+     "url": "https://notesfrompoland.com/2022/03/18/over-two-million-have-fled-from-ukraine-to-poland-since-russian-invasion/"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "1 marca 2022 r., w szóstym dniu inwazji, do Polski przybyło już kilkaset tysięcy osób, a ONZ liczyła się z milionami uchodźców.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Do 18 marca 2022 r. ponad 2 mln osób przekroczyło granicę z Ukrainy do Polski; dwa dni wcześniej wiceminister szacował, że w Polsce pozostało ok. 1,5 mln.",
+      "data": "2022-03-18",
+      "url": "https://notesfrompoland.com/2022/03/18/over-two-million-have-fled-from-ukraine-to-poland-since-russian-invasion/",
+      "title": "Over two million have fled from Ukraine to Poland since Russian invasion"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-starcie-nato-z-rosja-malo-prawdopodobne": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W ówczesnej fazie wojny na Ukrainie zbrojne starcie NATO z Rosją jest mało prawdopodobne, bo granice dopuszczalnej eskalacji są dość jasne i stabilne.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od maja 2023 r. do grudnia 2026 r. nie doszło do zbrojnego starcia NATO z Rosją. Były groźne incydenty, m.in. w listopadzie 2026 r. rosyjskie pociski spadły w Polsce, ale Sojusz nie odpowiedział siłą przeciw Rosji.",
+   "outcomeDate": "2026-12-18",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
+     "url": "https://www.news4jax.com/business/2026/12/18/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-its-eastern-flank-as-new-challenges-loom/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2023 r. NATO i Rosja unikały bezpośredniego starcia, a USA otwarcie ograniczały ryzyko eskalacji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2026 r. trzy rosyjskie pociski spadły w Polsce; NATO nie odpowiedziało siłą militarną i nie doszło do starcia z Rosją.",
+      "data": "2026-12-18",
+      "url": "https://www.news4jax.com/business/2026/12/18/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-its-eastern-flank-as-new-challenges-loom/",
+      "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na ustalone granice eskalacji; mimo incydentów obie strony unikały bezpośredniej walki."
+    }
+   }
+  },
+  "brs-usa-nie-opuszcza-europy-w-najblizszym-czasie": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "USA nie opuszczą Europy w najbliższym czasie i są gotowe wiele poświęcić, by zneutralizować rosyjski ekspansjonizm.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "USA nie opuściły Europy: w kwietniu 2024 r. Biden podpisał pakiet z 61 mld dolarów dla Ukrainy, a w grudniu 2026 r. w Europie nadal było ok. 80 tys. amerykańskich żołnierzy, mimo ogłoszonych w 2026 r. cięć.",
+   "outcomeDate": "2024-04-24",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Biden Signs Ukraine Aid Package, Says Weapons Shipments To Start In Coming Hours",
+     "url": "https://www.rferl.org/a/biden-signs-ukraine-military-aid-bill-shipments-start/32919148.html"
+    },
+    {
+     "title": "Congressional defense bill could bolster NATO's eastern flank amid withdrawal threats",
+     "url": "https://www.stripes.com/theaters/europe/2026-12-09/ndaa-eucom-troop-levels-23710517.html"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2023 r. USA kierowały dużą pomoc dla Ukrainy i wzmocniły siły w Europie po 2022 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 kwietnia 2024 r. Biden podpisał pakiet obejmujący 61 mld dolarów dla Ukrainy.",
+      "data": "2024-04-24",
+      "url": "https://www.rferl.org/a/biden-signs-ukraine-military-aid-bill-shipments-start/32919148.html",
+      "title": "Biden Signs Ukraine Aid Package, Says Weapons Shipments To Start In Coming Hours"
+     },
+     {
+      "fakt": "W grudniu 2026 r. w Europie było ok. 80 tys. żołnierzy USA, a prawo utrudnia zejście poniżej 76 tys.",
+      "data": "2026-12-09",
+      "url": "https://www.stripes.com/theaters/europe/2026-12-09/ndaa-eucom-troop-levels-23710517.html",
+      "title": "Congressional defense bill could bolster NATO's eastern flank amid withdrawal threats"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał własny interes geostrategiczny USA i wiarygodność sojuszniczą; obecność w Europie trwa, ale od 2025 r. gotowość do ponoszenia kosztów wyraźnie zmalała."
+    }
+   }
+  },
+  "brs-odwrocony-manewr-kissingera-malo-prawdopodobny": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Odciągnięcie przez USA Rosji od Chin i skierowanie jej przeciwko nim jest mało prawdopodobne.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. Rosja nie odsunęła się od Chin: w maju 2026 r. Putin odwiedził Pekin, a relacje opisywał jako stabilizującą siłę, w 25. rocznicę traktatu o przyjaźni. Zbliżenie USA z Rosją nie przełożyło się na jej zwrot przeciw Chinom.",
+   "outcomeDate": "2026-05-19",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Russia-China ties 'stabilising' force in world, Putin says before Xi talks",
+     "url": "https://www.aljazeera.com/news/2026/5/19/russia-china-ties-stabilising-force-in-world-putin-says-before-xi-talks"
+    },
+    {
+     "title": "China, Russia, U.S. to Discuss Nuclear Risk Reduction",
+     "url": "https://www.armscontrol.org/node/15586"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2023 r., po wizycie Xi w Moskwie i w trakcie wojny, Rosja i Chiny zacieśniały więzi, a „odwrócony Kissinger” uchodził za nierealny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W maju 2026 r. Putin przyjechał do Pekinu, mówiąc o pogłębiających się więziach z Chinami; wymiana handlowa obu państw ponad podwoiła się w latach 2020–2024.",
+      "data": "2026-05-19",
+      "url": "https://www.aljazeera.com/news/2026/5/19/russia-china-ties-stabilising-force-in-world-putin-says-before-xi-talks",
+      "title": "Russia-China ties 'stabilising' force in world, Putin says before Xi talks"
+     },
+     {
+      "fakt": "19 listopada 2026 r. w Shenzhen Trump, Putin i Xi spotkali się i uzgodnili dialog o ograniczaniu ryzyka jądrowego.",
+      "data": "2026-11-19",
+      "url": "https://www.armscontrol.org/node/15586",
+      "title": "China, Russia, U.S. to Discuss Nuclear Risk Reduction"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał zależność Rosji od Chin i brak atrakcyjnej oferty USA; bliskie związki Moskwy z Pekinem się utrzymały, choć samego przeciwdziałania Chin nie da się tu sprawdzić."
+    }
+   }
+  },
+  "brs-usa-utrzymaja-obecnosc-wojskowa-po-wojnie": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Po wojnie ukraińskiej USA raczej utrzymają jakąś formę obecności wojskowej w Europie.",
+   "outcome": "otwarta",
+   "outcomeNote": "Wojna w Ukrainie w grudniu 2026 r. nadal trwa, więc okresu, o którym mowa, jeszcze nie ma. W Europie jest około 80 tys. żołnierzy USA, a Kongres chce utrudnić zejście poniżej 76 tys., choć Trump grozi wycofywaniem wojsk.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    },
+    {
+     "title": "Congressional defense bill could bolster NATO's eastern flank amid withdrawal threats",
+     "url": "https://www.stripes.com/theaters/europe/2026-12-09/ndaa-eucom-troop-levels-23710517.html"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2023 r. USA po inwazji Rosji zwiększyły obecność w Europie do ok. 100 tys. żołnierzy i całkowite wyjście po wojnie uchodziło za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 grudnia 2026 r. wojna trwała; sekretarz stanu USA mówił, że nie jest bliska rozstrzygnięcia",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     },
+     {
+      "fakt": "W Europie jest ok. 80 tys. żołnierzy USA; projekt ustawy obronnej przedłuża ograniczenie zejścia poniżej 76 tys.",
+      "data": "2026-12-09",
+      "url": "https://www.stripes.com/theaters/europe/2026-12-09/ndaa-eucom-troop-levels-23710517.html",
+      "title": "Congressional defense bill could bolster NATO's eastern flank amid withdrawal threats"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-redukcja-obecnosci-usa-w-europie-nieuchronna": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Redukcja amerykańskiej obecności wojskowej w Europie z czasem jest nieuchronna.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2026 r. USA ogłosiły wycofanie do 5 tys. żołnierzy i odwołały rotację brygady pancernej do Polski. W Europie jest ich ok. 80 tys., wobec ok. 100 tys. w szczycie po inwazji z 2022 r.; Kongres broni progu 76 tys.",
+   "outcomeDate": "2026-05",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "US to withdraw up to 5,000 troops from Germany",
+     "url": "https://www.stripes.com/theaters/europe/2026-05-01/trump-withdraw-5000-troops-germany-21550153.html"
+    },
+    {
+     "title": "NATO commander says no immediate plans for more Europe troop cuts",
+     "url": "https://www.stripes.com/theaters/europe/2026-05-19/nato-eucom-troop-cuts-21719175.html"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2023 r. USA miały w Europie ok. 100 tys. żołnierzy po wzmocnieniu z 2022 r.; powrót do niższego poziomu w dłuższym czasie, przy priorytecie dla Pacyfiku, wielu uważało za prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "1 maja 2026 r. zapowiedziano wycofanie do 5 tys. żołnierzy USA z Niemiec; w szczycie po 2022 r. w Europie było ok. 100 tys. amerykańskich żołnierzy, a po cięciu miało zostać ok. 80 tys.",
+      "data": "2026-05-01",
+      "url": "https://www.stripes.com/theaters/europe/2026-05-01/trump-withdraw-5000-troops-germany-21550153.html",
+      "title": "US to withdraw up to 5,000 troops from Germany"
+     },
+     {
+      "fakt": "W ramach redukcji odwołano dziewięciomiesięczną rotację ok. 4 tys. żołnierzy brygady pancernej do Polski i rozmieszczenie batalionu artylerii dalekiego zasięgu w Niemczech.",
+      "data": "2026-05-19",
+      "url": "https://www.stripes.com/theaters/europe/2026-05-19/nato-eucom-troop-cuts-21719175.html",
+      "title": "NATO commander says no immediate plans for more Europe troop cuts"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na zagrożenie chińskie i względny spadek potęgi USA, a ogłoszeniu cięć z 2026 r. towarzyszyły przede wszystkim spory Waszyngtonu z europejskimi sojusznikami."
+    }
+   }
+  },
+  "brs-sojusznicy-moga-liczyc-na-wsparcie-usa": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Polska i inne kraje NATO mogą obecnie, jak się wydaje, liczyć na to, że w razie agresji zewnętrznej otrzymają potężne wsparcie konwencjonalne, zaopatrzeniowe i finansowe USA.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Ocena dotyczyła tego, co USA zrobią w razie napaści na Polskę lub inny kraj NATO. Do takiej sytuacji nie doszło: art. 5 uruchomiono dotąd tylko raz, po atakach z 2001 roku.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Collective defence and Article 5",
+     "url": "https://www.nato.int/cps/en/natohq/topics_110496.htm"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Art. 5 Traktatu Północnoatlantyckiego uruchomiono tylko raz w historii, po zamachach z 11 września 2001 (stan strony z listopada 2025).",
+      "data": "2025-11-12",
+      "url": "https://www.nato.int/cps/en/natohq/topics_110496.htm",
+      "title": "Collective defence and Article 5"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-kilka-lat-na-odbudowe-rosyjskiej-armii": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Rosja będzie potrzebowała co najmniej kilku lat na odtworzenie armii, a w tym czasie państwa wschodniej flanki i sojusznicy wzmocnią swoje siły.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Państwa wschodniej flanki wyraźnie zwiększyły wydatki: w 2025 r. Polska przeznaczyła na obronę 4,48% PKB, Litwa 4%. Rosja wciąż prowadzi wojnę na Ukrainie, więc po jej zakończeniu odbudowy armii nie da się jeszcze zmierzyć.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "European defence spending: Poland spends larger share of GDP than US",
+     "url": "https://www.euronews.com/business/2026/06/17/european-defence-spending-poland-spends-larger-share-of-gdp-than-us"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2023 r. po stratach na Ukrainie dominowały oceny, że Rosja potrzebuje lat na odbudowę, a wschodnia flanka już zwiększała wydatki.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według szacunków NATO w 2025 r. Polska wydała na obronę 4,48% PKB, Litwa 4%, Łotwa 3,73%, Estonia 3,38%.",
+      "data": "2026-06-17",
+      "url": "https://www.euronews.com/business/2026/06/17/european-defence-spending-poland-spends-larger-share-of-gdp-than-us",
+      "title": "European defence spending: Poland spends larger share of GDP than US"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-rosja-odbuduje-potencjal-ofensywny-presja-na-usa": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W perspektywie kilku–kilkunastu lat Rosja odbuduje potencjał ofensywny, a jednocześnie będzie rosła presja na redukcję obecności USA w Europie i niespójność w NATO.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Termin jeszcze nie minął, ale holenderski wywiad wojskowy ocenił w kwietniu 2026 r., że armia Rosji jest już większa i skuteczniejsza niż przed wojną. W 2026 r. USA zapowiedziały wycofanie około 5 tys. żołnierzy z Niemiec po publicznym sporze z kanclerzem.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Dutch intelligence: Russia could strike NATO within a year after Ukraine war ends",
+     "url": "https://euromaidanpress.com/2026/04/23/dutch-intelligence-russia-could-strike-nato-within-a-year-after-ukraine-war-ends/"
+    },
+    {
+     "title": "U.S. to withdraw 5,000 troops from Germany in next 6 to 12 months",
+     "url": "https://www.pbs.org/newshour/amp/world/u-s-to-withdraw-5000-troops-from-germany-in-next-6-to12-months"
+    },
+    {
+     "title": "Hegseth stuns allies with blunt speech that rules out NATO membership for Ukraine — Novaya Gazeta Europe",
+     "url": "https://novayagazeta.eu/amp/en/articles/2025/02/12/hegseth-stuns-allies-with-blunt-speech-that-rules-out-nato-membership-for-ukraine-en-news"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2023 r. rosyjska armia ponosiła ciężkie straty, a USA miały w Europie około 100 tys. żołnierzy; odbudowę sił Rosji w ciągu kilku lat i spory w NATO uważano jednak za prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Raport MIVD z 21 kwietnia 2026 r.: mimo strat Rosja odbudowała i powiększyła siły zbrojne, które są większe i skuteczniejsze niż przed wojną.",
+      "data": "2026-04-21",
+      "url": "https://euromaidanpress.com/2026/04/23/dutch-intelligence-russia-could-strike-nato-within-a-year-after-ukraine-war-ends/",
+      "title": "Dutch intelligence: Russia could strike NATO within a year after Ukraine war ends"
+     },
+     {
+      "fakt": "W maju 2026 r. Pentagon ogłosił wycofanie około 5 tys. z około 36 tys. żołnierzy USA w Niemczech, po sporze Trumpa z kanclerzem Merzem.",
+      "data": "2026-05-02",
+      "url": "https://www.pbs.org/newshour/amp/world/u-s-to-withdraw-5000-troops-from-germany-in-next-6-to12-months",
+      "title": "U.S. to withdraw 5,000 troops from Germany in next 6 to 12 months"
+     },
+     {
+      "fakt": "W lutym 2025 r. szef Pentagonu oświadczył, że USA nie mogą skupiać się przede wszystkim na bezpieczeństwie Europy.",
+      "data": "2025-02-12",
+      "url": "https://novayagazeta.eu/amp/en/articles/2025/02/12/hegseth-stuns-allies-with-blunt-speech-that-rules-out-nato-membership-for-ukraine-en-news",
+      "title": "Hegseth stuns allies with blunt speech that rules out NATO membership for Ukraine — Novaya Gazeta Europe"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na względne słabnięcie USA i konieczność rywalizacji z dwoma przeciwnikami; Pentagon mówi o priorytecie Chin, ale cięciom towarzyszą też spory polityczne z sojusznikami."
+    }
+   }
+  },
+  "brs-rosja-silowo-sprobuje-wyrwac-sie-z-pulapki": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W ciągu najbliższej dekady–dwóch Rosja z pewnością zrobi, co w jej mocy, głównie siłą wojskową, żeby wyrwać się ze strategicznej pułapki i wywalczyć nowe reguły gry.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Od maja 2023 r. Rosja nadal stawiała na siłę: prowadziła wojnę z Ukrainą, we wrześniu 2025 r. jej drony wleciały nad Polskę, a budżet na 2027 r. przewiduje rekordowe 17 bln rubli na obronę (35% wydatków). Zapowiedź obejmuje jednak 10–20 lat, z których minęło dopiero kilka.",
+   "outcomeDate": "2026-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's new budget allocates record military spending for war in Ukraine",
+     "url": "https://www.euronews.com/2026/12/01/russias-new-budget-allocates-record-military-spending-for-war-in-ukraine"
+    },
+    {
+     "title": "NATO allies held Article 4 consultations after Russian drone incursion. Here's what that means",
+     "url": "https://www.pbs.org/newshour/world/nato-allies-held-article-4-consultations-after-russian-drone-incursion-heres-what-that-means"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2023 r. trwała pełnoskalowa wojna z Ukrainą, Rosja częściowo się zmobilizowała i otwarcie mówiła o obaleniu porządku zdominowanego przez Zachód. Mało kto oczekiwał, że w ciągu dekady zrezygnuje z używania siły.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Budżet Rosji przewiduje na 2027 r. rekordowe 17 bln rubli na obronę, czyli 35% wszystkich wydatków, wobec ponad 13 bln w 2025 r.",
+      "data": "2026-12-01",
+      "url": "https://www.euronews.com/2026/12/01/russias-new-budget-allocates-record-military-spending-for-war-in-ukraine",
+      "title": "Russia's new budget allocates record military spending for war in Ukraine"
+     },
+     {
+      "fakt": "Rosyjskie drony naruszyły przestrzeń powietrzną Polski; część zestrzeliły polskie i holenderskie myśliwce, a NATO przeprowadziło konsultacje z art. 4.",
+      "data": "2025-09-10",
+      "url": "https://www.pbs.org/newshour/world/nato-allies-held-article-4-consultations-after-russian-drone-incursion-heres-what-that-means",
+      "title": "NATO allies held Article 4 consultations after Russian drone incursion. Here's what that means"
+     },
+     {
+      "fakt": "W grudniu 2026 r. wojna trwała; Putin ogłaszał zdobycze terytorialne w Ukrainie, a zajęcie Donbasu pozostawało jego głównym celem.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że słabnąca Rosja sięgnie po wojsko, swój główny atut; dalsze stawianie na siłę to potwierdza, ale samego motywu (strach przed słabnięciem) fakty nie rozstrzygają."
+    }
+   }
+  },
+  "brs-ukraina-poniesie-ogromne-straty": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Niezależnie od wyniku wojny Ukraina poniesie ogromne straty, być może nigdy nie do odrobienia.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do końca 2025 r. bezpośrednie zniszczenia na Ukrainie przekroczyły 195 mld dolarów, a koszt odbudowy oszacowano na prawie 588 mld dolarów. ONZ potwierdziła też śmierć prawie 15 tys. cywilów. Czy straty da się kiedyś odrobić, jeszcze nie wiadomo.",
+   "outcomeDate": "2026-02-23",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Updated Ukraine Recovery and Reconstruction Needs Assessment Released",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/02/23/updated-ukraine-recovery-and-reconstruction-needs-assessment-released"
+    },
+    {
+     "title": "Civilian casualties in Ukraine up sharply in 2025, UN monitor says",
+     "url": "https://www.aljazeera.com/news/2026/1/12/civilian-casualties-in-ukraine-up-sharply-in-2025-un-monitor-says"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2022 r. po oblężeniu Mariupola, masowych ucieczkach i zniszczeniach miast było niemal pewne, że straty Ukrainy będą ogromne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według oceny Banku Światowego, ONZ i UE na 31 grudnia 2025 r. bezpośrednie szkody przekroczyły 195 mld dolarów, a potrzeby odbudowy wynoszą prawie 588 mld dolarów.",
+      "data": "2026-02-23",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/02/23/updated-ukraine-recovery-and-reconstruction-needs-assessment-released",
+      "title": "Updated Ukraine Recovery and Reconstruction Needs Assessment Released"
+     },
+     {
+      "fakt": "Misja ONZ potwierdziła od lutego 2022 r. prawie 15 tys. zabitych cywilów, zastrzegając, że rzeczywista liczba jest wyższa.",
+      "data": "2026-01-12",
+      "url": "https://www.aljazeera.com/news/2026/1/12/civilian-casualties-in-ukraine-up-sharply-in-2025-un-monitor-says",
+      "title": "Civilian casualties in Ukraine up sharply in 2025, UN monitor says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-chinski-dylemat-usa-powroci-po-wojnie": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Amerykański dylemat związany ze wzrostem potęgi Chin, rzutujący na zaangażowanie USA w Europie, powróci mimo chwilowego odsunięcia przez wojnę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W lutym 2025 r. szef Pentagonu Pete Hegseth oświadczył, że realia strategiczne, w tym rywalizacja z Chinami, nie pozwalają USA skupiać się głównie na bezpieczeństwie Europy. W maju 2026 r. Pentagon ogłosił wycofanie około 5 tys. żołnierzy z Niemiec.",
+   "outcomeDate": "2025-02-12",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Hegseth stuns allies with blunt speech that rules out NATO membership for Ukraine — Novaya Gazeta Europe",
+     "url": "https://novayagazeta.eu/amp/en/articles/2025/02/12/hegseth-stuns-allies-with-blunt-speech-that-rules-out-nato-membership-for-ukraine-en-news"
+    },
+    {
+     "title": "U.S. to withdraw 5,000 troops from Germany in next 6 to 12 months",
+     "url": "https://www.pbs.org/newshour/amp/world/u-s-to-withdraw-5000-troops-from-germany-in-next-6-to12-months"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2022 r. USA wzmacniały siły w Europie z powodu wojny, ale administracja Bidena nadal uznawała Chiny za główne długoterminowe wyzwanie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "12 lutego 2025 r. Hegseth powiedział w Brukseli, że realia strategiczne uniemożliwiają USA skupienie się przede wszystkim na Europie, wskazując m.in. rywalizację z Chinami.",
+      "data": "2025-02-12",
+      "url": "https://novayagazeta.eu/amp/en/articles/2025/02/12/hegseth-stuns-allies-with-blunt-speech-that-rules-out-nato-membership-for-ukraine-en-news",
+      "title": "Hegseth stuns allies with blunt speech that rules out NATO membership for Ukraine — Novaya Gazeta Europe"
+     },
+     {
+      "fakt": "1 maja 2026 r. Pentagon zapowiedział wycofanie około 5 tys. żołnierzy z Niemiec w ciągu 6–12 miesięcy (w tle był spór Trumpa z Merzem o wojnę z Iranem).",
+      "data": "2026-05-02",
+      "url": "https://www.pbs.org/newshour/amp/world/u-s-to-withdraw-5000-troops-from-germany-in-next-6-to12-months",
+      "title": "U.S. to withdraw 5,000 troops from Germany in next 6 to 12 months"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał wzrost siły Chin jako podstawowe wyzwanie USA; Pentagon w 2025 r. tym właśnie uzasadniał zmianę priorytetów."
+    }
+   }
+  },
+  "brs-spadek-paliw-kopalnych-zrobi-z-rosji-skansen": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Wkrótce, po tej dekadzie, zacznie się szybki spadek znaczenia paliw kopalnych, który zmieni Rosję w skansen paliw kopalnych pozbawiony dużej części wpływów budżetowych.",
+   "outcome": "otwarta",
+   "outcomeNote": "W 2025 r. światowy popyt na ropę, gaz i węgiel jeszcze rósł, a w 2026 r. węgiel ma pobić rekord, m.in. przez kryzys w cieśninie Ormuz. Zapowiedziany szybki spadek ma nastąpić dopiero pod koniec dekady lub później, więc jest za wcześnie na rozstrzygnięcie.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Global Energy Review 2026",
+     "url": "https://www.iea.org/reports/global-energy-review-2026/key-findings"
+    },
+    {
+     "title": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices",
+     "url": "https://www.iea.org/news/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices"
+    }
+   ],
+   "prior": 0.15,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2023 r. IEA przewidywała szczyt zużycia paliw kopalnych przed 2030 r., ale raczej płaskowyż i powolny spadek niż gwałtowne załamanie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. popyt na ropę wzrósł o 0,7%, na gaz o około 1%, a na węgiel o około 0,4%.",
+      "data": "2026",
+      "url": "https://www.iea.org/reports/global-energy-review-2026/key-findings",
+      "title": "Global Energy Review 2026"
+     },
+     {
+      "fakt": "IEA: popyt na węgiel w 2026 r. lekko rośnie, a pod koniec dekady ma tylko nieznacznie spadać.",
+      "data": "2026-12-17",
+      "url": "https://www.iea.org/news/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices",
+      "title": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-usa-nie-wespra-rozpadu-rosji": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "USA nie wesprą rozpadu Rosji.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "USA nie poparły rozpadu Rosji; strategia bezpieczeństwa narodowego z grudnia 2025 r. stawia za cel przywrócenie stabilności strategicznej z Rosją i nie nazywa jej zagrożeniem, a w listopadzie 2026 r. Trump spotkał się z Putinem i Xi.",
+   "outcomeDate": "2026-11-19",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Key Takeaways As White House, Congress Push Foreign Policy Plans",
+     "url": "https://www.rferl.org/amp/us-national-security-strategy-controversy-europe-russia/33617546.html"
+    },
+    {
+     "title": "China, Russia, U.S. to Discuss Nuclear Risk Reduction",
+     "url": "https://www.armscontrol.org/node/15586"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2023 r. administracja Bidena wspierała Ukrainę, ale deklarowała, że nie dąży do zmiany władzy ani rozbicia Rosji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Strategia bezpieczeństwa narodowego USA z grudnia 2025 r. nie nazywa Rosji zagrożeniem i chce przywrócić z nią stabilność strategiczną.",
+      "data": "2025-12-09",
+      "url": "https://www.rferl.org/amp/us-national-security-strategy-controversy-europe-russia/33617546.html",
+      "title": "Key Takeaways As White House, Congress Push Foreign Policy Plans"
+     },
+     {
+      "fakt": "19 listopada 2026 r. w Shenzhen Trump, Putin i Xi spotkali się i uzgodnili dialog o ograniczaniu ryzyka jądrowego.",
+      "data": "2026-11-19",
+      "url": "https://www.armscontrol.org/node/15586",
+      "title": "China, Russia, U.S. to Discuss Nuclear Risk Reduction"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-kleska-moglaby-rozbic-rosje-malo-prawdopodobna": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Ewentualna generalna klęska Rosji w wojnie ukraińskiej mogłaby doprowadzić do jej rozpadu; wariant taki jest dość mało prawdopodobny.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Dopuszczono tylko, że ewentualna generalna klęska Rosji mogłaby doprowadzić do jej rozpadu, i od razu uznano taką klęskę za dość mało prawdopodobną. Nie było zapowiedzi rozpadu.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "brs-polska-nie-zostanie-wciagnieta-w-walki": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli polskie władze nie zrobią czegoś bardzo nieodpowiedzialnego, a Rosja czegoś wyjątkowo nieprzewidywalnego, Polska nie zostanie wciągnięta w bezpośrednie działania wojenne.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. Polska nie została stroną walk, także po wrześniu 2025 r., gdy rosyjskie drony naruszyły jej przestrzeń i część zestrzelono. Wojna jednak nadal trwa i nie jest bliska zakończenia, więc ostatecznego rozstrzygnięcia jeszcze nie ma.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland says it shot down Russian drones that violated its airspace during strikes on Ukraine",
+     "url": "https://www.pbs.org/newshour/world/poland-says-it-shot-down-russian-drones-that-violated-its-airspace-during-strikes-on-ukraine"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r., dwa tygodnie po inwazji, obawy przed rozszerzeniem wojny były duże, ale NATO wykluczało bezpośrednie zaangażowanie i atak Rosji na członka sojuszu uchodził za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 września 2025 r. Polska zestrzeliła rosyjskie drony; NATO ograniczyło się do konsultacji z art. 4",
+      "data": "2025-09-10",
+      "url": "https://www.pbs.org/newshour/world/poland-says-it-shot-down-russian-drones-that-violated-its-airspace-during-strikes-on-ukraine",
+      "title": "Poland says it shot down Russian drones that violated its airspace during strikes on Ukraine"
+     },
+     {
+      "fakt": "W grudniu 2026 r. wojna w Ukrainie trwała i nie była bliska rozstrzygnięcia",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-polska-frontowa-nie-musi-stracic-gospodarczo": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Nawet jeśli Rosja wygra wojnę i Polska stanie się krajem frontowym, skutki ekonomiczne nie muszą być dla Polski fatalne.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Stwierdzono jedynie, że złe skutki gospodarcze nie są przesądzone. Nie zapowiedziano, jak faktycznie potoczy się gospodarka Polski, więc żaden jej stan tego by nie obalił.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "brs-ukraina-po-wojnie-bedzie-potrzebowac-kapitalu": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Po wojnie Ukraina będzie dramatycznie potrzebowała kapitału i inwestycji.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Wojna jeszcze trwa, ale potrzeby odbudowy rosną: we wrześniu 2022 r. szacowano je na 349 mld dolarów, a w lutym 2026 r. na prawie 588 mld w ciągu dekady, niemal trzykrotność rocznego PKB Ukrainy.",
+   "outcomeDate": "2026-02-23",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Ukraine Recovery and Reconstruction Needs Estimated $349 Billion",
+     "url": "https://www.worldbank.org/en/news/press-release/2022/09/09/ukraine-recovery-and-reconstruction-needs-estimated-349-billion"
+    },
+    {
+     "title": "Updated Ukraine Recovery and Reconstruction Needs Assessment Released",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/02/23/updated-ukraine-recovery-and-reconstruction-needs-assessment-released"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r. po dwóch tygodniach inwazji zniszczenia były już ogromne i powszechnie mówiono o potrzebie wielkiego planu odbudowy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2022 r. potrzeby odbudowy i ożywienia oszacowano na 349 mld USD.",
+      "data": "2022-09-09",
+      "url": "https://www.worldbank.org/en/news/press-release/2022/09/09/ukraine-recovery-and-reconstruction-needs-estimated-349-billion",
+      "title": "Ukraine Recovery and Reconstruction Needs Estimated $349 Billion"
+     },
+     {
+      "fakt": "W lutym 2026 r. potrzeby oszacowano na prawie 588 mld USD w ciągu dekady, blisko trzykrotność nominalnego PKB Ukrainy za 2025 r.",
+      "data": "2026-02-23",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/02/23/updated-ukraine-recovery-and-reconstruction-needs-assessment-released",
+      "title": "Updated Ukraine Recovery and Reconstruction Needs Assessment Released"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na zniszczenia dokonywane przez Rosję, a ich skala i koszt odbudowy rosły."
+    }
+   }
+  },
+  "brs-implozja-rosji-malo-prawdopodobna": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Implozja Rosji jest na razie mało prawdopodobna, choć w pewnych warunkach wyobrażalna.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja się nie rozpadła ani nie załamała. Najpoważniejszy wstrząs, bunt Prigożyna w czerwcu 2023 r., zakończył się w ciągu doby porozumieniem.",
+   "outcomeDate": "2023-06-25",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Wagner forces return to base after aborted mutiny humiliates Putin",
+     "url": "https://www.euronews.com/2023/06/25/wagner-boss-yevgeny-prigozhin-exiled-to-belarus-in-lukashenko-brokered-deal?postid=1219382901"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2023 r. Rosja miała sprawne aparaty przymusu, a upadek państwa uchodził za skrajnie mało prawdopodobny w krótkim terminie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Siły Wagnera zawróciły po przerwanym buncie; państwo rosyjskie nie upadło.",
+      "data": "2023-06-25",
+      "url": "https://www.euronews.com/2023/06/25/wagner-boss-yevgeny-prigozhin-exiled-to-belarus-in-lukashenko-brokered-deal?postid=1219382901",
+      "title": "Wagner forces return to base after aborted mutiny humiliates Putin"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-zimna-wojna-usa-chiny-bedzie-sie-zaostrzac": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Konflikt (zimna wojna) między USA a Chinami będzie się dalej zaostrzał.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po marcu 2023 r. rywalizacja ostro się zaostrzyła: w kwietniu 2025 r. cła USA na chińskie towary sięgnęły 145%, a chińskie na amerykańskie 125%. Potem przyszło odprężenie: rozejm handlowy, przedłużany w 2026 r., i szczyty Trumpa z Xi, choć spory o eksport technologii i Tajwan pozostały.",
+   "outcomeDate": "2025-04",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China responds to new Trump tariffs, will raise rate on American goods to 125 percent",
+     "url": "https://www.pbs.org/newshour/politics/china-responds-to-new-trump-tariffs-will-raise-rate-on-american-goods-to-125-percent"
+    },
+    {
+     "title": "Xi-Trump summit ends with few deals, but a managed decline of U.S.-China relations may be the point",
+     "url": "https://fortune.com/2026/09/28/xi-trump-summit-us-china-relations-managed-decline/"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2023 r., po zestrzeleniu chińskiego balonu i restrykcjach na chipy z października 2022 r., dalsze pogarszanie relacji było powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Cła USA na towary z Chin sięgnęły łącznie 145%, a Chiny podniosły swoje do 125%.",
+      "data": "2025-04-11",
+      "url": "https://www.pbs.org/newshour/politics/china-responds-to-new-trump-tariffs-will-raise-rate-on-american-goods-to-125-percent",
+      "title": "China responds to new Trump tariffs, will raise rate on American goods to 125 percent"
+     },
+     {
+      "fakt": "Po szczycie w Waszyngtonie rozejm handlowy przedłużono o dwa miesiące, przy utrzymujących się różnicach w sprawie handlu, kontroli eksportu, Tajwanu i AI.",
+      "data": "2026-09-28",
+      "url": "https://fortune.com/2026/09/28/xi-trump-summit-us-china-relations-managed-decline/",
+      "title": "Xi-Trump summit ends with few deals, but a managed decline of U.S.-China relations may be the point"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor upatrywał głównego napędu w amerykańskiej polityce powstrzymywania; eskalację ceł rzeczywiście zapoczątkowały USA, lecz później same szukały porozumienia."
+    }
+   }
+  },
+  "brs-usa-ogranicza-sankcje-do-towarow-strategicznych": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "USA będą zapewne luzować restrykcje na import chińskich dóbr konsumpcyjnych i skupiać je na towarach ważnych strategicznie i technologicznie.",
+   "outcome": "otwarta",
+   "outcomeNote": "USA poszły w obie strony: w kwietniu 2025 r. cła na towary z Chin, także konsumpcyjne, sięgnęły 145%, potem je obniżono. We wrześniu 2026 r. ogłosiły listę głównie konsumpcyjnych towarów, dla których cła mogą spaść, ale obniżki nie miały jeszcze terminu.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump Raises Tariffs on China to 145% – Overview and Trade Implications",
+     "url": "https://www.china-briefing.com/news/trump-raises-tariffs-on-china-to-145-overview-and-trade-implications/"
+    },
+    {
+     "title": "White House Announces Product Lists for Potential Tariff Cuts under U.S.-China Board of Trade Mechanism",
+     "url": "https://www.cov.com/en/news-and-insights/insights/2026/10/white-house-announces-product-lists-for-potential-tariff-cuts-under-us-china-board-of-trade-mechanism"
+    },
+    {
+     "title": "China confirms it's working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline",
+     "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2023 r. administracja Bidena utrzymywała cła z czasów Trumpa i szykowała kontrole technologiczne; szerokie zniesienie ceł na towary konsumpcyjne uchodziło za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W kwietniu 2025 r. łączne cło USA na chińskie towary sięgnęło 145%.",
+      "data": "2025-04-11",
+      "url": "https://www.china-briefing.com/news/trump-raises-tariffs-on-china-to-145-overview-and-trade-implications/",
+      "title": "Trump Raises Tariffs on China to 145% – Overview and Trade Implications"
+     },
+     {
+      "fakt": "27 września 2026 r. USA ogłosiły listy towarów do możliwej obniżki ceł (z Chin głównie konsumpcyjnych, np. AGD i zabawek), bez terminu wejścia w życie; na towary z Chin obowiązywało m.in. nowe cło 12,5% z sekcji 301.",
+      "data": "2026-09-27",
+      "url": "https://www.cov.com/en/news-and-insights/insights/2026/10/white-house-announces-product-lists-for-potential-tariff-cuts-under-us-china-board-of-trade-mechanism",
+      "title": "White House Announces Product Lists for Potential Tariff Cuts under U.S.-China Board of Trade Mechanism"
+     },
+     {
+      "fakt": "Cła USA na chińskie towary sięgały w 2025 r. 145%; rozejm z października 2025 r. obowiązuje do 10 stycznia 2027 r. i trwały rozmowy o jego przedłużeniu.",
+      "data": "2026-12-18",
+      "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/",
+      "title": "China confirms it's working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na deficyt i obawy o inflację jako powód odpuszczenia dóbr konsumpcyjnych; polityka USA przez długi czas poszła w stronę szerszych ceł, a dopiero w 2026 r. wróciła do pomysłu podziału towarów."
+    }
+   }
+  },
+  "brs-usa-stopniowo-zaostrza-wojne-technologiczna": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "USA będą zapewne stopniowo i ostrożnie zaostrzać technologiczną zimną wojnę z Chinami.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W grudniu 2024 r. USA dołożyły kontrole m.in. na pamięci HBM, sprzęt do produkcji chipów i 140 podmiotów. W grudniu 2025 i styczniu 2026 r. administracja Trumpa poluzowała jednak zasady, dopuszczając sprzedaż Chinom układów Nvidia H200, więc zaostrzanie nie było ciągłe.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Commerce Strengthens Export Controls to Restrict China's Capability to Produce Advanced Semiconductors",
+     "url": "https://bis.gov/press-release/commerce-strengthens-export-controls-restrict-chinas-capability-produce-advanced-semiconductors-military"
+    },
+    {
+     "title": "President Trump again eases restrictions on H200 chip exports to China",
+     "url": "https://euronews.com/2026/01/14/president-trump-again-eases-restrictions-on-h200-chip-exports-to-china"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2023 r., po sankcjach z października 2022 r., powszechnie oczekiwano dalszych restrykcji USA wobec chińskiej technologii.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "2 grudnia 2024 r. USA zaostrzyły kontrole eksportu: 24 kategorie sprzętu do chipów, pamięci HBM i 140 podmiotów na liście zakazowej.",
+      "data": "2024-12-02",
+      "url": "https://bis.gov/press-release/commerce-strengthens-export-controls-restrict-chinas-capability-produce-advanced-semiconductors-military",
+      "title": "Commerce Strengthens Export Controls to Restrict China's Capability to Produce Advanced Semiconductors"
+     },
+     {
+      "fakt": "W styczniu 2026 r. USA ponownie złagodziły ograniczenia, dopuszczając warunkowo eksport układów H200 do Chin.",
+      "data": "2026-01-14",
+      "url": "https://euronews.com/2026/01/14/president-trump-again-eases-restrictions-on-h200-chip-exports-to-china",
+      "title": "President Trump again eases restrictions on H200 chip exports to China"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor przewidywał ostrożność ze względu na współzależność gospodarek; poluzowania z lat 2025–2026 są z tym zbieżne."
+    }
+   }
+  },
+  "brs-usa-nie-zatrzymaja-handlu-sojusznikow-z-chinami": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "USA nie odwrócą trendu szybko rosnącej współzależności gospodarczej między Chinami a amerykańskimi sojusznikami w Azji.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Handel Chin z sojusznikami USA w Azji nie odwrócił się: w okresie styczeń–listopad 2026 r. obroty z ASEAN (m.in. Filipinami i Tajlandią) wzrosły o 24,8%, a Korea Południowa dzięki boomowi na chipy zaczęła mieć z Chinami nadwyżkę, przy wzroście eksportu półprzewodników w maju o 243%.",
+   "outcomeDate": "2026-12-08",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China's foreign trade grows 20.8% in first 11 months",
+     "url": "https://news.cgtn.com/news/2026-12-08/China-s-foreign-trade-grows-20-8-in-first-11-months-1SHDM5swuZy/p.html"
+    },
+    {
+     "title": "China's AI chip demand pushes Korea into rare surplus with top trade partner",
+     "url": "https://www.koreatimes.co.kr/amp/economy/20260604/chinas-ai-chip-demand-pushes-korea-into-rare-surplus-with-top-trade-partner"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2023 r. Chiny były głównym partnerem handlowym większości azjatyckich sojuszników USA, a RCEP właśnie wchodził w życie; USA ograniczały głównie technologie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Handel Chin z ASEAN wzrósł w okresie styczeń–listopad 2026 r. o 24,8% r/r, do 8,52 bln juanów.",
+      "data": "2026-12-08",
+      "url": "https://news.cgtn.com/news/2026-12-08/China-s-foreign-trade-grows-20-8-in-first-11-months-1SHDM5swuZy/p.html",
+      "title": "China's foreign trade grows 20.8% in first 11 months"
+     },
+     {
+      "fakt": "Koreański eksport półprzewodników do Chin wzrósł w maju 2026 r. o 243% r/r, a saldo handlowe Korei z Chinami przeszło z deficytu w nadwyżkę.",
+      "data": "2026-06-04",
+      "url": "https://www.koreatimes.co.kr/amp/economy/20260604/chinas-ai-chip-demand-pushes-korea-into-rare-surplus-with-top-trade-partner",
+      "title": "China's AI chip demand pushes Korea into rare surplus with top trade partner"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał RCEP i głębokie istniejące powiązania; powiązania rzeczywiście pozostały, choć dane nie pozwalają przypisać wzrostu akurat RCEP, a w latach 2023–2024 handel z częścią sojuszników słabł."
+    }
+   }
+  },
+  "brs-bez-wyparcia-rosji-zagrozona-wschodnia-flanka": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli Rosja nie zostanie wyparta w okolice granic sprzed 24 lutego 2022 r. i Ukraina nie będzie silna i samodzielna, uwaga Rosji przeniesie się z czasem na wschodnią flankę NATO.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Rosja nie została wyparta, a wojna trwa. Mimo to incydenty na flance się nasiliły: we wrześniu 2025 r. rosyjskie drony wleciały nad Polskę, a trzy MiG-31 na 12 minut naruszyły przestrzeń Estonii. Pełnego przeniesienia uwagi Rosji na NATO nie było.",
+   "outcomeDate": "2025-09-19",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Estonia says 3 Russian fighter jets entered its airspace in 'brazen' incursion",
+     "url": "https://www.pbs.org/newshour/world/estonia-says-3-russian-fighter-jets-entered-its-airspace-in-brazen-incursion"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2023 r. Rosja była związana na Ukrainie, a zachodnie służby uważały, że odbudowa sił i zagrożenie dla NATO to kwestia lat.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "19 września 2025 r. trzy rosyjskie MiG-31 przez 12 minut były w przestrzeni Estonii, tydzień po zestrzeleniu przez NATO rosyjskich dronów nad Polską; Estonia mówiła o czterech wcześniejszych naruszeniach w 2025 r.",
+      "data": "2025-09-19",
+      "url": "https://www.pbs.org/newshour/world/estonia-says-3-russian-fighter-jets-entered-its-airspace-in-brazen-incursion",
+      "title": "Estonia says 3 Russian fighter jets entered its airspace in 'brazen' incursion"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-rywalizacja-usa-chiny-jak-zimna-wojna": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Rywalizacja USA z Chinami przejdzie do silnego równoważenia, z wyścigiem zbrojeń i blokami, zbliżając się do realiów zimnej wojny z ZSRR.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po 2023 r. Chiny dalej szybko się zbroiły (ok. 620 głowic jądrowych w styczniu 2026 r., wydatki wojskowe w 2025 r. wyższe o 7,4%), a USA budowały nowe formaty sojusznicze w Azji, np. szczyt z Japonią i Filipinami w 2024 r. W 2026 r. szczyty Trumpa i Xi przyniosły jednak rozejm handlowy i zapowiedzi stabilizacji, więc pełnej zimnej wojny z dwoma blokami nie ma.",
+   "outcomeDate": "2026",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Nuclear risks rise as powers expand and modernise arsenals: SIPRI study",
+     "url": "https://www.aljazeera.com/news/2026/6/8/nuclear-risks-rise-as-powers-expand-and-modernise-arsenals-study-finds"
+    },
+    {
+     "title": "Global military spending surges and reaches record high",
+     "url": "https://www.defensenews.com/global/2026/04/27/global-military-spending-surges-and-reaches-record-high/"
+    },
+    {
+     "title": "Japan, Philippines, US rebuke China over ‘dangerous’ South China Sea moves",
+     "url": "https://www.aljazeera.com/news/2024/4/12/japan-philippines-us-rebuke-china-over-dangerous-south-china-sea-moves"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2023 r., po aferze z chińskim balonem i kontrolach eksportu chipów, o nowej zimnej wojnie mówiono powszechnie, a dalsze zaostrzanie rywalizacji było dominującym oczekiwaniem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Arsenał Chin urósł rok do roku z ok. 600 do 620 głowic, najszybciej na świecie.",
+      "data": "2026-06-08",
+      "url": "https://www.aljazeera.com/news/2026/6/8/nuclear-risks-rise-as-powers-expand-and-modernise-arsenals-study-finds",
+      "title": "Nuclear risks rise as powers expand and modernise arsenals: SIPRI study"
+     },
+     {
+      "fakt": "Wydatki wojskowe Chin wzrosły w 2025 r. o 7,4% do ok. 336 mld dolarów, 31. rok z rzędu.",
+      "data": "2026-04-27",
+      "url": "https://www.defensenews.com/global/2026/04/27/global-military-spending-surges-and-reaches-record-high/",
+      "title": "Global military spending surges and reaches record high"
+     },
+     {
+      "fakt": "USA, Japonia i Filipiny odbyły pierwszy trójstronny szczyt przywódców i wspólnie skrytykowały działania Chin.",
+      "data": "2024-04-12",
+      "url": "https://www.aljazeera.com/news/2024/4/12/japan-philippines-us-rebuke-china-over-dangerous-south-china-sea-moves",
+      "title": "Japan, Philippines, US rebuke China over ‘dangerous’ South China Sea moves"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Chińskie zbrojenia i amerykańskie formaty sojusznicze rzeczywiście narastały, lecz w 2026 r. obie stolice jednocześnie szukały stabilizacji."
+    }
+   }
+  },
+  "brs-sankcje-dlugofalowo-zdewastuja-gospodarke-rosji": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Zachodnie sankcje będą długofalowo dewastujące dla rosyjskiej gospodarki.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Po 2022 r. gospodarka Rosji nie załamała się: PKB wzrósł w 2023 i 2024 r. po ok. 4,1% (wg wstępnych i zrewidowanych danych z lutego 2025 r.). Potem mocno wyhamowała: w I kwartale 2026 r. PKB spadł o 0,2%, a w okresie styczeń–wrzesień 2026 r. urósł o 0,8%.",
+   "outcomeDate": "2026-12-11",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russian GDP grows 4.5% in Dec 2024, 4.1% over past year, 2023 GDP growth estimate revised to 4.1% - PM",
+     "url": "https://interfax.com/newsroom/top-stories/109660/"
+    },
+    {
+     "title": "Rosstat confirms Russian Q3 GDP growth estimate at 1.0%",
+     "url": "https://interfax.com/newsroom/top-stories/120324/"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "niska",
+   "priorContext": "W pierwszych dniach marca 2022 r., po zamrożeniu rezerw banku centralnego, rubel gwałtownie tracił, a ekonomiści prognozowali głęboką recesję Rosji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjski PKB za 2023 r. zrewidowano do 4,1%, a za 2024 r. wstępnie oszacowano na 4,1%.",
+      "data": "2025-02-07",
+      "url": "https://interfax.com/newsroom/top-stories/109660/",
+      "title": "Russian GDP grows 4.5% in Dec 2024, 4.1% over past year, 2023 GDP growth estimate revised to 4.1% - PM"
+     },
+     {
+      "fakt": "Rosstat: w III kwartale 2026 r. PKB wzrósł o 1,0% r/r, w styczniu–wrześniu o 0,8%, w I kwartale spadł o 0,2%.",
+      "data": "2026-12-11",
+      "url": "https://interfax.com/newsroom/top-stories/120324/",
+      "title": "Rosstat confirms Russian Q3 GDP growth estimate at 1.0%"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-moze-wybuchnac-wojna-gospodarcza-z-rosja": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Między Rosją a Zachodem wisi w powietrzu regularna wojna gospodarcza, bo sankcje prowokują rosyjską odpowiedź.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja odpowiedziała na sankcje: już w kwietniu 2022 r. Gazprom wstrzymał dostawy gazu do Polski i Bułgarii za odmowę płatności w rublach, a konflikt gospodarczy z Zachodem trwał dalej.",
+   "outcomeDate": "2022-04-27",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russia-Ukraine war: Gazprom cuts gas supplies to Poland, Bulgaria",
+     "url": "https://www.aljazeera.com/news/2022/4/27/russia-ukraine-war-gazprom-cuts-gas-supplies-to-poland-bulgaria"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku marca 2022 r. nałożono już bezprecedensowe sankcje na rosyjskie banki i bank centralny, a rosyjski odwet uchodził za bardzo prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Gazprom wstrzymał dostawy gazu do Polski i Bułgarii, a Kreml tłumaczył to „bezprecedensowymi nieprzyjaznymi krokami” Zachodu w sferze gospodarczej i finansowej.",
+      "data": "2022-04-27",
+      "url": "https://www.aljazeera.com/news/2022/4/27/russia-ukraine-war-gazprom-cuts-gas-supplies-to-poland-bulgaria",
+      "title": "Russia-Ukraine war: Gazprom cuts gas supplies to Poland, Bulgaria"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że głębokie sankcje sprowokują odpowiedź Rosji, i tak się stało."
+    }
+   }
+  },
+  "brs-nato-nie-wejdzie-zbrojnie-do-wojny": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "NATO nie zaangażuje się bezpośrednio militarnie w wojnę na Ukrainie.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Przez prawie pięć lat wojny NATO nie wysłało wojsk do walki na Ukrainie. W lutym 2026 r. sekretarz generalny Mark Rutte mówił, że siły chętnych państw wejdą tam dopiero po porozumieniu pokojowym; wojna jednak trwa, więc sprawa nie jest zamknięta.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "NATO chief says allied forces will deploy to Ukraine 'instantly' after peace deal",
+     "url": "https://aa.com.tr/en/world/nato-chief-says-allied-forces-will-deploy-to-ukraine-instantly-after-peace-deal/3818814"
+    },
+    {
+     "title": "F-16 fighter jets arrive in Ukraine that Zelenskyy says will boost fight against Russia",
+     "url": "https://www.cbsnews.com/news/f16-fighter-jets-arrive-ukraine-zelenskyy-war-russia"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r. przywódcy NATO i USA otwarcie wykluczali wysłanie wojsk i strefę zakazu lotów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "3 lutego 2026 r. Rutte powiedział w Radzie Najwyższej, że siły „koalicji chętnych” zostaną rozmieszczone na Ukrainie po zawarciu porozumienia pokojowego.",
+      "data": "2026-02-03",
+      "url": "https://aa.com.tr/en/world/nato-chief-says-allied-forces-will-deploy-to-ukraine-instantly-after-peace-deal/3818814",
+      "title": "NATO chief says allied forces will deploy to Ukraine 'instantly' after peace deal"
+     },
+     {
+      "fakt": "4 sierpnia 2024 r. samoloty F-16 były już na Ukrainie jako maszyny ukraińskie, przekazane przez sojuszników; pomoc miała formę dostaw, nie udziału w walkach.",
+      "data": "2024-08-04",
+      "url": "https://www.cbsnews.com/news/f16-fighter-jets-arrive-ukraine-zelenskyy-war-russia",
+      "title": "F-16 fighter jets arrive in Ukraine that Zelenskyy says will boost fight against Russia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał, że Zachód woli działać poniżej progu bezpośredniego starcia; sojusznicy rzeczywiście ograniczyli się do sankcji, broni i szkoleń."
+    }
+   }
+  },
+  "brs-rosja-zrekompensuje-straty-wschodem-i-poludniem": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli tendencja się utrzyma, Rosja będzie rekompensować straty na Zachodzie kontaktami ze Wschodem i Południem.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Tak się stało: udział Europy w rosyjskim eksporcie ropy spadł z 51% w 2020 r. do 12% w 2024 r., a Azji i Oceanii wzrósł z 41% do 81%. Handel z Chinami ponad podwoił się w latach 2020–2024, do 245 mld dolarów.",
+   "outcomeDate": "2025-08-07",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russia's oil exports have decreased modestly since 2022, shifting toward Asia",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=65885"
+    },
+    {
+     "title": "Russia-China ties 'stabilising' force in world, Putin says before Xi talks",
+     "url": "https://www.aljazeera.com/news/2026/5/19/russia-china-ties-stabilising-force-in-world-putin-says-before-xi-talks"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r. Chiny i Indie nie dołączyły do sankcji i powszechnie spodziewano się zwrotu Rosji ku Azji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Udział Europy w rosyjskim eksporcie ropy i kondensatu spadł z 51% (2020) do 12% (2024), a Azji i Oceanii wzrósł z 41% do 81%.",
+      "data": "2025-08-07",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=65885",
+      "title": "Russia's oil exports have decreased modestly since 2022, shifting toward Asia"
+     },
+     {
+      "fakt": "Wymiana Rosja–Chiny ponad podwoiła się w latach 2020–2024, do 245 mld dolarów.",
+      "data": "2026-05-19",
+      "url": "https://www.aljazeera.com/news/2026/5/19/russia-china-ties-stabilising-force-in-world-putin-says-before-xi-talks",
+      "title": "Russia-China ties 'stabilising' force in world, Putin says before Xi talks"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał izolację od Zachodu i powściągliwość Chin oraz Indii; to właśnie te państwa przejęły rosyjską ropę i handel."
+    }
+   }
+  },
+  "brs-chiny-bardziej-uzaleznia-rosje-od-siebie": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Niezależnie od wyniku wojny Chiny prawdopodobnie bardziej uzależnią Rosję od siebie, zbliżając ją do wasalizacji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Zależność Rosji od Chin wyraźnie wzrosła: udział Chin w rosyjskim handlu zagranicznym zwiększył się z 18% w 2021 r. do 33% w 2023 r. W październiku 2025 r. na Chiny przypadało około 30% rosyjskiego eksportu i 35% importu, wobec 16% i 30% przed wojną.",
+   "outcomeDate": "2023",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Three years of war in Ukraine: the Chinese-Russian alliance passes the test",
+     "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-01-20/three-years-war-ukraine-chinese-russian-alliance-passes-test"
+    },
+    {
+     "title": "Russia is shifting its foreign trade massively towards China",
+     "url": "https://wiiw.ac.at/n-695.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r., po nałożeniu szerokich sankcji, wielu obserwatorów spodziewało się rosnącej zależności Rosji od Chin.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Udział Chin w handlu zagranicznym Rosji wzrósł z 18% w 2021 r. do 33% w 2023 r.",
+      "data": "2025-01-20",
+      "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-01-20/three-years-war-ukraine-chinese-russian-alliance-passes-test",
+      "title": "Three years of war in Ukraine: the Chinese-Russian alliance passes the test"
+     },
+     {
+      "fakt": "Chiny odpowiadały za ok. 30% eksportu i 35% importu Rosji, wobec 16% i 30% przed wojną.",
+      "data": "2025-10-02",
+      "url": "https://wiiw.ac.at/n-695.html",
+      "title": "Russia is shifting its foreign trade massively towards China"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor oczekiwał, że sankcje i wojna pchną Rosję ku Chinom w każdym wariancie; dane o handlu to potwierdzają."
+    }
+   }
+  },
+  "brs-rywalizacja-mocarstw-wiecej-niestabilnosci": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W dobie rywalizacji supermocarstw będzie więcej terroryzmu, ekstremizmu, piractwa, cyberprzestępczości i rozprzestrzeniania broni masowego rażenia.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Od 2023 r. wzrosły straty z cyberprzestępczości (w USA do prawie 20,9 mld dolarów w 2025 r., o 26% więcej niż rok wcześniej) i liczba napadów na statki (137 w 2025 r. wobec 120 w 2023 r.), a w lutym 2026 r. wygasł traktat New START ograniczający arsenały jądrowe USA i Rosji. Wyjątkiem jest terroryzm: w 2025 r. liczba ofiar spadła o 28%, do 5582, więc nie wszystko poszło w zapowiedzianą stronę.",
+   "outcomeDate": "2026",
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "FBI: Cybercrime losses increased 26% in 2025",
+     "url": "https://bankingjournal.aba.com/2026/04/fbi-cybercrime-losses-increased-26-in-2025/"
+    },
+    {
+     "title": "Global maritime piracy and armed robbery increased in 2025",
+     "url": "https://iccwbo.org/news-publications/report/global-maritime-piracy-and-armed-robbery-increased-in-2025/"
+    },
+    {
+     "title": "Global terrorism falls to a decade low but Western fatalities surge",
+     "url": "https://www.visionofhumanity.org/global-terrorism-falls-to-a-decade-low-but-western-fatalities-surge/"
+    },
+    {
+     "title": "The Aftermath: The Expiration of New START and What It Means For Us All",
+     "url": "https://fas.org/publication/the-expiration-of-new-start/"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2023 r., po inwazji Rosji na Ukrainę, powszechnie spodziewano się słabnięcia kontroli zbrojeń i rosnącej cyberprzestępczości; terroryzm był od kilku lat poniżej szczytu z 2015 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Straty zgłoszone do FBI z tytułu cyberprzestępczości wyniosły w 2025 r. prawie 20,9 mld USD, o 26% więcej niż rok wcześniej",
+      "data": "2026-04-07",
+      "url": "https://bankingjournal.aba.com/2026/04/fbi-cybercrime-losses-increased-26-in-2025/",
+      "title": "FBI: Cybercrime losses increased 26% in 2025"
+     },
+     {
+      "fakt": "IMB odnotowało 137 aktów piractwa i napadów na statki w 2025 r. wobec 116 w 2024 i 120 w 2023",
+      "data": "2026-01-15",
+      "url": "https://iccwbo.org/news-publications/report/global-maritime-piracy-and-armed-robbery-increased-in-2025/",
+      "title": "Global maritime piracy and armed robbery increased in 2025"
+     },
+     {
+      "fakt": "Liczba ofiar śmiertelnych terroryzmu spadła w 2025 r. o 28%, do 5582, najniżej od 2007 r.",
+      "data": "2026",
+      "url": "https://www.visionofhumanity.org/global-terrorism-falls-to-a-decade-low-but-western-fatalities-surge/",
+      "title": "Global terrorism falls to a decade low but Western fatalities surge"
+     },
+     {
+      "fakt": "5 lutego 2026 r. wygasł traktat New START o ograniczeniu strategicznej broni jądrowej USA i Rosji",
+      "data": "2026-02-05",
+      "url": "https://fas.org/publication/the-expiration-of-new-start/",
+      "title": "The Aftermath: The Expiration of New START and What It Means For Us All"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na odpływ uwagi mocarstw od zagrożeń nietradycyjnych; fakty pokazują wzrost części z nich, ale nie dowodzą tego mechanizmu i nie potwierdzają go w przypadku terroryzmu."
+    }
+   }
+  },
+  "brs-nikt-nie-odwroci-przegranej-ukrainy": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Nie pojawi się siła zdolna odwrócić przegraną Ukrainy w wojnie z Rosją.",
+   "outcome": "otwarta",
+   "outcomeNote": "Wojna wciąż trwa. W 2026 r. rosyjski postęp niemal stanął (według ISW zaledwie ok. 83 km² netto do początku grudnia), a Ukraina w kontrofensywie odzyskała część terenu, ale o ostatecznym wyniku wojny jeszcze nie rozstrzygnięto.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "niska",
+   "priorContext": "W grudniu 2025 r. Rosja posuwała się naprzód, trwały rozmowy wokół amerykańskiego planu, a mało kto oczekiwał odzyskania przez Ukrainę utraconych ziem; sama ocena, że wojna jest już przegrana, była sporna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według ISW Rosja zyskała w 2026 r. ok. 83 km², a ukraińska kontrofensywa odzyskała 875 km²; Ukraina nadal trzyma ok. 19% Donbasu.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-ukraina-sama-nie-utrzyma-wielkiej-armii": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Ukraina nie będzie w stanie sama utrzymać w czasie pokoju armii liczącej 600–800 tys. żołnierzy.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do 23 grudnia 2026 r. nie zawarto pokoju ani zawieszenia broni, więc armii czasu pokoju tej wielkości jeszcze nie ma. W czasie wojny Ukraina nadal zależy od pomocy z zewnątrz: w sierpniu 2026 r. resort obrony zgłaszał lukę 27 mld dolarów, a UE finansuje państwo pożyczką 90 mld euro na lata 2026–2027.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    },
+    {
+     "title": "Ukraine's €23 billion funding gap puts EU in a bind as Zelenskyy seeks fast cash",
+     "url": "https://www.euronews.com/my-europe/2026/08/26/ukraines-23-billion-funding-gap-puts-eu-in-a-bind-as-zelenskyy-seeks-fast-cash"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2025 r. spierano się o limit 600 czy 800 tys. żołnierzy w planie pokojowym, a wydatki wojskowe i budżet Ukrainy w dużej części opierały się na pomocy zagranicznej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. wojna nadal trwała: Rosja i Ukraina prowadziły działania zbrojne, a zawieszenia broni nie ogłoszono.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+     },
+     {
+      "fakt": "W sierpniu 2026 r. Zełenski mówił o luce 27 mld dolarów (23,1 mld euro) w budżecie resortu obrony, a UE finansowała Ukrainę pożyczką 90 mld euro podzieloną na lata 2026 i 2027.",
+      "data": "2026-08-26",
+      "url": "https://www.euronews.com/my-europe/2026/08/26/ukraines-23-billion-funding-gap-puts-eu-in-a-bind-as-zelenskyy-seeks-fast-cash",
+      "title": "Ukraine's €23 billion funding gap puts EU in a bind as Zelenskyy seeks fast cash"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-ukraina-fala-rozliczen-po-rozmowach": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Po finalizacji rozmów pokojowych należy się liczyć z wielką falą politycznych rozliczeń przywództwa z lat wojny na Ukrainie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy czasu po zakończeniu rozmów pokojowych. Do grudnia 2026 nie zakończyły się one porozumieniem.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku grudnia 2026 nie było porozumienia pokojowego ani zawieszenia broni; uzgadniano dopiero stanowiska przed kolejnymi rozmowami.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-zdjecie-sankcji-pozwoli-rosji-odbudowac-armie": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Powrót Rosji do polityki europejskiej i zdjęcie sankcji umożliwią szybką odbudowę i rozbudowę jej zdolności wojskowych.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem był powrót Rosji do polityki europejskiej i zdjęcie sankcji. Tak się nie stało: w czerwcu 2026 UE przedłużyła sankcje gospodarcze do 31 lipca 2027.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "EU extends Russian sanctions until 2027, cementing stance on Ukraine invasion",
+     "url": "https://www.brusselstimes.com/eu-affairs/2207602/eu-extends-russian-sanctions-until-2027-cementing-stance-on-ukraine-invasion"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "UE przedłużyła sankcje gospodarcze wobec Rosji o 12 miesięcy, do 31 lipca 2027.",
+      "data": "2026-06-26",
+      "url": "https://www.brusselstimes.com/eu-affairs/2207602/eu-extends-russian-sanctions-until-2027-cementing-stance-on-ukraine-invasion",
+      "title": "EU extends Russian sanctions until 2027, cementing stance on Ukraine invasion"
+     },
+     {
+      "fakt": "Na początku grudnia 2026 nie było porozumienia pokojowego ani zawieszenia broni; uzgadniano dopiero stanowiska przed kolejnymi rozmowami.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brs-trump-moze-porzucic-cel-obalenia-rezimu": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Za miesiąc Trump może już nie twierdzić, że celem wojny jest obalenie reżimu ajatollahów.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "28 lutego 2026 r. Trump wzywał Irańczyków, by po atakach przejęli władzę, ale w orędziu z 1 kwietnia, miesiąc po wypowiedzi, stwierdził, że zmiana reżimu nie była celem. Dodał przy tym, że i tak nastąpiła przez śmierć dawnych przywódców.",
+   "outcomeDate": "2026-04-01",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Trump urges Iranians to 'take over your government' as he launches 'major combat operations'",
+     "url": "https://fortune.com/2026/02/28/trump-urges-iranians-to-take-over-your-government-as-he-launches-major-combat-operations/"
+    },
+    {
+     "title": "April 1, 2026: Address to the Nation on Iran",
+     "url": "https://millercenter.org/node/105451"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "2 marca 2026 r., dwa dni po pierwszych uderzeniach, Trump wzywał do przejęcia władzy przez Irańczyków, a administracja podawała różne cele wojny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rozpoczynając operację, Trump wezwał Irańczyków: po jej zakończeniu przejmijcie swój rząd.",
+      "data": "2026-02-28",
+      "url": "https://fortune.com/2026/02/28/trump-urges-iranians-to-take-over-your-government-as-he-launches-major-combat-operations/",
+      "title": "Trump urges Iranians to 'take over your government' as he launches 'major combat operations'"
+     },
+     {
+      "fakt": "W orędziu o Iranie Trump powiedział, że zmiana reżimu nie była celem USA, choć jego zdaniem doszło do niej wskutek śmierci przywódców.",
+      "data": "2026-04-01",
+      "url": "https://millercenter.org/node/105451",
+      "title": "April 1, 2026: Address to the Nation on Iran"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "sourceId": "42a3459d5493cad16edb",
+ "kind": "article",
+ "person": "stanislaw-koziej",
+ "speakerShare": 0.3,
+ "notes": "Artykuł dziennikarski; tylko słowa Kozieja.",
+ "statements": [
+  {
+   "quote": "Strona rosyjska i białoruska może z tego skorzystać: wyciągać wnioski i - być może - np. zostawić jakieś pododdziały po ćwiczenia",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Rosja i Białoruś mogą wykorzystać manewry Zapad-2021 i np. pozostawić po nich na Białorusi jakieś pododdziały.",
+   "topic": "zapad-2021-wojska",
+   "type": "scenariusz",
+   "horizon": "po Zapad-2021",
+   "certainty": "niska",
+   "certaintyWords": "„może”, „być może”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "określony przedmiot"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "da się sprawdzić"
+    ],
+    "termin": [
+     true,
+     "okno czasowe podane lub wynika z kontekstu"
+    ],
+    "kierunek": [
+     false,
+     "asekuracja lub możliwość"
+    ]
+   }
+  },
+  {
+   "quote": "Jeśli powodem byłyby tylko ćwiczenia, to byłby to głupi ruch w mojej ocenie, bo dalibyśmy drugiej stronie możliwość wpisania tego do swoich planów wojskowych",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Stan wyjątkowy ogłoszony tylko z powodu ćwiczeń Zapad pozwoliłby Rosji i Białorusi wpisać go do swoich planów wojskowych.",
+   "topic": "stan-wyjatkowy-zapad",
+   "type": "warunkowa",
+   "horizon": "wrzesień 2021",
+   "certainty": "srednia",
+   "certaintyWords": "„dalibyśmy … możliwość”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "określony przedmiot"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "trudne do obiektywnego sprawdzenia"
+    ],
+    "termin": [
+     true,
+     "okno czasowe podane lub wynika z kontekstu"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczny kierunek"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

@@ -1,0 +1,3010 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "jd-usa-sad-najwyzszy-republikanie-2021",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-rozwarstwienie-miedzy-prowincjami-chin",
+   "wzorzec": "kierunek-niezgodny",
+   "ocena": "kierunek-niezgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-perspektywy-reform-w-szwecji-i-norwegii",
+   "wzorzec": "sprawdzona",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-skutki-malej-liczebnosci-rosyjskich-rocznikow",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jws-ofensywa-na-poludniu-w-dwa-dni",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "lss3-zima-wiecej-prowokacji-z-bialorusi",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "wjt-ukraina-poza-unia-przez-20-lat": {
+   "person": "witold-jurasz",
+   "thesis": "Ukraina nie będzie członkiem UE ani za 10, ani za 20 lat (od 2013 r.).",
+   "outcome": "otwarta",
+   "outcomeNote": "Po 10 latach Ukraina nie była członkiem UE i nie jest nim w grudniu 2026 r. Ma jednak status kandydata, a 18 grudnia 2026 r. otwarto ostatnie z sześciu obszarów negocjacji; 20 lat minie dopiero w 2033 r.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Enlargement: EU opens accession negotiations with Ukraine on the remaining two clusters",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/enlargement-eu-opens-accession-negotiations-ukraine-remaining-two-clusters_en"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "We wrześniu 2013 r. UE nie dawała Ukrainie perspektywy członkostwa; negocjowano jedynie umowę stowarzyszeniową, której podpisanie nie było pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "UE i Ukraina otworzyły dwa ostatnie klastry negocjacyjne; rozmowy akcesyjne toczą się we wszystkich sześciu.",
+      "data": "2026-12-18",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/enlargement-eu-opens-accession-negotiations-ukraine-remaining-two-clusters_en",
+      "title": "Enlargement: EU opens accession negotiations with Ukraine on the remaining two clusters"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-protesty-na-majdanie-beda-slabnac": {
+   "person": "witold-jurasz",
+   "thesis": "Opozycja na Ukrainie zaczyna przegrywać: im dłużej potrwają zamieszki, tym mniej ludzi będzie na Majdanie, a rewolucji nie będzie.",
+   "outcome": "chybiona",
+   "outcomeNote": "Majdan nie opustoszał: 9 lutego zebrało się tam ok. 70 tys. ludzi, po 18–20 lutego doszło do najkrwawszych starć, a 22 lutego 2014 r. parlament odsunął Janukowycza, który uciekł z Kijowa. Wygrała opozycja.",
+   "outcomeDate": "2014-02-22",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Anti-government protests continue in Ukraine",
+     "url": "https://www.aljazeera.com/news/2014/2/9/anti-government-protests-continue-in-ukraine"
+    },
+    {
+     "title": "Ukraine's President Yanukovych Ousted and Parliament Reshuffled",
+     "url": "https://globalvoices.org/2014/02/22/ukraines-president-yanukovych-ousted-by-parliament/"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec stycznia 2014 r., po pierwszych ofiarach śmiertelnych, Majdan był liczny i radykalizował się, a wynik był otwarty: część obserwatorów spodziewała się siłowego rozpędzenia lub wygaśnięcia, część ustępstw władzy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na kijowskim placu Niepodległości zebrało się ok. 70 tys. ludzi.",
+      "data": "2014-02-09",
+      "url": "https://www.aljazeera.com/news/2014/2/9/anti-government-protests-continue-in-ukraine",
+      "title": "Anti-government protests continue in Ukraine"
+     },
+     {
+      "fakt": "Po krwawym tłumieniu protestów parlament odsunął Janukowycza od władzy i wyznaczył przedterminowe wybory prezydenckie.",
+      "data": "2014-02-22",
+      "url": "https://globalvoices.org/2014/02/22/ukraines-president-yanukovych-ousted-by-parliament/",
+      "title": "Ukraine's President Yanukovych Ousted and Parliament Reshuffled"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że przedłużające się zamieszki zniechęcą ludzi, tymczasem przemoc władzy wzmocniła protest i rozbiła obóz rządzący."
+    }
+   }
+  },
+  "wjt-brak-rewolucji-na-ukrainie": {
+   "person": "witold-jurasz",
+   "thesis": "Na Ukrainie nie dojdzie do żadnej rewolucji; protesty na Majdanie wygasną.",
+   "outcome": "chybiona",
+   "outcomeNote": "Niecały miesiąc później, 22 lutego 2014 r., po krwawych starciach w Kijowie parlament odsunął Janukowycza od władzy (328 głosów), wyznaczył przedterminowe wybory, a Julia Tymoszenko wyszła na wolność.",
+   "outcomeDate": "2014-02-22",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine President Yanukovich impeached",
+     "url": "https://www.aljazeera.com/news/europe/2014/02/ukraine-parliament-ousts-president-yanukovich-2014222152035601620.html"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "24 stycznia 2014 r., po przyjęciu ustaw ograniczających wolności i pierwszych ofiarach w Kijowie, sytuacja była bardzo napięta; upadek Janukowycza uchodził za możliwy, ale niepewny, raczej spodziewano się kompromisu lub stłumienia protestów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "22 lutego 2014 r. Rada Najwyższa 328 głosami odsunęła Janukowycza, wyznaczyła wybory na 25 maja i uwolniono Tymoszenko",
+      "data": "2014-02-22",
+      "url": "https://www.aljazeera.com/news/europe/2014/02/ukraine-parliament-ousts-president-yanukovich-2014222152035601620.html",
+      "title": "Ukraine President Yanukovich impeached"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor przewidywał, że liczba protestujących będzie z czasem maleć i opozycja przegra; stało się odwrotnie."
+    }
+   }
+  },
+  "wjt-opozycja-przegra-wybory-2015": {
+   "person": "witold-jurasz",
+   "thesis": "Ukraińska opozycja zapewne przegra wybory w 2015 r.",
+   "outcome": "chybiona",
+   "outcomeNote": "W lutym 2014 r. władza Janukowycza upadła, wybory prezydenckie przyspieszono z 2015 r. na 25 maja 2014 r. i wygrał je w pierwszej turze Petro Poroszenko (55%), związany z Majdanem.",
+   "outcomeDate": "2014-05-25",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "2014 Ukrainian presidential election",
+     "url": "https://en.wikipedia.org/wiki/2014_Ukrainian_presidential_election"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2014 r. trwał Majdan, Janukowycz miał słabe notowania, a wynik wyborów w 2015 r. uchodził za otwarty, z szansami opozycji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wybory zaplanowane na marzec 2015 r. przeniesiono na 25 maja 2014 r. po rewolucji; Poroszenko wygrał w pierwszej turze z 55,46% głosów.",
+      "data": "2014-05-25",
+      "url": "https://en.wikipedia.org/wiki/2014_Ukrainian_presidential_election",
+      "title": "2014 Ukrainian presidential election"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał opozycję za słabą i podzieloną, a to władza upadła po miesiącu."
+    }
+   }
+  },
+  "wjt-miasteczko-na-majdanie-po-wyborach": {
+   "person": "witold-jurasz",
+   "thesis": "Po wyborach w 2015 r. (przegranych przez opozycję) na Majdanie znów powstanie miasteczko protestujących, ale władza będzie na to przygotowana.",
+   "outcome": "chybiona",
+   "outcomeNote": "Wydarzenia potoczyły się inaczej: 22 lutego 2014 r. parlament odsunął Janukowycza, a 25 maja 2014 r. wybory prezydenckie wygrał Petro Poroszenko. Opozycja nie przegrała wyborów w 2015 r., tylko objęła władzę już rok wcześniej.",
+   "outcomeDate": "2014-05-25",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine President Yanukovich impeached",
+     "url": "https://www.aljazeera.com/news/europe/2014/02/ukraine-parliament-ousts-president-yanukovich-2014222152035601620.html"
+    },
+    {
+     "title": "Poroshenko claims victory in Ukraine election",
+     "url": "https://www.aljazeera.com/news/2014/5/25/poroshenko-claims-victory-in-ukraine-election"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2014 r. trwały starcia w Kijowie, Janukowycz miał jeszcze rok do wyborów, a opozycja była podzielona; przebieg wydarzeń po 2015 r. był bardzo niepewny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Parlament odsunął Janukowycza od władzy",
+      "data": "2014-02-22",
+      "url": "https://www.aljazeera.com/news/europe/2014/02/ukraine-parliament-ousts-president-yanukovich-2014222152035601620.html",
+      "title": "Ukraine President Yanukovich impeached"
+     },
+     {
+      "fakt": "Poroszenko ogłosił zwycięstwo w wyborach prezydenckich",
+      "data": "2014-05-25",
+      "url": "https://www.aljazeera.com/news/2014/5/25/poroshenko-claims-victory-in-ukraine-election",
+      "title": "Poroshenko claims victory in Ukraine election"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że słaba i podzielona opozycja przegra; w ciągu miesiąca przejęła władzę."
+    }
+   }
+  },
+  "wjt-sankcje-po-rozlewie-krwi": {
+   "person": "witold-jurasz",
+   "thesis": "Jeśli na Ukrainie dojdzie do dalszego rozlewu krwi, zostaną wprowadzone jakieś sankcje, choć nijakie i nieskuteczne.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po krwawych starciach w Kijowie ministrowie UE 20 lutego 2014 r. uzgodnili zakazy wizowe i zamrożenie majątków odpowiedzialnych za przemoc. 6 marca UE ogłosiła zamrożenie aktywów Janukowycza i 17 innych osób, z uzasadnieniem dotyczącym sprzeniewierzenia publicznych pieniędzy.",
+   "outcomeDate": "2014-02-20",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Foreign Secretary says EU will impose sanctions on Ukraine",
+     "url": "https://www.gov.uk/government/news/foreign-secretary-says-eu-will-impose-sanctions-on-ukraine"
+    },
+    {
+     "title": "EU Freezes Assets of Yanukovych and Allies",
+     "url": "https://www.themoscowtimes.com/2014/03/06/eu-freezes-assets-of-yanukovych-and-allies"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2014 r. po pierwszych ofiarach w Kijowie USA cofały pojedyncze wizy i mówiono o sankcjach, a UE zachowywała ostrożność.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wydarzeniach poprzednich 48 godzin w Kijowie ministrowie UE uzgodnili zakazy wizowe i zamrożenie majątków odpowiedzialnych za przemoc.",
+      "data": "2014-02-20",
+      "url": "https://www.gov.uk/government/news/foreign-secretary-says-eu-will-impose-sanctions-on-ukraine",
+      "title": "Foreign Secretary says EU will impose sanctions on Ukraine"
+     },
+     {
+      "fakt": "UE zamroziła aktywa 18 osób, w tym Wiktora Janukowycza.",
+      "data": "2014-03-06",
+      "url": "https://www.themoscowtimes.com/2014/03/06/eu-freezes-assets-of-yanukovych-and-allies",
+      "title": "EU Freezes Assets of Yanukovych and Allies"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-rosja-przeciw-calej-ukrainie": {
+   "person": "witold-jurasz",
+   "thesis": "Rosji nie chodzi tylko o Krym: będzie dalej działać przeciw całej Ukrainie, a przynajmniej jej wschodowi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W kwietniu 2014 r. wybuchła wojna w Donbasie, do której w sierpniu Rosja skrycie wysłała wojska, a 24 lutego 2022 r. rozpoczęła inwazję na całą Ukrainę.",
+   "outcomeDate": "2014-04-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "War in Donbas",
+     "url": "https://en.wikipedia.org/wiki/War_in_Donbas"
+    },
+    {
+     "title": "Putin shatters peace in Europe as Russia invades Ukraine",
+     "url": "https://www.aljazeera.com/news/2022/2/24/russia-putin-shatters-peace-europe-ukraine-invasion"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku marca 2014 r. Rosja przejmowała Krym, na wschodzie Ukrainy trwały prorosyjskie demonstracje, a zakres dalszych działań Moskwy był niepewny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "12 kwietnia 2014 r. grupa dowodzona przez Girkina przybyła z Rosji i zajęła Słowiańsk, rozpoczynając wojnę w Donbasie; w sierpniu Rosja skrycie wysłała tam wojska.",
+      "data": "2014-04-12",
+      "url": "https://en.wikipedia.org/wiki/War_in_Donbas",
+      "title": "War in Donbas"
+     },
+     {
+      "fakt": "24 lutego 2022 r. Rosja zaatakowała Ukrainę z Rosji, Białorusi i Krymu.",
+      "data": "2022-02-24",
+      "url": "https://www.aljazeera.com/news/2022/2/24/russia-putin-shatters-peace-europe-ukraine-invasion",
+      "title": "Putin shatters peace in Europe as Russia invades Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał Krym za pretekst do dalszych działań, co potwierdziły Donbas i inwazja z 2022 r."
+    }
+   }
+  },
+  "wjt-scenariusz-krymski-na-wschodzie": {
+   "person": "witold-jurasz",
+   "thesis": "Na wschodniej Ukrainie rozpoczyna się realizacja scenariusza krymskiego (przejęcie terenu przy udziale Rosji).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "12 kwietnia 2014 r. uzbrojony oddział z Rosji pod dowództwem Girkina zajął Słowiańsk, a separatyści proklamowali republiki ludowe. W sierpniu 2014 r. Rosja skrycie wprowadziła wojska do Donbasu, a 30 września 2022 r. ogłosiła aneksję obwodów donieckiego i ługańskiego.",
+   "outcomeDate": "2014",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "War in Donbas",
+     "url": "https://en.wikipedia.org/wiki/War_in_Donbas"
+    },
+    {
+     "title": "Putin announces Russian annexation of four Ukrainian regions",
+     "url": "https://www.aljazeera.com/news/2022/9/30/putin-announces-russian-annexation-of-four-ukrainian-regions"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W połowie kwietnia 2014 r., miesiąc po aneksji Krymu, uzbrojone grupy zajmowały budynki w Donbasie i powszechnie obawiano się powtórki, choć nie było jasne, czy Rosja pójdzie dalej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "12 kwietnia 2014 r. uzbrojony oddział z Rosji zajął budynki władz w Słowiańsku; w sierpniu 2014 r. Rosja skrycie wysłała wojska i czołgi do Donbasu",
+      "data": "2014",
+      "url": "https://en.wikipedia.org/wiki/War_in_Donbas",
+      "title": "War in Donbas"
+     },
+     {
+      "fakt": "30 września 2022 r. Rosja ogłosiła aneksję czterech obwodów Ukrainy, w tym donieckiego i ługańskiego",
+      "data": "2022-09-30",
+      "url": "https://www.aljazeera.com/news/2022/9/30/putin-announces-russian-annexation-of-four-ukrainian-regions",
+      "title": "Putin announces Russian annexation of four Ukrainian regions"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na pełzającą interwencję zbrojną Rosji i słabość państwa ukraińskiego; interwencja nastąpiła, choć armia ukraińska odzyskała część terenu."
+    }
+   }
+  },
+  "wjt-armia-ukrainska-bez-szans": {
+   "person": "witold-jurasz",
+   "thesis": "Armia ukraińska nie ma żadnych szans w starciu z siłami rosyjskimi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Gdy latem 2014 r. do walki weszły regularne oddziały rosyjskie, armia ukraińska poniosła klęski pod Iłowajśkiem (sierpień 2014) i pod Debalcewem (luty 2015). Od 2022 r. odbudowana i wspierana przez Zachód armia odepchnęła jednak Rosjan spod Kijowa i z Chersonia, więc trafność dotyczy ówczesnej armii i tamtego starcia.",
+   "outcomeDate": "2015",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Battle of Ilovaisk",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Ilovaisk"
+    },
+    {
+     "title": "New phase in war opens up as Ukraine defeats Russia in battle of Kyiv",
+     "url": "https://kyivindependent.com/national/new-phase-in-war-opens-up-as-ukraine-defeats-russia-in-battle-of-kyiv"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2014 r., po łatwym zajęciu Krymu, armię ukraińską powszechnie uważano za zaniedbaną i nieporównanie słabszą od rosyjskiej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pod Iłowajśkiem siły ukraińskie zostały w sierpniu 2014 r. okrążone po wejściu regularnych wojsk rosyjskich; według ukraińskiego wojska zginęło 366 żołnierzy.",
+      "data": "2014-09-02",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Ilovaisk",
+      "title": "Battle of Ilovaisk"
+     },
+     {
+      "fakt": "Siły rosyjskie nie zdołały okrążyć Kijowa i wycofały się; 2 kwietnia 2022 r. obwód kijowski ogłoszono wolnym od wojsk rosyjskich.",
+      "data": "2022-04-06",
+      "url": "https://kyivindependent.com/national/new-phase-in-war-opens-up-as-ukraine-defeats-russia-in-battle-of-kyiv",
+      "title": "New phase in war opens up as Ukraine defeats Russia in battle of Kyiv"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Przewaga Rosji i brak bezpośredniej pomocy wojskowej Zachodu potwierdziły się w latach 2014–2015, ale później Zachód zaczął dozbrajać Ukrainę i nałożył ciężkie sankcje."
+    }
+   }
+  },
+  "wjt-zachod-bez-sprzetu-i-sankcji": {
+   "person": "witold-jurasz",
+   "thesis": "Zachód nie dostarczy Kijowowi sprzętu wojskowego ani nie zastosuje poważniejszych sankcji wobec Rosji.",
+   "outcome": "chybiona",
+   "outcomeNote": "31 lipca 2014 r. UE przyjęła sankcje gospodarcze wobec Rosji, później wielokrotnie przedłużane. W marcu 2018 r. USA zatwierdziły sprzedaż Ukrainie pocisków przeciwpancernych Javelin, a po 2022 r. pomoc wojskowa Zachodu stała się masowa.",
+   "outcomeDate": "2014-07-31",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "EU restrictive measures in response to the crisis in Ukraine",
+     "url": "https://www.eeas.europa.eu/node/30963_en"
+    },
+    {
+     "title": "U.S. State Department Approves 'Javelin' Missile Sale To Ukraine",
+     "url": "https://www.rferl.org/a/us-state-department-approves-javelin-anti-tank-missile-sale-ukraine/29072069.html"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2014 r. Zachód miał za sobą tylko ograniczone sankcje osobowe po aneksji Krymu, a przeciw sektorowym i dostawom broni wyraźne były opory w Europie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "31 lipca 2014 r. UE przyjęła „sankcje gospodarcze” wobec Rosji za jej rolę na wschodzie Ukrainy",
+      "data": "2014-07-31",
+      "url": "https://www.eeas.europa.eu/node/30963_en",
+      "title": "EU restrictive measures in response to the crisis in Ukraine"
+     },
+     {
+      "fakt": "Departament Stanu USA zatwierdził sprzedaż Ukrainie pocisków Javelin",
+      "data": "2018-03-02",
+      "url": "https://www.rferl.org/a/us-state-department-approves-javelin-anti-tank-missile-sale-ukraine/29072069.html",
+      "title": "U.S. State Department Approves 'Javelin' Missile Sale To Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor opierał się na ówczesnej niechęci Zachodu; po zestrzeleniu samolotu i dalszej eskalacji w 2014 r. postawa się zmieniła."
+    }
+   }
+  },
+  "wjt-dialog-z-rosyjskimi-liberalami-bezowocny": {
+   "person": "witold-jurasz",
+   "thesis": "Pogłębiony dialog z rosyjską liberalną inteligencją nie przyniesie wymiernych rezultatów w tym ani nawet w następnym pokoleniu.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Od 2014 r. liberalne środowiska w Rosji zostały rozbite: w 2021 r. zlikwidowano organizacje Memoriału (w 2026 r. ruch uznano za ekstremistyczny), a Aleksiej Nawalny zmarł w kolonii karnej w lutym 2024 r. Pokolenie jeszcze nie minęło.",
+   "outcomeDate": "2026-04-09",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Россия: «Мемориал» объявлен «экстремистской» организацией",
+     "url": "https://www.hrw.org/ru/news/2026/04/15/russia-memorial-rights-group-declared-extremist"
+    },
+    {
+     "title": "Russia: Two years after Navalny’s death, authorities evade justice, continue to hound his supporters",
+     "url": "https://www.amnesty.org/en/latest/news/2026/02/russia-two-years-after-navalnys-death-no-accountability-in-sight-as-authorities-continue-to-hound-his-supporters/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2014 r., po aneksji Krymu i przy bardzo wysokim poparciu dla Putina, wpływ liberalnej inteligencji na politykę Rosji uchodził za znikomy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sąd Najwyższy Rosji uznał ruch Memoriał za ekstremistyczny; w 2021 r. zlikwidowano dwie jego organizacje",
+      "data": "2026-04-09",
+      "url": "https://www.hrw.org/ru/news/2026/04/15/russia-memorial-rights-group-declared-extremist",
+      "title": "Россия: «Мемориал» объявлен «экстремистской» организацией"
+     },
+     {
+      "fakt": "Nawalny zmarł w kolonii karnej, a jego zwolennicy są nadal ścigani",
+      "data": "2026-02-16",
+      "url": "https://www.amnesty.org/en/latest/news/2026/02/russia-two-years-after-navalnys-death-no-accountability-in-sight-as-authorities-continue-to-hound-his-supporters/",
+      "title": "Russia: Two years after Navalny’s death, authorities evade justice, continue to hound his supporters"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na neoimperialne nastawienie Rosji i nikłe wpływy liberałów; późniejsze wojny i represje to potwierdzają."
+    }
+   }
+  },
+  "wjt-ceny-surowcow-energetycznych-wzrosna": {
+   "person": "witold-jurasz",
+   "thesis": "Ceny surowców energetycznych będą zapewne rosnąć z powodu wojny na Ukrainie i niestabilności na Bliskim Wschodzie.",
+   "outcome": "chybiona",
+   "outcomeNote": "Stało się odwrotnie: ropa Brent spadła ze 112 dol. za baryłkę w czerwcu 2014 r. do 62 dol. w grudniu, a w 2015 r. jej średnia cena, 52 dol., była o 53% niższa niż rok wcześniej.",
+   "outcomeDate": "2015",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Crude oil prices down sharply in fourth quarter of 2014",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=19451"
+    },
+    {
+     "title": "Crude oil prices started 2015 relatively low, ended the year lower",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=24432"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2014 r. ropa była po około 100 dol., a załamania cen niemal nikt nie oczekiwał, choć nie przesądzano też o wyraźnym wzroście.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Miesięczna cena Brent spadła ze szczytu 112 dol. w czerwcu 2014 r. do 62 dol. w grudniu, bo produkcja przewyższała popyt.",
+      "data": "2015-01-06",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=19451",
+      "title": "Crude oil prices down sharply in fourth quarter of 2014"
+     },
+     {
+      "fakt": "W 2015 r. Brent kosztował średnio 52 dol. za baryłkę, o 53% mniej niż w 2014 r.",
+      "data": "2015",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=24432",
+      "title": "Crude oil prices started 2015 relatively low, ended the year lower"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor liczył na wzrost cen z powodu wojen i ożywienia gospodarczego, tymczasem nadpodaż ropy przeważyła."
+    }
+   }
+  },
+  "wjt-zyski-z-surowcow-zrekompensuja-sankcje": {
+   "person": "witold-jurasz",
+   "thesis": "Większe zyski Rosji z eksportu ropy i gazu (dzięki rosnącym cenom) zrekompensują jej straty z droższego finansowania po sankcjach.",
+   "outcome": "chybiona",
+   "outcomeNote": "Ceny surowców nie wzrosły, lecz się załamały: ropa Brent była w 2015 r. średnio o 47% tańsza niż w 2014 r. Rosyjski eksport towarów spadł o ok. jedną trzecią (o 223,6 mld dolarów), a dochody budżetu z ropy i gazu o 21%.",
+   "outcomeDate": "2015",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Low oil prices have affected Russian petroleum companies and government revenues",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=28432"
+    },
+    {
+     "title": "Russia Trading Inc still in profit as imports fall more than exports",
+     "url": "https://www.intellinews.com/russia-trading-inc-still-in-profit-as-imports-fall-more-than-exports-91035/"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2014 r. Brent kosztował ok. 105 dolarów i już spadał od czerwcowego szczytu; prognozy zakładały raczej ceny stabilne lub lekko niższe, a sankcje uznawano za realne obciążenie dla Rosji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Średnia cena ropy Brent w 2015 r. była o 47% niższa niż w 2014 r., a dochody rosyjskiego budżetu federalnego z ropy i gazu spadły o 21%.",
+      "data": "2015",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=28432",
+      "title": "Low oil prices have affected Russian petroleum companies and government revenues"
+     },
+     {
+      "fakt": "Rosyjski eksport towarów w 2015 r. wyniósł ok. 340 mld dolarów, o 223,6 mld mniej niż rok wcześniej; ropa, produkty naftowe i gaz stanowiły 64%, mimo że wolumeny ich eksportu wzrosły.",
+      "data": "2016-02-18",
+      "url": "https://www.intellinews.com/russia-trading-inc-still-in-profit-as-imports-fall-more-than-exports-91035/",
+      "title": "Russia Trading Inc still in profit as imports fall more than exports"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor oczekiwał wzrostu cen dzięki ożywieniu na Zachodzie i niestabilności, a ceny ropy spadły o niemal połowę."
+    }
+   }
+  },
+  "wjt-embargo-na-bron-bez-znaczenia": {
+   "person": "witold-jurasz",
+   "thesis": "Unijne embargo na broń nie odegra poważniejszej roli dla Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosyjski eksport uzbrojenia nie załamał się po embargu z 2014 r.: Rosoboroneksport podał za 2014 r. 13,2 mld dol., a urzędnik rosyjskiej służby współpracy wojskowo-technicznej za 2015 r. 15,2 mld dol. Spadek o 17% w latach 2014–2018 SIPRI wiązał głównie z mniejszymi zakupami Indii i Wenezueli.",
+   "outcomeDate": "2015-12-30",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian Arms Exports Hit $13 Billion in 2014 – Rosoboronexport",
+     "url": "https://www.themoscowtimes.com/2015/03/17/russian-arms-exports-hit-13-billion-in-2014-rosoboronexport-a44829"
+    },
+    {
+     "title": "Russia Arms Exports Crossed $15B In 2015, Moscow Plans Similar Sales For 2016",
+     "url": "https://www.ibtimes.com/russia-arms-exports-crossed-15b-2015-moscow-plans-similar-sales-2016-2243843"
+    },
+    {
+     "title": "Russia Remains Second-Largest Arms Exporter Despite Sales Drop – Think Tank",
+     "url": "https://www.themoscowtimes.com/2019/03/11/russia-remains-second-largest-arms-exporter-despite-sales-drop-think-tank"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2014 r. embargo obejmowało tylko nowe kontrakty, a głównymi odbiorcami rosyjskiej broni były państwa spoza UE.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosoboroneksport podał, że w 2014 r. sprzedał za granicę sprzęt za 13,2 mld dol.; najwięksi odbiorcy Rosji to państwa, które nie nałożyły sankcji.",
+      "data": "2015-03-17",
+      "url": "https://www.themoscowtimes.com/2015/03/17/russian-arms-exports-hit-13-billion-in-2014-rosoboronexport-a44829",
+      "title": "Russian Arms Exports Hit $13 Billion in 2014 – Rosoboronexport"
+     },
+     {
+      "fakt": "Według rosyjskiego urzędnika eksport uzbrojenia w 2015 r. wyniósł 15,2 mld dol.",
+      "data": "2015-12-30",
+      "url": "https://www.ibtimes.com/russia-arms-exports-crossed-15b-2015-moscow-plans-similar-sales-2016-2243843",
+      "title": "Russia Arms Exports Crossed $15B In 2015, Moscow Plans Similar Sales For 2016"
+     },
+     {
+      "fakt": "Według SIPRI rosyjski eksport broni spadł o 17% między 2009–2013 a 2014–2018, głównie przez mniejsze zakupy Indii i Wenezueli.",
+      "data": "2019-03-11",
+      "url": "https://www.themoscowtimes.com/2019/03/11/russia-remains-second-largest-arms-exporter-despite-sales-drop-think-tank",
+      "title": "Russia Remains Second-Largest Arms Exporter Despite Sales Drop – Think Tank"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że większość eksportu trafia poza Unię, i tak właśnie było."
+    }
+   }
+  },
+  "wjt-nato-bez-powaznej-rewizji-planow": {
+   "person": "witold-jurasz",
+   "thesis": "Zachód nie dokona poważnej rewizji planów ewentualnościowych ani nie rozmieści poważniejszych sił NATO w nowych państwach członkowskich.",
+   "outcome": "chybiona",
+   "outcomeNote": "We wrześniu 2014 r. NATO przyjęło w Walii Plan Gotowości, w lipcu 2016 r. zdecydowało o batalionach w Polsce i państwach bałtyckich, a w styczniu 2017 r. do Polski przybyła amerykańska brygada pancerna. Później powstały też nowe regionalne plany obrony.",
+   "outcomeDate": "2016-07-08",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Readiness Action Plan",
+     "url": "https://www.nato.int/en/what-we-do/deterrence-and-defence/readiness-action-plan"
+    },
+    {
+     "title": "FACT SHEET: NATO Warsaw Summit",
+     "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/07/08/fact-sheet-nato-warsaw-summit"
+    },
+    {
+     "title": "Polish troops, community welcome 'Iron Brigade'",
+     "url": "https://www.army.mil/article/180574/polish_troops_community_welcome_iron_brigade"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2014 r., przed szczytem w Walii, spodziewano się planu wzmocnienia gotowości, ale stałe lub duże siły na wschodzie budziły opór m.in. Niemiec.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2014 r. sojusznicy przyjęli Plan Gotowości dla wzmocnienia Europy Środkowej i Wschodniej; później NATO opracowało nowe plany obrony.",
+      "data": "2014-09",
+      "url": "https://www.nato.int/en/what-we-do/deterrence-and-defence/readiness-action-plan",
+      "title": "Readiness Action Plan"
+     },
+     {
+      "fakt": "W lipcu 2016 r. NATO rozmieściło po jednym rotacyjnym batalionie w Estonii, na Łotwie, Litwie i w Polsce.",
+      "data": "2016-07-08",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2016/07/08/fact-sheet-nato-warsaw-summit",
+      "title": "FACT SHEET: NATO Warsaw Summit"
+     },
+     {
+      "fakt": "12 stycznia 2017 r. w Żaganiu powitano amerykańską brygadę pancerną z ciężkim sprzętem.",
+      "data": "2017-01-12",
+      "url": "https://www.army.mil/article/180574/polish_troops_community_welcome_iron_brigade",
+      "title": "Polish troops, community welcome 'Iron Brigade'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał słabą i spóźnioną reakcję Zachodu, a NATO w ciągu dwóch–trzech lat wyraźnie wzmocniło wschodnią flankę."
+    }
+   }
+  },
+  "wjt-sankcje-bez-wstrzasow-w-rosji": {
+   "person": "witold-jurasz",
+   "thesis": "Sankcje raczej nie wywołają w Rosji poważniejszych wstrząsów wewnętrznych, choć mogą obniżyć poparcie dla Putina.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Sankcje z 2014 r. nie wywołały poważniejszych wstrząsów, a Putin utrzymał władzę. Jego poparcie, 86% po aneksji Krymu, wynosiło na początku 2018 r. jeszcze 76–82% i wyraźnie spadło dopiero po reformie emerytalnej.",
+   "outcomeDate": "2018",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Why Putin Is Losing Popular Support",
+     "url": "https://carnegieendowment.org/posts/2018/09/why-putin-is-losing-popular-support?lang=en"
+    },
+    {
+     "title": "Putin begins new six-year term as president, with more power over Russia than ever",
+     "url": "https://www.pbs.org/newshour/world/putin-begins-new-six-year-term-as-president-with-more-power-over-russia-than-ever"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2014 r. Putin miał rekordowe poparcie po aneksji Krymu i większość ekspertów nie spodziewała się w Rosji niepokojów z powodu sankcji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Poparcie dla Putina osiągnęło 86% po aneksji Krymu, na przełomie 2017 i 2018 r. wynosiło ok. 82%, a po zapowiedzi reformy emerytalnej w 2018 r. spadło do ok. 70% (Centrum Lewady).",
+      "data": "2018-09-11",
+      "url": "https://carnegieendowment.org/posts/2018/09/why-putin-is-losing-popular-support?lang=en",
+      "title": "Why Putin Is Losing Popular Support"
+     },
+     {
+      "fakt": "Putin rozpoczął piątą kadencję prezydencką.",
+      "data": "2024-05-07",
+      "url": "https://www.pbs.org/newshour/world/putin-begins-new-six-year-term-as-president-with-more-power-over-russia-than-ever",
+      "title": "Putin begins new six-year term as president, with more power over Russia than ever"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał bardzo wysoki poziom poparcia jako bufor, i przez lata poparcie pozostawało wysokie."
+    }
+   }
+  },
+  "wjt-elita-nie-zagrozi-putinowi": {
+   "person": "witold-jurasz",
+   "thesis": "Sankcje nie doprowadzą do tego, że grupa w rosyjskiej elicie władzy zagrozi pozycji Putina.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Żadna grupa z elity nie odsunęła Putina z powodu sankcji. W maju 2024 r. rozpoczął piątą kadencję, a mimo znacznie ostrzejszych sankcji po 2022 r. nadal rządzi; bunt Prigożyna z 2023 r. wyrósł z konfliktu o prowadzenie wojny.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin begins new six-year term as president, with more power over Russia than ever",
+     "url": "https://www.pbs.org/newshour/world/putin-begins-new-six-year-term-as-president-with-more-power-over-russia-than-ever"
+    },
+    {
+     "title": "Russia election results show Putin's party winning: What we know",
+     "url": "https://aljazeera.com/news/2026/9/21/russia-election-results-show-putins-party-winning-what-we-know"
+    }
+   ],
+   "prior": 0.94,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2014 r. poparcie dla Putina po aneksji Krymu przekraczało 80%, a przewrót pałacowy uważano za bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Putin rozpoczął piątą kadencję prezydencką, trwającą do 2030 r.; Rosja była wówczas objęta ciężkimi sankcjami Zachodu.",
+      "data": "2024-05-07",
+      "url": "https://www.pbs.org/newshour/world/putin-begins-new-six-year-term-as-president-with-more-power-over-russia-than-ever",
+      "title": "Putin begins new six-year term as president, with more power over Russia than ever"
+     },
+     {
+      "fakt": "Kontrolowana przez Kreml Jedna Rosja zmierzała do wyraźnej wygranej w wyborach do Dumy.",
+      "data": "2026-09-21",
+      "url": "https://aljazeera.com/news/2026/9/21/russia-election-results-show-putins-party-winning-what-we-know",
+      "title": "Russia election results show Putin's party winning: What we know"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał wysokie poparcie społeczne i brak sporów o politykę zagraniczną na Kremlu; władza Putina przetrwała, choć o jej trwaniu decydowały też represje i kontrola służb."
+    }
+   }
+  },
+  "wjt-glosy-o-nacjonalistach-jako-alternatywie": {
+   "person": "witold-jurasz",
+   "thesis": "Wkrótce pojawią się głosy, że alternatywą dla Putina są „nacjonaliści”.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Już pod koniec sierpnia 2014 r. brytyjski publicysta pisał, że głównym rywalem Putina będzie ktoś pokroju nacjonalisty Striełkowa, a w listopadzie 2014 r. „The Moscow Times” donosił, że twardzi nacjonaliści widzą w nim alternatywę dla prezydenta.",
+   "outcomeDate": "2014-11-27",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "The frightening face of Russia's future",
+     "url": "https://spectator.com.au/2014/08/the-frightening-face-of-russias-future/"
+    },
+    {
+     "title": "Should Putin Fear the Man Who 'Pulled the Trigger' in Ukraine?",
+     "url": "https://www.themoscowtimes.com/2014/11/27/column-should-putin-fear-the-man-who-pulled-the-trigger-in-ukraine-a41769"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2014 r., przy fali nacjonalizmu po Krymie i wojnie w Donbasie, obawy przed radykałami na prawo od Putina były już formułowane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Owen Matthews pisał, że główny rywal Putina będzie kimś pokroju Striełkowa",
+      "data": "2014-08-30",
+      "url": "https://spectator.com.au/2014/08/the-frightening-face-of-russias-future/",
+      "title": "The frightening face of Russia's future"
+     },
+     {
+      "fakt": "Felieton odnotował, że twardzi nacjonaliści uważają Girkina za godną alternatywę dla Putina",
+      "data": "2014-11-27",
+      "url": "https://www.themoscowtimes.com/2014/11/27/column-should-putin-fear-the-man-who-pulled-the-trigger-in-ukraine-a41769",
+      "title": "Should Putin Fear the Man Who 'Pulled the Trigger' in Ukraine?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-zachod-bedzie-szukal-porozumienia-z-kremlem": {
+   "person": "witold-jurasz",
+   "thesis": "Zachód będzie szukał porozumienia z Kremlem, a Polska nie zdoła trwale zmienić tego kursu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Niemcy i Francja wynegocjowały z Rosją porozumienie mińskie w lutym 2015 r., w maju 2021 r. USA zawiesiły sankcje wobec spółki Nord Stream 2, a w sierpniu 2025 r. Trump spotkał się z Putinem na Alasce. Ostre zerwanie po inwazji z 2022 r. nie zakończyło na stałe prób porozumienia.",
+   "outcomeDate": "2025-08-15",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Minsk 2 - a fragile truce",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2015-02-12/minsk-2-a-fragile-truce"
+    },
+    {
+     "title": "Germany welcomes U.S. sanctions waivers on controversial Russian gas pipeline",
+     "url": "https://fortune.com/2021/05/19/germany-welcomes-us-sanctions-waivers-on-russia-gas-pipeline/"
+    },
+    {
+     "title": "Live updates: Trump meets with Putin in Alaska",
+     "url": "https://www.pbs.org/newshour/world/live-updates-trump-to-meet-with-putin-in-alaska"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2014 r. Zachód właśnie nałożył sankcje sektorowe, ale Niemcy i Francja nadal prowadziły rozmowy z Moskwą.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "12 lutego 2015 r. przywódcy Niemiec, Francji, Rosji i Ukrainy uzgodnili w Mińsku porozumienie.",
+      "data": "2015-02-12",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2015-02-12/minsk-2-a-fragile-truce",
+      "title": "Minsk 2 - a fragile truce"
+     },
+     {
+      "fakt": "W maju 2021 r. administracja Bidena uchyliła sankcje wobec spółki Nord Stream 2 AG i jej szefa, mimo że projekt szkodził m.in. Polsce.",
+      "data": "2021-05-19",
+      "url": "https://fortune.com/2021/05/19/germany-welcomes-us-sanctions-waivers-on-russia-gas-pipeline/",
+      "title": "Germany welcomes U.S. sanctions waivers on controversial Russian gas pipeline"
+     },
+     {
+      "fakt": "15 sierpnia 2025 r. Trump spotkał się z Putinem na Alasce w sprawie zakończenia wojny.",
+      "data": "2025-08-15",
+      "url": "https://www.pbs.org/newshour/world/live-updates-trump-to-meet-with-putin-in-alaska",
+      "title": "Live updates: Trump meets with Putin in Alaska"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor tłumaczył to innymi interesami Zachodu (Chiny, Iran, Korea); próby porozumienia rzeczywiście nastąpiły, choć w 2025 r. ich głównym przedmiotem była sama wojna w Ukrainie."
+    }
+   }
+  },
+  "wjt-czesc-establishmentu-odmowi-trumpowi": {
+   "person": "witold-jurasz",
+   "thesis": "Jeśli Trump zostanie prezydentem, część amerykańskiego establishmentu nie będzie chciała z nim pracować.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Trump wygrał wybory, a część elit odmówiła współpracy. Jeszcze w 2016 r. 50 republikańskich urzędników ds. bezpieczeństwa odmówiło mu poparcia; po wyborach Michèle Flournoy nie przyjęła stanowiska w Pentagonie, a ambasador w Panamie John Feeley zrezygnował, pisząc, że nie może dłużej służyć tej administracji.",
+   "outcomeDate": "2018-01-12",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "John Feeley, U.S. ambassador to Panama, resigns",
+     "url": "https://www.upi.com/Top_News/US/2018/01/12/John-Feeley-US-ambassador-to-Panama-resigns/3461515779273/"
+    },
+    {
+     "title": "4 people who have turned down positions in the Trump administration",
+     "url": "https://www.mic.com/articles/170959/4-people-who-have-turned-down-positions-in-the-trump-administration"
+    },
+    {
+     "title": "‘Never Trump’ national-security Republicans fear they have been blacklisted",
+     "url": "https://adn.com/nation-world/2017/01/16/never-trump-national-security-republicans-fear-they-have-been-blacklisted"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2016 r. wielu republikańskich ekspertów od polityki zagranicznej publicznie zapowiadało już, że nie poprze Trumpa.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ambasador USA w Panamie John Feeley zrezygnował, uznając, że nie może dłużej służyć pod rządami Trumpa.",
+      "data": "2018-01-12",
+      "url": "https://www.upi.com/Top_News/US/2018/01/12/John-Feeley-US-ambassador-to-Panama-resigns/3461515779273/",
+      "title": "John Feeley, U.S. ambassador to Panama, resigns"
+     },
+     {
+      "fakt": "Michèle Flournoy odrzuciła propozycję objęcia stanowiska podsekretarza obrony, bo nie mogłaby popierać spodziewanej polityki.",
+      "data": "2017",
+      "url": "https://www.mic.com/articles/170959/4-people-who-have-turned-down-positions-in-the-trump-administration",
+      "title": "4 people who have turned down positions in the Trump administration"
+     },
+     {
+      "fakt": "Część republikanów, którzy podpisali listy przeciw Trumpowi, nie chciała posad; Eliot Cohen odradzał młodym ekspertom pracę dla administracji.",
+      "data": "2017-01-16",
+      "url": "https://adn.com/nation-world/2017/01/16/never-trump-national-security-republicans-fear-they-have-been-blacklisted",
+      "title": "‘Never Trump’ national-security Republicans fear they have been blacklisted"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał niezgodę części elit na zapowiadaną politykę Trumpa, i takie właśnie powody podawali odmawiający."
+    }
+   }
+  },
+  "wjt-brak-stalych-baz-nato-w-polsce": {
+   "person": "witold-jurasz",
+   "thesis": "W Polsce prawie na pewno nie powstaną stałe bazy NATO takie jak w Niemczech Zachodnich przed 1989 r.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. nie powstały w Polsce bazy o skali znanej z dawnych Niemiec Zachodnich. Obecność stała się jednak trwalsza: w 2023 r. utworzono stały garnizon armii USA, a w 2026 r. rozmawiano o nowej stałej bazie.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Army establishes permanent garrison in Poland",
+     "url": "https://www.army.mil/article/265027/army_establishes_permanent_garrison_in_poland"
+    },
+    {
+     "title": "Poland says US revives previously canceled troop deployment",
+     "url": "https://www.stripes.com/branches/army/2026-07-07/poland-army-brigade-rotation-22198101.html"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2016 r. USA i Niemcy uznawały akt NATO–Rosja za obowiązujący; nikt poważnie nie planował w Polsce baz porównywalnych z zimnowojennymi w RFN.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W marcu 2023 r. powstał stały garnizon armii USA w Polsce, obsługujący ok. 4000 żołnierzy rotacyjnych i 2500 ćwiczebnych.",
+      "data": "2023-03-21",
+      "url": "https://www.army.mil/article/265027/army_establishes_permanent_garrison_in_poland",
+      "title": "Army establishes permanent garrison in Poland"
+     },
+     {
+      "fakt": "Polska i USA rozmawiały o nowej stałej bazie, której budowa zajęłaby prawdopodobnie kilka lat.",
+      "data": "2026-07-07",
+      "url": "https://www.stripes.com/branches/army/2026-07-07/poland-army-brigade-rotation-22198101.html",
+      "title": "Poland says US revives previously canceled troop deployment"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał trzymanie się przez USA aktu NATO–Rosja; w 2016 r. to działało, lecz po 2022 r. powstały stałe elementy amerykańskiej obecności."
+    }
+   }
+  },
+  "wjt-bez-dwoch-ciezkich-brygad": {
+   "person": "witold-jurasz",
+   "thesis": "Na szczycie NATO w Warszawie Polska nie uzyska rozmieszczenia dwóch ciężkich brygad.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na szczycie w lipcu 2016 r. USA zapowiedziały wysłanie do Polski ok. 1000 żołnierzy w rotacyjnym batalionie i przeniesienie dowództwa brygady pancernej. Dwóch ciężkich brygad Polska nie dostała.",
+   "outcomeDate": "2016-07-08",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "U.S. to send 1,000 rotating troops to Poland, Obama says",
+     "url": "https://www.militarytimes.com/news/your-military/2016/07/08/u-s-to-send-1000-rotating-troops-to-poland-obama-says/"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2016 r. USA ogłosiły już rotację jednej brygady pancernej w całej Europie Wschodniej i mówiło się o batalionach NATO; dwóch ciężkich brygad w Polsce prawie nikt się nie spodziewał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Obama ogłosił w Warszawie, że USA wyślą do Polski ok. 1000 żołnierzy na zasadzie rotacji i przeniosą tu dowództwo brygady pancernej.",
+      "data": "2016-07-08",
+      "url": "https://www.militarytimes.com/news/your-military/2016/07/08/u-s-to-send-1000-rotating-troops-to-poland-obama-says/",
+      "title": "U.S. to send 1,000 rotating troops to Poland, Obama says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-tylko-magazyny-i-rotacja-wojsk": {
+   "person": "witold-jurasz",
+   "thesis": "Po szczycie w Warszawie Polska może liczyć jedynie na bazy sprzętu wojskowego i rotacyjną obecność pewnej liczby personelu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Szczyt w lipcu 2016 r. przyniósł obecność rotacyjną: ok. 1000 żołnierzy USA w batalionie i dowództwo brygady pancernej, bez stałych baz wojsk bojowych. Stały amerykański garnizon (jednostka zarządzająca) powstał dopiero w 2023 r.",
+   "outcomeDate": "2016-07-08",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "U.S. to send 1,000 rotating troops to Poland, Obama says",
+     "url": "https://www.militarytimes.com/news/your-military/2016/07/08/u-s-to-send-1000-rotating-troops-to-poland-obama-says/"
+    },
+    {
+     "title": "Army establishes permanent garrison in Poland",
+     "url": "https://www.army.mil/article/265027/army_establishes_permanent_garrison_in_poland"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2016 r. USA ogłosiły rotacyjną brygadę pancerną w Europie, a w NATO dyskutowano rotacyjne bataliony; stałych baz nie planowano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Obama ogłosił w Warszawie, że do Polski trafi ok. 1000 amerykańskich żołnierzy na zasadzie rotacji, a także dowództwo brygady pancernej.",
+      "data": "2016-07-08",
+      "url": "https://www.militarytimes.com/news/your-military/2016/07/08/u-s-to-send-1000-rotating-troops-to-poland-obama-says/",
+      "title": "U.S. to send 1,000 rotating troops to Poland, Obama says"
+     },
+     {
+      "fakt": "Armia USA ustanowiła stały garnizon w Polsce, obsługujący ok. 4000 żołnierzy rotacyjnych.",
+      "data": "2023-03-21",
+      "url": "https://www.army.mil/article/265027/army_establishes_permanent_garrison_in_poland",
+      "title": "Army establishes permanent garrison in Poland"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał stałe i duże siły za nieosiągalne w negocjacjach, i szczyt rzeczywiście dał obecność rotacyjną."
+    }
+   }
+  },
+  "wjt-ograniczone-sily-nato-na-wschodzie": {
+   "person": "witold-jurasz",
+   "thesis": "Po szczycie w Warszawie dojdzie do realnego, choć ograniczonego, rozmieszczenia sił starych członków NATO w byłych państwach bloku wschodniego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2017 r. w Estonii, na Łotwie, Litwie i w Polsce rozmieszczono cztery wielonarodowe grupy bojowe (ok. 4500 żołnierzy) dowodzone przez Wielką Brytanię, Kanadę, Niemcy i USA. NATO ogłosiło ich pełną gotowość w sierpniu 2017 r.",
+   "outcomeDate": "2017-08-28",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "NATO battlegroups in Baltic nations and Poland fully operational",
+     "url": "https://www.nato.int/en/news-and-events/articles/news/2017/08/28/nato-battlegroups-in-baltic-nations-and-poland-fully-operational"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na kilka dni przed szczytem w Warszawie (8–9 lipca 2016 r.) plan czterech batalionów na wschodniej flance był już publicznie uzgodniony.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "NATO ogłosiło pełną gotowość czterech grup bojowych (ok. 4500 żołnierzy) w Estonii, na Łotwie, Litwie i w Polsce, pod dowództwem Wielkiej Brytanii, Kanady, Niemiec i USA.",
+      "data": "2017-08-28",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2017/08/28/nato-battlegroups-in-baltic-nations-and-poland-fully-operational",
+      "title": "NATO battlegroups in Baltic nations and Poland fully operational"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-brak-przyspieszenia-rozszerzania-nato": {
+   "person": "witold-jurasz",
+   "thesis": "Rozszerzanie NATO nie przyspieszy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przez kolejne lata do NATO weszły tylko Czarnogóra (2017) i Macedonia Północna (2020). Przyspieszenie przyniosła dopiero pełnoskalowa inwazja Rosji na Ukrainę w 2022 r.; Finlandia weszła w 2023 r., a Szwecja w 2024 r.",
+   "outcomeDate": "2021",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "NATO member countries",
+     "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+    },
+    {
+     "title": "NATO member countries",
+     "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2016 r. poza Czarnogórą nie było kandydatów bliskich przyjęcia, a Szwecja i Finlandia nie planowały akcesji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Czarnogóra przystąpiła do NATO 5 czerwca 2017 r., a Macedonia Północna 27 marca 2020 r.",
+      "data": "2020-03-27",
+      "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+      "title": "NATO member countries"
+     },
+     {
+      "fakt": "Finlandia przystąpiła do NATO 4 kwietnia 2023 r., a Szwecja 7 marca 2024 r.",
+      "data": "2024-03-07",
+      "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+      "title": "NATO member countries"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-watpliwe-przyjecie-gruzji-i-ukrainy": {
+   "person": "witold-jurasz",
+   "thesis": "Szanse na włączenie Gruzji i Ukrainy do bloku euroatlantyckiego (NATO) są wątpliwe.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. żadne z tych państw nie weszło do NATO. W grudniu 2025 r. Zełenski mówił o gotowości do rezygnacji z członkostwa w zamian za gwarancje bezpieczeństwa, a deklaracja szczytu w Ankarze z lipca 2026 r. obiecuje Ukrainie pomoc, nie wspominając o członkostwie ani o Gruzji.",
+   "outcomeDate": "2026-07-08",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Ukraine ready to drop NATO membership ambition amid peace talks",
+     "url": "https://www.aljazeera.com/news/2025/12/14/zelenskyy-says-willing-to-drop-nato-membership-bid-ahead-of-peace-talks"
+    },
+    {
+     "title": "The Ankara Summit Declaration",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lipcu 2016 r., przed szczytem w Warszawie, przy trwającej wojnie w Donbasie i okupacji części Gruzji, niemal nikt nie spodziewał się szybkiego przyjęcia tych państw, choć formalnie obowiązywała obietnica z Bukaresztu z 2008 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zełenski zasugerował rezygnację z członkostwa w NATO w zamian za gwarancje bezpieczeństwa",
+      "data": "2025-12-14",
+      "url": "https://www.aljazeera.com/news/2025/12/14/zelenskyy-says-willing-to-drop-nato-membership-bid-ahead-of-peace-talks",
+      "title": "Ukraine ready to drop NATO membership ambition amid peace talks"
+     },
+     {
+      "fakt": "Deklaracja z Ankary mówi o wsparciu dla Ukrainy (70 mld euro na 2026 r.), nie porusza członkostwa i nie wymienia Gruzji",
+      "data": "2026-07-08",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration",
+      "title": "The Ankara Summit Declaration"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-szwecja-i-finlandia-w-odleglej-przyszlosci": {
+   "person": "witold-jurasz",
+   "thesis": "Rozszerzenie NATO o Szwecję i Finlandię jest możliwe dopiero w dość odległej perspektywie, może nieco krótszej niż 20 lat.",
+   "outcome": "chybiona",
+   "outcomeNote": "Finlandia wstąpiła do NATO 4 kwietnia 2023 r., a Szwecja 7 marca 2024 r., czyli po niespełna 8 latach, znacznie szybciej, niż zakładał autor.",
+   "outcomeDate": "2024-03-07",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Finland officially becomes a member of NATO, doubling the military alliance's border with Russia",
+     "url": "https://www.cnbc.com/amp/2023/04/04/finland-officially-becomes-a-member-of-the-military-alliance-nato.html"
+    },
+    {
+     "title": "WATCH: Sweden officially joins NATO",
+     "url": "https://www.pbs.org/newshour/world/sweden-officially-joins-nato"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2016 r. poparcie dla członkostwa w obu krajach było za małe, a ich rządy nie planowały wniosków o przyjęcie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "4 kwietnia 2023 r. Finlandia została członkiem NATO.",
+      "data": "2023-04-04",
+      "url": "https://www.cnbc.com/amp/2023/04/04/finland-officially-becomes-a-member-of-the-military-alliance-nato.html",
+      "title": "Finland officially becomes a member of NATO, doubling the military alliance's border with Russia"
+     },
+     {
+      "fakt": "7 marca 2024 r. Szwecja formalnie wstąpiła do NATO.",
+      "data": "2024-03-07",
+      "url": "https://www.pbs.org/newshour/world/sweden-officially-joins-nato",
+      "title": "WATCH: Sweden officially joins NATO"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor słusznie uważał, że potrzebny jest przełom w opinii publicznej i że agresja Kremla może go wywołać; inwazja z 2022 r. spowodowała to bardzo szybko."
+    }
+   }
+  },
+  "wjt-bialoruska-opozycja-przeniesie-sie-do-wilna": {
+   "person": "witold-jurasz",
+   "thesis": "Po obcięciu przez Polskę wsparcia bazą białoruskiej opozycji stanie się Wilno lub Moskwa.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Cięcie dotacji MSZ dla Biełsatu (z 17 mln zł w 2016 r. do 5,7 mln zł w 2017 r.) nie okazało się trwałe: w 2018 i 2019 r. było to po 20 mln zł. Od 2020 r. głównym ośrodkiem opozycji było Wilno, a na początku 2026 r. Cichanouska przeniosła się do Warszawy. Nie da się uznać, że był to skutek polskich cięć.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Ile pieniędzy rocznie polski rząd przeznacza na TV Biełsat?",
+     "url": "https://demagog.org.pl/wypowiedzi/ile-pieniedzy-rocznie-polski-rzad-przeznacza-na-tv-bielsat/"
+    },
+    {
+     "title": "Belarus opposition leader Tsikhanouskaya begins work in Warsaw after move from Vilnius",
+     "url": "https://www.lrt.lt/en/news-in-english/19/2834388/belarus-opposition-leader-tsikhanouskaya-begins-work-in-warsaw-after-move-from-vilnius"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Dotacja MSZ dla Biełsatu: 17 mln zł w 2016 r., 5,7 mln zł w 2017 r., po 20 mln zł w 2018 i 2019 r.",
+      "data": "2020-09-17",
+      "url": "https://demagog.org.pl/wypowiedzi/ile-pieniedzy-rocznie-polski-rzad-przeznacza-na-tv-bielsat/",
+      "title": "Ile pieniędzy rocznie polski rząd przeznacza na TV Biełsat?"
+     },
+     {
+      "fakt": "Na początku lutego 2026 r. Cichanouska zaczęła pracę w Warszawie po przeprowadzce z Wilna",
+      "data": "2026-02-09",
+      "url": "https://www.lrt.lt/en/news-in-english/19/2834388/belarus-opposition-leader-tsikhanouskaya-begins-work-in-warsaw-after-move-from-vilnius",
+      "title": "Belarus opposition leader Tsikhanouskaya begins work in Warsaw after move from Vilnius"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-zlikwidowanego-bielsatu-nie-da-sie-odbudowac": {
+   "person": "witold-jurasz",
+   "thesis": "Jeśli Biełsat zostanie zlikwidowany, Polska nie odbuduje tej stacji.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależała od likwidacji Biełsatu, a do niej nie doszło: w czerwcu 2026 r. polski rząd informował o nadawaniu kanału Biełsat w nowym pakiecie satelitarnym.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "TVP rozszerza zasięg mediów dla odbiorców Europy Wschodniej",
+     "url": "https://www.gov.pl/web/dyplomacja/tvp-rozszerza-zasieg-mediow-dla-odbiorcow-europy-wschodniej"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od czerwca 2026 r. Biełsat jest dostępny m.in. w satelitarnym pakiecie „Swoboda” nadawanym z satelity Hot Bird.",
+      "data": "2026-06-05",
+      "url": "https://www.gov.pl/web/dyplomacja/tvp-rozszerza-zasieg-mediow-dla-odbiorcow-europy-wschodniej",
+      "title": "TVP rozszerza zasięg mediów dla odbiorców Europy Wschodniej"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-rosja-bez-wojny-przy-zapadzie": {
+   "person": "witold-jurasz",
+   "thesis": "Rosja nie planuje rozpętać wojny przy okazji manewrów Zapad-2017.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Manewry trwały od 14 do 20 września 2017 r. i nie doszło przy nich do wojny ani ataku. Uczestniczyło w nich według oficjalnych danych około 12,7 tys. żołnierzy, a w listopadzie NATO informowało, że nie widziało, by rosyjskie wojska zostały na Białorusi.",
+   "outcomeDate": "2017-09-20",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Zapad 2017",
+     "url": "https://en.wikipedia.org/wiki/Zapad_2017"
+    },
+    {
+     "title": "Moscow confirms all Russian troops left Belarus after Zapad-2017 drills",
+     "url": "https://tass.com/defense/968437/amp"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku 2017 r. obawiano się skali ćwiczeń i prowokacji, ale otwarty atak na państwa NATO uważano za bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Manewry odbyły się 14–20 września 2017 r.; w listopadzie szef NATO mówił, że nie widać, by wojska lub sprzęt zostały na Białorusi.",
+      "data": "2017",
+      "url": "https://en.wikipedia.org/wiki/Zapad_2017",
+      "title": "Zapad 2017"
+     },
+     {
+      "fakt": "Rosja potwierdziła wycofanie wojsk z Białorusi po ćwiczeniach z udziałem do 12,7 tys. żołnierzy.",
+      "data": "2017-10-02",
+      "url": "https://tass.com/defense/968437/amp",
+      "title": "Moscow confirms all Russian troops left Belarus after Zapad-2017 drills"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-wojska-rosji-nie-zostana-po-zapadzie": {
+   "person": "witold-jurasz",
+   "thesis": "Rosjanie raczej nie pozostawią na stałe swoich wojsk na Białorusi po manewrach Zapad-2017.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Manewry odbyły się 14–20 września 2017 r., a Rosja i Białoruś potwierdziły, że wszystkie rosyjskie oddziały wyjechały jeszcze przed końcem września. Ukraina to wtedy kwestionowała, ale stałego rozmieszczenia wojsk po manewrach nie było.",
+   "outcomeDate": "2017-09",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Moscow confirms all Russian troops left Belarus after Zapad-2017 drills",
+     "url": "https://tass.com/defense/968437/amp"
+    },
+    {
+     "title": "All Russian troops left Belarus after Zapad 2017 - Belarusian Defense Ministry",
+     "url": "https://interfax.com/newsroom/top-stories/26206/"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2017 r. opozycja białoruska i część mediów alarmowały, że Rosjanie mogą zostać po ćwiczeniach, ale Łukaszenka temu stanowczo zaprzeczał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ambasador Rosji oświadczył, że wszystkie rosyjskie wojska opuściły Białoruś po manewrach Zapad-2017.",
+      "data": "2017-10-02",
+      "url": "https://tass.com/defense/968437/amp",
+      "title": "Moscow confirms all Russian troops left Belarus after Zapad-2017 drills"
+     },
+     {
+      "fakt": "Białoruskie Ministerstwo Obrony zaprzeczyło doniesieniom o pozostaniu Rosjan i podało, że cały kontyngent wyjechał we wrześniu.",
+      "data": "2017-10-25",
+      "url": "https://interfax.com/newsroom/top-stories/26206/",
+      "title": "All Russian troops left Belarus after Zapad 2017 - Belarusian Defense Ministry"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-na-bialorusi-nie-bedzie-majdanu": {
+   "person": "witold-jurasz",
+   "thesis": "Na Białorusi raczej nie dojdzie do siłowego, rewolucyjnego protestu na wzór Majdanu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po wyborach z sierpnia 2020 r. wybuchły bezprecedensowo masowe, ale w przeważającej mierze pokojowe protesty, które władza stłumiła siłą. Nie przerodziły się w rewolucję w stylu Majdanu, a Łukaszenka w marcu 2025 r. został zaprzysiężony na siódmą kadencję.",
+   "outcomeDate": "2020",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarus: Unprecedented Crackdown",
+     "url": "https://www.hrw.org/news/2021/01/13/belarus-unprecedented-crackdown"
+    },
+    {
+     "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'",
+     "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2017 r. opozycja białoruska była słaba i podzielona, a po wojnie na Ukrainie powszechnie uważano, że Białorusini nie zaryzykują Majdanu; mimo protestów przeciw „podatkowi od pasożytów” władza kontrolowała sytuację.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Human Rights Watch opisał protesty po wyborach jako bezprecedensowe i w większości pokojowe; władze zatrzymały tysiące osób, a setki poddano torturom lub złemu traktowaniu.",
+      "data": "2021-01-13",
+      "url": "https://www.hrw.org/news/2021/01/13/belarus-unprecedented-crackdown",
+      "title": "Belarus: Unprecedented Crackdown"
+     },
+     {
+      "fakt": "Łukaszenka złożył przysięgę na siódmą z rzędu kadencję prezydencką.",
+      "data": "2025-03-25",
+      "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future",
+      "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Obawa przed przemocą władzy i jej gotowość do tłumienia okazały się trafne, ale bierność społeczeństwa i szybkie rozpędzanie małych demonstracji nie zapobiegły w 2020 r. ogromnym protestom."
+    }
+   }
+  },
+  "wjt-niemcy-beda-robic-interesy-na-bialorusi": {
+   "person": "witold-jurasz",
+   "thesis": "Niemcy i tak zrobią na Białorusi swoje interesy, m.in. Siemens zarobi na budowanej przez Rosjan elektrowni atomowej, przejmując około połowy prac.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Niemcy dalej handlowały z Białorusią: w 2019 r. były jej trzecim dostawcą (ok. 1,78 mld dolarów), a w 2021 r. sprzedały towary za ok. 1,5 mld dolarów. Siemens miał udział w elektrowni w Ostrowcu, m.in. przy silnikach do pomp, ale reaktory i generalne wykonawstwo były rosyjskie, więc zapowiadana połowa dla Siemensa się nie potwierdza.",
+   "outcomeDate": "2021",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Belarus trade summary 2019 (WITS)",
+     "url": "https://wits.worldbank.org/CountryProfile/en/Country/BLR/Year/2019/Summarytext"
+    },
+    {
+     "title": "Belarus Imports from Germany",
+     "url": "https://tradingeconomics.com/belarus/imports/germany"
+    },
+    {
+     "title": "Siemens, KSB to supply motors for nuclear power plant pumps",
+     "url": "https://www.power-eng.com/nuclear/siemens-ksb-to-supply-motors-for-nuclear-power-plant-pumps/"
+    },
+    {
+     "title": "Nuclear Power in Belarus - World Nuclear Association",
+     "url": "https://world-nuclear.org/information-library/country-profiles/countries-a-f/belarus"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "niska",
+   "priorContext": "W 2017 r. Niemcy były jednym z głównych dostawców Białorusi, więc dalszy handel był niemal pewny; duży udział Siemensa w rosyjskim projekcie był znacznie mniej prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2019 r. Białoruś sprowadziła z Niemiec towary za 1,777 mld USD (4,5% importu), co dawało Niemcom trzecie miejsce.",
+      "data": "2019",
+      "url": "https://wits.worldbank.org/CountryProfile/en/Country/BLR/Year/2019/Summarytext",
+      "title": "Belarus trade summary 2019 (WITS)"
+     },
+     {
+      "fakt": "Import Białorusi z Niemiec w 2021 r. wyniósł ok. 1,5 mld USD.",
+      "data": "2021",
+      "url": "https://tradingeconomics.com/belarus/imports/germany",
+      "title": "Belarus Imports from Germany"
+     },
+     {
+      "fakt": "Siemens i KSB miały wspólnie dostarczyć dziesięć silników o mocy 6300 kW do pomp zasilających elektrowni w Ostrowcu.",
+      "data": "2015-06-22",
+      "url": "https://www.power-eng.com/nuclear/siemens-ksb-to-supply-motors-for-nuclear-power-plant-pumps/",
+      "title": "Siemens, KSB to supply motors for nuclear power plant pumps"
+     },
+     {
+      "fakt": "Generalnym wykonawcą dwóch bloków w Ostrowcu był rosyjski Atomstroyexport, a reaktory dostarczył Atomenergomash; pierwszy blok podłączono do sieci w listopadzie 2020 r.",
+      "data": "2020-11-03",
+      "url": "https://world-nuclear.org/information-library/country-profiles/countries-a-f/belarus",
+      "title": "Nuclear Power in Belarus - World Nuclear Association"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na popyt na niemieckie towary i brak mocy Rosatomu; handel faktycznie trwał, ale główne elementy elektrowni powstały w Rosji."
+    }
+   }
+  },
+  "wjt-bez-pokojowego-przekazania-wladzy-na-bialorusi": {
+   "person": "witold-jurasz",
+   "thesis": "Na razie mało prawdopodobne jest, że na Białorusi powtórzy się polski scenariusz pokojowego przekazania władzy przez dialog z opozycją.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do żadnego „okrągłego stołu” ani przekazania władzy nie doszło. Protesty z 2020 r. władza stłumiła, a w 2025 r. Łukaszenka rozpoczął siódmą kadencję; w 2026 r. zwalniał więźniów w umowach z USA, nie z opozycją.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarus: EU imposes sanctions for repression and election falsification",
+     "url": "https://www.eeas.europa.eu/eeas/belarus-eu-imposes-sanctions-repression-and-election-falsification-0_en"
+    },
+    {
+     "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'",
+     "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future"
+    },
+    {
+     "title": "Belarus frees 25 political prisoners in return for US sanctions relief",
+     "url": "https://www.aljazeera.com/news/2026/9/16/belarus-frees-25-political-prisoners-in-return-for-us-sanctions-relief"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2017 r. Łukaszenka kontrolował państwo i właśnie stłumił protesty przeciw podatkowi od bezrobotnych; rozmów o przekazaniu władzy nikt nie zapowiadał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "UE nałożyła sankcje na 40 osób za represje wobec pokojowych demonstrantów po wyborach i fałszerstwa, wzywając m.in. do dialogu narodowego.",
+      "data": "2020-10-05",
+      "url": "https://www.eeas.europa.eu/eeas/belarus-eu-imposes-sanctions-repression-and-election-falsification-0_en",
+      "title": "Belarus: EU imposes sanctions for repression and election falsification"
+     },
+     {
+      "fakt": "Po protestach z 2020 r. zatrzymano ponad 65 tys. osób; w marcu 2025 r. Łukaszenka został zaprzysiężony na siódmą kadencję.",
+      "data": "2025-03-25",
+      "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future",
+      "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'"
+     },
+     {
+      "fakt": "Łukaszenka zwolnił 25 więźniów politycznych w ramach umowy z USA; setki osób pozostawały za kratami.",
+      "data": "2026-09-16",
+      "url": "https://www.aljazeera.com/news/2026/9/16/belarus-frees-25-political-prisoners-in-return-for-us-sanctions-relief",
+      "title": "Belarus frees 25 political prisoners in return for US sanctions relief"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Łukaszenka nie chce dzielić się władzą, co potwierdziła odpowiedź na protesty z 2020 r."
+    }
+   }
+  },
+  "wjt-opozycja-nie-obali-lukaszenki": {
+   "person": "witold-jurasz",
+   "thesis": "Obalenie Łukaszenki w wyniku przewrotu dokonanego przez opozycję jest nierealne.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do przewrotu nie doszło. Nawet masowe protesty po wyborach w 2020 r. zostały stłumione (ponad 65 tys. zatrzymanych), a w marcu 2025 r. Łukaszenka został zaprzysiężony na siódmą kadencję.",
+   "outcomeDate": "2025-03-25",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'",
+     "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2017 r., po stłumieniu wiosennych protestów przeciw podatkowi od pasożytnictwa, władza Łukaszenki uchodziła za stabilną, a opozycja za słabą.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Protesty po wyborach 2020 r. stłumiono, zatrzymując ponad 65 000 osób; 25 marca 2025 r. Łukaszenka został zaprzysiężony na siódmą kadencję",
+      "data": "2025-03-25",
+      "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future",
+      "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że opozycja nie ma planu ani środków na przewrót; w 2020 r. nawet masowy ruch nie przejął władzy."
+    }
+   }
+  },
+  "wjt-protesty-nie-wyniosa-trybuna-ludowego": {
+   "person": "witold-jurasz",
+   "thesis": "Uliczne protesty na Białorusi nie wyniosą do władzy trybuna ludowego; mogą się skończyć co najwyżej przewrotem pałacowym.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Największe w historii Białorusi protesty po wyborach z sierpnia 2020 r., z tłumami do 200 tys. osób w Mińsku, nie odsunęły Łukaszenki: 23 września 2020 r. został zaprzysiężony, a jego kontrkandydatka znalazła się na emigracji. W marcu 2025 r. rozpoczął siódmą kadencję.",
+   "outcomeDate": "2020-09-23",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarus president sworn in at unannounced inaugural ceremony",
+     "url": "https://www.pbs.org/newshour/world/belarus-president-sworn-in-at-unannounced-inaugural-ceremony"
+    },
+    {
+     "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'",
+     "url": "https://www.euronews.com/my-europe/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2017 r. trwały protesty przeciw „podatkowi od pasożytnictwa”, szybko tłumione; obalenie Łukaszenki przez ulicę uchodziło za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Łukaszenka został zaprzysiężony na szóstą kadencję mimo codziennych protestów (do 200 tys. osób w Mińsku); Cichanouska przebywała na Litwie.",
+      "data": "2020-09-23",
+      "url": "https://www.pbs.org/newshour/world/belarus-president-sworn-in-at-unannounced-inaugural-ceremony",
+      "title": "Belarus president sworn in at unannounced inaugural ceremony"
+     },
+     {
+      "fakt": "Łukaszenka został zaprzysiężony na siódmą kadencję; po protestach 2020 r. zatrzymano ponad 65 tys. osób.",
+      "data": "2025-03-25",
+      "url": "https://www.euronews.com/my-europe/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future",
+      "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że aparat państwa, armia i KGB nie zaakceptują trybuna z ulicy; w 2020 r. władza utrzymała się dzięki lojalności aparatu i represjom."
+    }
+   }
+  },
+  "wjt-polska-mniejszosciowym-udzialowcem-prywatyzacji": {
+   "person": "witold-jurasz",
+   "thesis": "Nawet w najkorzystniejszym scenariuszu Polska będzie tylko mniejszościowym udziałowcem prywatyzacji na Białorusi.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Szerokiej prywatyzacji na Białorusi nie było: w 2017 r. władze ogłosiły, że nie sprywatyzują przedsiębiorstw państwowych w bliskiej przyszłości, a w 2020 r. Łukaszenka wykluczył sprzedaż dużych firm. Nie ma więc udziału Polski, który można by zmierzyć.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Lukashenko will not privatize large state-owned enterprises, and mineral deposits",
+     "url": "http://primepress.by/news/ekonomika/lukashenko_will_not_privatize_large_state_owned_enterprises_and_mineral_deposits-22218/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W maju 2017 r. trwało ocieplenie w relacjach z Mińskiem i pojawiały się listy spółek na sprzedaż, ale szerokiej prywatyzacji nie oczekiwano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Łukaszenka zapowiedział, że nie sprywatyzuje dużych przedsiębiorstw państwowych ani złóż surowców.",
+      "data": "2020-06-27",
+      "url": "http://primepress.by/news/ekonomika/lukashenko_will_not_privatize_large_state_owned_enterprises_and_mineral_deposits-22218/",
+      "title": "Lukashenko will not privatize large state-owned enterprises, and mineral deposits"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-duze-umowy-pociagna-mniejsze": {
+   "person": "witold-jurasz",
+   "thesis": "Jeśli zostaną sfinalizowane jedna lub dwie duże umowy gospodarcze z błogosławieństwem Łukaszenki, w ślad za nimi dojdzie do podpisania wielu mniejszych umów polsko-białoruskich.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem były jedna lub dwie duże umowy gospodarcze zaakceptowane przez Łukaszenkę. Nic nie wskazuje, by do nich doszło, a w 2026 r. stosunki były mocno ograniczone: inwestycje minimalne i większość przejść drogowych zamknięta.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Białoruś i Rosja w polskim handlu i inwestycjach",
+     "url": "https://www.trade.gov.pl/wiedza/bialorus-i-rosja-w-polskim-handlu-i-inwestycjach/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Polskie inwestycje na Białorusi w latach 2023–2024 były minimalne, a w lutym 2026 r. zamkniętych było cztery z sześciu przejść drogowych.",
+      "data": "2026-04-30",
+      "url": "https://www.trade.gov.pl/wiedza/bialorus-i-rosja-w-polskim-handlu-i-inwestycjach/",
+      "title": "Białoruś i Rosja w polskim handlu i inwestycjach"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-porozumienie-zachodu-z-rosja-i-bufor": {
+   "person": "witold-jurasz",
+   "thesis": "Konflikt skończy się porozumieniem Zachodu z Rosją, które pozostawi Ukrainę i być może Białoruś jako bufor, bez oddania ich Rosji i bez rozszerzania UE na wschód.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Zamiast porozumienia o buforze Rosja w lutym 2022 r. dokonała pełnoskalowej inwazji. Ukraina została kandydatem do UE i w 2024 r. zaczęła negocjacje akcesyjne, a na Białorusi Rosja zapowiedziała w 2023 r. rozmieszczenie broni jądrowej. W grudniu 2026 r. wojna trwała bez porozumienia.",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine's path towards EU accession",
+     "url": "https://commission.europa.eu/topics/eu-solidarity-ukraine/ukraines-path-towards-eu-accession_en"
+    },
+    {
+     "title": "Putin says Russia will deploy nuclear weapons in Belarus",
+     "url": "https://www.aljazeera.com/news/2023/3/25/putin-says-will-deploy-tactical-nuclear-weapons-in-belarus"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "niska",
+   "priorContext": "Pod koniec 2017 r. trwał impas wokół porozumień mińskich i rozmów o misji pokojowej w Donbasie; trwałego układu z Rosją o strefie buforowej nie było w oficjalnej agendzie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ukraina otrzymała status kandydata do UE 23 czerwca 2022 r., negocjacje akcesyjne otwarto 25 czerwca 2024 r., a ostatnie klastry 18 grudnia 2026 r.",
+      "data": "2026-12-18",
+      "url": "https://commission.europa.eu/topics/eu-solidarity-ukraine/ukraines-path-towards-eu-accession_en",
+      "title": "Ukraine's path towards EU accession"
+     },
+     {
+      "fakt": "25 marca 2023 r. Putin ogłosił, że Rosja rozmieści na Białorusi taktyczną broń jądrową.",
+      "data": "2023-03-25",
+      "url": "https://www.aljazeera.com/news/2023/3/25/putin-says-will-deploy-tactical-nuclear-weapons-in-belarus",
+      "title": "Putin says Russia will deploy nuclear weapons in Belarus"
+     },
+     {
+      "fakt": "W grudniu 2026 r. rozmowy pokojowe trwały bez porozumienia, a wojna toczyła się dalej.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał spadek napięcia i skłonność Zachodu do dialogu, tymczasem nastąpiła eskalacja do pełnej wojny."
+    }
+   }
+  },
+  "wjt-bez-strefy-wplywow-i-bez-rozszerzenia-ue": {
+   "person": "witold-jurasz",
+   "thesis": "Nie będzie zgody na oddanie Ukrainy i Białorusi do rosyjskiej strefy wpływów, ale nie będzie też rozszerzania UE na wschód (porozumienie z Rosją o państwach buforowych).",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Do porozumienia o strefie buforowej nie doszło. Zachód nie uznał rosyjskiej strefy wpływów nad Ukrainą, ale UE w czerwcu 2022 r. przyznała Ukrainie status kandydata, w 2024 r. rozpoczęła negocjacje, a w czerwcu 2026 r. otworzyła pierwszy ich obszar. Członkiem Ukraina jeszcze nie jest.",
+   "outcomeDate": "2026-06",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "EU and Ukraine open first accession negotiations cluster",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/eu-and-ukraine-open-first-accession-negotiations-cluster_en"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2017 r. Partnerstwo Wschodnie nie dawało perspektywy członkostwa, a w UE panowało zmęczenie rozszerzeniem; konflikt w Donbasie był zamrożony w ramach Mińska.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "UE i Ukraina otworzyły pierwszy klaster negocjacji akcesyjnych",
+      "data": "2026-06-18",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/eu-and-ukraine-open-first-accession-negotiations-cluster_en",
+      "title": "EU and Ukraine open first accession negotiations cluster"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor spodziewał się kompromisu z Rosją o buforze; zamiast niego przyszła pełnoskalowa wojna i przyspieszenie integracji Ukrainy z UE."
+    }
+   }
+  },
+  "wjt-reset-mocarstw-zachodnich-z-rosja": {
+   "person": "witold-jurasz",
+   "thesis": "Szykuje się reset w relacjach mocarstw zachodnich z Rosją.",
+   "outcome": "chybiona",
+   "outcomeNote": "Zamiast resetu przyszło zaostrzenie: w marcu i kwietniu 2018 r. po otruciu Skripala państwa zachodnie wydaliły rosyjskich dyplomatów (łącznie z odwetem Rosji 342 osoby), a USA zatwierdziły sprzedaż Ukrainie pocisków Javelin. Potem była już pełnoskalowa wojna.",
+   "outcomeDate": "2018-04",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Skripal case diplomatic expulsions in numbers",
+     "url": "https://www.aljazeera.com/news/2018/04/03/skripal-case-diplomatic-expulsions-in-numbers"
+    },
+    {
+     "title": "U.S. State Department Approves 'Javelin' Missile Sale To Ukraine",
+     "url": "https://www.rferl.org/a/us-state-department-approves-javelin-anti-tank-missile-sale-ukraine/29072069.html"
+    }
+   ],
+   "prior": 0.12,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2017 r. obowiązywały sankcje za Ukrainę, w USA świeżo przyjęto ustawę CAATSA i trwało śledztwo o ingerencję w wybory, więc reset uchodził za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po sprawie Skripala doszło do masowych wydaleń dyplomatów; łącznie 342",
+      "data": "2018-04-03",
+      "url": "https://www.aljazeera.com/news/2018/04/03/skripal-case-diplomatic-expulsions-in-numbers",
+      "title": "Skripal case diplomatic expulsions in numbers"
+     },
+     {
+      "fakt": "USA zatwierdziły sprzedaż Ukrainie pocisków przeciwpancernych Javelin",
+      "data": "2018-03-02",
+      "url": "https://www.rferl.org/a/us-state-department-approves-javelin-anti-tank-missile-sale-ukraine/29072069.html",
+      "title": "U.S. State Department Approves 'Javelin' Missile Sale To Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wnioskował z zachowania Ukrainy i Białorusi, że dostały zachodnie gwarancje w ramach szykowanego porozumienia; taki układ się nie ujawnił."
+    }
+   }
+  },
+  "wjt-proba-kanalu-kontaktu-polski-z-rosja": {
+   "person": "witold-jurasz",
+   "thesis": "Wkrótce zostanie podjęta próba stworzenia kanału kontaktu Polski z Rosją.",
+   "outcome": "chybiona",
+   "outcomeNote": "W ciągu około roku od listopada 2017 r. nie widać takiej próby. Dopiero 17 maja 2019 r., po półtora roku, ministrowie Czaputowicz i Ławrow spotkali się w Helsinkach, a resorty zapowiedziały konsultacje po dwóch latach przerwy.",
+   "outcomeDate": "2019-05-17",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Foreign ministers of Poland and Russia meet in Helsinki",
+     "url": "https://www.gov.pl/web/diplomacy/foreign-ministers-of-poland-and-russia-meet-in-helsinki"
+    },
+    {
+     "title": "Zgon Polsko-Rosyjskiej Grupy do Spraw Trudnych. Czaputowicz nie znalazł czasu",
+     "url": "https://oko.press/zgon-polsko-rosyjskiej-grupy-do-spraw-trudnych-czaputowicz-nie-znalazl-czasu/"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "niska",
+   "priorContext": "W listopadzie 2017 r. stosunki Polski z Rosją były niemal zamrożone, bez spotkań ministrów od 2014 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 maja 2019 r. ministrowie spraw zagranicznych Polski i Rosji spotkali się w Helsinkach; konsultacje dyrektorów zapowiedziano na następny tydzień, po dwóch latach przerwy.",
+      "data": "2019-05-17",
+      "url": "https://www.gov.pl/web/diplomacy/foreign-ministers-of-poland-and-russia-meet-in-helsinki",
+      "title": "Foreign ministers of Poland and Russia meet in Helsinki"
+     },
+     {
+      "fakt": "W lutym 2019 r. opisywano zamarcie Polsko-Rosyjskiej Grupy do Spraw Trudnych, a szef MSZ nie znalazł czasu dla jej polskiego współprzewodniczącego.",
+      "data": "2019-02-24",
+      "url": "https://oko.press/zgon-polsko-rosyjskiej-grupy-do-spraw-trudnych-czaputowicz-nie-znalazl-czasu/",
+      "title": "Zgon Polsko-Rosyjskiej Grupy do Spraw Trudnych. Czaputowicz nie znalazł czasu"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał próbę z resetem Zachodu z Rosją; kontakt w 2019 r. rzeczywiście nastąpił, ale później i na szczeblu rządowym."
+    }
+   }
+  },
+  "wjt-niemcy-dokoncza-nord-stream-2": {
+   "person": "witold-jurasz",
+   "thesis": "Niemcy nie zrezygnują z budowy Nord Stream 2 i gazociąg powstanie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Nord Stream 2 został ukończony we wrześniu 2021 r. mimo amerykańskich sankcji i protestów. Niemcy wstrzymały certyfikację dopiero 22 lutego 2022 r., gdy rurociąg był już gotowy; gaz nim nigdy nie popłynął.",
+   "outcomeDate": "2021-09",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Nord Stream 2",
+     "url": "https://en.wikipedia.org/wiki/Nord_Stream_2"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2019 r. budowa była zaawansowana i popierana przez rząd Niemiec; jedynym poważnym zagrożeniem były możliwe sankcje USA.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Budowę Nord Stream 2 ukończono we wrześniu 2021 r.; 22 lutego 2022 r. Scholz zawiesił certyfikację i gazociąg nie wszedł do eksploatacji.",
+      "data": "2021-09",
+      "url": "https://en.wikipedia.org/wiki/Nord_Stream_2",
+      "title": "Nord Stream 2"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Konsekwencja Berlina się potwierdziła, a amerykańskie sankcje tylko opóźniły budowę; o niedopuszczeniu do przesyłu zdecydowała dopiero agresywna polityka Rosji."
+    }
+   }
+  },
+  "wjt-tylko-sankcje-usa-zatrzymaja-nord-stream": {
+   "person": "witold-jurasz",
+   "thesis": "Nord Stream 2 mogą zatrzymać już tylko ewentualne sankcje amerykańskie.",
+   "outcome": "chybiona",
+   "outcomeNote": "Sankcje USA z grudnia 2019 r. przerwały układanie rur, ale gazociąg i tak ukończono we wrześniu 2021 r. Zatrzymały go decyzje niemieckie: regulator zawiesił certyfikację w listopadzie 2021 r., a 22 lutego 2022 r., po uznaniu przez Rosję separatystycznych republik, kanclerz Scholz wstrzymał cały proces zatwierdzania.",
+   "outcomeDate": "2022-02-22",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Ukraine crisis: Germany halts Nord Stream 2 approval process",
+     "url": "https://www.aljazeera.com/amp/news/2022/2/22/germany-pauses-nord-stream-2-certification-process-over-ukraine"
+    },
+    {
+     "title": "Certification of controversial Russian gas pipeline suspended by Germany",
+     "url": "https://www.nbcnews.com/news/world/nord-stream-2-pipeline-certification-suspended-germany-rcna5676"
+    },
+    {
+     "title": "Nord Stream 2 halted: What you should know",
+     "url": "https://www.aljazeera.com/news/2022/2/23/nord-stream-2-halted-what-you-should-know"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2019 r. budowa była zaawansowana, Niemcy ją popierały, a w Kongresie USA procedowano sankcje; spodziewano się raczej ukończenia gazociągu i mało kto zakładał wycofanie się Berlina.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Kanclerz Scholz wstrzymał proces zatwierdzania Nord Stream 2 po zapowiedzi uznania przez Rosję separatystycznych regionów Ukrainy.",
+      "data": "2022-02-22",
+      "url": "https://www.aljazeera.com/amp/news/2022/2/22/germany-pauses-nord-stream-2-certification-process-over-ukraine",
+      "title": "Ukraine crisis: Germany halts Nord Stream 2 approval process"
+     },
+     {
+      "fakt": "Niemiecki regulator zawiesił certyfikację operatora Nord Stream 2.",
+      "data": "2021-11-16",
+      "url": "https://www.nbcnews.com/news/world/nord-stream-2-pipeline-certification-suspended-germany-rcna5676",
+      "title": "Certification of controversial Russian gas pipeline suspended by Germany"
+     },
+     {
+      "fakt": "Gazociąg był już ukończony pod koniec 2021 r., a Niemcy ogłosiły wstrzymanie go 22 lutego 2022 r.",
+      "data": "2022-02-23",
+      "url": "https://www.aljazeera.com/news/2022/2/23/nord-stream-2-halted-what-you-should-know",
+      "title": "Nord Stream 2 halted: What you should know"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał, że Berlin nie zrezygnuje z gazociągu; w 2022 r. to właśnie Berlin go wstrzymał."
+    }
+   }
+  },
+  "wjt-tanszy-gaz-wyhamuje-polska-dywersyfikacje": {
+   "person": "witold-jurasz",
+   "thesis": "Jeśli Rosja po powstaniu Nord Stream 2 zaoferuje tańszy gaz, komercyjni odbiorcy będą woleli go importować, co wyhamuje polskie projekty dywersyfikacyjne.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zakładała, że po powstaniu Nord Stream 2 Rosja zaoferuje tańszy gaz. Tak się nie stało: 27 kwietnia 2022 r. Gazprom wstrzymał dostawy gazu do Polski.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russia halts gas supplies to Poland and Bulgaria",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2022-04-27/russia-halts-gas-supplies-to-poland-and-bulgaria"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Gazprom wstrzymał od 27 kwietnia 2022 r. dostawy gazu do Polski po odmowie płacenia w rublach.",
+      "data": "2022-04-27",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2022-04-27/russia-halts-gas-supplies-to-poland-and-bulgaria",
+      "title": "Russia halts gas supplies to Poland and Bulgaria"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-gospodarka-bialorusi-nie-rozpadnie-sie-od-razu": {
+   "person": "witold-jurasz",
+   "thesis": "Gospodarka białoruska nie rozpadnie się od razu po podwyższeniu cen ropy przez Rosję.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Mimo sporu o ceny ropy z Rosją, pandemii i kryzysu politycznego białoruski PKB spadł w 2020 r. tylko o 0,9%. Gospodarka się nie załamała.",
+   "outcomeDate": "2020",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Belarus' GDP down 0.9% in 2020 to Br147.006bn",
+     "url": "http://primepress.by/news/ekonomika/belarus_gdp_down_0_9_in_2020_to_br147_006bn-28676/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2020 r. trwał spór Mińska z Moskwą o warunki dostaw ropy; eksperci spodziewali się trudności, ale rzadko natychmiastowego załamania.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKB Białorusi spadł w 2020 r. o 0,9%, do 147 mld rubli białoruskich.",
+      "data": "2021-01-19",
+      "url": "http://primepress.by/news/ekonomika/belarus_gdp_down_0_9_in_2020_to_br147_006bn-28676/",
+      "title": "Belarus' GDP down 0.9% in 2020 to Br147.006bn"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-polskie-spolki-nie-zainwestuja-na-bialorusi": {
+   "person": "witold-jurasz",
+   "thesis": "Polskie spółki skarbu państwa nie ruszą z inwestycjami na Białorusi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Nie znalazły się informacje o żadnej nowej inwestycji polskiej spółki państwowej na Białorusi po marcu 2020 r. Po wyborach z 2020 r. relacje się załamały: w 2021 r. UE nałożyła sankcje gospodarcze, a w 2022 r. Białoruś zablokowała udziałowcom z „nieprzyjaznych” państw sprzedaż udziałów, więc okazja do takich inwestycji przepadła.",
+   "outcomeDate": "2022",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "EU imposes sanctions on Belarusian economy",
+     "url": "https://www.eeas.europa.eu/eeas/eu-imposes-sanctions-belarusian-economy-0_en"
+    },
+    {
+     "title": "Białoruski dekret dotknie polskie firmy. Łukaszenka \"przymusza do miłości\"",
+     "url": "https://www.money.pl/gospodarka/bialoruski-dekret-dotknie-polskie-firmy-lukaszenka-przymusza-do-milosci-6787563697150528a.html"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2020 r. trwało ostrożne ocieplenie z Mińskiem, ale dużych planów inwestycyjnych polskich spółek państwowych na Białorusi nie ogłaszano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 czerwca 2021 r. UE nałożyła na Białoruś sankcje sektorowe, m.in. na handel produktami naftowymi i potasem oraz dostęp do rynków kapitałowych.",
+      "data": "2021-06-24",
+      "url": "https://www.eeas.europa.eu/eeas/eu-imposes-sanctions-belarusian-economy-0_en",
+      "title": "EU imposes sanctions on Belarusian economy"
+     },
+     {
+      "fakt": "W lipcu 2022 r. Białoruś zakazała udziałowcom z „nieprzyjaznych” państw sprzedaży udziałów w tamtejszych firmach bez zgody rządu; szef izby polsko-białoruskiej mówił, że dotknie to polskie firmy.",
+      "data": "2022-07-06",
+      "url": "https://www.money.pl/gospodarka/bialoruski-dekret-dotknie-polskie-firmy-lukaszenka-przymusza-do-milosci-6787563697150528a.html",
+      "title": "Białoruski dekret dotknie polskie firmy. Łukaszenka \"przymusza do miłości\""
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na obawę prezesów przed prokuratorem; o braku inwestycji przesądziły jednak widocznie także zerwanie relacji i sankcje."
+    }
+   }
+  },
+  "wjt-nastepca-lukaszenki-nie-dogada-sie-z-polska": {
+   "person": "witold-jurasz",
+   "thesis": "Gdy Łukaszenko zostanie odsunięty od władzy, jego miejsce najprawdopodobniej zajmie ktoś, kto nawet chcąc porozumienia z Zachodem, nie będzie się dogadywał z Polską.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy następcy Łukaszenki, a ten nadal rządzi Białorusią: w grudniu 2026 r. Ośrodek Studiów Wschodnich opisywał, jak umacnia swoją władzę.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Białoruś: rok prezydenckiej kontroli w Siłach Zbrojnych",
+     "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-16/bialorus-rok-prezydenckiej-kontroli-w-silach-zbrojnych"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. Łukaszenka sprawuje władzę i bezpośrednią kontrolę nad armią.",
+      "data": "2026-12-16",
+      "url": "https://www.osw.waw.pl/pl/publikacje/analizy/2026-12-16/bialorus-rok-prezydenckiej-kontroli-w-silach-zbrojnych",
+      "title": "Białoruś: rok prezydenckiej kontroli w Siłach Zbrojnych"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-bialoruskie-protesty-skoncza-sie-nieudana-rewolucja": {
+   "person": "witold-jurasz",
+   "thesis": "Protesty na Białorusi najprawdopodobniej skończą się nieudaną rewolucją, stłumioną siłą.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Władza stłumiła masowe protesty z 2020 r., zatrzymując dziesiątki tysięcy osób, a UE odpowiedziała sankcjami. Łukaszenka utrzymał władzę i w 2025 r. rozpoczął siódmą kadencję.",
+   "outcomeDate": "2020",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarus: EU imposes sanctions for repression and election falsification",
+     "url": "https://www.eeas.europa.eu/eeas/belarus-eu-imposes-sanctions-repression-and-election-falsification-0_en"
+    },
+    {
+     "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'",
+     "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "Dzień po wyborach z 9 sierpnia 2020 r. trwały starcia w Mińsku; wobec lojalności aparatu siłowego większość ekspertów spodziewała się utrzymania Łukaszenki, choć skala protestów budziła niepewność.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "UE nałożyła sankcje na 40 osób za represje wobec pokojowych demonstrantów po wyborach i fałszerstwa, wzywając m.in. do dialogu narodowego.",
+      "data": "2020-10-05",
+      "url": "https://www.eeas.europa.eu/eeas/belarus-eu-imposes-sanctions-repression-and-election-falsification-0_en",
+      "title": "Belarus: EU imposes sanctions for repression and election falsification"
+     },
+     {
+      "fakt": "Po protestach z 2020 r. zatrzymano ponad 65 tys. osób; w marcu 2025 r. Łukaszenka został zaprzysiężony na siódmą kadencję.",
+      "data": "2025-03-25",
+      "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future",
+      "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor przewidział użycie siły, unijne sankcje i mocniejsze związanie Białorusi z Rosją, i wszystkie te zjawiska wystąpiły."
+    }
+   }
+  },
+  "wjt-bialorus-nie-przesunie-sie-na-zachod": {
+   "person": "witold-jurasz",
+   "thesis": "Rosja nie wypuści Białorusi ze swojej strefy wpływów i Białoruś nie przesunie się naprawdę na Zachód, niezależnie od losów Łukaszenki.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po kryzysie 2020 r. Białoruś związała się z Rosją mocniej: w lutym 2022 r. posłużyła za bazę inwazji na Ukrainę, a w grudniu 2025 r. przyjęła rosyjski system rakietowy Oriesznik. Porozumienia z USA o zwolnieniu więźniów i zniesieniu części sankcji tego nie zmieniły.",
+   "outcomeDate": "2022-02-24",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Putin shatters peace in Europe as Russia invades Ukraine",
+     "url": "https://www.aljazeera.com/news/2022/2/24/russia-putin-shatters-peace-europe-ukraine-invasion"
+    },
+    {
+     "title": "Belarusian leader says Russia deployed its latest nuclear-capable Oreshnik missile to the country",
+     "url": "https://www.nbcnews.com/world/europe/belarus-russia-nuclear-capable-oreshnik-missile-rcna249929"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "Po sfałszowanych wyborach z sierpnia 2020 r. i protestach większość obserwatorów spodziewała się, że Moskwa nie dopuści do zwrotu Białorusi na Zachód.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 lutego 2022 r. wojska rosyjskie zaatakowały Ukrainę także z terytorium Białorusi.",
+      "data": "2022-02-24",
+      "url": "https://www.aljazeera.com/news/2022/2/24/russia-putin-shatters-peace-europe-ukraine-invasion",
+      "title": "Putin shatters peace in Europe as Russia invades Ukraine"
+     },
+     {
+      "fakt": "W grudniu 2025 r. Łukaszenko ogłosił rozmieszczenie na Białorusi rosyjskiego systemu Oriesznik, kilka dni po porozumieniu z USA o zniesieniu sankcji na potas.",
+      "data": "2025-12-18",
+      "url": "https://www.nbcnews.com/world/europe/belarus-russia-nuclear-capable-oreshnik-missile-rcna249929",
+      "title": "Belarusian leader says Russia deployed its latest nuclear-capable Oreshnik missile to the country"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał determinację Rosji i brak woli Zachodu; Rosja istotnie utrzymała Białoruś, a drugi czynnik trudniej zweryfikować."
+    }
+   }
+  },
+  "wjt-lukaszenka-nie-przejdzie-na-strone-zachodu": {
+   "person": "witold-jurasz",
+   "thesis": "Łukaszenki na pewno nie da się przekonać do przejścia na stronę Zachodu.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Łukaszenko nie przeszedł na stronę Zachodu: w listopadzie 2021 r. zatwierdził z Putinem 28 programów integracji, w 2022 r. udostępnił terytorium do inwazji, a w grudniu 2025 r. przyjął rosyjskie rakiety Oriesznik. Równocześnie robił z USA transakcje: zwalniał więźniów za zniesienie części sankcji. Teza nie ma terminu.",
+   "outcomeDate": "2025-12-18",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Putin and Lukashenko approve 28 'union programs' for integrating Russia and Belarus",
+     "url": "https://meduza.io/en/news/2021/11/04/putin-and-lukashenko-approve-28-union-programs-for-integrating-russia-and-belarus"
+    },
+    {
+     "title": "Belarusian leader says Russia deployed its latest nuclear-capable Oreshnik missile to the country",
+     "url": "https://www.nbcnews.com/world/europe/belarus-russia-nuclear-capable-oreshnik-missile-rcna249929"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2020 r. po sfałszowanych wyborach i represjach zwrot Łukaszenki ku Zachodowi uchodził za skrajnie mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "4 listopada 2021 r. Putin i Łukaszenko zatwierdzili 28 programów integracji Rosji i Białorusi.",
+      "data": "2021-11-04",
+      "url": "https://meduza.io/en/news/2021/11/04/putin-and-lukashenko-approve-28-union-programs-for-integrating-russia-and-belarus",
+      "title": "Putin and Lukashenko approve 28 'union programs' for integrating Russia and Belarus"
+     },
+     {
+      "fakt": "W grudniu 2025 r. na Białorusi rozmieszczono rosyjski system Oriesznik, kilka dni po porozumieniu z USA o zniesieniu sankcji na potas i zwolnieniu 123 więźniów.",
+      "data": "2025-12-18",
+      "url": "https://www.nbcnews.com/world/europe/belarus-russia-nuclear-capable-oreshnik-missile-rcna249929",
+      "title": "Belarusian leader says Russia deployed its latest nuclear-capable Oreshnik missile to the country"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na błędy Zachodu; to, że Łukaszenko został przy Rosji, wynikało przede wszystkim z jego zależności od Moskwy po 2020 r."
+    }
+   }
+  },
+  "wjt-redzikowo-wlaczy-polske-w-system-usa": {
+   "person": "witold-jurasz",
+   "thesis": "Dzięki bazie przeciwrakietowej w Redzikowie Polska będzie elementem amerykańskiego systemu bezpieczeństwa.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Baza z systemem Aegis Ashore w Redzikowie została przejęta przez US Navy w grudniu 2023 r., a w lipcu 2024 r. NATO ogłosiło jej gotowość operacyjną jako części sojuszniczej obrony przeciwrakietowej.",
+   "outcomeDate": "2024-07",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Polish and NATO officials confirm readiness of U.S.-built missile defense base in northern Poland",
+     "url": "https://polskieradio.pl/395/7784/Artykul/3401986,polish-and-nato-officials-confirm-readiness-of-usbuilt-missile-defense-base-in-northern-poland"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2020 r. baza była w budowie z dużym opóźnieniem, ale jej ukończenie uchodziło za niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ogłoszono gotowość operacyjną amerykańskiej bazy przeciwrakietowej w Redzikowie, części obrony NATO",
+      "data": "2024-07-11",
+      "url": "https://polskieradio.pl/395/7784/Artykul/3401986,polish-and-nato-officials-confirm-readiness-of-usbuilt-missile-defense-base-in-northern-poland",
+      "title": "Polish and NATO officials confirm readiness of U.S.-built missile defense base in northern Poland"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że baza służy obronie USA; działa jako amerykańska instalacja w systemie obrony przeciwrakietowej."
+    }
+   }
+  },
+  "wjt-liczba-wojsk-usa-w-regionie-podobna": {
+   "person": "witold-jurasz",
+   "thesis": "Mimo wycofania części wojsk USA z Niemiec liczba żołnierzy amerykańskich w regionie za rok nie będzie się bardzo różnić od tej sprzed 10 lat.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Zapowiadane wycofanie wstrzymano w lutym 2021 r. i w Niemczech zostało ok. 34,5 tys. żołnierzy (w 2011 r. było ich 51 tys.). W całej Europie liczba była jednak zbliżona: ok. 80 tys. na początku 2012 r. i ok. 80 tys. na początku 2022 r. (razem z siłami rotacyjnymi).",
+   "outcomeDate": "2021",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Fact Sheet: U.S.-Germany Security Cooperation",
+     "url": "https://obamawhitehouse.archives.gov/the-press-office/2011/06/07/fact-sheet-us-germany-security-cooperation"
+    },
+    {
+     "title": "Panetta Outlines U.S. Troop Changes in Europe",
+     "url": "https://www.dvidshub.net/news/511408/panetta-outlines-us-troop-changes-europe"
+    },
+    {
+     "title": "Germany hails Biden’s move to halt Trump-ordered troop cuts",
+     "url": "https://www.aljazeera.com/news/2021/2/5/germany-hails-bidens-move-to-halt-trump-ordered-troop-cuts"
+    },
+    {
+     "title": "The US has spent billions on equipment and training in Europe to deter Russia. Is it enough?",
+     "url": "https://www.militarytimes.com/land/2022/02/15/the-us-has-spent-billions-on-equipment-and-training-in-europe-to-deter-russia-is-it-enough/"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W lipcu 2020 r. USA ogłosiły wycofanie ok. 12 tys. żołnierzy z Niemiec, ale plan budził sprzeciw w Kongresie, a wybory prezydenckie mogły go zatrzymać. Siły w Polsce były w tym czasie wzmacniane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W czerwcu 2011 r. w Niemczech stacjonowało 51 000 żołnierzy USA",
+      "data": "2011-06-07",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2011/06/07/fact-sheet-us-germany-security-cooperation",
+      "title": "Fact Sheet: U.S.-Germany Security Cooperation"
+     },
+     {
+      "fakt": "W lutym 2012 r. w Europie było ok. 80 000 żołnierzy USA",
+      "data": "2012-02-15",
+      "url": "https://www.dvidshub.net/news/511408/panetta-outlines-us-troop-changes-europe",
+      "title": "Panetta Outlines U.S. Troop Changes in Europe"
+     },
+     {
+      "fakt": "Biden wstrzymał wycofanie; w Niemczech było ok. 34 500 żołnierzy USA",
+      "data": "2021-02-05",
+      "url": "https://www.aljazeera.com/news/2021/2/5/germany-hails-bidens-move-to-halt-trump-ordered-troop-cuts",
+      "title": "Germany hails Biden’s move to halt Trump-ordered troop cuts"
+     },
+     {
+      "fakt": "W Europie przebywało przeciętnie ok. 80 000 żołnierzy USA (stale i rotacyjnie)",
+      "data": "2022-02-15",
+      "url": "https://www.militarytimes.com/land/2022/02/15/the-us-has-spent-billions-on-equipment-and-training-in-europe-to-deter-russia-is-it-enough/",
+      "title": "The US has spent billions on equipment and training in Europe to deter Russia. Is it enough?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor liczył, że siły w Polsce i Rumunii zrównoważą wycofanie z Niemiec; do wycofania w ogóle nie doszło, a w samych Niemczech spadek względem 2011 r. i tak był duży."
+    }
+   }
+  },
+  "wjt-male-ryzyko-wojny-z-rosja-w-polsce": {
+   "person": "witold-jurasz",
+   "thesis": "Prawdopodobieństwo wojny z Rosją na terytorium Polski nie jest duże.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do 23 grudnia 2026 r. wojny z Rosją na terytorium Polski nie było. Ryzyko jednak się zmieniło: w 2022 r. Rosja najechała Ukrainę na pełną skalę, a 10 września 2025 r. Polska zestrzeliła rosyjskie drony nad swoim terytorium. Teza nie ma terminu.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland Says Its Fighter Jets Shot Down Russian Drones That Entered Its Airspace",
+     "url": "https://www.themoscowtimes.com/2025/09/10/poland-says-its-fighter-jets-shot-down-russian-drones-that-entered-its-airspace-a90482"
+    },
+    {
+     "title": "Putin shatters peace in Europe as Russia invades Ukraine",
+     "url": "https://www.aljazeera.com/news/2022/2/24/russia-putin-shatters-peace-europe-ukraine-invasion"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2020 r. otwarty atak Rosji na państwo NATO uchodził za bardzo mało prawdopodobny, a Polska i USA właśnie finalizowały umowę o współpracy obronnej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 września 2025 r. polskie i sojusznicze samoloty zestrzeliły rosyjskie drony w polskiej przestrzeni powietrznej, a Polska uruchomiła art. 4 NATO; nie doszło do wojny.",
+      "data": "2025-09-10",
+      "url": "https://www.themoscowtimes.com/2025/09/10/poland-says-its-fighter-jets-shot-down-russian-drones-that-entered-its-airspace-a90482",
+      "title": "Poland Says Its Fighter Jets Shot Down Russian Drones That Entered Its Airspace"
+     },
+     {
+      "fakt": "24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję na Ukrainę, atakując m.in. z Białorusi.",
+      "data": "2022-02-24",
+      "url": "https://www.aljazeera.com/news/2022/2/24/russia-putin-shatters-peace-europe-ukraine-invasion",
+      "title": "Putin shatters peace in Europe as Russia invades Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał obecność wojsk USA jako odstraszanie; wojny nie było, lecz nie da się sprawdzić, ile w tym ich zasługi."
+    }
+   }
+  },
+  "wjt-rosja-nie-zastapi-usa-chiny-moga": {
+   "person": "witold-jurasz",
+   "thesis": "Rosja w dłuższej perspektywie nie ma szans zająć miejsca USA w globalnym systemie, a Chiny mają takie szanse.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To ocena szans w nieokreślonej, długiej perspektywie. Dziś gospodarka Chin jest znacznie bliżej amerykańskiej niż rosyjska: w 2025 r. PKB wyniósł 19,5 bln dol. w Chinach, 2,6 bln w Rosji i 30,8 bln w USA. Udział Chin względem USA spadł jednak z 70% w 2020 r. do 63%.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "GDP (current US$) – China, United States, Russian Federation (World Bank API)",
+     "url": "https://api.worldbank.org/v2/country/CHN;USA;RUS/indicator/NY.GDP.MKTP.CD?date=2020:2025&format=json&per_page=30"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2020 r. Chiny powszechnie uznawano za głównego rywala USA, a Rosję za mocarstwo o znacznie słabszej gospodarce.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKB w 2025 r.: USA 30,77 bln dol., Chiny 19,50 bln, Rosja 2,56 bln; w 2020 r. odpowiednio 21,38, 15,00 i 1,49 bln.",
+      "data": "2025",
+      "url": "https://api.worldbank.org/v2/country/CHN;USA;RUS/indicator/NY.GDP.MKTP.CD?date=2020:2025&format=json&per_page=30",
+      "title": "GDP (current US$) – China, United States, Russian Federation (World Bank API)"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-rosja-nie-stanie-z-usa-przeciw-chinom": {
+   "person": "witold-jurasz",
+   "thesis": "Rosja nigdy nie stanie po stronie USA przeciw Chinom jako ich młodszy partner.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Rosja nie przeszła na stronę USA, a zbliżyła się do Chin: handel obu państw wyniósł w 2025 r. około 228 mld dol., a w maju 2026 r. Putin i Xi przedłużyli traktat z 2001 r. i podpisali ponad 40 porozumień. Zapowiedź „nigdy” nie ma końcowego terminu.",
+   "outcomeDate": "2026-05-20",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Putin and Xi hail their friendship and growing energy trade at their meeting in Beijing",
+     "url": "https://www.pbs.org/newshour/world/putin-and-xi-hail-their-friendship-and-growing-energy-trade-at-their-meeting-in-beijing"
+    },
+    {
+     "title": "Live updates: Trump meets with Putin in Alaska",
+     "url": "https://www.pbs.org/newshour/world/live-updates-trump-to-meet-with-putin-in-alaska"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2020 r. Rosja i Chiny zacieśniały współpracę, a pomysły „odwróconego Nixona” uchodziły za mało realne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "20 maja 2026 r. w Pekinie Xi i Putin uzgodnili przedłużenie traktatu z 2001 r. i nadzorowali podpisanie ponad 40 porozumień; handel w 2025 r. wyniósł ok. 228 mld dol.",
+      "data": "2026-05-20",
+      "url": "https://www.pbs.org/newshour/world/putin-and-xi-hail-their-friendship-and-growing-energy-trade-at-their-meeting-in-beijing",
+      "title": "Putin and Xi hail their friendship and growing energy trade at their meeting in Beijing"
+     },
+     {
+      "fakt": "15 sierpnia 2025 r. spotkanie Trumpa z Putinem na Alasce dotyczyło wojny w Ukrainie i nie przyniosło porozumienia.",
+      "data": "2025-08-15",
+      "url": "https://www.pbs.org/newshour/world/live-updates-trump-to-meet-with-putin-in-alaska",
+      "title": "Live updates: Trump meets with Putin in Alaska"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-wojska-usa-w-polsce-bez-fort-trump": {
+   "person": "witold-jurasz",
+   "thesis": "Siły amerykańskie będą stacjonować w Polsce, ale Fort Trump nigdy nie powstanie.",
+   "outcome": "otwarta",
+   "outcomeNote": "Wojska USA stacjonują w Polsce, a w marcu 2023 r. powstał stały garnizon w Poznaniu. Bazy Fort Trump dotąd nie ma, ale w czerwcu 2026 r. Polska wystąpiła o nową stałą bazę, we wrześniu Trump ogłosił postęp, a w grudniu decyzji wciąż nie było.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Army establishes permanent garrison in Poland",
+     "url": "https://www.army.mil/article/265027/army_establishes_permanent_garrison_in_poland"
+    },
+    {
+     "title": "New US \"Fort Trump\" military base in Poland \"confirmed\", says President Nawrocki",
+     "url": "https://notesfrompoland.com/2026/09/23/new-us-fort-trump-military-base-in-poland-confirmed-says-president-nawrocki/"
+    },
+    {
+     "title": "Polish officials send mixed signals on Washington's support for base",
+     "url": "https://www.stripes.com/theaters/europe/2026-12-16/poland-us-base-uncertainty-23775742.html"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2020 r. Polska i USA finalizowały umowę o wzmocnionej współpracy obronnej, opartą głównie na obecności rotacyjnej, bez osobnej bazy Fort Trump.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "21 marca 2023 r. armia USA utworzyła w Poznaniu stały garnizon w Polsce.",
+      "data": "2023-03-21",
+      "url": "https://www.army.mil/article/265027/army_establishes_permanent_garrison_in_poland",
+      "title": "Army establishes permanent garrison in Poland"
+     },
+     {
+      "fakt": "Polska formalnie wystąpiła 3 czerwca 2026 r. o nową stałą bazę USA; we wrześniu prezydent Nawrocki nazwał ją potwierdzoną i proponował nazwę Fort Trump.",
+      "data": "2026-09-23",
+      "url": "https://notesfrompoland.com/2026/09/23/new-us-fort-trump-military-base-in-poland-confirmed-says-president-nawrocki/",
+      "title": "New US \"Fort Trump\" military base in Poland \"confirmed\", says President Nawrocki"
+     },
+     {
+      "fakt": "W grudniu 2026 r. decyzja o stałej bazie była wciąż niepewna i opóźniona.",
+      "data": "2026-12-16",
+      "url": "https://www.stripes.com/theaters/europe/2026-12-16/poland-us-base-uncertainty-23775742.html",
+      "title": "Polish officials send mixed signals on Washington's support for base"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-putin-zazada-zaplaty-integracja-bialorusi": {
+   "person": "witold-jurasz",
+   "thesis": "Putin zażąda zapłaty za wsparcie dla Łukaszenki, najprawdopodobniej w postaci zgody na dalszą integrację Rosji i Białorusi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W listopadzie 2021 r. Putin i Łukaszenko zatwierdzili 28 programów integracji, a w lutym 2022 r. Białoruś posłużyła Rosji jako baza inwazji na Ukrainę. Część analityków uznawała programy za w dużej mierze symboliczne.",
+   "outcomeDate": "2021-11-04",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin and Lukashenko approve 28 'union programs' for integrating Russia and Belarus",
+     "url": "https://meduza.io/en/news/2021/11/04/putin-and-lukashenko-approve-28-union-programs-for-integrating-russia-and-belarus"
+    },
+    {
+     "title": "Putin shatters peace in Europe as Russia invades Ukraine",
+     "url": "https://www.aljazeera.com/news/2022/2/24/russia-putin-shatters-peace-europe-ukraine-invasion"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2020 r. Łukaszenko zależał od poparcia Moskwy, a obserwatorzy spodziewali się, że Kreml zażąda ustępstw.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "4 listopada 2021 r. Putin i Łukaszenko podpisali 28 programów integracji, obejmujących m.in. system płatniczy i podatki.",
+      "data": "2021-11-04",
+      "url": "https://meduza.io/en/news/2021/11/04/putin-and-lukashenko-approve-28-union-programs-for-integrating-russia-and-belarus",
+      "title": "Putin and Lukashenko approve 28 'union programs' for integrating Russia and Belarus"
+     },
+     {
+      "fakt": "24 lutego 2022 r. Rosja zaatakowała Ukrainę także z terytorium Białorusi.",
+      "data": "2022-02-24",
+      "url": "https://www.aljazeera.com/news/2022/2/24/russia-putin-shatters-peace-europe-ukraine-invasion",
+      "title": "Putin shatters peace in Europe as Russia invades Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał wsparcie Kremla za płatne ustępstwami integracyjnymi, co potwierdziły programy z 2021 r. i wojskowe podporządkowanie."
+    }
+   }
+  },
+  "wjt-atak-z-kaliningradu-kierunek-na-elblag": {
+   "person": "witold-jurasz",
+   "thesis": "W razie ataku z obwodu kaliningradzkiego rosyjskie wojska pancerne nie pójdą na Mazury, lecz ewentualnie na Elbląg i dojdą najwyżej do linii kanału ostródzko-elbląskiego.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza opisuje przebieg rosyjskiego ataku z obwodu kaliningradzkiego, a do takiego ataku nie doszło. W grudniu 2026 r. przedstawiciel NATO mówił, że nie ma oznak, by Rosja miała wkrótce stamtąd zaatakować.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat?",
+     "url": "https://twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według wysokiego przedstawiciela NATO nie ma oznak, by Rosja szykowała rychły atak na Sojusz z obwodu kaliningradzkiego.",
+      "data": "2026-12-18",
+      "url": "https://twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
+      "title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-nie-bedzie-wojny-rosji-z-nato": {
+   "person": "witold-jurasz",
+   "thesis": "Nie będzie wojny Rosji z NATO.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do 23 grudnia 2026 r. wojna Rosji z NATO nie wybuchła, choć były poważne incydenty: 10 września 2025 r. polskie i holenderskie myśliwce zestrzeliwały rosyjskie drony nad Polską i odbyły się konsultacje z art. 4. Prognoza nie ma terminu, więc nie można jej jeszcze rozstrzygnąć.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "NATO allies held Article 4 consultations after Russian drone incursion. Here's what that means",
+     "url": "https://www.pbs.org/newshour/world/nato-allies-held-article-4-consultations-after-russian-drone-incursion-heres-what-that-means"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2021 r., przy koncentracji wojsk rosyjskich u granic Ukrainy, bezpośrednią wojnę Rosji z NATO powszechnie uważano za bardzo mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "NATO konsultowało się w trybie art. 4 po wtargnięciu rosyjskich dronów nad Polskę",
+      "data": "2025-09-10",
+      "url": "https://www.pbs.org/newshour/world/nato-allies-held-article-4-consultations-after-russian-drone-incursion-heres-what-that-means",
+      "title": "NATO allies held Article 4 consultations after Russian drone incursion. Here's what that means"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-rosjanie-na-bialorusi-skok-wydatkow-polski": {
+   "person": "witold-jurasz",
+   "thesis": "Jeśli rosyjska armia zostanie rozmieszczona na Białorusi, w Polsce nastąpi skokowy wzrost nakładów na zbrojenia.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na początku 2022 r. Rosja przerzuciła na Białoruś duże siły (NATO mówiło o nawet 30 tys. żołnierzy). Polskie wydatki obronne wzrosły z 58,3 mld zł (2,19% PKB) w 2021 r. do 111,2 mld zł (3,27% PKB) w 2023 r., a na 2025 r. NATO szacowało 4,48% PKB.",
+   "outcomeDate": "2023",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "NATO says Russian buildup in Belarus is biggest in 30 years",
+     "url": "https://wjla.com/news/nation-world/nato-says-russian-buildup-in-belarus-is-biggest-in-30-years-ukraine-tensions-vladimir-putin-joe-biden-allies-military-troops-alexander-lukashenko-border-united-states-black-sea"
+    },
+    {
+     "title": "Defence Expenditure of NATO Countries (2014-2025)",
+     "url": "https://www.nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2021 r. Polska wydawała ok. 2% PKB na obronę i planowała stopniowe dojście do 2,5%; gwałtownego podniesienia nakładów nie zapowiadano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "NATO podało, że liczba rosyjskich żołnierzy na Białorusi może wzrosnąć do 30 tys.",
+      "data": "2022-02-03",
+      "url": "https://wjla.com/news/nation-world/nato-says-russian-buildup-in-belarus-is-biggest-in-30-years-ukraine-tensions-vladimir-putin-joe-biden-allies-military-troops-alexander-lukashenko-border-united-states-black-sea",
+      "title": "NATO says Russian buildup in Belarus is biggest in 30 years"
+     },
+     {
+      "fakt": "Wydatki obronne Polski: 2021 r. 2,19% PKB (58,3 mld zł), 2022 r. 2,21%, 2023 r. 3,27% (111,2 mld zł), 2024 r. 3,79% (szacunek), 2025 r. 4,48% (szacunek).",
+      "data": "2025",
+      "url": "https://www.nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+      "title": "Defence Expenditure of NATO Countries (2014-2025)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wiązał wzrost zbrojeń z rosyjską obecnością wojskową u granic; skok nastąpił po wejściu wojsk rosyjskich na Białoruś i ataku na Ukrainę stamtąd i z innych kierunków."
+    }
+   }
+  },
+  "wjt-usa-pozostana-sojusznikiem-polski": {
+   "person": "witold-jurasz",
+   "thesis": "USA pozostaną sojusznikiem Polski, choć czasem będą postępować wbrew jej życzeniom.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "USA pozostają sojusznikiem Polski i w 2026 r. utrzymywały w niej tysiące żołnierzy. Zdarzyły się też decyzje nie po myśli Warszawy, np. odwołanie w maju 2026 r. rotacji brygady pancernej, którą po zapowiedziach miano przywrócić.",
+   "outcomeDate": "2026",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "US troops could restart Poland deployments in the ‘coming weeks’",
+     "url": "https://taskandpurpose.com/news/us-troops-restart-poland-deployments/"
+    },
+    {
+     "title": "Poland says US revives previously canceled troop deployment",
+     "url": "https://www.stripes.com/branches/army/2026-07-07/poland-army-brigade-rotation-22198101.html"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lipcu 2021 r. trwał spór o Nord Stream 2, w którym Waszyngton poszedł na ustępstwa wobec Niemiec, ale trwałości sojuszu polsko-amerykańskiego nikt poważnie nie kwestionował.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W maju 2026 r. Pentagon odwołał rotację niemal 4000 żołnierzy brygady pancernej do Polski; w lipcu polski minister obrony zapowiedział jej wznowienie, a w Polsce nadal pozostawały tysiące amerykańskich żołnierzy.",
+      "data": "2026-07-07",
+      "url": "https://taskandpurpose.com/news/us-troops-restart-poland-deployments/",
+      "title": "US troops could restart Poland deployments in the ‘coming weeks’"
+     },
+     {
+      "fakt": "Polski minister obrony potwierdził powrót zawieszonej rotacji; USA i Polska rozmawiały o nowej stałej bazie.",
+      "data": "2026-07-07",
+      "url": "https://www.stripes.com/branches/army/2026-07-07/poland-army-brigade-rotation-22198101.html",
+      "title": "Poland says US revives previously canceled troop deployment"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał obecność wojsk USA jako gwarancję przy dużej różnicy potencjałów; rozbieżności się pojawiły, a wojska zostały."
+    }
+   }
+  },
+  "wjt-baradar-szefem-rzadu-talibow": {
+   "person": "witold-jurasz",
+   "thesis": "Abdul Ghani Baradar najprawdopodobniej zostanie szefem rządu formowanego przez talibów.",
+   "outcome": "chybiona",
+   "outcomeNote": "7 września 2021 r. talibowie ogłosili, że pełniącym obowiązki premiera zostaje Mohammad Hasan Akhund, a Baradar jedynie jego zastępcą.",
+   "outcomeDate": "2021-09-07",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Taliban announce interim government; Mohammad Hasan Akhund to be PM, Baradar deputy PM",
+     "url": "https://www.dawn.com/news/1645047"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku września 2021 r. media powszechnie, powołując się na źródła wśród talibów, wskazywały Baradara jako przyszłego szefa rządu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Talibowie ogłosili 7 września 2021 r. rząd tymczasowy: premierem został Mohammad Hasan Akhund, a Abdul Ghani Baradar wicepremierem.",
+      "data": "2021-09-07",
+      "url": "https://www.dawn.com/news/1645047",
+      "title": "Taliban announce interim government; Mohammad Hasan Akhund to be PM, Baradar deputy PM"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał, że Baradar skupił najwięcej władzy, a nominacja Akhunda pokazała, że to nie wystarczyło."
+    }
+   }
+  },
+  "wjt-zapad-2021-bez-groznej-koncentracji": {
+   "person": "witold-jurasz",
+   "thesis": "Podczas manewrów Zapad-2021 nigdzie nie dojdzie do koncentracji sił stanowiącej zagrożenie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Manewry z września 2021 r. zakończyły się bez ataku ani incydentu zbrojnego, a sekretarz generalny NATO mówił, że nie widzi bezpośredniego zagrożenia dla sojuszników. Spór dotyczył sił, które mogły zostać na Białorusi po ćwiczeniach.",
+   "outcomeDate": "2021-09-15",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Zapad 2021",
+     "url": "https://en.wikipedia.org/wiki/Zapad_2021"
+    },
+    {
+     "title": "NATO's Big Concern from Russia's Zapad Exercise: Putin's Forces Lingering in Belarus",
+     "url": "https://breakingdefense.com/2021/10/biggest-takeaway-from-russias-zapad-exercise-putins-forces-linger-in-belarus/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku września 2021 r. NATO obserwowało przygotowania i domagało się przejrzystości, ale otwartego ataku w trakcie ćwiczeń nie spodziewano się.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Manewry trwały od 10 do 15 września 2021 r. na 14 poligonach w Rosji i na Białorusi; strona białoruska zapowiedziała powrót wojsk do baz.",
+      "data": "2021-09-15",
+      "url": "https://en.wikipedia.org/wiki/Zapad_2021",
+      "title": "Zapad 2021"
+     },
+     {
+      "fakt": "W październiku 2021 r. opisywano obawy o część sił pozostałych na Białorusi, przytaczając ocenę Stoltenberga, że nie widzi bezpośredniego zagrożenia dla sojuszników NATO.",
+      "data": "2021-10-04",
+      "url": "https://breakingdefense.com/2021/10/biggest-takeaway-from-russias-zapad-exercise-putins-forces-linger-in-belarus/",
+      "title": "NATO's Big Concern from Russia's Zapad Exercise: Putin's Forces Lingering in Belarus"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał rozproszenie ćwiczeń na odległe poligony; manewry przebiegły spokojnie."
+    }
+   }
+  },
+  "wjt-polska-przerzuci-jednostki-na-zapad-2021": {
+   "person": "witold-jurasz",
+   "thesis": "W związku z manewrami Zapad-2021 Polska przerzuci część jednostek i dyskretnie podniesie gotowość bojową.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "9 września 2021 r. MON podniósł gotowość Wojsk Obrony Terytorialnej, a rząd uzasadniał stan wyjątkowy przy granicy kryzysem migracyjnym i ćwiczeniami Zapad. Wojsko z dywizji 12., 16. i 18. było kierowane na granicę z Białorusią.",
+   "outcomeDate": "2021-09-09",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "MON podnosi gotowość Wojsk Obrony Terytorialnej",
+     "url": "https://defence24.pl/sily-zbrojne/mon-podnosi-gotowosc-wojsk-obrony-terytorialnej"
+    },
+    {
+     "title": "Błaszczak: stan wyjątkowy zmniejszył ryzyko prowokacji podczas ćwiczeń Zapad 2021",
+     "url": "https://forsal.pl/gospodarka/polityka/artykuly/8243504,blaszczak-stan-wyjatkowy-zmniejszyl-ryzyko-prowokacji-podczas-cwiczen-zapad-2021.html"
+    },
+    {
+     "title": "Poland nearly doubles troop numbers on Belarus border",
+     "url": "https://www.aljazeera.com/news/2021/10/19/poland-almost-doubles-troop-numbers-on-belarus-border"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku września 2021 r. trwał kryzys na granicy z Białorusią, obowiązywał stan wyjątkowy, a wojsko już pomagało Straży Granicznej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "9 września 2021 r. szef MON podniósł gotowość WOT do natychmiastowego stawiennictwa; stan wyjątkowy rząd uzasadniał m.in. manewrami Zapad-2021.",
+      "data": "2021-09-09",
+      "url": "https://defence24.pl/sily-zbrojne/mon-podnosi-gotowosc-wojsk-obrony-terytorialnej",
+      "title": "MON podnosi gotowość Wojsk Obrony Terytorialnej"
+     },
+     {
+      "fakt": "13 września Błaszczak mówił, że stan wyjątkowy zmniejszył ryzyko prowokacji podczas Zapad-2021; wojsko budowało zapory na granicy.",
+      "data": "2021-09-13",
+      "url": "https://forsal.pl/gospodarka/polityka/artykuly/8243504,blaszczak-stan-wyjatkowy-zmniejszyl-ryzyko-prowokacji-podczas-cwiczen-zapad-2021.html",
+      "title": "Błaszczak: stan wyjątkowy zmniejszył ryzyko prowokacji podczas ćwiczeń Zapad 2021"
+     },
+     {
+      "fakt": "W październiku 2021 r. na granicy służyło już blisko 6 tys. żołnierzy z 16., 18. i 12. dywizji.",
+      "data": "2021-10-19",
+      "url": "https://www.aljazeera.com/news/2021/10/19/poland-almost-doubles-troop-numbers-on-belarus-border",
+      "title": "Poland nearly doubles troop numbers on Belarus border"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał reakcję z bliskością poligonów; równie ważnym powodem był kryzys migracyjny."
+    }
+   }
+  },
+  "wjt-awacs-nad-polska-podczas-zapad-2021": {
+   "person": "witold-jurasz",
+   "thesis": "W czasie manewrów Zapad-2021 nad Polską będą latać samoloty wczesnego ostrzegania AWACS.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Manewry trwały we wrześniu 2021 r. Relacje z tego czasu mówią o zachodnich samolotach rozpoznawczych nad Polską, m.in. amerykańskim E-8C JSTARS, ale nie udało się znaleźć potwierdzenia lotu AWACS ani jego wykluczenia.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Zapad-2021. Manewry na polskiej granicy. W powietrzu samoloty państw zachodnich - WP Wiadomości",
+     "url": "https://wiadomosci.wp.pl/zapad-2021-samochody-z-zachodu-nad-polskim-niebem-6682009804171776a"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 września 2021 r. nad Polską widziano m.in. amerykański E-8C JSTARS; tekst nie wymienia AWACS",
+      "data": "2021-09-11",
+      "url": "https://wiadomosci.wp.pl/zapad-2021-samochody-z-zachodu-nad-polskim-niebem-6682009804171776a",
+      "title": "Zapad-2021. Manewry na polskiej granicy. W powietrzu samoloty państw zachodnich - WP Wiadomości"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-prowokacja-z-bialorusi-nie-wywola-wojny": {
+   "person": "witold-jurasz",
+   "thesis": "Ewentualna prowokacja w czasie obecności wojsk rosyjskich na Białorusi nie doprowadzi do wojny.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ćwiczenia Zapad 2021 minęły bez starć. W listopadzie 2021 r., w czasie ostrego kryzysu na granicy polsko-białoruskiej i przy ćwiczących pod Grodnem rosyjskich spadochroniarzach, doszło do gwałtownych incydentów, ale wojna Białorusi i Rosji z Polską czy NATO nie wybuchła.",
+   "outcomeDate": "2021-11",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Russian Paratroopers Land in Belarus as Tensions Simmer Over Migrant Crisis",
+     "url": "https://www.themoscowtimes.com/2021/11/12/russian-paratroopers-land-in-belarus-as-tensions-simmer-over-migrant-crisis-a75548"
+    },
+    {
+     "title": "Clashes erupt at Belarus-Poland border as refugee crisis worsens",
+     "url": "https://www.aljazeera.com/news/2021/11/16/chaos-at-belarus-poland-border-as-migrants-attempt-to-enter-eu"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "We wrześniu 2021 r. przed ćwiczeniami Zapad i przy kryzysie granicznym obawiano się incydentów, ale otwartą wojnę z państwem NATO uważano za bardzo mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "12 listopada 2021 r., w czasie kryzysu granicznego, rosyjscy spadochroniarze wylądowali na poligonie pod Grodnem, kilka kilometrów od granicy z Polską.",
+      "data": "2021-11-12",
+      "url": "https://www.themoscowtimes.com/2021/11/12/russian-paratroopers-land-in-belarus-as-tensions-simmer-over-migrant-crisis-a75548",
+      "title": "Russian Paratroopers Land in Belarus as Tensions Simmer Over Migrant Crisis"
+     },
+     {
+      "fakt": "16 listopada 2021 r. w Kuźnicy doszło do starć: migranci rzucali kamieniami, polskie służby użyły armatek wodnych i gazu; po południu sytuacja się uspokoiła.",
+      "data": "2021-11-16",
+      "url": "https://www.aljazeera.com/news/2021/11/16/chaos-at-belarus-poland-border-as-migrants-attempt-to-enter-eu",
+      "title": "Clashes erupt at Belarus-Poland border as refugee crisis worsens"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wjt-zachod-nie-bedzie-walczyl-o-ukraine": {
+   "person": "witold-jurasz",
+   "thesis": "Zachód nie pójdzie na wojnę z Rosją o Ukrainę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po inwazji z 24 lutego 2022 r. NATO wspierało Ukrainę, ale nie weszło do wojny: w marcu 2022 r. odmówiło ustanowienia strefy zakazu lotów, a jego sekretarz generalny mówił, że Sojusz nie jest stroną konfliktu. W lipcu 2026 r. NATO nadal obiecywało Ukrainie pieniądze i sprzęt, nie udział w walkach.",
+   "outcomeDate": "2022-03-05",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "NATO rejects no-fly zone; Ukraine slams ‘greenlight for bombs’",
+     "url": "https://www.aljazeera.com/news/2022/3/5/nato-rejects-no-fly-zone-ukraine-decries-greenlight-for-bombs"
+    },
+    {
+     "title": "The Ankara Summit Declaration",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2021 r., przy koncentracji wojsk rosyjskich, Biden zapowiadał sankcje i pomoc, a wysłanie żołnierzy USA do walki o Ukrainę wykluczał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "NATO odrzuciło strefę zakazu lotów; Stoltenberg: „Nie jesteśmy częścią tego konfliktu”",
+      "data": "2022-03-05",
+      "url": "https://www.aljazeera.com/news/2022/3/5/nato-rejects-no-fly-zone-ukraine-decries-greenlight-for-bombs",
+      "title": "NATO rejects no-fly zone; Ukraine slams ‘greenlight for bombs’"
+     },
+     {
+      "fakt": "Deklaracja szczytu w Ankarze obiecuje Ukrainie 70 mld euro pomocy wojskowej w 2026 r.",
+      "data": "2026-07-08",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration",
+      "title": "The Ankara Summit Declaration"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał to z dążeniem do porozumienia pozwalającego Putinowi zachować twarz; pierwsze lata wojny przyniosły jednak sankcje i dozbrajanie Ukrainy, a nie szukanie takiej ugody."
+    }
+   }
+  }
+ }
+}

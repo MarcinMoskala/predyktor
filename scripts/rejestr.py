@@ -51,7 +51,7 @@ def materialy():
 def odswiez(dane):
     """Spis materiałów z plików lektury; tytuły i adresy z danych strony, korpusu albo poprzedniego spisu (w CI korpusu nie ma)."""
     stare, opis = materialy(), {}
-    for r in linie(KORPUS / "indeks.jsonl"):
+    for r in [*linie(KORPUS / "indeks.jsonl"), *(r for f in sorted((AN / "zrodla").glob("*.jsonl")) for r in linie(f))]:
         opis[r["id"]] = (r.get("title"), r.get("url"), r.get("date"), r.get("source"))
     for f in KORPUS.glob("youtube/*/index.json"):
         for r in load(f):

@@ -105,7 +105,7 @@ def krok_scal(k):
 def dopisz(k, preds, oceny, sc, kontrola, brak, czeka):
     """Dokłada tezy do pliku analityka. Ponowne uruchomienie zastępuje tylko to, co wcześniej dołożył ten sam cykl."""
     pl = AN / "predykcje" / f"{k.osoba}.json"
-    stare, znak = load(pl), k.meta["prefiks"] + "-"
+    stare, znak = load(pl, {"person": k.osoba, "czeka": 0, "predictions": []}), k.meta["prefiks"] + "-"
     moje = lambda i: i.startswith(znak)
     lista = [x for x in stare["predictions"] if not moje(x["id"])]
     wg = {x["id"]: x for x in lista}

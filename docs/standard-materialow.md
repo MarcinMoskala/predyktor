@@ -46,6 +46,9 @@ Pomijamy:
 | Wojciech Szewko | odcinki codziennego programu o sprawach międzynarodowych | luźne spotkania i pytania widzów |
 | Marek Budzisz | wywiady i komentarze o Rosji, Ukrainie i bezpieczeństwie Polski | rozmowy w kilka osób, wykłady historyczne |
 | Leszek Sykulski | komentarze o bieżącej polityce międzynarodowej i wywiady z jego udziałem | teoria geopolityki, recenzje, pytania widzów, wywiady z gośćmi |
+| Witold Jurasz | teksty i wywiady o Rosji, Ukrainie, Białorusi i polityce międzynarodowej | polska polityka krajowa, wywiady, w których sam pyta |
+| Stanisław Koziej | artykuły i wywiady o wojnie, NATO i bezpieczeństwie międzynarodowym | zakupy uzbrojenia, sprawy krajowe |
+| Bartłomiej Radziejewski | teksty i wywiady o polityce międzynarodowej | polska polityka krajowa, teksty programowe |
 
 ## Jak wybieramy
 

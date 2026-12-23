@@ -322,6 +322,9 @@ def krok_wypowiedzi(w):
             e.append("zły type")
         if s.get("certainty") not in ("wysoka", "srednia", "niska", "brak"):
             e.append("zła certainty")
+        q = str(s.get("quote") or "")
+        if len(q) > 900 and q.find(q[:28], 28) > 0:  # to samo zdanie w zajawce i w tekście skleja się w jeden cytat na pół artykułu
+            e.append("cytat zaczyna się w zajawce, a kończy w tekście: podaj tylko fragment z jednego miejsca")
         cl = s.get("clarity") or {}
         e += [f"clarity.{k} musi być [true/false, uzasadnienie]" for k in b.CRITERIA
               if not (isinstance(cl.get(k), list) and len(cl[k]) == 2 and isinstance(cl[k][0], bool))]
@@ -473,7 +476,7 @@ def krok_ocena(w):
     rnd = random.Random()
     rnd.shuffle(do)
     zatarte = lambda t: maska.sub("[analityk]", str(t or "").replace("\n", " "))
-    wspolna = re.compile(r"\b(Bartosia|Wojczal|Dymk|Dymek|Jeżowsk)\w*")
+    wspolna = re.compile(r"\b(Bartosia|Wojczal|Dymk|Dymek|Jeżowsk|Budzisz|Sykulsk|Szewk|Radziejewsk|Jurasz|Koziej)\w*")
 
     def blok(nr, p, cyt):
         return (f"### {nr}\nPYTANIE: {wspolna.sub('[analityk]', zatarte(p.get('question') or p['title']))}\nHORYZONT: {zatarte(p.get('horizon')) or 'brak'}\n" +
@@ -569,9 +572,10 @@ def krok_dane(w):
 
 
 def raport(w):
-    stan = load(w.slepe, {})
-    oc = [o["outcome"] for o in stan.get("oceny", {}).values()]
-    k = zgodnosc(stan)
+    b = z()
+    b.build()
+    oc = [p["outcome"] for p in load(ROOT / "lib/dane/predyktor.json")["predictions"] if p["person"] == w.id]
+    k = zgodnosc({"kontrola": [x for f in w.slepe.parent.glob(f"{w.id}*.json") for x in load(f).get("kontrola") or []]})
     t = f"{w.nazwa}: {len(list(w.wyp.glob('*.json')))} materiałów, {len(oc)} predykcji (" + ", ".join(f"{o}: {oc.count(o)}" for o in dict.fromkeys(sorted(oc))) + ")."
     if k:
         t += f" Tezy kontrolne: ten sam wynik {k['ta_sama']}/{k['n']}, przeciwny {k['odwrotna']}/{k['n']}."
@@ -634,8 +638,9 @@ def sprawdz_osobe(oid):
         e += [f"{p['id']}: {x}" for x in (bledy_oceny(o, b) if o else ["brak ślepej oceny"])]
     e += [f"ocena nieistniejącej predykcji {i}" for i in ocs if i not in {p["id"] for p in pr}]
     sz = load(AN / "predykcje/szanse" / f"{oid}.json", {})
+    liczone = {p["id"] for p in pr if na_stronie & set(p["statementIds"])}  # tezy wycofane przez kontrolę wierności nie potrzebują szansy
     e += [f"{i}: brak szansy oszacowanej bez znajomości wyniku (krok szanse)" for i, o in ocs.items()
-          if o.get("outcome") != "nierozstrzygalna" and len(sz.get(i, {}).get("rundy", [])) < szanse.RUNDY]
+          if i in liczone and o.get("outcome") != "nierozstrzygalna" and len(sz.get(i, {}).get("rundy", [])) < szanse.RUNDY]
     k = zgodnosc(slepe)
     if not k or k["n"] < 4:
         e.append("za mało tez kontrolnych w ślepej ocenie (co najmniej 4)")
@@ -664,7 +669,8 @@ def sprawdz_wszystkich():
 
 # ---------- 7. pull request ----------
 def krok_pr(w):
-    bledy = sprawdz_osobe(w.id)
+    # czworo pierwszych analityków ma starszy układ danych (bez profilu w osoby/), którego ta kontrola nie obejmuje, także w CI
+    bledy = sprawdz_osobe(w.id) if w.profil.exists() else []
     if bledy:
         sys.exit("Najpierw popraw błędy:\n- " + "\n- ".join(bledy[:20]))
     def git(*a, **k):

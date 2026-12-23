@@ -148,10 +148,12 @@ def maski(w):
 
 
 def czekajace(w):
-    """Przeczytane materiały, z których żadna prognoza nie trafiła jeszcze do oceny."""
+    """Materiały zebrane tym skryptem i przeczytane, z których żadna prognoza nie trafiła jeszcze do oceny. Innych nie bierzemy: nie ma tu ich tekstów."""
+    vid = lambda u: re.search(r"(?:v=|youtu\.be/|/live/|/shorts/)([\w-]{11})", u)
+    zebrane = {vid(m["url"])[1] if m["kind"] == "video" and vid(m["url"]) else hashlib.sha1(m["url"].encode()).hexdigest()[:20] for m in load(w.lista, [])}
     w_cyklach = {m for f in (AN / "cykle").glob("*.json") for m in (load(f).get("materialy") or {})}
     pred = {s.rsplit("--", 1)[0] for p in (load(w.pred) or {"predictions": []})["predictions"] for s in p["statementIds"]}
-    return [i for f in sorted(w.wyp.glob("*.json")) if (i := load(f)["sourceId"]) not in w_cyklach | pred and not i.startswith("ksiazka-") and standard.rozliczalne(w.id, i)]
+    return [i for f in sorted(w.wyp.glob("*.json")) if (i := load(f)["sourceId"]) in zebrane - w_cyklach - pred and standard.rozliczalne(w.id, i)]
 
 
 def przebieg(w, a):
@@ -216,17 +218,12 @@ def szanse_i_dane(w):
     print("\n== szanse ==", flush=True)
     n.z().build()
     d = load(ROOT / "lib/dane/predyktor.json")
-    n.szanse.oszacuj(n.szanse.tezy(d, w.id), d["statements"], w.zadanie, w.a.rownolegle)
+    # tezy z książki z choć jedną szansą zostają jak były: dokładanie rund zmieniłoby ich wynik bez nowych materiałów
+    tz = {i: p for i, p in n.szanse.tezy(d, w.id).items() if not (p.get("bookIds") and p.get("priorBlind"))}
+    n.szanse.oszacuj(tz, d["statements"], w.zadanie, w.a.rownolegle)
     n.z().build()
     wpisz_druga_ocene(w.id, d)
     subprocess.run([sys.executable, str(ROOT / "scripts/rejestr.py")], check=True, stdout=subprocess.DEVNULL)
-
-
-def wyslij(w):
-    bledy = n.sprawdz_osobe(w.id)
-    if bledy:
-        sys.exit("Najpierw popraw błędy:\n- " + "\n- ".join(bledy[:20]))
-    n.krok_pr(w)
 
 
 def argumenty(opis):
@@ -247,7 +244,7 @@ def uruchom(ap, praca, bez_silnika=None):
     a.silnik = a.silnik or next((s for s in ("claude", "codex") if ai.dostepny(s)), None)
     if bez_silnika not in sys.argv and (not a.silnik or not ai.dostepny(a.silnik)):
         sys.exit("Potrzebujesz Claude Code (https://claude.com/claude-code) albo Codex CLI (npm i -g @openai/codex) i zalogowanej subskrypcji.")
-    a.lista, a.krok = None, None
+    a.lista, a.krok = None, getattr(a, "krok", None)  # zweryfikuj.py ma własne --krok
     try:
         praca(n.Wklad(a.nazwa, a), a)
     except ai.LimitSubskrypcji as e:
@@ -273,7 +270,7 @@ def main():
 
     def praca(w, a):
         if a.wyslij:
-            return wyslij(w)
+            return n.krok_pr(w)
         co = rodzaj(a.zrodlo)
         if co == "epub":
             ksiazka(w, a)

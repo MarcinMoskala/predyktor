@@ -137,14 +137,14 @@ def krok_wiernosc(s):
     ids = s.nie_bylo("wiernosc")
     print(f"Do porównania z wypowiedzią: {len(ids)} z {len(s.P)} tez", flush=True)
     r = sprawdz_wiernosc(s, ids, s.kat / "wiernosc.json")
-    kor, nie, ponownie = load(PRED / "korekty.json", {}), load(PRED / "nie-prognoza.json", {}), {}
+    stare, kor, nie, ponownie = load(PRED / "korekty.json", {}), {}, {}, {}
     wyniki, spornych = {}, 0
     for i, (x, y) in r.items():
         a, b_ = x["werdykt"], y["werdykt"]
         if a == b_ == "nie-prognoza":
             nie.update({sid: {"predykcja": i, "date": DZIS, "powod": x["powod"]} for sid in s.P[i]["statementIds"]})
         elif a == b_ == "niejasna":
-            kor[i] = {**(kor.get(i) or {}), "date": DZIS, "zrodlo": "kontrola", "outcome": "nierozstrzygalna", "outcomeDate": None,
+            kor[i] = {**(stare.get(i) or {}), "date": DZIS, "zrodlo": "kontrola", "outcome": "nierozstrzygalna", "outcomeDate": None,
                       "outcomeNote": "Sens wypowiedzi zależy od słowa, którego automatyczne napisy nie oddają pewnie, więc tej prognozy nie rozliczamy.", "reason": x["powod"]}
         elif "wierna" not in (a, b_):
             ponownie[i] = s.P[i]
@@ -158,12 +158,13 @@ def krok_wiernosc(s):
         for i, o in load(plik, {"oceny": {}})["oceny"].items():
             if i in ponownie:
                 zmiana = o["outcome"] != s.P[i]["outcome"]
-                kor[i] = {**(kor.get(i) or {}), "date": DZIS, "zrodlo": "kontrola", "thesis": o["thesis"].strip(), "outcome": o["outcome"], "outcomeNote": o["outcomeNote"].strip(),
+                kor[i] = {**(stare.get(i) or {}), "date": DZIS, "zrodlo": "kontrola", "thesis": o["thesis"].strip(), "outcome": o["outcome"], "outcomeNote": o["outcomeNote"].strip(),
                           "outcomeDate": o.get("outcomeDate") if o["outcome"] in ("sprawdzona", "chybiona") else None, **({"fakty": o["fakty"]} if o.get("fakty") else {}),
                           "reason": "Wcześniej oceniono zdanie, które nie całkiem zgadzało się z wypowiedzią. " + ("Wierne brzmienie dostało inną ocenę." if zmiana else "Ocena się nie zmieniła.")}
         wyniki = {i: x for i, x in wyniki.items() if i not in ponownie or i in load(plik, {"oceny": {}})["oceny"]}
-    save(PRED / "korekty.json", kor)
-    save(PRED / "nie-prognoza.json", nie)
+    for nazwa, zmiany in (("korekty", kor), ("nie-prognoza", nie)):  # plik jest wspólny dla wszystkich osób, więc dopisujemy do jego obecnej treści
+        if zmiany:
+            save(PRED / f"{nazwa}.json", {**load(PRED / f"{nazwa}.json", {}), **zmiany})
     rejestr.dopisz("wiernosc", wyniki, s.d, kto(s.w))
     print("  " + ", ".join(f"{k}: {v}" for k, v in collections.Counter(wyniki.values()).items()) + (f"; {spornych} tez zostaje bez zmian, bo druga osoba uznała je za wierne" if spornych else ""))
     return bool(ponownie) or any(x in ("nie-prognoza", "niejasna") for x in wyniki.values())
