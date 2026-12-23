@@ -4,7 +4,9 @@ Wyniki analityków da się porównywać tylko wtedy, gdy stoją na podobnym mate
 
 ## Liczba i okresy
 
-- Liczy się suma: **około 200 sprawdzalnych prognoz** na analityka. To, ile prognoz jest w jednym materiale, nie ma znaczenia. Zwykle wychodzi z tego około 40 materiałów (artykułów, odcinków, raportów, wywiadów). Prognozy z książek dochodzą osobno.
+- Liczy się suma: celem jest **około 200 rozliczonych prognoz** na analityka, czyli takich, które mają wynik. Prognozy otwarte i nierozstrzygalne nie zapełniają celu.
+- To cel, a nie limit. Gdy w okresie brakuje rozliczonych prognoz, oceniamy wszystkie przeczytane materiały pasujące typem, nawet jeśli razem przekroczą cel. Zasada jest taka sama dla wszystkich.
+- To, ile prognoz jest w jednym materiale, nie ma znaczenia. Zwykle wychodzi z tego około 40 materiałów (artykułów, odcinków, raportów, wywiadów). Prognozy z książek dochodzą osobno.
 - Cztery okresy: **do 2018**, **2019–2021**, **2022–2023**, **od 2024**. Z każdego bierzemy podobną liczbę prognoz.
 - Kto w jakimś okresie jeszcze nie publikował albo nie ma z niego dostępnych materiałów, ma jego część rozłożoną równo na pozostałe okresy.
 - Gdy w okresie jest za mało odpowiednich materiałów, bierzemy wszystkie, a brak podajemy w opisie analityka. Nie uzupełniamy go słabszym typem.
@@ -53,9 +55,9 @@ Pomijamy:
 ## Jak wybieramy
 
 1. Typ materiału ocenia się po tytule i tematach prognoz, **bez** wiedzy o tym, czy się sprawdziły.
-2. W każdym okresie kolejność jest losowa i stała: wynika z identyfikatora materiału, więc każdy może ją odtworzyć.
+2. W okresie, w którym brakuje rozliczonych prognoz, bierzemy wszystkie pasujące materiały, a nie wybrane. Losowanie prognoz z jednego materiału jest stałe: wynika z identyfikatora, więc każdy może je odtworzyć.
 3. Prognozy ocenione wcześniej liczą się do sumy, jeśli materiał pasuje typem. Nie oceniamy ich drugi raz.
-4. Wcześniejszych ocen ponad limit nie usuwamy.
+4. Wcześniejszych ocen ponad cel nie usuwamy.
 
 ## Co próbka zmienia w liczeniu
 

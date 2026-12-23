@@ -2038,5 +2038,230 @@
     "priorContext": "Po kłótni w Białym Domu z 28 lutego USA wstrzymały dostawy broni. 4 marca Zełenski zadeklarował gotowość do podpisania umowy o surowcach i do rozmów pokojowych."
    }
   ]
+ },
+ "brw-bez-wojny-atomowej-usa-chiny": {
+  "thesis": "Między USA a Chinami raczej nie dojdzie do wojny atomowej.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W styczniu 2019 r. trwała wojna handlowa i rosła rywalizacja USA z Chinami, ale otwarty konflikt, a zwłaszcza jądrowy, uznawano za skrajnie mało prawdopodobny."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W styczniu 2019 r. trwała wojna handlowa i rosły napięcia na Morzu Południowochińskim. Wojnę jądrową uważano za skrajnie mało prawdopodobną."
+   }
+  ]
+ },
+ "brw-biden-prezydentem-mimo-batalii-prawnej": {
+  "thesis": "Mimo batalii prawnej Trumpa Joe Biden zostanie w styczniu 2021 r. zaprzysiężony na prezydenta USA.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "7 listopada 2020 r. media ogłosiły zwycięstwo Bidena. Trump nie uznał wyniku i zapowiadał spory sądowe."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "7 listopada 2020 r. media ogłosiły zwycięstwo Bidena, a Trump zapowiadał batalię prawną."
+   }
+  ]
+ },
+ "brw-brak-ataku-na-polske-przy-niepodleglej-ukrainie": {
+  "thesis": "Dopóki Ukraina pozostanie niepodległa i dobrze uzbrojona, Rosja nie zaatakuje Polski.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "srednia",
+    "priorContext": "W październiku 2025 r., po wtargnięciu rosyjskich dronów do Polski, europejskie służby ostrzegały przed możliwym testowaniem NATO. Rosja była jednak zaangażowana na Ukrainie."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Jesienią 2025 roku wojna na Ukrainie trwała, a we wrześniu rosyjskie drony naruszyły polską przestrzeń powietrzną. Większość analityków uważała otwarty atak na państwo NATO w czasie tej wojny za mało prawdopodobny."
+   }
+  ]
+ },
+ "brw-ceny-benzyny-w-polsce-rosna": {
+  "thesis": "Ceny benzyny w Polsce będą w najbliższym czasie nadal rosły.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "W kwietniu 2019 r. ceny paliw w Polsce rosły od kilku tygodni, a ropa Brent była powyżej 70 dolarów, m.in. po zapowiedzi zaostrzenia sankcji na Iran."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec kwietnia 2019 r. benzyna w Polsce drożała od kilku tygodni, a ropa była najdroższa od miesięcy po zaostrzeniu sankcji na Iran."
+   }
+  ]
+ },
+ "brw-eurosceptycy-bez-jednolitej-sily-po-wyborach": {
+  "thesis": "Eurosceptycy nie stworzą w Europie jednolitej, wyrazistej siły politycznej; będzie wśród nich wiele grup i sporów.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2019 r. spodziewano się wzmocnienia eurosceptyków, a Salvini zabiegał o wspólny blok. Byli oni jednak rozproszeni między kilka frakcji i różnili się m.in. w stosunku do Rosji."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2019 roku partie eurosceptyczne w Parlamencie Europejskim były rozdzielone między kilka frakcji. Włoska Liga zapowiadała budowę szerokiego sojuszu, ale potencjalnych partnerów dzieliły m.in. stosunek do Rosji i polityka migracyjna."
+   }
+  ]
+ },
+ "brw-glod-przez-blokade-ukrainskiej-zywnosci": {
+  "thesis": "Blokada ukraińskiego eksportu żywności wraz z suszą, sankcjami i rosyjskimi ograniczeniami najpewniej doprowadzi do ciężkiej klęski głodu w krajach zależnych od importu, głównie na Bliskim Wschodzie i w Afryce.",
+  "rundy": [
+   {
+    "prior": 0.18,
+    "priorConfidence": "srednia",
+    "priorContext": "W czerwcu 2022 roku ukraińskie porty czarnomorskie były zablokowane, a ceny żywności bliskie rekordów. ONZ ostrzegała przed kryzysem głodu i prowadziła rozmowy o wznowieniu eksportu."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "W czerwcu 2022 r. ONZ ostrzegała przed kryzysem głodu, ceny żywności były rekordowe. Trwały negocjacje o odblokowaniu portów."
+   }
+  ]
+ },
+ "brw-kary-usa-dla-ue-za-chiny": {
+  "thesis": "USA nałożą na UE kolejne kary, ponad zapowiedziane w kwietniu 2019 r. cła, za brak sojuszniczej lojalności w sprawie Chin.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "W kwietniu 2019 roku USA zapowiedziały cła na towary z UE w związku ze sporem o Airbusa i rozważały cła na samochody. Jednocześnie naciskały sojuszników w sprawie Huawei, a UE i USA przygotowywały rozmowy handlowe."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "W kwietniu 2019 r. USA zapowiedziały cła na towary z UE w sporze o Airbusa i groziły cłami na samochody. Spór o Huawei i politykę wobec Chin dzielił sojuszników."
+   }
+  ]
+ },
+ "brw-mocarstwa-tworza-wlasne-organizacje": {
+  "thesis": "Chiny i USA (w mniejszym stopniu Indie i Rosja) będą w coraz większym stopniu tworzyć własne organizacje bez udziału konkurencyjnych mocarstw.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "W 2025 r. Chiny rozwijały własne inicjatywy i instytucje, a USA wycofywały się z części organizacji wielostronnych i tworzyły doraźne formaty. Mówiono o rozpadzie ładu na bloki."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W październiku 2025 r. USA i Chiny budowały własne formaty i inicjatywy, a zaufanie do uniwersalnych instytucji słabło."
+   }
+  ]
+ },
+ "brw-ocieplenie-relacji-rosja-usa": {
+  "thesis": "W nadchodzących latach nastąpi ocieplenie w relacjach rosyjsko-amerykańskich.",
+  "rundy": [
+   {
+    "prior": 0.08,
+    "priorConfidence": "wysoka",
+    "priorContext": "W listopadzie 2020 r. relacje USA–Rosja były bardzo złe, a zwycięski w liczeniu głosów Biden zapowiadał twardszy kurs; spodziewano się najwyżej rozmów o kontroli zbrojeń."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "wysoka",
+    "priorContext": "Tuż po wyborach w USA relacje z Rosją były najgorsze od lat: sankcje, oskarżenia o ingerencję w wybory, otrucie Nawalnego. Zwycięzca, Joe Biden, zapowiadał twardszy kurs wobec Kremla."
+   }
+  ]
+ },
+ "brw-panstwa-skandynawskie-scislej-skoordynowane": {
+  "thesis": "Państwa skandynawskie będą z czasem coraz ściślej zsynchronizowane i skoordynowane na wypadek wojny.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W październiku 2025 r. wszystkie państwa nordyckie były w NATO i pogłębiały wspólne planowanie obronne."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W październiku 2025 r. Finlandia i Szwecja były już w NATO, a państwa nordyckie zacieśniały wspólne planowanie obronne."
+   }
+  ]
+ },
+ "brw-polska-nie-nastepnym-celem-rosji": {
+  "thesis": "Rosyjska agresja na Ukrainę nie oznacza, że następnym celem ataku będzie Polska.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Miesiąc po rozpoczęciu inwazji rosyjskie natarcie utknęło na wielu kierunkach. W debacie publicznej często pojawiała się obawa, że Polska może być następna, choć chroni ją członkostwo w NATO."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2022 r. rosyjska ofensywa utknęła, a NATO wzmacniało wschodnią flankę. W Polsce pojawiały się obawy, że będzie następna."
+   }
+  ]
+ },
+ "brw-rosja-niszczy-az-do-spelnienia-warunkow": {
+  "thesis": "Rosja przerwie niszczenie Ukrainy dopiero wtedy, gdy zostaną spełnione warunki Kremla.",
+  "rundy": [
+   {
+    "prior": 0.7,
+    "priorConfidence": "niska",
+    "priorContext": "4 marca 2022 r. trwała inwazja i ostrzały miast, a Kreml żądał neutralności, demilitaryzacji i uznania zdobyczy. Pierwsze rozmowy nie przyniosły przełomu."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "W pierwszych dniach marca 2022 r. Rosja żądała m.in. neutralności, demilitaryzacji i uznania Krymu i republik w Donbasie, a jej natarcie napotykało nieoczekiwany opór."
+   }
+  ]
+ },
+ "brw-slabnaca-mobilizacja-zachodu-ws-ukrainy": {
+  "thesis": "Zainteresowanie i mobilizacja zachodniej opinii publicznej w sprawie Ukrainy będą z czasem słabły, a koszty wsparcia będą narastały.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W czerwcu 2022 r. wojna trwała ponad trzy miesiące, rosły ceny energii i żywności, a analitycy mówili o nadchodzącym zmęczeniu Zachodu."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W czerwcu 2022 r. pojawiały się pierwsze oznaki spadku zainteresowania wojną, a inflacja i ceny energii rosły."
+   }
+  ]
+ },
+ "brw-tapniecie-w-rosji-w-latach-trzydziestych": {
+  "thesis": "W czwartej dekadzie XXI w. w Rosji dojdzie co najmniej do głębokiego tąpnięcia, jeśli nie do nowej wielkiej smuty, z przyczyn wewnętrznych i geopolitycznych.",
+  "rundy": [
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "W czerwcu 2022 r. Rosję objęły ostre sankcje, a w dyskusjach o jej przyszłości wskazywano na demografię, gospodarkę i problem sukcesji."
+   },
+   {
+    "prior": 0.35,
+    "priorConfidence": "niska",
+    "priorContext": "W czerwcu 2022 r. Rosja była objęta bezprecedensowymi sankcjami i prowadziła kosztowną wojnę. Władza Putina wydawała się jednak stabilna."
+   }
+  ]
+ },
+ "brw-trwaly-ubytek-ludnosci-ukrainy": {
+  "thesis": "Utrata przez Ukrainę wielu milionów obywateli z dużym prawdopodobieństwem będzie trwała.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "srednia",
+    "priorContext": "W październiku 2025 r. za granicą żyło kilka milionów uchodźców, a sondaże pokazywały malejącą gotowość do powrotu."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "W październiku 2025 r. miliony Ukraińców od kilku lat żyły za granicą, a sondaże pokazywały malejącą chęć powrotu."
+   }
+  ]
  }
 }

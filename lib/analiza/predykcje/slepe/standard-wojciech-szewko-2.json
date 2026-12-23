@@ -1,0 +1,85 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [],
+ "oceny": {
+  "wst-brak-przelomu-saudyjsko-izraelskiego": {
+   "person": "wojciech-szewko",
+   "thesis": "W rozmowach o normalizacji stosunków między Arabią Saudyjską a Izraelem nie nastąpi przełom.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W październiku 2023 r., po ataku Hamasu i wybuchu wojny w Gazie, Arabia Saudyjska wstrzymała rozmowy o normalizacji. Do grudnia 2026 r. nie nawiązała stosunków z Izraelem i nie przystąpiła do porozumień abrahamowych, mimo ponawianych nacisków USA.",
+   "outcomeDate": "2023-10-14",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Saudi Arabia puts Israel deal on ice amid war, engages with Iran: Report",
+     "url": "https://www.aljazeera.com/news/2023/10/14/saudi-arabia-puts-israel-deal-on-ice-amid-war-engages-with-iran-report"
+    },
+    {
+     "title": "Trump again urges Saudi Arabia to normalize relations with Israel",
+     "url": "https://www.news4jax.com/news/politics/2026/12/14/trump-again-urges-saudi-arabia-to-normalize-relations-with-israel/"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2023 r. USA intensywnie pośredniczyły, a obie strony sygnalizowały postęp, jednak porozumienie wymagało ustępstw wobec Palestyńczyków, traktatu obronnego USA–Arabia Saudyjska i zgody Senatu, więc szybki przełom uchodził za możliwy, ale niepewny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według dwóch źródeł Reutersa Rijad wstrzymał wspierane przez USA plany normalizacji stosunków z Izraelem po wybuchu wojny z Hamasem.",
+      "data": "2023-10-14",
+      "url": "https://www.aljazeera.com/news/2023/10/14/saudi-arabia-puts-israel-deal-on-ice-amid-war-engages-with-iran-report",
+      "title": "Saudi Arabia puts Israel deal on ice amid war, engages with Iran: Report"
+     },
+     {
+      "fakt": "13 grudnia 2026 r. Trump ponownie wezwał Arabię Saudyjską do normalizacji; królestwo nadal nie ma stosunków z Izraelem i warunkuje je wiarygodną drogą do państwa palestyńskiego.",
+      "data": "2026-12-13",
+      "url": "https://www.news4jax.com/news/politics/2026/12/14/trump-again-urges-saudi-arabia-to-normalize-relations-with-israel/",
+      "title": "Trump again urges Saudi Arabia to normalize relations with Israel"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na saudyjski warunek palestyński i odmowę Izraela, co nadal blokuje porozumienie, choć bezpośrednio rozmowy przerwała wojna w Gazie."
+    }
+   }
+  },
+  "wst-pytania-o-wycofanie-turkow-z-syrii": {
+   "person": "wojciech-szewko",
+   "thesis": "Dziennikarze będą dopytywać irańskiego ministra spraw zagranicznych o szczegóły propozycji wycofania wojsk tureckich z Syrii.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Amir-Abdollahian przedstawił propozycję w wywiadzie dla irańskiej gazety, opisanym 18 września 2023 r. Nie znaleźliśmy zapisu konferencji ani wywiadu, który pokazywałby, czy później dziennikarze dopytywali go o szczegóły, ani dowodu, że tego nie robili.",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Iran Pushes for Turkish Troop Withdrawal from Syria",
+     "url": "https://english.aawsat.com/arab-world/4553126-iran-pushes-turkish-troop-withdrawal-syria"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "Propozycja pojawiła się bez szczegółów i bez odpowiedzi Turcji, tuż przed sesją Zgromadzenia Ogólnego ONZ, na której irański minister spotykał się z dziennikarzami.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Amir-Abdollahian w wywiadzie dla gazety „Al-Wafaq” powiedział, że Iran zaproponował wycofanie wojsk tureckich w zamian za zabezpieczenie granicy przez Syrię, z Rosją i Iranem jako gwarantami; Ankara oficjalnie nie odpowiedziała.",
+      "data": "2023-09-18",
+      "url": "https://english.aawsat.com/arab-world/4553126-iran-pushes-turkish-troop-withdrawal-syria",
+      "title": "Iran Pushes for Turkish Troop Withdrawal from Syria"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

@@ -1,0 +1,3138 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "jb-czy-uda-sie-uniknac-wielkiej-wojny-totalnej-w-najblizsz",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "otwarta",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "sks-aneksja-republik-donieckiej-i-luganskiej-po-referendum",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "wjs-zachod-dazy-do-rozmow-i-postepuje-ostroznie",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kws-sila-syberii-stopniowo-do-pelnej-mocy",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-udzial-seniorow-w-ludnosci-japonii",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-chiny-i-rosja-po-wycofaniu-usa",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-rosja-ukraina-inwazja-zima-2021-2022",
+   "wzorzec": "sprawdzona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "jdt-waszczykowski-przeciw-sztywnej-solidarnosci-uchodzczej": {
+   "person": "jakub-dymek",
+   "thesis": "Jeśli ktoś zażąda od Polski spójnych, sztywnych zasad solidarności w sprawie uchodźców, minister Waszczykowski zaprotestuje przeciwko narzucaniu Polsce nierealistycznych wymogów.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Unia nadal domagała się obowiązkowej relokacji, a minister Waszczykowski ją odrzucał: w maju 2017 r. mówił, że przymusowa relokacja ma złe konotacje polityczne, a w październiku 2017 r. zapowiadał, że Polska nie wykona unijnej decyzji. Sprzeciwiał się więc narzucaniu Polsce sztywnych reguł, choć niekoniecznie używał słowa „nierealistyczne”.",
+   "outcomeDate": "2017",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Waszczykowski w „Times of Malta” krytycznie o planie relokacji migrantów w UE",
+     "url": "https://forsal.pl/artykuly/1040058,waszczykowski-w-times-of-malta-krytycznie-o-planie-relokacji-migrantow-w-ue.html"
+    },
+    {
+     "title": "Waszczykowski: w XXI wieku nie można zmuszać ludzi do relokacji wbrew ich woli",
+     "url": "https://tvn24.pl/swiat/waszczykowski-po-spotkaniu-z-szefem-msz-wloch-relokacja-uchodzcow-ra783836-ls2449601"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "We wrześniu 2016 r. rząd PiS otwarcie odrzucał obowiązkową relokację i promował „elastyczną solidarność”.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W wywiadzie dla „Times of Malta” Waszczykowski skrytykował przymusową relokację i mówił, że migracja powinna być dobrowolna.",
+      "data": "2017-05-04",
+      "url": "https://forsal.pl/artykuly/1040058,waszczykowski-w-times-of-malta-krytycznie-o-planie-relokacji-migrantow-w-ue.html",
+      "title": "Waszczykowski w „Times of Malta” krytycznie o planie relokacji migrantów w UE"
+     },
+     {
+      "fakt": "23 października 2017 r. Waszczykowski mówił, że w XXI wieku nie można zmuszać ludzi do relokacji, i zapowiadał, że Polska nie wykona decyzji UE.",
+      "data": "2017-10-23",
+      "url": "https://tvn24.pl/swiat/waszczykowski-po-spotkaniu-z-szefem-msz-wloch-relokacja-uchodzcow-ra783836-ls2449601",
+      "title": "Waszczykowski: w XXI wieku nie można zmuszać ludzi do relokacji wbrew ich woli"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-koszty-odwetu-poniosa-amerykanie": {
+   "person": "jakub-dymek",
+   "thesis": "Za odwet Unii Europejskiej i Kanady na amerykańskie cła zapłacą amerykańscy producenci i konsumenci.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "UE objęła od czerwca 2018 r. cłami m.in. amerykańską whiskey, a jej eksport do Unii w drugiej połowie roku spadł o 13,4% po wzroście o 33% w pierwszej. Komisja handlu USA ustaliła też, że koszt amerykańskich ceł na stal i aluminium ponieśli niemal w całości amerykańscy importerzy, a produkcja branż korzystających z tych metali spadła.",
+   "outcomeDate": "2023-03",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Impact of Retaliatory Tariffs on American Whiskeys Accelerates",
+     "url": "https://distilledspirits.org/news/impact-of-retaliatory-tariffs-on-american-whiskeys-accelerates/"
+    },
+    {
+     "title": "Importers Have Borne Nearly All Costs of Section 301 and 232 Tariffs, ITC Finds",
+     "url": "https://www.strtrade.com/trade-news-resources/str-trade-report/march/importers-have-borne-nearly-all-costs-of-section-301-and-232-tariffs-itc-finds"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2018 r. UE i Kanada zapowiedziały cła na wybrane amerykańskie towary, a ekonomiści i organizacje branżowe powszechnie ostrzegali, że koszty sporu spadną na amerykańskie firmy i odbiorców.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Eksport amerykańskiej whiskey do UE po nałożeniu ceł odwetowych spadł w II połowie 2018 r. o 13,4% po wzroście o 33% w I połowie.",
+      "data": "2019-03-21",
+      "url": "https://distilledspirits.org/news/impact-of-retaliatory-tariffs-on-american-whiskeys-accelerates/",
+      "title": "Impact of Retaliatory Tariffs on American Whiskeys Accelerates"
+     },
+     {
+      "fakt": "Komisja handlu USA stwierdziła, że ceny płacone przez amerykańskich importerów rosły niemal jeden do jednego z cłami, a wartość produkcji branż odbiorczych spadła średnio o 3,4 mld dolarów rocznie.",
+      "data": "2023-03-17",
+      "url": "https://www.strtrade.com/trade-news-resources/str-trade-report/march/importers-have-borne-nearly-all-costs-of-section-301-and-232-tariffs-itc-finds",
+      "title": "Importers Have Borne Nearly All Costs of Section 301 and 232 Tariffs, ITC Finds"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że spór uderzy w Amerykanów zamiast w Chiny; eksporterzy odczuli odwet, ale konsumenci w USA płacili głównie za same amerykańskie cła, a nie za odwet."
+    }
+   }
+  },
+  "jdt-wzrost-nie-poprawi-stojacych-dochodow": {
+   "person": "jakub-dymek",
+   "thesis": "Wzrost gospodarczy na Zachodzie ma bardzo małe szanse poprawić sytuację materialną osób, których dochody dotąd stały w miejscu.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Po 2016 r. dochody typowych gospodarstw wyraźnie rosły: w USA mediana realna w samym 2019 r. o 6,8%, a w Unii Europejskiej między 2015 a 2023 r. z 97% do 118,5% poziomu z 2010 r. Poprawa nie była powszechna, bo w dziewięciu państwach UE mediana w 2023 r. wróciła tylko do poziomu z 2015 r.",
+   "outcomeDate": "2023",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Income and Poverty in the United States: 2019",
+     "url": "https://www.census.gov/library/publications/2020/demo/p60-270.html"
+    },
+    {
+     "title": "Real median disposable income did not increase in all countries since 2010",
+     "url": "https://op.europa.eu/webpub/empl/esde-2024/chapters/chapter-1-4-1.html"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "W 2016 r. głośne były raporty o stagnacji dochodów większości gospodarstw w latach 2005–2014, choć dane za 2015 r. z USA zaczynały już pokazywać odbicie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Mediana realnego dochodu gospodarstw domowych w USA wzrosła z 64 324 dol. w 2018 r. do 68 703 dol. w 2019 r. (o 6,8%).",
+      "data": "2020",
+      "url": "https://www.census.gov/library/publications/2020/demo/p60-270.html",
+      "title": "Income and Poverty in the United States: 2019"
+     },
+     {
+      "fakt": "Realna mediana dochodu rozporządzalnego w UE wzrosła z 97% poziomu z 2010 r. w 2015 r. do 118,5% w 2023 r.; w dziewięciu państwach pozostała na poziomie z 2015 r.",
+      "data": "2024",
+      "url": "https://op.europa.eu/webpub/empl/esde-2024/chapters/chapter-1-4-1.html",
+      "title": "Real median disposable income did not increase in all countries since 2010"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał, że wzrost gospodarek oderwał się od dochodów ludzi, tymczasem w kolejnych latach mediany dochodów rosły w wielu krajach."
+    }
+   }
+  },
+  "jdt-polacy-na-emeryture-wczesniej-niz-grecy": {
+   "person": "jakub-dymek",
+   "thesis": "Jeśli wejdzie w życie reforma emerytalna Ciprasa, Polacy jeszcze przez kilkanaście lat będą przechodzić na emeryturę wcześniej niż Grecy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Propozycje Ciprasa w pierwotnym kształcie nie weszły w życie, bo Grecja przyjęła w 2015 r. ostrzejsze warunki wierzycieli. Dzisiejsze dane są też niejednoznaczne: ustawowy wiek emerytalny jest w Polsce niższy (65 i 60 lat wobec 67), ale przeciętne przewidywane życie zawodowe w 2025 r. trwało w Polsce 35,9 roku, a w Grecji 35,3.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Duration of working life (Eurostat, lfsi_dwl_a)",
+     "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_dwl_a?geo=PL&geo=EL&sex=T&sex=M&sex=F&sinceTimePeriod=2014&format=JSON&lang=en"
+    },
+    {
+     "title": "Retirement age",
+     "url": "https://en.wikipedia.org/wiki/Retirement_age"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2015 r. trwały negocjacje Grecji z wierzycielami, a Polska miała wtedy wiek emerytalny podnoszony stopniowo do 67 lat.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2015 r. przewidywana długość życia zawodowego wynosiła 32,6 roku w Polsce i 32,3 w Grecji, a w 2025 r. 35,9 i 35,3 roku.",
+      "data": "2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_dwl_a?geo=PL&geo=EL&sex=T&sex=M&sex=F&sinceTimePeriod=2014&format=JSON&lang=en",
+      "title": "Duration of working life (Eurostat, lfsi_dwl_a)"
+     },
+     {
+      "fakt": "Ustawowy wiek emerytalny w 2026 r.: Grecja 67 lat, Polska 65 lat dla mężczyzn i 60 dla kobiet.",
+      "data": "2026",
+      "url": "https://en.wikipedia.org/wiki/Retirement_age",
+      "title": "Retirement age"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-polskie-emerytury-bez-zamrozenia": {
+   "person": "jakub-dymek",
+   "thesis": "Przez kolejne kilkanaście lat polskie emerytury nie zostaną zamrożone.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W latach 2016–2024 emerytury w Polsce waloryzowano, także wtedy, gdy wskaźnik był bardzo niski (0,24% w 2016 r.), a w 2023 r. wyniósł 14,8%. Zapowiadany okres kilkunastu lat jeszcze się nie skończył.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Waloryzacja emerytur. Kiedy realne podwyżki były najwyższe: za Kaczyńskiego czy za Tuska?",
+     "url": "https://forsal.pl/finanse/finanse-osobiste/artykuly/8665475,waloryzacja-emerytur-realne-podwyzki-kaczynski-tusk.html"
+    },
+    {
+     "title": "Waloryzacja emerytur 2026 już pewna. Ile zyskają seniorzy?",
+     "url": "https://www.rmf24.pl/ekonomia/news-waloryzacja-emerytur-2026-juz-pewna-ile-zyskaja-seniorzy,nId,8033579"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2015 r. Polska miała ustawową coroczną waloryzację i właśnie wyszła z unijnej procedury nadmiernego deficytu; zamrożenia emerytur nie planowano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W każdym roku od 2016 do 2022 przeprowadzono waloryzację emerytur, od 0,24% w 2016 r. do 7% w 2022 r.",
+      "data": "2023-02-22",
+      "url": "https://forsal.pl/finanse/finanse-osobiste/artykuly/8665475,waloryzacja-emerytur-realne-podwyzki-kaczynski-tusk.html",
+      "title": "Waloryzacja emerytur. Kiedy realne podwyżki były najwyższe: za Kaczyńskiego czy za Tuska?"
+     },
+     {
+      "fakt": "Wskaźnik waloryzacji wyniósł 14,8% w 2023 r. i 12,12% w 2024 r.",
+      "data": "2025-10-22",
+      "url": "https://www.rmf24.pl/ekonomia/news-waloryzacja-emerytur-2026-juz-pewna-ile-zyskaja-seniorzy,nId,8033579",
+      "title": "Waloryzacja emerytur 2026 już pewna. Ile zyskają seniorzy?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-wegry-nie-zagroza-wetem-ttip": {
+   "person": "jakub-dymek",
+   "thesis": "Węgry raczej nie zagrożą zawetowaniem umowy TTIP.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Negocjacje TTIP stanęły po objęciu urzędu przez Donalda Trumpa, a w kwietniu 2019 roku UE uznała dawne wytyczne za nieaktualne. Umowa nigdy nie trafiła do zatwierdzenia, więc nie było momentu, w którym sprawa weta mogłaby się rozstrzygnąć.",
+   "outcomeDate": "2019-04-15",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Transatlantic Trade and Investment Partnership - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Transatlantic_Trade_and_Investment_Partnership"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Negocjacje TTIP wstrzymano za prezydentury Trumpa, a w kwietniu 2019 roku uznano je za nieaktualne.",
+      "data": "2019-04-15",
+      "url": "https://en.wikipedia.org/wiki/Transatlantic_Trade_and_Investment_Partnership",
+      "title": "Transatlantic Trade and Investment Partnership - Wikipedia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-umowy-handlowe-przetrwaja-rozpad-ue": {
+   "person": "jakub-dymek",
+   "thesis": "Jeśli kolejne referenda doprowadzą do rozpadu UE, podpisane wcześniej umowy handlowe (TTIP i CETA) pozostaną w mocy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależała od rozpadu Unii Europejskiej w wyniku kolejnych referendów, a do tego nie doszło: we wrześniu 2026 r. UE liczyła 27 państw, a CETA nadal była stosowana tymczasowo.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "What is CETA – and why is the EU-Canada trade deal still in limbo?",
+     "url": "https://www.euronews.com/2026/09/21/what-is-ceta-and-why-is-the-eu-canada-trade-deal-still-in-limbo"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2026 r. CETA była stosowana tymczasowo, a z 27 państw UE dziesięć jej jeszcze nie ratyfikowało.",
+      "data": "2026-09-21",
+      "url": "https://www.euronews.com/2026/09/21/what-is-ceta-and-why-is-the-eu-canada-trade-deal-still-in-limbo",
+      "title": "What is CETA – and why is the EU-Canada trade deal still in limbo?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-mfw-zaleci-ukrainie-wyrzeczenia": {
+   "person": "jakub-dymek",
+   "thesis": "Międzynarodowy Fundusz Walutowy wkrótce zasugeruje Ukrainie działania wymagające wyrzeczeń.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "30 kwietnia 2014 r. MFW zatwierdził dla Ukrainy program na 17,01 mld dolarów. Jego warunki obejmowały cięcia wydatków obniżające deficyt, podwyżki cen gazu i ogrzewania od maja 2014 r. oraz powiązanie płac publicznych i minimalnej z wydajnością.",
+   "outcomeDate": "2014-04-30",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Press Release: IMF Executive Board Approves 2-Year US$17.01 Billion Stand-By Arrangement for Ukraine, US$3.19 Billion for immediate Disbursement",
+     "url": "https://www.imf.org/en/News/Articles/2015/09/14/01/49/pr14189"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "Już 27 marca 2014 r. MFW ogłosił wstępne porozumienie z Ukrainą, obejmujące m.in. reformę cen energii.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 kwietnia 2014 r. MFW zatwierdził program dla Ukrainy z konsolidacją fiskalną opartą na wydatkach i podwyżkami taryf za gaz i ogrzewanie od maja 2014 r.",
+      "data": "2014-04-30",
+      "url": "https://www.imf.org/en/News/Articles/2015/09/14/01/49/pr14189",
+      "title": "Press Release: IMF Executive Board Approves 2-Year US$17.01 Billion Stand-By Arrangement for Ukraine, US$3.19 Billion for immediate Disbursement"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor zakładał, że kryzys skłoni MFW do zalecenia zaciskania pasa, i tak wyglądały warunki programu."
+    }
+   }
+  },
+  "jdt-zamieszki-w-ferguson-potrwaja-dalej": {
+   "person": "jakub-dymek",
+   "thesis": "Zamieszki w Ferguson będą trwały po pierwszym tygodniu protestów.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Zamieszki nie ustały po tygodniu. 18 sierpnia 2014 r. policja użyła pocisków dymnych wobec tłumu, a gubernator Missouri wysłał do Ferguson Gwardię Narodową.",
+   "outcomeDate": "2014-08-18",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "National Guard deployed to Ferguson protests",
+     "url": "https://www.aljazeera.com/news/2014/8/18/national-guard-deployed-to-ferguson-protests"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "17 sierpnia 2014 r. trwały nocne starcia, obowiązywała godzina policyjna i nic nie wskazywało na szybkie uspokojenie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po kolejnej nocy starć gubernator Jay Nixon wysłał 18 sierpnia 2014 r. Gwardię Narodową do Ferguson.",
+      "data": "2014-08-18",
+      "url": "https://www.aljazeera.com/news/2014/8/18/national-guard-deployed-to-ferguson-protests",
+      "title": "National Guard deployed to Ferguson protests"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-firmy-bezpieczenstwa-wskaza-zagrozenia-z-syrii": {
+   "person": "jakub-dymek",
+   "thesis": "Firmy zajmujące się bezpieczeństwem informacji, takie jak FireEye, będą nadal zwracać uwagę na zagrożenia w sieci związane z wojną w Syrii.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź opisuje rzecz oczywistą: firmy od bezpieczeństwa zawodowo publikują ostrzeżenia o zagrożeniach. Nie da się wskazać wyniku, który byłby tu rzeczywistą próbą prognozy.",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jdt-czesc-firm-pomoze-asadowi-w-hakowaniu": {
+   "person": "jakub-dymek",
+   "thesis": "Część firm będzie pomagać władzom Asada łamać zabezpieczenia i tworzyć nowe odmiany złośliwego oprogramowania.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Znane są kampanie szpiegowskiego oprogramowania wiązane z prorządowymi grupami oraz wcześniejsze dostawy europejskich narzędzi inwigilacji, ale nie ma publicznie potwierdzonych firm, które po 2015 r. tworzyłyby dla Asada nowe złośliwe programy. Brak ujawnień nie dowodzi, że ich nie było.",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jdt-nacjonalistyczne-bojowki-chetne-pilnowac-granic": {
+   "person": "jakub-dymek",
+   "thesis": "Gdyby nadarzyła się okazja, bojówki nacjonalistyczne na Węgrzech lub w Polsce chętnie podjęłyby się pilnowania granic.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2025 r., po przywróceniu kontroli na granicy z Niemcami, Ruch Obrony Granic Roberta Bąkiewicza, byłego lidera Marszu Niepodległości, organizował tam obywatelskie patrole. W lipcu 2025 r. ruch miał liczyć około 7 tys. członków.",
+   "outcomeDate": "2025-07",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Border Defence Movement",
+     "url": "https://en.wikipedia.org/wiki/Border_Defence_Movement"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2016 r. na Węgrzech działały już ochotnicze patrole przy granicy, a w Polsce środowiska narodowe organizowały akcje antyimigranckie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Założony w marcu 2025 r. przez Roberta Bąkiewicza Ruch Obrony Granic prowadził patrole wzdłuż granicy z Niemcami; w lipcu 2025 r. miał około 7 tys. członków.",
+      "data": "2025-07",
+      "url": "https://en.wikipedia.org/wiki/Border_Defence_Movement",
+      "title": "Border Defence Movement"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-nsa-nadal-bedzie-analizowac-dane": {
+   "person": "jakub-dymek",
+   "thesis": "NSA będzie nadal prowadzić program analizy danych teleinformatycznych (nie zostanie on zawieszony).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Masowe zbieranie rejestrów rozmów zakończono pod koniec listopada 2015 r., ale NSA nadal mogła pozyskiwać dane na podstawie nakazów sądu dla konkretnych selektorów. W kwietniu 2024 r. Kongres przedłużył też art. 702 FISA, pozwalający zbierać komunikację cudzoziemców.",
+   "outcomeDate": "2024-04-20",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "No, NSA Phone Spying Has Not Ended",
+     "url": "https://fortune.com/2015/12/01/nsa-phone-bulk-collection-end/"
+    },
+    {
+     "title": "Lawmakers vote to reauthorize US spying law that critics say expands government surveillance",
+     "url": "https://techcrunch.com/2024/04/20/fisa-nsa-fbi-government-surveillance"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "17 stycznia 2014 r. Obama zapowiedział reformy, ale nie rezygnację z analizy danych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wygaśnięciu masowego zbierania metadanych NSA mogła nadal występować do sądu FISC o dane dla konkretnych selektorów, na mocy USA Freedom Act.",
+      "data": "2015-12-01",
+      "url": "https://fortune.com/2015/12/01/nsa-phone-bulk-collection-end/",
+      "title": "No, NSA Phone Spying Has Not Ended"
+     },
+     {
+      "fakt": "20 kwietnia 2024 r. Senat przyjął przedłużenie art. 702 FISA, z którego korzysta m.in. NSA.",
+      "data": "2024-04-20",
+      "url": "https://techcrunch.com/2024/04/20/fisa-nsa-fbi-government-surveillance",
+      "title": "Lawmakers vote to reauthorize US spying law that critics say expands government surveillance"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-firmy-internetowe-beda-zabiegac-o-reforme-nsa": {
+   "person": "jakub-dymek",
+   "thesis": "Duże firmy internetowe będą nadal zabiegać u władz USA o zmianę zasad działania NSA.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W marcu 2015 r. koalicja Reform Government Surveillance, skupiająca m.in. Google, Microsoft i Yahoo, razem z organizacjami prywatności wezwała Kongres do zakończenia masowego zbierania danych. Lobbing trwał więc po przemówieniu Obamy.",
+   "outcomeDate": "2015-03-25",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Tech Companies and Privacy Advocates to Congress: End Mass Spying Now",
+     "url": "https://www.eff.org/deeplinks/2015/03/tech-companies-and-privacy-advocates-congress-end-mass-spying-now"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2014 r. koalicja firm technologicznych już publicznie domagała się reformy inwigilacji, więc dalsze naciski były niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "25 marca 2015 r. koalicja Reform Government Surveillance (m.in. Google, Microsoft, Yahoo) wraz z ACLU i EFF zażądała od Kongresu zakończenia masowego zbierania danych przed 1 czerwca.",
+      "data": "2015-03-25",
+      "url": "https://www.eff.org/deeplinks/2015/03/tech-companies-and-privacy-advocates-congress-end-mass-spying-now",
+      "title": "Tech Companies and Privacy Advocates to Congress: End Mass Spying Now"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że lobbing korporacji jest stały, a częściowe ustępstwa otwierają drogę do dalszych rozmów; firmy faktycznie nadal lobbowały."
+    }
+   }
+  },
+  "jdt-bannon-nie-wytlumaczy-pominiecia-trumpa": {
+   "person": "jakub-dymek",
+   "thesis": "Stephen Bannon raczej nie wyjaśni, dlaczego jego krytyka elit obyczajowych nie obejmuje Donalda Trumpa.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To retoryczna uwaga bez terminu i bez jasnego kryterium, co byłoby takim wyjaśnieniem. Bannon bronił Trumpa, np. we wrześniu 2017 r. nazwał nagranie z „Access Hollywood” rozmową z szatni, ale nie da się twardo stwierdzić, czy kiedykolwiek przekonująco wytłumaczył tę niespójność.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Steve Bannon Interview: Trump Access Hollywood tape a litmus test - 60 Minutes - CBS News",
+     "url": "https://www.cbsnews.com/news/steve-bannon-trump-access-hollywood-fallout-60-minutes"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W lutym 2017 r. Bannon był głównym strategiem Trumpa, więc trudno było oczekiwać, że publicznie rozliczy szefa z obyczajów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W wywiadzie dla „60 Minutes” Bannon określił nagranie z „Access Hollywood” jako „locker room talk” i mówił o lojalności wobec Trumpa.",
+      "data": "2017-09-08",
+      "url": "https://www.cbsnews.com/news/steve-bannon-trump-access-hollywood-fallout-60-minutes",
+      "title": "Steve Bannon Interview: Trump Access Hollywood tape a litmus test - 60 Minutes - CBS News"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-wydany-turcji-gokoglu-trafi-do-wiezienia": {
+   "person": "jakub-dymek",
+   "thesis": "Jeśli Polska wyda Erdala Gökoglu Turcji, trafi on do tureckiego więzienia.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależała od wydania Gökoglu Turcji, a sąd okręgowy w Gorzowie Wielkopolskim odmówił tego w kwietniu 2016 r.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Refugee's Extradition to Turkey Rejected by Polish Court",
+     "url": "https://www.liberties.eu/en/news/court-rejects-application-for-extradition-of-a-refugee-from-poland-to-turkey/7992"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sąd okręgowy w Gorzowie Wielkopolskim odrzucił turecki wniosek o ekstradycję Erdala Gökoglu.",
+      "data": "2016-04-28",
+      "url": "https://www.liberties.eu/en/news/court-rejects-application-for-extradition-of-a-refugee-from-poland-to-turkey/7992",
+      "title": "Refugee's Extradition to Turkey Rejected by Polish Court"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-sad-w-szczecinie-zdecyduje-o-areszcie": {
+   "person": "jakub-dymek",
+   "thesis": "23 marca 2016 r. sąd apelacyjny w Szczecinie zdecyduje, czy Erdal Gökoglu będzie mógł opuścić areszt przed rozprawą ekstradycyjną.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To zapowiedź wyznaczonego wcześniej posiedzenia sądu, a nie przewidywanie. Niezależnego źródła o decyzji z 23 marca nie znaleziono; wiadomo, że 6 kwietnia 2016 r. sąd w Gorzowie rozpatrywał wniosek o ekstradycję i odmówił wydania Gökoglu.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Dziś w Gorzowie Wlkp. odbędzie się rozprawa ekstradycyjna Erdala Gokoglu",
+     "url": "https://wiadomosci.onet.pl/lubuskie/dzis-w-gorzowie-wlkp-odbedzie-sie-rozprawa-ekstradycyjna-erdala-gokoglu/vd1by2e"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "6 kwietnia 2016 r. zaplanowano w Sądzie Okręgowym w Gorzowie Wlkp. rozprawę ekstradycyjną Gökoglu, zatrzymanego w styczniu.",
+      "data": "2016-04-06",
+      "url": "https://wiadomosci.onet.pl/lubuskie/dzis-w-gorzowie-wlkp-odbedzie-sie-rozprawa-ekstradycyjna-erdala-gokoglu/vd1by2e",
+      "title": "Dziś w Gorzowie Wlkp. odbędzie się rozprawa ekstradycyjna Erdala Gokoglu"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-sad-w-gorzowie-rozstrzygnie-ekstradycje": {
+   "person": "jakub-dymek",
+   "thesis": "6 kwietnia 2016 roku Sąd Okręgowy w Gorzowie rozstrzygnie sprawę ekstradycji Erdala Gökoglu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na początku kwietnia 2016 roku Sąd Okręgowy w Gorzowie Wielkopolskim rozpatrzył wniosek Turcji i odmówił wydania Gökoglu, wskazując na status uchodźcy przyznany mu w Belgii.",
+   "outcomeDate": "2016-04",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Refugee's Extradition to Turkey Rejected by Polish Court",
+     "url": "https://www.liberties.eu/en/news/court-rejects-application-for-extradition-of-a-refugee-from-poland-to-turkey/7992"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "Rozprawa przed sądem w Gorzowie była już wyznaczona na 6 kwietnia, choć sprawy ekstradycyjne bywają odraczane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sąd Okręgowy w Gorzowie Wielkopolskim na początku kwietnia 2016 roku rozpatrzył wniosek o ekstradycję i go odrzucił, powołując się m.in. na status uchodźcy w Belgii.",
+      "data": "2016-04-28",
+      "url": "https://www.liberties.eu/en/news/court-rejects-application-for-extradition-of-a-refugee-from-poland-to-turkey/7992",
+      "title": "Refugee's Extradition to Turkey Rejected by Polish Court"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-snowden-skazany-z-ustawy-o-szpiegostwie": {
+   "person": "jakub-dymek",
+   "thesis": "Jeśli Snowden wróci do USA i zostanie skazany, podstawą kary będzie najprawdopodobniej ustawa o szpiegostwie z 1917 r.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależała od powrotu Snowdena do USA i skazania go; zamiast tego we wrześniu 2022 r. otrzymał rosyjskie obywatelstwo, a procesu nie było.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Putin grants Russian citizenship to U.S. whistleblower Edward Snowden",
+     "url": "https://www.nbcnews.com/news/world/putin-snowden-russian-citizenship-us-whistleblower-nsa-whistleblower-rcna49433"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "26 września 2022 r. Putin przyznał Snowdenowi rosyjskie obywatelstwo; władze USA od dawna domagały się jego powrotu w związku z zarzutami szpiegostwa.",
+      "data": "2022-09-26",
+      "url": "https://www.nbcnews.com/news/world/putin-snowden-russian-citizenship-us-whistleblower-nsa-whistleblower-rcna49433",
+      "title": "Putin grants Russian citizenship to U.S. whistleblower Edward Snowden"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-zimnowojenne-interpretacje-beda-wracac": {
+   "person": "jakub-dymek",
+   "thesis": "Zimnowojenne wyobrażenia o relacjach USA i Rosji będą powracać w komentarzach o Snowdenie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Sprawa Snowdena wracała później m.in. przy raporcie komisji Izby Reprezentantów w 2016 roku i nadaniu mu rosyjskiego obywatelstwa w 2022 roku. Nie ma jednak miary pozwalającej ustalić, jak często komentarze musiałyby sięgać po zimnowojenne wzorce, by uznać prognozę za trafioną lub nie.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jdt-reforma-snap-zmusilaby-miliony-do-szkolen": {
+   "person": "jakub-dymek",
+   "thesis": "Gdyby weszła w życie reforma SNAP proponowana przez Steve’a Southerlanda, miliony osób musiałyby uczęszczać na szkolenia zawodowe.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależała od przyjęcia tej reformy; poprawkę dodano w czerwcu 2013 r. do ustawy rolnej, którą Izba Reprezentantów następnie odrzuciła, więc w tym kształcie nie stała się prawem.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Winning The Battle But Losing the War: Congressman Southerland's Amendment Added But Farm Bill Dies",
+     "url": "https://news.wfsu.org/politics/2013-06-20/winning-the-battle-but-losing-the-war-congressman-southerlands-amendment-added-but-farm-bill-dies"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "20 czerwca 2013 r. poprawkę o wymogach pracy dodano do ustawy rolnej, którą Izba następnie odrzuciła.",
+      "data": "2013-06-20",
+      "url": "https://news.wfsu.org/politics/2013-06-20/winning-the-battle-but-losing-the-war-congressman-southerlands-amendment-added-but-farm-bill-dies",
+      "title": "Winning The Battle But Losing the War: Congressman Southerland's Amendment Added But Farm Bill Dies"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-trwanie-isis-grozi-dalsza-przemoca": {
+   "person": "jakub-dymek",
+   "thesis": "Dalsze trwanie ISIS będzie oznaczało kolejne mordy, gwałty i krwawe starcia.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "ISIS przetrwało jeszcze kilka lat i dochodziło w tym czasie do masowych zbrodni oraz ciężkich walk, m.in. o Mosul w latach 2016–2017. Zdanie mówiło jednak tylko o tym, że organizacja, która już wtedy zabijała i gwałciła, będzie to robić nadal, więc nie jest to sprawdzalna prognoza.",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jdt-greckie-ciecia-pchna-do-prywatnej-medycyny": {
+   "person": "jakub-dymek",
+   "thesis": "Cięcia w greckiej publicznej ochronie zdrowia sprawią, że lekarze i pacjentki przejdą (sami lub pod przymusem) do sektora prywatnego.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Po 2015 r. struktura finansowania nie przesunęła się w stronę prywatnej: udział wydatków publicznych i obowiązkowych wynosił 60% w 2015 r., 61,6% w 2019 r. i 60,6% w 2024 r. Udział prywatny wzrósł przede wszystkim wcześniej, w latach pierwszych cięć (bezpośrednie płatności pacjentów: 30% w 2012 r., 37% w 2014 r.), a potem lekko spadł, do około 34%.",
+   "outcomeDate": "2024",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Health care expenditure by financing scheme",
+     "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_sha11_hf?format=JSON&geo=EL&unit=PC_CHE&icha11_hf=HF1&icha11_hf=HF2&icha11_hf=HF3&sinceTimePeriod=2012"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "niska",
+   "priorContext": "W lipcu 2015 r. Grecja przyjmowała trzeci program oszczędnościowy po latach cięć w służbie zdrowia, a udział płatności prywatnych był już bardzo wysoki, przy czym zubożali pacjenci częściej wracali do szpitali publicznych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Udział schematów publicznych i obowiązkowych (HF1) w wydatkach na zdrowie w Grecji: 60,0% w 2015 r., 61,6% w 2019 r., 60,6% w 2024 r.; płatności z kieszeni pacjentów (HF3): 30,5% w 2012 r., 37,2% w 2014 r., 36,0% w 2015 r., 34,2% w 2024 r.",
+      "data": "2024",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_sha11_hf?format=JSON&geo=EL&unit=PC_CHE&icha11_hf=HF1&icha11_hf=HF2&icha11_hf=HF3&sinceTimePeriod=2012",
+      "title": "Health care expenditure by financing scheme"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor (przytaczając rozmówcę) wskazał cięcia personelu, budżetów i refundacji; cięcia z lat 2010–2014 rzeczywiście zwiększyły udział płatności prywatnych, lecz po 2015 r. ten trend się nie pogłębił."
+    }
+   }
+  },
+  "jdt-prywatne-kliniki-w-grecji-przejma-zabiegi": {
+   "person": "jakub-dymek",
+   "thesis": "Drogie i skomplikowane zabiegi, których przestaną udzielać publiczne szpitale w Grecji, przejmą prywatne kliniki, a ich właściciele na tym zarobią.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Nie znaleziono danych pokazujących, które skomplikowane zabiegi przeszły ze szpitali publicznych do prywatnych klinik. Publiczne szpitale nadal leczą większość pacjentów (70,6% hospitalizacji w 2024 r.), a łączna liczba operacji w kraju w 2024 r. wyniosła 513 788.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Greek Hospitals Recorded 3 Million Patient Stays in 2024",
+     "url": "https://www.tovima.com/society/greek-hospitals-recorded-3-million-patient-stays-in-2024/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W lipcu 2015 r. Grecja po kolejnym programie oszczędnościowym miała mocno obcięte wydatki na zdrowie i wysokie dopłaty pacjentów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2024 r. na szpitale publiczne przypadło 70,6% hospitalizacji, a w całym kraju wykonano 513 788 zabiegów chirurgicznych; dane nie dzielą operacji według sektora.",
+      "data": "2026-12-04",
+      "url": "https://www.tovima.com/society/greek-hospitals-recorded-3-million-patient-stays-in-2024/",
+      "title": "Greek Hospitals Recorded 3 Million Patient Stays in 2024"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-konserwatywni-sedziowie-sprzeciwia-sie-atakom-trumpa": {
+   "person": "jakub-dymek",
+   "thesis": "Podczas prezydentury Trumpa konserwatywni sędziowie nie przyjmą w pokorze ataków na sądownictwo i nie będą bezmyślnie zatwierdzać wszystkich pomysłów administracji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W listopadzie 2018 r. konserwatywny prezes Sądu Najwyższego John Roberts publicznie odpowiedział Trumpowi, że nie ma „sędziów Obamy” ani „sędziów Trumpa”. W czerwcu 2020 r. Sąd Najwyższy, z opinią napisaną przez Robertsa, zablokował też próbę zakończenia programu DACA.",
+   "outcomeDate": "2020-06-18",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Chief Justice John Roberts pushes back on President Trump's criticism of 'Obama judge'",
+     "url": "https://www.pbs.org/newshour/politics/chief-justice-john-roberts-pushes-back-on-president-trumps-criticism-of-obama-judge"
+    },
+    {
+     "title": "DACA ruling: Supreme Court rejects Trump’s bid to end protections for Dreamers",
+     "url": "https://fortune.com/2020/06/18/daca-supreme-court-ruling-decision-dreamers-trump-scotus-chief-justice-roberts-opinion-vote-5-4/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2017 r. Trump atakował sędziów blokujących dekret imigracyjny, a kandydat do Sądu Najwyższego Neil Gorsuch określił te ataki jako rozczarowujące.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Prezes Sądu Najwyższego John Roberts publicznie odrzucił słowa Trumpa o „sędzim Obamy”: „Nie mamy sędziów Obamy ani sędziów Trumpa”.",
+      "data": "2018-11-21",
+      "url": "https://www.pbs.org/newshour/politics/chief-justice-john-roberts-pushes-back-on-president-trumps-criticism-of-obama-judge",
+      "title": "Chief Justice John Roberts pushes back on President Trump's criticism of 'Obama judge'"
+     },
+     {
+      "fakt": "Sąd Najwyższy odrzucił próbę administracji Trumpa zakończenia programu DACA; opinię napisał prezes Roberts.",
+      "data": "2020-06-18",
+      "url": "https://fortune.com/2020/06/18/daca-supreme-court-ruling-decision-dreamers-trump-scotus-chief-justice-roberts-opinion-vote-5-4/",
+      "title": "DACA ruling: Supreme Court rejects Trump’s bid to end protections for Dreamers"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na przywiązanie sędziów do niezależności i rangi sądów, co potwierdziła reakcja Robertsa w obronie sądownictwa."
+    }
+   }
+  },
+  "jdt-urzednicy-nie-popra-jednomyslnie-lamania-wyrokow": {
+   "person": "jakub-dymek",
+   "thesis": "Jeśli Trump zacznie wdrażać swoje pomysły wbrew wyrokom sądów, urzędnicy i funkcjonariusze raczej nie staną jednomyślnie po jego stronie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Przy tak ogromnej liczbie urzędników pełna jednomyślność jest praktycznie niemożliwa, więc zapowiedź niewiele mówi. W 2017 r. administracja przestała egzekwować zablokowane przez sąd części dekretu imigracyjnego, a w 2025 r. były prawnik Departamentu Sprawiedliwości oskarżył urzędników o ignorowanie orzeczeń i twierdził, że zwolniono go za sprzeciw; administracja zaprzecza.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Executive Order 13769",
+     "url": "https://en.wikipedia.org/wiki/Executive_Order_13769"
+    },
+    {
+     "title": "US whistleblower accuses Trump officials of willfully ignoring court orders",
+     "url": "https://www.aljazeera.com/news/2025/6/24/us-whistleblower-accuses-trump-officials-of-willfully-ignoring-court-orders"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W lutym 2017 r., po sporze o dekret imigracyjny i zwolnieniu p.o. prokuratora generalnego Sally Yates, opór części urzędników był już widoczny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po utrzymaniu 9 lutego 2017 r. tymczasowego zakazu przez sąd apelacyjny DHS przestał egzekwować części dekretu, a Departament Stanu przywrócił unieważnione wizy.",
+      "data": "2017-02",
+      "url": "https://en.wikipedia.org/wiki/Executive_Order_13769",
+      "title": "Executive Order 13769"
+     },
+     {
+      "fakt": "W czerwcu 2025 r. były prawnik Departamentu Sprawiedliwości Erez Reuveni zarzucił urzędnikom celowe ignorowanie orzeczeń sądów w sprawach deportacji; administracja zaprzeczyła.",
+      "data": "2025-06-24",
+      "url": "https://www.aljazeera.com/news/2025/6/24/us-whistleblower-accuses-trump-officials-of-willfully-ignoring-court-orders",
+      "title": "US whistleblower accuses Trump officials of willfully ignoring court orders"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-juncker-utrzyma-stanowisko-mimo-afery": {
+   "person": "jakub-dymek",
+   "thesis": "Jean-Claude Juncker prawdopodobnie utrzyma stanowisko przewodniczącego Komisji Europejskiej mimo afery podatkowej, bo popierają go obie główne partie w europarlamencie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Juncker pozostał przewodniczącym Komisji do końca kadencji i przekazał urząd Ursuli von der Leyen na początku grudnia 2019 r. Afera LuxLeaks nie pozbawiła go stanowiska.",
+   "outcomeDate": "2019-12-03",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Ursula von der Leyen takes over from Jean-Claude Juncker",
+     "url": "https://www.brusselstimes.com/81643/european-commission-ursula-von-der-leyen-takes-over-from-jean-claude-juncker"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Wniosek o wotum nieufności z 2014 r. przepadł dużą większością, a po referendum brexitowym w połowie 2016 r. pojawiała się krytyka Junckera, lecz bez realnej procedury odwołania.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "3 grudnia 2019 r. w Brukseli Juncker przekazał przewodnictwo Komisji Europejskiej Ursuli von der Leyen.",
+      "data": "2019-12-03",
+      "url": "https://www.brusselstimes.com/81643/european-commission-ursula-von-der-leyen-takes-over-from-jean-claude-juncker",
+      "title": "Ursula von der Leyen takes over from Jean-Claude Juncker"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na poparcie dwóch głównych ugrupowań, które wcześniej pozwoliło odrzucić wotum nieufności, i Juncker rzeczywiście dotrwał do końca."
+    }
+   }
+  },
+  "jdt-seattle-placa-minimalna-15-dolarow": {
+   "person": "jakub-dymek",
+   "thesis": "Płaca minimalna w Seattle zostanie podniesiona do 15 dolarów za godzinę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Uchwałę przyjęto w czerwcu 2014 r., a stawki rosły etapami od kwietnia 2015 r.: duzi pracodawcy bez dopłat medycznych doszli do 15 dolarów w 2017 r., a wszyscy najpóźniej w 2021 r.",
+   "outcomeDate": "2021",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "City of Seattle Announces Tenth Anniversary of Seattle's Minimum Wage and Wage Theft Ordinances",
+     "url": "https://news.seattle.gov/2025/04/01/city-of-seattle-announces-tenth-anniversary-of-seattles-minimum-wage-and-wage-theft-ordinances"
+    },
+    {
+     "title": "Seattle Increases Minimum Wage to $15 Per Hour Over Several Years",
+     "url": "https://www.littler.com/news-analysis/asap/seattle-increases-minimum-wage-15-hour-over-several-years"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2014 r. rada miasta jednogłośnie przyjęła już uchwałę z harmonogramem dojścia do 15 dolarów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Uchwała z czerwca 2014 r. weszła w życie 1 kwietnia 2015 r.; stawka wzrosła do 15 dolarów najpóźniej w 2021 r., zależnie od wielkości firmy i świadczeń.",
+      "data": "2025-04-01",
+      "url": "https://news.seattle.gov/2025/04/01/city-of-seattle-announces-tenth-anniversary-of-seattles-minimum-wage-and-wage-theft-ordinances",
+      "title": "City of Seattle Announces Tenth Anniversary of Seattle's Minimum Wage and Wage Theft Ordinances"
+     },
+     {
+      "fakt": "Harmonogram: dla firm powyżej 500 pracowników 15 dolarów od 1 stycznia 2017 r., dla mniejszych od 2021 r.",
+      "data": "2014-06-05",
+      "url": "https://www.littler.com/news-analysis/asap/seattle-increases-minimum-wage-15-hour-over-several-years",
+      "title": "Seattle Increases Minimum Wage to $15 Per Hour Over Several Years"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na poparcie burmistrza i radnych po wyborach, a rada przyjęła uchwałę."
+    }
+   }
+  },
+  "jdt-seattle-drozsze-do-zycia-niz-nowy-jork": {
+   "person": "jakub-dymek",
+   "thesis": "W niedługim czasie koszty życia w Seattle przewyższą koszty życia w Nowym Jorku.",
+   "outcome": "chybiona",
+   "outcomeNote": "Dwa i pół roku później, w danych za 2016 rok, Manhattan miał wskaźnik kosztów życia 228,2, a Seattle 145,1 (średnia = 100). Droższy od Seattle był też Brooklyn (173,6).",
+   "outcomeDate": "2016",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "COLI Release Highlights, 2016 Annual Average",
+     "url": "https://www.coli.org/coli-release-highlights-2016-annual-average/"
+    },
+    {
+     "title": "Cost of Living: Only Manhattan is More Expensive than Honolulu",
+     "url": "https://www.hawaiifreepress.com/Articles-Main/ID/19110/Cost-of-Living-Only-Manhattan-is-More-Expensive-than-Honolulu"
+    }
+   ],
+   "prior": 0.04,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2014 roku ceny mieszkań w Seattle rosły szybko, ale Nowy Jork, a zwłaszcza Manhattan, był uznawany za znacznie droższy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wskaźnik kosztów życia COLI za 2016 rok: Manhattan 228,2 (1. miejsce), Seattle 145,1 (10. miejsce).",
+      "data": "2016",
+      "url": "https://www.coli.org/coli-release-highlights-2016-annual-average/",
+      "title": "COLI Release Highlights, 2016 Annual Average"
+     },
+     {
+      "fakt": "W tym samym zestawieniu Brooklyn miał 173,6 wobec 145,1 dla Seattle.",
+      "data": "2017-02-08",
+      "url": "https://www.hawaiifreepress.com/Articles-Main/ID/19110/Cost-of-Living-Only-Manhattan-is-More-Expensive-than-Honolulu",
+      "title": "Cost of Living: Only Manhattan is More Expensive than Honolulu"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-kamery-policyjne-z-pieniedzy-podatnikow": {
+   "person": "jakub-dymek",
+   "thesis": "Jeśli policjanci dostaną kamery na mundury, zapłacą za nie podatnicy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Kamery w amerykańskiej policji stały się powszechne, a np. w Nowym Jorku ich zakup zapisano w budżecie miasta. Stwierdzenie, że za sprzęt policji płacą podatnicy, jest jednak oczywiste i nie stanowi prognozy do rozliczenia.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jdt-reforma-wzmacniajaca-oskarzycieli-przepadnie-w-kongresie": {
+   "person": "jakub-dymek",
+   "thesis": "Propozycja reformy wymiaru sprawiedliwości dającej większe uprawnienia oskarżycielom nie zyska akceptacji Kongresu USA.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po sprawach Michaela Browna i Erica Garnera wniesiono w Izbie Reprezentantów projekty powołujące specjalnych prokuratorów do spraw śmierci z rąk policji (grudzień 2014 i styczeń 2015). Projekt z 2015 roku utknął w podkomisji w lutym 2015 roku i nie został uchwalony.",
+   "outcomeDate": "2015",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Grand Jury Reform Act of 2014 (H.R. 5830)",
+     "url": "https://www.govinfo.gov/bulkdata/BILLS/113/2/hr/BILLS-113hr5830ih.xml"
+    },
+    {
+     "title": "Grand Jury Reform Act of 2015",
+     "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/114/hr/BILLSTATUS-114hr429.xml"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2014 roku po protestach dyskutowano o reformach policji, lecz Kongres przechodził pod kontrolę Republikanów i uchwalenie takiej zmiany było bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 grudnia 2014 roku wniesiono H.R. 5830, który przewidywał specjalnego prokuratora w sprawach śmierci spowodowanej przez funkcjonariusza.",
+      "data": "2014-12-10",
+      "url": "https://www.govinfo.gov/bulkdata/BILLS/113/2/hr/BILLS-113hr5830ih.xml",
+      "title": "Grand Jury Reform Act of 2014 (H.R. 5830)"
+     },
+     {
+      "fakt": "Ostatnią czynnością wobec H.R. 429 (Grand Jury Reform Act of 2015) było skierowanie do podkomisji 5 lutego 2015 roku.",
+      "data": "2015-02-05",
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/114/hr/BILLSTATUS-114hr429.xml",
+      "title": "Grand Jury Reform Act of 2015"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-obroncy-policji-obwinia-erica-garnera": {
+   "person": "jakub-dymek",
+   "thesis": "W mediach i na amerykańskiej prawicy znajdą się obrońcy policji, którzy będą obarczać Erica Garnera winą za jego śmierć.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Winę przypisywano samemu Garnerowi: w procesie dyscyplinarnym w 2019 r. opłacany przez związek policyjny obrońca funkcjonariusza mówił, że Garner zmarł z powodu chorobliwej otyłości i stawiał opór przy zatrzymaniu.",
+   "outcomeDate": "2019-06",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Attorneys Representing Officer in Eric Garner Case Say Staten Island Man Died from Obesity — Not Chokehold",
+     "url": "https://atlantablackstar.com/2019/06/19/attorneys-representing-officer-in-eric-garner-case-say-staten-island-man-died-from-obesity-not-chokehold/"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "5 grudnia 2014 r., tuż po decyzji ławy przysięgłych, część polityków i komentatorów już wskazywała na otyłość i opór Garnera.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Prawnik związku policyjnego broniący oficera Pantaleo mówił, że Garner zmarł z powodu chorobliwej otyłości i był tykającą bombą, która stawiała opór przy aresztowaniu",
+      "data": "2019-06-19",
+      "url": "https://atlantablackstar.com/2019/06/19/attorneys-representing-officer-in-eric-garner-case-say-staten-island-man-died-from-obesity-not-chokehold/",
+      "title": "Attorneys Representing Officer in Eric Garner Case Say Staten Island Man Died from Obesity — Not Chokehold"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że policja ma w mediach i na prawicy wielu obrońców szukających winy po stronie ofiary, i takie argumenty padały."
+    }
+   }
+  },
+  "jdt-rzad-camerona-bedzie-dalej-ciac": {
+   "person": "jakub-dymek",
+   "thesis": "David Cameron przez kilka następnych lat będzie prowadził brytyjską gospodarkę kursem oszczędności, dyscypliny fiskalnej i zmian w budżecie.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W lipcu 2015 r. rząd Camerona ogłosił m.in. czteroletnie zamrożenie świadczeń i 12 mld funtów oszczędności socjalnych. Sam Cameron ustąpił jednak już 13 lipca 2016 r., po referendum w sprawie brexitu; zamrożenie świadczeń obowiązywało dalej przez kolejne lata.",
+   "outcomeDate": "2016-07-13",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Summer Budget 2015: key announcements",
+     "url": "https://www.gov.uk/government/news/summer-budget-2015-key-announcements"
+    },
+    {
+     "title": "UK: Cameron leaves prime minister job as May takes over",
+     "url": "https://www.aljazeera.com/amp/news/2016/7/13/uk-cameron-leaves-prime-minister-job-as-may-takes-over"
+    },
+    {
+     "title": "Despite 'the end of austerity', April promises another deep benefit cut",
+     "url": "https://www.resolutionfoundation.org/?p=17802"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2015 r. konserwatyści niespodziewanie zdobyli samodzielną większość i zapowiadali dalsze cięcia; ryzykiem było obiecane referendum unijne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "8 lipca 2015 r. budżet przewidział czteroletnie zamrożenie świadczeń dla osób w wieku produkcyjnym, 12 mld funtów oszczędności socjalnych do 2019–20 i cel nadwyżki budżetowej.",
+      "data": "2015-07-08",
+      "url": "https://www.gov.uk/government/news/summer-budget-2015-key-announcements",
+      "title": "Summer Budget 2015: key announcements"
+     },
+     {
+      "fakt": "13 lipca 2016 r. Cameron przestał być premierem; zastąpiła go Theresa May.",
+      "data": "2016-07-13",
+      "url": "https://www.aljazeera.com/amp/news/2016/7/13/uk-cameron-leaves-prime-minister-job-as-may-takes-over",
+      "title": "UK: Cameron leaves prime minister job as May takes over"
+     },
+     {
+      "fakt": "W październiku 2018 r. ogłoszone w 2015 r. zamrożenie świadczeń nadal obowiązywało i miało trwać do 2019 r. włącznie.",
+      "data": "2018-10-17",
+      "url": "https://www.resolutionfoundation.org/?p=17802",
+      "title": "Despite 'the end of austerity', April promises another deep benefit cut"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-farage-nie-sprobuje-szybko-wrocic": {
+   "person": "jakub-dymek",
+   "thesis": "Nigel Farage w najbliższym czasie nie podejmie kolejnej próby kariery w brytyjskiej polityce.",
+   "outcome": "chybiona",
+   "outcomeNote": "Farage ogłosił rezygnację 8 maja 2015 r., ale już 11 maja ją wycofał i został liderem UKIP, po tym jak zarząd partii ją odrzucił. Miał też poprowadzić jej kampanię przed referendum unijnym.",
+   "outcomeDate": "2015-05-11",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Farage to remain Ukip leader as resignation offer is rejected",
+     "url": "https://www.rte.ie/news/2015/0511/700352-farage"
+    },
+    {
+     "title": "Nigel Farage withdraws his resignation and stays on as UKIP leader",
+     "url": "https://thepinknews.com/2015/05/11/nigel-farage-withdraws-his-resignation-and-stays-on-as-ukip-leader"
+    }
+   ],
+   "prior": 0.15,
+   "priorConfidence": "srednia",
+   "priorContext": "Farage zrezygnował po porażce w okręgu, ale nie wykluczał ponownego ubiegania się o przywództwo, a referendum unijne dawało mu mocny powód, by zostać w grze.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 maja 2015 r. zarząd UKIP jednogłośnie odrzucił rezygnację Farage’a, a on pozostał liderem partii.",
+      "data": "2015-05-11",
+      "url": "https://www.rte.ie/news/2015/0511/700352-farage",
+      "title": "Farage to remain Ukip leader as resignation offer is rejected"
+     },
+     {
+      "fakt": "Zarząd UKIP uznał, że Farage powinien poprowadzić nadchodzącą kampanię referendalną.",
+      "data": "2015-05-11",
+      "url": "https://thepinknews.com/2015/05/11/nigel-farage-withdraws-his-resignation-and-stays-on-as-ukip-leader",
+      "title": "Nigel Farage withdraws his resignation and stays on as UKIP leader"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-lucas-jedyna-poslanka-zielonych": {
+   "person": "jakub-dymek",
+   "thesis": "W nowej Izbie Gmin jedyną przedstawicielką Zielonych będzie ponownie Caroline Lucas.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To opis znanego już wyniku, a nie przewidywanie: wybory odbyły się 7 maja 2015 r., a tekst z 8 maja mówi już o rezygnacjach przegranych liderów. Zieloni rzeczywiście zdobyli jeden mandat, który utrzymała Caroline Lucas.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "2015 United Kingdom general election",
+     "url": "https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "srednia",
+   "priorContext": "W dniu publikacji wyniki wyborów były już znane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wybory odbyły się 7 maja 2015 r., wyniki ogłoszono 8 maja; Zieloni zdobyli jeden mandat (Caroline Lucas, Brighton Pavilion).",
+      "data": "2015-05-08",
+      "url": "https://en.wikipedia.org/wiki/2015_United_Kingdom_general_election",
+      "title": "2015 United Kingdom general election"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-mhairi-black-najmlodsza-od-350-lat": {
+   "person": "jakub-dymek",
+   "thesis": "Obejmując mandat, Mhairi Black będzie najmłodszą osobą w parlamencie w Westminsterze od 350 lat.",
+   "outcome": "chybiona",
+   "outcomeNote": "Black, wybrana w maju 2015 r. w wieku 20 lat, była najmłodszą osobą w Izbie Gmin prawdopodobnie od reformy wyborczej z 1832 r., a nie od 350 lat. W XVIII w. zasiadały w niej osoby młodsze, np. Charles James Fox wybrany w wieku 19 lat.",
+   "outcomeDate": "2015-05-12",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "The youngest MP since…?",
+     "url": "https://historyofparliament.com/2015/05/12/youngest-mp/"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "W dniu po wyborach media powszechnie pisały o najmłodszej osobie w parlamencie od 1667 r., ale twierdzenie to nie było jeszcze sprawdzone przez historyków, choć wiadomo było, że przed 1832 r. zasiadały osoby niepełnoletnie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Historycy parlamentu wskazali, że Charles James Fox został wybrany w wieku 19 lat, więc twierdzenie o najmłodszej osobie od XVII w. jest błędne; prawdopodobnie jest ona najmłodsza od reformy z 1832 r.",
+      "data": "2015-05-12",
+      "url": "https://historyofparliament.com/2015/05/12/youngest-mp/",
+      "title": "The youngest MP since…?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-ukryte-pieniadze-sfinansuja-rezimy-i-przestepcow": {
+   "person": "jakub-dymek",
+   "thesis": "Pieniądze ulokowane w systemie służącym unikaniu podatków posłużą do finansowania reżimów i przestępców.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To ogólna ocena całego systemu rajów podatkowych. Późniejsze przecieki, takie jak Pandora Papers z 2021 r., pokazały dalsze ukrywanie majątków przez polityków, ale nie da się prześledzić, czy pieniądze osób unikających podatków finansują reżimy i przestępców.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "About the Pandora Papers investigation",
+     "url": "https://www.icij.org/investigations/pandora-papers/about-pandora-papers-investigation/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pandora Papers ujawniły ukryte majątki ponad 330 polityków i wysokich urzędników z ponad 90 krajów i terytoriów.",
+      "data": "2021-10-03",
+      "url": "https://www.icij.org/investigations/pandora-papers/about-pandora-papers-investigation/",
+      "title": "About the Pandora Papers investigation"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-bojownicy-daesh-beda-szukac-schronienia": {
+   "person": "jakub-dymek",
+   "thesis": "Po klęsce w Mosulu kilkanaście tysięcy zagranicznych bojowników Daesh zacznie zaraz szukać gdzieś schronienia.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Jesienią 2017 r. część zagranicznych bojowników wydostawała się z Raqqi i przez przemytników przedostawała do Turcji, a według Soufan Center do października 2017 r. co najmniej 5600 osób z 33 krajów wróciło z terenów Daesh do ojczyzn. Wielu innych zginęło lub walczyło dalej, więc zapowiedzianej skali nie da się potwierdzić.",
+   "outcomeDate": "2017",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "5,600 'have returned home' from ISIL-held areas",
+     "url": "https://www.aljazeera.com/amp/news/2017/10/24/5600-have-returned-home-from-isil-held-areas"
+    },
+    {
+     "title": "Isis fighters smuggled out of Raqqa by US, UK and Kurds, BBC claims",
+     "url": "https://www.irishtimes.com/news/world/middle-east/isis-fighters-smuggled-out-of-raqqa-by-us-uk-and-kurds-bbc-claims-1.3293105"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W lipcu 2017 r. po upadku Mosulu spodziewano się rychłej utraty Raqqi i rozproszenia zagranicznych bojowników, choć wielu miało zginąć w walkach.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Co najmniej 5600 osób z 33 krajów wróciło do domu z terenów kontrolowanych przez Daesh (dane z poprzednich dwóch lat); zagranicznych ochotników było ponad 40 tys.",
+      "data": "2017-10-24",
+      "url": "https://www.aljazeera.com/amp/news/2017/10/24/5600-have-returned-home-from-isil-held-areas",
+      "title": "5,600 'have returned home' from ISIL-held areas"
+     },
+     {
+      "fakt": "Według BBC z Raqqi 12 października 2017 r. wyjechał konwój z zagranicznymi bojownikami, a przemytnicy mówili o ożywionym ruchu przez granicę do Turcji",
+      "data": "2017-11-15",
+      "url": "https://www.irishtimes.com/news/world/middle-east/isis-fighters-smuggled-out-of-raqqa-by-us-uk-and-kurds-bbc-claims-1.3293105",
+      "title": "Isis fighters smuggled out of Raqqa by US, UK and Kurds, BBC claims"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że nie wszyscy bojownicy wrócą i zostaną przyjęci w ojczyznach; część wróciła, a część szukała dróg ucieczki, m.in. do Turcji."
+    }
+   }
+  },
+  "jdt-czesc-bojownikow-daesh-nie-wroci-do-kraju": {
+   "person": "jakub-dymek",
+   "thesis": "Po klęsce w Mosulu część zagranicznych bojowników Daesh nie wróci do krajów pochodzenia.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Jeszcze na początku 2026 r. tysiące bojowników Daesh siedziało w więzieniach w Syrii; ponad 5700 przewieziono do Iraku, w tym ponad 980 cudzoziemców spoza krajów arabskich, m.in. z Europy i Azji, których odbiór przez państwa pochodzenia uznawano za mało prawdopodobny.",
+   "outcomeDate": "2026-02-15",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "US says over 5,700 suspected ISIL detainees relocated from Syria to Iraq",
+     "url": "https://www.aljazeera.com/news/2026/2/15/us-says-over-5700-suspected-isil-detainees-relocated-from-syria-to-iraq"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2017 r. państwa europejskie niechętnie przyjmowały powracających, a część bojowników ginęła, trafiała do niewoli lub przenosiła się dalej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Z Syrii do Iraku przewieziono 5704 więźniów Daesh 61 narodowości, w tym ponad 980 cudzoziemców z Europy, Azji, Australii i USA; Irak wzywa państwa do ich odebrania.",
+      "data": "2026-02-15",
+      "url": "https://www.aljazeera.com/news/2026/2/15/us-says-over-5700-suspected-isil-detainees-relocated-from-syria-to-iraq",
+      "title": "US says over 5,700 suspected ISIL detainees relocated from Syria to Iraq"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor przewidywał, że nie wszyscy wrócą i zostaną przyjęci; wiele państw rzeczywiście nie sprowadzało swoich obywateli."
+    }
+   }
+  },
+  "jdt-wojna-z-terroryzmem-po-kalifacie": {
+   "person": "jakub-dymek",
+   "thesis": "Wojna z terroryzmem będzie trwała także po upadku kalifatu Daesh, a pokolenie Amerykanów dorastające po 11 września nadal będzie w niej walczyć.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po upadku kalifatu USA nadal prowadziły działania zbrojne przeciw dżihadystom: w Somalii w 2025 r. wykonały 124 naloty, a do 2 kwietnia 2026 r. kolejnych 49. Na początku 2026 r. wojsko USA przewiozło też ponad 5700 więźniów Daesh z Syrii do Iraku.",
+   "outcomeDate": "2026",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "US carried out nearly 50 strikes in Somalia so far this year",
+     "url": "https://www.militarytimes.com/news/your-military/2026/04/02/us-carried-out-nearly-50-strikes-in-somalia-so-far-this-year/"
+    },
+    {
+     "title": "US says over 5,700 suspected ISIL detainees relocated from Syria to Iraq",
+     "url": "https://www.aljazeera.com/news/2026/2/15/us-says-over-5700-suspected-isil-detainees-relocated-from-syria-to-iraq"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2017 i 2020 r. USA prowadziły operacje w kilku krajach i nic nie zapowiadało ich zupełnego zakończenia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA wykonały w Somalii 124 naloty w 2025 r. i 49 do początku kwietnia 2026 r., wobec 16–18 rocznie w latach 2022–2023.",
+      "data": "2026-04-02",
+      "url": "https://www.militarytimes.com/news/your-military/2026/04/02/us-carried-out-nearly-50-strikes-in-somalia-so-far-this-year/",
+      "title": "US carried out nearly 50 strikes in Somalia so far this year"
+     },
+     {
+      "fakt": "Dowództwo CENTCOM przeniosło od 21 stycznia 2026 r. ponad 5700 bojowników Daesh z Syrii do Iraku.",
+      "data": "2026-02-15",
+      "url": "https://www.aljazeera.com/news/2026/2/15/us-says-over-5700-suspected-isil-detainees-relocated-from-syria-to-iraq",
+      "title": "US says over 5,700 suspected ISIL detainees relocated from Syria to Iraq"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na brak odbudowy państwa i polityczną potrzebę wiecznej wojny; fakty pokazują ciągłość działań zbrojnych, ale nie rozstrzygają o motywach."
+    }
+   }
+  },
+  "jdt-miliard-na-start-inicjatywy-zuckerberga": {
+   "person": "jakub-dymek",
+   "thesis": "Chan Zuckerberg Initiative zostanie początkowo zasilona kwotą miliarda dolarów.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zgłoszenie z grudnia 2015 roku mówiło o sprzedaży lub przekazaniu najwyżej 1 mld dolarów w akcjach rocznie przez trzy lata. Pieniądze płynęły transzami: w sierpniu 2016 roku sprzedano akcje za około 95 mln dolarów, a w samym 2017 roku za około 942,5 mln dolarów, głównie na tę inicjatywę.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Mark Zuckerberg is Giving Away His Money, but With a Twist",
+     "url": "https://fortune.com/2015/12/02/zuckerberg-charity/"
+    },
+    {
+     "title": "Zuckerberg Sells $95 Million In Facebook Stock For Philanthropic Organization",
+     "url": "https://fortune.com/2016/08/19/zuckerberg-stock-philanthropy/"
+    },
+    {
+     "title": "Facebook executives sold $4 billion in stock last year, more than execs at other large tech firms",
+     "url": "https://www.cnbc.com/2018/01/08/facebook-zuckerberg-sandberg-koum-sold-4-billion-of-shares-in-2017.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zuckerberg zobowiązał się przez trzy lata przekazywać nie więcej niż 1 mld dolarów rocznie.",
+      "data": "2015-12-02",
+      "url": "https://fortune.com/2015/12/02/zuckerberg-charity/",
+      "title": "Mark Zuckerberg is Giving Away His Money, but With a Twist"
+     },
+     {
+      "fakt": "Chan Zuckerberg Initiative sprzedała akcje Facebooka za niemal 95 mln dolarów.",
+      "data": "2016-08-19",
+      "url": "https://fortune.com/2016/08/19/zuckerberg-stock-philanthropy/",
+      "title": "Zuckerberg Sells $95 Million In Facebook Stock For Philanthropic Organization"
+     },
+     {
+      "fakt": "W 2017 roku Zuckerberg uzyskał ze sprzedaży akcji około 942,5 mln dolarów, z czego większość zasiliła inicjatywę.",
+      "data": "2017",
+      "url": "https://www.cnbc.com/2018/01/08/facebook-zuckerberg-sandberg-koum-sold-4-billion-of-shares-in-2017.html",
+      "title": "Facebook executives sold $4 billion in stock last year, more than execs at other large tech firms"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-akcje-facebooka-dla-inicjatywy": {
+   "person": "jakub-dymek",
+   "thesis": "Z biegiem lat do Chan Zuckerberg Initiative trafi 99% akcji Facebooka należących do Marka Zuckerberga.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Akcje są przekazywane stopniowo: w 2017 r. Zuckerberg zapowiedział sprzedaż 35–75 mln akcji na filantropię i podtrzymał obietnicę oddania 99% za życia, a w czerwcu 2025 r. spółka CZI Holdings miała około 160 mln akcji Meta. Całości jeszcze nie przekazano, a inne podmioty Zuckerberga nadal mają więcej niż ta spółka.",
+   "outcomeDate": "2025",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Mark Zuckerberg Will Sell Up to $12.8 Billion Worth of Facebook Shares Over the Next 18 Months",
+     "url": "https://fortune.com/2017/09/22/mark-zuckerberg-facebook-shares-sell/"
+    },
+    {
+     "title": "Meta CEO Zuckerberg's Foundation Sells $9.7M in Stock at $700/Share",
+     "url": "https://www.stocktitan.net/sec-filings/META/form-4-meta-platforms-inc-insider-trading-activity-c3ca6fd4907d.html"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "niska",
+   "priorContext": "W grudniu 2015 r. obietnica była świeża i publicznie złożona, ale rozłożona na całe życie, a komentatorzy zwracali uwagę, że spółka LLC daje dużą swobodę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "22 września 2017 r. Zuckerberg zapowiedział sprzedaż 35–75 mln akcji w 18 miesięcy na cele filantropijne; obietnica oddania 99% akcji za życia pozostała w mocy.",
+      "data": "2017-09-22",
+      "url": "https://fortune.com/2017/09/22/mark-zuckerberg-facebook-shares-sell/",
+      "title": "Mark Zuckerberg Will Sell Up to $12.8 Billion Worth of Facebook Shares Over the Next 18 Months"
+     },
+     {
+      "fakt": "Według formularza z czerwca 2025 r. CZI Holdings miała 160 156 987 akcji klasy B, a fundacja CZI nadal sprzedawała akcje Meta.",
+      "data": "2025-06-18",
+      "url": "https://www.stocktitan.net/sec-filings/META/form-4-meta-platforms-inc-insider-trading-activity-c3ca6fd4907d.html",
+      "title": "Meta CEO Zuckerberg's Foundation Sells $9.7M in Stock at $700/Share"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-inicjatywa-zuckerberga-poza-dobroczynnosc": {
+   "person": "jakub-dymek",
+   "thesis": "Działalność Chan Zuckerberg Initiative nie ograniczy się do dobroczynności i obejmie m.in. prywatne inwestycje oraz wpływanie na prawo.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Inicjatywa prowadziła komercyjne inwestycje (np. w czerwcu 2016 r. przewodziła rundzie 24 mln dolarów w firmie Andela), a w 2020 r. angażowała się w referenda w Kalifornii.",
+   "outcomeDate": "2016-06-16",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "This Is Where Mark Zuckerberg's Philanthropy Project Will Be Investing First",
+     "url": "https://fortune.com/2016/06/16/mark-zuckerberg-philanthropy-africa/"
+    },
+    {
+     "title": "Chan Zuckerberg Initiative",
+     "url": "https://en.wikipedia.org/wiki/Chan_Zuckerberg_Initiative"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2015 r. sama inicjatywa zapowiadała finansowanie organizacji non-profit, prywatne inwestycje i udział w debatach o prawie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "CZI przewodziła rundzie finansowania 24 mln dolarów w startupie Andela; jako LLC może inwestować, lobbować i zatrzymywać zyski.",
+      "data": "2016-06-16",
+      "url": "https://fortune.com/2016/06/16/mark-zuckerberg-philanthropy-africa/",
+      "title": "This Is Where Mark Zuckerberg's Philanthropy Project Will Be Investing First"
+     },
+     {
+      "fakt": "W 2020 r. CZI popierała kalifornijską Propozycję 15 i sprzeciwiała się Propozycji 20.",
+      "data": "2020",
+      "url": "https://en.wikipedia.org/wiki/Chan_Zuckerberg_Initiative",
+      "title": "Chan Zuckerberg Initiative"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na formę spółki LLC i zapowiedź inwestycji oraz udziału w debatach o prawie, co potwierdziły późniejsze działania."
+    }
+   }
+  },
+  "jdt-odpis-podatkowy-zuckerberga-300-milionow": {
+   "person": "jakub-dymek",
+   "thesis": "Przekazując początkowo miliard dolarów własnej spółce, Zuckerberg zyska 300 milionów dolarów na odpisie podatkowym.",
+   "outcome": "chybiona",
+   "outcomeNote": "Chan Zuckerberg Initiative to spółka z o.o. (LLC), a nie fundacja, więc samo przeniesienie do niej akcji nie daje odpisu podatkowego. Zuckerberg wyjaśnił to w grudniu 2015 r.; odpis może powstać dopiero, gdy pieniądze lub akcje trafią ze spółki na cele charytatywne.",
+   "outcomeDate": "2015-12-04",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Zuckerberg responds to critics of $45bn Facebook giveaway",
+     "url": "https://www.irishtimes.com/business/technology/zuckerberg-responds-to-critics-of-45bn-facebook-giveaway-1.2454318"
+    },
+    {
+     "title": "Zuckerberg denies that his new organization is a tax dodge",
+     "url": "https://www.engadget.com/2015-12-04-zuckerberg-denies-initiative-is-a-tax-dodge.html"
+    }
+   ],
+   "prior": 0.04,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku grudnia 2015 r. trwał spór o motywy Zuckerberga, ale po jego wyjaśnieniach komentatorzy podatkowi w większości przyznawali, że wpłata do LLC nie daje odpisu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zuckerberg oświadczył, że fundacja dałaby natychmiastową korzyść podatkową, a LLC jej nie daje; przy sprzedaży akcji zostanie zapłacony podatek od zysków kapitałowych.",
+      "data": "2015-12-04",
+      "url": "https://www.irishtimes.com/business/technology/zuckerberg-responds-to-critics-of-45bn-facebook-giveaway-1.2454318",
+      "title": "Zuckerberg responds to critics of $45bn Facebook giveaway"
+     },
+     {
+      "fakt": "Przeniesienie akcji do Chan Zuckerberg Initiative jako LLC nie daje parze odliczenia podatkowego.",
+      "data": "2015-12-04",
+      "url": "https://www.engadget.com/2015-12-04-zuckerberg-denies-initiative-is-a-tax-dodge.html",
+      "title": "Zuckerberg denies that his new organization is a tax dodge"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał przekazanie akcji własnej firmie za podstawę odpisu, tymczasem wpłata do własnej LLC go nie daje."
+    }
+   }
+  },
+  "jdt-materialy-o-torturach-cia-niejawne": {
+   "person": "jakub-dymek",
+   "thesis": "Większość z niemal siedmiu tysięcy stron materiałów o programie tortur CIA prawdopodobnie pozostanie niedostępna publicznie, dopóki nie zostaną odtajnione lub nie opublikuje ich WikiLeaks.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Pełny raport liczący ok. 6700 stron nie został opublikowany. W 2016 r. trafił z ograniczonym dostępem do dokumentów prezydenckich Obamy, a w czerwcu 2024 r. sąd apelacyjny odmówił jego ujawnienia.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Obama Will Preserve Senate Torture Report in His Presidential Library",
+     "url": "https://theintercept.com/2016/12/12/obama-will-preserve-senate-torture-report-in-his-presidential-library/"
+    },
+    {
+     "title": "DC Circuit keeps 9/11 CIA torture report classified",
+     "url": "https://www.courthousenews.com/dc-circuit-keeps-9-11-cia-torture-report-classified/"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2015 r., po publikacji jedynie streszczenia, republikanie przejmujący komisję byli przeciwni ujawnieniu pełnego raportu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2016 r. Biały Dom zapowiedział zachowanie raportu w dokumentach Obamy z 12-letnim ograniczeniem dostępu; raport pozostał tajny.",
+      "data": "2016-12-12",
+      "url": "https://theintercept.com/2016/12/12/obama-will-preserve-senate-torture-report-in-his-presidential-library/",
+      "title": "Obama Will Preserve Senate Torture Report in His Presidential Library"
+     },
+     {
+      "fakt": "18 czerwca 2024 r. sąd apelacyjny w Waszyngtonie orzekł, że liczący 6700 stron raport pozostaje na razie tajny.",
+      "data": "2024-06-18",
+      "url": "https://www.courthousenews.com/dc-circuit-keeps-9-11-cia-torture-report-classified/",
+      "title": "DC Circuit keeps 9/11 CIA torture report classified"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał klauzulę tajności jako przeszkodę i to ona, potwierdzana kolejnymi decyzjami, blokuje dostęp."
+    }
+   }
+  },
+  "jdt-pieniadze-cia-dla-polski-nieznane": {
+   "person": "jakub-dymek",
+   "thesis": "Jeśli nikt nie będzie pytał o pieniądze przekazane Polsce w związku z tajnym ośrodkiem CIA, ich przeznaczenie pozostanie nieznane opinii publicznej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zakładała, że nikt nie będzie pytał, tymczasem sprawa więzienia CIA była dalej badana: w kwietniu 2016 r. główne śledztwo prokuratury w Krakowie nadal trwało.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Krakowska prokuratura umorzyła jeden z wątków śledztwa w sprawie więzień CIA",
+     "url": "https://www.radiokrakow.pl/aktualnosci/krakowska-prokuratura-umorzyla-jeden-z-watkow-sledztwa-w-sprawie-wiezien-cia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W kwietniu 2016 r. umorzono jeden z wątków krakowskiego śledztwa w sprawie więzień CIA, a główne postępowanie nadal trwało.",
+      "data": "2016-04-25",
+      "url": "https://www.radiokrakow.pl/aktualnosci/krakowska-prokuratura-umorzyla-jeden-z-watkow-sledztwa-w-sprawie-wiezien-cia",
+      "title": "Krakowska prokuratura umorzyła jeden z wątków śledztwa w sprawie więzień CIA"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-zarzut-manipulacji-wobec-badania-nber": {
+   "person": "jakub-dymek",
+   "thesis": "Ustalenie badaczy NBER, że fałszywe wiadomości sprzyjające Trumpowi były liczniejsze i szerzej udostępniane, też zostanie uznane za manipulację.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Nie da się sprawdzić, czy ktoś uznał to ustalenie za manipulację w sposób, który coś by znaczył: autor nie wskazał, kto miałby to zrobić, a nie znalazłem głośnych zarzutów tego rodzaju. To raczej ironiczna uwaga niż zapowiedź konkretnego zdarzenia.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W styczniu 2017 roku termin „fake news” był już przedmiotem ostrego sporu politycznego.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jdt-swiadczenia-dla-polakow-w-brytanii": {
+   "person": "jakub-dymek",
+   "thesis": "Według warunków wynegocjowanych przez Camerona Polacy już mieszkający w Wielkiej Brytanii mają zachować świadczenia, a kolejni imigranci nie mają na nie liczyć.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Porozumienie Camerona z lutego 2016 r. miało wygasnąć w razie głosowania za wyjściem z UE, a referendum z czerwca 2016 r. to przesądziło jeszcze przed tą wypowiedzią. Opisane ograniczenia nie weszły więc w życie i nie ma czego rozliczać.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "PM Commons statement on EU reform and referendum: 22 February 2016",
+     "url": "https://www.gov.uk/government/speeches/pm-commons-statement-on-eu-reform-and-referendum-22-february-2016"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W listopadzie 2016 r. było już po referendum, więc porozumienie z lutego 2016 r. uznawano za nieobowiązujące.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Cameron zapowiedział w Izbie Gmin, że nowe zabezpieczenia wygasną, jeśli Wielka Brytania opuści UE",
+      "data": "2016-02-22",
+      "url": "https://www.gov.uk/government/speeches/pm-commons-statement-on-eu-reform-and-referendum-22-february-2016",
+      "title": "PM Commons statement on EU reform and referendum: 22 February 2016"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-trump-kontra-clinton-w-wyborach": {
+   "person": "jakub-dymek",
+   "thesis": "Donald Trump i Hillary Clinton prawdopodobnie zmierzą się w wyborach prezydenckich w USA w 2016 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Oboje zostali kandydatami swoich partii i 8 listopada 2016 r. zmierzyli się w wyborach, które wygrał Trump (304 głosy elektorskie do 227).",
+   "outcomeDate": "2016-11-08",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "2016 United States presidential election",
+     "url": "https://en.wikipedia.org/wiki/2016_United_States_presidential_election"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lipcu 2016 r. Trump i Clinton mieli już zapewnioną większość delegatów i czekały ich tylko konwencje.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "8 listopada 2016 r. kandydatami byli Donald Trump i Hillary Clinton; Trump zdobył 304 głosy elektorskie, Clinton 227.",
+      "data": "2016-11-08",
+      "url": "https://en.wikipedia.org/wiki/2016_United_States_presidential_election",
+      "title": "2016 United States presidential election"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-historyczne-analogie-w-sporze-o-ekspertow": {
+   "person": "jakub-dymek",
+   "thesis": "Jeśli takie porównania jeszcze się nie pojawiły, w sporze o odrzucanie ekspertów wkrótce padną ostrzeżenia odwołujące się do rewolucji kulturalnej, bolszewizmu, rządów analfabetów lub łysenkizmu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź była warunkowa, a takie porównania już padały przed jej publikacją: 29 czerwca 2016 r. komentarz amerykańskiego think tanku CFR o Brexicie i lekceważeniu ekspertów przywołał Lenina, Mao i Pol Pota. Późniejsze ostrzeżenia, np. przed łysenkizmem w 2017 r., nie mówią więc nic o trafności zapowiedzi.",
+   "outcomeDate": null,
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "Brexit, Experts, and Trump: Is Policy Expertise Still Relevant in a Populist Age?",
+     "url": "https://www.cfr.org/articles/brexit-experts-and-trump-policy-expertise-still-relevant-populist-age"
+    },
+    {
+     "title": "When political fantasy trumps scientific fact",
+     "url": "https://mahb.stanford.edu/?p=24131"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "Po referendum w sprawie Brexitu spór o rolę ekspertów był bardzo głośny i historyczne analogie już się pojawiały.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "29 czerwca 2016 r., przed prognozą, komentarz CFR o Brexicie i ekspertach zestawił lekceważenie fachowej wiedzy z Leninem, Mao i Pol Potem.",
+      "data": "2016-06-29",
+      "url": "https://www.cfr.org/articles/brexit-experts-and-trump-policy-expertise-still-relevant-populist-age",
+      "title": "Brexit, Experts, and Trump: Is Policy Expertise Still Relevant in a Populist Age?"
+     },
+     {
+      "fakt": "25 kwietnia 2017 r. Julian Cribb porównał podejście władz USA i Australii do nauki z łysenkizmem.",
+      "data": "2017-04-25",
+      "url": "https://mahb.stanford.edu/?p=24131",
+      "title": "When political fantasy trumps scientific fact"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-rekordowo-niskie-oceny-trumpa-i-clinton": {
+   "person": "jakub-dymek",
+   "thesis": "Do końca kampanii oceny Trumpa i Clinton spadną na nowe, rekordowo niskie poziomy.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Pod koniec października 2016 r. Clinton miała w sondażu ABC News/„Washington Post” rekordowe 60% ocen negatywnych, a w ostatnim badaniu Gallupa Trump miał 61% ocen negatywnych, najgorszy wynik w historii tych pomiarów. Trump miał jednak w 2016 r. wcześniej jeszcze słabsze notowania (27% ocen pozytywnych w kwietniu), więc jego własnego dna nie przebił.",
+   "outcomeDate": "2016-11",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Poll: Clinton Unpopularity at New High, on Par With Trump",
+     "url": "https://abc30.com/news/poll-clinton-unpopularity-at-new-high-on-par-with-trump-/1492351/"
+    },
+    {
+     "title": "Latest Election Poll Finds Nation Divided, Everyone Disgusted",
+     "url": "https://www.commondreams.org/news/2016/11/04/latest-election-poll-finds-nation-divided-everyone-disgusted"
+    },
+    {
+     "title": "Trump and Clinton Finish With Historically Poor Images",
+     "url": "https://news.gallup.com/poll/197231/trump-clinton-finish-historically-poor-images.aspx"
+    },
+    {
+     "title": "Clinton, Trump Favorable Ratings Remain Deflated",
+     "url": "https://news.gallup.com/poll/195374/clinton-trump-favorable-ratings-remain-deflated.aspx"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "niska",
+   "priorContext": "We wrześniu 2016 r. oboje mieli już wyjątkowo złe notowania, więc dalsze pogorszenie u obojga naraz nie było oczywiste.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pod koniec sierpnia 2016 r. w sondażu ABC News/„Washington Post” Clinton źle oceniało 56% dorosłych, a Trumpa 63%.",
+      "data": "2016-08-31",
+      "url": "https://abc30.com/news/poll-clinton-unpopularity-at-new-high-on-par-with-trump-/1492351/",
+      "title": "Poll: Clinton Unpopularity at New High, on Par With Trump"
+     },
+     {
+      "fakt": "Na przełomie października i listopada Clinton miała w tym sondażu rekordowe 60% ocen negatywnych.",
+      "data": "2016-11-04",
+      "url": "https://www.commondreams.org/news/2016/11/04/latest-election-poll-finds-nation-divided-everyone-disgusted",
+      "title": "Latest Election Poll Finds Nation Divided, Everyone Disgusted"
+     },
+     {
+      "fakt": "W badaniu z 2–5 listopada Trumpa źle oceniało 61% badanych (najgorzej od 1956 r.), a Clinton 52% (drugi najgorszy wynik).",
+      "data": "2016-11-07",
+      "url": "https://news.gallup.com/poll/197231/trump-clinton-finish-historically-poor-images.aspx",
+      "title": "Trump and Clinton Finish With Historically Poor Images"
+     },
+     {
+      "fakt": "Najniższy odsetek ocen pozytywnych Trumpa w 2016 r. przed wrześniem wyniósł 27% (kwiecień), a Clinton 37%.",
+      "data": "2016-09-07",
+      "url": "https://news.gallup.com/poll/195374/clinton-trump-favorable-ratings-remain-deflated.aspx",
+      "title": "Clinton, Trump Favorable Ratings Remain Deflated"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-atenski-oboz-przystankiem-hazarow": {
+   "person": "jakub-dymek",
+   "thesis": "Dla hazarskich uchodźców obóz w ateńskim parku będzie tylko przystankiem: ruszą dalej przez Saloniki ku granicy i na północ Europy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W sierpniu 2015 r. większość przybywających do Grecji nie zamierzała tam zostać. Tysiące ludzi, w tym wielu Afgańczyków, przechodziły z Grecji do Macedonii i dalej do Serbii, a park Pedion tou Areos w połowie sierpnia opróżniono. Dane nie pozwalają śledzić losów konkretnych osób z parku.",
+   "outcomeDate": "2015-08-25",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Treat refugees humanely, work together, says UNHCR, as thousands continue heading into the Western Balkans from Greece",
+     "url": "https://data.unhcr.org/es/news/12806"
+    },
+    {
+     "title": "Afghan refugees find safety and shelter in Athens park",
+     "url": "https://www.aljazeera.com/indepth/inpictures/2015/08/afghan-refugees-find-safety-shelter-athens-park-150807093239766.html"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2015 r. szlak bałkański był w pełnym ruchu i niemal wszyscy przybywający do Grecji jechali dalej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "25 sierpnia 2015 r. UNHCR informowała o tysiącach ludzi, w dużej części z Syrii i Afganistanu, przechodzących z Grecji przez Macedonię do Serbii.",
+      "data": "2015-08-25",
+      "url": "https://data.unhcr.org/es/news/12806",
+      "title": "Treat refugees humanely, work together, says UNHCR, as thousands continue heading into the Western Balkans from Greece"
+     },
+     {
+      "fakt": "Według relacji z parku w Atenach większość uchodźców przybywających do Grecji chciała ruszać dalej na północ, a odchodzących zastępowali nowi.",
+      "data": "2015-08",
+      "url": "https://www.aljazeera.com/indepth/inpictures/2015/08/afghan-refugees-find-safety-shelter-athens-park-150807093239766.html",
+      "title": "Afghan refugees find safety and shelter in Athens park"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał, że celem są Niemcy, Holandia i Szwecja, a nie Grecja, i ruch ludzi na północ to potwierdza."
+    }
+   }
+  },
+  "jdt-hiszpania-tlumaczy-przemoc-policji": {
+   "person": "jakub-dymek",
+   "thesis": "Rząd Hiszpanii będzie musiał publicznie tłumaczyć się z użycia przez policję pałek wobec uczestników referendum w Katalonii, w tym starszych kobiet.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Już 6 października 2017 roku przedstawiciel rządu w Katalonii Enric Millo przeprosił za działania policji, a 22 października minister spraw zagranicznych Alfonso Dastis bronił ich w wywiadzie dla BBC, przekonując, że część zdjęć jest fałszywa.",
+   "outcomeDate": "2017-10-22",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Spain apologizes, tone softens in Catalonia independence crisis",
+     "url": "https://www.cnbc.com/2017/10/06/spain-apologizes-for-catalonia-police-crackdown-as-tone-softens-in-independence-crisis.html"
+    },
+    {
+     "title": "Spanish minister causes surprise at BBC with claim that police brutality was \"fake news\"",
+     "url": "https://www.elnacional.cat/en/politics/spanish-minister-tells-bbc-that-many-police-brutality-images-were-fake-news_204681_102.html"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "2 października 2017 roku nagrania policji bijącej głosujących obiegały już światowe media, więc pytania do rządu były niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Enric Millo, przedstawiciel rządu Hiszpanii w Katalonii, przeprosił za interwencję policji podczas referendum.",
+      "data": "2017-10-06",
+      "url": "https://www.cnbc.com/2017/10/06/spain-apologizes-for-catalonia-police-crackdown-as-tone-softens-in-independence-crisis.html",
+      "title": "Spain apologizes, tone softens in Catalonia independence crisis"
+     },
+     {
+      "fakt": "Minister Dastis w BBC tłumaczył przemoc policji: część zdjęć miała być fałszywa, a użycie siły sprowokowane.",
+      "data": "2017-10-22",
+      "url": "https://www.elnacional.cat/en/politics/spanish-minister-tells-bbc-that-many-police-brutality-images-were-fake-news_204681_102.html",
+      "title": "Spanish minister causes surprise at BBC with claim that police brutality was \"fake news\""
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że przemoc policji przyciągnie uwagę i postawi Madryt w defensywie, i rząd rzeczywiście musiał się z niej tłumaczyć."
+    }
+   }
+  },
+  "jdt-hiszpania-szuka-protektora-integralnosci": {
+   "person": "jakub-dymek",
+   "thesis": "Hiszpania będzie musiała szukać w Brukseli lub Waszyngtonie pośrednika albo protektora, który poprze jej integralność terytorialną.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W październiku 2017 r. Madryt zabiegał o poparcie w Europie: premier Rajoy po szczycie w Brukseli mówił o wsparciu unijnych przywódców, a szef MSZ Dastis spotkał się w Strasburgu z liderami Parlamentu Europejskiego i wiceszefem Komisji. Mediacji Hiszpania nie chciała, szukała politycznego poparcia i je dostała.",
+   "outcomeDate": "2017-10",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "\"The Euro must move towards fiscal union, with a common Budget, a Finance Minister and Eurobonds\", says Mariano Rajoy",
+     "url": "https://lamoncloa.gob.es/lang/en/presidente/news/Paginas/2017/20171020_rajoy_brussels.aspx"
+    },
+    {
+     "title": "Los grupos de la Eurocámara rechazan la secesión catalana tras reunirse con Dastis",
+     "url": "https://thediplomatinspain.com/2017/10/25/los-grupos-de-la-eurocamara-rechazan-la-secesion-catalana-tras-reunirse-con-dastis"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "niska",
+   "priorContext": "Po referendum z 1 października 2017 r. spodziewano się, że Madryt będzie pilnował poparcia UE i USA, ale odrzuci zewnętrzną mediację.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "20 października 2017 r. Rajoy po szczycie w Brukseli powiedział, że przywódcy UE popierają stanowisko Hiszpanii w sprawie Katalonii.",
+      "data": "2017-10-20",
+      "url": "https://lamoncloa.gob.es/lang/en/presidente/news/Paginas/2017/20171020_rajoy_brussels.aspx",
+      "title": "\"The Euro must move towards fiscal union, with a common Budget, a Finance Minister and Eurobonds\", says Mariano Rajoy"
+     },
+     {
+      "fakt": "W październiku 2017 r. minister Dastis spotkał się w Strasburgu z liderami grup politycznych PE, Antonio Tajanim i Fransem Timmermansem.",
+      "data": "2017-10-25",
+      "url": "https://thediplomatinspain.com/2017/10/25/los-grupos-de-la-eurocamara-rechazan-la-secesion-catalana-tras-reunirse-con-dastis",
+      "title": "Los grupos de la Eurocámara rechazan la secesión catalana tras reunirse con Dastis"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-los-przeciwnikow-panstwa-wyznaniowego": {
+   "person": "jakub-dymek",
+   "thesis": "Zanim w północnym Iraku powstanie sunnickie państwo wyznaniowe, przeciwnicy jego rządów trafią do obozów dla uchodźców lub zginą.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Takie państwo jako trwała, stabilizująca władza nie powstało: Irak ogłosił odbicie Mosulu w lipcu 2017 r. Zapowiedź opierała się na warunku, który się nie spełnił, choć pod rządami ISIS wielu mieszkańców rzeczywiście zginęło lub uciekło.",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Mosul Has Been Liberated From ISIS Control, Iraq's Prime Minister Says",
+     "url": "https://www.npr.org/sections/thetwo-way/2017/07/09/536307429/mosul-has-been-liberated-from-isis-control-iraqs-prime-minister-says"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Premier Iraku ogłosił wyzwolenie Mosulu z rąk Państwa Islamskiego.",
+      "data": "2017-07-09",
+      "url": "https://www.npr.org/sections/thetwo-way/2017/07/09/536307429/mosul-has-been-liberated-from-isis-control-iraqs-prime-minister-says",
+      "title": "Mosul Has Been Liberated From ISIS Control, Iraq's Prime Minister Says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-operacja-przeciw-isis-jak-afganistan": {
+   "person": "jakub-dymek",
+   "thesis": "Operacja USA przeciwko ISIS będzie przypominać interwencję w Afganistanie: z miejscowymi sojusznikami, atakami z powietrza i bez dużych wojsk lądowych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Koalicja pod wodzą USA prowadziła od 2014 roku kampanię lotniczą i opierała walki na ziemi na siłach irackich, Peszmergach i Syryjskich Siłach Demokratycznych, bez dużej amerykańskiej inwazji lądowej. ISIS straciło terytorium w Iraku w grudniu 2017, a w Syrii w marcu 2019 roku.",
+   "outcomeDate": "2019-03-23",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "War against the Islamic State - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/War_against_the_Islamic_State"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "Dzień wcześniej Obama ogłosił strategię nalotów i wsparcia lokalnych sił bez amerykańskich wojsk bojowych na ziemi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA prowadziły naloty i opierały się na lokalnych siłach zamiast dużych własnych wojsk; 23 marca 2019 roku ISIS straciło ostatnie terytorium w Syrii.",
+      "data": "2019-03-23",
+      "url": "https://en.wikipedia.org/wiki/War_against_the_Islamic_State",
+      "title": "War against the Islamic State - Wikipedia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał niechęć do wysyłania wojsk lądowych i koszty po stronie USA, co rzeczywiście ukształtowało kampanię."
+    }
+   }
+  },
+  "jdt-drony-i-operacje-specjalne-przeciw-isis": {
+   "person": "jakub-dymek",
+   "thesis": "Operacja przeciwko ISIS będzie wojną prowadzoną dronami, licznymi bombardowaniami, operacjami specjalnymi i w cyberprzestrzeni.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Koalicja od 2014 r. do początku 2021 r. przeprowadziła 34 966 nalotów, a od końca 2016 r. amerykańskie Cyber Command prowadziło przeciw ISIS operację „Glowing Symphony” w sieci.",
+   "outcomeDate": "2016",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Operation Inherent Resolve Reports Uptick in Strikes on ISIS",
+     "url": "https://www.airandspaceforces.com/operation-inherent-resolve-reports-uptick-in-strikes-on-isis/"
+    },
+    {
+     "title": "Joint Task Force ARES and Operation GLOWING SYMPHONY: Cyber Command's Internet War Against ISIL",
+     "url": "https://nsarchive.gwu.edu/briefing-book/cyber-vault/2018-08-13/joint-task-force-ares-operation-glowing-symphony-cyber-commands-internet-war-against-isil"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "We wrześniu 2014 r. Obama ogłosił strategię nalotów bez wysyłania wojsk lądowych do walki, a naloty w Iraku już trwały.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od 2014 r. koalicja przeprowadziła przeciwko ISIS 34 966 nalotów.",
+      "data": "2021-02-04",
+      "url": "https://www.airandspaceforces.com/operation-inherent-resolve-reports-uptick-in-strikes-on-isis/",
+      "title": "Operation Inherent Resolve Reports Uptick in Strikes on ISIS"
+     },
+     {
+      "fakt": "Pod koniec 2016 r. zatwierdzono operację „Glowing Symphony”: cyberataki na sieci i komputery ISIS.",
+      "data": "2018-08-13",
+      "url": "https://nsarchive.gwu.edu/briefing-book/cyber-vault/2018-08-13/joint-task-force-ares-operation-glowing-symphony-cyber-commands-internet-war-against-isil",
+      "title": "Joint Task Force ARES and Operation GLOWING SYMPHONY: Cyber Command's Internet War Against ISIL"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał, że politycy wykluczają wojska lądowe, więc walka oprze się na środkach zdalnych i specjalnych; kampania opierała się głównie na lotnictwie i lokalnych siłach."
+    }
+   }
+  },
+  "jdt-amerykanie-walcza-z-lokalnymi-strukturami": {
+   "person": "jakub-dymek",
+   "thesis": "W trakcie operacji przeciwko ISIS Amerykanie będą walczyć z niemal wszystkimi miejscowymi strukturami plemiennymi, wojskowymi, religijnymi i parapaństwowymi, które napotkają.",
+   "outcome": "chybiona",
+   "outcomeNote": "Amerykanie nie walczyli z niemal wszystkimi lokalnymi siłami. Przeciw ISIS działali razem z partnerami: szkolili część sunnickich plemion w Iraku, a w Syrii wspierali Syryjskie Siły Demokratyczne pod przywództwem Kurdów, które 23 marca 2019 r. ogłosiły zwycięstwo nad kalifatem.",
+   "outcomeDate": "2019-03-23",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Sunni tribesmen trained to fight ISIL in Iraq",
+     "url": "https://www.aljazeera.com/news/2015/1/15/sunni-tribesmen-trained-to-fight-isil-in-iraq"
+    },
+    {
+     "title": "U.S.-backed Syrian force declares victory over Islamic State",
+     "url": "https://www.pbs.org/newshour/world/us-backed-syrian-force-declares-victory-over-islamic-state"
+    }
+   ],
+   "prior": 0.08,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2014 r. Obama ogłosił strategię nalotów oraz wsparcia irackiej armii, Kurdów i syryjskich rebeliantów, bez dużych wojsk lądowych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku 2015 r. USA szkoliły część sunnickich bojowników plemiennych w Iraku do odbijania terenów z rąk ISIS.",
+      "data": "2015-01-15",
+      "url": "https://www.aljazeera.com/news/2015/1/15/sunni-tribesmen-trained-to-fight-isil-in-iraq",
+      "title": "Sunni tribesmen trained to fight ISIL in Iraq"
+     },
+     {
+      "fakt": "23 marca 2019 r. wspierane przez USA Syryjskie Siły Demokratyczne ogłosiły zwycięstwo nad Państwem Islamskim.",
+      "data": "2019-03-23",
+      "url": "https://www.pbs.org/newshour/world/us-backed-syrian-force-declares-victory-over-islamic-state",
+      "title": "U.S.-backed Syrian force declares victory over Islamic State"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że brak wojsk lądowych i celu politycznego wciągnie USA w walkę ze wszystkimi; tymczasem USA walczyły rękami miejscowych sojuszników."
+    }
+   }
+  },
+  "jdt-dziennikarz-zatrzymany-przepisami-antyterrorystycznymi": {
+   "person": "jakub-dymek",
+   "thesis": "W Wielkiej Brytanii dziennikarz przewożący ważne informacje może zostać zatrzymany i potraktowany jak terrorysta na podstawie przepisów antyterrorystycznych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do takich zatrzymań dochodziło także później: w maju 2023 r. dziennikarza Kita Klarenberga zatrzymano na lotnisku Luton na podstawie ustawy z 2019 r. o zwalczaniu terroryzmu i bezpieczeństwie granic, a 24 sierpnia 2023 r. reportera Matta Broomfielda trzymano tam około pięciu godzin na podstawie ustawy o terroryzmie i zabrano mu sprzęt.",
+   "outcomeDate": "2023",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "NUJ backs freelance detained for 5 hours",
+     "url": "https://www.londonfreelance.org/fl/2310arrest.html"
+    },
+    {
+     "title": "British Counter-Terrorism Police Detain And Interrogate British Journalist At Airport",
+     "url": "https://thedissenter.org/british-counter-terrorism-police-question-journalist/"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2013 r. Miranda był już zatrzymany na Heathrow na podstawie przepisów antyterrorystycznych, a rząd bronił tej decyzji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 sierpnia 2023 r. policja antyterrorystyczna zatrzymała na Luton dziennikarza Matta Broomfielda na około pięć godzin na podstawie Schedule 7 ustawy o terroryzmie i zabrała mu telefon, laptop i czytnik.",
+      "data": "2023-10-07",
+      "url": "https://www.londonfreelance.org/fl/2310arrest.html",
+      "title": "NUJ backs freelance detained for 5 hours"
+     },
+     {
+      "fakt": "W maju 2023 r. dziennikarza Kita Klarenberga zatrzymano na Luton na podstawie Schedule 3 ustawy Counter-Terrorism and Border Security Act 2019.",
+      "data": "2023-05-31",
+      "url": "https://thedissenter.org/british-counter-terrorism-police-question-journalist/",
+      "title": "British Counter-Terrorism Police Detain And Interrogate British Journalist At Airport"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Wskazano na szeroką interpretację przepisów ujawnioną w sprawie Mirandy, a późniejsze zatrzymania pokazały, że uprawnienia nadal obejmują dziennikarzy."
+    }
+   }
+  },
+  "jdt-spory-po-wyroku-carnajewa": {
+   "person": "jakub-dymek",
+   "thesis": "Skazanie Dżochara Carnajewa na śmierć nie zakończy prawnych i politycznych sporów wokół jego sprawy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po wyroku z 2015 r. spór ciągnął się latami: sąd apelacyjny uchylił karę śmierci, w 2022 r. przywrócił ją Sąd Najwyższy, a w 2024 r. sprawa wróciła do sądu niższej instancji z powodu zarzutów o stronniczość dwojga przysięgłych. Dopiero w grudniu 2026 r. sędzia uznał, że wyrok pozostaje w mocy.",
+   "outcomeDate": "2026-12-12",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Boston bomber's death sentence stands after judge finds no disqualifying juror bias",
+     "url": "https://wbur.org/news/2026/12/12/boston-bombers-death-sentence-stands-after-judge-finds-no-disqualifying-juror-bias"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2015 r. było jasne, że wyrok śmierci w sprawach federalnych pociąga za sobą wieloletnie apelacje.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. sędzia George O'Toole odrzucił zarzuty stronniczości dwojga przysięgłych; wcześniej Sąd Najwyższy w 2022 r. przywrócił karę śmierci, a w 2024 r. sąd apelacyjny nakazał zbadać te zarzuty.",
+      "data": "2026-12-12",
+      "url": "https://wbur.org/news/2026/12/12/boston-bombers-death-sentence-stands-after-judge-finds-no-disqualifying-juror-bias",
+      "title": "Boston bomber's death sentence stands after judge finds no disqualifying juror bias"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał m.in. na brak kary śmierci w Massachusetts i napięcia wokół sprawy, a spór prawny toczył się głównie wokół doboru przysięgłych."
+    }
+   }
+  },
+  "jdt-egzekucja-carnajewa-poza-massachusetts": {
+   "person": "jakub-dymek",
+   "thesis": "Jeśli Carnajew zostanie skazany na śmierć, wyrok trzeba będzie wykonać poza Massachusetts, na przykład w Utah lub Teksasie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Wyrok śmierci przywrócił w 2022 r. Sąd Najwyższy i w grudniu 2026 r. nadal obowiązuje, ale nie został wykonany, więc miejsca egzekucji nie da się sprawdzić na faktach. Prawo federalne przewiduje, że gdy stan nie ma kary śmierci, sąd wyznacza inny stan, według którego przepisów wykonuje się wyrok.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Judge rejects Boston marathon bomber's juror bias challenge",
+     "url": "https://www.ktvu.com/news/judge-rejects-boston-marathon-bombers-juror-bias-challenge"
+    },
+    {
+     "title": "18 U.S. Code § 3596 - Implementation of a sentence of death",
+     "url": "https://www.law.cornell.edu/uscode/text/18/3596"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sędzia odrzucił zarzut stronniczości przysięgłych; wyrok śmierci na Carnajewie pozostaje w mocy.",
+      "data": "2026-12-14",
+      "url": "https://www.ktvu.com/news/judge-rejects-boston-marathon-bombers-juror-bias-challenge",
+      "title": "Judge rejects Boston marathon bomber's juror bias challenge"
+     },
+     {
+      "fakt": "Gdy stan, w którym zapadł wyrok, nie przewiduje kary śmierci, sąd federalny wyznacza inny stan, a wyrok wykonuje się według jego prawa.",
+      "data": "2026",
+      "url": "https://www.law.cornell.edu/uscode/text/18/3596",
+      "title": "18 U.S. Code § 3596 - Implementation of a sentence of death"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-cztery-kolejne-debaty-demokratow": {
+   "person": "jakub-dymek",
+   "thesis": "W dalszej części prawyborów Demokratów w 2016 r. odbędą się jeszcze cztery debaty, o które prosiła Clinton.",
+   "outcome": "chybiona",
+   "outcomeNote": "3 lutego 2016 r. uzgodniono cztery dodatkowe debaty: w New Hampshire, we Flint oraz po jednej w kwietniu i maju. Trzy się odbyły, ale majową, planowaną w Kalifornii, odwołano, bo Clinton odmówiła udziału.",
+   "outcomeDate": "2016-05",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Democratic Party Agrees to Schedule More Debates",
+     "url": "https://fortune.com/2016/02/03/democratic-party-agrees-to-schedule-more-debates/"
+    },
+    {
+     "title": "2016 Democratic Party presidential debates and forums",
+     "url": "https://en.wikipedia.org/wiki/2016_Democratic_Party_presidential_debates_and_forums"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku lutego 2016 r. sztaby właśnie uzgodniły cztery dodatkowe debaty, choć termin i udział w ostatniej nie były pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Cztery dodatkowe debaty zatwierdzone przez władze partii to: 4 lutego w New Hampshire, w marcu we Flint oraz w kwietniu i maju.",
+      "data": "2016-02-03",
+      "url": "https://fortune.com/2016/02/03/democratic-party-agrees-to-schedule-more-debates/",
+      "title": "Democratic Party Agrees to Schedule More Debates"
+     },
+     {
+      "fakt": "Debaty po 4 lutego odbyły się 11 lutego, 6 i 9 marca oraz 14 kwietnia; majową debatę w Kalifornii odwołano po odmowie Clinton.",
+      "data": "2016",
+      "url": "https://en.wikipedia.org/wiki/2016_Democratic_Party_presidential_debates_and_forums",
+      "title": "2016 Democratic Party presidential debates and forums"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor opierał się na tym, że Clinton sama prosiła o te debaty, a to ona wycofała się z ostatniej."
+    }
+   }
+  },
+  "jdt-proces-karny-barretta-browna": {
+   "person": "jakub-dymek",
+   "thesis": "Barretta Browna czeka proces karny w USA.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Sprawa karna Browna zakończyła się w sądzie federalnym: w kwietniu 2014 r. przyznał się w ramach ugody do trzech czynów, a 22 stycznia 2015 r. dostał 63 miesiące więzienia. Pełnej rozprawy z ławą przysięgłych dzięki ugodzie nie było.",
+   "outcomeDate": "2015-01-22",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "EFF Statement on Barrett Brown Sentencing",
+     "url": "https://www.eff.org/deeplinks/2015/01/eff-statement-barrett-brown-sentencing"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "We wrześniu 2013 r. Brown od roku siedział w areszcie z kilkoma aktami oskarżenia, więc postępowanie karne było praktycznie pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po ugodzie z kwietnia 2014 r. sąd 22 stycznia 2015 r. skazał Browna na 63 miesiące więzienia i 890 tys. dolarów odszkodowania.",
+      "data": "2015-01-22",
+      "url": "https://www.eff.org/deeplinks/2015/01/eff-statement-barrett-brown-sentencing",
+      "title": "EFF Statement on Barrett Brown Sentencing"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-agencje-przedstawia-browna-jako-terroryste": {
+   "person": "jakub-dymek",
+   "thesis": "Publiczne i prywatne agencje bezpieczeństwa wykorzystają zarzuty wobec Barretta Browna, by przedstawić go jako rodzimego terrorystę i odsunąć na dalszy plan postulaty jawności.",
+   "outcome": "chybiona",
+   "outcomeNote": "W marcu 2014 r. rząd wycofał jedenaście zarzutów związanych z linkowaniem do wykradzionych danych, a 22 stycznia 2015 r. Brown dostał 63 miesiące więzienia. Prokuratura przedstawiała go wtedy jako przestępcę udającego dziennikarza, nie jako terrorystę.",
+   "outcomeDate": "2015-01-22",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Barrett Brown Sentenced to Five Years, Vows to Keep Investigating Government Wrongdoing",
+     "url": "https://theintercept.com/2015/01/22/barrett-brown-sentenced-five-years-vows-keep-investigating-government-wrongdoing/"
+    },
+    {
+     "title": "EFF Statement on Barrett Brown Sentencing",
+     "url": "https://www.eff.org/deeplinks/2015/01/eff-statement-barrett-brown-sentencing"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "niska",
+   "priorContext": "We wrześniu 2013 r. Brown siedział w areszcie z poważnymi zarzutami, w tym o groźby wobec agenta FBI, ale nie postawiono mu zarzutów terrorystycznych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na rozprawie o wymiar kary prokuratura nazywała projekt Browna przedsięwzięciem przestępczym, a jego samego przestępcą udającym dziennikarza; relacja nie wspomina o terroryzmie.",
+      "data": "2015-01-22",
+      "url": "https://theintercept.com/2015/01/22/barrett-brown-sentenced-five-years-vows-keep-investigating-government-wrongdoing/",
+      "title": "Barrett Brown Sentenced to Five Years, Vows to Keep Investigating Government Wrongdoing"
+     },
+     {
+      "fakt": "Brown dostał 63 miesiące: 15 za sprawę włamania do Stratfora i 48 za groźby wobec agenta FBI; w marcu 2014 r. wycofano jedenaście zarzutów dotyczących linków.",
+      "data": "2015-01-22",
+      "url": "https://www.eff.org/deeplinks/2015/01/eff-statement-barrett-brown-sentencing",
+      "title": "EFF Statement on Barrett Brown Sentencing"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Zakładano, że przeciwnicy jawności użyją gróźb i kradzieży danych, by zrobić z Browna terrorystę; groźby i sprawa Stratfora posłużyły do skazania go jako przestępcy."
+    }
+   }
+  },
+  "jdt-spor-o-miejsca-pracy-boeinga": {
+   "person": "jakub-dymek",
+   "thesis": "Kolejny spór gospodarczy w stanie Waszyngton będzie dotyczył miejsc pracy w Boeingu, który mimo wielkich ulg podatkowych grozi ich likwidacją.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W lutym 2016 r. w parlamencie stanu starto się o to, czy ulgi Boeinga uzależnić od liczby miejsc pracy; komisja odrzuciła projekt 8 do 7. Firma od listopada 2013 r. zlikwidowała w stanie ponad 5 tys. etatów, a kilka dni po głosowaniu zapowiedziała możliwe kolejne zwolnienia.",
+   "outcomeDate": "2016-02-05",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Bill on Boeing tax breaks rejected",
+     "url": "https://www.heraldnet.com/news/bill-on-boeing-tax-breaks-rejected/"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "Ulgi dla Boeinga z 2013 r. były już krytykowane, a związki domagały się powiązania ich z zatrudnieniem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "5 lutego 2016 r. komisja finansów Izby stanowej odrzuciła 8:7 projekt HB 2638 wiążący ulgi Boeinga z zatrudnieniem; 10 lutego Boeing zapowiedział możliwe zwolnienia.",
+      "data": "2016-02-14",
+      "url": "https://www.heraldnet.com/news/bill-on-boeing-tax-breaks-rejected/",
+      "title": "Bill on Boeing tax breaks rejected"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na sprzeczność między rekordowymi ulgami a cięciami etatów i właśnie o nią toczył się spór."
+    }
+   }
+  },
+  "jdt-nierowne-szanse-awansu-w-usa": {
+   "person": "jakub-dymek",
+   "thesis": "Bez odpowiedzialnej polityki społecznej w USA pogłębią się różnice w szansach na awans ekonomiczny między osobami urodzonymi w różnych miejscach.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Nie da się ustalić, czy w USA prowadzono „odpowiedzialną politykę społeczną” w rozumieniu autora, więc warunku nie można sprawdzić. Badania kolejnych roczników pokazują przy tym przesunięcia w obie strony między regionami.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W 2013 r. badanie Equality of Opportunity pokazało duże regionalne różnice w mobilności, ale nie zawierało prognozy ich zmian.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jdt-russia-today-znika-pod-waszyngtonem": {
+   "person": "jakub-dymek",
+   "thesis": "Odbiorcy w rejonie Waszyngtonu stracą dostęp do Russia Today w telewizji kablowej i satelitarnej z powodu problemów z koncesją, częstotliwością i fuzją nadawców.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "RT zniknęło z nadawania w rejonie Waszyngtonu 1 kwietnia 2018 r., gdy zamknięto stację, która je przekazywała, czyli przed datą tej wypowiedzi. Autor relacjonował więc wcześniejsze doniesienia i nie ma późniejszej prognozy do rozliczenia.",
+   "outcomeDate": "2018-04-01",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Russia-backed TV channel RT is gone from DC-area broadcasts",
+     "url": "https://wjla.com/news/local/russia-backed-tv-channel-rt-is-gone-from-dc-area-broadcasts"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "Utratę nadawania RT w rejonie Waszyngtonu opisywały agencje już wiosną 2018 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "1 kwietnia 2018 r. RT przestało być dostępne w rejonie Waszyngtonu po zamknięciu przekazującej je stacji; w kablówce było do północy tego dnia.",
+      "data": "2018-04-02",
+      "url": "https://wjla.com/news/local/russia-backed-tv-channel-rt-is-gone-from-dc-area-broadcasts",
+      "title": "Russia-backed TV channel RT is gone from DC-area broadcasts"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-polska-nie-obroni-grecji": {
+   "person": "jakub-dymek",
+   "thesis": "Polska najpewniej nie będzie orędownikiem sprawy Grecji w sporze o politykę oszczędności.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W lipcu 2015 r. rząd Ewy Kopacz nie stanął po stronie Aten: zapowiadał, że ewentualną pomoc rozważy tylko przy minimalnym ryzyku dla polskich podatników, a 16 lipca nie chciał komentować propozycji pożyczki pomostowej dla Grecji. Polska nie wystąpiła jako rzecznik złagodzenia oszczędności.",
+   "outcomeDate": "2015-07",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Kraje poza eurolandem nie chcą pomagać Grecji",
+     "url": "https://forsal.pl/artykuly/883037,kraje-poza-eurolandem-nie-chca-pomagac-grecji.html"
+    },
+    {
+     "title": "Bruksela proponuje pilną pożyczkę dla Grecji. Polska miałaby się dorzucić",
+     "url": "https://www.rmf24.pl/fakty/news-bruksela-proponuje-pilna-pozyczke-dla-grecji-polska-mialaby-,nId,1852986"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lipcu 2015 r. polski rząd był ostrożny wobec pomocy dla Aten i nic nie zapowiadało, by miał bronić Grecji przed oszczędnościami.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rząd deklarował, że rozważy udział w pomocy tylko przy zminimalizowaniu ryzyka dla polskich podatników i ścisłej ochronie interesów Polski.",
+      "data": "2015-07-14",
+      "url": "https://forsal.pl/artykuly/883037,kraje-poza-eurolandem-nie-chca-pomagac-grecji.html",
+      "title": "Kraje poza eurolandem nie chcą pomagać Grecji"
+     },
+     {
+      "fakt": "16 lipca rząd Ewy Kopacz nie chciał odnosić się do propozycji Komisji Europejskiej w sprawie pilnej pożyczki dla Grecji.",
+      "data": "2015-07-16",
+      "url": "https://www.rmf24.pl/fakty/news-bruksela-proponuje-pilna-pozyczke-dla-grecji-polska-mialaby-,nId,1852986",
+      "title": "Bruksela proponuje pilną pożyczkę dla Grecji. Polska miałaby się dorzucić"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na skłonność Polski do trzymania się silniejszych, a rząd rzeczywiście zachował dystans wobec Grecji."
+    }
+   }
+  },
+  "jdt-dalszy-werbunek-mlodych-muzulmanow": {
+   "person": "jakub-dymek",
+   "thesis": "Bojówkarze będą werbować kolejnych młodych muzułmanów, przekonując ich, że Zachód interesuje się Bliskim Wschodem tylko dla ropy i zysków.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To zdanie jest argumentem za pomocą uchodźcom: mówi, że ekstremiści nadal będą werbować młodych ludzi, czego trudno było nie oczekiwać i bez skali nie da się tego rozliczyć.",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jdt-brak-rozstrzygniecia-sadu-ws-browna": {
+   "person": "jakub-dymek",
+   "thesis": "Rodzice Michaela Browna nie dowiedzą się od sądu, czy ich syn został zamordowany.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Departament Sprawiedliwości USA nie znalazł podstaw do oskarżenia policjanta, a pozew rodziców o bezprawne spowodowanie śmierci skończył się w 2017 r. ugodą na 1,5 mln dolarów, bez wyroku rozstrzygającego o winie.",
+   "outcomeDate": "2017-06",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Michael Brown's family receives $1.5 million settlement in wrongful death lawsuit",
+     "url": "https://www.cbsnews.com/news/michael-brown-ferguson-missouri-settlement-wrongful-death-lawsuit"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2014 r. ława przysięgłych właśnie odmówiła oskarżenia, a federalne postawienie zarzutów uchodziło za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rodzice otrzymali 1,5 mln dolarów w ugodzie; Departament Sprawiedliwości nie znalazł podstaw do ścigania Darrena Wilsona, a sąd nie orzekł o winie.",
+      "data": "2017-06-23",
+      "url": "https://www.cbsnews.com/news/michael-brown-ferguson-missouri-settlement-wrongful-death-lawsuit",
+      "title": "Michael Brown's family receives $1.5 million settlement in wrongful death lawsuit"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał, że bez postawienia zarzutów sąd nie będzie orzekał o winie; tak się stało."
+    }
+   }
+  },
+  "jdt-lawa-przysieglych-ws-tamira-rice": {
+   "person": "jakub-dymek",
+   "thesis": "W najbliższych miesiącach ława przysięgłych w Ohio wypowie się w sprawie policjantów, którzy zastrzelili Tamira Rice’a.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "28 grudnia 2015 r., około 13 miesięcy po zapowiedzi, ława przysięgłych hrabstwa Cuyahoga odmówiła postawienia policjantów w stan oskarżenia.",
+   "outcomeDate": "2015-12-28",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Grand jury will not file charges in Tamir Rice death",
+     "url": "https://www.pbs.org/newshour/nation/grand-jury-will-not-file-charges-in-tamir-rice-death"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2014 r. tuż po zdarzeniu spodziewano się, że sprawa trafi do wielkiej ławy przysięgłych, ale tempo postępowania było niepewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Prokurator ogłosił, że ława przysięgłych nie postawi zarzutów za zabicie 12-letniego Tamira Rice’a",
+      "data": "2015-12-28",
+      "url": "https://www.pbs.org/newshour/nation/grand-jury-will-not-file-charges-in-tamir-rice-death",
+      "title": "Grand jury will not file charges in Tamir Rice death"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-media-porzuca-temat-afganistanu": {
+   "person": "jakub-dymek",
+   "thesis": "Za tydzień większość dziennikarzy zajmie się czymś innym niż kryzys wokół wycofania USA z Afganistanu.",
+   "outcome": "chybiona",
+   "outcomeNote": "Tydzień po 18 sierpnia 2021 r. Afganistan wciąż był głównym tematem: 26 sierpnia zamach przy lotnisku w Kabulu zdominował relacje, a ewakuacja trwała do końca miesiąca. Uwaga mediów zaczęła wyraźnie słabnąć dopiero we wrześniu (w wieczornych wiadomościach trzech sieci USA 345 minut w sierpniu, 82 we wrześniu).",
+   "outcomeDate": "2021-08-26",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "CNN.com - Transcripts",
+     "url": "https://transcripts.cnn.com/date/2021-08-26"
+    },
+    {
+     "title": "Out of sight, out of mind: Afghanistan vanishes from US news",
+     "url": "https://responsiblestatecraft.org/2021/12/29/out-of-sight-out-of-mind-afghanistan-vanishes-from-us-news"
+    }
+   ],
+   "prior": 0.15,
+   "priorConfidence": "srednia",
+   "priorContext": "18 sierpnia 2021 r. trwała chaotyczna ewakuacja z Kabulu z terminem 31 sierpnia, więc kryzys miał przed sobą jeszcze co najmniej dwa tygodnie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "26 sierpnia 2021 r. wyemitowane segmenty CNN z transkrypcji dotyczyły Afganistanu (37 segmentów), głównie zamachu przy lotnisku i ewakuacji.",
+      "data": "2021-08-26",
+      "url": "https://transcripts.cnn.com/date/2021-08-26",
+      "title": "CNN.com - Transcripts"
+     },
+     {
+      "fakt": "Wieczorne wiadomości ABC, NBC i CBS poświęciły Afganistanowi 345 minut w sierpniu i 82 minuty we wrześniu 2021 r.",
+      "data": "2021-12-29",
+      "url": "https://responsiblestatecraft.org/2021/12/29/out-of-sight-out-of-mind-afghanistan-vanishes-from-us-news",
+      "title": "Out of sight, out of mind: Afghanistan vanishes from US news"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor tłumaczył to krótką pamięcią dziennikarzy, tymczasem trwająca ewakuacja i zamach utrzymały temat na czołówkach."
+    }
+   }
+  },
+  "jdt-biden-starszy-niz-konczacy-reagan": {
+   "person": "jakub-dymek",
+   "thesis": "W dniu objęcia urzędu Joe Biden będzie starszy niż Ronald Reagan w dniu zakończenia drugiej kadencji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "20 stycznia 2021 r. Biden miał 78 lat i 61 dni, a Reagan kończąc urząd 20 stycznia 1989 r. miał 77 lat i 349 dni.",
+   "outcomeDate": "2021-01-20",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "List of presidents of the United States by age",
+     "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States_by_age"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "Daty urodzenia obu polityków były znane, a zaprzysiężenie Bidena wyznaczono na następny dzień.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Biden w chwili objęcia urzędu miał 78 lat i 61 dni; Reagan w chwili jego zakończenia 77 lat i 349 dni.",
+      "data": "2021-01-20",
+      "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States_by_age",
+      "title": "List of presidents of the United States by age"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-wyzwania-administracji-bidena": {
+   "person": "jakub-dymek",
+   "thesis": "Administracja Bidena nawet przy ograniczonym programie będzie musiała zmierzyć się ze zmianą klimatu, szczepieniami i pandemią, rywalizacją z Chinami i restartem gospodarki.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To lista zadań, które były oczywiste już w dniu objęcia urzędu: trwała pandemia, ruszały szczepienia, gospodarka była w kryzysie, a spór z Chinami trwał od lat. Stwierdzenie nie zapowiada niczego, co mogłoby się nie wydarzyć.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jdt-spor-o-unijne-wydatki-w-libii": {
+   "person": "jakub-dymek",
+   "thesis": "Dokładna kwota europejskich wydatków na powstrzymywanie migracji w Libii od 2015 r. będzie przedmiotem sporu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Publikowane sumy różnią się zakresem, np. Komisja Europejska podaje 465 mln euro z funduszu powierniczego dla Afryki na lata 2015–2021 i osobno późniejsze programy. Nie da się jednak wskazać zdarzenia, które potwierdzałoby lub obalało zapowiedź „sporu” o kwotę.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Libya - Middle East, North Africa and the Gulf - European Commission",
+     "url": "https://north-africa-middle-east-gulf.ec.europa.eu/countries/libya_en"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Komisja Europejska podaje dla Libii 465 mln euro z funduszu powierniczego (2015–2021) oraz ok. 220 mln euro programów migracyjnych z NDICI (2021–2024).",
+      "data": "2026",
+      "url": "https://north-africa-middle-east-gulf.ec.europa.eu/countries/libya_en",
+      "title": "Libya - Middle East, North Africa and the Gulf - European Commission"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-wiecej-subskrypcji-wiecej-otwartych-tekstow": {
+   "person": "jakub-dymek",
+   "thesis": "Jeśli więcej osób opłaci subskrypcję tego newslettera, więcej artykułów ukaże się w nim w otwartym dostępie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Brakuje publicznych danych o liczbie płacących czytelników i o tym, ile tekstów dzięki nim udostępniono, więc nie da się tego potwierdzić ani obalić.",
+   "outcomeDate": null,
+   "domain": "inne",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jdt-kabul-zdominuje-rocznice-zamachow": {
+   "person": "jakub-dymek",
+   "thesis": "Dwudziesta rocznica zamachów z 11 września będzie odbierana przez pryzmat upadku Kabulu i ewakuacji Amerykanów z Afganistanu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "11 września 2021 r. rocznicę obchodzono w cieniu zakończonej chaotyczną ewakuacją wojny: talibowie znów rządzili Afganistanem, a ich flaga zawisła tego dnia nad pałacem prezydenckim. Relacje z obchodów łączyły oba tematy.",
+   "outcomeDate": "2021-09-11",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "US marks 20 years since 9/11, in shadow of Afghan war's end",
+     "url": "https://www.pbs.org/newshour/nation/us-marks-20-years-since-9-11-in-shadow-of-afghan-wars-end"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "9 września 2021 r., dziesięć dni po wyjściu wojsk USA, ewakuacja z Kabulu była głównym tematem mediów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Relacja z obchodów 11 września 2021 r. opisywała je jako odbywające się w cieniu wycofania USA z Afganistanu; rocznica zbiegła się z wywieszeniem flagi talibów nad pałacem prezydenckim.",
+      "data": "2021-09-11",
+      "url": "https://www.pbs.org/newshour/nation/us-marks-20-years-since-9-11-in-shadow-of-afghan-wars-end",
+      "title": "US marks 20 years since 9/11, in shadow of Afghan war's end"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał świeżość wydarzeń w Kabulu i ironię negocjowania z talibami, i to właśnie zdominowało odbiór rocznicy."
+    }
+   }
+  },
+  "jdt-rolnicy-z-podlasia-szukaja-azjatow": {
+   "person": "jakub-dymek",
+   "thesis": "W 2022 r. rolnicy z Podlasia będą szukać pracowników z Uzbekistanu, Nepalu i Bangladeszu z powodu wojennego niedoboru pracowników z Ukrainy i Białorusi.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "We wrześniu 2022 r. polscy sadownicy prosili rząd o ułatwienie zatrudniania Uzbeków, Nepalczyków i obywateli Indii z powodu braku rąk do pracy. Nie znaleziono jednak danych o tym, czy takich pracowników szukali rolnicy z Podlasia.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Polish farmers ask the authorities to simplify hiring of Uzbek migrants",
+     "url": "https://kun.uz/en/news/2022/09/09/polish-farmers-ask-the-authorities-to-simplify-hiring-of-uzbek-migrants"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W maju 2022 r. wielu Ukraińców wyjechało na wojnę, a w Polsce mówiono o ściąganiu pracowników z Azji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Związek Sadowników RP, zgłaszając niedobór pracowników, prosił o zniesienie testu rynku pracy dla obywateli Uzbekistanu, Indii i Nepalu; nie dotyczyło to konkretnie Podlasia.",
+      "data": "2022-09-09",
+      "url": "https://kun.uz/en/news/2022/09/09/polish-farmers-ask-the-authorities-to-simplify-hiring-of-uzbek-migrants",
+      "title": "Polish farmers ask the authorities to simplify hiring of Uzbek migrants"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-cykl-globalnie-o-zyciu-codziennym": {
+   "person": "jakub-dymek",
+   "thesis": "Kolejne teksty cyklu „GLOBALNIE” będą opisywać wpływ globalnych wydarzeń i mechanizmów na codzienne życie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To autorska zapowiedź tematyki własnego cyklu, a nie przewidywanie wydarzeń na świecie. Nie ma tu wyniku, który dałoby się rozliczyć twardymi faktami.",
+   "outcomeDate": null,
+   "domain": "inne",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jdt-demokraci-w-komisjach-nadzorujacych-firmy": {
+   "person": "jakub-dymek",
+   "thesis": "Za Bidena demokraci będą zasiadać w komisjach nadzorujących wielkie firmy, w tym platformy internetowe.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zdanie opisuje układ sił, który już istniał, gdy je wypowiedziano: od 2021 r. demokraci mieli większość w Kongresie i kierowali komisjami. Członkowie obu partii zawsze zasiadają w komisjach, więc nie ma tu czego rozliczać.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jdt-nominaci-bidena-a-podzial-facebooka": {
+   "person": "jakub-dymek",
+   "thesis": "Nominaci Joe Bidena będą (m.in.) rozstrzygać o tym, czy w postępowaniu antymonopolowym dzielić Facebooka.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Federalna Komisja Handlu kierowana w czasach Bidena przez jego nominatkę Linę Khan prowadziła sprawę przeciwko Facebookowi (Mecie), w której chodziło o rozdzielenie spółki (rozszerzony pozew z sierpnia 2021 r.). Proces odbył się jednak dopiero w 2025 r., już za Trumpa, a 18 listopada 2025 r. sędzia James Boasberg orzekł na korzyść Mety i podziału nie nakazał.",
+   "outcomeDate": "2021-08-19",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Meta wins historic antitrust case and won't have to spin off WhatsApp, Instagram",
+     "url": "https://www.pbs.org/newshour/nation/meta-wins-historic-antitrust-case-and-wont-have-to-spin-off-whatsapp-instagram"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2022 r. Lina Khan od roku kierowała FTC, a komisja prowadziła już pozew przeciwko Mecie, więc udział ludzi Bidena w sprawie był niemal przesądzony.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 listopada 2025 r. sędzia James Boasberg orzekł, że Meta nie ma monopolu i nie musi wydzielać Instagrama ani WhatsAppa.",
+      "data": "2025-11-18",
+      "url": "https://www.pbs.org/newshour/nation/meta-wins-historic-antitrust-case-and-wont-have-to-spin-off-whatsapp-instagram",
+      "title": "Meta wins historic antitrust case and won't have to spin off WhatsApp, Instagram"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że zwycięscy demokraci będą obsadzać organy nadzorujące firmy; tak było z FTC, ale o wyniku sprawy zdecydował sąd."
+    }
+   }
+  },
+  "jdt-rozmowa-z-poastem-w-newsletterze": {
+   "person": "jakub-dymek",
+   "thesis": "Rozmowa autora z prof. Paulem Poastem o przyczynach konfliktów zostanie opublikowana także w tym miejscu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To zapowiedź własnej publikacji autora, a nie prognoza dotycząca świata. Przy ukrytym autorze nie da się sprawdzić, czy rozmowa się ukazała.",
+   "outcomeDate": null,
+   "domain": "inne",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "Zapowiedziane przez autora wywiady zwykle się ukazują.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jdt-usa-nie-wyjda-z-polski-przez-tweet": {
+   "person": "jakub-dymek",
+   "thesis": "Amerykanie nie wycofają się z Polski z powodu jednego tweeta polskiego premiera wymierzonego w republikanów.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wojska USA nie opuściły Polski. W 2026 r. wstrzymano jedną rotację w ramach przeglądu sił w Europie, ale potem zapowiedziano powrót do ok. 10 tys. żołnierzy, a Trump pisał o budowie stałej bazy w Polsce.",
+   "outcomeDate": "2026-09-18",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "US troop levels in Poland to return to 10,000 within weeks: official",
+     "url": "https://polskieradio.pl/395/7784/Artykul/3706713,us-troop-levels-in-poland-to-return-to-10000-within-weeks-official"
+    },
+    {
+     "title": "Trump touts plan for new Poland base as Pentagon weighs Europe troop cuts",
+     "url": "https://www.stripes.com/theaters/europe/2026-09-18/trump-poland-base-europe-troop-cuts-22887147.html"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2024 r. w Polsce stacjonowało ok. 10 tys. żołnierzy USA i nikt poważnie nie oczekiwał ich wycofania z powodu wpisu premiera.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "9 lipca 2026 r. wiceminister obrony zapowiedział powrót liczby żołnierzy USA w Polsce do ok. 10 tys. w ciągu kilku tygodni.",
+      "data": "2026-07-09",
+      "url": "https://polskieradio.pl/395/7784/Artykul/3706713,us-troop-levels-in-poland-to-return-to-10000-within-weeks-official",
+      "title": "US troop levels in Poland to return to 10,000 within weeks: official"
+     },
+     {
+      "fakt": "18 września 2026 r. Trump poinformował o postępach w sprawie stałej bazy armii USA w Polsce.",
+      "data": "2026-09-18",
+      "url": "https://www.stripes.com/theaters/europe/2026-09-18/trump-poland-base-europe-troop-cuts-22887147.html",
+      "title": "Trump touts plan for new Poland base as Pentagon weighs Europe troop cuts"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał, że pojedynczy wpis nie zmieni amerykańskiego zaangażowania, i tak się stało."
+    }
+   }
+  },
+  "jdt-chiny-soft-power-i-mediacje": {
+   "person": "jakub-dymek",
+   "thesis": "Chiny będą budować soft power w krajach rozwijających się poprzez pomoc humanitarną i będą odgrywać rolę powściągliwego mediatora konfliktów.",
+   "outcome": "otwarta",
+   "outcomeNote": "W czerwcu 2026 r. Chiny zapowiedziały nową partię pomocy humanitarnej dla Iranu i Libanu, a w lipcu wraz z Pakistanem wezwały USA i Iran do przerwania walk, popierając pakistańskie pośrednictwo. To pojedyncze kroki z kilku miesięcy, które nie pokazują jeszcze wyraźnej zmiany, a prognoza dotyczy dłuższego procesu.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China to provide new humanitarian assistance to Iran, Lebanon",
+     "url": "https://news.cgtn.com/news/2026-06-17/China-to-provide-new-humanitarian-assistance-to-Iran-Lebanon-1O37rKbQysw/p.html"
+    },
+    {
+     "title": "China and Pakistan Call on the U.S. and Iran to Cease Hostilities and Resume Talks as Soon as Possible",
+     "url": "https://www.mfa.gov.cn/eng/wjbzhd/202607/t20260719_11985883.html"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "niska",
+   "priorContext": "W maju 2026 r. Chiny od lat pokazywały się jako mediator (m.in. Arabia Saudyjska–Iran) i przy cięciach zachodniej pomocy spodziewano się, że będą to wykorzystywać wizerunkowo.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 czerwca 2026 r. MSZ Chin zapowiedział nową pomoc humanitarną dla Iranu i Libanu po pomocy doraźnej z marca.",
+      "data": "2026-06-17",
+      "url": "https://news.cgtn.com/news/2026-06-17/China-to-provide-new-humanitarian-assistance-to-Iran-Lebanon-1O37rKbQysw/p.html",
+      "title": "China to provide new humanitarian assistance to Iran, Lebanon"
+     },
+     {
+      "fakt": "16 lipca 2026 r. szefowie dyplomacji Chin i Pakistanu wezwali USA i Iran do przerwania walk, a Chiny obiecały wspierać pakistańskie pośrednictwo.",
+      "data": "2026-07-16",
+      "url": "https://www.mfa.gov.cn/eng/wjbzhd/202607/t20260719_11985883.html",
+      "title": "China and Pakistan Call on the U.S. and Iran to Cease Hostilities and Resume Talks as Soon as Possible"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jdt-pis-i-zolnierze-usa-z-niemiec": {
+   "person": "jakub-dymek",
+   "thesis": "Jeśli USA przeniosą część żołnierzy z Niemiec do Polski albo to zapowiedzą, PiS uzna to za potwierdzenie słuszności bezwarunkowego trzymania się USA i będzie chciał iść tą drogą jeszcze dalej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "21 maja 2026 r. Trump zapowiedział wysłanie do Polski 5 tys. dodatkowych żołnierzy, a Mateusz Morawiecki pochwalił podejście prezydenta Nawrockiego. Zebrane źródła nie pokazują jednak, czy PiS uznał to za potwierdzenie całej swojej linii i poszedł nią dalej.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "In apparent reversal, Trump says he's sending 5,000 troops to Poland",
+     "url": "https://abcnews.com/apparent-reversal-trump-sending-5000-troops-poland/story?id=133203231"
+    },
+    {
+     "title": "More US troops in Poland - What the country has to say about it",
+     "url": "https://www.euronews.com/2026/05/22/more-us-troops-in-poland-what-does-the-country-have-to-say-about-it"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W maju 2026 r. PiS i prezydent Nawrocki stawiali na bliskie relacje z USA, a wycofanie części wojsk USA z Niemiec było już zapowiadane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "21 maja 2026 r. Trump ogłosił wysłanie do Polski 5 tys. dodatkowych żołnierzy.",
+      "data": "2026-05-21",
+      "url": "https://abcnews.com/apparent-reversal-trump-sending-5000-troops-poland/story?id=133203231",
+      "title": "In apparent reversal, Trump says he's sending 5,000 troops to Poland"
+     },
+     {
+      "fakt": "22 maja 2026 r. Mateusz Morawiecki chwalił podejście Nawrockiego i mówił, że inni mogą się od niego uczyć.",
+      "data": "2026-05-22",
+      "url": "https://www.euronews.com/2026/05/22/more-us-troops-in-poland-what-does-the-country-have-to-say-about-it",
+      "title": "More US troops in Poland - What the country has to say about it"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

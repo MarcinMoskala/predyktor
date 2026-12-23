@@ -1,0 +1,836 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "jds-slabe-zbiory-w-chinach-podniosa-ceny",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jbs7-przewodow-dlugo-niewyjasniony",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "brw-eurosceptycy-bez-jednolitej-sily-po-wyborach": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Eurosceptycy nie stworzą w Europie jednolitej, wyrazistej siły politycznej; będzie wśród nich wiele grup i sporów.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po wyborach z maja 2019 r. eurosceptycy pozostali podzieleni. Powstała grupa Tożsamość i Demokracja (73 posłów), obok niej działała frakcja Europejskich Konserwatystów i Reformatorów (62), a m.in. Partia Brexitu i włoski Ruch Pięciu Gwiazd pozostały poza grupami.",
+   "outcomeDate": "2019-07",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "How movement between party groups has affected the balance of power in the European Parliament",
+     "url": "https://blogs.lse.ac.uk/europpblog/2019/07/10/how-movement-between-party-groups-has-affected-the-balance-of-power-in-the-european-parliament"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku 2019 r. Salvini zapowiadał szeroki sojusz eurosceptyków, ale powszechnie zwracano uwagę na podziały między nimi, m.in. w sprawie Rosji, budżetu i migracji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wyborach 2019 r. siły eurosceptyczne były rozdzielone między grupy ID (73 mandaty) i ECR (62), a Partia Brexitu i Ruch Pięciu Gwiazd pozostały niezrzeszone.",
+      "data": "2019-07-10",
+      "url": "https://blogs.lse.ac.uk/europpblog/2019/07/10/how-movement-between-party-groups-has-affected-the-balance-of-power-in-the-european-parliament",
+      "title": "How movement between party groups has affected the balance of power in the European Parliament"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na różnice narodowe, m.in. w sprawie Rosji; faktycznie PiS i Front Narodowy trafiły do różnych grup."
+    }
+   }
+  },
+  "brw-bez-wojny-atomowej-usa-chiny": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Między USA a Chinami raczej nie dojdzie do wojny atomowej.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. nie doszło do wojny atomowej między USA a Chinami; w listopadzie 2024 r. Biden i Xi potwierdzili, że o użyciu broni jądrowej musi decydować człowiek. Zarazem arsenały rosną (Chiny mają ok. 620 głowic według SIPRI z 2026 r.), a prognoza nie ma terminu, więc nie da się jej jeszcze zamknąć.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Increasing focus on nuclear weapons amid heightened escalation risks—new SIPRI Yearbook out now",
+     "url": "https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now"
+    },
+    {
+     "title": "Biden, Xi agreed that humans, not AI, should control nuclear weapons, White House says",
+     "url": "https://www.thestar.com.my/news/world/2024/11/17/biden-xi-agreed-that-humans-not-ai-should-control-nuclear-weapons-white-house-says"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2019 r. trwała wojna handlowa i rosła rywalizacja wojskowa USA–Chiny, ale wojnę atomową między nimi powszechnie uznawano za skrajnie mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "SIPRI oszacował chiński arsenał na około 620 głowic i ostrzegł przed rosnącym ryzykiem błędnych kalkulacji i eskalacji",
+      "data": "2026-06-08",
+      "url": "https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now",
+      "title": "Increasing focus on nuclear weapons amid heightened escalation risks—new SIPRI Yearbook out now"
+     },
+     {
+      "fakt": "Biden i Xi potwierdzili potrzebę utrzymania ludzkiej kontroli nad decyzją o użyciu broni jądrowej",
+      "data": "2024-11-16",
+      "url": "https://www.thestar.com.my/news/world/2024/11/17/biden-xi-agreed-that-humans-not-ai-should-control-nuclear-weapons-white-house-says",
+      "title": "Biden, Xi agreed that humans, not AI, should control nuclear weapons, White House says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brw-biden-prezydentem-mimo-batalii-prawnej": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Mimo batalii prawnej Trumpa Joe Biden zostanie w styczniu 2021 r. zaprzysiężony na prezydenta USA.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Joe Biden został zaprzysiężony na 46. prezydenta USA 20 stycznia 2021 r. Próby podważenia wyniku przez Donalda Trumpa go nie zmieniły.",
+   "outcomeDate": "2021-01-20",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Joe Biden is sworn in as president: 'Democracy has prevailed'",
+     "url": "https://www.cnbc.com/2021/01/20/joe-biden-sworn-in-46th-president-united-states.html"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "7 listopada 2020 r. media ogłosiły zwycięstwo Bidena z wyraźną przewagą w Kolegium Elektorów; Trump zapowiadał pozwy, którym dawano znikome szanse.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Joe Biden złożył przysięgę jako prezydent USA",
+      "data": "2021-01-20",
+      "url": "https://www.cnbc.com/2021/01/20/joe-biden-sworn-in-46th-president-united-states.html",
+      "title": "Joe Biden is sworn in as president: 'Democracy has prevailed'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor spodziewał się długiego sporu wynikającego z systemu wyborczego i polaryzacji, który nie odbierze Bidenowi zwycięstwa, i tak się stało."
+    }
+   }
+  },
+  "brw-ocieplenie-relacji-rosja-usa": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W nadchodzących latach nastąpi ocieplenie w relacjach rosyjsko-amerykańskich.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po ostrym pogorszeniu relacji za Bidena i inwazji na Ukrainę przyszło wyraźne ocieplenie po powrocie Trumpa: 15 sierpnia 2025 r. przyjął on Putina na Alasce, a w lutym 2026 r. oba państwa zgodziły się wznowić dialog wojskowy zawieszony od 2021 r. Spory, w tym o Ukrainę i sankcje, nie zniknęły.",
+   "outcomeDate": "2025-08-15",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Made-for-TV pageantry as Trump brings Putin in from cold",
+     "url": "https://www.rte.ie/news/ukraine/2025/0815/1528708-trump-putin-pagentry"
+    },
+    {
+     "title": "US and Russia agree to resume high-level military-to-military dialogue",
+     "url": "https://www.eurointegration.com.ua/eng/news/2026/02/5/7230565/"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2020 r. po oskarżeniach o ingerencję w wybory i cyberataki od administracji Bidena oczekiwano raczej twardego kursu wobec Rosji, z ewentualnym przedłużeniem układu New START.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Trump przyjął Putina w bazie wojskowej w Anchorage na Alasce, z uroczystym powitaniem",
+      "data": "2025-08-15",
+      "url": "https://www.rte.ie/news/ukraine/2025/0815/1528708-trump-putin-pagentry",
+      "title": "Made-for-TV pageantry as Trump brings Putin in from cold"
+     },
+     {
+      "fakt": "USA i Rosja zgodziły się wznowić dialog wojskowy wysokiego szczebla, zawieszony jesienią 2021 r.",
+      "data": "2026-02-05",
+      "url": "https://www.eurointegration.com.ua/eng/news/2026/02/5/7230565/",
+      "title": "US and Russia agree to resume high-level military-to-military dialogue"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał obecną w obu partiach presję na nowe ułożenie się z Rosją i silniejszą u Demokratów, tymczasem ocieplenie przyniosła dopiero republikańska administracja Trumpa."
+    }
+   }
+  },
+  "brw-kary-usa-dla-ue-za-chiny": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "USA nałożą na UE kolejne kary, ponad zapowiedziane w kwietniu 2019 r. cła, za brak sojuszniczej lojalności w sprawie Chin.",
+   "outcome": "chybiona",
+   "outcomeNote": "Kary za politykę wobec Chin nie nastąpiły. W maju 2019 r. Trump odłożył cła na europejskie samochody, a w listopadzie minął termin na ich nałożenie; cła z października 2019 r. dotyczyły sporu o dotacje dla Airbusa, a nie stosunków UE z Chinami.",
+   "outcomeDate": "2019-11",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Trump administration will delay auto tariffs for up to six months",
+     "url": "https://www.cnbc.com/2019/05/17/trump-administration-will-delay-auto-tariffs-for-up-to-six-months.html"
+    },
+    {
+     "title": "Trump's tariffs on European cars run out of time",
+     "url": "https://foxbusiness.com/markets/trumps-tariffs-on-european-cars-run-out-of-time"
+    },
+    {
+     "title": "U.S. Wins $7.5 Billion Award in Airbus Subsidies Case",
+     "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2019/october/us-wins-75-billion-award-airbus/"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2019 r. spór handlowy USA–UE był otwarty (groźba ceł na samochody, sprawa Airbusa), a Waszyngton naciskał sojuszników w sprawie 5G i Huawei, ale odrębne kary za politykę wobec Chin nie były zapowiadane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 maja 2019 r. administracja USA odłożyła cła na samochody i części, także z UE, o maksymalnie sześć miesięcy.",
+      "data": "2019-05-17",
+      "url": "https://www.cnbc.com/2019/05/17/trump-administration-will-delay-auto-tariffs-for-up-to-six-months.html",
+      "title": "Trump administration will delay auto tariffs for up to six months"
+     },
+     {
+      "fakt": "Termin na nałożenie ceł samochodowych z sekcji 232 minął w listopadzie 2019 r. bez decyzji; zdaniem prawników uprawnienie wygasło.",
+      "data": "2019-11-19",
+      "url": "https://foxbusiness.com/markets/trumps-tariffs-on-european-cars-run-out-of-time",
+      "title": "Trump's tariffs on European cars run out of time"
+     },
+     {
+      "fakt": "2 października 2019 r. USA uzyskały w WTO prawo do ceł odwetowych na 7,5 mld dolarów rocznie z powodu unijnych dotacji dla Airbusa.",
+      "data": "2019-10-02",
+      "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2019/october/us-wins-75-billion-award-airbus/",
+      "title": "U.S. Wins $7.5 Billion Award in Airbus Subsidies Case"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że USA muszą ukarać UE, by ich groźby pozostały wiarygodne, a tymczasem nie ukarały jej za współpracę z Chinami."
+    }
+   }
+  },
+  "brw-ceny-benzyny-w-polsce-rosna": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Ceny benzyny w Polsce będą w najbliższym czasie nadal rosły.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Benzyna 95 drożała jeszcze przez około miesiąc: średnio z 5,20 zł za litr 25 kwietnia 2019 r. do 5,22 zł 2 maja i 5,27 zł pod koniec maja, najwięcej od niemal pięciu lat. W czerwcu trend się odwrócił i na początku lipca litr kosztował 5,16 zł.",
+   "outcomeDate": "2019-05-24",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "BM Reflex: Ceny paliw na stacjach mogą wzrosnąć na początku maja",
+     "url": "https://www.money.pl/gielda/bm-reflex-ceny-paliw-na-stacjach-moga-wzrosnac-na-poczatku-maja-6374518716860545a.html"
+    },
+    {
+     "title": "Benzyna najdroższa od niemal 5 lat",
+     "url": "https://www.bankier.pl/wiadomosc/Benzyna-najdrozsza-od-niemal-5-lat-7675836.html"
+    },
+    {
+     "title": "BM Reflex: Ceny paliw na stacjach w najbliższych dniach nie powinny rosnąć",
+     "url": "https://www.money.pl/gielda/bm-reflex-ceny-paliw-na-stacjach-w-najblizszych-dniach-nie-powinny-rosnac-6399288868361857a.html"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec kwietnia 2019 r. ceny paliw rosły od lutego, ropa była najdroższa od pół roku, a analitycy spodziewali się na początku maja dalszych kilkugroszowych podwyżek.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "25 kwietnia 2019 r. benzyna 95 kosztowała średnio 5,20 zł za litr.",
+      "data": "2019-04-26",
+      "url": "https://www.money.pl/gielda/bm-reflex-ceny-paliw-na-stacjach-moga-wzrosnac-na-poczatku-maja-6374518716860545a.html",
+      "title": "BM Reflex: Ceny paliw na stacjach mogą wzrosnąć na początku maja"
+     },
+     {
+      "fakt": "24 maja 2019 r. średnia cena benzyny 95 wynosiła 5,27 zł za litr, najwięcej od niemal 5 lat.",
+      "data": "2019-05-24",
+      "url": "https://www.bankier.pl/wiadomosc/Benzyna-najdrozsza-od-niemal-5-lat-7675836.html",
+      "title": "Benzyna najdroższa od niemal 5 lat"
+     },
+     {
+      "fakt": "4 lipca 2019 r. średnia cena benzyny 95 spadła do 5,16 zł za litr.",
+      "data": "2019-07-05",
+      "url": "https://www.money.pl/gielda/bm-reflex-ceny-paliw-na-stacjach-w-najblizszych-dniach-nie-powinny-rosnac-6399288868361857a.html",
+      "title": "BM Reflex: Ceny paliw na stacjach w najbliższych dniach nie powinny rosnąć"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał podwyżki z ropą i sankcjami na Iran; ceny na stacjach rosły jeszcze w maju, ale trend skończył się po kilku tygodniach."
+    }
+   }
+  },
+  "brw-tapniecie-w-rosji-w-latach-trzydziestych": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W czwartej dekadzie XXI w. w Rosji dojdzie co najmniej do głębokiego tąpnięcia, jeśli nie do nowej wielkiej smuty, z przyczyn wewnętrznych i geopolitycznych.",
+   "outcome": "otwarta",
+   "outcomeNote": "Czwarta dekada XXI w. jeszcze się nie zaczęła, więc prognozy nie można rozliczyć. Dziś widać słabości demograficzne i gospodarcze (w 2024 r. 1,222 mln urodzeń, najmniej od 1999 r.; wzrost PKB o 0,8% w okresie styczeń–wrzesień 2026 r.), ale nie jest to jeszcze zapowiadane tąpnięcie.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's Birth Rate Plunges to 200-Year Low",
+     "url": "https://www.themoscowtimes.com/2025/04/14/russias-birth-rate-plunges-to-200-year-low-a88709"
+    },
+    {
+     "title": "Rosstat confirms Russian Q3 GDP growth estimate at 1.0%",
+     "url": "https://interfax.com/newsroom/top-stories/120324/"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2022 r. Rosja prowadziła pełnoskalową wojnę i została objęta ciężkimi sankcjami; wielu analityków przewidywało jej długofalowe osłabienie, ale głęboki wstrząs państwa w konkretnej dekadzie pozostawał niepewny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2024 r. w Rosji urodziło się 1,222 mln dzieci, najmniej od 1999 r.",
+      "data": "2025-04-14",
+      "url": "https://www.themoscowtimes.com/2025/04/14/russias-birth-rate-plunges-to-200-year-low-a88709",
+      "title": "Russia's Birth Rate Plunges to 200-Year Low"
+     },
+     {
+      "fakt": "Według Rosstatu PKB Rosji wzrósł w okresie styczeń–wrzesień 2026 r. o 0,8%, a w I kwartale 2026 r. spadł o 0,2%",
+      "data": "2026-12-11",
+      "url": "https://interfax.com/newsroom/top-stories/120324/",
+      "title": "Rosstat confirms Russian Q3 GDP growth estimate at 1.0%"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brw-goracy-konflikt-glownie-na-zachodnim-pacyfiku": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli rywalizacja amerykańsko-chińska przerodzi się w gorący konflikt, to przede wszystkim na zachodnim Pacyfiku, a nie w okolicy Polski.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza mówi tylko, gdzie rozegrałby się zbrojny konflikt USA z Chinami, gdyby do niego doszło. Do takiego konfliktu nie doszło: we wrześniu 2026 r. Xi Jinping był z wizytą państwową w Waszyngtonie i obie strony przedłużyły rozejm handlowy.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "From ‘cheats’ to ‘great friendship’: How Trump’s rhetoric on China changed",
+     "url": "https://www.aljazeera.com/news/2026/9/25/from-cheats-to-great-friendship-how-trumps-rhetoric-on-china-changed"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2026 r. Xi Jinping złożył wizytę państwową w Waszyngtonie; rozejm handlowy przedłużono, a obie strony sygnalizowały chęć niedopuszczenia do dalszego pogorszenia relacji.",
+      "data": "2026-09-25",
+      "url": "https://www.aljazeera.com/news/2026/9/25/from-cheats-to-great-friendship-how-trumps-rhetoric-on-china-changed",
+      "title": "From ‘cheats’ to ‘great friendship’: How Trump’s rhetoric on China changed"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brw-slabnaca-mobilizacja-zachodu-ws-ukrainy": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Zainteresowanie i mobilizacja zachodniej opinii publicznej w sprawie Ukrainy będą z czasem słabły, a koszty wsparcia będą narastały.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Już we wrześniu 2022 r. wojnę bardzo uważnie śledziło około 25% dorosłych Amerykanów wobec 36% w maju, a odsetek uważających, że USA pomagają Ukrainie za bardzo, wzrósł z 7% w marcu 2022 r. do 31% w kwietniu 2024 r. Łączna przyznana pomoc urosła do około 267 mld euro po trzech latach wojny.",
+   "outcomeDate": "2024",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "As war in Ukraine continues, Americans’ concerns about it have lessened",
+     "url": "https://www.pewresearch.org/short-reads/2022/09/22/as-war-in-ukraine-continues-americans-concerns-about-it-have-lessened/"
+    },
+    {
+     "title": "1. Views of Ukraine and U.S. involvement with the Russia-Ukraine war",
+     "url": "https://www.pewresearch.org/global/2024/05/08/views-of-ukraine-and-u-s-involvement-with-the-russia-ukraine-war/"
+    },
+    {
+     "title": "Ukraine support after 3 years of war: Aid flows remain low but steady - Shift towards weapons procurement",
+     "url": "https://www.kielinstitut.de/publications/news/ukraine-support-after-3-years-of-war-aid-flows-remain-low-but-steady-shift-towards-weapons-procurement/"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2022 r., po kilku miesiącach wojny, mobilizacja na Zachodzie była bardzo wysoka, ale o spodziewanym „zmęczeniu Ukrainą” mówiono już powszechnie, zwłaszcza wobec rosnącej inflacji i cen energii.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Odsetek dorosłych Amerykanów bardzo uważnie śledzących wojnę spadł z 36% w maju do około 25% we wrześniu 2022 r.",
+      "data": "2022-09-22",
+      "url": "https://www.pewresearch.org/short-reads/2022/09/22/as-war-in-ukraine-continues-americans-concerns-about-it-have-lessened/",
+      "title": "As war in Ukraine continues, Americans’ concerns about it have lessened"
+     },
+     {
+      "fakt": "Odsetek Amerykanów uważających, że USA pomagają Ukrainie za bardzo, wzrósł z 7% w marcu 2022 r. do 31% w kwietniu 2024 r.",
+      "data": "2024-05-08",
+      "url": "https://www.pewresearch.org/global/2024/05/08/views-of-ukraine-and-u-s-involvement-with-the-russia-ukraine-war/",
+      "title": "1. Views of Ukraine and U.S. involvement with the Russia-Ukraine war"
+     },
+     {
+      "fakt": "Przez trzy lata wojny przyznano Ukrainie około 267 mld euro pomocy, średnio ponad 80 mld euro rocznie.",
+      "data": "2025-02-14",
+      "url": "https://www.kielinstitut.de/publications/news/ukraine-support-after-3-years-of-war-aid-flows-remain-low-but-steady-shift-towards-weapons-procurement/",
+      "title": "Ukraine support after 3 years of war: Aid flows remain low but steady - Shift towards weapons procurement"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że z upływem czasu nie da się utrzymać uwagi opinii publicznej, a koszty narastają; spadek uwagi i wzrost sumy pomocy potwierdzają dane, ale nie pokazują, jak bardzo jedno wynikało z drugiego."
+    }
+   }
+  },
+  "brw-glod-przez-blokade-ukrainskiej-zywnosci": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Blokada ukraińskiego eksportu żywności wraz z suszą, sankcjami i rosyjskimi ograniczeniami najpewniej doprowadzi do ciężkiej klęski głodu w krajach zależnych od importu, głównie na Bliskim Wschodzie i w Afryce.",
+   "outcome": "chybiona",
+   "outcomeNote": "Zapowiadana klęska głodu wywołana odcięciem importu nie nastąpiła. 22 lipca 2022 r. podpisano porozumienie zbożowe, z ukraińskich portów wypłynęło przez rok ponad 32 mln ton żywności, a indeks cen żywności FAO spadł o ponad 23% od szczytu z marca 2022 r. W Somalii głodu w grudniu 2022 r. udało się uniknąć; głód potwierdzony w 2024 r. w Sudanie wynikał z tamtejszej wojny.",
+   "outcomeDate": "2023-07",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "One year of the Black Sea Initiative: Key facts and figures",
+     "url": "https://news.un.org/en/story/2023/07/1138532"
+    },
+    {
+     "title": "Somalia: Famine narrowly averted – so far, warn UN humanitarians",
+     "url": "https://news.un.org/en/node/1131662"
+    },
+    {
+     "title": "Global hunger monitor declares famine in camp in Sudan’s North Darfur",
+     "url": "https://www.aljazeera.com/news/2024/8/1/global-hunger-monitor-declares-famine-in-camp-in-sudans-north-darfur"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2022 r. ONZ ostrzegała przed globalnym kryzysem żywnościowym i ryzykiem głodu, zwłaszcza w Rogu Afryki, a ceny żywności były rekordowe; jednocześnie trwały rozmowy o korytarzu zbożowym.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Do lipca 2023 r. w ramach Inicjatywy Czarnomorskiej wywieziono ponad 32 mln ton żywności, a indeks cen żywności FAO spadł o ponad 23% od szczytu z marca 2022 r.",
+      "data": "2023-07-10",
+      "url": "https://news.un.org/en/story/2023/07/1138532",
+      "title": "One year of the Black Sea Initiative: Key facts and figures"
+     },
+     {
+      "fakt": "W grudniu 2022 r. ONZ podała, że w Somalii na razie nie doszło do klęski głodu, choć sytuacja pozostawała skrajnie poważna.",
+      "data": "2022-12-13",
+      "url": "https://news.un.org/en/node/1131662",
+      "title": "Somalia: Famine narrowly averted – so far, warn UN humanitarians"
+     },
+     {
+      "fakt": "1 sierpnia 2024 r. potwierdzono głód w obozie w sudańskim Darfurze Północnym; jako przyczynę wskazano wojnę i blokowanie pomocy.",
+      "data": "2024-08-01",
+      "url": "https://www.aljazeera.com/news/2024/8/1/global-hunger-monitor-declares-famine-in-camp-in-sudans-north-darfur",
+      "title": "Global hunger monitor declares famine in camp in Sudan’s North Darfur"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał blokadę, suszę, sankcje i rosyjskie limity; głód i drożyzna były realnym zagrożeniem, ale eksport wznowiono, ceny spadły, a późniejszy głód wynikał z wojen lokalnych."
+    }
+   }
+  },
+  "brw-glod-rozruchy-i-kryzys-migracyjny": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli blokada ukraińskiego eksportu żywności doprowadzi do ciężkiej klęski głodu w krajach zależnych od importu, wywoła ona głębokie rozruchy, być może katastrofy humanitarne, co może doprowadzić do nowego kryzysu migracyjnego w Europie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Skutki zapowiedziano na wypadek klęski głodu wywołanej wstrzymaniem eksportu żywności z Ukrainy. Od lata 2022 do lipca 2023 r. umowa zbożowa pozwoliła wywieźć ponad 30 mln ton zboża, a głód stwierdzony w 2025 r. w Gazie i części Sudanu wynikał głównie z wojen i blokowania pomocy.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "UN chief regrets Russia’s decision to withdraw from grain deal",
+     "url": "https://news.un.org/en/story/2023/07/1138752"
+    },
+    {
+     "title": "Acute food insecurity and malnutrition remain alarmingly high as crises deepen, UN, EU and partners warn in new report",
+     "url": "https://www.wfp.org/news/acute-food-insecurity-and-malnutrition-remain-alarmingly-high-crises-deepen-un-eu-and-partners"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Porozumienie czarnomorskie, zakończone 17 lipca 2023 r., pozwoliło wywieźć z Ukrainy ponad 30 mln ton zboża na rynki światowe.",
+      "data": "2023-07-17",
+      "url": "https://news.un.org/en/story/2023/07/1138752",
+      "title": "UN chief regrets Russia’s decision to withdraw from grain deal"
+     },
+     {
+      "fakt": "Klęska głodu w 2025 r. w prowincji Gaza i części Sudanu była spowodowana głównie konfliktem i ograniczonym dostępem pomocy humanitarnej.",
+      "data": "2026-04-24",
+      "url": "https://www.wfp.org/news/acute-food-insecurity-and-malnutrition-remain-alarmingly-high-crises-deepen-un-eu-and-partners",
+      "title": "Acute food insecurity and malnutrition remain alarmingly high as crises deepen, UN, EU and partners warn in new report"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brw-rosja-niszczy-az-do-spelnienia-warunkow": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Rosja przerwie niszczenie Ukrainy dopiero wtedy, gdy zostaną spełnione warunki Kremla.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. Rosja nie przerwała wojny. Kreml przez cały czas uzależniał jej koniec od swoich warunków, m.in. wycofania wojsk ukraińskich z Donbasu. Wojna trwa, więc ostatecznego rozstrzygnięcia jeszcze nie ma.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Kremlin spokesperson reiterates demands for Ukraine to give up territory in exchange for end to war",
+     "url": "https://kyivindependent.com/moscow-repeats-peace-terms-demands-land-neutrality-from-ukraine/amp"
+    },
+    {
+     "title": "Kremlin comments on \"Anchorage formula\": Ukraine must withdraw from Donbas",
+     "url": "https://www.yahoo.com/news/articles/kremlin-comments-anchorage-formula-ukraine-101700749.html"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "niska",
+   "priorContext": "Na początku marca 2022 r. Rosja ostrzeliwała miasta i stawiała Ukrainie maksymalistyczne żądania; wielu liczyło jednak, że sankcje i opór zmuszą ją do ustępstw.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rzecznik Kremla powtórzył żądania: wycofanie Ukrainy z czterech częściowo okupowanych obwodów, rezygnacja z NATO i status neutralny w zamian za koniec wojny.",
+      "data": "2025-04-23",
+      "url": "https://kyivindependent.com/moscow-repeats-peace-terms-demands-land-neutrality-from-ukraine/amp",
+      "title": "Kremlin spokesperson reiterates demands for Ukraine to give up territory in exchange for end to war"
+     },
+     {
+      "fakt": "Pieskow nazwał wycofanie wojsk ukraińskich z Donbasu bardzo ważnym warunkiem zakończenia wojny.",
+      "data": "2026-01-23",
+      "url": "https://www.yahoo.com/news/articles/kremlin-comments-anchorage-formula-ukraine-101700749.html",
+      "title": "Kremlin comments on \"Anchorage formula\": Ukraine must withdraw from Donbas"
+     },
+     {
+      "fakt": "10 grudnia 2026 r. nie było rozejmu ani porozumienia; sekretarz stanu Rubio mówił, że wojna nie jest bliska rozwiązania.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia | Russia-Ukraine war News | Al Jazeera"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brw-polska-nie-nastepnym-celem-rosji": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Rosyjska agresja na Ukrainę nie oznacza, że następnym celem ataku będzie Polska.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. Rosja nie zaatakowała zbrojnie Polski. We wrześniu 2025 r. jej drony naruszyły jednak polską przestrzeń powietrzną, a we wrześniu 2026 r. premier Tusk mówił o rosyjskich planach uderzeń na państwa wspierające Ukrainę, w tym Polskę, więc sprawa pozostaje nierozstrzygnięta.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland shoots down Russian drones: Will NATO enter war in Ukraine?",
+     "url": "https://aljazeera.com/news/2025/9/10/poland-shoots-down-russian-drones-will-nato-enter-war-in-ukraine"
+    },
+    {
+     "title": "Tusk: intelligence sees Russian plan for drone strikes on Poland, allies",
+     "url": "https://www.euronews.com/my-europe/2026/09/17/tusk-intelligence-sees-russian-plan-for-drone-strikes-on-poland-allies"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r. rosyjska ofensywa na Ukrainie grzęzła, a Polska jako członek NATO była objęta art. 5; bezpośredni atak na nią uważano za mało prawdopodobny, choć obawy w debacie publicznej były silne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjskie drony naruszyły polską przestrzeń powietrzną; wstępnie mówiono o 19 naruszeniach",
+      "data": "2025-09-10",
+      "url": "https://aljazeera.com/news/2025/9/10/poland-shoots-down-russian-drones-will-nato-enter-war-in-ukraine",
+      "title": "Poland shoots down Russian drones: Will NATO enter war in Ukraine?"
+     },
+     {
+      "fakt": "Tusk powiedział w Sejmie, że według wywiadu Rosja planuje uderzenia dronów i rakiet na państwa wspierające Ukrainę, w tym Polskę",
+      "data": "2026-09-17",
+      "url": "https://www.euronews.com/my-europe/2026/09/17/tusk-intelligence-sees-russian-plan-for-drone-strikes-on-poland-allies",
+      "title": "Tusk: intelligence sees Russian plan for drone strikes on Poland, allies"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brw-mocarstwa-tworza-wlasne-organizacje": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Chiny i USA (w mniejszym stopniu Indie i Rosja) będą w coraz większym stopniu tworzyć własne organizacje bez udziału konkurencyjnych mocarstw.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po wypowiedzi USA powołały w styczniu 2026 r. Radę Pokoju, do której Chiny nie przystąpiły, i wystąpiły z 66 organizacji międzynarodowych. W lipcu 2026 r. 29 państw podpisało w Szanghaju porozumienie o utworzeniu z inicjatywy Chin Światowej Organizacji Współpracy w dziedzinie AI; wśród założycieli jest Rosja.",
+   "outcomeDate": "2026-07-16",
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "President Trump Ratifies Board of Peace in Historic Ceremony, Opening Path to Hope and Dignity for Gazans",
+     "url": "https://www.whitehouse.gov/releases/2026/01/president-trump-ratifies-board-of-peace-in-historic-ceremony-opening-path-to-hope-and-dignity-for-gazans/"
+    },
+    {
+     "title": "China rejects offer to join Board of Peace, says 'firmly committed to safeguarding international system with UN at core'",
+     "url": "https://www.lokmattimes.com/international/china-rejects-offer-to-join-board-of-peace-says-firmly-committed-to-safeguarding-international-system-with-un-at-core"
+    },
+    {
+     "title": "Agreement signed to establish World Artificial Intelligence Cooperation Organization",
+     "url": "https://english.shanghai.gov.cn/en-WAICHighlights/20260717/bf06ab51a50a43a58e1d1c63855df461.html"
+    },
+    {
+     "title": "Fact Sheet: President Donald J. Trump Withdraws the United States from International Organizations that Are Contrary to the Interests of the United States",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-withdraws-the-united-states-from-international-organizations-that-are-contrary-to-the-interests-of-the-united-states/"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2025 r. rywalizacja USA–Chiny była ostra, działały już formaty bez drugiej strony (AUKUS, RCEP, BRICS), a Waszyngton dystansował się od organizacji wielostronnych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "22 stycznia 2026 r. Trump ratyfikował w Davos kartę Rady Pokoju, nowej organizacji z członkostwem na zaproszenie.",
+      "data": "2026-01-22",
+      "url": "https://www.whitehouse.gov/releases/2026/01/president-trump-ratifies-board-of-peace-in-historic-ceremony-opening-path-to-hope-and-dignity-for-gazans/",
+      "title": "President Trump Ratifies Board of Peace in Historic Ceremony, Opening Path to Hope and Dignity for Gazans"
+     },
+     {
+      "fakt": "Chiny nie przyjęły zaproszenia do Rady Pokoju, podkreślając przywiązanie do systemu z ONZ w centrum.",
+      "data": "2026-01",
+      "url": "https://www.lokmattimes.com/international/china-rejects-offer-to-join-board-of-peace-says-firmly-committed-to-safeguarding-international-system-with-un-at-core",
+      "title": "China rejects offer to join Board of Peace, says 'firmly committed to safeguarding international system with UN at core'"
+     },
+     {
+      "fakt": "16 lipca 2026 r. przedstawiciele 29 państw podpisali w Szanghaju porozumienie o utworzeniu Światowej Organizacji Współpracy w dziedzinie AI.",
+      "data": "2026-07-16",
+      "url": "https://english.shanghai.gov.cn/en-WAICHighlights/20260717/bf06ab51a50a43a58e1d1c63855df461.html",
+      "title": "Agreement signed to establish World Artificial Intelligence Cooperation Organization"
+     },
+     {
+      "fakt": "7 stycznia 2026 r. USA ogłosiły wystąpienie z 66 organizacji międzynarodowych.",
+      "data": "2026-01-07",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-withdraws-the-united-states-from-international-organizations-that-are-contrary-to-the-interests-of-the-united-states/",
+      "title": "Fact Sheet: President Donald J. Trump Withdraws the United States from International Organizations that Are Contrary to the Interests of the United States"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał regionalizację i tworzenie struktur pod interesy mocarstw, co zgadza się z powstaniem Rady Pokoju i chińskiej organizacji ds. AI."
+    }
+   }
+  },
+  "brw-nato-zniknie-lub-straci-skutecznosc": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "NATO za jakiś czas może przestać istnieć albo stracić na skuteczności, z czym trzeba się liczyć.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor wskazał, że trzeba brać pod uwagę rozpad albo osłabienie NATO, ale równocześnie rozważał wariant, w którym sojusz przetrwa. Nie zapowiedział, że któryś z tych scenariuszy nastąpi.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "brw-panstwa-skandynawskie-scislej-skoordynowane": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Państwa skandynawskie będą z czasem coraz ściślej zsynchronizowane i skoordynowane na wypadek wojny.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W maju 2026 r. ministrowie obrony państw nordyckich potwierdzili zacieśnianie współpracy, m.in. w przerzucie wojsk przez granice i obronie powietrznej. 11–12 listopada 2026 r. uzgodnili rozpoczęcie prac nad nordycką umową obronną, która ma pozwolić na bliższą współpracę. Umowa nie jest jeszcze zawarta, a proces trwa.",
+   "outcomeDate": "2026-11-12",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Joint Statement by the Nordic Ministers of Defence – Nordic Defence Cooperation",
+     "url": "https://arkiv.regeringen.se/uttalanden/2026/05/joint-statement-by-the-nordic-ministers-of-defence--nordic-defence-cooperation/"
+    },
+    {
+     "title": "Nordic countries to work towards common defence deal",
+     "url": "https://www.thestar.com.my/news/world/2026/11/12/nordic-countries-to-work-towards-common-defence-deal-norway-says"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2025 r. po wejściu Finlandii i Szwecji do NATO państwa nordyckie intensywnie rozwijały współpracę w ramach NORDEFCO (Wizja 2030).",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na spotkaniu 5–6 maja 2026 r. nordyccy ministrowie obrony wskazali jako priorytety m.in. przerzut sił przez granice, domenę powietrzną oraz drony i ich zwalczanie.",
+      "data": "2026-05-07",
+      "url": "https://arkiv.regeringen.se/uttalanden/2026/05/joint-statement-by-the-nordic-ministers-of-defence--nordic-defence-cooperation/",
+      "title": "Joint Statement by the Nordic Ministers of Defence – Nordic Defence Cooperation"
+     },
+     {
+      "fakt": "W listopadzie 2026 r. Norwegia, Szwecja, Dania, Finlandia i Islandia zapowiedziały prace nad wspólną umową obronną.",
+      "data": "2026-11-12",
+      "url": "https://www.thestar.com.my/news/world/2026/11/12/nordic-countries-to-work-towards-common-defence-deal-norway-says",
+      "title": "Nordic countries to work towards common defence deal"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brw-brak-ataku-na-polske-przy-niepodleglej-ukrainie": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Dopóki Ukraina pozostanie niepodległa i dobrze uzbrojona, Rosja nie zaatakuje Polski.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do 23 grudnia 2026 r. Ukraina pozostaje niepodległa i walczy, a Rosja nie dokonała zbrojnej napaści na Polskę. Dochodziło do incydentów, m.in. w listopadzie 2026 r. polską przestrzeń powietrzną naruszyły obiekty uznane przez rząd za rosyjskie. Teza nie ma terminu, więc pozostaje otwarta.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland condemns Russian 'provocation' after airspace violations",
+     "url": "https://aljazeera.com/news/2026/11/20/poland-condemns-russian-provocation-after-airspace-violations"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2025 r., po wtargnięciu rosyjskich dronów do Polski, obawiano się eskalacji, ale pełnoskalowy atak na Polskę w czasie wojny z Ukrainą uważano za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2026 r. trzy rosyjskie obiekty, prawdopodobnie dwa pociski i dron, naruszyły polską przestrzeń powietrzną; premier Tusk nazwał to celową prowokacją.",
+      "data": "2026-11-20",
+      "url": "https://aljazeera.com/news/2026/11/20/poland-condemns-russian-provocation-after-airspace-violations",
+      "title": "Poland condemns Russian 'provocation' after airspace violations"
+     },
+     {
+      "fakt": "W grudniu 2026 r. wojna Rosji z Ukrainą nadal trwała, a państwo ukraińskie uczestniczyło w uzgadnianiu stanowisk do rozmów pokojowych.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia | Russia-Ukraine war News | Al Jazeera"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brw-trwaly-ubytek-ludnosci-ukrainy": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Utrata przez Ukrainę wielu milionów obywateli z dużym prawdopodobieństwem będzie trwała.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. masowych powrotów nie było: pod ochroną tymczasową w UE było pod koniec października 2026 r. 4,38 mln osób, wobec 4,3 mln rok wcześniej. UNHCR odnotował też spadek chęci powrotu wśród uchodźców. Czy strata okaże się trwała, pokażą dopiero lata po wojnie.",
+   "outcomeDate": "2026-10",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Temporary protection decisions highest in 2 years",
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251110-2"
+    },
+    {
+     "title": "Temporary protection for persons fleeing Ukraine - monthly statistics",
+     "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Temporary_protection_for_persons_fleeing_Ukraine_-_monthly_statistics"
+    },
+    {
+     "title": "UNHCR records decrease in intentions of Ukrainian refugees to return to Ukraine, but most would return within first year if safety guaranteed",
+     "url": "https://en.interfax.com.ua/news/general/1149767.html"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2025 r., po ponad trzech i pół roku wojny, miliony Ukraińców mieszkały za granicą i powszechnie spodziewano się, że duża ich część nie wróci.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pod koniec września 2025 r. ochronę tymczasową w UE miało 4,3 mln osób, które uciekły z Ukrainy.",
+      "data": "2025-09",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251110-2",
+      "title": "Temporary protection decisions highest in 2 years"
+     },
+     {
+      "fakt": "Pod koniec października 2026 r. ochronę tymczasową w UE miało 4,38 mln osób.",
+      "data": "2026-10",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Temporary_protection_for_persons_fleeing_Ukraine_-_monthly_statistics",
+      "title": "Temporary protection for persons fleeing Ukraine - monthly statistics"
+     },
+     {
+      "fakt": "Siódma runda badania UNHCR pokazała spadek zamiarów powrotu uchodźców z Ukrainy, choć większość wróciłaby w pierwszym roku po zapewnieniu bezpieczeństwa.",
+      "data": "2026-03-06",
+      "url": "https://en.interfax.com.ua/news/general/1149767.html",
+      "title": "UNHCR records decrease in intentions of Ukrainian refugees to return to Ukraine, but most would return within first year if safety guaranteed"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

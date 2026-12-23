@@ -1,0 +1,1998 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "bru-kryzys-ekonomiczny-po-pandemii",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-ciaglosc-polityki-zagranicznej-indonezji",
+   "wzorzec": "sprawdzona",
+   "ocena": "otwarta",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "jbt-usa-niszczyciele-wzdluz-spratly": {
+   "person": "jacek-bartosiak",
+   "thesis": "Niebawem wzdłuż archipelagu Spratly przepłyną w kolejnej operacji dwa amerykańskie niszczyciele rakietowe.",
+   "outcome": "chybiona",
+   "outcomeNote": "Kolejna operacja swobody żeglugi, 30 stycznia 2016 r., objęła jeden niszczyciel (USS Curtis Wilbur) i Wyspy Paracelskie, nie Spratly. Następna przy Spratly, 10 maja 2016 r., to znów pojedynczy okręt, USS William P. Lawrence.",
+   "outcomeDate": "2016-05-10",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "FONOPs during the Obama administration",
+     "url": "https://en.wikipedia.org/wiki/FONOPs_during_the_Obama_administration"
+    },
+    {
+     "title": "US Navy carries out third FONOP in South China Sea",
+     "url": "https://www.lowyinstitute.org/the-interpreter/us-navy-carries-out-third-fonop-south-china-sea"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "Po rejsie USS Lassen z października 2015 r. Waszyngton zapowiadał kolejne operacje swobody żeglugi na Morzu Południowochińskim, ale bez ujawnionych terminów i składu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 stycznia 2016 r. USS Curtis Wilbur przepłynął w pobliżu wyspy Triton na Paracelach; 10 maja 2016 r. USS William P. Lawrence w pobliżu rafy Fiery Cross na Spratly.",
+      "data": "2016-05-10",
+      "url": "https://en.wikipedia.org/wiki/FONOPs_during_the_Obama_administration",
+      "title": "FONOPs during the Obama administration"
+     },
+     {
+      "fakt": "Operacja z 10 maja 2016 r. była trzecią po październiku 2015 i styczniu 2016 r. i wykonał ją jeden niszczyciel.",
+      "data": "2016-05-10",
+      "url": "https://www.lowyinstitute.org/the-interpreter/us-navy-carries-out-third-fonop-south-china-sea",
+      "title": "US Navy carries out third FONOP in South China Sea"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-chinskie-firmy-buduja-szlak-do-europy": {
+   "person": "jacek-bartosiak",
+   "thesis": "Chińskie firmy będą budować lądowy szlak handlowy przez Azję Centralną do Europy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chiński wykonawca buduje od 2024 r. kolej Chiny–Kirgistan–Uzbekistan, a ruch kolejowy Chiny–Europa wzrósł z 1702 kursów w 2016 r. do 20 022 w 2025 r. Zapowiedziana lądowa ekspansja stała się faktem.",
+   "outcomeDate": "2025",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Construction of China–Kyrgyzstan–Uzbekistan railway progressing as planned – Kyrgyz Transport Minister",
+     "url": "https://kun.uz/en/news/2025/11/13/construction-of-china-kyrgyzstan-uzbekistan-railway-progressing-as-planned-kyrgyz-transport-minister"
+    },
+    {
+     "title": "China-Europe freight train service tops 140,000 trips",
+     "url": "https://en.people.cn/n3/2026/1022/c90000-20511368.html"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2015 r. Chiny oficjalnie realizowały Pas i Szlak, powołały bank inwestycyjny, a pociągi Chiny–Europa już kursowały.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chińska państwowa spółka China Railways jest głównym wykonawcą budowanej od 2024 r. kolei Chiny–Kirgistan–Uzbekistan.",
+      "data": "2025-11-14",
+      "url": "https://kun.uz/en/news/2025/11/13/construction-of-china-kyrgyzstan-uzbekistan-railway-progressing-as-planned-kyrgyz-transport-minister",
+      "title": "Construction of China–Kyrgyzstan–Uzbekistan railway progressing as planned – Kyrgyz Transport Minister"
+     },
+     {
+      "fakt": "Liczba rocznych kursów pociągów towarowych Chiny–Europa wzrosła z 1702 w 2016 r. do 20 022 w 2025 r.",
+      "data": "2026-10-22",
+      "url": "https://en.people.cn/n3/2026/1022/c90000-20511368.html",
+      "title": "China-Europe freight train service tops 140,000 trips"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor tłumaczył to chęcią ominięcia morskiej przewagi USA i nadwyżkami Chin; budowa i rozwój szlaku nastąpiły, ale samych motywów dane nie rozstrzygają."
+    }
+   }
+  },
+  "jbt-mocarstwa-morskie-z-rosja-przeciw-chinom": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli chiński Nowy Jedwabny Szlak będzie się rozwijał, a Chiny wcześniej się nie załamią, mocarstwa morskie sprzymierzą się z Rosją przeciw Chinom.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Kolejowy szlak do Europy rozrósł się do 20 tys. przejazdów w 2025 r., a sojusz mocarstw morskich z Rosją nie powstał. W październiku 2025 r. USA objęły sankcjami rosyjskie koncerny naftowe, a w maju 2026 r. Putin w Pekinie mówił o bezprecedensowym poziomie relacji z Chinami. Teza nie ma terminu.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China-Europe freight train trips top 140,000 as land corridor gains ground",
+     "url": "https://en.people.cn/n3/2026/1023/c90000-20511569.html"
+    },
+    {
+     "title": "Treasury Sanctions Major Russian Oil Companies, Calls on Moscow to Immediately Agree to Ceasefire",
+     "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/3f8422d"
+    },
+    {
+     "title": "Russia-China ties ‘stabilising’ force in world, Putin says before Xi talks",
+     "url": "https://www.aljazeera.com/news/2026/5/19/russia-china-ties-stabilising-force-in-world-putin-says-before-xi-talks"
+    }
+   ],
+   "prior": 0.1,
+   "priorConfidence": "niska",
+   "priorContext": "W grudniu 2015 r. Zachód utrzymywał sankcje na Rosję za Krym, a Rosja zbliżała się do Chin, więc sojusz mocarstw morskich z Rosją uważano za bardzo mało prawdopodobny w przewidywalnym czasie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Liczba rocznych przejazdów pociągów Chiny–Europa wzrosła z 1702 w 2016 r. do 20 022 w 2025 r.",
+      "data": "2026-10-23",
+      "url": "https://en.people.cn/n3/2026/1023/c90000-20511569.html",
+      "title": "China-Europe freight train trips top 140,000 as land corridor gains ground"
+     },
+     {
+      "fakt": "Departament Skarbu USA objął sankcjami Rosnieft i Łukoil.",
+      "data": "2025-10-22",
+      "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/3f8422d",
+      "title": "Treasury Sanctions Major Russian Oil Companies, Calls on Moscow to Immediately Agree to Ceasefire"
+     },
+     {
+      "fakt": "Putin przed rozmowami z Xi w Pekinie mówił o bezprecedensowym poziomie relacji; handel Rosji z Chinami ponad dwukrotnie wzrósł w latach 2020–2024, do 245 mld dolarów.",
+      "data": "2026-05-19",
+      "url": "https://www.aljazeera.com/news/2026/5/19/russia-china-ties-stabilising-force-in-world-putin-says-before-xi-talks",
+      "title": "Russia-China ties ‘stabilising’ force in world, Putin says before Xi talks"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor opierał się na analogii, że państwo morskie zawsze sprzymierza się z lądowym przeciw państwu nadbrzeżnemu; dotąd stało się odwrotnie."
+    }
+   }
+  },
+  "jbt-nato-nie-obroni-baltow-bez-wojsk": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Rosja dokona inwazji na państwa bałtyckie, gdy nie stacjonują tam wojska NATO, z wojskowego punktu widzenia nie da się ich obronić.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy inwazji Rosji na państwa bałtyckie bez obecności tam wojsk NATO. Do inwazji nie doszło, a w Estonii, na Łotwie i Litwie stacjonują dziś wielonarodowe siły Sojuszu.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Collective defence and Article 5",
+     "url": "https://www.nato.int/cps/en/natohq/topics_110496.htm"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "NATO powołało się na artykuł 5 tylko raz, po zamachach z 11 września 2001 r.; w państwach bałtyckich i w Polsce stacjonują wielonarodowe siły lądowe Sojuszu.",
+      "data": "2026",
+      "url": "https://www.nato.int/cps/en/natohq/topics_110496.htm",
+      "title": "Collective defence and Article 5"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-nato-pol-roku-na-odpowiedz": {
+   "person": "jacek-bartosiak",
+   "thesis": "W razie rosyjskiej agresji państwa NATO w Europie Środkowej potrzebowałyby sześciu miesięcy, by na nią odpowiedzieć.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Czas reakcji można byłoby sprawdzić dopiero po rosyjskiej agresji na państwa NATO w regionie. Do takiej agresji dotąd nie doszło.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Collective defence and Article 5",
+     "url": "https://www.nato.int/cps/en/natohq/topics_110496.htm"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "NATO powołało się na artykuł 5 tylko raz, po zamachach z 11 września 2001 r.; w państwach bałtyckich i w Polsce stacjonują wielonarodowe siły lądowe Sojuszu.",
+      "data": "2026",
+      "url": "https://www.nato.int/cps/en/natohq/topics_110496.htm",
+      "title": "Collective defence and Article 5"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-polska-bez-sojuszniczych-dywizji": {
+   "person": "jacek-bartosiak",
+   "thesis": "W razie rosyjskiej agresji przewidziana w planach pomoc kilku sojuszniczych dywizji dla Polski nie nadejdzie, bo tych wojsk już nie ma.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To, czy sojusznicze dywizje przyjdą Polsce z pomocą, okazałoby się dopiero po rosyjskiej agresji. Do takiej agresji dotąd nie doszło, a artykułu 5 użyto tylko raz, w 2001 r.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Collective defence and Article 5",
+     "url": "https://www.nato.int/cps/en/natohq/topics_110496.htm"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "NATO powołało się na artykuł 5 tylko raz, po zamachach z 11 września 2001 r.; w państwach bałtyckich i w Polsce stacjonują wielonarodowe siły lądowe Sojuszu.",
+      "data": "2026",
+      "url": "https://www.nato.int/cps/en/natohq/topics_110496.htm",
+      "title": "Collective defence and Article 5"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-rosja-nie-podporzadkuje-wschodniej-ukrainy": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rosja raczej nie zdoła w pełni podporządkować sobie wschodniej Ukrainy.",
+   "outcome": "otwarta",
+   "outcomeNote": "Po ponad dwunastu latach Rosja nie opanowała całej wschodniej Ukrainy: w grudniu 2026 r. według ISW Ukraińcy nadal trzymali około 19% Donbasu. Od 2014 r. Rosja znacznie jednak powiększyła zajęty obszar, a wojna trwa.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Why the Kremlin Is Shutting Down the Novorossiya Project",
+     "url": "https://carnegieendowment.org/posts/2015/05/why-the-kremlin-is-shutting-down-the-novorossiya-project"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    },
+    {
+     "title": "Russian occupation of Ukraine",
+     "url": "https://en.wikipedia.org/wiki/Russian-occupied_territories_of_Ukraine"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2014 r., po wyborze Poroszenki i starcie operacji antyterrorystycznej, separatyści trzymali tylko część Donbasu, a otwartą inwazję na dużą skalę uważano za mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "20 maja 2015 r. przywódcy republik w Doniecku i Ługańsku porzucili projekt „Noworosji” obejmujący południowo-wschodnią Ukrainę.",
+      "data": "2015-05-20",
+      "url": "https://carnegieendowment.org/posts/2015/05/why-the-kremlin-is-shutting-down-the-novorossiya-project",
+      "title": "Why the Kremlin Is Shutting Down the Novorossiya Project"
+     },
+     {
+      "fakt": "W grudniu 2026 r. według ISW Ukraina trzymała około 19% Donbasu, a Rosja w 2026 r. zyskała tylko 83 km².",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     },
+     {
+      "fakt": "Według danych z grudnia 2024 r. Rosja kontrolowała około 72% obwodu donieckiego, 99% ługańskiego i 5% charkowskiego.",
+      "data": "2024-12",
+      "url": "https://en.wikipedia.org/wiki/Russian-occupied_territories_of_Ukraine",
+      "title": "Russian occupation of Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na trudności Kremla z destabilizacją i opór USA; w 2015 r. projekt Noworosji porzucono, ale w 2022 r. Rosja wróciła z pełnoskalową inwazją."
+    }
+   }
+  },
+  "jbt-polskie-f16-pociski-pod-kontrola-usa": {
+   "person": "jacek-bartosiak",
+   "thesis": "Polskie F-16 po wyposażeniu w amerykańskie pociski JASSM prawdopodobnie będą podlegać kontroli operacyjnej Waszyngtonu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Polska kupiła pociski JASSM w grudniu 2014 r., a pierwsze dotarły do bazy w Krzesinach w styczniu 2017 r. Warunki dotyczące ich użycia nie są publicznie znane: nie ma dokumentu, który potwierdzałby amerykańską kontrolę operacyjną nad tymi samolotami albo ją wykluczał.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Polskie F-16 z pociskami JASSM. Pierwsza dostawa",
+     "url": "https://defence24.pl/sily-zbrojne/polskie-f-16-z-pociskami-jassm-pierwsza-dostawa"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pierwsze pociski AGM-158A JASSM dostarczono do bazy Poznań-Krzesiny; umowę z rządem USA podpisano w grudniu 2014 r.",
+      "data": "2017-01-20",
+      "url": "https://defence24.pl/sily-zbrojne/polskie-f-16-z-pociskami-jassm-pierwsza-dostawa",
+      "title": "Polskie F-16 z pociskami JASSM. Pierwsza dostawa"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-dozbrojenie-polski-koszty-zyski-usa": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Polska będzie dozbrajana w celu powstrzymywania Rosji, to ona poniesie największe koszty, a USA osiągną na tym istotne zyski.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Polska kupuje amerykańską broń za własne i pożyczone pieniądze: same 96 śmigłowców Apache to kontrakt z 2024 r. wart ok. 10 mld dolarów, a pożyczki i gwarancje z USA sięgnęły we wrześniu 2026 r. prawie 20 mld dolarów, przy częściowym dofinansowaniu kosztów przez USA. W 2020 r. Warszawa zgodziła się też finansować infrastrukturę i logistykę wojsk USA w Polsce.",
+   "outcomeDate": "2026-09-09",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland secures further $4bn financing from US to buy American military equipment",
+     "url": "https://notesfrompoland.com/2026/09/09/poland-secures-further-4bn-financing-from-us-to-buy-american-military-equipment/"
+    },
+    {
+     "title": "Poland Agrees To Pay Almost All Costs of US Troop Presence",
+     "url": "https://breakingdefense.com/2020/08/poland-agrees-to-pay-almost-all-costs-of-us-troop-presence/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2014 r., po aneksji Krymu, Polska realizowała program modernizacji armii finansowany głównie z własnego budżetu, a pomoc wojskowa USA dla niej była niewielka.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Umowa na 96 śmigłowców AH-64E Apache z 2024 r. była warta ok. 10 mld dolarów; finansowanie FMF dla Polski osiągnęło prawie 20 mld dolarów, a nową pożyczkę częściowo dotuje rząd USA.",
+      "data": "2026-09-09",
+      "url": "https://notesfrompoland.com/2026/09/09/poland-secures-further-4bn-financing-from-us-to-buy-american-military-equipment/",
+      "title": "Poland secures further $4bn financing from US to buy American military equipment"
+     },
+     {
+      "fakt": "Polska zgodziła się finansować infrastrukturę i wsparcie logistyczne dla wojsk USA, pokrywając większość kosztów ich stacjonowania.",
+      "data": "2020-08-03",
+      "url": "https://breakingdefense.com/2020/08/poland-agrees-to-pay-almost-all-costs-of-us-troop-presence/",
+      "title": "Poland Agrees To Pay Almost All Costs of US Troop Presence"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na dążenie USA do wzmocnienia Polski jej kosztem; rozkład płatności się potwierdza, lecz intencji nie da się z niego wyczytać, a USA dały też pożyczki na preferencyjnych warunkach."
+    }
+   }
+  },
+  "jbt-usa-straz-przybrzezna-poza-spornym-akwenem": {
+   "person": "jacek-bartosiak",
+   "thesis": "Amerykańska straż przybrzeżna nie dopłynie na sporny akwen Morza Południowochińskiego.",
+   "outcome": "chybiona",
+   "outcomeNote": "W maju 2019 r. okręt amerykańskiej straży przybrzeżnej ćwiczył z Filipińczykami w pobliżu spornej ławicy Scarborough, obserwowany przez chińskie jednostki. W 2023 r. kolejny kuter, Stratton, działał na Morzu Południowochińskim.",
+   "outcomeDate": "2019-05-14",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Philippine, American Coast Guards Hold Joint Drills in South China Sea",
+     "url": "https://www.rfa.org/english/news/china/philippines-southchinasea-05152019163110.html"
+    },
+    {
+     "title": "Coast Guard Cutter Stratton patrols South China Sea",
+     "url": "http://www.dvidshub.net/image/7874750/coast-guard-cutter-stratton-patrols-south-china-sea"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "niska",
+   "priorContext": "W połowie 2015 r. Chiny budowały sztuczne wyspy, a USA dopiero rozważały patrole marynarki; rozmieszczanie amerykańskiej straży przybrzeżnej na tych wodach nie było szeroko zapowiadane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Straże przybrzeżne USA i Filipin przeprowadziły wspólne ćwiczenia w pobliżu ławicy Scarborough; w oddali były dwie jednostki chińskiej straży przybrzeżnej",
+      "data": "2019-05-15",
+      "url": "https://www.rfa.org/english/news/china/philippines-southchinasea-05152019163110.html",
+      "title": "Philippine, American Coast Guards Hold Joint Drills in South China Sea"
+     },
+     {
+      "fakt": "Kuter US Coast Guard Stratton patrolował Morze Południowochińskie",
+      "data": "2023-05-24",
+      "url": "http://www.dvidshub.net/image/7874750/coast-guard-cutter-stratton-patrols-south-china-sea",
+      "title": "Coast Guard Cutter Stratton patrols South China Sea"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uważał, że akwen jest dla straży przybrzeżnej za daleko, tymczasem USA wysłały tam jej duże kutry."
+    }
+   }
+  },
+  "jbt-konflikt-chiny-usa-na-morzu-poludniowochinskim": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli dojdzie do konfliktu Chin i USA o hegemonię, bardzo prawdopodobne, że zacznie się on na Morzu Południowochińskim.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Do grudnia 2026 r. nie doszło do bezpośredniego starcia zbrojnego USA i Chin. Na Morzu Południowochińskim trwają ostre incydenty, głównie chińsko-filipińskie, a rywalizacja mocarstw toczy się też na innych polach, więc nie da się wskazać początku konfliktu, o którym mowa.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jbt-polska-poprze-unijna-polityke-obronna": {
+   "person": "jacek-bartosiak",
+   "thesis": "Gdyby UE miała prawdziwą politykę międzynarodową i jeden ośrodek decyzyjny służący polskiemu bezpieczeństwu, Polska chętnie poparłaby ambitniejszą wspólną politykę obronną z realnymi zdolnościami wojskowymi.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Poparcie Polski zapowiedziano pod warunkiem, że Unia zyska jeden ośrodek decyzyjny w sprawach międzynarodowych. We wrześniu 2026 r. większość decyzji w tej dziedzinie nadal wymagała jednomyślności 27 państw.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "11 EU members push to curb foreign policy vetoes as bloc weighs wider reform",
+     "url": "https://www.intellinews.com/11-eu-members-push-to-curb-foreign-policy-vetoes-as-bloc-weighs-wider-reform-464928/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Większość decyzji wspólnej polityki zagranicznej i bezpieczeństwa UE nadal wymaga jednomyślności, więc może je zablokować każde państwo.",
+      "data": "2026-09-01",
+      "url": "https://www.intellinews.com/11-eu-members-push-to-curb-foreign-policy-vetoes-as-bloc-weighs-wider-reform-464928/",
+      "title": "11 EU members push to curb foreign policy vetoes as bloc weighs wider reform"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-polska-tarcza-niezalezna-od-usa": {
+   "person": "jacek-bartosiak",
+   "thesis": "Realizacja polskiego projektu tarczy antyrakietowej dałaby Polsce własną obronę przeciwlotniczą i przeciwrakietową z dowodzeniem niezależnym od USA.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Pierwsza faza programu Wisła osiągnęła w grudniu 2025 r. pełną gotowość operacyjną: polscy żołnierze obsługują Patrioty z systemem dowodzenia IBCS. System jest jednak amerykańskiej produkcji, a cały program nie jest ukończony. Z publicznych danych nie da się ustalić, na ile dowodzenie jest w praktyce niezależne od USA.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Republic of Poland declares Full Operational Capability of IBCS-enabled PATRIOT AMD system",
+     "url": "https://www.army.mil/article/289754"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Polska ogłosiła pełną gotowość operacyjną zestawów Patriot z systemem IBCS; wyrzutnie są amerykańskie, a w osiągnięciu gotowości pomagała armia USA.",
+      "data": "2025-12-22",
+      "url": "https://www.army.mil/article/289754",
+      "title": "Republic of Poland declares Full Operational Capability of IBCS-enabled PATRIOT AMD system"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-turcja-zakonczy-rosyjska-obecnosc-bliski-wschod": {
+   "person": "jacek-bartosiak",
+   "thesis": "Turcja, gdyby chciała, w ciągu tygodnia zakończyłaby rosyjską obecność wojskową na Bliskim Wschodzie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Tezę można byłoby sprawdzić, gdyby Turcja postanowiła usunąć Rosjan, a do takiej próby nie doszło. W czerwcu 2026 r. Rosja rozmawiała o przyszłości swoich baz z rządem Syrii.",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Russia in Talks With Syria to 'Reformat' Military Bases",
+     "url": "https://www.themoscowtimes.com/2026/06/10/russia-in-talks-with-syria-to-reformat-military-bases-a92971"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja prowadzi z rządem Syrii rozmowy o możliwym przekształceniu swoich baz w Tartusie i Hmejmim.",
+      "data": "2026-06-10",
+      "url": "https://www.themoscowtimes.com/2026/06/10/russia-in-talks-with-syria-to-reformat-military-bases-a92971",
+      "title": "Russia in Talks With Syria to 'Reformat' Military Bases"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-polska-koncepcja-bitwy-polaczonej": {
+   "person": "jacek-bartosiak",
+   "thesis": "Wnioski z przeglądu obronnego mogą doprowadzić do powstania polskiej koncepcji bitwy połączonej na wzór amerykańskiej Multi Domain Battle.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor wskazał tylko możliwość. Koncepcja Obronna RP z maja 2017 r. nie zawierała takiej koncepcji bitwy w opisie, który sprawdzono, a późniejsze prace Wojska Polskiego nad operacjami wielodomenowymi trudno wywieść z tamtego przeglądu.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Koncepcja Obronna RP: Nowa dywizja i myśliwce 5. generacji",
+     "url": "https://defence24.pl/599055,koncepcja-obronna-rp-nowa-dywizja-i-mysliwce-5-generacji"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W połowie 2017 r. przegląd obronny dopiero opublikowano, a kierownictwo MON i wojska było w trakcie dużych zmian.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Opis Koncepcji Obronnej RP z 23 maja 2017 r. mówi o systemie antydostępowym na Bałtyku i wielowarstwowej obronie powietrznej, bez pojęcia bitwy połączonej lub wielodomenowej.",
+      "data": "2017-05-23",
+      "url": "https://defence24.pl/599055,koncepcja-obronna-rp-nowa-dywizja-i-mysliwce-5-generacji",
+      "title": "Koncepcja Obronna RP: Nowa dywizja i myśliwce 5. generacji"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-polska-szykuje-wojne-bez-sojusznikow": {
+   "person": "jacek-bartosiak",
+   "thesis": "Polskie siły zbrojne będą przygotowywane także do wojny prowadzonej samodzielnie, bez udziału sojuszników.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Polska kupiła własne środki rażenia dalekiego zasięgu (wyrzutnie Chunmoo w 2022 r., pociski JASSM-ER w 2024 r.), a minister obrony mówił w 2022 r., że kraj musi być zdolny sam się bronić. Zdolności i deklaracje poszły więc w tym kierunku, ale Polska pozostaje oparta na sojuszu i nie potwierdziliśmy dokumentu, który wprost przewidywałby wojnę bez sojuszników.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Błaszczak: By móc liczyć na sojuszników, trzeba samemu się bronić",
+     "url": "https://www.bankier.pl/wiadomosc/Blaszczak-by-moc-liczyc-na-sojusznikow-trzeba-samemu-sie-bronic-opis-8369095.html"
+    },
+    {
+     "title": "Rakietowe Chunmoo z Korei dla Polski. Wielki kontrakt podpisany",
+     "url": "https://defence24.pl/sily-zbrojne/rakietowe-chunmoo-z-korei-dla-polski-wielki-kontrakt-podpisany"
+    },
+    {
+     "title": "Poland and U.S. seal $735M deal on air-to-surface missiles",
+     "url": "https://tvn24.pl/tvn24-news-in-english/poland-signs-735-mln-missile-contract-with-us-st7938152"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "W 2017 r. MON ogłosiło przegląd obronny i nową koncepcję obronną z mocniejszym naciskiem na własne zdolności odstraszania, przy utrzymaniu oparcia na NATO.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Minister obrony Mariusz Błaszczak zadeklarował, że aby liczyć na sojuszników, Polska musi być zdolna sama się bronić, i z tym wiązał rozbudowę armii.",
+      "data": "2022-07-03",
+      "url": "https://www.bankier.pl/wiadomosc/Blaszczak-by-moc-liczyc-na-sojusznikow-trzeba-samemu-sie-bronic-opis-8369095.html",
+      "title": "Błaszczak: By móc liczyć na sojuszników, trzeba samemu się bronić"
+     },
+     {
+      "fakt": "Polska zawarła umowę ramową na 288 wyrzutni K239 Chunmoo z pociskami o zasięgu ok. 80 i 290 km.",
+      "data": "2022-10-19",
+      "url": "https://defence24.pl/sily-zbrojne/rakietowe-chunmoo-z-korei-dla-polski-wielki-kontrakt-podpisany",
+      "title": "Rakietowe Chunmoo z Korei dla Polski. Wielki kontrakt podpisany"
+     },
+     {
+      "fakt": "Polska podpisała kontrakt za ok. 735 mln USD na pociski JASSM-ER o zasięgu ok. 1000 km, z dostawami od 2026 r.",
+      "data": "2024-05-28",
+      "url": "https://tvn24.pl/tvn24-news-in-english/poland-signs-735-mln-missile-contract-with-us-st7938152",
+      "title": "Poland and U.S. seal $735M deal on air-to-surface missiles"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał to z niepokojącymi zmianami w relacjach transatlantyckich i rzeczywiście Polska rozbudowała własne zdolności, choć nadal w ramach NATO."
+    }
+   }
+  },
+  "jbt-polska-marynarka-tylko-na-baltyk": {
+   "person": "jacek-bartosiak",
+   "thesis": "Polska Marynarka Wojenna będzie dostosowana tylko do działań na Bałtyku, bez projekcji siły poza Cieśniny Duńskie, z okrętami podwodnymi jako trzonem.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Polska buduje trzy duże fregaty Miecznik: pierwszą zwodowano w sierpniu 2026 r., ma do 7000 ton wyporności i zasięg 8000 mil morskich, więc może działać daleko poza Bałtykiem. W czerwcu 2026 r. zamówiono też trzy okręty podwodne, ale żaden z nowych okrętów nie jest jeszcze w służbie.",
+   "outcomeDate": "2026-08",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Polish Navy floats first frigate under major modernization program",
+     "url": "https://breakingdefense.com/2026/08/polish-navy-floats-first-frigate-under-major-modernization-program/"
+    },
+    {
+     "title": "Blekinge-class submarine",
+     "url": "https://en.wikipedia.org/wiki/Blekinge-class_submarine"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "W 2017 r. koncepcje modernizacji marynarki często się zmieniały, a ograniczenie do Bałtyku było jednym z rozważanych wariantów obok większych okrętów nawodnych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W sierpniu 2026 r. zwodowano pierwszą z trzech fregat Miecznik: do 7000 ton wyporności, zasięg 8000 mil morskich, dostawa w 2029 r.",
+      "data": "2026-08-13",
+      "url": "https://breakingdefense.com/2026/08/polish-navy-floats-first-frigate-under-major-modernization-program/",
+      "title": "Polish Navy floats first frigate under major modernization program"
+     },
+     {
+      "fakt": "29 czerwca 2026 r. Polska zamówiła trzy okręty podwodne A26; wejście do służby planowane na 2032, 2035 i 2038 r.",
+      "data": "2026-06-29",
+      "url": "https://en.wikipedia.org/wiki/Blekinge-class_submarine",
+      "title": "Blekinge-class submarine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-polskie-planowanie-wysunieta-aktywna-obrona": {
+   "person": "jacek-bartosiak",
+   "thesis": "Polskie myślenie i planowanie obronne z czasem obejmie koncepcję wysuniętej aktywnej obrony i pozyskanie potrzebnych do niej zdolności.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "1 grudnia 2026 r. szef Sztabu Generalnego przedstawił „teorię zwycięstwa”: obrona od pierwszego centymetra granicy, niszczenie potencjału przeciwnika także w głębi i odebranie mu inicjatywy, a wśród priorytetów są systemy głębokiego, precyzyjnego rażenia. Nazwa „wysunięta aktywna obrona” w relacjach nie pada, ale ten sposób myślenia i potrzebne do niego zdolności trafiły do planowania.",
+   "outcomeDate": "2026-12-01",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Odparcie Rosjan i pomoc NATO. Oto polska „teoria zwycięstwa”",
+     "url": "https://xyz.pl/dzieje-sie/odparcie-rosjan-i-pomoc-nato-oto-polska-teoria-zwyciestwa-1936"
+    },
+    {
+     "title": "Teoria zwycięstwa Sztabu Generalnego. Gen. Wiesław Kukuła o odstraszaniu i kryteriach wygranej",
+     "url": "https://portalobronny.se.pl/polityka-obronna/teoria-zwyciestwa-sztabu-generalnego-gen-wieslaw-kukula-o-odstraszaniu-i-kryteriach-wygranej-aa-G7du-TTjR-4hcv.html"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "niska",
+   "priorContext": "W połowie 2017 r., po Strategicznym Przeglądzie Obronnym, Polska planowała obronę w ramach NATO i mówiła o zdolnościach dalekiego rażenia, ale nie miała ogłoszonej koncepcji aktywnej obrony wysuniętej; bez terminu jej przyjęcie w jakiejś formie było dość prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Gen. Wiesław Kukuła ogłosił, że defensywa zaczyna się od pierwszego centymetra granicy; wśród priorytetów transformacji wojska są systemy głębokiego i precyzyjnego rażenia.",
+      "data": "2026-12-01",
+      "url": "https://xyz.pl/dzieje-sie/odparcie-rosjan-i-pomoc-nato-oto-polska-teoria-zwyciestwa-1936",
+      "title": "Odparcie Rosjan i pomoc NATO. Oto polska „teoria zwycięstwa”"
+     },
+     {
+      "fakt": "Teoria zwycięstwa Sztabu Generalnego przewiduje niszczenie potencjału przeciwnika na linii styku i w głębi, głębokie precyzyjne uderzenia i odebranie agresorowi inicjatywy.",
+      "data": "2026-12-03",
+      "url": "https://portalobronny.se.pl/polityka-obronna/teoria-zwyciestwa-sztabu-generalnego-gen-wieslaw-kukula-o-odstraszaniu-i-kryteriach-wygranej-aa-G7du-TTjR-4hcv.html",
+      "title": "Teoria zwycięstwa Sztabu Generalnego. Gen. Wiesław Kukuła o odstraszaniu i kryteriach wygranej"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-brak-znaczacych-sil-nato-w-polsce": {
+   "person": "jacek-bartosiak",
+   "thesis": "Sprowadzenie do Polski znaczących sił NATO, o które zabiegali politycy, jest mało realne.",
+   "outcome": "chybiona",
+   "outcomeNote": "Od 2017 r. w Polsce stacjonuje rotacyjnie amerykańska brygada pancerna, a łącznie jest tu około 10 tys. żołnierzy USA, czyli skala zbliżona do dwóch brygad, o które Polska prosiła w 2014 r.",
+   "outcomeDate": "2017",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Increasing the US military presence in Poland",
+     "url": "https://www.gov.pl/web/national-defence/increasing-the-us-military-presence-in-poland"
+    },
+    {
+     "title": "Ukraine Crisis: Poland Calls for 10,000 NATO Troops on its Territory",
+     "url": "https://www.atlanticcouncil.org/blogs/natosource/ukraine-crisis-poland-calls-for-10-000-nato-troops-on-its-territory/"
+    },
+    {
+     "title": "Armor arrives in Poland for back-to-back rotation",
+     "url": "https://www.army.mil/article/193851/armor_arrives_in_poland_for_back_to_back_rotation"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2014 r., tuż po aneksji Krymu, sojusznicy wysyłali tylko niewielkie oddziały, a stałe duże bazy na wschodzie uchodziły za politycznie mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Około 10 tys. żołnierzy USA stacjonuje w Polsce, głównie rotacyjnie; od 2017 r. jest tu pancerna brygadowa grupa bojowa licząca ok. 3,5 tys. żołnierzy.",
+      "data": "2020",
+      "url": "https://www.gov.pl/web/national-defence/increasing-the-us-military-presence-in-poland",
+      "title": "Increasing the US military presence in Poland"
+     },
+     {
+      "fakt": "W kwietniu 2014 r. szef polskiego MSZ prosił o rozmieszczenie w Polsce dwóch brygad NATO (według części relacji do 10 tys. żołnierzy).",
+      "data": "2014-04-02",
+      "url": "https://www.atlanticcouncil.org/blogs/natosource/ukraine-crisis-poland-calls-for-10-000-nato-troops-on-its-territory/",
+      "title": "Ukraine Crisis: Poland Calls for 10,000 NATO Troops on its Territory"
+     },
+     {
+      "fakt": "We wrześniu 2017 r. do Polski dotarła kolejna rotacja amerykańskiej brygady pancernej z 87 czołgami M1 Abrams.",
+      "data": "2017-09-14",
+      "url": "https://www.army.mil/article/193851/armor_arrives_in_poland_for_back_to_back_rotation",
+      "title": "Armor arrives in Poland for back-to-back rotation"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor powoływał się na brak europejskich sił pancernych, przesunięcie sił USA na Pacyfik i cięcia wydatków; po 2014 r. USA wróciły z ciężkim sprzętem na wschodnią flankę."
+    }
+   }
+  },
+  "jbt-amerykanskie-czolgi-nie-wroca-do-europy": {
+   "person": "jacek-bartosiak",
+   "thesis": "Powrót amerykańskich czołgów do Europy jest mało prawdopodobny.",
+   "outcome": "chybiona",
+   "outcomeNote": "Amerykańska brygada pancerna zaczęła rotacje w Polsce w 2017 r.; we wrześniu 2017 r. przypłynęła zmiana z 87 czołgami Abrams.",
+   "outcomeDate": "2017",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Armor arrives in Poland for back-to-back rotation",
+     "url": "https://www.army.mil/article/193851/armor_arrives_in_poland_for_back_to_back_rotation"
+    },
+    {
+     "title": "Increasing the US military presence in Poland",
+     "url": "https://www.gov.pl/web/national-defence/increasing-the-us-military-presence-in-poland"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "W 2013 r. USA wycofały ostatnie ciężkie jednostki pancerne z Niemiec, ale po aneksji Krymu w 2014 r. zaczęto już mówić o wzmocnieniu obecności w Europie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2017 r. do Polski dotarła kolejna rotacja amerykańskiej brygady pancernej z 87 czołgami M1 Abrams.",
+      "data": "2017-09-14",
+      "url": "https://www.army.mil/article/193851/armor_arrives_in_poland_for_back_to_back_rotation",
+      "title": "Armor arrives in Poland for back-to-back rotation"
+     },
+     {
+      "fakt": "Około 10 tys. żołnierzy USA stacjonuje w Polsce, głównie rotacyjnie; od 2017 r. jest tu pancerna brygadowa grupa bojowa licząca ok. 3,5 tys. żołnierzy.",
+      "data": "2020",
+      "url": "https://www.gov.pl/web/national-defence/increasing-the-us-military-presence-in-poland",
+      "title": "Increasing the US military presence in Poland"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazywał przerzut sił USA na Pacyfik i spadek wydatków obronnych Zachodu; zagrożenie ze strony Rosji przeważyło i USA przywróciły ciężkie siły w Europie."
+    }
+   }
+  },
+  "jbt-bez-obrony-przeciwrakietowej-utrata-lotnisk": {
+   "person": "jacek-bartosiak",
+   "thesis": "Bez technologii rakietowych, w tym obrony przeciwrakietowej, w razie wojny polskie lotniska i siły powietrzne mogłyby zostać zniszczone w pierwszych godzinach konfliktu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zagrożenie dotyczy pierwszych godzin wojny z udziałem Polski. Taka wojna nie wybuchła.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Collective defence and Article 5",
+     "url": "https://www.nato.int/cps/en/natohq/topics_110496.htm"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "NATO powołało się na artykuł 5 tylko raz, po zamachach z 11 września 2001 r.; w państwach bałtyckich i w Polsce stacjonują wielonarodowe siły lądowe Sojuszu.",
+      "data": "2026",
+      "url": "https://www.nato.int/cps/en/natohq/topics_110496.htm",
+      "title": "Collective defence and Article 5"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-lepsze-polaczenia-skroca-podroz-do-teheranu": {
+   "person": "jacek-bartosiak",
+   "thesis": "Gdyby Polskę dobrze połączyć przez Lwów, Podole, Mołdawię i Rumunię lub Ukrainę oraz sprawną żeglugę przez Morze Czarne, do Stambułu i Teheranu byłoby znacznie szybciej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Skrócenie podróży zapowiedziano na wypadek zbudowania dobrych połączeń na południowy wschód. Takiej sieci nie ma; nawet korytarz Via Carpatia z Polski na południe ma być gotowy dopiero około 2030 r.",
+   "outcomeDate": null,
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "Via Carpathia",
+     "url": "https://en.wikipedia.org/wiki/Via_Carpathia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Korytarz Via Carpatia nie jest ukończony; planowane otwarcie całości przesunęło się z około 2025 r. na około 2030 r.",
+      "data": "2026",
+      "url": "https://en.wikipedia.org/wiki/Via_Carpathia",
+      "title": "Via Carpathia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-os-polnoc-poludnie-wzmocni-wschod-zachod": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rozwój osi transportowej północ–południe przez Polskę i Ukrainę do Morza Czarnego wzmocniłby także przebiegającą przez Polskę oś wschód–zachód.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Skutek zapowiedziano pod warunkiem rozwinięcia szlaku ze Skandynawii przez Polskę i Ukrainę nad Morze Czarne. Taki szlak nie powstał, a nawet korytarz Via Carpatia na południe wciąż nie jest ukończony.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Via Carpathia",
+     "url": "https://en.wikipedia.org/wiki/Via_Carpathia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Korytarz Via Carpatia nie jest ukończony; planowane otwarcie całości przesunęło się z około 2025 r. na około 2030 r.",
+      "data": "2026",
+      "url": "https://en.wikipedia.org/wiki/Via_Carpathia",
+      "title": "Via Carpathia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-opor-sojusznikow-wobec-polityki-na-ukrainie": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Polska zacznie prowadzić samodzielną politykę na Ukrainie, na początku spotka się ona z przeciwdziałaniem nawet najbliższych sojuszników.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zakładała, że powstanie polski ośrodek zdolny prowadzić własny, długofalowy projekt na Ukrainie w duchu Międzymorza, a taki projekt nie został uruchomiony. Pojedyncze spory, jak odrzucenie przez Pentagon polskiego planu przekazania MiG-29 w 2022 r., nie są sprawdzianem tej zapowiedzi.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W grudniu 2014 r. po aneksji Krymu Polska była poza formatem normandzkim, a o Ukrainie rozmawiały głównie Niemcy, Francja, Rosja i USA.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jbt-chiny-europa-wymagaja-nowych-sieci": {
+   "person": "jacek-bartosiak",
+   "thesis": "Połączenie Chin z Europą będzie wymagało zbudowania lub zmodernizowania sieci transportowych, telekomunikacyjnych i przesyłowych.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To stwierdzenie, czego wymagałoby takie połączenie, a nie zapowiedź konkretnego zdarzenia. Inwestycje w korytarze kolejowe Chiny–Europa trwały, ale nie da się sprawdzić, czy bez nich połączenie byłoby niemożliwe.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China-Europe freight train trips top 140,000 as land corridor gains ground",
+     "url": "https://en.people.cn/n3/2026/1023/c90000-20511569.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Liczba rocznych przejazdów pociągów towarowych Chiny–Europa wzrosła z 1702 w 2016 r. do 20 022 w 2025 r.",
+      "data": "2026-10-23",
+      "url": "https://en.people.cn/n3/2026/1023/c90000-20511569.html",
+      "title": "China-Europe freight train trips top 140,000 as land corridor gains ground"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-polska-zachowa-korzysci-z-jedwabnego-szlaku": {
+   "person": "jacek-bartosiak",
+   "thesis": "Nawet jeśli Nowy Jedwabny Szlak ostatecznie się nie powiedzie, Polska nie straci inwestycji, infrastruktury i kapitału pozyskanych przy jego budowie, a polskie firmy zysków i doświadczeń.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza mówi, co zostanie Polsce po ewentualnej porażce Jedwabnego Szlaku. Projekt nie upadł: w pierwszej połowie 2026 r. chińskie zaangażowanie w ramach inicjatywy sięgnęło 126,4 mld dolarów.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "China’s investment and construction engagement in the Belt and Road Initiative (BRI) 2026 H1",
+     "url": "https://greenfdc.org/?p=6010"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Łączne chińskie zaangażowanie w ramach Inicjatywy Pasa i Szlaku w pierwszej połowie 2026 r. wyniosło 126,4 mld USD.",
+      "data": "2026-07-26",
+      "url": "https://greenfdc.org/?p=6010",
+      "title": "China’s investment and construction engagement in the Belt and Road Initiative (BRI) 2026 H1"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-sklad-azjatyckiego-koncertu-mocarstw": {
+   "person": "jacek-bartosiak",
+   "thesis": "Gdyby powstał koncert mocarstw w Azji, zaproszono by do niego USA, Chiny, Japonię i Indie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Skład dotyczy porozumienia mocarstw, które musiałoby najpierw powstać. Taki koncert nie powstał; nawet pomysł podobnego formatu z końca 2025 r. pozostał tylko doniesieniem prasowym.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Trump’s alleged ‘Core Five’ plan sparks debate over future of global power",
+     "url": "https://gulfnews.com/world/americas/trumps-alleged-core-five-plan-sparks-debate-over-future-of-global-power-1.500377800"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pomysł formatu „Core 5” (USA, Chiny, Rosja, Indie, Japonia) pozostał doniesieniem prasowym; Biały Dom zaprzeczył istnieniu takiego planu.",
+      "data": "2025-12-12",
+      "url": "https://gulfnews.com/world/americas/trumps-alleged-core-five-plan-sparks-debate-over-future-of-global-power-1.500377800",
+      "title": "Trump’s alleged ‘Core Five’ plan sparks debate over future of global power"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-koncert-mocarstw-wymaga-udzialu-japonii": {
+   "person": "jacek-bartosiak",
+   "thesis": "Azjatycki koncert mocarstw nie powstanie bez udziału Japonii, który wymagałby od niej ogromnej zmiany mentalnej i wojskowej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Azjatycki koncert mocarstw w ogóle nie powstał, więc nie da się sprawdzić, czy mógłby powstać bez Japonii. Japonia w grudniu 2022 r. przyjęła nową strategię z zapowiedzią zdolności kontruderzenia i wydatków obronnych sięgających 2% PKB, ale nie odpowiada to na pytanie o sam koncert.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jbt-japonia-wlasna-bron-jadrowa": {
+   "person": "jacek-bartosiak",
+   "thesis": "Japonia będzie musiała uniezależnić się wojskowo od USA aż po uzyskanie własnej broni jądrowej.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Do grudnia 2026 r. Japonia nie ma broni jądrowej, a w sierpniu 2026 r. premier Takaichi potwierdziła trzy zasady niejądrowe. Sojusz z USA się zacieśnił: w 2025 r. ruszyła przebudowa dowództwa sił USA w Japonii, skoordynowana z nowym japońskim dowództwem połączonym.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Defense secretary announces US Forces Japan's upgrade to joint force command",
+     "url": "https://www.army.mil/article/284294/defense_secretary_announces_us_forces_japans_upgrade_to_joint_force_command"
+    },
+    {
+     "title": "Takaichi Vows to Maintain 3 Nonnuclear Principles",
+     "url": "https://english.adnkronos.com/2026/08/06/takaichi-vows-to-maintain-3-nonnuclear-principles/"
+    }
+   ],
+   "prior": 0.07,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2014 r. rząd Abego zacieśniał sojusz z USA i przygotowywał nowe wytyczne obronne, a japońska bomba atomowa była uważana za bardzo mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W marcu 2025 r. USA rozpoczęły przekształcanie dowództwa sił w Japonii w połączone dowództwo, aby lepiej współdziałać z japońskim Joint Operations Command utworzonym 24 marca 2025 r.",
+      "data": "2025-03-30",
+      "url": "https://www.army.mil/article/284294/defense_secretary_announces_us_forces_japans_upgrade_to_joint_force_command",
+      "title": "Defense secretary announces US Forces Japan's upgrade to joint force command"
+     },
+     {
+      "fakt": "Premier Takaichi w Hiroszimie oświadczyła, że rząd trzyma się trzech zasad niejądrowych jako kierunku polityki, choć prowadzi przegląd dokumentów bezpieczeństwa.",
+      "data": "2026-08-06",
+      "url": "https://english.adnkronos.com/2026/08/06/takaichi-vows-to-maintain-3-nonnuclear-principles/",
+      "title": "Takaichi Vows to Maintain 3 Nonnuclear Principles"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na wzrost Chin i wątpliwą pewność amerykańskich gwarancji; Japonia faktycznie się zbroi, ale odpowiada na to zacieśnianiem sojuszu."
+    }
+   }
+  },
+  "jbt-japonska-bron-jadrowa-konczy-sojusz-usa": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Japonia uzyska samodzielność w obronie aż po własną broń jądrową, skończy się jej sojusz z USA.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Koniec sojuszu zapowiedziano na wypadek zdobycia przez Japonię samodzielności wojskowej i broni jądrowej. W grudniu 2026 r. Japonia nie ma takiej broni i nadal polega na amerykańskim parasolu atomowym.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Rethinking Japan's non-nuclear principles",
+     "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/18/2003869660"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Japonia nie posiada broni jądrowej i polega na amerykańskim parasolu atomowym; spór dotyczy wpuszczenia broni USA w sytuacji kryzysowej.",
+      "data": "2026-12-18",
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/18/2003869660",
+      "title": "Rethinking Japan's non-nuclear principles"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-sojusz-usa-japonia-blokuje-koncert-mocarstw": {
+   "person": "jacek-bartosiak",
+   "thesis": "Dopóki utrzymuje się ścisły sojusz USA z Japonią, koncert mocarstw w Azji nie powstanie.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Sojusz trwał i się zacieśniał: w kwietniu 2024 r. USA i Japonia zapowiedziały wspólne wzmocnienie struktur dowodzenia. Koncert mocarstw nie powstał, a relacje w regionie się zaostrzały, m.in. w konflikcie Chin z Japonią od listopada 2025 r. Teza nie ma terminu.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "FACT SHEET: Japan Official Visit with State Dinner to the United States",
+     "url": "https://www.presidency.ucsb.edu/documents/fact-sheet-japan-official-visit-with-state-dinner-the-united-states"
+    },
+    {
+     "title": "Beware of the “G2” Trap: Understanding China’s Diplomacy and Its Pressure on Japan",
+     "url": "https://www.nippon.com/en/in-depth/d01190/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2014 r. sojusz USA–Japonia był mocny, spory japońsko-chińskie ostre, a formalnego koncertu mocarstw w Azji prawie nikt nie oczekiwał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA i Japonia zapowiedziały wspólną modernizację struktur dowodzenia i kontroli swoich sił.",
+      "data": "2024-04-10",
+      "url": "https://www.presidency.ucsb.edu/documents/fact-sheet-japan-official-visit-with-state-dinner-the-united-states",
+      "title": "FACT SHEET: Japan Official Visit with State Dinner to the United States"
+     },
+     {
+      "fakt": "Po wypowiedzi premier Japonii o Tajwanie z listopada 2025 r. Chiny nałożyły na Japonię nieformalne restrykcje, m.in. na turystykę i import owoców morza.",
+      "data": "2025-12-19",
+      "url": "https://www.nippon.com/en/in-depth/d01190/",
+      "title": "Beware of the “G2” Trap: Understanding China’s Diplomacy and Its Pressure on Japan"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał, że silna Ameryka z Japonią u boku nie przyjmie koncertu, a Japonia go nie współtworzy; sojusz i rywalizacja z Chinami rzeczywiście się utrzymały."
+    }
+   }
+  },
+  "jbt-rosja-poza-azjatyckim-koncertem-mocarstw": {
+   "person": "jacek-bartosiak",
+   "thesis": "Gdyby powstał koncert mocarstw w Azji, Rosja pozostałaby poza nim, bo jest w Azji za słaba.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Miejsce Rosji można byłoby sprawdzić dopiero po powstaniu takiego porozumienia mocarstw. Nie powstało ono; pomysł formatu z udziałem Rosji z końca 2025 r. pozostał tylko doniesieniem prasowym.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Trump’s alleged ‘Core Five’ plan sparks debate over future of global power",
+     "url": "https://gulfnews.com/world/americas/trumps-alleged-core-five-plan-sparks-debate-over-future-of-global-power-1.500377800"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pomysł formatu „Core 5” (USA, Chiny, Rosja, Indie, Japonia) pozostał doniesieniem prasowym; Biały Dom zaprzeczył istnieniu takiego planu.",
+      "data": "2025-12-12",
+      "url": "https://gulfnews.com/world/americas/trumps-alleged-core-five-plan-sparks-debate-over-future-of-global-power-1.500377800",
+      "title": "Trump’s alleged ‘Core Five’ plan sparks debate over future of global power"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-emigracja-polakow-przy-podziale-na-labie": {
+   "person": "jacek-bartosiak",
+   "thesis": "Dopóki Polska nie przełamie podziału gospodarczego Europy wzdłuż Łaby, Polacy nadal będą wyjeżdżać z kraju za sukcesem życiowym lub bezpieczeństwem.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor nie podał skali wyjazdów, terminu ani tego, kiedy uznać podział za przełamany, a jakieś wyjazdy trwają zawsze. Na koniec 2025 r. czasowo za granicą było ok. 1,51 mln Polaków, a w 2024 r. z Niemiec do Polski przeniosło się więcej cudzoziemców (nie-Niemców), niż wyjechało w drugą stronę.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Information on the size and directions of emigration for temporary stay from Poland in 2020-2025",
+     "url": "https://publikacje.new.stat.gov.pl/en/publications-portal/information-size-and-directions-emigration-temporary-stay-poland-2020-2025"
+    },
+    {
+     "title": "Return migration to Poland from Germany outnumbers emigration for first time on record",
+     "url": "https://notesfrompoland.com/2025/07/09/return-migration-to-poland-from-germany-outnumbers-emigration-for-first-time-on-record/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W 2017 r. za granicą czasowo przebywały ponad dwa miliony Polaków i nie oczekiwano, że wyjazdy zupełnie ustaną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na koniec 2025 r. ok. 1,51 mln obywateli Polski przebywało czasowo za granicą (prognoza GUS), o 21 tys. mniej niż rok wcześniej.",
+      "data": "2025",
+      "url": "https://publikacje.new.stat.gov.pl/en/publications-portal/information-size-and-directions-emigration-temporary-stay-poland-2020-2025",
+      "title": "Information on the size and directions of emigration for temporary stay from Poland in 2020-2025"
+     },
+     {
+      "fakt": "W 2024 r. z Niemiec do Polski przeniosło się 90 807 osób niebędących Niemcami, a w przeciwnym kierunku 82 082.",
+      "data": "2024",
+      "url": "https://notesfrompoland.com/2025/07/09/return-migration-to-poland-from-germany-outnumbers-emigration-for-first-time-on-record/",
+      "title": "Return migration to Poland from Germany outnumbers emigration for first time on record"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-polska-decyzja-o-pasie-i-szlaku": {
+   "person": "jacek-bartosiak",
+   "thesis": "Polska będzie musiała w końcu zdecydować, czy zaangażować się w chiński Pas i Szlak.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Nie da się wskazać zdarzenia, które pokazałoby, że Polska musiała albo nie musiała podjąć taką decyzję. Wstępne porozumienie o współpracy przy Pasie i Szlaku podpisano już w 2015 r., a zapowiedź dotyczyła nieokreślonej przyszłej konieczności wyboru, bez terminu.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "jbt-konflikt-zbrojny-na-zachodnim-pacyfiku-2025": {
+   "person": "jacek-bartosiak",
+   "thesis": "Konflikt wojenny na zachodnim Pacyfiku wydaje się coraz bardziej nieunikniony i może wybuchnąć nawet wiosną 2025 r.",
+   "outcome": "otwarta",
+   "outcomeNote": "Wiosną 2025 r. ani do grudnia 2026 r. nie wybuchła wojna na zachodnim Pacyfiku, choć w grudniu 2025 r. Chiny przeprowadziły duże ćwiczenia z blokadą Tajwanu, a w maju 2026 r. Trump odwiedził Pekin. Wiosna 2025 r. była podana tylko jako możliwość, a sama zapowiedź konfliktu nie ma terminu.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "How are China's new war games around Taiwan different from earlier drills?",
+     "url": "https://aljazeera.com/news/2025/12/30/how-are-chinas-new-war-games-around-taiwan-different-from-earlier-drills"
+    },
+    {
+     "title": "Trump arrives in Beijing for talks with China's Xi on Iran war, trade and US arms sales to Taiwan",
+     "url": "https://wtop.com/news/2026/05/trump-set-to-meet-with-xi-in-beijing-as-war-and-inflation-weigh-on-his-presidency/"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2024 r. trwały wojny na Ukrainie i w Gazie oraz napięcia wokół Tajwanu i Filipin, ale większość analityków uważała wojnę na zachodnim Pacyfiku w najbliższych latach za mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chiny przeprowadziły dwudniowe ćwiczenia Justice Mission 2025 wokół Tajwanu, symulujące blokadę wyspy, z ostrym strzelaniem",
+      "data": "2025-12-30",
+      "url": "https://aljazeera.com/news/2025/12/30/how-are-chinas-new-war-games-around-taiwan-different-from-earlier-drills",
+      "title": "How are China's new war games around Taiwan different from earlier drills?"
+     },
+     {
+      "fakt": "Trump przyleciał do Pekinu na rozmowy z Xi o handlu, Iranie i broni dla Tajwanu",
+      "data": "2026-05-13",
+      "url": "https://wtop.com/news/2026/05/trump-set-to-meet-with-xi-in-beijing-as-war-and-inflation-weigh-on-his-presidency/",
+      "title": "Trump arrives in Beijing for talks with China's Xi on Iran war, trade and US arms sales to Taiwan"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-obrona-cywilna-schrony-i-aplikacja-kryzysowa": {
+   "person": "jacek-bartosiak",
+   "thesis": "Po zmianie podejścia władz i społeczeństwa do obrony cywilnej Polska podejmie decyzje o budowie schronów, koordynacji służb i cyfrowych aplikacjach kryzysowych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od 1 stycznia 2025 r. obowiązuje ustawa o ochronie ludności i obronie cywilnej, a 27 maja 2025 r. rząd przyjął program na lata 2025–2026 obejmujący budowle ochronne, miejsca schronienia i służby ratownicze (16,7 mld zł w 2025 r., 17,2 mld zł w 2026 r.). W 2026 r. udostępniono aplikację „Gdzie się ukryć PL”. Stan samych schronów pozostaje słaby, ale zapowiedziane decyzje zapadły.",
+   "outcomeDate": "2026-11-02",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Rząd przyjął Program Ochrony Ludności i Obrony Cywilnej na lata 2025-2026",
+     "url": "https://www.gov.pl/web/kgpsp/rzad-przyjal-program-ochrony-ludnosci-i-obrony-cywilnej-na-lata-2025-2026"
+    },
+    {
+     "title": "Aplikację Gdzie się ukryć PL możesz już pobrać na telefon",
+     "url": "https://www.gov.pl/web/mswia/aplikacje-gdzie-sie-ukryc-pl-mozesz-juz-pobrac-na-telefon"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2024 r., po dwóch latach wojny w Ukrainie, rząd zapowiadał już ustawę o ochronie ludności i obronie cywilnej oraz odbudowę schronów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rada Ministrów 27 maja 2025 r. przyjęła program ochrony ludności i obrony cywilnej z budowlami ochronnymi i miejscami schronienia oraz kwotami 16,7 mld zł (2025) i 17,2 mld zł (2026).",
+      "data": "2025-05-27",
+      "url": "https://www.gov.pl/web/kgpsp/rzad-przyjal-program-ochrony-ludnosci-i-obrony-cywilnej-na-lata-2025-2026",
+      "title": "Rząd przyjął Program Ochrony Ludności i Obrony Cywilnej na lata 2025-2026"
+     },
+     {
+      "fakt": "MSWiA ogłosiło, że aplikacja „Gdzie się ukryć PL”, wskazująca punkty schronienia, jest dostępna w App Store i Google Play.",
+      "data": "2026-11-02",
+      "url": "https://www.gov.pl/web/mswia/aplikacje-gdzie-sie-ukryc-pl-mozesz-juz-pobrac-na-telefon",
+      "title": "Aplikację Gdzie się ukryć PL możesz już pobrać na telefon"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał decyzje ze zmianą nastawienia ludzi i aparatu państwa w obliczu zagrożenia ze wschodu; decyzje zapadły, ale skali zmiany mentalnej nie da się tu zmierzyć."
+    }
+   }
+  },
+  "jbt-trump-chce-pokoju-rosja-nie": {
+   "person": "jacek-bartosiak",
+   "thesis": "W 2025 r. Trump będzie za wszelką cenę chciał zakończyć wojnę, a Rosja nie będzie chciała jej kończyć.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2025 r. administracja Trumpa mocno naciskała na pokój, m.in. propozycją 30-dniowego rozejmu w marcu i 28-punktowym planem w listopadzie. Rosja stawiała daleko idące warunki, a w grudniu 2025 r. Putin mówił, że walki ustaną, gdy wojska ukraińskie wycofają się z zajmowanych obszarów, i wojna trwała dalej.",
+   "outcomeDate": "2025-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin voices doubts over a U.S.-proposed ceasefire with Ukraine, and sets conditions",
+     "url": "https://www.opb.org/article/2025/03/13/putin-questions-trump-s-ukraine-ceasefire-plan-sets-conditions"
+    },
+    {
+     "title": "Trump's new 28-point plan: What does it want Ukraine to concede to Putin?",
+     "url": "https://www.aljazeera.com/news/2025/11/20/trumps-new-28-point-plan-what-does-it-want-ukraine-to-concede-to-putin"
+    },
+    {
+     "title": "Putin increasingly belligerent as truce talks flounder, Ukraine war rages",
+     "url": "https://www.aljazeera.com/news/2025/12/5/putin-increasingly-belligerent-as-truce-talks-flounder-ukraine-war-rages"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2024 r. Trump, już wybrany, zapowiadał szybkie zakończenie wojny, a Rosja posuwała się w Donbasie i utrzymywała maksymalne żądania Putina z czerwca 2024 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Putin zakwestionował proponowany przez USA 30-dniowy rozejm i stawiał warunki",
+      "data": "2025-03-13",
+      "url": "https://www.opb.org/article/2025/03/13/putin-questions-trump-s-ukraine-ceasefire-plan-sets-conditions",
+      "title": "Putin voices doubts over a U.S.-proposed ceasefire with Ukraine, and sets conditions"
+     },
+     {
+      "fakt": "Ujawniono 28-punktowy plan pokojowy administracji Trumpa",
+      "data": "2025-11-20",
+      "url": "https://www.aljazeera.com/news/2025/11/20/trumps-new-28-point-plan-what-does-it-want-ukraine-to-concede-to-putin",
+      "title": "Trump's new 28-point plan: What does it want Ukraine to concede to Putin?"
+     },
+     {
+      "fakt": "Rosja odrzuciła najnowszą propozycję USA, a Putin uzależnił przerwanie walk od wycofania wojsk ukraińskich",
+      "data": "2025-12-05",
+      "url": "https://www.aljazeera.com/news/2025/12/5/putin-increasingly-belligerent-as-truce-talks-flounder-ukraine-war-rages",
+      "title": "Putin increasingly belligerent as truce talks flounder, Ukraine war rages"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał, że Rosja skończyłaby wojnę tylko po otrzymaniu wszystkich żądań, na które Trump się nie zgodzi; Rosja rzeczywiście trzymała się daleko idących warunków."
+    }
+   }
+  },
+  "jbt-ciezki-rok-ukrainy-nowe-roczniki": {
+   "person": "jacek-bartosiak",
+   "thesis": "2025 r. będzie dla Ukraińców bardzo ciężki (wojna się zaostrzy), bo Amerykanie dadzą więcej sprzętu i każą wcielać do wojska nowe roczniki.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Rok 2025 był dla Ukrainy bardzo ciężki: Rosja zajęła ponad 5,6 tys. km kw., więcej niż w 2023 i 2024 r. łącznie, a liczba zabitych i rannych cywilów wzrosła o 31%. Nie sprawdziła się jednak zapowiedź co do USA: amerykańska pomoc wojskowa spadła o 99% wobec średniej z lat 2022–2024 (broń kupowali dla Ukrainy głównie sojusznicy), a wieku poboru nie obniżono poniżej 25 lat.",
+   "outcomeDate": "2025",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian Army Makes Biggest Territorial Gains in 2025 Since First Year of Full-Scale Invasion",
+     "url": "https://www.themoscowtimes.com/2026/01/02/russian-army-makes-biggest-territorial-gains-in-2025-since-first-year-of-full-scale-invasion-a91601"
+    },
+    {
+     "title": "2025 deadliest year for civilians in Ukraine since 2022, UN human rights monitors find",
+     "url": "https://ukraine.un.org/en/308241-2025-deadliest-year-civilians-ukraine-2022-un-human-rights-monitors-find"
+    },
+    {
+     "title": "US military aid to Ukraine dropped 99% in 2025, report finds",
+     "url": "https://kyivindependent.com/us-military-aid-to-ukraine-dropped-99-in-2025-report-finds"
+    },
+    {
+     "title": "As Trump Warns Ukraine Is 'Running Low On Soldiers,' Zelenskyy Bets On Young Volunteers",
+     "url": "https://www.ecoi.net/de/dokument/2122582.html"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "niska",
+   "priorContext": "W grudniu 2024 r. Rosja posuwała się naprzód, a zwycięstwo Trumpa stawiało pod znakiem zapytania dalszą pomoc, więc ciężki rok dla Ukrainy był szeroko oczekiwany; zwiększenie amerykańskich dostaw i obniżenie wieku poboru były znacznie mniej prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja zajęła w 2025 r. ponad 5,6 tys. km kw. (ok. 0,94% Ukrainy), więcej niż w 2023 i 2024 r. łącznie.",
+      "data": "2026-01-02",
+      "url": "https://www.themoscowtimes.com/2026/01/02/russian-army-makes-biggest-territorial-gains-in-2025-since-first-year-of-full-scale-invasion-a91601",
+      "title": "Russian Army Makes Biggest Territorial Gains in 2025 Since First Year of Full-Scale Invasion"
+     },
+     {
+      "fakt": "W 2025 r. ONZ potwierdziła 2514 zabitych i 12 142 rannych cywilów, o 31% więcej niż w 2024 r.",
+      "data": "2026-01-12",
+      "url": "https://ukraine.un.org/en/308241-2025-deadliest-year-civilians-ukraine-2022-un-human-rights-monitors-find",
+      "title": "2025 deadliest year for civilians in Ukraine since 2022, UN human rights monitors find"
+     },
+     {
+      "fakt": "Amerykańska pomoc wojskowa dla Ukrainy spadła w 2025 r. o 99%; sojusznicy z NATO kupili dla Kijowa broń z USA za 3,7 mld euro w mechanizmie PURL.",
+      "data": "2026-02-11",
+      "url": "https://kyivindependent.com/us-military-aid-to-ukraine-dropped-99-in-2025-report-finds",
+      "title": "US military aid to Ukraine dropped 99% in 2025, report finds"
+     },
+     {
+      "fakt": "W marcu 2025 r. wiek poboru wynosił 25 lat; Ukraina odrzucała naciski na obniżenie go do 18 lat i uruchomiła ochotniczy program dla osób w wieku 18–24 lat.",
+      "data": "2025-03-04",
+      "url": "https://www.ecoi.net/de/dokument/2122582.html",
+      "title": "As Trump Warns Ukraine Is 'Running Low On Soldiers,' Zelenskyy Bets On Young Volunteers"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Ciężki rok miał wynikać z większych dostaw z USA i wymuszonego przez nie poboru młodszych roczników, a amerykańska pomoc niemal zanikła i wieku poboru nie obniżono."
+    }
+   }
+  },
+  "jbt-trump-sankcje-za-incydenty-na-baltyku": {
+   "person": "jacek-bartosiak",
+   "thesis": "W 2025 r. Trump wykorzysta kolejne incydenty na Bałtyku jako pretekst, by wzmocnić presję sankcyjną na Rosję i wynegocjować pokój, w tym przez próbę zamknięcia Bałtyku dla rosyjskiego handlu.",
+   "outcome": "chybiona",
+   "outcomeNote": "W 2025 r. USA nie próbowały zamykać Bałtyku dla rosyjskiego handlu, a już w marcu wstrzymały część wspólnych działań przeciw rosyjskim sabotażom. Sankcje na Rosnieft i Łukoil z 22 października 2025 r. uzasadniono brakiem woli Rosji do pokoju, nie incydentami na Bałtyku.",
+   "outcomeDate": "2025",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "US suspends some efforts to counter Russian sabotage as Trump moves closer to Putin",
+     "url": "https://www.dailymaverick.co.za/article/2025-03-20-us-suspends-some-efforts-to-counter-russian-sabotage-as-trump-moves-closer-to-putin/"
+    },
+    {
+     "title": "Treasury Sanctions Major Russian Oil Companies, Calls on Moscow to Immediately Agree to Ceasefire",
+     "url": "https://home.treasury.gov/news/press-releases/sb0290"
+    }
+   ],
+   "prior": 0.07,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2024 r., po uszkodzeniach kabli na Bałtyku, Trump zapowiadał szybkie porozumienie z Rosją i nie sygnalizował działań przeciw jej żegludze bałtyckiej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Agencje bezpieczeństwa USA wstrzymały prace nad skoordynowanym przeciwdziałaniem rosyjskim sabotażom (Reuters).",
+      "data": "2025-03-19",
+      "url": "https://www.dailymaverick.co.za/article/2025-03-20-us-suspends-some-efforts-to-counter-russian-sabotage-as-trump-moves-closer-to-putin/",
+      "title": "US suspends some efforts to counter Russian sabotage as Trump moves closer to Putin"
+     },
+     {
+      "fakt": "USA objęły sankcjami Rosnieft i Łukoil, podając jako powód brak poważnego zaangażowania Rosji w proces pokojowy.",
+      "data": "2025-10-22",
+      "url": "https://home.treasury.gov/news/press-releases/sb0290",
+      "title": "Treasury Sanctions Major Russian Oil Companies, Calls on Moscow to Immediately Agree to Ceasefire"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że incydenty na Bałtyku staną się dla Trumpa pretekstem do nacisku na rosyjski handel morski, a tymczasem sankcje uzasadniono impasem w rozmowach."
+    }
+   }
+  },
+  "jbt-wiecej-rosyjskich-dzialan-hybrydowych-2025": {
+   "person": "jacek-bartosiak",
+   "thesis": "W 2025 r. Rosja znacząco nasili działania hybrydowe, m.in. wobec Polski.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2025 r. liczba cyberincydentów w Polsce wzrosła o prawie 144%, we wrześniu rosyjskie drony naruszyły polską przestrzeń powietrzną, a w listopadzie doszło do sabotażu kolejowego w Mice, który polskie władze przypisują Rosji.",
+   "outcomeDate": "2025",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Deputy PM says Poland saw record surge in cyberattacks last year",
+     "url": "https://www.polskieradio.pl/395/7786/Artykul/3674785,poland-saw-record-surge-in-cyberattacks-last-year%20deputy-pm-says"
+    },
+    {
+     "title": "Russia hybrid war alarms Poland and NATO : NPR",
+     "url": "https://www.npr.org/2026/02/18/nx-s1-5702706/russia-hybrid-warfare-poland"
+    },
+    {
+     "title": "NATO launches \"Eastern Sentry\" to bolster posture along eastern flank",
+     "url": "https://www.nato.int/en/news-and-events/articles/news/2025/09/12/nato-launches-eastern-sentry-to-bolster-posture-along-eastern-flank"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2024 r., po sabotażu, podpaleniach i uszkodzeniach kabli na Bałtyku, służby i eksperci powszechnie spodziewali się dalszej eskalacji działań hybrydowych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. liczba zgłoszeń i incydentów cyberbezpieczeństwa w Polsce wzrosła o prawie 144% (682 tys. zgłoszeń, 273 tys. obsłużonych incydentów); ok. 97% incydentów to oszustwa i socjotechnika.",
+      "data": "2026-04-16",
+      "url": "https://www.polskieradio.pl/395/7786/Artykul/3674785,poland-saw-record-surge-in-cyberattacks-last-year%20deputy-pm-says",
+      "title": "Deputy PM says Poland saw record surge in cyberattacks last year"
+     },
+     {
+      "fakt": "17 listopada 2025 r. badano uszkodzony wybuchem tor w Mice; premier nazwał to sabotażem, a władze przypisują go Rosji.",
+      "data": "2025-11-17",
+      "url": "https://www.npr.org/2026/02/18/nx-s1-5702706/russia-hybrid-warfare-poland",
+      "title": "Russia hybrid war alarms Poland and NATO : NPR"
+     },
+     {
+      "fakt": "NATO uruchomiło Eastern Sentry po naruszeniu polskiej przestrzeni powietrznej przez rosyjskie drony 10 września 2025 r.",
+      "data": "2025-09-12",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2025/09/12/nato-launches-eastern-sentry-to-bolster-posture-along-eastern-flank",
+      "title": "NATO launches \"Eastern Sentry\" to bolster posture along eastern flank"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-rosja-nie-zalamie-sie-w-rok": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rosja nie załamie się w ciągu kilku miesięcy ani roku i wytrzyma ten okres wojny.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przez cały 2025 r. Rosja prowadziła wojnę i zajmowała kolejne tereny Ukrainy. Jej gospodarka wyraźnie zwolniła, ale PKB nadal wzrósł o 1%. Do załamania nie doszło.",
+   "outcomeDate": "2025-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian Army Makes Biggest Territorial Gains in 2025 Since First Year of Full-Scale Invasion",
+     "url": "https://www.themoscowtimes.com/2026/01/02/russian-army-makes-biggest-territorial-gains-in-2025-since-first-year-of-full-scale-invasion-a91601"
+    },
+    {
+     "title": "Rosstat confirms estimate that Russia's GDP grew 1.0% in 2025",
+     "url": "https://interfax.com/newsroom/top-stories/117073/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2024 r. Rosja miała inicjatywę na froncie, choć zmagała się z wysoką inflacją i stopami; załamania w ciągu roku prawie nikt poważnie nie oczekiwał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. Rosja zajęła ponad 5600 km² Ukrainy (ok. 0,94% terytorium) według danych ISW przytoczonych przez AFP, najwięcej od 2022 r.",
+      "data": "2026-01-02",
+      "url": "https://www.themoscowtimes.com/2026/01/02/russian-army-makes-biggest-territorial-gains-in-2025-since-first-year-of-full-scale-invasion-a91601",
+      "title": "Russian Army Makes Biggest Territorial Gains in 2025 Since First Year of Full-Scale Invasion"
+     },
+     {
+      "fakt": "Rosstat potwierdził, że PKB Rosji wzrósł w 2025 r. o 1,0%.",
+      "data": "2026-04-10",
+      "url": "https://interfax.com/newsroom/top-stories/117073/",
+      "title": "Rosstat confirms estimate that Russia's GDP grew 1.0% in 2025"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jbt-sankcje-usa-zmusza-europe-do-konsolidacji": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Trump nałoży na Europę potężne sankcje ekonomiczne, Europejczycy będą musieli podjąć próbę konsolidacji, aby przetrwać (i rozpoczną negocjacje z Chinami).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Stany Zjednoczone nałożyły na większość towarów z UE cła do 15% (porozumienie z 21 sierpnia 2025 r.). W kwietniu 2026 r. instytucje UE podpisały wspólny plan „jedna Europa, jeden rynek” z terminami do końca 2027 r., a w 2026 r. UE prowadziła z Chinami nowe rozmowy handlowe zakończone w październiku wstępnym porozumieniem.",
+   "outcomeDate": "2026-04-24",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Joint Statement on a United States-European Union Framework on an Agreement on Reciprocal, Fair, and Balanced Trade",
+     "url": "https://whitehouse.gov/briefings-statements/2025/08/joint-statement-on-a-united-states-european-union-framework-on-an-agreement-on-reciprocal-fair-and-balanced-trade/"
+    },
+    {
+     "title": "One Europe, One Market roadmap",
+     "url": "https://commission.europa.eu/topics/competitiveness/one-europe-one-market-roadmap_en"
+    },
+    {
+     "title": "EU and China strike interim trade deal that could cut Chinese hybrid exports, EU envoy says",
+     "url": "https://www.news4jax.com/business/2026/10/09/china-and-eu-trade-envoys-seek-ways-to-ease-tensions-over-growing-imbalances/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2024 r. Trump po wygranych wyborach zapowiadał powszechne cła, a w UE po raporcie Draghiego mówiono o potrzebie głębszej integracji. Próby reform w razie wojny celnej były bardzo prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA i UE ogłosiły ramy porozumienia z cłami USA na towary z UE na poziomie 15%.",
+      "data": "2025-08-21",
+      "url": "https://whitehouse.gov/briefings-statements/2025/08/joint-statement-on-a-united-states-european-union-framework-on-an-agreement-on-reciprocal-fair-and-balanced-trade/",
+      "title": "Joint Statement on a United States-European Union Framework on an Agreement on Reciprocal, Fair, and Balanced Trade"
+     },
+     {
+      "fakt": "Parlament Europejski, Rada i Komisja podpisały wspólny plan wzmocnienia konkurencyjności i pogłębienia jednolitego rynku do końca 2027 r.",
+      "data": "2026-04-24",
+      "url": "https://commission.europa.eu/topics/competitiveness/one-europe-one-market-roadmap_en",
+      "title": "One Europe, One Market roadmap"
+     },
+     {
+      "fakt": "Po dwóch dniach rozmów w Pekinie UE i Chiny uzgodniły wstępne porozumienie handlowe.",
+      "data": "2026-10-09",
+      "url": "https://www.news4jax.com/business/2026/10/09/china-and-eu-trade-envoys-seek-ways-to-ease-tensions-over-growing-imbalances/",
+      "title": "EU and China strike interim trade deal that could cut Chinese hybrid exports, EU envoy says"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał konsolidację z presją ekonomiczną USA; cła nałożono i integrację przyspieszono, ale na kroki UE wpływały też inne czynniki, m.in. konkurencja z Chin i bezpieczeństwo."
+    }
+   }
+  },
+  "jbt-cla-trumpa-europa-negocjuje-z-chinami": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Trump uderzy w Europę cłami, Europejczycy rozpoczną negocjacje z Chinami, żeby utrzymać globalną wymianę towarową.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po nałożeniu ceł przez Trumpa w kwietniu 2025 r. Unia i Chiny wznowiły rozmowy o cenach minimalnych na chińskie samochody elektryczne. W czerwcu 2026 r. rozmawiano w Brukseli o wspólnym monitorowaniu handlu, a w październiku 2026 r. w Pekinie, choć w napiętej atmosferze.",
+   "outcomeDate": "2025-04-08",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "China and EU resume negotiations on EV duties following Trump tariff hikes",
+     "url": "https://technode.com/2025/04/14/china-and-eu-resume-negotiations-on-ev-duties-following-trump-tariff-hikes/"
+    },
+    {
+     "title": "EU sets October deadline to get 'tangible' results with China",
+     "url": "https://www.euronews.com/2026/06/29/eu-sets-october-deadline-to-get-tangible-results-with-china"
+    },
+    {
+     "title": "EU-China trade talks begin in Beijing amid escalating pressure",
+     "url": "https://aljazeera.com/economy/2026/10/7/eu-china-trade-talks-begin-in-beijing-amid-escalating-pressure"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2024 r. Europa szykowała się na cła Trumpa, ale miała świeży spór z Chinami o cła na auta elektryczne, więc zbliżenie handlowe nie było pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "8 kwietnia 2025 r., po podwyżkach ceł Trumpa, UE i Chiny wznowiły rozmowy o cenie minimalnej na chińskie auta elektryczne zamiast ceł.",
+      "data": "2025-04-14",
+      "url": "https://technode.com/2025/04/14/china-and-eu-resume-negotiations-on-ev-duties-following-trump-tariff-hikes/",
+      "title": "China and EU resume negotiations on EV duties following Trump tariff hikes"
+     },
+     {
+      "fakt": "29 czerwca 2026 r. w Brukseli UE i Chiny zapowiedziały wspólny mechanizm monitorowania przepływów handlowych.",
+      "data": "2026-06-29",
+      "url": "https://www.euronews.com/2026/06/29/eu-sets-october-deadline-to-get-tangible-results-with-china",
+      "title": "EU sets October deadline to get 'tangible' results with China"
+     },
+     {
+      "fakt": "W październiku 2026 r. komisarz Šefčovič przyjechał do Pekinu na rozmowy handlowe.",
+      "data": "2026-10-07",
+      "url": "https://aljazeera.com/economy/2026/10/7/eu-china-trade-talks-begin-in-beijing-amid-escalating-pressure",
+      "title": "EU-China trade talks begin in Beijing amid escalating pressure"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor widział w rozmowach sposób na ratowanie wymiany po cłach USA; później ich głównym tematem stała się nierównowaga handlowa z Chinami."
+    }
+   }
+  },
+  "jbt-wojna-na-ukrainie-rozstrzygnie-sie-2025": {
+   "person": "jacek-bartosiak",
+   "thesis": "W 2025 r. wojna na Ukrainie się rozstrzygnie, a wcześniej dojdzie do eskalacji.",
+   "outcome": "chybiona",
+   "outcomeNote": "Wojna nie rozstrzygnęła się w 2025 r. Rosja posuwała się naprzód, rozmowy pokojowe nie przyniosły porozumienia, a w grudniu 2026 r. walki nadal trwały.",
+   "outcomeDate": "2025-12-31",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin says there are points in the U.S. proposal on Ukraine war that he can't agree with",
+     "url": "https://www.pbs.org/newshour/world/putin-says-there-are-points-in-the-u-s-proposal-on-ukraine-war-that-he-cant-agree-with"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    },
+    {
+     "title": "Russian Army Makes Biggest Territorial Gains in 2025 Since First Year of Full-Scale Invasion",
+     "url": "https://www.themoscowtimes.com/2026/01/02/russian-army-makes-biggest-territorial-gains-in-2025-since-first-year-of-full-scale-invasion-a91601"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2024 r. po wygranej Trumpa dużo mówiono o możliwym rozejmie w 2025 r., choć trwałe rozstrzygnięcie uważano za niepewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po rozmowach z wysłannikami USA Putin uznał część amerykańskich propozycji za nie do przyjęcia i powtórzył, że Rosja zajmie resztę Donbasu siłą albo Ukraina się z niego wycofa.",
+      "data": "2025-12-04",
+      "url": "https://www.pbs.org/newshour/world/putin-says-there-are-points-in-the-u-s-proposal-on-ukraine-war-that-he-cant-agree-with",
+      "title": "Putin says there are points in the U.S. proposal on Ukraine war that he can't agree with"
+     },
+     {
+      "fakt": "10 grudnia 2026 r. wojna trwała, bez rozejmu i porozumienia; sekretarz stanu Rubio mówił, że wojna trwająca niemal pięć lat nie jest bliska rozwiązania.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia | Russia-Ukraine war News | Al Jazeera"
+     },
+     {
+      "fakt": "W 2025 r. Rosja zajęła ponad 5600 km² Ukrainy (ok. 0,94% terytorium) według danych ISW przytoczonych przez AFP, najwięcej od 2022 r.",
+      "data": "2026-01-02",
+      "url": "https://www.themoscowtimes.com/2026/01/02/russian-army-makes-biggest-territorial-gains-in-2025-since-first-year-of-full-scale-invasion-a91601",
+      "title": "Russian Army Makes Biggest Territorial Gains in 2025 Since First Year of Full-Scale Invasion"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor trafnie uznał, że Trump nie zakończy łatwo wojny, ale nie doprowadziło to do jej rozstrzygnięcia w 2025 r."
+    }
+   }
+  },
+  "jbt-trump-nie-zakonczy-wojny-bez-ustepstw": {
+   "person": "jacek-bartosiak",
+   "thesis": "Trump nie zdoła zakończyć wojny na Ukrainie bez pogodzenia się z żądaniami Rosji, a rosyjski opór będzie pierwszym, na jaki natrafi w polityce zagranicznej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Trump nie zakończył wojny ani w 2025 r., ani do grudnia 2026 r. Rosja rozmawiała, nie przerywając walk, i obstawała przy swoich żądaniach, m.in. terytorialnych. To, czy był to pierwszy opór w polityce zagranicznej Trumpa, jest sporne, ale główna zapowiedź się spełniła.",
+   "outcomeDate": "2025-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin says there are points in the U.S. proposal on Ukraine war that he can't agree with",
+     "url": "https://www.pbs.org/newshour/world/putin-says-there-are-points-in-the-u-s-proposal-on-ukraine-war-that-he-cant-agree-with"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    },
+    {
+     "title": "Russian Army Makes Biggest Territorial Gains in 2025 Since First Year of Full-Scale Invasion",
+     "url": "https://www.themoscowtimes.com/2026/01/02/russian-army-makes-biggest-territorial-gains-in-2025-since-first-year-of-full-scale-invasion-a91601"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2024 r. Trump obiecywał szybki pokój i wielu oczekiwało rozejmu w 2025 r., choć Putin stawiał daleko idące warunki.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po rozmowach z wysłannikami USA Putin uznał część amerykańskich propozycji za nie do przyjęcia i powtórzył, że Rosja zajmie resztę Donbasu siłą albo Ukraina się z niego wycofa.",
+      "data": "2025-12-04",
+      "url": "https://www.pbs.org/newshour/world/putin-says-there-are-points-in-the-u-s-proposal-on-ukraine-war-that-he-cant-agree-with",
+      "title": "Putin says there are points in the U.S. proposal on Ukraine war that he can't agree with"
+     },
+     {
+      "fakt": "10 grudnia 2026 r. wojna trwała, bez rozejmu i porozumienia; sekretarz stanu Rubio mówił, że wojna trwająca niemal pięć lat nie jest bliska rozwiązania.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia | Russia-Ukraine war News | Al Jazeera"
+     },
+     {
+      "fakt": "W 2025 r. Rosja zajęła ponad 5600 km² Ukrainy (ok. 0,94% terytorium) według danych ISW przytoczonych przez AFP, najwięcej od 2022 r.",
+      "data": "2026-01-02",
+      "url": "https://www.themoscowtimes.com/2026/01/02/russian-army-makes-biggest-territorial-gains-in-2025-since-first-year-of-full-scale-invasion-a91601",
+      "title": "Russian Army Makes Biggest Territorial Gains in 2025 Since First Year of Full-Scale Invasion"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor przewidział, że Rosja będzie jednocześnie walczyć i negocjować, i tak się stało."
+    }
+   }
+  },
+  "jbt-konflikt-usa-chiny-nieuchronny": {
+   "person": "jacek-bartosiak",
+   "thesis": "Konflikt amerykańsko-chiński jest nieuchronny, co najmniej w sferze światowych finansów i kapitalizmu, i może przerodzić się w wojnę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W kwietniu 2025 r. cła USA na towary z Chin doszły do 145%, chińskie do 125%, a Chiny ograniczyły eksport metali ziem rzadkich. Potem zawierano rozejmy (maj i październik 2025 r.), a w maju 2026 r. Trump odwiedził Pekin; do wojny zbrojnej nie doszło.",
+   "outcomeDate": "2025-04",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Trump Raises Tariffs on China to 145% – Overview and Trade Implications",
+     "url": "https://www.china-briefing.com/news/trump-raises-tariffs-on-china-to-145-overview-and-trade-implications/"
+    },
+    {
+     "title": "United States and China Agree to Trade Truce",
+     "url": "https://www.cfr.org/articles/united-states-and-china-agree-trade-truce"
+    },
+    {
+     "title": "2026 state visit by Donald Trump to China",
+     "url": "https://en.wikipedia.org/wiki/2026_state_visit_by_Donald_Trump_to_China"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2024 r. Trump po wygranych wyborach zapowiadał wysokie cła na Chiny i powszechnie oczekiwano nowej wojny handlowej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W kwietniu 2025 r. USA podniosły cła na Chiny do 145%, Chiny na USA do 125% i ograniczyły eksport siedmiu metali ziem rzadkich.",
+      "data": "2025-04",
+      "url": "https://www.china-briefing.com/news/trump-raises-tariffs-on-china-to-145-overview-and-trade-implications/",
+      "title": "Trump Raises Tariffs on China to 145% – Overview and Trade Implications"
+     },
+     {
+      "fakt": "30 października 2025 r. uzgodniono roczny rozejm: cła USA spadły z 57% do 47%, a Chiny zawiesiły ostatnie kontrole eksportu metali ziem rzadkich.",
+      "data": "2025-10-30",
+      "url": "https://www.cfr.org/articles/united-states-and-china-agree-trade-truce",
+      "title": "United States and China Agree to Trade Truce"
+     },
+     {
+      "fakt": "13–15 maja 2026 r. Trump złożył wizytę w Pekinie; uzgodniono formułę „strategicznej stabilności”, a spory m.in. o Tajwan pozostały.",
+      "data": "2026-05-15",
+      "url": "https://en.wikipedia.org/wiki/2026_state_visit_by_Donald_Trump_to_China",
+      "title": "2026 state visit by Donald Trump to China"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał, że porozumienie wymagałoby rezygnacji USA z prymatu i roli dolara; doszło do ostrego sporu handlowego, choć także do czasowych rozejmów."
+    }
+   }
+  },
+  "jbt-xi-poprowadzi-chiny-przez-konfrontacje": {
+   "person": "jacek-bartosiak",
+   "thesis": "Xi Jinping będzie kierował Chinami w okresie konfrontacji z USA o kontrolę nad światowym kapitalizmem.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Xi nadal stoi na czele Chin, a konfrontacja z USA się zaostrzała: w kwietniu 2025 r. cła sięgnęły 145% po stronie USA i 125% po stronie Chin. Po rozejmie handlowym Xi w maju 2026 r. przyjął Trumpa w Pekinie; okres rywalizacji jeszcze się nie skończył.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China responds to new Trump tariffs, will raise rate on American goods to 125 percent",
+     "url": "https://www.pbs.org/newshour/politics/china-responds-to-new-trump-tariffs-will-raise-rate-on-american-goods-to-125-percent"
+    },
+    {
+     "title": "Trump arrives in Beijing for talks with China's Xi on Iran war, trade and US arms sales to Taiwan",
+     "url": "https://wtop.com/news/2026/05/trump-set-to-meet-with-xi-in-beijing-as-war-and-inflation-weigh-on-his-presidency/"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2024 r. Xi miał bezterminową trzecią kadencję bez widocznego następcy, a rywalizacja USA–Chiny była powszechnie uznawana za długotrwałą.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Cła USA na chińskie towary sięgnęły 145%, a Chiny podniosły cła na towary z USA z 84% do 125%",
+      "data": "2025-04-11",
+      "url": "https://www.pbs.org/newshour/politics/china-responds-to-new-trump-tariffs-will-raise-rate-on-american-goods-to-125-percent",
+      "title": "China responds to new Trump tariffs, will raise rate on American goods to 125 percent"
+     },
+     {
+      "fakt": "Trump przyleciał do Pekinu na rozmowy z Xi; wcześniejsza wojna handlowa zakończyła się rocznym rozejmem z października 2025 r.",
+      "data": "2026-05-13",
+      "url": "https://wtop.com/news/2026/05/trump-set-to-meet-with-xi-in-beijing-as-war-and-inflation-weigh-on-his-presidency/",
+      "title": "Trump arrives in Beijing for talks with China's Xi on Iran war, trade and US arms sales to Taiwan"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że rozwój Chin podważa prymat USA, który będzie próbował go zatrzymać; wojna celna pokazała ostry spór, ale nie rozstrzyga o walce o cały system."
+    }
+   }
+  },
+  "jbt-rozwoj-chin-koniec-nato-na-wschodzie": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli rozwój Chin będzie trwał, NATO i dotychczasowa architektura bezpieczeństwa na jego wschodniej flance przestaną istnieć.",
+   "outcome": "otwarta",
+   "outcomeNote": "Gospodarka Chin nadal rośnie (o 5% w 2025 r.), a NATO istnieje: w lipcu 2026 r. na szczycie w Ankarze sojusznicy potwierdzili zobowiązanie z art. 5. Prognoza nie ma terminu, więc na rozstrzygnięcie jest za wcześnie.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China's GDP grows 5 pct in 2025, hitting annual target",
+     "url": "https://en.people.cn/n3/2026/0119/c90000-20415926.html"
+    },
+    {
+     "title": "The Ankara Summit Declaration",
+     "url": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration"
+    }
+   ],
+   "prior": 0.12,
+   "priorConfidence": "niska",
+   "priorContext": "W sierpniu 2024 r. NATO było świeżo po szczycie w Waszyngtonie i rozszerzeniu o Finlandię i Szwecję. Rozpad Sojuszu uchodził za mało prawdopodobny, choć obawiano się skutków ewentualnej wygranej Trumpa.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKB Chin wzrósł w 2025 r. o 5%.",
+      "data": "2026-01-19",
+      "url": "https://en.people.cn/n3/2026/0119/c90000-20415926.html",
+      "title": "China's GDP grows 5 pct in 2025, hitting annual target"
+     },
+     {
+      "fakt": "Szczyt NATO w Ankarze potwierdził zobowiązanie do zbiorowej obrony z art. 5.",
+      "data": "2026-07-08",
+      "url": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration",
+      "title": "The Ankara Summit Declaration"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

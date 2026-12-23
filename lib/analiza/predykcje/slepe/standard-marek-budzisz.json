@@ -1,0 +1,1108 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "lss7-rosja-wlaczy-donbas-po-referendum",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "mbs-uderzenie-rosji-przez-polske-do-odry": {
+   "person": "marek-budzisz",
+   "thesis": "Daleko zakreślone rosyjskie uderzenie przez Polskę aż do Odry, sygnalizowane rozmieszczeniem sił na początku 2022 roku, jest dość mało prawdopodobne.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja nie uderzyła na Polskę: w lutym 2022 roku zaatakowała Ukrainę, a 1. Gwardyjska Armia Pancerna, o której mowa, walczyła tam i we wrześniu 2022 roku według brytyjskiego wywiadu była poważnie osłabiona.",
+   "outcomeDate": "2022",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Russian force responsible for defending Moscow partially destroyed in Ukraine, UK says",
+     "url": "https://www.thenationalnews.com/world/uk-news/2022/09/13/russian-force-responsible-for-defending-moscow-partially-destroyed-in-ukraine-uk-says"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2022 roku Rosja gromadziła wojska wokół Ukrainy, także na Białorusi, i oczekiwano ewentualnego ataku na Ukrainę, a nie na państwo NATO.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Brytyjskie ministerstwo obrony oceniło, że 1. Gwardyjska Armia Pancerna poniosła ciężkie straty od początku inwazji na Ukrainę i po odwrocie z obwodu charkowskiego jest poważnie zdegradowana; jej odbudowa może potrwać lata.",
+      "data": "2022-09-13",
+      "url": "https://www.thenationalnews.com/world/uk-news/2022/09/13/russian-force-responsible-for-defending-moscow-partially-destroyed-in-ukraine-uk-says",
+      "title": "Russian force responsible for defending Moscow partially destroyed in Ukraine, UK says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs-wojna-przeniesie-sie-do-donbasu": {
+   "person": "marek-budzisz",
+   "thesis": "Wojna skoncentruje się na południowym wschodzie Ukrainy (w Donbasie) i tam przeniosą się główne walki.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "18 kwietnia 2022 r. Rosja rozpoczęła ofensywę, którą Zełenski nazwał „bitwą o Donbas”. Główne walki toczyły się tam w kolejnych miesiącach, a 3 lipca Rosja ogłosiła zdobycie Lisiczańska.",
+   "outcomeDate": "2022-04-18",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's attack on Ukraine: day 54",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2022-04-19/russias-attack-ukraine-day-54"
+    },
+    {
+     "title": "Russia claims capture of Lysychansk, a key city in eastern Ukraine",
+     "url": "https://www.pbs.org/newshour/world/russia-claims-capture-of-lysychansk-a-key-city-in-eastern-ukraine"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec marca 2022 r. Rosja wycofywała się spod Kijowa i ogłosiła, że skupia się na Donbasie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 kwietnia 2022 r. rozpoczęła się nowa rosyjska ofensywa na wschodzie Ukrainy, nazwana przez Zełenskiego bitwą o Donbas; walki skupiały się w obwodach donieckim i ługańskim oraz na kierunku słobożańskim.",
+      "data": "2022-04-19",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2022-04-19/russias-attack-ukraine-day-54",
+      "title": "Russia's attack on Ukraine: day 54"
+     },
+     {
+      "fakt": "3 lipca 2022 r. minister obrony Rosji Szojgu zameldował Putinowi zdobycie Lisiczańska, ostatniego dużego miasta obwodu ługańskiego trzymanego przez Ukrainę.",
+      "data": "2022-07-03",
+      "url": "https://www.pbs.org/newshour/world/russia-claims-capture-of-lysychansk-a-key-city-in-eastern-ukraine",
+      "title": "Russia claims capture of Lysychansk, a key city in eastern Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor powołał się na deklarację gen. Rudskiego o skupieniu się na Donbasie i rosyjską koncentrację sił, co potwierdziła ofensywa."
+    }
+   }
+  },
+  "mbs-wojna-bardziej-pozycyjna-niz-manewrowa": {
+   "person": "marek-budzisz",
+   "thesis": "W kolejnej fazie (walk skupionych na wschodzie i południu Ukrainy) wojna stanie się bardziej pozycyjna, a mniej manewrowa.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od kwietnia do lata 2022 r. walki w Donbasie zamieniły się w powolną wojnę na wyniszczenie z dominacją artylerii, a Rosjanie posuwali się krok po kroku zamiast wykonywać głębokie manewry. Manewr wrócił na pewien czas dopiero jesienią 2022 r. wraz z ukraińskimi kontrofensywami.",
+   "outcomeDate": "2022-06",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian Ground Forces Advance Cautiously in Donbas Attrition",
+     "url": "https://jamestown.org/program/russian-ground-forces-advance-cautiously-in-donbas-attrition/"
+    },
+    {
+     "title": "Is Russia inching towards victory in Ukraine’s Donbas region?",
+     "url": "https://www.aljazeera.com/features/2022/6/9/is-russia-inching-towards-victory-in-ukraines-donbas-region"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku kwietnia 2022 r. Rosja wycofała się spod Kijowa i przenosiła siły do Donbasu, gdzie front był umocniony od 2014 r.; powszechnie spodziewano się cięższych, bardziej statycznych walk, choć część analityków przewidywała duże manewry okrążające.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W maju 2022 r. rosyjska ofensywa w Donbasie nie przybrała formy wielkiego natarcia, lecz przedłużającej się wojny na wyniszczenie, prowadzonej ostrożnie, głównie w zasięgu własnej artylerii.",
+      "data": "2022-05-11",
+      "url": "https://jamestown.org/program/russian-ground-forces-advance-cautiously-in-donbas-attrition/",
+      "title": "Russian Ground Forces Advance Cautiously in Donbas Attrition"
+     },
+     {
+      "fakt": "Na początku czerwca 2022 r. rosyjskie postępy pod Siewierodonieckiem i w stronę Bachmutu były powolne, a podstawową bronią walk była artyleria.",
+      "data": "2022-06-09",
+      "url": "https://www.aljazeera.com/features/2022/6/9/is-russia-inching-towards-victory-in-ukraines-donbas-region",
+      "title": "Is Russia inching towards victory in Ukraine’s Donbas region?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał przeniesienie walk na wschód i gorszy stosunek sił dla atakującego; walki rzeczywiście skupiły się w Donbasie i były kosztowne dla nacierających, choć to Rosja, a nie Ukraina, głównie wtedy atakowała."
+    }
+   }
+  },
+  "mbs-dluga-wojna-na-wyniszczenie": {
+   "person": "marek-budzisz",
+   "thesis": "Wojna będzie jeszcze dość długotrwała i przybierze charakter konfliktu na wyniszczenie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wojna, o której mówiono w kwietniu 2022 roku, nadal trwała w grudniu 2026 roku, a zdobycze terytorialne są niewielkie mimo ciągłych walk i uderzeń w zaplecze: według ISW potwierdzone rosyjskie zyski, o których Putin mówił w grudniu 2026 roku, to mniej niż 600 km kw.",
+   "outcomeDate": "2023",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine war situation update | 5 – 11 December 2026",
+     "url": "https://acleddata.com/update/ukraine-war-situation-update-5-11-december-2026"
+    },
+    {
+     "title": "Putin's year-end news conference: What are the key takeaways?",
+     "url": "https://aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku kwietnia 2022 roku po odwrocie Rosjan spod Kijowa wielu ekspertów spodziewało się długich walk o Donbas, choć część liczyła na szybkie rozstrzygnięcie lub rozejm.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 roku walki i wzajemne uderzenia trwały, m.in. 9 grudnia Ukraina uderzyła w zakład w Taganrogu, a 11 grudnia Rosja w autobusy w Zaporożu.",
+      "data": "2026-12-16",
+      "url": "https://acleddata.com/update/ukraine-war-situation-update-5-11-december-2026",
+      "title": "Ukraine war situation update | 5 – 11 December 2026"
+     },
+     {
+      "fakt": "Putin twierdził, że Rosja zdobyła około 8100 km kw., a według Institute for the Study of War potwierdzone zdobycze to mniej niż 600 km kw.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways",
+      "title": "Putin's year-end news conference: What are the key takeaways?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał brak pola do kompromisu terytorialnego i znaczenie mobilizacji oraz uzupełnień, a wojna rzeczywiście przeciągnęła się bez porozumienia."
+    }
+   }
+  },
+  "mbs-rosyjskie-uderzenie-w-donbasie": {
+   "person": "marek-budzisz",
+   "thesis": "Rosjanie uderzą w Donbasie, a od wyniku tego starcia mogą zależeć losy dalszej wojny.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "18 kwietnia 2022 r. Rosja rozpoczęła ofensywę w Donbasie, a prezydent Zełenski nazwał ją „bitwą o Donbas”. Przez pierwsze tygodnie posuwała się powoli i nie okrążyła sił ukraińskich. Czy starcie przesądziło o losach wojny, autor dopuszczał tylko jako możliwość.",
+   "outcomeDate": "2022-04-18",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia’s attack on Ukraine: day 54",
+     "url": "https://osw.waw.pl/en/publikacje/analyses/2022-04-19/russias-attack-ukraine-day-54"
+    },
+    {
+     "title": "Russia's offensive in Donbas bogs down",
+     "url": "https://kyivindependent.com/national/russias-offensive-in-donbas-bogs-down/"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec marca 2022 r. Rosja ogłosiła skupienie się na Donbasie i wycofywała wojska spod Kijowa, więc ofensywy na wschodzie powszechnie się spodziewano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 kwietnia 2022 r. władze Ukrainy poinformowały o rozpoczęciu rosyjskiej ofensywy na wschodzie; Zełenski nazwał ją „bitwą o Donbas”.",
+      "data": "2022-04-18",
+      "url": "https://osw.waw.pl/en/publikacje/analyses/2022-04-19/russias-attack-ukraine-day-54",
+      "title": "Russia’s attack on Ukraine: day 54"
+     },
+     {
+      "fakt": "Po ponad dwóch tygodniach walk siły rosyjskie posunęły się nie więcej niż o 20–30 km i nie okrążyły zgrupowania ukraińskiego.",
+      "data": "2022-05-07",
+      "url": "https://kyivindependent.com/national/russias-offensive-in-donbas-bogs-down/",
+      "title": "Russia's offensive in Donbas bogs down"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs-rosja-nie-zdobedzie-odessy": {
+   "person": "marek-budzisz",
+   "thesis": "Rosjanie nie zdobędą Odessy i nie zaryzykują desantu morskiego na nią.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja nie przeprowadziła desantu i nie zdobyła Odessy. W sierpniu 2022 r. brytyjski wywiad ocenił zagrożenie desantem jako w dużej mierze zneutralizowane, w listopadzie 2022 r. Rosjanie wycofali się z Chersonia, a w lipcu 2026 r. Odessa nadal była po ukraińskiej stronie i celem rosyjskich ataków z powietrza.",
+   "outcomeDate": "2022-11-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's amphibious threat to Odesa largely neutralized – UK intelligence",
+     "url": "https://www.ukrinform.net/rubric-ato/3551346-russias-amphibious-threat-to-odesa-largely-neutralized-uk-intelligence.html"
+    },
+    {
+     "title": "Kherson chronicle: From quick fall to liberation",
+     "url": "https://kyivindependent.com/national/kherson-chronicle-from-quick-fall-to-liberation"
+    },
+    {
+     "title": "Ukraine Has No Navy. But It's Hammering Russia In The Black Sea.",
+     "url": "https://www.rferl.org/a/ukraine-navy-black-sea-russia/32826343.html"
+    },
+    {
+     "title": "Russian attack on Odesa kills three as Ukraine targets vessels in Black Sea | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/7/15/russian-attack-on-odesa-kills-three-as-ukraine-targets-vessels-in-black-sea"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku kwietnia 2022 r. Rosjanie wycofywali się spod Kijowa i utknęli pod Mikołajowem, a okręty desantowe stały na Morzu Czarnym. Desant na Odessę i jej zdobycie uchodziły za coraz mniej prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Brytyjski wywiad podał, że po utracie krążownika „Moskwa” i Wyspy Węży zagrożenie desantem na Odessę zostało w dużej mierze zneutralizowane.",
+      "data": "2022-08-16",
+      "url": "https://www.ukrinform.net/rubric-ato/3551346-russias-amphibious-threat-to-odesa-largely-neutralized-uk-intelligence.html",
+      "title": "Russia's amphibious threat to Odesa largely neutralized – UK intelligence"
+     },
+     {
+      "fakt": "W listopadzie 2022 r. Rosjanie całkowicie wycofali się z Chersonia, co oddaliło ich od Odessy.",
+      "data": "2022-11-16",
+      "url": "https://kyivindependent.com/national/kherson-chronicle-from-quick-fall-to-liberation",
+      "title": "Kherson chronicle: From quick fall to liberation"
+     },
+     {
+      "fakt": "Flota Czarnomorska straciła m.in. okręty desantowe i została zmuszona do działania dalej od ukraińskiego wybrzeża.",
+      "data": "2024-02-19",
+      "url": "https://www.rferl.org/a/ukraine-navy-black-sea-russia/32826343.html",
+      "title": "Ukraine Has No Navy. But It's Hammering Russia In The Black Sea."
+     },
+     {
+      "fakt": "W lipcu 2026 r. Rosja atakowała Odessę z powietrza dronami i rakietami; miasto pozostawało po stronie ukraińskiej.",
+      "data": "2026-07-15",
+      "url": "https://aljazeera.com/news/2026/7/15/russian-attack-on-odesa-kills-three-as-ukraine-targets-vessels-in-black-sea",
+      "title": "Russian attack on Odesa kills three as Ukraine targets vessels in Black Sea | Russia-Ukraine war News | Al Jazeera"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał dobrze przygotowaną obronę, ryzyko dużych strat przy desancie i nieudane obejście od strony Mikołajowa; desantu nie było, a flota po stratach odsunęła się od wybrzeża."
+    }
+   }
+  },
+  "mbs-ukraina-odbije-cherson-lub-przyczolek": {
+   "person": "marek-budzisz",
+   "thesis": "Siły ukraińskie najprawdopodobniej spróbują odbić Chersoń lub zdobyć przyczółek na Dnieprze.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ukraina rozpoczęła kontrofensywę na chersońszczyźnie 29 sierpnia 2022 r., a 11 listopada 2022 r. odzyskała Chersoń po wycofaniu się Rosjan na lewy brzeg Dniepru.",
+   "outcomeDate": "2022-11-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "2022 Kherson counteroffensive",
+     "url": "https://en.wikipedia.org/wiki/2022_Kherson_counteroffensive"
+    },
+    {
+     "title": "Ukraine vows to drive out Russian forces after retaking Kherson",
+     "url": "https://www.nbcnews.com/news/world/russia-ukraine-war-kherson-retreat-volodymyr-zelenskyy-booby-traps-rcna56950"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku kwietnia 2022 r. Ukraińcy kontratakowali już spod Mikołajowa w stronę Chersonia, jedynego dużego miasta obwodowego zajętego przez Rosję, więc próba jego odbicia była powszechnie oczekiwana.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ukraińska kontrofensywa na kierunku chersońskim ruszyła 29 sierpnia 2022 r., a Chersoń został wyzwolony 11 listopada 2022 r.",
+      "data": "2022-11-11",
+      "url": "https://en.wikipedia.org/wiki/2022_Kherson_counteroffensive",
+      "title": "2022 Kherson counteroffensive"
+     },
+     {
+      "fakt": "Wojska rosyjskie wycofały się z Chersonia, a do miasta weszli witani przez mieszkańców ukraińscy żołnierze.",
+      "data": "2022-11-13",
+      "url": "https://www.nbcnews.com/news/world/russia-ukraine-war-kherson-retreat-volodymyr-zelenskyy-booby-traps-rcna56950",
+      "title": "Ukraine vows to drive out Russian forces after retaking Kherson"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał rosyjskie problemy z długimi liniami zaopatrzenia; trudności z zaopatrzeniem przez Dniepr rzeczywiście towarzyszyły rosyjskiemu odwrotowi, choć podane fakty opisują głównie sam przebieg."
+    }
+   }
+  },
+  "mbs-ciezkie-walki-pod-iziumem": {
+   "person": "marek-budzisz",
+   "thesis": "W rejonie Iziumu będą się w najbliższych dniach toczyć ciężkie walki, z rosyjskim głównym uderzeniem i ukraińskimi kontrnatarciami.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W kwietniu 2022 r. rejon Iziumu był jednym z głównych kierunków rosyjskiego natarcia: Rosjanie atakowali na południe i zachód od miasta w stronę Barwinkowego i Słowiańska, a Ukraińcy odpierali ataki i kontratakowali.",
+   "outcomeDate": "2022-04",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia’s attack on Ukraine: day 54",
+     "url": "https://osw.waw.pl/en/publikacje/analyses/2022-04-19/russias-attack-ukraine-day-54"
+    },
+    {
+     "title": "Battle of Izium",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Izium"
+    },
+    {
+     "title": "Russia's offensive in Donbas bogs down",
+     "url": "https://kyivindependent.com/national/russias-offensive-in-donbas-bogs-down/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "Rosjanie zajęli Izium około 1 kwietnia 2022 r. i przerzucali siły na wschód, więc walki na tym kierunku były powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 kwietnia obrońcy mieli odeprzeć pięć rosyjskich ataków, a 18 kwietnia Rosjanie atakowali pozycje m.in. ok. 15 km na zachód od Iziumu i koło Barwinkowego.",
+      "data": "2022-04-18",
+      "url": "https://osw.waw.pl/en/publikacje/analyses/2022-04-19/russias-attack-ukraine-day-54",
+      "title": "Russia’s attack on Ukraine: day 54"
+     },
+     {
+      "fakt": "11 kwietnia Ukraińcy odparli ataki na Dowheńke i Dmytriwkę, 18 kwietnia ogłosili odbicie kilku miejscowości w rejonie Iziumu, a 27 kwietnia Rosjanie zajęli Zawody.",
+      "data": "2022-04",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Izium",
+      "title": "Battle of Izium"
+     },
+     {
+      "fakt": "Na początku maja siły rosyjskie miały tylko ograniczone postępy na południe od Iziumu, a Ukraińcy kontratakowali koło Charkowa i Iziumu.",
+      "data": "2022-05-07",
+      "url": "https://kyivindependent.com/national/russias-offensive-in-donbas-bogs-down/",
+      "title": "Russia's offensive in Donbas bogs down"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał Izium jako kluczowy punkt i główny kierunek rosyjskiego uderzenia, a Rosjanie rzeczywiście atakowali stamtąd w stronę Barwinkowego i Słowiańska."
+    }
+   }
+  },
+  "mbs-nowa-operacja-rosji-do-polowy-kwietnia": {
+   "person": "marek-budzisz",
+   "thesis": "Nowa rosyjska operacja rozpocznie się najpóźniej około połowy kwietnia 2022 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "18 kwietnia 2022 r. Wołodymyr Zełenski ogłosił początek rosyjskiej ofensywy w Donbasie, a następnego dnia Siergiej Ławrow mówił o nowej fazie operacji. To mieści się w terminie „około połowy kwietnia”.",
+   "outcomeDate": "2022-04-18",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia says Ukraine war enters new ‘phase’",
+     "url": "https://www.aljazeera.com/news/2022/4/19/new-phase-of-ukraine-war-as-russia-attacks-east"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku kwietnia 2022 r. Rosja wycofywała się spod Kijowa i otwarcie przenosiła wysiłek na Donbas, więc szybko spodziewano się tam ofensywy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 kwietnia 2022 r. zaczęła się rosyjska ofensywa w Donbasie; Rosja potwierdziła nową fazę operacji 19 kwietnia.",
+      "data": "2022-04-19",
+      "url": "https://www.aljazeera.com/news/2022/4/19/new-phase-of-ukraine-war-as-russia-attacks-east",
+      "title": "Russia says Ukraine war enters new ‘phase’"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał, że Rosja musi najpierw przerzucić i uzupełnić wojska z północy, i nowa faza ruszyła dopiero po tym przegrupowaniu."
+    }
+   }
+  },
+  "mbs-ukrainskie-ataki-na-przygraniczna-rosje": {
+   "person": "marek-budzisz",
+   "thesis": "W najbliższej przyszłości siły ukraińskie będą próbowały atakować cele na przygranicznych terenach Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Już w kwietniu i maju 2022 r. władze rosyjskie zgłaszały ostrzały i ataki w obwodach przygranicznych, m.in. 11 maja ostrzał wsi Sołochi w obwodzie biełgorodzkim, z jedną ofiarą śmiertelną i siedmioma rannymi. Kijów zwykle nie potwierdzał tych uderzeń, ale powtarzały się one przez kolejne miesiące i lata.",
+   "outcomeDate": "2022-05",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia Reports First Civilian Casualty in Ukraine War",
+     "url": "https://www.themoscowtimes.com/2022/05/12/russia-reports-first-civilian-casualty-in-ukraine-war-a77643"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Dzień wcześniej, 1 kwietnia 2022 r., Rosja oskarżyła Ukrainę o atak śmigłowców na skład paliw w Biełgorodzie, a Rosjanie przerzucali wojska przez przygraniczne obwody, więc dalsze uderzenia były prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Gubernator obwodu biełgorodzkiego poinformował o ostrzale wsi Sołochi około 10 km od granicy (1 zabity, 7 rannych) i obwinił stronę ukraińską; Kijów nie przyznał się.",
+      "data": "2022-05-12",
+      "url": "https://www.themoscowtimes.com/2022/05/12/russia-reports-first-civilian-casualty-in-ukraine-war-a77643",
+      "title": "Russia Reports First Civilian Casualty in Ukraine War"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że im bliżej granicy znajdą się siły ukraińskie, tym większa będzie pokusa uderzania w cele w Rosji, np. w paliwo dla przegrupowywanych wojsk; ataki na przygraniczne obwody rzeczywiście się nasiliły."
+    }
+   }
+  },
+  "mbs-dostawy-broni-dla-ukrainy-trwaja": {
+   "person": "marek-budzisz",
+   "thesis": "Dostawy broni dla Ukrainy będą kontynuowane i mogą zostać rozszerzone o nowe, cięższe rodzaje uzbrojenia.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Dostawy trwały i szybko objęły cięższy sprzęt: w czerwcu 2022 r. USA, Wielka Brytania i Niemcy zapowiedziały wyrzutnie rakietowe HIMARS i MLRS, a w styczniu 2023 r. USA ogłosiły m.in. 59 wozów Bradley i 90 transporterów Stryker.",
+   "outcomeDate": "2022-06",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Joint statement by UK MOD, US DOD, and German Defence Ministry",
+     "url": "https://www.gov.uk/government/news/joint-statement-by-uk-mod-us-dod-and-german-defence-ministry"
+    },
+    {
+     "title": "US, European allies pledge more military firepower for Ukraine",
+     "url": "https://www.aljazeera.com/news/2023/1/20/us-european-allies-to-boost-ukraine-military-assistance"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku kwietnia 2022 r. kolejne państwa NATO ogłaszały pakiety broni, Kongres USA przyznał duże środki, a po odkryciach w Buczy poparcie dla dozbrajania Ukrainy rosło.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA (1 czerwca), Wielka Brytania (6 czerwca) i Niemcy (15 czerwca 2022 r.) zapowiedziały przekazanie Ukrainie wyrzutni HIMARS i MLRS z amunicją GMLRS.",
+      "data": "2022-06-15",
+      "url": "https://www.gov.uk/government/news/joint-statement-by-uk-mod-us-dod-and-german-defence-ministry",
+      "title": "Joint statement by UK MOD, US DOD, and German Defence Ministry"
+     },
+     {
+      "fakt": "USA ogłosiły pakiet wart około 2,5 mld dolarów, m.in. z 59 wozami Bradley i 90 transporterami Stryker; kolejne państwa europejskie dołożyły artylerię i pociski.",
+      "data": "2023-01-20",
+      "url": "https://www.aljazeera.com/news/2023/1/20/us-european-allies-to-boost-ukraine-military-assistance",
+      "title": "US, European allies pledge more military firepower for Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał kontrakty Pentagonu z przemysłem i przekonanie Zachodu, że Ukraina potrzebuje broni ciężkiej do przejęcia inicjatywy; dalsze pakiety z ciężkim sprzętem to potwierdziły."
+    }
+   }
+  },
+  "mbs-bunt-prigozyna-zaczal-odchodzenie-putina": {
+   "person": "marek-budzisz",
+   "thesis": "Bunt Prigożyna uruchomił proces odchodzenia Putina od władzy, który potrwa dłużej niż kilka dni.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "W marcu 2024 roku Putin został wybrany na kolejną sześcioletnią kadencję z wynikiem około 87%, a w grudniu 2026 roku nadal rządził i prowadził doroczną konferencję. Zmienił się minister obrony (w maju 2024 roku Szojgu zastąpił Biełousow), ale to nie oznaczało odejścia Putina.",
+   "outcomeDate": "2024-03-18",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin secures 5th term as Russia's president after preordained election",
+     "url": "https://www.pbs.org/newshour/world/putin-secures-5th-term-as-russias-president-after-preordained-election"
+    },
+    {
+     "title": "Putin's year-end news conference: What are the key takeaways?",
+     "url": "https://aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "srednia",
+   "priorContext": "Tuż po buncie z czerwca 2023 roku wielu komentatorów mówiło o bezprecedensowym osłabieniu Putina, ale szybkiej zmiany władzy większość nie przewidywała.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Putin wygrał wybory prezydenckie z około 87% głosów według Centralnej Komisji Wyborczej i zapewnił sobie kolejne sześć lat władzy.",
+      "data": "2024-03-18",
+      "url": "https://www.pbs.org/newshour/world/putin-secures-5th-term-as-russias-president-after-preordained-election",
+      "title": "Putin secures 5th term as Russia's president after preordained election"
+     },
+     {
+      "fakt": "10 grudnia 2026 roku Putin jako prezydent przeprowadził doroczną konferencję prasową.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways",
+      "title": "Putin's year-end news conference: What are the key takeaways?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że poważniejsze siły wykorzystały bunt i rozpoczęły walkę o władzę po Putinie, tymczasem Putin pozostał u władzy i został wybrany ponownie."
+    }
+   }
+  },
+  "mbs-rosja-bez-glowicy-jadrowej-na-koniec": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja nie zakończy wojny odpaleniem głowicy jądrowej, lecz będzie sygnalizować gotowość do eskalacji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do grudnia 2026 r. Rosja nie użyła broni jądrowej. Sygnalizowała natomiast gotowość do eskalacji: w maju 2024 r. rozpoczęła ogłoszone ćwiczenia z taktyczną bronią jądrową, a w listopadzie 2024 r. Putin obniżył w doktrynie próg jej użycia.",
+   "outcomeDate": "2024-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia starts 'tactical nuclear drills' near Ukraine border",
+     "url": "https://www.aljazeera.com/news/2024/5/22/russia-starts-tactical-nuclear-drills-near-ukraine-border"
+    },
+    {
+     "title": "Putin formally lowers threshold for using nuclear weapons",
+     "url": "https://www.pbs.org/newshour/world/putin-formally-lowers-threshold-for-using-nuclear-weapons"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well' | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po buncie Prigożyna w czerwcu 2023 r. mówiono o ryzyku jądrowym, ale użycie głowicy uważano za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W maju 2024 r. Rosja rozpoczęła pierwszy etap ćwiczeń taktycznych sił jądrowych w pobliżu Ukrainy.",
+      "data": "2024-05-22",
+      "url": "https://www.aljazeera.com/news/2024/5/22/russia-starts-tactical-nuclear-drills-near-ukraine-border",
+      "title": "Russia starts 'tactical nuclear drills' near Ukraine border"
+     },
+     {
+      "fakt": "19 listopada 2024 r. ogłoszono nową doktrynę, dopuszczającą odpowiedź jądrową na konwencjonalny atak państwa nieatomowego wspieranego przez mocarstwo atomowe.",
+      "data": "2024-11-19",
+      "url": "https://www.pbs.org/newshour/world/putin-formally-lowers-threshold-for-using-nuclear-weapons",
+      "title": "Putin formally lowers threshold for using nuclear weapons"
+     },
+     {
+      "fakt": "W grudniu 2026 r. według ISW Ukraina utrzymywała już tylko ok. 19% Donbasu.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well' | Russia-Ukraine war News | Al Jazeera"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs-grupa-wagnera-nadal-w-walkach": {
+   "person": "marek-budzisz",
+   "thesis": "Grupa Wagnera, być może pod inną nazwą, najprawdopodobniej nadal będzie uczestniczyć w walkach.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po buncie z czerwca 2023 r. Wagner jako samodzielna formacja zniknął pod dotychczasową postacią, ale jego ludzie walczyli dalej w innych szyldach. W październiku 2023 r. dowódca czeczeńskiego oddziału Achmat mówił o masowym napływie wagnerowców idących na front w Ukrainie, a w Mali walczył utworzony przez resort obrony Korpus Afrykański, w którym zostało wielu byłych wagnerowców.",
+   "outcomeDate": "2023-10-28",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Former Wagner Group mercenaries are joining Chechnya's Akhmat battalion, says Chechen commander",
+     "url": "https://meduza.io/en/news/2023/10/28/former-wagner-group-mercenaries-are-joining-chechnya-s-akhmat-battalion-says-chechen-commander"
+    },
+    {
+     "title": "What role has Russia played in Mali’s security and the Sahel region?",
+     "url": "https://www.aljazeera.com/amp/news/2026/4/29/what-role-has-russia-played-in-malis-security-and-the-sahel-region"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "26 czerwca 2023 r., tuż po buncie Prigożyna, los Wagnera był niejasny, ale Rosja miała silne powody, by nie tracić jego ludzi, a grupa działała też w Afryce i na Bliskim Wschodzie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "28 października 2023 r. dowódca Achmatu Apti Alaudinow poinformował o masowym przechodzeniu byłych bojowników i dowódców Wagnera do jego oddziału i wyjazdach na wojnę w Ukrainie.",
+      "data": "2023-10-28",
+      "url": "https://meduza.io/en/news/2023/10/28/former-wagner-group-mercenaries-are-joining-chechnya-s-akhmat-battalion-says-chechen-commander",
+      "title": "Former Wagner Group mercenaries are joining Chechnya's Akhmat battalion, says Chechen commander"
+     },
+     {
+      "fakt": "W Mali Wagnera zastąpił Korpus Afrykański rosyjskiego resortu obrony, w którym pozostało wielu byłych wagnerowców; w kwietniu 2026 r. formacja brała udział w walkach i wycofała się z Kidalu.",
+      "data": "2026-04-29",
+      "url": "https://www.aljazeera.com/amp/news/2026/4/29/what-role-has-russia-played-in-malis-security-and-the-sahel-region",
+      "title": "What role has Russia played in Mali’s security and the Sahel region?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał, że dowódcy mogą zostać, a formacja zmienić nazwę, i faktycznie bojownicy przeszli do struktur państwowych i innych oddziałów."
+    }
+   }
+  },
+  "mbs-zachod-zainwestuje-w-rosje-po-putinie": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli w Rosji dojdzie do przewrotu pałacowego lub odejścia Putina i przemian demokratycznych, USA i sojusznicy europejscy wybiorą inwestowanie w przyszłość Rosji i podtrzymywanie tamtejszej demokracji.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależała od przewrotu pałacowego lub odejścia Putina i demokratycznych przemian w Rosji. Do tego nie doszło: w listopadzie 2026 roku Putin nadal przyjmował na Kremlu amerykańskich wysłanników jako przywódca Rosji.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "U.S. envoys meet with Putin in Moscow on Ukraine talks, then see Zelenskyy in Dublin",
+     "url": "https://post-gazette.com/news/world/2026/11/12/russia-ukraine-us-envoys-putin-moscow-zelenskyy-dublin/stories/202611120088"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "12 listopada 2026 roku Putin przyjął na Kremlu wysłanników USA Steve’a Witkoffa i Jareda Kushnera w sprawie rozmów o Ukrainie.",
+      "data": "2026-11-12",
+      "url": "https://post-gazette.com/news/world/2026/11/12/russia-ukraine-us-envoys-putin-moscow-zelenskyy-dublin/stories/202611120088",
+      "title": "U.S. envoys meet with Putin in Moscow on Ukraine talks, then see Zelenskyy in Dublin"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs-sojusznicy-nie-popra-rozczlonkowania-rosji": {
+   "person": "marek-budzisz",
+   "thesis": "Sojusznicy Polski nie poprą w sposób aktywny i zamierzony polityki rozczłonkowania Rosji.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 roku sojusznicy nie przyjęli takiej polityki jako rządowej, a amerykański projekt planu pokojowego z listopada 2025 roku przewidywał wręcz ponowne włączenie Rosji do gospodarki światowej i do G8. Hasło „dekolonizacji” Rosji pojawiało się w zgromadzeniach parlamentarnych, ale nie jako działanie rządów.",
+   "outcomeDate": "2025-11-21",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Land giveaways, weakened Ukrainian army and Russia in G8: Trump's 28-point peace plan",
+     "url": "https://www.irishtimes.com/world/europe/2025/11/21/land-giveaways-military-cuts-and-russia-readmitted-to-g8-whats-in-trumps-28-point-ukraine-peace-plan-clone"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2023 roku rozpad Rosji był tematem dyskusji ekspertów i emigracyjnych środowisk, ale żaden znaczący rząd zachodni nie deklarował takiego celu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "28-punktowy projekt planu pokojowego administracji USA przewidywał ponowne włączenie Rosji do gospodarki światowej i jej powrót do G8.",
+      "data": "2025-11-21",
+      "url": "https://www.irishtimes.com/world/europe/2025/11/21/land-giveaways-military-cuts-and-russia-readmitted-to-g8-whats-in-trumps-28-point-ukraine-peace-plan-clone",
+      "title": "Land giveaways, weakened Ukrainian army and Russia in G8: Trump's 28-point peace plan"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor przewidywał, że sojusznicy będą bali się ryzyka i wesprą rosyjski obóz demokratyczny; dystans wobec rozbicia Rosji się potwierdził, a plan USA stawiał raczej na układ z obecnymi władzami."
+    }
+   }
+  },
+  "mbs-granice-2014-wymagaja-wiekszej-pomocy": {
+   "person": "marek-budzisz",
+   "thesis": "Bez zwiększenia pomocy wojskowej Ukraina nie będzie w stanie zbudować przewagi pozwalającej wyprzeć Rosjan do granic z 2014 roku, w wojnie ciągnącej się przez kilka najbliższych lat.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. Ukraina nie wróciła do granic z 2014 r.: w lutym 2026 r. Rosja zajmowała około 20% kraju, a w 2025 r. zdobyła kolejne 4336 km². Łączna pomoc wojskowa w 2025 r. była o 13% niższa od średniej z lat 2022–2024. Wojna trwa, a perspektywa kilku lat jeszcze nie minęła.",
+   "outcomeDate": "2026-12-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia occupied more than 4,000 sq km of Ukrainian territory in 2025 – military analysts",
+     "url": "https://www.pravda.com.ua/eng/news/2026/01/01/8014292/"
+    },
+    {
+     "title": "Ukraine support after 4 years of war: Europe steps up",
+     "url": "https://nachrichten.idw-online.de/2026/02/11/ukraine-support-after-4-years-of-war-europe-steps-up"
+    },
+    {
+     "title": "Mapping Russian attacks and territorial gains across Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/2/24/mapping-russian-attacks-and-territorial-gains-across-ukraine"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well' | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.94,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2023 r. front stał w miejscu po walkach o Bachmut, a Ukraina szykowała kontrofensywę z zachodnim sprzętem. Pełne odzyskanie granic z 2014 r., tym bardziej bez dodatkowej pomocy, większość obserwatorów uważała za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. Rosja zajęła dodatkowo 4336 km² Ukrainy (dane DeepState).",
+      "data": "2026-01-01",
+      "url": "https://www.pravda.com.ua/eng/news/2026/01/01/8014292/",
+      "title": "Russia occupied more than 4,000 sq km of Ukrainian territory in 2025 – military analysts"
+     },
+     {
+      "fakt": "Łączna pomoc wojskowa dla Ukrainy w 2025 r. była o 13% niższa niż średnia roczna z lat 2022–2024, mimo wzrostu pomocy europejskiej o 67%.",
+      "data": "2026-02-11",
+      "url": "https://nachrichten.idw-online.de/2026/02/11/ukraine-support-after-4-years-of-war-europe-steps-up",
+      "title": "Ukraine support after 4 years of war: Europe steps up"
+     },
+     {
+      "fakt": "W lutym 2026 r. Rosja zajmowała około 20% terytorium Ukrainy.",
+      "data": "2026-02-24",
+      "url": "https://www.aljazeera.com/news/2026/2/24/mapping-russian-attacks-and-territorial-gains-across-ukraine",
+      "title": "Mapping Russian attacks and territorial gains across Ukraine"
+     },
+     {
+      "fakt": "W grudniu 2026 r. Ukraina utrzymywała według ISW już tylko około 19% Donbasu.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well' | Russia-Ukraine war News | Al Jazeera"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał osłabienie Ukrainy i malejącą gotowość Zachodu do zwiększania pomocy; łączna pomoc wojskowa w 2025 r. rzeczywiście spadła poniżej wcześniejszej średniej, choć Europa swoją zwiększyła."
+    }
+   }
+  },
+  "mbs-wojna-potrwa-kilka-lat-od-2023": {
+   "person": "marek-budzisz",
+   "thesis": "Wojna na Ukrainie nie skończy się w 2023 r., lecz będzie długa i potrwa kilka najbliższych lat.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wojna nie skończyła się w 2023 r. i w grudniu 2026 r., prawie cztery lata po tej wypowiedzi, nadal trwała. Rozmowy pokojowe się toczyły, ale amerykański sekretarz stanu oceniał, że do rozwiązania wciąż daleko.",
+   "outcomeDate": "2026-12-10",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2023 r. przed zapowiadaną ukraińską kontrofensywą powszechnie spodziewano się, że wojna nie skończy się szybko, choć część obserwatorów liczyła na rozstrzygnięcie lub rozmowy w ciągu roku czy dwóch.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 grudnia 2026 r. trwały dopiero konsultacje o rozmowach pokojowych z Rosją; Marco Rubio mówił, że wojna nie jest bliska rozwiązania.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs-ukraina-nie-odzyska-krymu": {
+   "person": "marek-budzisz",
+   "thesis": "Odzyskanie Krymu przez Ukrainę jest mało prawdopodobne, choć wyzwolenie przynajmniej części Donbasu może wchodzić w grę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Kontrofensywa z 2023 r. zakończyła się niepowodzeniem po posunięciu o ok. 17 km i nie dotarła do Krymu. Do grudnia 2026 r. Ukraina półwyspu nie odzyskała, a w Donbasie utrzymywała już tylko ok. 19% terytorium.",
+   "outcomeDate": "2023-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine confirms its counter-offensive has failed. Day 617 of the war",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2023-11-03/ukraine-confirms-its-counter-offensive-has-failed-day-617-war"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well' | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2023 r. oczekiwano ukraińskiej kontrofensywy, ale odbicie Krymu powszechnie uważano za bardzo trudne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po pięciu miesiącach kontrofensywy z 2023 r. wojska ukraińskie posunęły się tylko o ok. 17 km; OSW uznał wypowiedź gen. Załużnego o „ślepym zaułku” za pierwsze oficjalne przyznanie niepowodzenia.",
+      "data": "2023-11-03",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2023-11-03/ukraine-confirms-its-counter-offensive-has-failed-day-617-war",
+      "title": "Ukraine confirms its counter-offensive has failed. Day 617 of the war"
+     },
+     {
+      "fakt": "W grudniu 2026 r. według ISW Ukraina utrzymywała już tylko ok. 19% Donbasu.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well' | Russia-Ukraine war News | Al Jazeera"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs-sankcje-nie-zalamia-szybko-finansowania-wojny": {
+   "person": "marek-budzisz",
+   "thesis": "Sankcje nie załamią w krótkim czasie zdolności Rosji do finansowania wojny; ich skutki dla rozwoju gospodarki będą widoczne w perspektywie dziesięcioleci.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do końca 2026 r., prawie cztery lata po tej wypowiedzi, Rosja nadal finansuje wojnę: parlament przyjął w listopadzie 2026 r. budżet na 2027 r. z wydatkami obronnymi 17,15 bln rubli, o około 33% wyższymi niż rok wcześniej. Koszty rosną (deficyt, wyższe podatki), a długofalowych skutków dla rozwoju jeszcze nie da się w pełni ocenić.",
+   "outcomeDate": "2026-11",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russia's Parliament Approves 2027 Budget With 33% Jump in Defense Spending",
+     "url": "https://thedefensepost.com/2026/11/28/russia-defense-budget-approved/"
+    },
+    {
+     "title": "Who Is Funding Russia's War in the 2027 Budget?",
+     "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/09/russia-budget-war-overview"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2023 r., po roku wojny, rosyjska gospodarka skurczyła się znacznie mniej, niż prognozowano, a większość ekonomistów nie oczekiwała szybkiego załamania finansów, mimo świeżo wprowadzonego embarga i pułapu cenowego na ropę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjski parlament przyjął budżet na 2027 r. z wydatkami obronnymi 17,15 bln rubli, o około 33% więcej niż w 2026 r., i deficytem około 5,4 bln rubli.",
+      "data": "2026-11-28",
+      "url": "https://thedefensepost.com/2026/11/28/russia-defense-budget-approved/",
+      "title": "Russia's Parliament Approves 2027 Budget With 33% Jump in Defense Spending"
+     },
+     {
+      "fakt": "Projekt budżetu na 2027 r. finansuje wojnę podwyżkami podatków i krajowym zadłużeniem (7,7 bln rubli), a płynne aktywa Funduszu Dobrobytu Narodowego spadły do 3,9 bln rubli, mniej niż połowy poziomu z lutego 2022 r.",
+      "data": "2026-10-02",
+      "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/09/russia-budget-war-overview",
+      "title": "Who Is Funding Russia's War in the 2027 Budget?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał nowe kontakty handlowe z państwami spoza reżimu sankcyjnego i tylko umiarkowane straty w obrotach; Rosja rzeczywiście utrzymała dochody wystarczające, by z pomocą podatków i długu dalej finansować wojnę."
+    }
+   }
+  },
+  "mbs-rozpad-rosji-najmniej-realny": {
+   "person": "marek-budzisz",
+   "thesis": "Rozpad Rosji jest najmniej realnym ze scenariuszy.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. Rosja się nie rozpadła. Bunt Wagnera z czerwca 2023 r. wygasł po około dobie, w marcu 2024 r. Putin oficjalnie zdobył 87% głosów, a we wrześniu 2026 r. jego partia utrzymała wyraźną większość w Dumie (wybory nie były wolne).",
+   "outcomeDate": "2026-09-21",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin’s party wins supermajority in Russia’s parliamentary election",
+     "url": "https://aljazeera.com/news/2026/9/21/pro-putin-party-wins-supermajority-amid-ramped-up-ukrainian-attacks"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2023 r. o rozpadzie Rosji mówiła tylko mniejszość komentatorów; większość ekspertów uważała go za bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2026 r. Jedna Rosja zdobyła w wyborach do Dumy ponad 58% głosów na listę i ponad 75% miejsc według wstępnych wyników.",
+      "data": "2026-09-21",
+      "url": "https://aljazeera.com/news/2026/9/21/pro-putin-party-wins-supermajority-amid-ramped-up-ukrainian-attacks",
+      "title": "Putin’s party wins supermajority in Russia’s parliamentary election"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs-rozmowy-pokojowe-latem-lub-jesienia-2023": {
+   "person": "marek-budzisz",
+   "thesis": "Rozmowy pokojowe mogą się najprawdopodobniej zacząć latem albo wczesną jesienią 2023 r.",
+   "outcome": "chybiona",
+   "outcomeNote": "Latem i jesienią 2023 r. Rosja i Ukraina nie podjęły rozmów pokojowych. Pierwsze bezpośrednie rozmowy od ponad trzech lat odbyły się dopiero 16 maja 2025 r. w Stambule.",
+   "outcomeDate": "2023",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia, Ukraine agree prisoner swap as talks end without major breakthrough",
+     "url": "https://www.aljazeera.com/news/2025/5/16/russia-ukraine-talks-end-in-less-than-two-hours-with-no-ceasefire-deal"
+    }
+   ],
+   "prior": 0.07,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2023 r. obie strony szykowały się do dalszych walk, Ukraina do kontrofensywy, i nie było widać gotowości do negocjacji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "16 maja 2025 r. w Stambule odbyły się pierwsze od ponad trzech lat bezpośrednie rozmowy Rosji i Ukrainy, bez zawieszenia broni.",
+      "data": "2025-05-16",
+      "url": "https://www.aljazeera.com/news/2025/5/16/russia-ukraine-talks-end-in-less-than-two-hours-with-no-ceasefire-deal",
+      "title": "Russia, Ukraine agree prisoner swap as talks end without major breakthrough"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że po ofensywie i pod presją Zachodu oraz kosztów mobilizacji strony usiądą do stołu; do rozmów w 2023 r. nie doszło."
+    }
+   }
+  },
+  "mbs-kontyngent-usa-oznacza-oczekiwania-wobec-polski": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli Amerykanie zdecydują się wysłać na Ukrainę kontyngent wojskowy, będą oczekiwać, że wojska wyślą także sojusznicy, szczególnie państwa frontowe takie jak Polska.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależała od decyzji USA o wysłaniu własnego kontyngentu na Ukrainę. Takiej decyzji nie ma: w sierpniu 2025 roku Trump zapewnił, że amerykańscy żołnierze tam nie trafią, a proponowany w styczniu 2026 roku mechanizm nadzoru nad rozejmem pod wodzą USA nie przewidywał wojsk amerykańskich.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "US troops won't be sent to Ukraine as part of security guarantees, Trump says",
+     "url": "https://kyivindependent.com/us-troops-wont-be-to-ukraine-as-part-of-security-guarantees-trump-says"
+    },
+    {
+     "title": "US backs security guarantees for Ukraine, as France and UK pledge troops",
+     "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Trump zapewnił, że amerykańscy żołnierze nie będą wysłani na Ukrainę w ramach gwarancji bezpieczeństwa.",
+      "data": "2025-08-19",
+      "url": "https://kyivindependent.com/us-troops-wont-be-to-ukraine-as-part-of-security-guarantees-trump-says",
+      "title": "US troops won't be sent to Ukraine as part of security guarantees, Trump says"
+     },
+     {
+      "fakt": "Proponowany pod przewodnictwem USA mechanizm monitorowania rozejmu miał opierać się na dronach, czujnikach i satelitach, bez wojsk amerykańskich.",
+      "data": "2026-01-06",
+      "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges",
+      "title": "US backs security guarantees for Ukraine, as France and UK pledge troops"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs-bez-kontyngentu-brak-systemu-bezpieczenstwa": {
+   "person": "marek-budzisz",
+   "thesis": "Nie powstanie system bezpieczeństwa obejmujący Ukrainę bez obecności na jej terytorium jakiegoś kontyngentu wojskowego.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. taki system jeszcze nie zaczął działać, bo nie ma rozejmu. Uzgadniane gwarancje przewidują jednak siły wielonarodowe: zapisano je w deklaracji paryskiej ze stycznia 2026 r., a w listopadzie 2026 r. w Berlinie potwierdzono je i powiązano z pierwszymi wspólnymi ćwiczeniami.",
+   "outcomeDate": "2026-11-19",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Paris Declaration - Robust Security Guarantees for a Solid and Lasting Peace in Ukraine.",
+     "url": "https://www.elysee.fr/en/emmanuel-macron/2026/01/06/robust-security-guarantees-for-a-solid-and-lasting-peace-in-ukraine"
+    },
+    {
+     "title": "Together for peace in Ukraine and European security",
+     "url": "https://bundesregierung.de/breg-en/service/coalition-of-willing-berlin-2461990"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2023 r. dyskutowano różne modele gwarancji, w tym dozbrojenie Ukrainy bez obcych wojsk i członkostwo w NATO; o kontyngencie mówiono jeszcze rzadko.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "6 stycznia 2026 r. deklaracja paryska przewidziała wśród gwarancji Siły Wielonarodowe dla Ukrainy (na lądzie, morzu i w powietrzu), uruchamiane po przerwaniu walk.",
+      "data": "2026-01-06",
+      "url": "https://www.elysee.fr/en/emmanuel-macron/2026/01/06/robust-security-guarantees-for-a-solid-and-lasting-peace-in-ukraine",
+      "title": "Paris Declaration - Robust Security Guarantees for a Solid and Lasting Peace in Ukraine."
+     },
+     {
+      "fakt": "19 listopada 2026 r. koalicja chętnych w Berlinie potwierdziła, że po zawieszeniu broni Siły Wielonarodowe mają pomóc zabezpieczyć pokój; trwały ćwiczenia „Koalicja” (9–22 listopada).",
+      "data": "2026-11-19",
+      "url": "https://bundesregierung.de/breg-en/service/coalition-of-willing-berlin-2461990",
+      "title": "Together for peace in Ukraine and European security"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mbs-glowice-nie-trafia-szybko-na-bialorus": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja nie przeniesie w ciągu miesiąca głowic jądrowych na Białoruś; do faktycznego przesunięcia broni jest jeszcze daleko.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W ciągu miesiąca od 29 marca 2023 r. głowic nie przeniesiono. Łukaszenka mówił o rozpoczęciu transferu 25 maja, a 16 czerwca Putin ogłosił, że pierwsze głowice są już na Białorusi.",
+   "outcomeDate": "2023-06",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Russian nuclear weapons are already in Belarus",
+     "url": "https://www.pravda.com.ua/eng/news/2023/06/16/7407202/"
+    },
+    {
+     "title": "Belarus starts taking delivery of Russian nuclear weapons",
+     "url": "https://www.nbcnews.com/news/world/belarus-starts-taking-delivery-russian-nuclear-weapons-rcna89212"
+    }
+   ],
+   "prior": 0.94,
+   "priorConfidence": "srednia",
+   "priorContext": "25 marca 2023 r. Putin zapowiedział rozmieszczenie broni i budowę magazynu do 1 lipca, więc transfer w ciągu miesiąca był mało oczekiwany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "16 czerwca 2023 r. Putin oświadczył, że pierwsze głowice jądrowe dostarczono na Białoruś; 25 maja ministrowie obrony podpisali dokumenty, a Łukaszenka mówił, że transfer już ruszył.",
+      "data": "2023-06-16",
+      "url": "https://www.pravda.com.ua/eng/news/2023/06/16/7407202/",
+      "title": "Putin claims Russian nuclear weapons are already in Belarus"
+     },
+     {
+      "fakt": "14 czerwca 2023 r. Łukaszenka mówił, że Białoruś zaczęła przyjmować rosyjską broń jądrową.",
+      "data": "2023-06-14",
+      "url": "https://www.nbcnews.com/news/world/belarus-starts-taking-delivery-russian-nuclear-weapons-rcna89212",
+      "title": "Belarus starts taking delivery of Russian nuclear weapons"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na brak gotowych magazynów i złożoność operacji; transfer nie nastąpił w miesiąc, ale ogłoszono go już po dwóch–trzech."
+    }
+   }
+  }
+ }
+}

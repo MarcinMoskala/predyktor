@@ -105,12 +105,10 @@ def article_context(file, quote):
     # cytat przechodzący przez akapity
     joined = norm(" ".join(paras))
     if q in joined:
-        pos = joined.index(q)
-        acc = 0
-        for i, p in enumerate(paras):
-            acc += len(norm(p)) + 1
-            if acc > pos:
-                return {"before": paras[i - 1] if i else "", "paragraph": " ".join(paras[i:i + 2]), "after": paras[i + 2] if i + 2 < len(paras) else "", "index": i + 1}
+        # najkrótszy ciąg akapitów z całym cytatem (cytat z punktów slajdu może mieć ich kilka)
+        n = next(n for n in range(1, len(paras) + 1) if q in norm(" ".join(paras[:n])))
+        i = next(i for i in range(n - 1, -1, -1) if q in norm(" ".join(paras[i:n])))
+        return {"before": paras[i - 1] if i else "", "paragraph": " ".join(paras[i:n]), "after": paras[n] if n < len(paras) else "", "index": i + 1}
     return None
 
 

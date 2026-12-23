@@ -1,0 +1,982 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "kw-iran-odrzuci-warunki-usa",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jd-populizm-nie-margines",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "skt-okrazenie-w-donbasie-dalsza-eskalacja": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli Rosja okrąży i zniszczy główne siły Ukrainy w kotle donbaskim, nie poprzestanie na tym i dojdzie do dalszej eskalacji wojny.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź zależała od okrążenia i zniszczenia głównych sił Ukrainy w Donbasie. Do tego nie doszło: w grudniu 2026 r. Rosja wciąż nie miała nawet całego Donbasu.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin's deadline to seize Donbas slips to mid-2027, Bloomberg reports. Kyiv says he doesn't want peace.",
+     "url": "https://meduza.io/en/feature/2026/12/16/putin-s-donbas-deadline-slips-to-2027-bloomberg-reports-as-kyiv-warns-that-he-doesn-t-want-peace"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W połowie grudnia 2026 r. Rosja nadal nie opanowała całego Donbasu, wojna trwała, a porozumienia pokojowego nie było.",
+      "data": "2026-12-16",
+      "url": "https://meduza.io/en/feature/2026/12/16/putin-s-donbas-deadline-slips-to-2027-bloomberg-reports-as-kyiv-warns-that-he-doesn-t-want-peace",
+      "title": "Putin's deadline to seize Donbas slips to mid-2027, Bloomberg reports. Kyiv says he doesn't want peace."
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "skt-bierny-zachod-ukraina-nie-wygra-donbasu": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli Zachód utrzyma bierną strategię wobec Rosji, Ukraina raczej nie wygra bitwy o Donbas i nie wyprze z niego Rosjan.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ukraina odzyskała jesienią 2022 r. część terenów na północy, ale bitwy o Donbas nie wygrała. W kwietniu 2026 r. Rosja ogłosiła zajęcie całego obwodu ługańskiego (ponad 99% miała od dawna) i kontrolowała około 75% donieckiego.",
+   "outcomeDate": "2026-04-01",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia claims to take full control of Ukraine's Luhansk region",
+     "url": "https://www.aljazeera.com/news/2026/4/1/russia-claims-to-take-full-control-of-ukraines-luhansk-region"
+    },
+    {
+     "title": "Ukraine retakes Lyman as Russian retreat deals blow to Putin's annexation",
+     "url": "https://www.nbcnews.com/news/international/ukraine-retakes-lyman-russia-retreat-putin-annexation-rcna50357"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W lipcu 2022 r. Rosja właśnie zajęła Lisiczańsk, a szybkie wyparcie jej z Donbasu uważano za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ponad 99% obwodu ługańskiego od dawna było pod kontrolą Rosji, a w donieckim Rosja kontrolowała około 75%.",
+      "data": "2026-04-01",
+      "url": "https://www.aljazeera.com/news/2026/4/1/russia-claims-to-take-full-control-of-ukraines-luhansk-region",
+      "title": "Russia claims to take full control of Ukraine's Luhansk region"
+     },
+     {
+      "fakt": "Na początku października 2022 r. Ukraina odzyskała Łyman w obwodzie donieckim, co było lokalnym sukcesem, a nie wyparciem Rosji z Donbasu.",
+      "data": "2022-10-02",
+      "url": "https://www.nbcnews.com/news/international/ukraine-retakes-lyman-russia-retreat-putin-annexation-rcna50357",
+      "title": "Ukraine retakes Lyman as Russian retreat deals blow to Putin's annexation"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "skt-porazka-w-donbasie-rosja-walczy-dalej": {
+   "person": "stanislaw-koziej",
+   "thesis": "Po operacyjnej porażce w Donbasie Rosja nie pogodzi się z przegraną i będzie dalej walczyć o utrzymanie jak największych okupowanych terenów w Donbasie i na południu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Jesienią 2022 r. Rosja poniosła porażkę na północy frontu i w Donbasie, tracąc między innymi Łyman 1 października. Nie pogodziła się z tym: ogłosiła częściową mobilizację i aneksję czterech obwodów, a wojna o te tereny trwa do dziś.",
+   "outcomeDate": "2022-10",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine retakes Lyman as Russian retreat deals blow to Putin's annexation",
+     "url": "https://www.nbcnews.com/news/international/ukraine-retakes-lyman-russia-retreat-putin-annexation-rcna50357"
+    },
+    {
+     "title": "Russia claims to take full control of Ukraine's Luhansk region",
+     "url": "https://www.aljazeera.com/news/2026/4/1/russia-claims-to-take-full-control-of-ukraines-luhansk-region"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lipcu 2022 r. mało kto spodziewał się, że Rosja po porażce w Donbasie zrezygnuje z zajętych terytoriów i przyzna się do przegranej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku października 2022 r. Ukraina odzyskała Łyman w obwodzie donieckim; Putin wcześniej ogłosił częściową mobilizację i aneksję obwodów donieckiego, ługańskiego, zaporoskiego i chersońskiego.",
+      "data": "2022-10-02",
+      "url": "https://www.nbcnews.com/news/international/ukraine-retakes-lyman-russia-retreat-putin-annexation-rcna50357",
+      "title": "Ukraine retakes Lyman as Russian retreat deals blow to Putin's annexation"
+     },
+     {
+      "fakt": "W kwietniu 2026 r. Rosja nadal walczyła w Donbasie: ogłosiła pełne zajęcie obwodu ługańskiego i kontrolowała około 75% donieckiego.",
+      "data": "2026-04-01",
+      "url": "https://www.aljazeera.com/news/2026/4/1/russia-claims-to-take-full-control-of-ukraines-luhansk-region",
+      "title": "Russia claims to take full control of Ukraine's Luhansk region"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał przede wszystkim na wagę korytarza na Krym i ryzyko użycia broni jądrowej; Rosja walczyła dalej, ale broni jądrowej nie użyła."
+    }
+   }
+  },
+  "skt-zwycieska-rosja-ryzyko-nad-baltykiem": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli Rosja zwycięży nad Ukrainą, to po odbudowie sił konwencjonalnych będzie bardziej skłonna zaryzykować kolejną ofensywną próbę w rejonie Bałtyku.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zakładała zwycięstwo Rosji nad Ukrainą. Do grudnia 2026 r. wojna trwała i takiego zwycięstwa nie było.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    },
+    {
+     "title": "Putin's deadline to seize Donbas slips to mid-2027, Bloomberg reports. Kyiv says he doesn't want peace.",
+     "url": "https://meduza.io/en/feature/2026/12/16/putin-s-donbas-deadline-slips-to-2027-bloomberg-reports-as-kyiv-warns-that-he-doesn-t-want-peace"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 grudnia 2026 r. Ukraina, USA i Europa dopiero uzgadniały stanowiska na kolejne rundy rozmów; wojna nie była bliska rozstrzygnięcia.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     },
+     {
+      "fakt": "W połowie grudnia 2026 r. Rosja nadal nie opanowała całego Donbasu, wojna trwała, a porozumienia pokojowego nie było.",
+      "data": "2026-12-16",
+      "url": "https://meduza.io/en/feature/2026/12/16/putin-s-donbas-deadline-slips-to-2027-bloomberg-reports-as-kyiv-warns-that-he-doesn-t-want-peace",
+      "title": "Putin's deadline to seize Donbas slips to mid-2027, Bloomberg reports. Kyiv says he doesn't want peace."
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "skt-dluga-wojna-bez-kleski-rosji": {
+   "person": "stanislaw-koziej",
+   "thesis": "Najbardziej prawdopodobna jest długo nierozstrzygnięta wojna na Ukrainie, a najmniej prawdopodobna zupełna klęska militarna Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od tej wypowiedzi z sierpnia 2022 r. minęły ponad cztery lata, a w grudniu 2026 r. wojna wciąż trwała bez rozstrzygnięcia. Rosja nie poniosła zupełnej klęski militarnej, a jej zdobycze w 2026 r. były bardzo małe.",
+   "outcomeDate": "2026-12-10",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    },
+    {
+     "title": "Russia’s land gains in Ukraine dwindle as its diesel reportedly goes unsold",
+     "url": "https://www.aljazeera.com/news/2026/11/6/in-ukraine-russias-territorial-gains-dwindle-as-its-diesel-goes-unsold"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2022 r. front po walkach o Donbas niemal stanął i wielu obserwatorów mówiło o długiej wojnie na wyniszczenie, choć spodziewano się też ukraińskich kontrataków.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 grudnia 2026 r. wojna nadal trwała; sekretarz stanu USA Marco Rubio mówił, że po prawie pięciu latach nie jest bliska rozstrzygnięcia.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     },
+     {
+      "fakt": "Według ISW Rosja w pierwszych 10 miesiącach 2026 r. zajęła 117,38 km² wobec 5304 km² w 2025 r. i 3604 km² w 2024 r.",
+      "data": "2026-11-06",
+      "url": "https://www.aljazeera.com/news/2026/11/6/in-ukraine-russias-territorial-gains-dwindle-as-its-diesel-goes-unsold",
+      "title": "Russia’s land gains in Ukraine dwindle as its diesel reportedly goes unsold"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "skt-rosja-nie-porzuci-antyzachodniego-kursu": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jest bardzo mało prawdopodobne, by Rosja zmieniła antyzachodni, neoimperialny kurs, a warunki bezpieczeństwa Polski istotnie się poprawiły.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "We wrześniu 2025 r. do Polski wleciały rosyjskie drony, z których część zestrzelono, a w listopadzie 2026 r. Rosja żądała wycofania wojsk NATO z Europy Środkowo-Wschodniej. Kurs wobec Zachodu się nie zmienił; prognoza nie ma jednak terminu.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "NATO Downs Russian Drones over Poland",
+     "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland"
+    },
+    {
+     "title": "‘NATO will collapse’: Russia stalls Ukraine talks, seeks to divide Europe",
+     "url": "https://www.aljazeera.com/news/2026/11/16/nato-will-collapse-russia-stalls-ukraine-talks-seeks-to-divide-europe"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2022 r. i pod koniec 2023 r. wojna trwała, a Rosja otwarcie przedstawiała się jako przeciwnik Zachodu; zwrotu jej kursu prawie nikt się nie spodziewał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Do Polski wleciało 21 dronów, co najmniej trzy zestrzelono; Polska uruchomiła art. 4 NATO.",
+      "data": "2025-09-10",
+      "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland",
+      "title": "NATO Downs Russian Drones over Poland"
+     },
+     {
+      "fakt": "Według ujawnionych dokumentów Rosja przedstawiła wysłannikom USA żądania m.in. wycofania wojsk NATO z Europy Środkowo-Wschodniej i zakazu rozszerzania sojuszu.",
+      "data": "2026-11-16",
+      "url": "https://www.aljazeera.com/news/2026/11/16/nato-will-collapse-russia-stalls-ukraine-talks-seeks-to-divide-europe",
+      "title": "‘NATO will collapse’: Russia stalls Ukraine talks, seeks to divide Europe"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "skt-kolejne-zaniedbania-rosyjskiej-armii": {
+   "person": "stanislaw-koziej",
+   "thesis": "W tej wojnie wyjdą na jaw kolejne przykłady zaniedbań i złego zaopatrzenia rosyjskiej armii.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Jesienią 2022 r. zmobilizowani Rosjanie pokazywali zardzewiałą broń i kupowali sprzęt za własne pieniądze, a Kreml przyznał, że są braki. W maju 2023 r. szef Grupy Wagnera publicznie oskarżył dowództwo o niedostarczanie amunicji.",
+   "outcomeDate": "2022-10-26",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Rusted guns, no food, and filthy beds: Russian soldiers paint a bleak picture of the world's second-greatest military power",
+     "url": "https://fortune.com/2022/10/26/russian-soldiers-complain-military-preparedness-ukraine-training-equipment/"
+    },
+    {
+     "title": "Russia's Wagner boss threatens Ukraine pullout, citing starving forces of ammunition",
+     "url": "https://www.pbs.org/newshour/world/russias-wagner-boss-threatens-ukraine-pullout-citing-starving-forces-of-ammunition"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W pierwszych dniach inwazji krążyły już nagrania o przeterminowanych racjach i braku paliwa, więc kolejnych takich przypadków można było się niemal na pewno spodziewać.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zmobilizowani dostawali zardzewiałą broń, rodziny kupowały wyposażenie; rzecznik Kremla przyznał, że są problemy ze sprzętem.",
+      "data": "2022-10-26",
+      "url": "https://fortune.com/2022/10/26/russian-soldiers-complain-military-preparedness-ukraine-training-equipment/",
+      "title": "Rusted guns, no food, and filthy beds: Russian soldiers paint a bleak picture of the world's second-greatest military power"
+     },
+     {
+      "fakt": "Prigożyn zagroził wycofaniem Wagnera z Bachmutu z powodu braku amunicji.",
+      "data": "2023-05-05",
+      "url": "https://www.pbs.org/newshour/world/russias-wagner-boss-threatens-ukraine-pullout-citing-starving-forces-of-ammunition",
+      "title": "Russia's Wagner boss threatens Ukraine pullout, citing starving forces of ammunition"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "skt-zwyciestwo-rosji-grozba-ograniczonego-ataku": {
+   "person": "stanislaw-koziej",
+   "thesis": "W razie militarnego zwycięstwa nad Ukrainą Rosja stanie się bardziej agresywna i od szantażu mogłaby przejść do ograniczonego ataku.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Skutek zapowiedziano na wypadek militarnego zwycięstwa Rosji. Do grudnia 2026 r. Rosja go nie odniosła, a wojna trwała.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    },
+    {
+     "title": "Putin's deadline to seize Donbas slips to mid-2027, Bloomberg reports. Kyiv says he doesn't want peace.",
+     "url": "https://meduza.io/en/feature/2026/12/16/putin-s-donbas-deadline-slips-to-2027-bloomberg-reports-as-kyiv-warns-that-he-doesn-t-want-peace"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 grudnia 2026 r. Ukraina, USA i Europa dopiero uzgadniały stanowiska na kolejne rundy rozmów; wojna nie była bliska rozstrzygnięcia.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     },
+     {
+      "fakt": "W połowie grudnia 2026 r. Rosja nadal nie opanowała całego Donbasu, wojna trwała, a porozumienia pokojowego nie było.",
+      "data": "2026-12-16",
+      "url": "https://meduza.io/en/feature/2026/12/16/putin-s-donbas-deadline-slips-to-2027-bloomberg-reports-as-kyiv-warns-that-he-doesn-t-want-peace",
+      "title": "Putin's deadline to seize Donbas slips to mid-2027, Bloomberg reports. Kyiv says he doesn't want peace."
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "skt-po-charkowie-rosja-bez-strategicznej-ofensywy": {
+   "person": "stanislaw-koziej",
+   "thesis": "Po ukraińskiej ofensywie charkowskiej Rosja nie ma już zdolności do strategicznej ofensywy w Ukrainie i bez radykalnych decyzji nie będzie mogła prowadzić operacji jak dotąd.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja sięgnęła po radykalny krok, ogłaszając 21 września 2022 r. częściową mobilizację. Później zdobywała teren powoli i kosztem ogromnych strat; od stycznia 2024 r. do końca 2025 r. zajęła mniej niż 1% Ukrainy i nie dokonała przełamania operacyjnego.",
+   "outcomeDate": "2025",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia gains less than 1% of Ukraine in a year at huge cost, no operational breakthrough – ISW analyst",
+     "url": "https://www.polskieradio.pl/395/9766/Artykul/3628290,russia-gains-less-than-1-of-ukraine-in-a-year-at-huge-cost-no-operational-breakthrough-–-isw-analyst"
+    },
+    {
+     "title": "Ukraine retakes Lyman as Russian retreat deals blow to Putin's annexation",
+     "url": "https://www.nbcnews.com/news/international/ukraine-retakes-lyman-russia-retreat-putin-annexation-rcna50357"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2022 r., po klęsce pod Charkowem, wielu uważało rosyjską armię za wyczerpaną, ale mobilizacja i nowa ofensywa zimą były możliwe.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od stycznia 2024 r. Rosja zajęła około 5 tys. km², czyli mniej niż 1% Ukrainy, bez przełamania operacyjnego; na drogę około 32 km z Awdijiwki do Pokrowska potrzebowała około 22 miesięcy.",
+      "data": "2026-01-01",
+      "url": "https://www.polskieradio.pl/395/9766/Artykul/3628290,russia-gains-less-than-1-of-ukraine-in-a-year-at-huge-cost-no-operational-breakthrough-–-isw-analyst",
+      "title": "Russia gains less than 1% of Ukraine in a year at huge cost, no operational breakthrough – ISW analyst"
+     },
+     {
+      "fakt": "Po porażkach Putin ogłosił częściową mobilizację, powołując setki tysięcy rezerwistów.",
+      "data": "2022-09-21",
+      "url": "https://www.nbcnews.com/news/international/ukraine-retakes-lyman-russia-retreat-putin-annexation-rcna50357",
+      "title": "Ukraine retakes Lyman as Russian retreat deals blow to Putin's annexation"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor powiązał utratę zdolności z przewagą ukraińskiej sztuki wojennej, a późniejsze powolne postępy Rosji potwierdzają brak możliwości manewru strategicznego."
+    }
+   }
+  },
+  "skt-brak-dalszego-ataku-w-lugansku": {
+   "person": "stanislaw-koziej",
+   "thesis": "Ukraińcy raczej nie ruszą dalej w głąb obwodu ługańskiego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W październiku 2022 r. Ukraina odzyskała jeszcze niewielkie tereny, głównie przy granicy obwodów charkowskiego i ługańskiego. Nie zdobyła Kreminnej ani Swatowego, które Rosjanie utrzymali przez zimę i cały 2023 r.",
+   "outcomeDate": "2023",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Luhansk Oblast campaign",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Svatove"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2022 r., po błyskawicznym sukcesie pod Charkowem, część obserwatorów spodziewała się dalszych postępów Ukrainy w Ługańszczyźnie, choć jej siły były rozciągnięte.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ukraina w październiku 2022 r. odbiła około 14 miejscowości, głównie przy granicy obwodów, ale nie odzyskała Kreminnej ani Swatowego; Rosja trzymała je przez 2023 r.",
+      "data": "2023",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Svatove",
+      "title": "Luhansk Oblast campaign"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "skt-ukraina-dobije-przyczolek-chersonski-jesienia": {
+   "person": "stanislaw-koziej",
+   "thesis": "Po krótkiej pauzie lub bez niej Ukraińcy będą dalej atakować przyczółek chersoński i stopniowe dobijanie go będzie ich główną operacją jesienią 2022 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na początku października 2022 r. Ukraińcy przełamali obronę na zachodnim brzegu Dniepru w rejonie Dudczan. Rosjanie 9–11 listopada wycofali się z całego przyczółka, a Ukraińcy wkroczyli do Chersonia.",
+   "outcomeDate": "2022-11-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukrainian forces advance southward, mirroring success in the east",
+     "url": "https://www.aljazeera.com/news/2022/10/3/ukrainian-forces-advance-southward-mirroring-success-in-the-east"
+    },
+    {
+     "title": "Russia says withdrawal from right-bank Kherson complete",
+     "url": "https://meduza.io/en/news/2022/11/11/russia-announces-completion-of-withdrawal-from-right-bank-kherson"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2022 r. ukraińska kontrofensywa pod Chersoniem już trwała, mosty na Dnieprze były uszkodzone, a po sukcesie pod Charkowem powszechnie oczekiwano dalszych ataków na południu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ukraińcy dokonali największego dotąd przełamania na południu, posuwając się wzdłuż Dniepru ok. 30 km w rejon Dudczan i zagrażając zaopatrzeniu do 25 tys. rosyjskich żołnierzy na zachodnim brzegu.",
+      "data": "2022-10-03",
+      "url": "https://www.aljazeera.com/news/2022/10/3/ukrainian-forces-advance-southward-mirroring-success-in-the-east",
+      "title": "Ukrainian forces advance southward, mirroring success in the east"
+     },
+     {
+      "fakt": "Rosyjskie ministerstwo obrony ogłosiło zakończenie wycofywania wojsk z prawego brzegu Dniepru w obwodzie chersońskim 11 listopada o 5 rano.",
+      "data": "2022-11-11",
+      "url": "https://meduza.io/en/news/2022/11/11/russia-announces-completion-of-withdrawal-from-right-bank-kherson",
+      "title": "Russia says withdrawal from right-bank Kherson complete"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na odcięcie zgrupowania od zaopatrzenia przez niszczenie mostów; to właśnie trudne położenie logistyczne poprzedziło rosyjski odwrót."
+    }
+   }
+  },
+  "skt-rosja-eskaluje-zamiast-czekac-do-wiosny": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jesienią i zimą 2022/2023 Rosja podejmie kroki eskalacyjne, zamiast przeczekać ten okres i dopiero wiosną wznawiać ofensywę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Trzy dni po tej wypowiedzi, 21 września 2022 r., Putin ogłosił częściową mobilizację do 300 tys. rezerwistów. Od 10 października Rosja zaczęła masowe uderzenia w ukraińską energetykę; do 25 października było ich ponad 300 i zniszczyły około jednej trzeciej mocy wytwórczych.",
+   "outcomeDate": "2022-10-10",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "After battlefield setbacks in Ukraine, Putin orders mobilisation",
+     "url": "https://www.aljazeera.com/news/2022/9/21/russia-reacts-to-ukraine-success-mobilisation-polls-and-threats"
+    },
+    {
+     "title": "Russia’s 'blackout blitz' on Ukrainian energy sites escalates ahead of winter",
+     "url": "https://kyivindependent.com/russias-blackout-blitz-on-ukrainian-energy-sites-escalates-ahead-of-winter"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2022 r., po ukraińskim przełamaniu pod Charkowem, szeroko dyskutowano o możliwej mobilizacji i eskalacji ze strony Rosji, choć Kreml dotąd mobilizacji zaprzeczał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Putin ogłosił częściową mobilizację do 300 tys. rezerwistów.",
+      "data": "2022-09-21",
+      "url": "https://www.aljazeera.com/news/2022/9/21/russia-reacts-to-ukraine-success-mobilisation-polls-and-threats",
+      "title": "After battlefield setbacks in Ukraine, Putin orders mobilisation"
+     },
+     {
+      "fakt": "Od 10 października Rosja przeprowadziła ponad 300 uderzeń na elektrownie, niszcząc około jednej trzeciej mocy wytwórczych Ukrainy.",
+      "data": "2022-10-25",
+      "url": "https://kyivindependent.com/russias-blackout-blitz-on-ukrainian-energy-sites-escalates-ahead-of-winter",
+      "title": "Russia’s 'blackout blitz' on Ukrainian energy sites escalates ahead of winter"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na rosyjską skłonność do prowadzenia wojny przez eskalację, a Rosja rzeczywiście odpowiedziała na porażki mobilizacją i nowymi uderzeniami."
+    }
+   }
+  },
+  "skt-rosja-nie-poszuka-porozumienia-zima": {
+   "person": "stanislaw-koziej",
+   "thesis": "Rosja raczej nie zacznie jesienią i zimą 2022/2023 szukać porozumienia z Ukrainą, a bardziej prawdopodobna jest eskalacja.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "21 września 2022 r. Rosja ogłosiła częściową mobilizację, a od 10 października prowadziła zmasowane ataki na ukraińską energetykę. Kreml mówił, że cele można osiągnąć także w rozmowach, ale zaznaczał, że pozostają one bez zmian.",
+   "outcomeDate": "2022-10-20",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin orders partial call-up of reservists, first since World War II",
+     "url": "https://www.pbs.org/newshour/world/putin-orders-partial-call-up-of-reservists-first-since-world-war-ii"
+    },
+    {
+     "title": "In new phase of war, Russian threatens Ukraine's utilities and infrastructure",
+     "url": "https://www.pbs.org/newshour/world/in-new-phase-of-war-russian-threatens-ukraines-utilities-and-infrastructure"
+    },
+    {
+     "title": "Kremlin says its goals in Ukraine can be achieved through talks",
+     "url": "https://www.thestar.com.my/news/world/2022/10/13/kremlin-says-its-goals-in-ukraine-may-be-achieved-through-talks"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2022 r., po porażce Rosji pod Charkowem, stanowiska obu stron były bardzo odległe i mało kto oczekiwał szybkich rozmów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Putin ogłosił częściową mobilizację rezerwistów.",
+      "data": "2022-09-21",
+      "url": "https://www.pbs.org/newshour/world/putin-orders-partial-call-up-of-reservists-first-since-world-war-ii",
+      "title": "Putin orders partial call-up of reservists, first since World War II"
+     },
+     {
+      "fakt": "Według Zełenskiego od 10 października Rosja zniszczyła 30% ukraińskich elektrowni.",
+      "data": "2022-10-20",
+      "url": "https://www.pbs.org/newshour/world/in-new-phase-of-war-russian-threatens-ukraines-utilities-and-infrastructure",
+      "title": "In new phase of war, Russian threatens Ukraine's utilities and infrastructure"
+     },
+     {
+      "fakt": "Rzecznik Kremla mówił, że cele Rosji się nie zmieniły, choć można je osiągnąć także w rozmowach.",
+      "data": "2022-10-13",
+      "url": "https://www.thestar.com.my/news/world/2022/10/13/kremlin-says-its-goals-in-ukraine-may-be-achieved-through-talks",
+      "title": "Kremlin says its goals in Ukraine can be achieved through talks"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "skt-atom-taktyczny-sklonnosci-do-kapitulacji": {
+   "person": "stanislaw-koziej",
+   "thesis": "Gdyby Rosja użyła taktycznej broni jądrowej w Ukrainie, można się spodziewać, że wzięłyby tam górę tendencje do kapitulacji.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem było użycie przez Rosję taktycznej broni jądrowej. Do tego nie doszło; jeszcze w lutym 2026 r. strona rosyjska mówiła, że dotąd po tę broń nie sięgnęła.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Senior Russian official reveals conditions under which Kremlin would use nuclear weapons",
+     "url": "https://www.pravda.com.ua/eng/news/2026/02/02/8019002/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku lutego 2026 r. Miedwiediew mówił, że Moskwa dotąd nie użyła broni jądrowej.",
+      "data": "2026-02-02",
+      "url": "https://www.pravda.com.ua/eng/news/2026/02/02/8019002/",
+      "title": "Senior Russian official reveals conditions under which Kremlin would use nuclear weapons"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "skt-zwyciestwo-rosji-rownie-mozliwe-jak-impas": {
+   "person": "stanislaw-koziej",
+   "thesis": "Zwycięstwo Rosji i wojna nierozstrzygnięta są mniej więcej równie prawdopodobne, a zupełna klęska militarna Rosji jest najmniej prawdopodobna.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. wojna nie została rozstrzygnięta, a Rosja nie poniosła zupełnej klęski. Jej zdobycze w 2026 r. były jednak bardzo małe (117 km² w 10 miesięcy), więc nie widać też jej zwycięstwa. Ostateczny wynik wojny nie jest jeszcze znany.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    },
+    {
+     "title": "Russia’s land gains in Ukraine dwindle as its diesel reportedly goes unsold",
+     "url": "https://www.aljazeera.com/news/2026/11/6/in-ukraine-russias-territorial-gains-dwindle-as-its-diesel-goes-unsold"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec 2023 r., po nieudanej ukraińskiej kontrofensywie i przy zablokowanej pomocy USA, powszechnie spodziewano się przedłużającego impasu, a zupełną klęskę Rosji uważano za mało realną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 grudnia 2026 r. wojna nadal trwała; sekretarz stanu USA Marco Rubio mówił, że po prawie pięciu latach nie jest bliska rozstrzygnięcia.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     },
+     {
+      "fakt": "Według ISW Rosja w pierwszych 10 miesiącach 2026 r. zajęła 117,38 km² wobec 5304 km² w 2025 r. i 3604 km² w 2024 r.",
+      "data": "2026-11-06",
+      "url": "https://www.aljazeera.com/news/2026/11/6/in-ukraine-russias-territorial-gains-dwindle-as-its-diesel-goes-unsold",
+      "title": "Russia’s land gains in Ukraine dwindle as its diesel reportedly goes unsold"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "skt-druga-zimna-wojna-potrwa-po-wojnie": {
+   "person": "stanislaw-koziej",
+   "thesis": "Druga zimna wojna między Rosją a Zachodem z pewnością będzie trwać po wojnie na Ukrainie, niezależnie od jej wyniku.",
+   "outcome": "otwarta",
+   "outcomeNote": "W grudniu 2026 r. wojna na Ukrainie nadal trwała, więc nie da się jeszcze sprawdzić, jak będą wyglądać stosunki Rosji z Zachodem po niej. NATO w czerwcu 2025 r. przyjęło cel 5% PKB na obronność do 2035 r., wskazując długoterminowe zagrożenie ze strony Rosji, ale to plany, a nie przebieg okresu powojennego.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+     "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions"
+    },
+    {
+     "title": "The Hague Summit Declaration",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec 2023 r., po nieudanej ukraińskiej kontrofensywie, na Zachodzie powszechnie oczekiwano wieloletniej konfrontacji z Rosją.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 grudnia 2026 r. wojna nadal trwała: w rosyjskich atakach zginęło co najmniej osiem osób, a zawieszenia broni nie było.",
+      "data": "2026-12-17",
+      "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions",
+      "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions"
+     },
+     {
+      "fakt": "25 czerwca 2025 r. państwa NATO zobowiązały się wydawać 5% PKB rocznie na obronę i bezpieczeństwo do 2035 r., wskazując długoterminowe zagrożenie ze strony Rosji.",
+      "data": "2025-06-25",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration",
+      "title": "The Hague Summit Declaration"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "skt-zwyciestwo-rosji-pogorszy-bezpieczenstwo-europy": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli Rosja zwycięży na Ukrainie, warunki bezpieczeństwa w Europie radykalnie się pogorszą.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź dotyczy sytuacji po zwycięstwie Rosji. Do grudnia 2026 r. wojna trwała i Rosja nie zwyciężyła.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    },
+    {
+     "title": "Putin's deadline to seize Donbas slips to mid-2027, Bloomberg reports. Kyiv says he doesn't want peace.",
+     "url": "https://meduza.io/en/feature/2026/12/16/putin-s-donbas-deadline-slips-to-2027-bloomberg-reports-as-kyiv-warns-that-he-doesn-t-want-peace"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 grudnia 2026 r. Ukraina, USA i Europa dopiero uzgadniały stanowiska na kolejne rundy rozmów; wojna nie była bliska rozstrzygnięcia.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     },
+     {
+      "fakt": "W połowie grudnia 2026 r. Rosja nadal nie opanowała całego Donbasu, wojna trwała, a porozumienia pokojowego nie było.",
+      "data": "2026-12-16",
+      "url": "https://meduza.io/en/feature/2026/12/16/putin-s-donbas-deadline-slips-to-2027-bloomberg-reports-as-kyiv-warns-that-he-doesn-t-want-peace",
+      "title": "Putin's deadline to seize Donbas slips to mid-2027, Bloomberg reports. Kyiv says he doesn't want peace."
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "skt-wieksze-znaczenie-taktycznej-broni-jadrowej": {
+   "person": "stanislaw-koziej",
+   "thesis": "W przyszłej polityce i strategii Rosji wzrośnie znaczenie broni jądrowej, zwłaszcza taktycznej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W maju 2024 r. Rosja rozpoczęła ćwiczenia z użyciem taktycznej broni jądrowej, a 19 listopada 2024 r. Putin podpisał nową doktrynę, która obniża próg jej użycia. Rola broni jądrowej w rosyjskiej polityce wyraźnie wzrosła.",
+   "outcomeDate": "2024-11-19",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia starts 'tactical nuclear drills' near Ukraine border",
+     "url": "https://www.aljazeera.com/news/2024/5/22/russia-starts-tactical-nuclear-drills-near-ukraine-border"
+    },
+    {
+     "title": "Putin signs new doctrine lowering threshold for nuclear weapon use",
+     "url": "https://www.euronews.com/2024/11/19/putin-signs-new-doctrine-lowering-threshold-for-nuclear-weapon-use"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec 2023 r. Rosja miała już ogłoszone rozmieszczanie taktycznej broni jądrowej na Białorusi i często sięgała po groźby nuklearne, więc dalszy wzrost jej roli był powszechnie oczekiwany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja rozpoczęła pierwszy etap ćwiczeń z niestrategiczną bronią jądrową z rakietami Iskander i Kindżał.",
+      "data": "2024-05-22",
+      "url": "https://www.aljazeera.com/news/2024/5/22/russia-starts-tactical-nuclear-drills-near-ukraine-border",
+      "title": "Russia starts 'tactical nuclear drills' near Ukraine border"
+     },
+     {
+      "fakt": "Putin podpisał zmienioną doktrynę nuklearną obniżającą próg użycia broni jądrowej.",
+      "data": "2024-11-19",
+      "url": "https://www.euronews.com/2024/11/19/putin-signs-new-doctrine-lowering-threshold-for-nuclear-weapon-use",
+      "title": "Putin signs new doctrine lowering threshold for nuclear weapon use"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "skt-odbudowa-sil-rosji-zajmie-lata": {
+   "person": "stanislaw-koziej",
+   "thesis": "Odbudowa potencjału konwencjonalnego Rosji osłabionego na Ukrainie zajmie zapewne wiele lat.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. wojna trwa, więc na rozliczenie „wielu lat” odbudowy jest za wcześnie. Obraz jest mieszany: armia rosyjska urosła liczebnie już w 2024 r., ale zapasy czołgów i wozów bojowych są na wyczerpaniu i ich odtworzenie potrwałoby wiele lat.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "US general says Russian army has grown by 15 percent since pre-Ukraine war",
+     "url": "https://au.news.yahoo.com/us-general-says-russian-army-212917853.html"
+    },
+    {
+     "title": "Russian Military Performance and Outlook",
+     "url": "https://www.everycrsreport.com/reports/IF12606.html"
+    },
+    {
+     "title": "The bear’s new claws: Russia’s military after Ukraine",
+     "url": "https://ecfr.eu/wp-content/uploads/2026/12/The-bears-new-claws-Russias-military-after-Ukraine.pdf"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec 2023 r. Rosja miała za sobą duże straty sprzętu i ludzi, a zachodnie oceny czasu odbudowy mówiły zwykle o kilku latach, choć przemysł zbrojeniowy już przyspieszał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Gen. Cavoli, dowódca sił NATO w Europie, podał w Kongresie, że armia rosyjska jest o ok. 15% większa niż w chwili inwazji i straciła ponad 2000 czołgów.",
+      "data": "2024-04-11",
+      "url": "https://au.news.yahoo.com/us-general-says-russian-army-212917853.html",
+      "title": "US general says Russian army has grown by 15 percent since pre-Ukraine war"
+     },
+     {
+      "fakt": "We wrześniu 2024 r. Putin nakazał zwiększyć armię czynną do 1,5 mln żołnierzy; według szacunków USA Rosja straciła ponad 3000 czołgów, więcej niż miała w służbie przed wojną.",
+      "data": "2026-02-04",
+      "url": "https://www.everycrsreport.com/reports/IF12606.html",
+      "title": "Russian Military Performance and Outlook"
+     },
+     {
+      "fakt": "Brief ECFR z grudnia 2026 r.: rezerwy sprzętu poradzieckiego są na wyczerpaniu; przy obecnym tempie zastąpienie utraconych czołgów i artylerii zajęłoby ok. 15 lat, a wozów piechoty i transporterów prawie 20 lat. Autor zarazem ocenia, że zdolną armię opartą na dronach Rosja odbuduje dużo wcześniej.",
+      "data": "2026-12",
+      "url": "https://ecfr.eu/wp-content/uploads/2026/12/The-bears-new-claws-Russias-military-after-Ukraine.pdf",
+      "title": "The bear’s new claws: Russia’s military after Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na dramatyczne osłabienie potencjału konwencjonalnego na Ukrainie; straty sprzętu są duże, ale liczebność armii wzrosła."
+    }
+   }
+  },
+  "skt-wojny-zastepcze-poza-obszarem-nato": {
+   "person": "stanislaw-koziej",
+   "thesis": "W obecnej drugiej zimnej wojnie z Rosją dojdzie, podobnie jak w pierwszej, do wojen zastępczych między Rosją a Zachodem.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po grudniu 2023 r. Rosja i Zachód nadal ścierały się pośrednio poza obszarem NATO: Zachód finansował Ukrainę (w kwietniu 2026 r. UE zatwierdziła 90 mld euro pożyczki), a w marcu 2026 r. według źródeł znających dane wywiadu USA Rosja przekazywała Iranowi informacje mogące pomóc w atakach na amerykańskie cele. Zapowiedź dotyczy całej zimnej wojny, a najważniejszy taki konflikt, na Ukrainie, trwał już w chwili wypowiedzi.",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "EU formally approves 90bn euro Ukraine loan and new sanctions on Russia | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/4/23/eu-formally-approves-90bn-euro-ukraine-loan-and-new-sanctions-on-russia"
+    },
+    {
+     "title": "Russia gave Iran information that can help Tehran hit U.S. military targets, AP sources say",
+     "url": "https://www.pbs.org/newshour/world/russia-gave-iran-information-that-can-help-tehran-hit-u-s-military-targets-ap-sources-say"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2023 r. trwała już wojna w Ukrainie z dużym wsparciem Zachodu, często nazywana wojną zastępczą, a Rosja rozszerzała obecność wojskową w Afryce.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "23 kwietnia 2026 r. UE ostatecznie zatwierdziła 90 mld euro pożyczki dla walczącej z Rosją Ukrainy i 20. pakiet sankcji na Rosję.",
+      "data": "2026-04-23",
+      "url": "https://www.aljazeera.com/news/2026/4/23/eu-formally-approves-90bn-euro-ukraine-loan-and-new-sanctions-on-russia",
+      "title": "EU formally approves 90bn euro Ukraine loan and new sanctions on Russia | Russia-Ukraine war News | Al Jazeera"
+     },
+     {
+      "fakt": "Według dwóch urzędników znających dane wywiadu USA Rosja przekazała Iranowi informacje mogące pomóc w atakach na amerykańskie okręty i samoloty.",
+      "data": "2026-03-06",
+      "url": "https://www.pbs.org/newshour/world/russia-gave-iran-information-that-can-help-tehran-hit-u-s-military-targets-ap-sources-say",
+      "title": "Russia gave Iran information that can help Tehran hit U.S. military targets, AP sources say"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "skt-nato-rozwinie-obrone-uprzedzajaca": {
+   "person": "stanislaw-koziej",
+   "thesis": "Zapoczątkowana w Wilnie zmiana doktryny NATO w stronę obrony uprzedzającej będzie kontynuowana i rozwijana koncepcyjnie, planistycznie i organizacyjnie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na szczycie w Waszyngtonie w lipcu 2024 r. NATO potwierdziło nową generację planów obronnych i obronę przez odmowę przeciwnikowi możliwości agresji. W czerwcu 2025 r. w Hadze przyjęto cel 5% PKB na obronę i bezpieczeństwo do 2035 r., a we wrześniu 2025 r. uruchomiono operację Eastern Sentry na wschodniej flance.",
+   "outcomeDate": "2025-09-12",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Washington Summit Declaration.",
+     "url": "https://www.elysee.fr/en/emmanuel-macron/2024/07/10/washington-summit-declaration"
+    },
+    {
+     "title": "The Hague Summit Declaration",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration"
+    },
+    {
+     "title": "NATO launches \"Eastern Sentry\" to bolster posture along eastern flank",
+     "url": "https://www.nato.int/en/news-and-events/articles/news/2025/09/12/nato-launches-eastern-sentry-to-bolster-posture-along-eastern-flank"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pół roku po szczycie w Wilnie, przy trwającej wojnie, przyjęte tam plany regionalne były dopiero wdrażane, a szczyt w Waszyngtonie zapowiadał ich dalszy rozwój; odwrotu niemal nikt nie oczekiwał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Deklaracja waszyngtońska: NATO ma nową generację planów obronnych, wzmocniło odstraszanie i obronę oraz zobowiązało się zapewnić dla planów siły, zdolności i infrastrukturę i częściej je ćwiczyć.",
+      "data": "2024-07-10",
+      "url": "https://www.elysee.fr/en/emmanuel-macron/2024/07/10/washington-summit-declaration",
+      "title": "Washington Summit Declaration."
+     },
+     {
+      "fakt": "Szczyt w Hadze przyjął zobowiązanie 5% PKB do 2035 r., w tym co najmniej 3,5% na podstawowe wymagania obronne i cele zdolności NATO.",
+      "data": "2025-06-25",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration",
+      "title": "The Hague Summit Declaration"
+     },
+     {
+      "fakt": "NATO uruchomiło działanie „Eastern Sentry” wzmacniające pozycję na wschodniej flance po naruszeniu przestrzeni powietrznej Polski przez rosyjskie drony.",
+      "data": "2025-09-12",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2025/09/12/nato-launches-eastern-sentry-to-bolster-posture-along-eastern-flank",
+      "title": "NATO launches \"Eastern Sentry\" to bolster posture along eastern flank"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na utrwalającą się zimną wojnę z Rosją; wojna i incydenty z Rosją faktycznie napędzały kolejne decyzje NATO."
+    }
+   }
+  },
+  "skt-trwanie-wojny-agresja-hybrydowa-eskalacja": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli wojna w Ukrainie będzie trwała, także z czasowymi rozejmami, Europę czekać będzie ciągła rosyjska agresja hybrydowa i ryzyko eskalacji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po kwietniu 2026 r. wojna trwała, a działania przeciw państwom NATO nie ustawały: 29 maja rosyjski dron trafił w blok w Gałaczu, 7 sierpnia na lotnisku w Lipsku znaleziono drona z materiałem wybuchowym (Niemcy oskarżyły Rosję), a 23 października rosyjski dron zatopił masowiec koło Konstancy. Stan ten utrzymywał się do grudnia.",
+   "outcomeDate": "2026",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "2026 drone incidents in Romania",
+     "url": "https://en.wikipedia.org/wiki/2026_drone_incidents_in_Romania"
+    },
+    {
+     "title": "Russia is Escalating its Hybrid War against Europe, but What for?",
+     "url": "https://istories.media/en/stories/2026/10/05/russia-is-escalating-its-hybrid-war-against-europe-but-what-for/"
+    },
+    {
+     "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+     "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2026 r. rosyjskie działania hybrydowe w Europie trwały od lat i powszechnie oczekiwano ich kontynuacji, dopóki trwa wojna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "29 maja 2026 r. rosyjski dron trafił w blok w Gałaczu (dwie osoby ranne), a 23 października rosyjski dron zatopił masowiec Khoryv koło Konstancy.",
+      "data": "2026-10-23",
+      "url": "https://en.wikipedia.org/wiki/2026_drone_incidents_in_Romania",
+      "title": "2026 drone incidents in Romania"
+     },
+     {
+      "fakt": "7 sierpnia 2026 r. na lotnisku w Lipsku znaleziono drona z materiałem wybuchowym, a Niemcy oficjalnie oskarżyły Rosję.",
+      "data": "2026-10-05",
+      "url": "https://istories.media/en/stories/2026/10/05/russia-is-escalating-its-hybrid-war-against-europe-but-what-for/",
+      "title": "Russia is Escalating its Hybrid War against Europe, but What for?"
+     },
+     {
+      "fakt": "17 grudnia 2026 r. wojna nadal trwała: w rosyjskich atakach zginęło co najmniej osiem osób, a zawieszenia broni nie było.",
+      "data": "2026-12-17",
+      "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions",
+      "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor powiązał agresję hybrydową i ryzyko eskalacji z dalszym trwaniem wojny; wojna trwała, a incydenty z nią związane powtarzały się."
+    }
+   }
+  }
+ }
+}

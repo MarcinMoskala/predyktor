@@ -3618,5 +3618,800 @@
     "priorContext": "Jesienią 2022 r. Starlink odgrywał ważną rolę w łączności ukraińskiego wojska, a SpaceX spierało się o to, kto ma za to płacić. Pentagon rozważał finansowanie usługi."
    }
   ]
+ },
+ "jdt-agencje-przedstawia-browna-jako-terroryste": {
+  "thesis": "Publiczne i prywatne agencje bezpieczeństwa wykorzystają zarzuty wobec Barretta Browna, by przedstawić go jako rodzimego terrorystę i odsunąć na dalszy plan postulaty jawności.",
+  "rundy": [
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "Barrett Brown czekał w areszcie na proces z zarzutami m.in. gróźb wobec agenta FBI i udostępnienia linku do wykradzionych danych. Sprawa toczyła się w czasie sporu o wycieki Snowdena i była krytykowana przez obrońców wolności prasy."
+   },
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "Dziennikarz i aktywista Barrett Brown czekał w areszcie na proces m.in. za groźby wobec agenta FBI i udostępnienie odnośnika do wykradzionych danych. Jego obrońcy mówili o zagrożeniu dla wolności prasy."
+   }
+  ]
+ },
+ "jdt-akcje-facebooka-dla-inicjatywy": {
+  "thesis": "Z biegiem lat do Chan Zuckerberg Initiative trafi 99% akcji Facebooka należących do Marka Zuckerberga.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W grudniu 2015 r. Mark Zuckerberg i Priscilla Chan ogłosili, że w ciągu życia przekażą 99% swoich akcji Facebooka na cele społeczne przez nową spółkę LLC. Krytycy zwracali uwagę, że forma LLC daje im dużą swobodę."
+   },
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "Mark Zuckerberg i Priscilla Chan po narodzinach córki ogłosili, że w ciągu życia przekażą 99% swoich akcji Facebooka na cele publiczne, głównie przez nową spółkę Chan Zuckerberg Initiative."
+   }
+  ]
+ },
+ "jdt-amerykanie-walcza-z-lokalnymi-strukturami": {
+  "thesis": "W trakcie operacji przeciwko ISIS Amerykanie będą walczyć z niemal wszystkimi miejscowymi strukturami plemiennymi, wojskowymi, religijnymi i parapaństwowymi, które napotkają.",
+  "rundy": [
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2014 r. USA ogłosiły strategię przeciw ISIS opartą na nalotach i wsparciu lokalnych sojuszników: armii irackiej, Kurdów i części opozycji syryjskiej. Prezydent wykluczał duże operacje lądowe."
+   },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2014 r. Obama ogłosił strategię walki z ISIS opartą na nalotach i wsparciu lokalnych sił, bez amerykańskich wojsk bojowych na lądzie."
+   }
+  ]
+ },
+ "jdt-atenski-oboz-przystankiem-hazarow": {
+  "thesis": "Dla hazarskich uchodźców obóz w ateńskim parku będzie tylko przystankiem: ruszą dalej przez Saloniki ku granicy i na północ Europy.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "Latem 2015 r. tysiące uchodźców, w tym wielu Afgańczyków, docierały do Grecji i szły dalej przez Macedonię i Serbię. W ateńskim parku koczowały setki osób."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2015 r. tysiące uchodźców, w tym Afgańczyków, przechodziły z Grecji przez Macedonię i Serbię na północ."
+   }
+  ]
+ },
+ "jdt-biden-starszy-niz-konczacy-reagan": {
+  "thesis": "W dniu objęcia urzędu Joe Biden będzie starszy niż Ronald Reagan w dniu zakończenia drugiej kadencji.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Dzień przed inauguracją Biden miał 78 lat, a Ronald Reagan opuszczał urząd w wieku 77 lat."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Joe Biden, urodzony w listopadzie 1942 r., miał zostać zaprzysiężony 20 stycznia 2021 r. Ronald Reagan, urodzony w lutym 1911 r., kończył drugą kadencję w styczniu 1989 r."
+   }
+  ]
+ },
+ "jdt-bojownicy-daesh-beda-szukac-schronienia": {
+  "thesis": "Po klęsce w Mosulu kilkanaście tysięcy zagranicznych bojowników Daesh zacznie zaraz szukać gdzieś schronienia.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2017 r. Irak ogłosił odbicie Mosulu, a trwały walki o Rakkę. Do Daesh dołączyły wcześniej dziesiątki tysięcy cudzoziemców, z których wielu zginęło lub już wyjechało."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2017 r. Irak ogłosił odbicie Mosulu, a oblegana była Rakka. Szacunki mówiły o dziesiątkach tysięcy cudzoziemców, którzy przez lata przyłączyli się do IS, i wielu poległych."
+   }
+  ]
+ },
+ "jdt-brak-rozstrzygniecia-sadu-ws-browna": {
+  "thesis": "Rodzice Michaela Browna nie dowiedzą się od sądu, czy ich syn został zamordowany.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "W listopadzie 2014 r. wielka ława przysięgłych nie postawiła zarzutów policjantowi Darrenowi Wilsonowi. Trwało śledztwo federalne i możliwy był pozew cywilny."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Dzień wcześniej wielka ława przysięgłych zdecydowała, że policjant nie zostanie postawiony w stan oskarżenia. Trwało jeszcze śledztwo federalne, ale próg dla takich zarzutów jest bardzo wysoki."
+   }
+  ]
+ },
+ "jdt-chiny-soft-power-i-mediacje": {
+  "thesis": "Chiny będą budować soft power w krajach rozwijających się poprzez pomoc humanitarną i będą odgrywać rolę powściągliwego mediatora konfliktów.",
+  "rundy": [
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "W maju 2026 r. Chiny przedstawiały się państwom rozwijającym się jako stabilny partner i okazjonalnie mediowały w sporach, zachowując ostrożność w angażowaniu się w konflikty."
+   },
+   {
+    "prior": 0.65,
+    "priorConfidence": "niska",
+    "priorContext": "W 2026 r., po cięciach amerykańskiej pomocy, Chiny prezentowały się jako przewidywalny partner Południa i deklarowały gotowość do mediacji."
+   }
+  ]
+ },
+ "jdt-czesc-bojownikow-daesh-nie-wroci-do-kraju": {
+  "thesis": "Po klęsce w Mosulu część zagranicznych bojowników Daesh nie wróci do krajów pochodzenia.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lipcu 2017 r. państwa europejskie i inne niechętnie odnosiły się do powrotów dżihadystów, a część z nich zginęła w walkach."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Irak właśnie ogłosił odbicie Mosulu. Od dawna wiadomo było, że zagraniczni bojownicy giną, przenoszą się na inne fronty, a wiele państw nie chce ich powrotu."
+   }
+  ]
+ },
+ "jdt-cztery-kolejne-debaty-demokratow": {
+  "thesis": "W dalszej części prawyborów Demokratów w 2016 r. odbędą się jeszcze cztery debaty, o które prosiła Clinton.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku lutego 2016 r. sztaby Clinton i Sandersa porozumiały się co do czterech dodatkowych debat, o które zabiegała m.in. Clinton. Wyścig po Iowa był bardzo wyrównany."
+   },
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "Po remisowym wyniku w Iowa sztaby Clinton i Sandersa porozumiały się co do dodania czterech debat do kalendarza."
+   }
+  ]
+ },
+ "jdt-drony-i-operacje-specjalne-przeciw-isis": {
+  "thesis": "Operacja przeciwko ISIS będzie wojną prowadzoną dronami, licznymi bombardowaniami, operacjami specjalnymi i w cyberprzestrzeni.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "10 września 2014 Obama ogłosił strategię przeciw ISIS opartą na nalotach i wsparciu lokalnych sił, bez amerykańskich wojsk bojowych na lądzie."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Dzień wcześniej Obama ogłosił strategię zwalczania ISIS opartą na nalotach i wsparciu lokalnych sił, bez amerykańskich wojsk w roli bojowej."
+   }
+  ]
+ },
+ "jdt-dziennikarz-zatrzymany-przepisami-antyterrorystycznymi": {
+  "thesis": "W Wielkiej Brytanii dziennikarz przewożący ważne informacje może zostać zatrzymany i potraktowany jak terrorysta na podstawie przepisów antyterrorystycznych.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "W sierpniu 2013 r. na Heathrow zatrzymano Davida Mirandę na podstawie ustawy antyterrorystycznej. W listopadzie sąd badał jego skargę, a rząd bronił legalności działania."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "W sierpniu 2013 r. partnera dziennikarza Guardiana zatrzymano na Heathrow na podstawie ustawy antyterrorystycznej. Ujawnione dokumenty policji pokazały uzasadnienie, a sprawa trafiła do sądu."
+   }
+  ]
+ },
+ "jdt-egzekucja-carnajewa-poza-massachusetts": {
+  "thesis": "Jeśli Carnajew zostanie skazany na śmierć, wyrok trzeba będzie wykonać poza Massachusetts, na przykład w Utah lub Teksasie.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "15 maja 2015 r. ława przysięgłych federalnego sądu orzekła wobec Dżochara Carnajewa karę śmierci. Massachusetts nie ma stanowej kary śmierci, a federalne egzekucje wykonywano w więzieniu w Terre Haute; spodziewano się wieloletnich apelacji."
+   },
+   {
+    "prior": 0.8,
+    "priorConfidence": "niska",
+    "priorContext": "15 maja 2015 roku sąd federalny w Bostonie orzekł wobec Carnajewa karę śmierci, choć stan Massachusetts jej nie stosuje. Federalne egzekucje wykonywano wcześniej w więzieniu w Terre Haute, a przed skazanym były lata apelacji."
+   }
+  ]
+ },
+ "jdt-farage-nie-sprobuje-szybko-wrocic": {
+  "thesis": "Nic nie wskazuje na to, by Nigel Farage w najbliższym czasie znów próbował kariery w brytyjskiej polityce.",
+  "rundy": [
+   {
+    "prior": 0.08,
+    "priorConfidence": "wysoka",
+    "priorContext": "8 maja 2015 r. Farage przegrał w okręgu South Thanet i zgodnie z zapowiedzią ogłosił rezygnację z kierowania UKIP, wspominając, że może rozważyć ponowny start po lecie. Nadal był europosłem, a zapowiadano referendum o członkostwie w UE."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "wysoka",
+    "priorContext": "8 maja 2015 r. Farage nie zdobył mandatu w South Thanet i ogłosił rezygnację z funkcji lidera UKIP, zaznaczając, że może jesienią ubiegać się o nią ponownie. Zapowiedziane było referendum w sprawie członkostwa w UE."
+   }
+  ]
+ },
+ "jdt-firmy-internetowe-beda-zabiegac-o-reforme-nsa": {
+  "thesis": "Duże firmy internetowe będą nadal zabiegać u władz USA o zmianę zasad działania NSA.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po ujawnieniach Snowdena największe firmy internetowe wspólnie domagały się reformy nadzoru. W styczniu 2014 r. Obama zapowiedział ograniczone zmiany, a w Kongresie leżały projekty ustaw."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po ujawnieniach Snowdena największe firmy internetowe wspólnie domagały się reformy inwigilacji. Zapowiedziane przez Obamę zmiany uznawały za niewystarczające."
+   }
+  ]
+ },
+ "jdt-greckie-ciecia-pchna-do-prywatnej-medycyny": {
+  "thesis": "Cięcia w greckiej publicznej ochronie zdrowia sprawią, że lekarze i pacjentki przejdą (sami lub pod przymusem) do sektora prywatnego.",
+  "rundy": [
+   {
+    "prior": 0.18,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2015 r. Grecja przyjmowała warunki trzeciego programu pomocowego po latach cięć, które mocno uderzyły w publiczną ochronę zdrowia. Bezrobocie przekraczało 20%, a dochody gospodarstw domowych spadły."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "Grecja po pięciu latach kryzysu przyjmowała warunki trzeciego programu pomocowego. Wydatki na publiczną służbę zdrowia były już mocno obcięte, a wielu lekarzy wyjeżdżało za granicę."
+   }
+  ]
+ },
+ "jdt-hiszpania-szuka-protektora-integralnosci": {
+  "thesis": "Hiszpania będzie musiała szukać w Brukseli lub Waszyngtonie pośrednika albo protektora, który poprze jej integralność terytorialną.",
+  "rundy": [
+   {
+    "prior": 0.08,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po referendum z 1 października 2017 r. Komisja Europejska uznawała spór za wewnętrzną sprawę Hiszpanii, a Madryt odrzucał mediację. USA popierały wcześniej jedność Hiszpanii."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "wysoka",
+    "priorContext": "Dzień po katalońskim referendum świat obiegły zdjęcia interwencji policji. Komisja Europejska nazywała spór wewnętrzną sprawą Hiszpanii, a rząd w Madrycie odrzucał mediację."
+   }
+  ]
+ },
+ "jdt-hiszpania-tlumaczy-przemoc-policji": {
+  "thesis": "Rząd Hiszpanii będzie musiał publicznie tłumaczyć się z użycia przez policję pałek wobec uczestników referendum w Katalonii, w tym starszych kobiet.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "1 października 2017 r. hiszpańska policja siłą przerywała referendum w Katalonii, a nagrania obiegły świat. ONZ i część polityków europejskich domagała się wyjaśnień."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Dzień po referendum świat obiegły zdjęcia policji bijącej głosujących. Komisja Europejska uznawała spór za wewnętrzną sprawę Hiszpanii, ale krytyka przemocy była szeroka."
+   }
+  ]
+ },
+ "jdt-inicjatywa-zuckerberga-poza-dobroczynnosc": {
+  "thesis": "Działalność Chan Zuckerberg Initiative nie ograniczy się do dobroczynności i obejmie m.in. prywatne inwestycje oraz wpływanie na prawo.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku grudnia 2015 r. Zuckerbergowie ogłosili przekazanie 99% akcji na inicjatywę w formie spółki LLC, która może inwestować i angażować się w debaty o polityce."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2015 r. Zuckerberg i Chan ogłosili inicjatywę w formie spółki z ograniczoną odpowiedzialnością. Zapowiadali, że będzie mogła finansować organizacje, inwestować i uczestniczyć w debacie o politykach publicznych."
+   }
+  ]
+ },
+ "jdt-juncker-utrzyma-stanowisko-mimo-afery": {
+  "thesis": "Jean-Claude Juncker prawdopodobnie utrzyma stanowisko przewodniczącego Komisji Europejskiej mimo afery podatkowej, bo popierają go obie główne partie w europarlamencie.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Latem 2016 r., po referendum w Wielkiej Brytanii i wcześniejszej aferze LuxLeaks, Juncker był krytykowany, ale główne frakcje europarlamentu go nie porzuciły."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po referendum w Wielkiej Brytanii część polityków domagała się odejścia Junckera, ciążyła mu też sprawa LuxLeaks. Wcześniejszy wniosek o wotum nieufności Parlament Europejski odrzucił dużą większością."
+   }
+  ]
+ },
+ "jdt-kabul-zdominuje-rocznice-zamachow": {
+  "thesis": "Dwudziesta rocznica zamachów z 11 września będzie odbierana przez pryzmat upadku Kabulu i ewakuacji Amerykanów z Afganistanu.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu talibowie zajęli Kabul, a ewakuacja zakończyła się pod koniec miesiąca. Media szeroko łączyły te wydarzenia ze zbliżającą się rocznicą."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na dwa dni przed rocznicą świat śledził skutki przejęcia Kabulu przez talibów i chaotycznej ewakuacji zakończonej pod koniec sierpnia 2021 r."
+   }
+  ]
+ },
+ "jdt-konserwatywni-sedziowie-nie-popra-wszystkiego": {
+  "thesis": "Konserwatywni sędziowie nie poprą wszystkich pomysłów administracji Trumpa.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Sądy federalne właśnie blokowały dekret o zakazie wjazdu, w tym sędzia mianowany przez republikanina. Neil Gorsuch, kandydat do Sądu Najwyższego, miał skrytykować ataki prezydenta na sędziów."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lutym 2017 r. sądy zablokowały dekret imigracyjny Trumpa, a prezydent atakował sędziów. Nominat do Sądu Najwyższego Neil Gorsuch miał nazwać te ataki zniechęcającymi."
+   }
+  ]
+ },
+ "jdt-konserwatywni-sedziowie-sprzeciwia-sie-atakom-trumpa": {
+  "thesis": "Podczas prezydentury Trumpa konserwatywni sędziowie nie przyjmą w pokorze ataków na sądownictwo i nie będą bezmyślnie zatwierdzać wszystkich pomysłów administracji.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Sądy właśnie blokowały dekret o zakazie wjazdu, a prezydent atakował sędziów. Media donosiły o krytyce tych ataków przez Neila Gorsucha."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W lutym 2017 r. sędzia mianowany przez Busha wstrzymał zakaz wjazdu, Trump go zaatakował, a kandydat do Sądu Najwyższego Gorsuch nazwał takie ataki zniechęcającymi."
+   }
+  ]
+ },
+ "jdt-koszty-odwetu-poniosa-amerykanie": {
+  "thesis": "Za odwet Unii Europejskiej i Kanady na amerykańskie cła zapłacą amerykańscy producenci i konsumenci.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "USA właśnie objęły cłami na stal i aluminium UE i Kanadę, a te zapowiedziały cła odwetowe. Ekonomiści w większości ostrzegali, że wojna handlowa uderzy w amerykańskie firmy i gospodarstwa domowe."
+   },
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "USA właśnie objęły stal i aluminium z UE i Kanady cłami, a obie strony zapowiedziały odwet. Ekonomiści w większości przewidywali straty po obu stronach, w tym dla amerykańskich firm i gospodarstw."
+   }
+  ]
+ },
+ "jdt-lawa-przysieglych-ws-tamira-rice": {
+  "thesis": "W najbliższych miesiącach ława przysięgłych w Ohio wypowie się w sprawie policjantów, którzy zastrzelili Tamira Rice’a.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "Kilka dni wcześniej policjant w Cleveland zastrzelił 12-letniego Tamira Rice’a z repliką pistoletu. Śledztwo dopiero się zaczynało, a prokuratura miała skierować sprawę do ławy przysięgłych."
+   },
+   {
+    "prior": 0.45,
+    "priorConfidence": "srednia",
+    "priorContext": "Tamir Rice, 12-latek, zginął od strzału policjanta w Cleveland 22 listopada 2014 r. Śledztwo dopiero się zaczynało, a sprawa Ferguson pokazała, że takie postępowania trwają miesiące."
+   }
+  ]
+ },
+ "jdt-materialy-o-torturach-cia-niejawne": {
+  "thesis": "Większość z niemal siedmiu tysięcy stron materiałów o programie tortur CIA prawdopodobnie pozostanie niedostępna publicznie, dopóki nie zostaną odtajnione lub nie opublikuje ich WikiLeaks.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2014 r. Senat USA ujawnił jedynie streszczenie raportu o torturach CIA. Pełny materiał pozostał tajny, a nowa republikańska większość nie chciała jego publikacji."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2014 r. senacka komisja opublikowała około 500-stronicowe streszczenie raportu o torturach CIA. Pełny raport i materiały źródłowe pozostały tajne."
+   }
+  ]
+ },
+ "jdt-media-porzuca-temat-afganistanu": {
+  "thesis": "Za tydzień większość dziennikarzy zajmie się czymś innym niż kryzys wokół wycofania USA z Afganistanu.",
+  "rundy": [
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "18 sierpnia 2021 r., kilka dni po zajęciu Kabulu przez talibów, na lotnisku panował chaos, a tysiące ludzi czekały na ewakuację przed terminem 31 sierpnia."
+   },
+   {
+    "prior": 0.07,
+    "priorConfidence": "wysoka",
+    "priorContext": "Kilka dni po zajęciu Kabulu przez talibów trwała chaotyczna ewakuacja z lotniska, a termin wycofania wojsk USA wyznaczono na koniec sierpnia."
+   }
+  ]
+ },
+ "jdt-mfw-zaleci-ukrainie-wyrzeczenia": {
+  "thesis": "Międzynarodowy Fundusz Walutowy wkrótce zasugeruje Ukrainie działania wymagające wyrzeczeń.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec marca 2014 r. MFW i Ukraina ogłosiły wstępne porozumienie o programie pomocy, uzależnionym m.in. od podwyżek cen gazu i cięć."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec marca ogłoszono porozumienie ekspertów MFW z Kijowem w sprawie programu pomocy, uzależnionego od reform, m.in. podwyżek cen gazu i cięć wydatków. Czekano na zatwierdzenie go przez zarząd Funduszu."
+   }
+  ]
+ },
+ "jdt-mhairi-black-najmlodsza-od-350-lat": {
+  "thesis": "Obejmując mandat, Mhairi Black będzie najmłodszą osobą w parlamencie w Westminsterze od 350 lat.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "7 maja 2015 r. Mhairi Black z SNP zdobyła mandat w wieku 20 lat. Brytyjskie media pisały o najmłodszej posłance od 1667 r., a inne źródła wskazywały na młodszych posłów w XIX w."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "7 maja 2015 r. 20-letnia Mhairi Black z SNP zdobyła mandat do Izby Gmin. Media brytyjskie pisały, że to najmłodsza osoba w Westminsterze od XVII wieku."
+   }
+  ]
+ },
+ "jdt-nacjonalistyczne-bojowki-chetne-pilnowac-granic": {
+  "thesis": "Gdyby nadarzyła się okazja, bojówki nacjonalistyczne na Węgrzech lub w Polsce chętnie podjęłyby się pilnowania granic.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W czerwcu 2016 r., po kryzysie migracyjnym, na Węgrzech działały samozwańcze patrole przy granicy, a w Polsce rosły w siłę ruchy narodowe o antyimigranckich hasłach."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2016 r. na granicy węgiersko-serbskiej pojawiały się straże obywatelskie, a w części państw regionu organizacje nacjonalistyczne organizowały patrole antyimigranckie."
+   }
+  ]
+ },
+ "jdt-nominaci-bidena-a-podzial-facebooka": {
+  "thesis": "Nominaci Joe Bidena będą (m.in.) rozstrzygać o tym, czy w postępowaniu antymonopolowym dzielić Facebooka.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "W czerwcu 2022 federalny sąd dopuścił do dalszego postępowania skargę FTC przeciw Meta, w której żądano m.in. rozdzielenia Instagrama i WhatsAppa. Komisją kierowała Lina Khan, mianowana przez Bidena."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "W czerwcu 2022 r. pozew FTC o rozdzielenie Meta został dopuszczony do dalszego postępowania, a termin procesu był odległy. FTC kierowała Lina Khan."
+   }
+  ]
+ },
+ "jdt-nsa-nadal-bedzie-analizowac-dane": {
+  "thesis": "NSA będzie nadal prowadzić program analizy danych teleinformatycznych (nie zostanie on zawieszony).",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W styczniu 2014 r., po ujawnieniach Snowdena, Obama zapowiedział reformy programów NSA i rozważano zmianę sposobu przechowywania danych."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po ujawnieniach Snowdena Barack Obama kilka dni wcześniej przedstawił reformę: program miał trwać, a otwarta pozostawała kwestia, kto przechowuje dane."
+   }
+  ]
+ },
+ "jdt-obroncy-policji-obwinia-erica-garnera": {
+  "thesis": "W mediach i na amerykańskiej prawicy znajdą się obrońcy policji, którzy będą obarczać Erica Garnera winą za jego śmierć.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "3 grudnia 2014 r. wielka ława przysięgłych odmówiła postawienia w stan oskarżenia policjanta, który dusił Erica Garnera. Zdarzenie nagrano, a w USA trwały protesty także po sprawie z Ferguson."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wielka ława przysięgłych właśnie odmówiła oskarżenia policjanta w sprawie śmierci Erica Garnera. Wybuchły protesty, a część komentatorów i polityków broniła policji."
+   }
+  ]
+ },
+ "jdt-odpis-podatkowy-zuckerberga-300-milionow": {
+  "thesis": "Przekazując początkowo miliard dolarów własnej spółce, Zuckerberg zyska 300 milionów dolarów na odpisie podatkowym.",
+  "rundy": [
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "Zuckerberg i Chan ogłosili kilka dni wcześniej, że przekażą udziały do własnej spółki LLC. Sam Zuckerberg i eksperci podatkowi wyjaśniali już, że takie przeniesienie nie daje ulgi podatkowej."
+   },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "Zuckerberg ogłosił, że będzie przekazywał akcje do Chan Zuckerberg Initiative, utworzonej jako spółka LLC, a nie fundacja. Wywołało to spór o motywy podatkowe."
+   }
+  ]
+ },
+ "jdt-operacja-przeciw-isis-jak-afganistan": {
+  "thesis": "Operacja USA przeciwko ISIS będzie przypominać interwencję w Afganistanie: z miejscowymi sojusznikami, atakami z powietrza i bez dużych wojsk lądowych.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "10 września 2014 r. Obama ogłosił strategię przeciwko ISIS: naloty, szkolenie i uzbrajanie partnerów, bez amerykańskich wojsk bojowych na lądzie."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "10 września 2014 r. Barack Obama ogłosił strategię przeciw ISIS: naloty, zbrojenie i szkolenie sił irackich, Kurdów oraz umiarkowanych rebeliantów, bez amerykańskich wojsk bojowych na lądzie. Opinia publiczna w USA była niechętna nowej wojnie lądowej."
+   }
+  ]
+ },
+ "jdt-polska-nie-obroni-grecji": {
+  "thesis": "Polska najpewniej nie będzie orędownikiem sprawy Grecji w sporze o politykę oszczędności.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Grecja właśnie zgodziła się na ostre warunki nowego pakietu. Polska, spoza strefy euro, nie brała udziału w negocjacjach, a jej politycy raczej krytykowali Ateny."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lipcu 2015 r. po greckim referendum zawarto trudne porozumienie o dalszej pomocy. Polska, spoza strefy euro, nie występowała po stronie Aten."
+   }
+  ]
+ },
+ "jdt-polskie-emerytury-bez-zamrozenia": {
+  "thesis": "Przez kolejne kilkanaście lat polskie emerytury nie zostaną zamrożone.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2015 r. Polska miała ustawową coroczną waloryzację emerytur, a w kampanii dominowały obietnice poprawy świadczeń. W Grecji trwał ostry kryzys zadłużeniowy."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2015 r. polskie emerytury były corocznie waloryzowane, a wiek emerytalny podnoszono stopniowo do 67 lat. W kampanii wyborczej pojawiały się obietnice jego obniżenia."
+   }
+  ]
+ },
+ "jdt-proces-karny-barretta-browna": {
+  "thesis": "Barretta Browna czeka proces karny w USA.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "We wrześniu 2013 dziennikarz Barrett Brown przebywał w areszcie pod licznymi federalnymi zarzutami, a sąd ograniczył publiczne wypowiedzi stron o sprawie. Wyznaczano terminy procesu."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Dziennikarz i aktywista Barrett Brown od 2012 roku siedział w areszcie z kilkoma aktami oskarżenia. Większość federalnych spraw w USA kończy się ugodą."
+   }
+  ]
+ },
+ "jdt-reforma-wzmacniajaca-oskarzycieli-przepadnie-w-kongresie": {
+  "thesis": "Propozycja reformy wymiaru sprawiedliwości dającej większe uprawnienia oskarżycielom nie zyska akceptacji Kongresu USA.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2014 r. po sprawach z Ferguson i Nowego Jorku w USA toczyła się debata o reformie wymiaru sprawiedliwości, raczej w kierunku ograniczania nadużyć."
+   },
+   {
+    "prior": 0.94,
+    "priorConfidence": "srednia",
+    "priorContext": "Po głośnych decyzjach ław przysięgłych w sprawach śmierci czarnoskórych z rąk policji w USA toczyła się debata o reformie wymiaru sprawiedliwości. Kongres był głęboko podzielony."
+   }
+  ]
+ },
+ "jdt-rekordowo-niskie-oceny-trumpa-i-clinton": {
+  "thesis": "Przed końcem kampanii notowania Trumpa i Clinton, już rekordowo złe, sięgną nowego dna.",
+  "rundy": [
+   {
+    "prior": 0.45,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec września 2016 r., tuż po pierwszej debacie, Clinton i Trump mieli rekordowo wysokie odsetki ocen negatywnych jak na kandydatów głównych partii. Zapowiadała się bardzo brutalna końcówka kampanii."
+   },
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "We wrześniu 2016 r., po pierwszej debacie, Clinton i Trump mieli najgorsze oceny wśród kandydatów dużych partii w historii sondaży. Do głosowania pozostało około sześciu tygodni."
+   }
+  ]
+ },
+ "jdt-rzad-camerona-bedzie-dalej-ciac": {
+  "thesis": "David Cameron przez kilka następnych lat będzie prowadził brytyjską gospodarkę kursem oszczędności, dyscypliny fiskalnej i zmian w budżecie.",
+  "rundy": [
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "8 maja 2015 r. konserwatyści wygrali wybory z niewielką samodzielną większością, obiecując dalsze oszczędności i referendum w sprawie członkostwa w UE."
+   },
+   {
+    "prior": 0.83,
+    "priorConfidence": "srednia",
+    "priorContext": "Konserwatyści wygrali wybory z 7 maja 2015 r. i mogli rządzić samodzielnie. Ich program zakładał dalsze oszczędności i zrównoważenie budżetu, a w planach było referendum o członkostwie w UE."
+   }
+  ]
+ },
+ "jdt-sad-w-gorzowie-rozstrzygnie-ekstradycje": {
+  "thesis": "6 kwietnia 2016 roku Sąd Okręgowy w Gorzowie rozstrzygnie sprawę ekstradycji Erdala Gökoglu.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2016 r. o wydaniu Erdala Gökoglu miał rozstrzygać sąd okręgowy w Gorzowie, z rozprawą wyznaczoną na 6 kwietnia. Sprawy o ekstradycję bywają wielokrotnie odraczane."
+   },
+   {
+    "prior": 0.4,
+    "priorConfidence": "srednia",
+    "priorContext": "Sąd Okręgowy w Gorzowie wyznaczył na 6 kwietnia rozprawę w sprawie ekstradycji zatrzymanego. Sprawa budziła protesty i mogła wymagać dodatkowych wyjaśnień."
+   }
+  ]
+ },
+ "jdt-seattle-drozsze-do-zycia-niz-nowy-jork": {
+  "thesis": "W niedługim czasie koszty życia w Seattle przewyższą koszty życia w Nowym Jorku.",
+  "rundy": [
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2014 r. Seattle należało do najszybciej drożejących dużych miast USA. Nowy Jork pozostawał w rankingach kosztów życia wyraźnie droższy."
+   },
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "Seattle przeżywało boom i jedne z najszybszych wzrostów czynszów w USA. Indeksy kosztów życia wciąż pokazywały jednak Nowy Jork wyraźnie wyżej."
+   }
+  ]
+ },
+ "jdt-seattle-placa-minimalna-15-dolarow": {
+  "thesis": "Płaca minimalna w Seattle zostanie podniesiona do 15 dolarów za godzinę.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku czerwca 2014 r. rada miasta Seattle jednogłośnie przyjęła stopniową podwyżkę płacy minimalnej do 15 dolarów. Organizacje biznesowe zapowiadały kroki prawne."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku czerwca 2014 r. rada miejska Seattle jednogłośnie przyjęła płacę minimalną 15 dolarów wprowadzaną etapami. Organizacje franczyzowe zapowiadały pozew."
+   }
+  ]
+ },
+ "jdt-spor-o-miejsca-pracy-boeinga": {
+  "thesis": "Kolejny spór gospodarczy w stanie Waszyngton będzie dotyczył miejsc pracy w Boeingu, który mimo wielkich ulg podatkowych grozi ich likwidacją.",
+  "rundy": [
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "Stan Waszyngton przyznał Boeingowi w 2013 r. rekordowe ulgi, a firma część pracy przenosiła gdzie indziej. Związki domagały się powiązania ulg z zatrudnieniem."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "niska",
+    "priorContext": "W 2013 r. stan Waszyngton przyznał Boeingowi rekordowe ulgi, a potem firma przenosiła część etatów gdzie indziej, co krytykowały związki."
+   }
+  ]
+ },
+ "jdt-spory-po-wyroku-carnajewa": {
+  "thesis": "Skazanie Dżochara Carnajewa na śmierć nie zakończy prawnych i politycznych sporów wokół jego sprawy.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Carnajewa uznano winnym zamachu w Bostonie, trwała faza wymiaru kary. Federalne wyroki śmierci zwykle uruchamiają wieloletnie apelacje."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2015 r. ława przysięgłych po uznaniu Carnajewa za winnego zamachu w Bostonie orzekała o karze. Federalne wyroki śmierci są zwykle zaskarżane przez wiele lat."
+   }
+  ]
+ },
+ "jdt-trump-kontra-clinton-w-wyborach": {
+  "thesis": "Donald Trump i Hillary Clinton prawdopodobnie zmierzą się w wyborach prezydenckich w USA w 2016 r.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po prawyborach Trump i Clinton byli przesądzonymi kandydatami, a konwencje miały się odbyć w drugiej połowie lipca. FBI właśnie zamknęło sprawę e-maili bez zarzutów."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lipcu 2016 r. Trump i Clinton mieli wystarczającą liczbę delegatów, a konwencje partyjne miały się odbyć jeszcze w tym miesiącu. FBI właśnie zarekomendowało niestawianie zarzutów Clinton."
+   }
+  ]
+ },
+ "jdt-urzednicy-nie-popra-jednomyslnie-lamania-wyrokow": {
+  "thesis": "Jeśli Trump zacznie wdrażać swoje pomysły wbrew wyrokom sądów, urzędnicy i funkcjonariusze raczej nie staną jednomyślnie po jego stronie.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku lutego 2017 r. sądy wstrzymały dekret imigracyjny nowego prezydenta USA, a pełniąca obowiązki prokuratora generalnego odmówiła jego obrony i została zwolniona. Część urzędników otwarcie krytykowała decyzje administracji."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lutym 2017 roku sądy wstrzymały dekret imigracyjny Trumpa, a część urzędników i prokuratorów otwarcie go krytykowała. Obawiano się konfliktu władzy wykonawczej z sądowniczą."
+   }
+  ]
+ },
+ "jdt-usa-nie-wyjda-z-polski-przez-tweet": {
+  "thesis": "Amerykanie nie wycofają się z Polski z powodu jednego tweeta polskiego premiera wymierzonego w republikanów.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lutym 2024 r. polski premier ostro skrytykował w sieci republikanów blokujących pomoc dla Ukrainy. W Polsce stacjonowało około 10 tys. żołnierzy USA, a prezydentem był Joe Biden."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Premier Tusk ostro skrytykował w sieci republikanów blokujących pomoc dla Ukrainy. Obecność wojsk USA w Polsce miała szerokie poparcie obu partii."
+   }
+  ]
+ },
+ "jdt-waszczykowski-przeciw-sztywnej-solidarnosci-uchodzczej": {
+  "thesis": "Jeśli ktoś zażąda od Polski spójnych, sztywnych zasad solidarności w sprawie uchodźców, minister Waszczykowski zaprotestuje przeciwko narzucaniu Polsce nierealistycznych wymogów.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2016 r. rząd Polski wraz z Grupą Wyszehradzką promował „elastyczną solidarność” i odrzucał obowiązkowe kwoty uchodźców."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Polski rząd sprzeciwiał się obowiązkowej relokacji uchodźców i promował wraz z Grupą Wyszehradzką „elastyczną solidarność”."
+   }
+  ]
+ },
+ "jdt-wojna-z-terroryzmem-po-kalifacie": {
+  "thesis": "Koniec państwa islamskiego nie zakończy wojny z terroryzmem.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lipcu 2017 r. wyzwolono Mosul i spodziewano się upadku kalifatu, ale organizacja i jej filie oraz Al-Kaida nadal działały. Powszechnie oczekiwano dalszej walki z terroryzmem."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lipcu 2017 r. ogłoszono odbicie Mosulu, a Rakka była oblegana. Al-Kaida i filie ISIS działały w wielu krajach."
+   }
+  ]
+ },
+ "jdt-wzrost-nie-poprawi-stojacych-dochodow": {
+  "thesis": "Wzrost gospodarczy na Zachodzie ma bardzo małe szanse poprawić sytuację materialną osób, których dochody dotąd stały w miejscu.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "Po kryzysie dochody dużej części gospodarstw na Zachodzie długo nie rosły, co wiązano z Brexitem i sukcesami populistów. Bezrobocie jednak spadało."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "Po kryzysie dochody wielu gospodarstw na Zachodzie długo stały w miejscu, mimo że PKB rósł. Jednocześnie w USA i części Europy bezrobocie wyraźnie spadało."
+   }
+  ]
+ },
+ "jdt-zamieszki-w-ferguson-potrwaja-dalej": {
+  "thesis": "Zamieszki w Ferguson będą trwały po pierwszym tygodniu protestów.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po zastrzeleniu Michaela Browna protesty w Ferguson trwały od tygodnia, a gubernator wprowadził godzinę policyjną. Nocami dochodziło do starć."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "17 sierpnia 2014 r., tydzień po śmierci Michaela Browna, w Ferguson obowiązywała godzina policyjna i dochodziło do kolejnych starć."
+   }
+  ]
  }
 }

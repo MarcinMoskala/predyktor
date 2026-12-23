@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Standard materiałów (docs/standard-materialow.md): liczy braki i losuje, co jeszcze ocenić.
 
-  python3 scripts/standard.py stan               ile prognoz jest i ilu brakuje w każdym okresie
+  python3 scripts/standard.py stan               ile rozliczonych prognoz jest i ilu brakuje w każdym okresie
   python3 scripts/standard.py typy [osoba]       lista materiałów bez określonego typu (do lib/analiza/standard/do-okreslenia.txt)
-  python3 scripts/standard.py dobor <osoba>      losuje brakujące i zapisuje lib/analiza/cykle/standard-<osoba>.json
+  python3 scripts/standard.py dobor <osoba> ["od 2024" …]    wybiera materiały do okresów, w których brakuje, i zapisuje nowy cykl lib/analiza/cykle/standard-<osoba>[-N].json
 
 Typ (lib/analiza/standard/typy.json) określa się po tytule i tematach prognoz, bez wiedzy o wynikach.
 """
@@ -17,6 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 AN = ROOT / "lib/analiza"
 PROGNOZ, PROGNOZ_MAX, WIEK_DNI = 200, 10, 182
+ROZLICZONE = {"sprawdzona", "chybiona", "kierunek-zgodny", "kierunek-niezgodny"}
 OKRESY = [("do 2018", "0000", "2018"), ("2019–2021", "2019", "2021"), ("2022–2023", "2022", "2023"), ("od 2024", "2024", "9999")]
 PREFIKS = {"krzysztof-wojczal": "kws", "jacek-bartosiak": "jbs", "jakub-dymek": "jds", "pawel-jezowski": "pjs", "jaroslaw-wolski": "jws", "wojciech-szewko": "wss", "marek-budzisz": "mbs", "leszek-sykulski": "lss",
            "bartlomiej-radziejewski": "brs", "witold-jurasz": "wjs", "stanislaw-koziej": "sks"}
@@ -49,6 +50,13 @@ def rozliczalne(osoba, mid):
     return sorted((i for i in ids if i not in obce), key=los)
 
 
+def rozliczone():
+    """Ile rozliczonych prognoz ma każdy materiał (prognoza powtarzana liczy się raz, w pierwszym materiale)."""
+    d = load(ROOT / "lib/dane/predyktor.json")
+    st = d["statements"]
+    return Counter(st[p["statementIds"][0]]["sourceId"] for p in d["predictions"] if p["statementIds"] and p["outcome"] in ROZLICZONE)
+
+
 def materialy():
     lin = (AN / "rejestr/materialy.jsonl").read_text(encoding="utf-8").splitlines()
     return [m for m in map(json.loads, lin) if m["rodzaj"] != "book" and okres(m["data"])]
@@ -61,19 +69,13 @@ def przydzial(osoba, mat, typy):
 
 
 def plan(osoba, mat, typy, granica):
-    """Okres -> (cel prognoz, ile już ocenionych, materiały do oceny, ile materiałów czeka)."""
-    out = {}
+    """Okres -> (cel, ile już rozliczonych, materiały do oceny). Cel to nie limit: gdy go brakuje, bierzemy wszystko, co czeka."""
+    out, roz = {}, rozliczone()
     for n, cel in przydzial(osoba, mat, typy).items():
         moje = [m for m in mat if m["osoba"] == osoba and okres(m["data"]) == n and typy.get(m["id"], {}).get("pasuje")]
-        gotowe = sum(m["na_stronie"] for m in moje)
+        gotowe = sum(roz[m["id"]] for m in moje)
         czeka = sorted((m for m in moje if not m["na_stronie"] and m["data"] <= granica and rozliczalne(osoba, m["id"])), key=lambda m: los(m["id"]))
-        nowe, suma = [], gotowe
-        for m in czeka:
-            if suma >= cel:
-                break
-            nowe.append(m)
-            suma += min(PROGNOZ_MAX, len(rozliczalne(osoba, m["id"])))
-        out[n] = (cel, gotowe, nowe, len(czeka))
+        out[n] = (cel, gotowe, czeka if gotowe < cel else [])
     return out
 
 
@@ -95,19 +97,27 @@ def main():
         print(f"{len(lin)} materiałów do określenia typu: {plik.relative_to(ROOT)}")
     elif krok == "stan":
         for o in osoby:
-            for n, (ile, gotowe, nowe, dost) in plan(o, mat, typy, granica).items():
+            for n, (ile, gotowe, nowe) in plan(o, mat, typy, granica).items():
                 z = sum(min(PROGNOZ_MAX, len(rozliczalne(o, m["id"]))) for m in nowe)
-                brak = max(0, ile - gotowe - z)
-                print(f"{o:18} {n:10} cel {ile:3} prognoz | tez na stronie {gotowe:3} | do oceny {z:3} z {len(nowe)} materiałów" + (f" | brakuje {brak}" if brak else ""))
+                brak = max(0, ile - gotowe)
+                print(f"{o:18} {n:10} cel {ile:3} prognoz | rozliczonych {gotowe:3} | do oceny {z:3} z {len(nowe)} materiałów" + (f" | brakuje {brak}" if brak else ""))
     elif krok == "dobor":
         o = sys.argv[2]
-        nowe = [m for _, _, xs, _ in plan(o, mat, typy, granica).values() for m in xs]
+        okresy = sys.argv[3:]  # bez podania: wszystkie, w których brakuje
+        nowe = [m for n, (_, _, xs) in plan(o, mat, typy, granica).items() if not okresy or n in okresy for m in xs]
         wybrane = {m["id"]: sorted(rozliczalne(o, m["id"])[:PROGNOZ_MAX], key=lambda s: int(s.rsplit("--", 1)[1])) for m in nowe}
-        plik = AN / "cykle" / f"standard-{o}.json"
-        stare = load(plik, {})
-        save(plik, {"title": "Materiały według standardu", "person": o, "prefiks": PREFIKS[o], "dopisz": True, "uwagi": stare.get("uwagi") or "Materiały wylosowane według docs/standard-materialow.md.", "maskuj": load(AN / "standard/maski.json")[o],
-                    "materialy": {**stare.get("materialy", {}), **wybrane}})
-        print(f"{o}: {len(wybrane)} materiałów, {sum(map(len, wybrane.values()))} prognoz; okresy {dict(Counter(okres(m['data']) for m in nowe))}")
+        cykle = {f.stem: load(f) for f in (AN / "cykle").glob("*.json")}
+        w_toku = {m for c in cykle.values() if c.get("person") == o for m in c.get("materialy") or {}}
+        wybrane = {i: v for i, v in wybrane.items() if i not in w_toku}
+        if not wybrane:
+            sys.exit(f"{o}: nic do dobrania")
+        nr = next(i for i in range(1, 100) if f"standard-{o}" + (f"-{i}" if i > 1 else "") not in cykle)
+        zajete = {c.get("prefiks") for c in cykle.values()} | set(PREFIKS.values()) - ({PREFIKS[o]} if nr == 1 else set())
+        prefiks = next(x for x in [PREFIKS[o], *(PREFIKS[o][:2] + z for z in "tuvwxyzabcdefghijklmnopqr")] if x not in zajete)
+        plik = AN / "cykle" / (f"standard-{o}" + (f"-{nr}" if nr > 1 else "") + ".json")
+        save(plik, {"title": "Materiały według standardu", "person": o, "prefiks": prefiks, "dopisz": True, "uwagi": "Materiały wybrane według docs/standard-materialow.md.",
+                    "maskuj": load(AN / "standard/maski.json")[o], "materialy": wybrane})
+        print(f"{plik.stem} (prefiks {prefiks}): {len(wybrane)} materiałów, {sum(map(len, wybrane.values()))} prognoz; okresy {dict(Counter(okres(m['data']) for m in nowe))}")
     else:
         sys.exit(__doc__)
 

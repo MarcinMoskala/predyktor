@@ -1,4 +1,349 @@
 {
+ "mbs-bez-kontyngentu-brak-systemu-bezpieczenstwa": {
+  "thesis": "Nie powstanie system bezpieczeństwa obejmujący Ukrainę bez obecności na jej terytorium jakiegoś kontyngentu wojskowego.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W marcu 2023 r. dyskutowano o gwarancjach dla Ukrainy, od członkostwa w NATO po model dostaw broni. Wysłanie zachodnich wojsk nie było wtedy poważnie rozważane przez rządy."
+   },
+   {
+    "prior": 0.8,
+    "priorConfidence": "niska",
+    "priorContext": "Wiosną 2023 r. dyskutowano o gwarancjach dla Ukrainy, m.in. NATO i modelu izraelskim, bez zgody na wysłanie wojsk."
+   }
+  ]
+ },
+ "mbs-bunt-prigozyna-zaczal-odchodzenie-putina": {
+  "thesis": "Bunt Prigożyna uruchomił proces odchodzenia Putina od władzy, który potrwa dłużej niż kilka dni.",
+  "rundy": [
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "26 czerwca 2023 r., dwa dni po przerwanym marszu Wagnera na Moskwę, wielu komentatorów mówiło o osłabieniu Putina. Nie było jednak widać zorganizowanej siły zdolnej go odsunąć."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "Kilka dni po buncie Prigożyna wielu komentatorów mówiło o osłabieniu Putina, ale aparat państwa pozostał mu lojalny."
+   }
+  ]
+ },
+ "mbs-ciezkie-walki-pod-iziumem": {
+  "thesis": "W rejonie Iziumu będą się w najbliższych dniach toczyć ciężkie walki, z rosyjskim głównym uderzeniem i ukraińskimi kontrnatarciami.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosjanie zajęli Izium i ogłosili skupienie działań na Donbasie, przerzucając tam siły. Rejon Iziumu uważano za jeden z głównych kierunków planowanego natarcia."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku kwietnia 2022 r. Rosjanie przerzucali siły na wschód, a o Izium i kierunek na Słowiańsk już walczono."
+   }
+  ]
+ },
+ "mbs-dluga-wojna-na-wyniszczenie": {
+  "thesis": "Wojna będzie jeszcze dość długotrwała i przybierze charakter konfliktu na wyniszczenie.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku kwietnia 2022 r. Rosja wycofywała się spod Kijowa i przerzucała siły na Donbas, a równolegle trwały rozmowy pokojowe."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku kwietnia 2022 r. Rosja wycofywała się spod Kijowa i przegrupowywała na wschód, trwały rozmowy w Stambule. Coraz częściej spodziewano się dłuższej wojny."
+   }
+  ]
+ },
+ "mbs-dostawy-broni-dla-ukrainy-trwaja": {
+  "thesis": "Dostawy broni dla Ukrainy będą kontynuowane i mogą zostać rozszerzone o nowe, cięższe rodzaje uzbrojenia.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku kwietnia 2022 roku USA i państwa europejskie dostarczały Ukrainie broń przeciwpancerną i przeciwlotniczą, a Rosjanie wycofywali się spod Kijowa. Trwała dyskusja o przekazaniu cięższego sprzętu."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku kwietnia 2022 r. USA i państwa europejskie zwiększały dostawy, dyskutowano o czołgach i cięższej artylerii."
+   }
+  ]
+ },
+ "mbs-glowice-nie-trafia-szybko-na-bialorus": {
+  "thesis": "Rosja nie przeniesie w ciągu miesiąca głowic jądrowych na Białoruś; do faktycznego przesunięcia broni jest jeszcze daleko.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec marca 2023 r. Putin zapowiedział taktyczną broń jądrową na Białorusi i ukończenie magazynu do 1 lipca."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "25 marca 2023 r. Putin zapowiedział rozmieszczenie taktycznej broni jądrowej na Białorusi i ukończenie magazynu do 1 lipca."
+   }
+  ]
+ },
+ "mbs-granice-2014-wymagaja-wiekszej-pomocy": {
+  "thesis": "Bez zwiększenia pomocy wojskowej Ukraina nie będzie w stanie zbudować przewagi pozwalającej wyprzeć Rosjan do granic z 2014 roku, w wojnie ciągnącej się przez kilka najbliższych lat.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wiosną 2023 r. Ukraina przygotowywała kontrofensywę, ale nawet optymistyczni eksperci uważali odzyskanie Krymu i Donbasu bez dużo większej pomocy za mało realne."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2023 r. trwały walki o Bachmut, a Ukraina szykowała kontrofensywę. Odzyskanie granic z 2014 r. uchodziło za bardzo trudne."
+   }
+  ]
+ },
+ "mbs-grupa-wagnera-nadal-w-walkach": {
+  "thesis": "Grupa Wagnera, być może pod inną nazwą, najprawdopodobniej nadal będzie uczestniczyć w walkach.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "Tuż po buncie z czerwca 2023 r. ogłoszono, że Prigożyn wyjedzie na Białoruś, a bojownicy mogą podpisać kontrakty z resortem obrony."
+   },
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "26 czerwca 2023 r., po przerwanym buncie Prigożyna, zapowiedziano, że wagnerowcy mogą przejść do resortu obrony lub na Białoruś. Przyszłość formacji była niejasna."
+   }
+  ]
+ },
+ "mbs-nowa-operacja-rosji-do-polowy-kwietnia": {
+  "thesis": "Nowa rosyjska operacja rozpocznie się najpóźniej około połowy kwietnia 2022 r.",
+  "rundy": [
+   {
+    "prior": 0.83,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku kwietnia 2022 r. Rosja przerzucała wojska na wschód, a eksperci spodziewali się ofensywy w Donbasie w ciągu kilku tygodni."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku kwietnia 2022 r. Rosja wycofywała wojska spod Kijowa i zapowiadała skupienie na Donbasie. Spodziewano się rychłej nowej ofensywy."
+   }
+  ]
+ },
+ "mbs-rosja-bez-glowicy-jadrowej-na-koniec": {
+  "thesis": "Rosja nie zakończy wojny odpaleniem głowicy jądrowej, lecz będzie sygnalizować gotowość do eskalacji.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W czerwcu 2023 r. Rosja ogłaszała rozmieszczanie taktycznej broni jądrowej na Białorusi i powtarzała groźby. Użycie jej uznawano za bardzo mało prawdopodobne."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W połowie 2023 r. Rosja często sygnalizowała gotowość do eskalacji, a użycie broni jądrowej uznawano za mało prawdopodobne."
+   }
+  ]
+ },
+ "mbs-rosja-nie-zdobedzie-odessy": {
+  "thesis": "Rosjanie nie zdobędą Odessy i nie zaryzykują desantu morskiego na nią.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku kwietnia 2022 roku rosyjskie natarcie na zachód zatrzymało się przed Mikołajowem. Okręty rosyjskie blokowały wybrzeże, a Odessa była umacniana."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku kwietnia 2022 r. Rosjanie zostali zatrzymani pod Mikołajowem, a flota stała u wybrzeży Odessy bez desantu."
+   }
+  ]
+ },
+ "mbs-rosyjskie-uderzenie-w-donbasie": {
+  "thesis": "Rosjanie uderzą w Donbasie, a od wyniku tego starcia mogą zależeć losy dalszej wojny.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku kwietnia 2022 r. Rosjanie przegrupowywali wojska po odwrocie spod Kijowa i zapowiadali skupienie na Donbasie; spodziewano się tam wielkiej bitwy."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec marca 2022 roku Rosja zapowiedziała skupienie się na Donbasie i zaczęła wycofywać siły spod Kijowa. Powszechnie spodziewano się tam dużej ofensywy."
+   }
+  ]
+ },
+ "mbs-rozmowy-pokojowe-latem-lub-jesienia-2023": {
+  "thesis": "Rozmowy pokojowe mogą się najprawdopodobniej zacząć latem albo wczesną jesienią 2023 r.",
+  "rundy": [
+   {
+    "prior": 0.06,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2023 r. czekano na ukraińską kontrofensywę, a Chiny ogłosiły swój plan. Kijów i Moskwa stawiały warunki wzajemnie nie do przyjęcia."
+   },
+   {
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2023 r. obie strony szykowały się do dalszych walk, a stanowiska negocjacyjne były nie do pogodzenia."
+   }
+  ]
+ },
+ "mbs-rozpad-rosji-najmniej-realny": {
+  "thesis": "Rozpad Rosji jest najmniej realnym ze scenariuszy.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2023 r. część komentatorów spekulowała o rozpadzie Rosji po możliwej klęsce. Władza Kremla wyglądała jednak na stabilną."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wiosną 2023 r. o rozpadzie Rosji dyskutowano w części publicystyki, ale większość ekspertów uważała go za mało prawdopodobny."
+   }
+  ]
+ },
+ "mbs-sankcje-nie-zalamia-szybko-finansowania-wojny": {
+  "thesis": "Sankcje nie załamią w krótkim czasie zdolności Rosji do finansowania wojny; ich skutki dla rozwoju gospodarki będą widoczne w perspektywie dziesięcioleci.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "W pierwszych miesiącach 2023 roku dochody Rosji z ropy i gazu wyraźnie spadły i rósł deficyt budżetu. Gospodarka skurczyła się w 2022 roku mniej, niż początkowo prognozowano."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2023 r. rosyjska gospodarka skurczyła się w 2022 r. mniej, niż przewidywano. Dochody z ropy spadały po embargu, ale wojnę nadal finansowano."
+   }
+  ]
+ },
+ "mbs-sojusznicy-nie-popra-rozczlonkowania-rosji": {
+  "thesis": "Sojusznicy Polski nie poprą w sposób aktywny i zamierzony polityki rozczłonkowania Rosji.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2023 r. zachodni przywódcy deklarowali, że nie dążą do zmiany reżimu ani rozbicia Rosji."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2023 r. hasła podziału Rosji pojawiały się w części środowisk eksperckich, ale rządy Zachodu ich nie popierały."
+   }
+  ]
+ },
+ "mbs-uderzenie-rosji-przez-polske-do-odry": {
+  "thesis": "Daleko zakreślone rosyjskie uderzenie przez Polskę aż do Odry, sygnalizowane rozmieszczeniem sił na początku 2022 roku, jest dość mało prawdopodobne.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W styczniu 2022 r. Rosja gromadziła wojska wokół Ukrainy i żądała od NATO gwarancji. Dyskutowano o możliwej inwazji na Ukrainę, a nie o uderzeniu na Polskę, objętą art. 5."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W styczniu 2022 roku Rosja koncentrowała wojska wokół Ukrainy i na Białorusi. Obawiano się inwazji na Ukrainę, a nie ataku na państwa NATO."
+   }
+  ]
+ },
+ "mbs-ukraina-nie-odzyska-krymu": {
+  "thesis": "Odzyskanie Krymu przez Ukrainę jest mało prawdopodobne, choć wyzwolenie przynajmniej części Donbasu może wchodzić w grę.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2023 r. Kijów deklarował odzyskanie Krymu, ale wielu wojskowych na Zachodzie, w tym szef połączonych sztabów USA, uważało pełne wyparcie Rosjan w krótkim czasie za bardzo trudne."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wiosną 2023 roku oczekiwano ukraińskiej kontrofensywy, a władze w Kijowie mówiły o odzyskaniu Krymu. Wielu zachodnich wojskowych oceniało to w bliskim czasie jako bardzo trudne."
+   }
+  ]
+ },
+ "mbs-ukraina-odbije-cherson-lub-przyczolek": {
+  "thesis": "Siły ukraińskie najprawdopodobniej spróbują odbić Chersoń lub zdobyć przyczółek na Dnieprze.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku kwietnia 2022 r. Rosjanie wycofywali się spod Kijowa, a Ukraińcy prowadzili lokalne kontrataki w rejonie Chersonia. Oczekiwano przeniesienia walk na wschód i południe."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku kwietnia 2022 roku Rosjanie kontrolowali Chersoń i przyczółek na zachodnim brzegu Dniepru. Siły ukraińskie kontratakowały od strony Mikołajowa."
+   }
+  ]
+ },
+ "mbs-ukrainskie-ataki-na-przygraniczna-rosje": {
+  "thesis": "W najbliższej przyszłości siły ukraińskie będą próbowały atakować cele na przygranicznych terenach Rosji.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "1 kwietnia 2022 r. doszło do ataku śmigłowców na skład paliw w Biełgorodzie, co Ukraina komentowała wymijająco."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "1 kwietnia 2022 r. Rosja oskarżyła ukraińskie śmigłowce o atak na skład paliw w Biełgorodzie. Walki toczyły się blisko granicy."
+   }
+  ]
+ },
+ "mbs-wojna-bardziej-pozycyjna-niz-manewrowa": {
+  "thesis": "W kolejnej fazie (walk skupionych na wschodzie i południu Ukrainy) wojna stanie się bardziej pozycyjna, a mniej manewrowa.",
+  "rundy": [
+   {
+    "prior": 0.72,
+    "priorConfidence": "srednia",
+    "priorContext": "Po nieudanym rosyjskim uderzeniu na Kijów spodziewano się przeniesienia walk na wschód, gdzie od 2014 roku istniały silne umocnienia. Część ekspertów przewidywała tam bitwę manewrową, część walkę na wyczerpanie."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku kwietnia 2022 r. spodziewano się wielkiej bitwy o Donbas. Część ekspertów przewidywała manewry pancerne na otwartym terenie."
+   }
+  ]
+ },
+ "mbs-wojna-potrwa-kilka-lat-od-2023": {
+  "thesis": "Wojna na Ukrainie nie skończy się w 2023 r., lecz będzie długa i potrwa kilka najbliższych lat.",
+  "rundy": [
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2023 r. trwała bitwa o Bachmut i czekano na ukraińską kontrofensywę. Coraz częściej mówiono o wojnie na wyniszczenie."
+   },
+   {
+    "prior": 0.68,
+    "priorConfidence": "srednia",
+    "priorContext": "Wiosną 2023 roku trwały walki o Bachmut i oczekiwano ukraińskiej kontrofensywy. Rozmowy pokojowe nie były prowadzone, a wielu ekspertów przewidywało długą wojnę na wyczerpanie."
+   }
+  ]
+ },
+ "mbs-wojna-przeniesie-sie-do-donbasu": {
+  "thesis": "Wojna skoncentruje się na południowym wschodzie Ukrainy (w Donbasie) i tam przeniosą się główne walki.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec marca 2022 r. rosyjskie ministerstwo obrony ogłosiło, że głównym celem jest Donbas, a wojska zaczęły opuszczać okolice Kijowa."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja pod koniec marca 2022 roku ogłosiła koncentrację na Donbasie i wycofywała wojska spod Kijowa i Czernihowa."
+   }
+  ]
+ },
  "mbs1-armenia-proba-obalenia-paszyniana-nieudana": {
   "thesis": "Rosyjska próba destabilizacji Armenii i obalenia Paszyniana będzie nieskuteczna.",
   "rundy": [

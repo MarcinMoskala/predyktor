@@ -5088,5 +5088,425 @@
     "priorContext": "We wrześniu 2022 r. obie armie poniosły duże straty w sprzęcie, a walki były głównie pozycyjne. Rosło znaczenie dronów i precyzyjnych systemów, takich jak HIMARS."
    }
   ]
+ },
+ "jbt-amerykanskie-czolgi-nie-wroca-do-europy": {
+  "thesis": "Powrót amerykańskich czołgów do Europy jest mało prawdopodobny.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2013 r. ostatnie amerykańskie czołgi opuściły Niemcy. W kwietniu 2014 r., po aneksji Krymu, USA wysyłały do Polski i państw bałtyckich niewielkie oddziały i samoloty."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2013 r. z Niemiec wycofano ostatnie amerykańskie czołgi, a Europa zmniejszała siły pancerne. Po aneksji Krymu w NATO rozpoczęła się dyskusja o wzmocnieniu wschodniej flanki."
+   }
+  ]
+ },
+ "jbt-brak-znaczacych-sil-nato-w-polsce": {
+  "thesis": "Sprowadzenie do Polski znaczących sił NATO, o które zabiegali politycy, jest mało realne.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W kwietniu 2014, po aneksji Krymu, polscy politycy zabiegali o znaczące stałe siły NATO w Polsce. Sojusznicy zapowiadali głównie misje lotnicze, okręty i niewielkie rotacyjne oddziały."
+   },
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "Po aneksji Krymu polscy politycy zabiegali o duże siły NATO w Polsce. Sojusz wysyłał jedynie niewielkie wzmocnienia, a część państw nie chciała stałych baz na wschodzie."
+   }
+  ]
+ },
+ "jbt-chinskie-firmy-buduja-szlak-do-europy": {
+  "thesis": "Chińskie firmy będą budować lądowy szlak handlowy przez Azję Centralną do Europy.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny od 2013 r. promowały Nowy Jedwabny Szlak, powołały fundusze i bank inwestycyjny, a pociągi towarowe kursowały już do Europy."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2015 r. Chiny promowały ogłoszony w 2013 r. Jedwabny Szlak, a pociągi towarowe kursowały już przez Kazachstan do Europy."
+   }
+  ]
+ },
+ "jbt-ciezki-rok-ukrainy-nowe-roczniki": {
+  "thesis": "2025 r. będzie dla Ukraińców bardzo ciężki (wojna się zaostrzy), bo Amerykanie dadzą więcej sprzętu i każą wcielać do wojska nowe roczniki.",
+  "rundy": [
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2024 r. Rosja posuwała się w Donbasie, a administracja Bidena sugerowała obniżenie wieku mobilizacji. Za miesiąc urząd miał objąć Trump, zapowiadający szybkie zakończenie wojny i krytykujący pomoc dla Ukrainy."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2024 r. Trump po wygranej zapowiadał szybkie zakończenie wojny i krytykował skalę pomocy. Administracja Bidena zachęcała Kijów do obniżenia wieku poboru, czemu władze się opierały."
+   }
+  ]
+ },
+ "jbt-cla-trumpa-europa-negocjuje-z-chinami": {
+  "thesis": "Jeśli Trump uderzy w Europę potężnymi cłami, jakie zapowiadał, Europejczycy rozpoczną negocjacje z Chinami, żeby utrzymać globalną wymianę towarową.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W grudniu 2024 r. Trump zapowiadał wysokie cła także na Europę, a UE świeżo nałożyła cła na chińskie samochody elektryczne. Bruksela mówiła o ograniczaniu ryzyka wobec Chin, ale utrzymywała z nimi dialog."
+   },
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "W grudniu 2024 r. Trump zapowiadał cła także na towary z Europy. Stosunki UE–Chiny były napięte po nałożeniu unijnych ceł na chińskie samochody elektryczne."
+   }
+  ]
+ },
+ "jbt-dozbrojenie-polski-koszty-zyski-usa": {
+  "thesis": "Jeśli Polska będzie dozbrajana w celu powstrzymywania Rosji, to ona poniesie największe koszty, a USA osiągną na tym istotne zyski.",
+  "rundy": [
+   {
+    "prior": 0.65,
+    "priorConfidence": "niska",
+    "priorContext": "W czerwcu 2014 r. Obama ogłosił w Warszawie inicjatywę wzmocnienia bezpieczeństwa Europy wartą miliard dolarów. Polska realizowała duży program modernizacji armii."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "W czerwcu 2014 r., po aneksji Krymu, Obama w Warszawie zapowiedział program wzmocnienia wschodniej flanki. Polska prowadziła duży program modernizacji armii."
+   }
+  ]
+ },
+ "jbt-japonia-wlasna-bron-jadrowa": {
+  "thesis": "Japonia będzie musiała uniezależnić się wojskowo od USA aż po uzyskanie własnej broni jądrowej.",
+  "rundy": [
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "Japonia opierała bezpieczeństwo na sojuszu z USA i właśnie aktualizowała wytyczne współpracy obronnej. Społeczny sprzeciw wobec broni jądrowej był bardzo silny."
+   },
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "Japonia pod rządami Abe luzowała ograniczenia dla sił samoobrony, ale zacieśniała sojusz z USA. Broń jądrowa była tam politycznym tabu."
+   }
+  ]
+ },
+ "jbt-konflikt-usa-chiny-nieuchronny": {
+  "thesis": "Konflikt amerykańsko-chiński jest nieuchronny, co najmniej w sferze światowych finansów i kapitalizmu, i może przerodzić się w wojnę.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2024 r. trwały spory o cła i chipy, a Trump zapowiadał nowe cła na Chiny. Rywalizację uznawano w Waszyngtonie za długotrwałą."
+   },
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2024 r. Trump po wygranych wyborach zapowiadał wysokie cła na Chiny, a wcześniej administracja Bidena ograniczała eksport technologii. Konfrontację gospodarczą uważano za bardzo prawdopodobną, wojnę zbrojną za mało realną w bliskim czasie."
+   }
+  ]
+ },
+ "jbt-konflikt-zbrojny-na-zachodnim-pacyfiku-2025": {
+  "thesis": "Konflikt wojenny na zachodnim Pacyfiku wydaje się coraz bardziej nieunikniony i może wybuchnąć nawet wiosną 2025 r.",
+  "rundy": [
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2024 napięcia wokół Tajwanu i Filipin były wysokie, ale po listopadowym spotkaniu Xi i Bidena przywrócono kanały wojskowe. Większość ekspertów nie spodziewała się wojny w ciągu najbliższego roku."
+   },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2024 r., po spotkaniu Biden–Xi, kanały wojskowe były wznawiane. Napięcia wokół Tajwanu i Filipin trwały, lecz większość ekspertów uważała wojnę w najbliższym roku za mało prawdopodobną."
+   }
+  ]
+ },
+ "jbt-ladowe-szlaki-z-chin-przez-polske": {
+  "thesis": "Lądowe szlaki handlowe z Chin do Europy Zachodniej muszą przebiegać przez Europę Środkowo-Wschodnią, a w szczególności przez Polskę.",
+  "rundy": [
+   {
+    "prior": 0.78,
+    "priorConfidence": "srednia",
+    "priorContext": "Chiny rozwijały inicjatywę Pasa i Szlaku, a większość pociągów towarowych do Europy jechała przez Białoruś i Małaszewicze. Dyskutowano też o trasach południowych."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2015 r. większość kolejowych przewozów Chiny–UE szła przez Rosję, Białoruś i Małaszewicze. Rozważano też trasy przez Azję Centralną, Kaukaz i Turcję oraz przez porty."
+   }
+  ]
+ },
+ "jbt-mocarstwa-morskie-z-rosja-przeciw-chinom": {
+  "thesis": "Jeśli chiński Nowy Jedwabny Szlak będzie się rozwijał, a Chiny wcześniej się nie załamią, mocarstwa morskie sprzymierzą się z Rosją przeciw Chinom.",
+  "rundy": [
+   {
+    "prior": 0.07,
+    "priorConfidence": "srednia",
+    "priorContext": "Po aneksji Krymu Rosja była objęta zachodnimi sankcjami i zacieśniała współpracę z Chinami. Chiny rozwijały ogłoszony dwa lata wcześniej projekt Nowego Jedwabnego Szlaku."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2015 r. Zachód utrzymywał sankcje wobec Rosji, a Moskwa zacieśniała współpracę z Pekinem. Chiny rozwijały inicjatywę Pasa i Szlaku."
+   }
+  ]
+ },
+ "jbt-obrona-cywilna-schrony-i-aplikacja-kryzysowa": {
+  "thesis": "Po zmianie podejścia władz i społeczeństwa do obrony cywilnej Polska podejmie decyzje o budowie schronów, koordynacji służb i cyfrowych aplikacjach kryzysowych.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2024 r. Polska nie miała nowej ustawy o ochronie ludności, a rząd zapowiadał jej przyjęcie i inwestycje w schrony."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2024 r. po głośnych doniesieniach o złym stanie schronów rząd zapowiadał ustawę o ochronie ludności i obronie cywilnej."
+   }
+  ]
+ },
+ "jbt-polska-marynarka-tylko-na-baltyk": {
+  "thesis": "Polska Marynarka Wojenna będzie dostosowana tylko do działań na Bałtyku, bez projekcji siły poza Cieśniny Duńskie, z okrętami podwodnymi jako trzonem.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "Marynarka miała przestarzały sprzęt, a zakup okrętów podwodnych w programie Orka był odwlekany. MON przedstawił koncepcję obronną skupioną na zagrożeniu ze strony Rosji."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "Rząd zapowiadał nową koncepcję marynarki, a zakup okrętów podwodnych w programie Orka był wciąż odkładany. Polskie okręty regularnie służyły w zespołach NATO także poza Bałtykiem."
+   }
+  ]
+ },
+ "jbt-polska-szykuje-wojne-bez-sojusznikow": {
+  "thesis": "Polskie siły zbrojne będą przygotowywane także do wojny prowadzonej samodzielnie, bez udziału sojuszników.",
+  "rundy": [
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "W 2017 r., przy wątpliwościach wobec nowej administracji USA, dyskutowano o przebudowie polskiej armii. Oficjalna polityka opierała się na sojuszach."
+   },
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "MON kończył Strategiczny Przegląd Obronny i zapowiadał rozbudowę armii. Polska strategia opierała się na NATO i obecności sojuszników."
+   }
+  ]
+ },
+ "jbt-polskie-planowanie-wysunieta-aktywna-obrona": {
+  "thesis": "Polskie myślenie i planowanie obronne z czasem obejmie koncepcję wysuniętej aktywnej obrony i pozyskanie potrzebnych do niej zdolności.",
+  "rundy": [
+   {
+    "prior": 0.78,
+    "priorConfidence": "niska",
+    "priorContext": "W 2017 r. po przeglądzie obronnym w Polsce dyskutowano o obronie od granicy, systemach rakietowych dalekiego zasięgu i wzmocnieniu wschodu kraju. Na flance wschodniej rozmieszczano bataliony NATO."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "niska",
+    "priorContext": "W czerwcu 2017 r. po Strategicznym Przeglądzie Obronnym Polska planowała wzmocnienie obrony, miała już pociski JASSM i rozmawiała o artylerii rakietowej."
+   }
+  ]
+ },
+ "jbt-rosja-nie-podporzadkuje-wschodniej-ukrainy": {
+  "thesis": "Rosja raczej nie zdoła w pełni podporządkować sobie wschodniej Ukrainy.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W czerwcu 2014 r. Poroszenko właśnie objął urząd, trwały walki w Donbasie, a Mariupol odzyskiwano z rąk separatystów. Rosja nie zdecydowała się na otwartą inwazję."
+   },
+   {
+    "prior": 0.86,
+    "priorConfidence": "srednia",
+    "priorContext": "W czerwcu 2014 r. w Donbasie trwały walki, Ukraina miała nowo wybranego prezydenta, a separatyści kontrolowali część obwodów donieckiego i ługańskiego. Rosja trzymała w pobliżu wojska, ale nie wkroczyła jawnie."
+   }
+  ]
+ },
+ "jbt-rosja-nie-zalamie-sie-w-rok": {
+  "thesis": "Rosja nie załamie się w ciągu kilku miesięcy ani roku i wytrzyma ten okres wojny.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2024 Rosja posuwała się w Donbasie, a jednocześnie zmagała się z wysoką inflacją i stopą procentową 21 procent. Niewielu analityków oczekiwało jej załamania w ciągu roku."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja posuwała się w Donbasie, choć zmagała się z wysoką inflacją i stopą procentową 21 procent. Nie było oznak bliskiego załamania, a zapowiadano rozmowy po objęciu urzędu przez Trumpa."
+   }
+  ]
+ },
+ "jbt-rozwoj-chin-koniec-nato-na-wschodzie": {
+  "thesis": "Jeśli rozwój Chin będzie trwał, NATO i dotychczasowa architektura bezpieczeństwa na jego wschodniej flance przestaną istnieć.",
+  "rundy": [
+   {
+    "prior": 0.05,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2024 r. NATO powiększyło się o Finlandię i Szwecję i wzmacniało wschodnią flankę, choć dyskutowano o przesuwaniu uwagi USA ku Chinom."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "NATO przyjęło niedawno Finlandię i Szwecję i wzmacniało wschodnią flankę. Dyskutowano jednak o zwrocie USA ku Azji i skutkach ewentualnej wygranej Trumpa."
+   }
+  ]
+ },
+ "jbt-sankcje-usa-zmusza-europe-do-konsolidacji": {
+  "thesis": "Jeśli Trump nałoży na Europę potężne sankcje ekonomiczne, Europejczycy będą musieli podjąć próbę konsolidacji, aby przetrwać (i rozpoczną negocjacje z Chinami).",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "Trump po wygranych wyborach groził Europie cłami. W UE mówiono o potrzebie jedności, ale Niemcy i Francja były w kryzysie politycznym, a relacje z Chinami napięte."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "W grudniu 2024 r. Trump jako prezydent elekt groził cłami, także wobec UE. Unia była w sporze handlowym z Chinami i miała słabe rządy w Niemczech i Francji."
+   }
+  ]
+ },
+ "jbt-sojusz-usa-japonia-blokuje-koncert-mocarstw": {
+  "thesis": "Dopóki utrzymuje się ścisły sojusz USA z Japonią, koncert mocarstw w Azji nie powstanie.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2014 r. dyskutowano o propozycjach koncertu mocarstw w Azji jako odpowiedzi na wzrost Chin. Sojusz USA z Japonią był zacieśniany, a stosunki Japonii z Chinami napięte."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2014 r. Japonia i USA zacieśniały sojusz wobec sporów z Chinami. Koncepcja azjatyckiego koncertu mocarstw była dyskutowana teoretycznie, bez widoków na realizację."
+   }
+  ]
+ },
+ "jbt-trump-chce-pokoju-rosja-nie": {
+  "thesis": "W 2025 r. Trump będzie za wszelką cenę chciał zakończyć wojnę, a Rosja nie będzie chciała jej kończyć.",
+  "rundy": [
+   {
+    "prior": 0.7,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2024 Trump zapowiadał szybkie zakończenie wojny. Putin deklarował gotowość do rozmów, ale podtrzymywał daleko idące żądania."
+   },
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2024 r. Trump zapowiadał szybkie doprowadzenie do pokoju. Putin stawiał wysokie żądania, a jego wojska posuwały się w Donbasie."
+   }
+  ]
+ },
+ "jbt-trump-nie-zakonczy-wojny-bez-ustepstw": {
+  "thesis": "Trump nie zdoła zakończyć wojny na Ukrainie bez pogodzenia się z żądaniami Rosji, a rosyjski opór będzie pierwszym, na jaki natrafi w polityce zagranicznej.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2024 r. Trump zapowiadał szybkie zakończenie wojny. Putin powtarzał żądania z czerwca 2024 r. dotyczące czterech obwodów i rezygnacji Ukrainy z NATO."
+   },
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W grudniu 2024 r. Trump obiecywał szybki koniec wojny. Putin podtrzymywał żądania terytorialne i neutralności Ukrainy."
+   }
+  ]
+ },
+ "jbt-trump-sankcje-za-incydenty-na-baltyku": {
+  "thesis": "W 2025 r. Trump będzie chciał wykorzystać kolejne incydenty na Bałtyku jako pretekst do wzmocnienia presji sankcyjnej na Rosję i wynegocjowania pokoju; dojdzie też do próby zamknięcia Bałtyku dla rosyjskiego handlu.",
+  "rundy": [
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2024 r. na Bałtyku doszło do kolejnych uszkodzeń kabli, a NATO i państwa regionu rozważały kontrole floty cieni. Trump zapowiadał szybkie porozumienie z Rosją, a swoboda żeglugi w cieśninach wynika z prawa morskiego."
+   },
+   {
+    "prior": 0.05,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2024 r. po uszkodzeniach kabli na Bałtyku rosło zainteresowanie flotą cieni. Trump przed objęciem urzędu zapowiadał szybkie zakończenie wojny, nie przedstawiając szczegółów."
+   }
+  ]
+ },
+ "jbt-usa-niszczyciele-wzdluz-spratly": {
+  "thesis": "Niebawem wzdłuż archipelagu Spratly przepłyną w kolejnej operacji dwa amerykańskie niszczyciele rakietowe.",
+  "rundy": [
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec października 2015 r. niszczyciel USS Lassen przepłynął w pobliżu sztucznych wysp na Spratly. Władze USA zapowiadały kolejne takie operacje."
+   },
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "W październiku 2015 roku niszczyciel USS Lassen przepłynął w pobliżu sztucznej wyspy w archipelagu Spratly. Amerykanie zapowiadali kolejne takie operacje, nie ujawniając ich szczegółów."
+   }
+  ]
+ },
+ "jbt-usa-straz-przybrzezna-poza-spornym-akwenem": {
+  "thesis": "Amerykańska straż przybrzeżna nie dopłynie na sporny akwen Morza Południowochińskiego, bo to dla niej za daleko.",
+  "rundy": [
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "W połowie 2015 r. narastał spór o chińskie sztuczne wyspy, a w USA rozważano patrole w ich pobliżu, głównie siłami marynarki. Amerykańska straż przybrzeżna miała jednostki zdolne do dalekich rejsów i prowadziła współpracę w Azji."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2015 r. Chiny budowały sztuczne wyspy i używały straży przybrzeżnej na spornych wodach. Amerykańska obecność opierała się głównie na marynarce wojennej."
+   }
+  ]
+ },
+ "jbt-wiecej-rosyjskich-dzialan-hybrydowych-2025": {
+  "thesis": "W 2025 r. Rosja znacząco nasili działania hybrydowe, m.in. wobec Polski.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2024 r. w Europie, w tym w Polsce, notowano coraz więcej aktów sabotażu, podpaleń i ataków cybernetycznych przypisywanych Rosji."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2024 r. w Europie mnożyły się akty sabotażu i cyberataki przypisywane Rosji, trwała też presja na granicy z Białorusią. W 2025 r. Polskę czekały wybory prezydenckie."
+   }
+  ]
+ },
+ "jbt-wojna-na-ukrainie-rozstrzygnie-sie-2025": {
+  "thesis": "W 2025 r. wojna na Ukrainie się rozstrzygnie, a wcześniej dojdzie do eskalacji.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po wygranej Trumpa oczekiwano rozmów w 2025 r., ale stanowiska Rosji i Ukrainy były bardzo odległe. Niedawno doszło do eskalacji z użyciem rakiet dalekiego zasięgu."
+   },
+   {
+    "prior": 0.07,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po wyborze Trumpa oczekiwano prób mediacji w 2025 r. Wcześniej doszło do eskalacji: wojska z Korei Północnej i użycie rakiet dalekiego zasięgu."
+   }
+  ]
+ },
+ "jbt-xi-poprowadzi-chiny-przez-konfrontacje": {
+  "thesis": "Xi Jinping będzie kierował Chinami w okresie konfrontacji z USA o kontrolę nad światowym kapitalizmem.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "Xi Jinping zaczął w 2023 r. trzecią kadencję i nie wyznaczył następcy, a rywalizacja z USA się zaostrzała."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "Xi Jinping rozpoczął w 2023 roku trzecią kadencję i nie miał widocznego następcy. Rywalizacja handlowa i technologiczna z USA trwała od lat."
+   }
+  ]
  }
 }
