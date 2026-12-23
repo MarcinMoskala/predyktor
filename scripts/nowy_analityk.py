@@ -30,6 +30,7 @@ import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -587,6 +588,10 @@ def sprawdz_osobe(oid):
     zrodla = b.load_index()
     st = {}
     st_pliki = sorted((AN / "wypowiedzi" / oid).glob("*.json"))
+    pr = (load(AN / "predykcje" / f"{oid}.json") or {"predictions": []})["predictions"]
+    uz = [s for p in pr for s in p["statementIds"]]
+    wycofane = {**load(AN / "predykcje/nie-prognoza.json", {}), **load(AN / "predykcje/nie-ten-mowca.json", {})}
+    na_stronie = set(uz) - set(wycofane)  # reszta wypowiedzi czeka na ocenę i nie jest publikowana
     for f in st_pliki:
         r = load(f)
         if r.get("person") != oid or r.get("sourceId") != f.stem:
@@ -598,6 +603,8 @@ def sprawdz_osobe(oid):
         for i, s in enumerate(r["statements"]):
             sid = f"{f.stem}--{i}"
             st[sid] = s
+            if sid not in na_stronie:
+                continue
             c = kon["contexts"].get(sid)
             if not c:
                 e.append(f"{sid}: brak kontekstu cytatu (uruchom krok dane)")
@@ -605,25 +612,31 @@ def sprawdz_osobe(oid):
                 e.append(f"{sid}: cytatu nie ma w zapisanym kontekście")
             elif sum(len(c[k].split()) for k in ("before", "paragraph", "after")) > 1200:
                 e.append(f"{sid}: kontekst dłuższy niż 1200 słów (nie publikujemy całych tekstów)")
-    pr = (load(AN / "predykcje" / f"{oid}.json") or {"predictions": []})["predictions"]
-    uz = [s for p in pr for s in p["statementIds"]]
     e += [f"predykcja odwołuje się do nieznanej wypowiedzi {s}" for s in uz if s not in st]
-    e += [f"wypowiedź {s} nie należy do dokładnie jednej predykcji" for s in st if uz.count(s) != 1]
+    e += [f"wypowiedź {s} należy do {n} predykcji naraz" for s, n in Counter(uz).items() if n > 1]
     if not pr:
         e.append("brak predykcji")
     if len(st_pliki) < MIN_MATERIALOW:
         e.append(f"za mało materiałów: {len(st_pliki)}, potrzeba co najmniej {MIN_MATERIALOW} (uruchom z większym --materialow albo dopisz adresy w korpus/{oid}/materialy.json)")
-    ocs = (load(AN / "predykcje/slepe" / f"{oid}.json") or {"oceny": {}})["oceny"]
+    slepe = {"oceny": {}, "kontrola": []}  # każde pogłębienie ma własny plik ślepych ocen
+    for f in sorted((AN / "predykcje/slepe").glob("*.json")):
+        x = load(f)
+        moje = {i: o for i, o in x["oceny"].items() if o.get("person") == oid or f.stem == oid}
+        if moje and not f.stem.startswith("ksiazka-"):
+            slepe["oceny"].update(moje)
+            slepe["kontrola"] += x.get("kontrola") or []
+    ocs = slepe["oceny"]
+    cudze = {p["id"] for f in (AN / "predykcje").glob("*.json") if f.stem != oid and f.stem in {o["id"] for o in b.PEOPLE} for p in load(f)["predictions"]}
     for p in pr:
-        if not p["id"].startswith(oid + "-"):
-            e.append(f"{p['id']}: id musi zaczynać się od {oid}-")
+        if p["id"] in cudze:
+            e.append(f"{p['id']}: to id ma już prognoza innej osoby")
         o = ocs.get(p["id"])
         e += [f"{p['id']}: {x}" for x in (bledy_oceny(o, b) if o else ["brak ślepej oceny"])]
     e += [f"ocena nieistniejącej predykcji {i}" for i in ocs if i not in {p["id"] for p in pr}]
     sz = load(AN / "predykcje/szanse" / f"{oid}.json", {})
     e += [f"{i}: brak szansy oszacowanej bez znajomości wyniku (krok szanse)" for i, o in ocs.items()
           if o.get("outcome") != "nierozstrzygalna" and len(sz.get(i, {}).get("rundy", [])) < szanse.RUNDY]
-    k = zgodnosc(load(AN / "predykcje/slepe" / f"{oid}.json", {}))
+    k = zgodnosc(slepe)
     if not k or k["n"] < 4:
         e.append("za mało tez kontrolnych w ślepej ocenie (co najmniej 4)")
     elif k["odwrotna"] > 0.2 * k["n"]:
@@ -659,13 +672,18 @@ def krok_pr(w):
     if not ai.dostepny("gh"):
         sys.exit("Do wysłania pull requesta potrzebny jest GitHub CLI: https://cli.github.com (potem `gh auth login`).")
     galaz = f"analityk/{w.id}"
-    pliki = [str(p.relative_to(ROOT)) for p in w.pliki()]
+    zmienione = git("-c", "core.quotepath=false", "status", "--porcelain", "-uall", "--", "lib/analiza", capture_output=True).stdout.splitlines()
+    pliki = [l[3:].split(" -> ")[-1].strip('"') for l in zmienione]
+    if not pliki:
+        sys.exit("Nie ma nowych wyników do wysłania.")
+    nowy = subprocess.run(["git", "cat-file", "-e", f"HEAD:lib/analiza/predykcje/{w.id}.json"], cwd=ROOT, capture_output=True).returncode != 0
+    tytul = f"{'Nowy analityk' if nowy else 'Dalsza analiza'}: {w.nazwa}"
     print(raport(w), "\nDo pull requesta trafią tylko:", *(f"  {p}" for p in pliki), sep="\n")
     if not zgoda(w, f"Utworzyć gałąź {galaz} i publiczny pull request do {REPO}?"):
         sys.exit("Nic nie wysłano.")
     git("switch", "-C", galaz)
     git("add", "--", *pliki)
-    git("commit", "-m", f"Nowy analityk: {w.nazwa}", "--", *pliki)
+    git("commit", "-m", tytul, "--", *pliki)
     prawo = subprocess.run(["gh", "repo", "view", REPO, "--json", "viewerPermission", "-q", ".viewerPermission"], capture_output=True, text=True).stdout.strip()
     zdalne, glowa = "origin", galaz
     if prawo not in ("ADMIN", "MAINTAIN", "WRITE"):
@@ -674,10 +692,10 @@ def krok_pr(w):
         login = subprocess.run(["gh", "api", "user", "-q", ".login"], capture_output=True, text=True, check=True).stdout.strip()
         zdalne, glowa = "fork", f"{login}:{galaz}"
     git("push", "-u", zdalne, galaz)
-    tresc = (f"Nowy analityk: **{w.nazwa}**\n\n{raport(w)}\n\n"
+    tresc = (f"{tytul}\n\n{raport(w)}\n\n"
              f"- Silnik: {w.a.silnik}\n- Dobór materiałów: {'własna lista' if w.a.lista else 'wyszukane automatycznie, niezależnie od trafności'}\n"
              "- [ ] Sprawdziłem(-am), że to właściwa osoba i jej własne wypowiedzi\n- [ ] Przejrzałem(-am) kilka losowych ocen i ich źródła\n")
-    subprocess.run(["gh", "pr", "create", "--repo", REPO, "--base", "main", "--head", glowa, "--title", f"Nowy analityk: {w.nazwa}", "--body", tresc], cwd=ROOT, check=True)
+    subprocess.run(["gh", "pr", "create", "--repo", REPO, "--base", "main", "--head", glowa, "--title", tytul, "--body", tresc], cwd=ROOT, check=True)
 
 
 def main():

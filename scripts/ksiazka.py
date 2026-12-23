@@ -25,6 +25,7 @@ import random
 import re
 import sys
 import threading
+import urllib.parse
 import zipfile
 from pathlib import Path
 
@@ -98,19 +99,19 @@ def krok_tekst(k):
         pliki[re.search(r'\bid="([^"]+)"', t)[1]] = re.search(r'\bhref="([^"]+)"', t)[1]
     baza = opf.rsplit("/", 1)[0] + "/" if "/" in opf else ""
     czysc = lambda t: " ".join(html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br\s*/?>", " ", t))).replace("\xad", "").split())
-    out = []
-    for rid in re.findall(r'<itemref\b[^>]*idref="([^"]+)"', o):
-        m = re.search(k.meta["rozdzialy"], pliki[rid])
-        if not m:
+    out, wzor = [], k.meta.get("rozdzialy")
+    for nr_pliku, rid in enumerate(re.findall(r'<itemref\b[^>]*idref="([^"]+)"', o), 1):
+        m = re.search(wzor, pliki[rid]) if wzor else None
+        if wzor and not m:
             continue
-        nr, roz, sek, pod, n = m[1], "", "", "", 0
-        t = zf.read(baza + pliki[rid]).decode("utf-8").split("<body", 1)[1]
+        nr, roz, sek, pod, n = m[1] if wzor else f"{nr_pliku:02d}", "", "", "", 0
+        t = zf.read(baza + urllib.parse.unquote(pliki[rid])).decode("utf-8").split("<body", 1)[-1]
         t = re.sub(r'<a\b[^>]*_idEndnoteLink[^>]*>.*?</a>', "", t, flags=re.S)  # odsyłacze do przypisów
         for tag, tresc in re.findall(r"<(h[1-6]|p|li)\b[^>]*>(.*?)</\1>", t, flags=re.S):
             x = czysc(tresc)
             if not x:
                 continue
-            if tag == "h3":
+            if tag == "h3" or (not wzor and tag[0] == "h" and not roz):  # bez wzorca rozdziałem jest pierwszy nagłówek pliku
                 roz = x
             elif tag == "h4":
                 sek, pod = x, ""
@@ -567,11 +568,11 @@ def krok_scal(k):
             sc.append({"id": s["id"], "opis": s["opis"], "predykcje": ids})
     gotowe = {s for p in g["predykcje"] if pid(p["id"]) in znane for s in p["statementIds"]}  # reszta zostaje pustym miejscem, by numery się nie zmieniły
     save(AN / "wypowiedzi" / k.osoba / f"{k.sid}.json", {
-        "sourceId": k.sid, "kind": "book", "person": k.osoba, "speakerShare": 1, "notes": k.meta.get("uwagi", ""), "model": "codex:" + k.a.model,
+        "sourceId": k.sid, "kind": "book", "person": k.osoba, "speakerShare": 1, "notes": k.meta.get("uwagi", ""), "model": ("codex" if k.a.silnik == "codex" else "claude") + ":" + (k.a.model or ""),
         "statements": [{**{x: s.get(x) for x in ("quote", "claim", "topic", "type", "horizon", "certainty", "certaintyWords", "clarity", "paragraphs")}, "time": None,
                         "chapter": s["rozdzial"], "section": s["sekcja"]} if rid in gotowe else {"czeka": True} for rid, s in st.items()]})
     save(AN / "predykcje/ksiazki" / f"{k.id}.json", {"person": k.osoba, "book": k.id, "predictions": preds, "scenariusze": sc})
-    save(AN / "predykcje/slepe" / f"ksiazka-{k.id}.json", {"oceniajacy": "codex", "data": DZIS, "kontrola": load(k.d / "ocena.json")["kontrola"], "oceny": oceny})
+    save(AN / "predykcje/slepe" / f"ksiazka-{k.id}.json", {"oceniajacy": "codex" if k.a.silnik == "codex" else "claude", "data": DZIS, "kontrola": load(k.d / "ocena.json")["kontrola"], "oceny": oceny})
     uz = {p for i in gotowe for p in st[i]["paragraphs"]}
     slow = sum(ile_slow(p["tekst"]) for p in ak.values())
     save(AN / "ksiazki" / f"{k.id}.json", {**k.meta, "akapitow": len(ak), "slow": slow, "czeka": len(brak)})

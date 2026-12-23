@@ -55,11 +55,11 @@ export default function Page() {
       )}
       <aside className="pk-open">
         <div>
-          <strong>Brakuje kogoś w rankingu?</strong>
-          <p>Predyktor to publiczny projekt otwartoźródłowy. Każdy może sprawdzić dane i metodę, a także dodać kolejnego analityka jednym poleceniem, na własnej subskrypcji Claude lub ChatGPT.</p>
+          <strong>Brakuje kogoś w rankingu albo nie ufasz ocenie?</strong>
+          <p>Predyktor to publiczny projekt otwartoźródłowy. Na własnej subskrypcji Claude lub ChatGPT możesz zacząć albo pogłębić analizę wybranej osoby, także z jednego źródła, i sprawdzić, czy nasza jest dobrze zrobiona.</p>
         </div>
         <span className="pk-actions">
-          <Link className="pk-btn solid" href="/wspoltworz">Dodaj analityka</Link>
+          <Link className="pk-btn solid" href="/wspoltworz">Zobacz instrukcję</Link>
           <a className="pk-btn" href={REPO} target="_blank" rel="noreferrer">GitHub</a>
         </span>
       </aside>

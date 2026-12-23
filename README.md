@@ -10,14 +10,25 @@ Predyktor zbiera prognozy analityków z artykułów i filmów, rozlicza je fakta
 
 To publiczny projekt otwartoźródłowy. Kod, dane, zasady i uzasadnienie każdej oceny są w tym repozytorium.
 
-## Dodaj swojego analityka
+## Zbadaj analityka albo sprawdź analizę
 
-Brakuje kogoś? Dodasz go jednym poleceniem, na własnej subskrypcji Claude albo ChatGPT, bez klucza API:
+Dwa skrypty, oba na Twojej subskrypcji Claude albo ChatGPT, bez klucza API:
 
 ```bash
 git clone https://github.com/MarcinMoskala/predyktor.git
 cd predyktor
-python3 scripts/nowy_analityk.py "Imię Nazwisko"
+
+# 1. Zacznij albo pogłęb analizę (ta sama komenda dla nowej osoby i dla kogoś z rankingu)
+python3 scripts/badaj.py "Imię Nazwisko"
+python3 scripts/badaj.py "Imię Nazwisko" --zrodlo https://www.youtube.com/@kanal   # tylko ten kanał, blog, artykuł, lista linków albo książka .epub
+
+# 2. Sprawdź, czy zrobiono ją dobrze, i pogłęb wnioski
+python3 scripts/zweryfikuj.py "Imię Nazwisko" --raport       # co już sprawdzono; nie zużywa subskrypcji
+python3 scripts/zweryfikuj.py "Imię Nazwisko" --probka 30    # ile błędów jest w losowej próbie; niczego nie zmienia
+python3 scripts/zweryfikuj.py "Imię Nazwisko"                # pełne sprawdzenie, poprawki i wnioski
+
+# 3. Wyślij wynik jako pull request
+python3 scripts/badaj.py "Imię Nazwisko" --wyslij
 ```
 
 Potrzebujesz Pythona 3.10+ i jednego z dwóch narzędzi, zalogowanego do Twojej subskrypcji:
@@ -29,15 +40,7 @@ Potrzebujesz Pythona 3.10+ i jednego z dwóch narzędzi, zalogowanego do Twojej 
 
 Do filmów z YouTube przyda się [yt-dlp](https://github.com/yt-dlp/yt-dlp) i Node.js, a do wysłania pull requesta [GitHub CLI](https://cli.github.com).
 
-Skrypt znajdzie materiały, przeczyta je w całości, wypisze prognozy z dosłownymi cytatami, oceni je na ślepo i pokaże wynik. Możesz go przerwać w każdej chwili: to samo polecenie podejmie pracę tam, gdzie się skończyła, także po wyczerpaniu limitu. Gdy wynik Ci się spodoba:
-
-```bash
-python3 scripts/nowy_analityk.py "Imię Nazwisko" --krok pr
-```
-
-Wyśle to pull request z samymi plikami Twojego analityka. Po przejrzeniu pojawi się on w rankingu. Szczegóły i opcje są w [CONTRIBUTING.md](CONTRIBUTING.md).
-
-**Nie chcesz nic instalować?** [Zaproponuj analityka](https://github.com/MarcinMoskala/predyktor/issues/new/choose) albo kliknij „Kwestionuję ocenę” przy dowolnej predykcji na stronie.
+Oba skrypty możesz przerwać w każdej chwili: to samo polecenie podejmie pracę tam, gdzie się skończyła, także po wyczerpaniu limitu. Instrukcja krok po kroku jest na [stronie](https://marcinmoskala.com/predyktor/wspoltworz), a szczegóły w [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Jak oceniamy
 
@@ -66,7 +69,7 @@ Strona działa pod adresem [localhost:3000](http://localhost:3000). Dane buduje 
 | `lib/analiza/` | wypowiedzi, predykcje, ślepe oceny i ich źródła |
 | `lib/dane/predyktor.json` | gotowy zbiór danych, z którego korzysta strona |
 | `korpus/` | indeks materiałów; pełne teksty nie są publikowane |
-| `scripts/` | potok analizy (`nowy_analityk.py` – kolejne osoby, `ksiazka.py` – całe książki) |
+| `scripts/` | `badaj.py` – zacznij lub pogłęb analizę, `zweryfikuj.py` – sprawdź ją i wyciągnij wnioski; reszta to kroki, z których te dwa korzystają |
 
 ## Licencja
 

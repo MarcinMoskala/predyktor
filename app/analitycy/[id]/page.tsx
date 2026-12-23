@@ -6,6 +6,7 @@ import CoAnalizujemy from "@/components/CoAnalizujemy";
 import KartaZrodla from "@/components/KartaZrodla";
 import PredykcjeZRozkladem from "@/components/PredykcjeZRozkladem";
 import ProfilPrognoz from "@/components/ProfilPrognoz";
+import Wnioski from "@/components/Wnioski";
 
 type Props = { params: Promise<{ id: string }> };
 export const generateStaticParams = () => analysts.map(a => ({ id: a.id }));
@@ -44,6 +45,7 @@ export default async function Page({ params }: Props) {
       )}
 
       {!a.pending && <ProfilPrognoz a={a} />}
+      {!a.pending && <Wnioski a={a} />}
 
       <PredykcjeZRozkladem a={analystSubject(a)} />
     </div>

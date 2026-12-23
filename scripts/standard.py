@@ -18,7 +18,8 @@ ROOT = Path(__file__).resolve().parents[1]
 AN = ROOT / "lib/analiza"
 PROGNOZ, PROGNOZ_MAX, WIEK_DNI = 200, 10, 182
 OKRESY = [("do 2018", "0000", "2018"), ("2019–2021", "2019", "2021"), ("2022–2023", "2022", "2023"), ("od 2024", "2024", "9999")]
-PREFIKS = {"krzysztof-wojczal": "kws", "jacek-bartosiak": "jbs", "jakub-dymek": "jds", "pawel-jezowski": "pjs", "jaroslaw-wolski": "jws", "wojciech-szewko": "wss", "marek-budzisz": "mbs", "leszek-sykulski": "lss"}
+PREFIKS = {"krzysztof-wojczal": "kws", "jacek-bartosiak": "jbs", "jakub-dymek": "jds", "pawel-jezowski": "pjs", "jaroslaw-wolski": "jws", "wojciech-szewko": "wss", "marek-budzisz": "mbs", "leszek-sykulski": "lss",
+           "bartlomiej-radziejewski": "brs", "witold-jurasz": "wjs", "stanislaw-koziej": "sks"}
 
 
 def load(p, default=None):

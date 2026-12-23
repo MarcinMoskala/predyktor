@@ -24,7 +24,8 @@ AN, KORPUS = ROOT / "lib/analiza", ROOT / "korpus"
 KAT = AN / "rejestr"
 MATERIALY, POWTORKI, KONTROLE = KAT / "materialy.jsonl", KAT / "powtorki.json", KAT / "kontrole.json"
 RODZAJE = {"fakty": "kontrola, czy ocena opiera się na faktach", "kontekst": "ocena z pełnym kontekstem wypowiedzi",
-           "ponowna-ocena": "druga ślepa ocena", "rozstrzygniecie": "rozstrzygnięcie rozbieżnych ocen", "mowca": "kontrola, kto mówi"}
+           "ponowna-ocena": "druga ślepa ocena", "rozstrzygniecie": "rozstrzygnięcie rozbieżnych ocen", "mowca": "kontrola, kto mówi",
+           "wiernosc": "porównanie tezy z wypowiedzią"}
 PROG_POWTORKI = 0.5  # taka część trójek słów krótszego nagrania musi się powtórzyć w dłuższym
 
 
@@ -109,6 +110,8 @@ def powtorki():
     czytane = {f.stem for f in (AN / "wypowiedzi").glob("*/*.json")}
     for b in [b for b, v in out.items() if b in czytane and v["wzor"] not in czytane]:  # wzorem jest nagranie już przeczytane
         out[out[b]["wzor"]] = {"wzor": b, "zgodnosc": out.pop(b)["zgodnosc"]}
+    lokalne = {f.stem for f in (KORPUS / "youtube").glob("*/txt/*.txt")}
+    out |= {b: v for b, v in load(POWTORKI, {}).items() if b not in lokalne}  # nagrań, których tu nie ma, nie da się porównać, więc zostaje wcześniejszy zapis
     zapisz(POWTORKI, json.dumps(dict(sorted(out.items())), ensure_ascii=False, indent=1) + "\n")
     return out
 

@@ -96,8 +96,10 @@ export interface CoverageRow {
 /** Spis znanych materiałów: ile ich jest, ile przeczytano, a ile (`partial`) znamy tylko z fragmentu. */
 export interface KnownList { what: "nagrania" | "teksty"; name: string; outlet: string | null; date: string; known: number; read: number; partial?: number; note?: string }
 export interface Coverage { rows: CoverageRow[]; known: KnownList[]; /** materiały pomijanego typu, które zostały w wyniku */ exceptions: number }
+/** Wzorzec w prognozach jednej osoby: `support` i `against` to identyfikatory prognoz, które go potwierdzają i które mu przeczą. */
+export interface Insight { title: string; text: string; kind: "mocna-strona" | "powtarzany-blad" | "warunek"; support: string[]; against: string[]; date: string }
 export interface Analyst { id: string; name: string; bio: string; /** Jak wybrano materiały i na co uważać. */ scope?: string;
-  /** Czego nie oceniamy: typy materiałów i powód braków z danych lat. */ outside?: { types: string; periods?: string }; coverage: Coverage; /** Predykcje jeszcze bez oceny – nie wchodzą do wyników. */ pending: number; metrics: Metrics }
+  /** Czego nie oceniamy: typy materiałów i powód braków z danych lat. */ outside?: { types: string; periods?: string }; coverage: Coverage; insights: Insight[]; /** Predykcje jeszcze bez oceny – nie wchodzą do wyników. */ pending: number; metrics: Metrics }
 export interface Book {
   id: string; person: string; title: string; subtitle: string | null; author: string; publisher: string; isbn: string;
   date: string; released: string | null; url: string; dateNote: string | null; frame: string | null;

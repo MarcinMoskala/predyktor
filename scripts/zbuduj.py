@@ -249,6 +249,19 @@ def jest_artykul(r):
     return bool(r.get("file")) and (CORPUS / r["file"]).exists()
 
 
+def wnioski(osoba, predictions):
+    """Wzorce znalezione przez zweryfikuj.py. Przykład, którego ocena się zmieniła, odpada, a wniosek bez dość przykładów znika."""
+    d, P = load_json(AN / "wnioski" / f"{osoba}.json"), {p["id"]: p["outcome"] for p in predictions}
+    if not d:
+        return []
+    out = []
+    for w in d["wnioski"]:
+        za, przeciw = ([i for i in w[k] if P.get(i) == d["oceny"][i]] for k in ("za", "przeciw"))
+        if len(za) >= MIN_PRZYKLADOW_WNIOSKU and len(przeciw) <= PRZECIW_NA_ZA[w["rodzaj"]] * len(za):
+            out.append({"title": w["tytul"], "text": w["opis"], "kind": w["rodzaj"], "support": za, "against": przeciw, "date": d["data"]})
+    return out
+
+
 def zapisz_spory(predictions):
     """Obrona, zarzut i odpowiedź do każdego rozstrzygnięcia; osobny plik, bo potrzebuje go tylko strona predykcji.
     Spór dotyczy konkretnego brzmienia i oceny: gdy któreś się zmieni, znika, dopóki nie powstanie nowy."""
@@ -599,6 +612,7 @@ def build():
     outlets = glowne_zrodla(predictions, statements, sources, materialy, analysts, ksiazki)
     znane = spis.odswiez(sources)
     for a in analysts:
+        a["insights"] = wnioski(a["id"], predictions)
         a["coverage"] = pokrycie(a["id"], predictions, statements, sources, materialy, znane)
 
     for src in sources.values():
@@ -885,6 +899,9 @@ DOMAINS = {
     "gospodarka": "Gospodarka, energia i finanse", "inne": "Technologia, społeczeństwo i inne",
 }
 MIN_N = 8  # poniżej tylu ocenionych predykcji nie wyciągamy wniosków o dziedzinie
+MIN_PRZYKLADOW_WNIOSKU = 4  # tyle prognoz musi potwierdzać wniosek
+# Ile przeczących przykładów wolno na jeden potwierdzający. Trafień jest u wszystkich znacznie więcej niż pudeł, więc mocna strona wymaga więcej.
+PRZECIW_NA_ZA = {"mocna-strona": 1 / 3, "warunek": 1 / 3, "powtarzany-blad": 1 / 2}
 
 
 def group_summary(preds, seed):

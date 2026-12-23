@@ -72,7 +72,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
       <main key={path}>{children}</main>
       <KomentarzeHost />
       <footer className="pk-foot">Predyktor · ocena prognoz analityków geopolitycznych · wszystkie oceny dotyczą wypowiedzi, nie osób.
-        <br />Projekt otwartoźródłowy: <a href={REPO} target="_blank" rel="noreferrer">kod, dane i oceny na GitHubie</a> · <Link href="/wspoltworz">dodaj analityka</Link></footer>
+        <br />Projekt otwartoźródłowy: <a href={REPO} target="_blank" rel="noreferrer">kod, dane i oceny na GitHubie</a> · <Link href="/wspoltworz">zbadaj analityka</Link></footer>
       <dialog ref={dialog} className="searchDialog" onClick={e => { if (e.target === dialog.current) dialog.current?.close(); }}>
         <div className="dialogTitle">
           <Search size={19} />

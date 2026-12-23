@@ -524,3 +524,24 @@
 .pk-tl-book mark { background: #fbe9a8; color: var(--ink); padding: 1px 2px; border-radius: 3px; }
 .pk-profile h1 .pk-chip { letter-spacing: 0; vertical-align: middle; font-weight: 500; }
 .pk-czesciowy { margin: 0 0 16px; }
+
+/* Wnioski na stronie analityka */
+.pk-wnioski-lista { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; margin-top: 16px; align-items: start; }
+.pk-wniosek .pk-h3 { margin: 10px 0 6px; font-size: 15.5px; line-height: 1.35; }
+.pk-wniosek.mocna-strona .pk-chip { background: #ecf6f0; }
+.pk-wniosek.powtarzany-blad .pk-chip { background: #fbefe1; }
+.pk-wniosek details { margin-top: 12px; }
+.pk-wniosek summary { cursor: pointer; color: var(--teal); font-weight: 600; font-size: 13px; }
+.pk-wniosek details ul { padding-left: 18px; margin: 4px 0 0; }
+.pk-wniosek details li { margin: 6px 0; font-size: 13.5px; line-height: 1.45; }
+.pk-wniosek details small { color: var(--muted); white-space: nowrap; }
+
+/* Instrukcja na „Współtwórz” */
+.pk-krok { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; margin-top: 34px; padding-top: 4px; border-top: 1px solid var(--line); }
+.pk-krok { scroll-margin-top: 64px; }
+.pk-krok .pk-h2 { margin: 22px 0 6px; }
+.pk-krok .pk-code { margin: 10px 0; }
+.pk-opcje { max-width: 820px; margin: 6px 0 10px; }
+.pk-opcje td:first-child { white-space: nowrap; }
+.pk-opcje code, .pk-text code { font: 12.5px var(--mono); background: #edf3f3; border-radius: 5px; padding: 1px 5px; }
+@media (max-width: 620px) { .pk-opcje td:first-child { white-space: normal; overflow-wrap: anywhere; } }
