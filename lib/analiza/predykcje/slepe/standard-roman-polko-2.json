@@ -1,0 +1,43 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [],
+ "oceny": {
+  "pot-presja-migracyjna-lukaszenki-sie-zalamie": {
+   "person": "roman-polko",
+   "thesis": "Strategia Łukaszenki polegająca na wywieraniu presji na granicę z Polską za pomocą migrantów załamie się.",
+   "outcome": "chybiona",
+   "outcomeNote": "Ostry kryzys z jesieni 2021 r. wygasł, ale presja nie ustała: w 2024 i 2025 r. notowano po niemal 30 tys. prób nielegalnego przekroczenia granicy z Białorusi. Gwałtowny spadek przyszedł dopiero w 2026 r. (ok. 235 prób w pierwszym półroczu), ponad cztery lata po zapowiedzi.",
+   "outcomeDate": "2025",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Attempted illegal border crossings from Belarus to Poland down over 98% this year",
+     "url": "https://notesfrompoland.com/2026/07/20/attempted-illegal-border-crossings-from-belarus-to-poland-down-98-this-year/"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "niska",
+   "priorContext": "W listopadzie 2021 r. kryzys pod Kuźnicą był w szczytowej fazie; UE naciskała na linie lotnicze i państwa pochodzenia migrantów, ale nie było wiadomo, jak długo Mińsk będzie utrzymywał presję.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Prób nielegalnego przekroczenia granicy z Białorusi było w 2021 r. niemal 40 tys., w 2024 i 2025 r. po niemal 30 tys., a w pierwszym półroczu 2026 r. ok. 235 wobec ok. 15,5 tys. rok wcześniej.",
+      "data": "2026-07-20",
+      "url": "https://notesfrompoland.com/2026/07/20/attempted-illegal-border-crossings-from-belarus-to-poland-down-98-this-year/",
+      "title": "Attempted illegal border crossings from Belarus to Poland down over 98% this year"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał brak kolejnych ataków przez krótki czas za znak, że coś w strategii pękło; próby przekraczania granicy trwały jednak latami."
+    }
+   }
+  }
+ }
+}

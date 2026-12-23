@@ -1,0 +1,126 @@
+{
+ "sourceId": "5f2194916634436ee938",
+ "kind": "article",
+ "person": "roman-polko",
+ "speakerShare": 0.6,
+ "notes": "Artykuł z cytatami; jedna wypowiedź to cytat Bidena, pominięty.",
+ "statements": [
+  {
+   "quote": "Te rozmowy w mojej ocenie do niczego nie doprowadzą",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Zapowiedziane spotkanie prezydenta USA z prezydentem Rosji do niczego nie doprowadzi.",
+   "topic": "trump-putin-rozmowy",
+   "type": "prognoza",
+   "horizon": "spotkanie w sierpniu 2025",
+   "certainty": "wysoka",
+   "certaintyWords": "„w mojej ocenie do niczego nie doprowadzą”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "rozmowy Trump–Putin"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "można sprawdzić efekty spotkania"
+    ],
+    "termin": [
+     true,
+     "najbliższe spotkanie"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczny brak efektu"
+    ]
+   }
+  },
+  {
+   "quote": "Prezydent Trump de facto wyjął Putina z izolacji i prowadzi z nim jakieś rozmowy, negocjacje, tak jakby wierzył w to, że Putin będzie przestrzegał jakichkolwiek podpisanych umów",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Putin nie będzie przestrzegał żadnych podpisanych z nim umów.",
+   "topic": "putin-umowy",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„tak jakby wierzył w to, że Putin będzie przestrzegał”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Putin i umowy"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "da się sprawdzić po zawarciu umowy"
+    ],
+    "termin": [
+     false,
+     "brak okna"
+    ],
+    "kierunek": [
+     true,
+     "zaprzeczenie, że będzie przestrzegał"
+    ]
+   }
+  },
+  {
+   "quote": "za wszystkimi umowami i uzgodnieniami z Rosją \"musi stać siła\", bo w przeciwnym razie \"to będą kolejne porozumienia mińskie, takie, które w istocie doprowadziły do pełnoskalowej agresji po 2014 roku\"",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Porozumienia z Rosją niepoparte siłą skończą się jak porozumienia mińskie, czyli doprowadzą do kolejnej agresji.",
+   "topic": "porozumienie-bez-sily",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "„w przeciwnym razie to będą”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "porozumienia z Rosją"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "da się sprawdzić, czy nastąpiła nowa agresja"
+    ],
+    "termin": [
+     false,
+     "brak okna"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczny skutek warunkowy"
+    ]
+   }
+  },
+  {
+   "quote": "Chociaż profesorowi Sławomirowi Cenckiewiczowi trudno będzie przekonać do siebie ludzi, których zraził swoimi dość mocnymi opiniami, które z integrowaniem wokół jednego celu, wspólnej misji, nie miały wiele wspólnego",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Sławomirowi Cenckiewiczowi trudno będzie przekonać do siebie ludzi, których zraził ostrymi opiniami, i uczynić BBN platformą porozumienia z nimi.",
+   "topic": "bbn-cenckiewicz",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„trudno będzie”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Cenckiewicz, BBN"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "„trudno” nie daje mierzalnego wyniku"
+    ],
+    "termin": [
+     false,
+     "brak okna"
+    ],
+    "kierunek": [
+     true,
+     "przewiduje trudności"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

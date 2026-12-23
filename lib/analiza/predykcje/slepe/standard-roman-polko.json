@@ -1,0 +1,2966 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "jbs6-dzialania-ponizej-progu-wobec-baltow-i-polski",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "pos-ukraina-przegra-wojne-w-donbasie": {
+   "person": "roman-polko",
+   "thesis": "Ukraina, nie mając pomysłu na to, co chce osiągnąć, przegra wojnę w Donbasie mimo wygrywanych bitew.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Przed lutym 2022 r. separatyści trzymali około jednej trzeciej Donbasu i Ukraina tych ziem nie odzyskała. W 2026 r. Rosja kontrolowała ponad 99% obwodu ługańskiego, a pod koniec grudnia Ukraina miała 26,3% donieckiego; wojna jednak trwa, a w 2026 r. rosyjskie natarcie w dużej mierze utknęło.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Why the Donbas Matters to Putin So Much",
+     "url": "https://foreignpolicy.com/2025/08/21/donbas-importance-putin-ukraine-russia-war-peace-negotiations/"
+    },
+    {
+     "title": "Russia claims to take full control of Ukraine's Luhansk region",
+     "url": "https://www.aljazeera.com/news/2026/4/1/russia-claims-to-take-full-control-of-ukraines-luhansk-region"
+    },
+    {
+     "title": "Over 650 children to be evacuated from Donetsk Oblast as security situation deteriorates, governor says",
+     "url": "https://kyivindependent.com/over-650-children-to-be-evacuated-from-donetsk-oblast-as-security-situation-deteriorates-governor-says/"
+    },
+    {
+     "title": "On The Front Lines Against Russia, It's Not All Bad News For Ukraine",
+     "url": "https://rferl.org/a/ukraine-russia-frontlines-casualties-winter/33925864.html"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2015 r., po porozumieniu Mińsk II i utracie Debalcewa, odzyskanie Donbasu siłą uchodziło za mało realne, a za najbardziej prawdopodobny uważano zamrożony konflikt.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Przed lutym 2022 r. separatyści zajmowali około jednej trzeciej Donbasu.",
+      "data": "2025-08-21",
+      "url": "https://foreignpolicy.com/2025/08/21/donbas-importance-putin-ukraine-russia-war-peace-negotiations/",
+      "title": "Why the Donbas Matters to Putin So Much"
+     },
+     {
+      "fakt": "Do 1 kwietnia 2026 r. ponad 99% obwodu ługańskiego było od dawna pod kontrolą Rosji, która miała też około trzech czwartych donieckiego.",
+      "data": "2026-04-01",
+      "url": "https://www.aljazeera.com/news/2026/4/1/russia-claims-to-take-full-control-of-ukraines-luhansk-region",
+      "title": "Russia claims to take full control of Ukraine's Luhansk region"
+     },
+     {
+      "fakt": "22 grudnia 2026 r. Ukraina kontrolowała 26,3% obwodu donieckiego.",
+      "data": "2026-12-22",
+      "url": "https://kyivindependent.com/over-650-children-to-be-evacuated-from-donetsk-oblast-as-security-situation-deteriorates-governor-says/",
+      "title": "Over 650 children to be evacuated from Donetsk Oblast as security situation deteriorates, governor says"
+     },
+     {
+      "fakt": "W 2026 r. rosyjskie natarcie w dużej mierze utknęło, a ukraińskie operacje odbiły część terenu.",
+      "data": "2026-12-23",
+      "url": "https://rferl.org/a/ukraine-russia-frontlines-casualties-winter/33925864.html",
+      "title": "On The Front Lines Against Russia, It's Not All Bad News For Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-armia-usa-nie-wejdzie-na-ukraine": {
+   "person": "roman-polko",
+   "thesis": "Armia amerykańska nie wejdzie na Ukrainę.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Armia USA nie weszła na Ukrainę z misją bojową ani inwazją. W lutym 2022 r., przed rosyjską inwazją, Pentagon wycofał stamtąd 160 żołnierzy szkolących Ukraińców, a w sierpniu 2025 r. prezydent Trump zapewnił, że wojska USA nie będą bronić Ukrainy. Wypowiedź nie miała terminu, a wojna trwa.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "More U.S. troops deploying to Europe, Guard leaving Ukraine",
+     "url": "https://www.army.mil/article/254003/more_u_s_troops_deploying_to_europe_guard_leaving_ukraine"
+    },
+    {
+     "title": "Trump offers assurances that US troops won't be sent to help defend Ukraine",
+     "url": "https://www.pbs.org/newshour/politics/trump-offers-assurances-that-us-troops-wont-be-sent-to-help-defend-ukraine"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2015 r. po porozumieniu Mińsk II administracja Obamy wahała się nawet z dostawami broni; wysłania wojsk bojowych nie rozważano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pentagon wycofał z Ukrainy 160 żołnierzy Gwardii Narodowej Florydy, którzy szkolili i doradzali armii ukraińskiej.",
+      "data": "2022-02-15",
+      "url": "https://www.army.mil/article/254003/more_u_s_troops_deploying_to_europe_guard_leaving_ukraine",
+      "title": "More U.S. troops deploying to Europe, Guard leaving Ukraine"
+     },
+     {
+      "fakt": "Trump zapewnił w Fox News, że amerykańscy żołnierze nie będą bronić granicy Ukrainy.",
+      "data": "2025-08-19",
+      "url": "https://www.pbs.org/newshour/politics/trump-offers-assurances-that-us-troops-wont-be-sent-to-help-defend-ukraine",
+      "title": "Trump offers assurances that US troops won't be sent to help defend Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-rosyjska-dywersja-w-polsce": {
+   "person": "roman-polko",
+   "thesis": "Rosja może stać za działaniami dywersyjnymi w Polsce.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W maju 2025 r. polski rząd ogłosił, że pożar centrum handlowego Marywilska 44 z maja 2024 r. był podpaleniem zleconym z Rosji. W listopadzie 2025 r. przypisał rosyjskim służbom także wysadzenie toru kolejowego i zapowiedział zamknięcie ostatniego konsulatu Rosji; Rosja oskarża Polskę o rusofobię.",
+   "outcomeDate": "2025-05-11",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland confirms Russia behind fire that destroyed Warsaw's biggest shopping centre",
+     "url": "https://notesfrompoland.com/2025/05/12/poland-confirms-russia-behind-fire-that-destroyed-warsaws-biggest-shopping-centre/"
+    },
+    {
+     "title": "Poland to close last Russian consulate over 'unprecedented act of sabotage'",
+     "url": "https://www.aljazeera.com/news/2025/11/19/poland-to-close-last-russian-consulate-over-unprecedented-act-of-sabotage"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2015 r., rok po aneksji Krymu i w trakcie wojny w Donbasie, obawiano się rosyjskich działań hybrydowych, ale głośnych aktów dywersji w Polsce nie notowano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 maja 2025 r. premier ogłosił, że pożar centrum Marywilska 44 był operacją koordynowaną z Rosji; część sprawców zatrzymano.",
+      "data": "2025-05-12",
+      "url": "https://notesfrompoland.com/2025/05/12/poland-confirms-russia-behind-fire-that-destroyed-warsaws-biggest-shopping-centre/",
+      "title": "Poland confirms Russia behind fire that destroyed Warsaw's biggest shopping centre"
+     },
+     {
+      "fakt": "Po uszkodzeniu linii kolejowej z Warszawy w stronę Ukrainy Polska obwiniła rosyjskie służby i cofnęła zgodę na działanie konsulatu Rosji w Gdańsku.",
+      "data": "2025-11-19",
+      "url": "https://www.aljazeera.com/news/2025/11/19/poland-to-close-last-russian-consulate-over-unprecedented-act-of-sabotage",
+      "title": "Poland to close last Russian consulate over 'unprecedented act of sabotage'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor mówił, że celem byłoby osłabienie Polski i odciągnięcie jej od spraw zagranicznych; władze wiążą sabotaż z próbą osłabienia wsparcia dla Ukrainy."
+    }
+   }
+  },
+  "pos-sankcje-zmienia-stanowisko-rosji": {
+   "person": "roman-polko",
+   "thesis": "Jeśli Rosja straci odbiorców towarów, a konta jej bogaczy zostaną zablokowane, znacząco wpłynie to z czasem na zmianę jej stanowiska.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunek nie spełnił się w całości: po 2022 r. Europa mocno ograniczyła zakupy, ale Rosja przekierowała eksport ropy do Azji, która w 2024 r. brała 81% jej eksportu ropy. Nie da się więc sprawdzić, jak zachowałaby się Rosja bez odbiorców.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's oil exports have decreased modestly since 2022, shifting toward Asia",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=65885"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2014 r., w czasie zajmowania Krymu, sankcje dopiero rozważano i powszechnie wątpiono, by zmieniły politykę Kremla.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Udział Azji i Oceanii w rosyjskim eksporcie ropy i kondensatu wzrósł z 41% w 2020 r. do 81% w 2024 r.; głównymi odbiorcami były Chiny i Indie.",
+      "data": "2025-08-07",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=65885",
+      "title": "Russia's oil exports have decreased modestly since 2022, shifting toward Asia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-wojska-na-ukrainie-raczej-pod-onz": {
+   "person": "roman-polko",
+   "thesis": "Jeśli jakieś wojska miałyby trafić na Ukrainę, to prędzej pod egidą ONZ niż NATO.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź dotyczy sytuacji, w której na Ukrainę jadą obce wojska. Do grudnia 2026 r. nie było tam misji ani ONZ, ani NATO, a rozmowy o zakończeniu wojny wciąż trwały.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Kushner says ‘considerable’ work left to end Ukraine war",
+     "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na 11 grudnia 2026 r. nie było porozumienia kończącego wojnę; wysłannik USA mówił, że zostało jeszcze dużo pracy i nie ma ostatecznych zobowiązań.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says ‘considerable’ work left to end Ukraine war"
+     },
+     {
+      "fakt": "Na 10 grudnia 2026 r. trwały dopiero uzgodnienia co do dalszych rozmów pokojowych, bez porozumienia i bez zakończenia wojny.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-walka-z-is-bez-zagrozenia-dla-polski": {
+   "person": "roman-polko",
+   "thesis": "Udział Polski w walce z Państwem Islamskim w ogóle nie zwiększy zagrożenia terrorystycznego w Polsce.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Polskie F-16 latały od lipca 2016 r. z Kuwejtu w ramach koalicji przeciw Państwu Islamskiemu, a w Polsce nie doszło do zamachu tej organizacji; zestawienie zamachów dżihadystycznych z lat 2019–2021 Polski nie obejmuje. Udaremnione spiski inspirowane Państwem Islamskim pojawiły się dopiero później, m.in. w 2023 r.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "1500 godzin lotów. Polskie F-16 przeciwko Daesh",
+     "url": "https://defence24.pl/1500-godzin-lotow-polskie-f-16-przeciwko-daesh"
+    },
+    {
+     "title": "Terrorist Threat Assessment 2019-2021",
+     "url": "https://icct.nl/sites/default/files/2022-12/Terrorist-Threat-Assessment-2019-2021.pdf"
+    },
+    {
+     "title": "Internal Security Agency foils a terrorist attack in Poland",
+     "url": "https://www.gov.pl/web/special-services/internal-security-agency-foils-a-terrorist-attack-in-poland"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2016 r., po zamachach w Paryżu, obawiano się terroryzmu w Europie, ale Polska uchodziła za cel o niskim ryzyku, a jej planowany udział w koalicji miał być ograniczony i niebojowy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od lipca 2016 r. cztery polskie F-16 stacjonowały w Kuwejcie i prowadziły loty rozpoznawcze przeciw Państwu Islamskiemu.",
+      "data": "2017-05-30",
+      "url": "https://defence24.pl/1500-godzin-lotow-polskie-f-16-przeciwko-daesh",
+      "title": "1500 godzin lotów. Polskie F-16 przeciwko Daesh"
+     },
+     {
+      "fakt": "W zestawieniu zamachów dżihadystycznych z okresu 2019–2021 (wykres 4) Polska nie występuje.",
+      "data": "2021",
+      "url": "https://icct.nl/sites/default/files/2022-12/Terrorist-Threat-Assessment-2019-2021.pdf",
+      "title": "Terrorist Threat Assessment 2019-2021"
+     },
+     {
+      "fakt": "16 czerwca 2023 r. ABW zatrzymała 18-latka inspirowanego Państwem Islamskim, który planował zamach; został udaremniony.",
+      "data": "2023-07-14",
+      "url": "https://www.gov.pl/web/special-services/internal-security-agency-foils-a-terrorist-attack-in-poland",
+      "title": "Internal Security Agency foils a terrorist attack in Poland"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-rosja-zostawi-sily-na-bialorusi": {
+   "person": "roman-polko",
+   "thesis": "Rosja po manewrach Zapad-2017 prawdopodobnie będzie chciała zostawić na Białorusi jakieś elementy swoich sił.",
+   "outcome": "chybiona",
+   "outcomeNote": "Manewry skończyły się 20 września 2017 r., a rosyjskie i białoruskie władze potwierdziły, że cały rosyjski kontyngent wyjechał jeszcze we wrześniu. Ukraiński szef sztabu twierdził, że część wojsk została, ale nie ujawniono na to dowodów w postaci baz czy jednostek pozostawionych na Białorusi.",
+   "outcomeDate": "2017-09-30",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "All Russian troops left Belarus after Zapad 2017 - Belarusian Defense Ministry",
+     "url": "https://interfax.com/newsroom/top-stories/26206/"
+    },
+    {
+     "title": "Russia Denies Ukrainian Allegations It Left Troops In Belarus",
+     "url": "https://www.rferl.org/a/russia-denies-ukrainian-allegations-troops-still-belarus/28766949.html"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "srednia",
+   "priorContext": "Przed manewrami w Polsce, na Ukrainie i w NATO szeroko obawiano się, że wojska mogą zostać, choć Mińsk i Moskwa zapewniały o ich wycofaniu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Białoruskie ministerstwo obrony oświadczyło, że cały rosyjski kontyngent z ćwiczeń Zapad-2017 opuścił Białoruś we wrześniu.",
+      "data": "2017-10-25",
+      "url": "https://interfax.com/newsroom/top-stories/26206/",
+      "title": "All Russian troops left Belarus after Zapad 2017 - Belarusian Defense Ministry"
+     },
+     {
+      "fakt": "Rosyjski resort obrony 30 września zapewnił, że wszyscy uczestnicy ćwiczeń wrócili do stałych baz, zaprzeczając twierdzeniom ukraińskiego szefa sztabu.",
+      "data": "2017-10-01",
+      "url": "https://www.rferl.org/a/russia-denies-ukrainian-allegations-troops-still-belarus/28766949.html",
+      "title": "Russia Denies Ukrainian Allegations It Left Troops In Belarus"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że Rosja zostawi część sił jako narzędzie propagandy i kartę przetargową; tak się nie stało."
+    }
+   }
+  },
+  "pos-wostok-2018-wieksze-niz-zapad-81": {
+   "person": "roman-polko",
+   "thesis": "Manewry Wostok-2018 realnie mogą być większe niż Zapad-81.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Rosyjskie ministerstwo obrony podało, że w ćwiczeniach 11–17 września 2018 r. brało udział 297 tys. żołnierzy, wobec około 100–150 tys. na Zapad-81. To jednak dane samego resortu, który miał historię zawyżania liczb, więc rzeczywistej przewagi skali nie da się potwierdzić niezależnie.",
+   "outcomeDate": "2018-09",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Moscow Showcases Vostok 2018: Fact, Fiction and Hyperbole",
+     "url": "https://jamestown.org/program/moscow-showcases-vostok-2018-fact-fiction-and-hyperbole/"
+    },
+    {
+     "title": "Vostok 2018",
+     "url": "https://en.wikipedia.org/wiki/Vostok_2018"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec sierpnia 2018 r. rosyjski resort obrony ogłosił udział około 300 tys. żołnierzy i sam porównał manewry z Zapad-81; analitycy wątpili w te liczby.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Gierasimow podał 297 tys. żołnierzy, ponad 1000 statków powietrznych i do 36 tys. pojazdów; resort twierdził, że Wostok-2018 będzie dwa razy większy od Zapad-81, a autor analizy ostrzegał przed zawyżaniem liczb.",
+      "data": "2018-09-11",
+      "url": "https://jamestown.org/program/moscow-showcases-vostok-2018-fact-fiction-and-hyperbole/",
+      "title": "Moscow Showcases Vostok 2018: Fact, Fiction and Hyperbole"
+     },
+     {
+      "fakt": "Ćwiczenia Zapad-81 objęły około 100–150 tys. żołnierzy; dla Wostoku-2018 Szojgu zapowiadał niemal 300 tys.",
+      "data": "2018",
+      "url": "https://en.wikipedia.org/wiki/Vostok_2018",
+      "title": "Vostok 2018"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-wostok-2018-cala-rosyjska-armia": {
+   "person": "roman-polko",
+   "thesis": "W manewrach Wostok-2018 będzie ćwiczyć praktycznie cała rosyjska armia z udziałem wszelkiego rodzaju sprzętu.",
+   "outcome": "chybiona",
+   "outcomeNote": "W manewrach z 11–17 września 2018 r. według samego rosyjskiego resortu obrony wzięło udział około 300 tys. żołnierzy, podczas gdy etat armii to ponad milion wojskowych. Ćwiczenia objęły głównie centrum i wschód kraju, a analitycy uważali nawet 300 tys. za liczbę zawyżoną.",
+   "outcomeDate": "2018-09-17",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's Claims Of 'Biggest-Ever' War Games Seen As Sending A Message To The West",
+     "url": "https://www.rferl.org/a/russia-s-biggest-ever-war-games-claims-seen-as-message-to-west/29482293.html"
+    },
+    {
+     "title": "Size of Russian armed forces decreases by nearly 300 personnel",
+     "url": "https://tass.com/defense/983867"
+    },
+    {
+     "title": "Vostok 2018: Projecting Russia's Military Power",
+     "url": "https://jamestown.org/vostok-2018-projecting-russias-military-power/"
+    }
+   ],
+   "prior": 0.05,
+   "priorConfidence": "srednia",
+   "priorContext": "Rosja ogłosiła pod koniec sierpnia 2018 r. udział około 300 tys. żołnierzy, czyli mniej więcej trzeciej części armii, i już tę liczbę uważano za zawyżoną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Szojgu zapowiedział udział około 300 tys. żołnierzy, a ćwiczenia toczyły się na poligonach w centralnej i wschodniej Rosji.",
+      "data": "2018-09-10",
+      "url": "https://www.rferl.org/a/russia-s-biggest-ever-war-games-claims-seen-as-message-to-west/29482293.html",
+      "title": "Russia's Claims Of 'Biggest-Ever' War Games Seen As Sending A Message To The West"
+     },
+     {
+      "fakt": "Dekret obowiązujący od 2018 r. ustalał etat sił zbrojnych na 1 013 628 wojskowych.",
+      "data": "2018-01-01",
+      "url": "https://tass.com/defense/983867",
+      "title": "Size of Russian armed forces decreases by nearly 300 personnel"
+     },
+     {
+      "fakt": "Doniesienia o powrotach wojsk do baz wskazywały, że ćwiczenia były wyraźnie mniejsze niż oficjalne 300 tys.",
+      "data": "2018-09-19",
+      "url": "https://jamestown.org/vostok-2018-projecting-russias-military-power/",
+      "title": "Vostok 2018: Projecting Russia's Military Power"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-reakcje-na-ladowanie-w-minsku": {
+   "person": "roman-polko",
+   "thesis": "Zmuszenie samolotu pasażerskiego do lądowania w Mińsku spotka się z reakcjami międzynarodowymi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Już 24–25 maja 2021 r. Rada Europejska potępiła wymuszone lądowanie, 4 czerwca UE zamknęła swoją przestrzeń powietrzną i lotniska dla białoruskich przewoźników, a w kolejnych tygodniach nałożyła następne sankcje.",
+   "outcomeDate": "2021-06-04",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "EU bans Belarusian carriers from its airspace and airports",
+     "url": "https://north-africa-middle-east-gulf.ec.europa.eu/news/eu-bans-belarusian-carriers-its-airspace-and-airports-2021-06-04_en"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "23 maja 2021 r. władze Białorusi zmusiły samolot Ryanaira do lądowania i zatrzymały opozycyjnego dziennikarza; od razu pojawiły się ostre protesty rządów europejskich.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "4 czerwca 2021 r. Rada UE zakazała białoruskim przewoźnikom przelotów nad UE i korzystania z unijnych lotnisk, po potępieniu lądowania z 23 maja.",
+      "data": "2021-06-04",
+      "url": "https://north-africa-middle-east-gulf.ec.europa.eu/news/eu-bans-belarusian-carriers-its-airspace-and-airports-2021-06-04_en",
+      "title": "EU bans Belarusian carriers from its airspace and airports"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na złamanie norm międzynarodowych i lotniczych, a UE uzasadniła sankcje właśnie wymuszonym lądowaniem."
+    }
+   }
+  },
+  "pos-ofensywa-putina-podczas-kryzysu-migracyjnego": {
+   "person": "roman-polko",
+   "thesis": "Gdy Europa będzie zajęta kryzysem migracyjnym, Putin prawdopodobnie przeprowadzi kolejną ofensywę na Ukrainie lub Bliskim Wschodzie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Niecałe cztery miesiące później, 24 lutego 2022 r., Rosja rozpoczęła pełnoskalową inwazję na Ukrainę. Kryzys na granicy z Białorusią był wtedy słabszy niż jesienią 2021 r., ale nie wygasł całkowicie.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian forces launch full-scale invasion of Ukraine",
+     "url": "https://www.aljazeera.com/amp/news/2022/2/24/putin-orders-military-operations-in-eastern-ukraine-as-un-meets"
+    },
+    {
+     "title": "Attempted crossings from Belarus into Poland fall to lowest level since August",
+     "url": "https://notesfrompoland.com/2021/12/22/attempted-crossings-from-belarus-into-poland-fall-to-lowest-level-since-august/"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2021 r. USA ostrzegały przed koncentracją wojsk rosyjskich przy Ukrainie, ale wielu obserwatorów uważało to za element nacisku, a nie zapowiedź inwazji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję na Ukrainę.",
+      "data": "2022-02-24",
+      "url": "https://www.aljazeera.com/amp/news/2022/2/24/putin-orders-military-operations-in-eastern-ukraine-as-un-meets",
+      "title": "Russian forces launch full-scale invasion of Ukraine"
+     },
+     {
+      "fakt": "Liczba prób przekroczenia granicy z Białorusi spadła z ok. 17,5 tys. w październiku 2021 r. do 8,9 tys. w listopadzie i 1,2 tys. w grudniu (do 22 grudnia).",
+      "data": "2021-12-22",
+      "url": "https://notesfrompoland.com/2021/12/22/attempted-crossings-from-belarus-into-poland-fall-to-lowest-level-since-august/",
+      "title": "Attempted crossings from Belarus into Poland fall to lowest level since August"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor widział w kryzysie migracyjnym zasłonę dla rosyjskiej ofensywy; ofensywa nastąpiła, lecz w chwili inwazji presja na granicy była już dużo mniejsza."
+    }
+   }
+  },
+  "pos-po-zaporze-wojsko-opusci-granice": {
+   "person": "roman-polko",
+   "thesis": "Po powstaniu zapory z czujnikami na granicy z Białorusią będzie można wycofywać zwarte oddziały wojska i zostawić ten obszar Straży Granicznej.",
+   "outcome": "chybiona",
+   "outcomeNote": "Stalową zaporę ukończono 30 czerwca 2022 r. Mimo to w sierpniu 2023 r. MON zapowiedział zwiększenie sił przy granicy do 10 tys. żołnierzy, a w listopadzie 2024 r. granicę z Białorusią zabezpieczało około 5 tys. żołnierzy 18 Dywizji.",
+   "outcomeDate": "2023-08-10",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland Finishes Construction Of Wall On Belarusian Border To Keep Migrants Out",
+     "url": "https://www.rferl.org/a/poland-belarus-border-wall-completed-migrants/31923263.html"
+    },
+    {
+     "title": "Poland plans to deploy 10,000 troops to its border with Belarus amid tensions",
+     "url": "https://www.pbs.org/newshour/world/poland-plans-to-deploy-10000-troops-to-its-border-with-belarus-amid-tensions"
+    },
+    {
+     "title": "Do kogo wojsko strzela na granicy, czyli strefa zmilitaryzowana",
+     "url": "https://www.rp.pl/spoleczenstwo/art41428011-do-kogo-wojsko-strzela-na-granicy-czyli-strefa-zmilitaryzowana"
+    }
+   ],
+   "prior": 0.5,
+   "priorConfidence": "niska",
+   "priorContext": "W listopadzie 2021 r. trwał ostry kryzys na granicy, rząd zapowiadał zaporę na połowę 2022 r., a wojsko traktowano jako wsparcie tymczasowe, choć trwałość presji ze strony Mińska była niepewna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 czerwca 2022 r. Polska ogłosiła ukończenie stalowej zapory o długości 186 km i wysokości 5,5 m.",
+      "data": "2022-06-30",
+      "url": "https://www.rferl.org/a/poland-belarus-border-wall-completed-migrants/31923263.html",
+      "title": "Poland Finishes Construction Of Wall On Belarusian Border To Keep Migrants Out"
+     },
+     {
+      "fakt": "Minister obrony zapowiedział, że w rejon granicy z Białorusią trafi docelowo 10 tys. żołnierzy, a w najbliższych dwóch tygodniach dodatkowe 2 tys.",
+      "data": "2023-08-10",
+      "url": "https://www.pbs.org/newshour/world/poland-plans-to-deploy-10000-troops-to-its-border-with-belarus-amid-tensions",
+      "title": "Poland plans to deploy 10,000 troops to its border with Belarus amid tensions"
+     },
+     {
+      "fakt": "Granicę z Białorusią zabezpieczało około 5 tys. żołnierzy 18 Dywizji Zmechanizowanej.",
+      "data": "2024-11-11",
+      "url": "https://www.rp.pl/spoleczenstwo/art41428011-do-kogo-wojsko-strzela-na-granicy-czyli-strefa-zmilitaryzowana",
+      "title": "Do kogo wojsko strzela na granicy, czyli strefa zmilitaryzowana"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że zapora z elektroniką zatrzyma falę i odciąży wojsko, tymczasem presja na granicy i zagrożenia militarne nadal wymagały dużych sił."
+    }
+   }
+  },
+  "pos-bez-broni-dalekiego-zasiegu-bez-zwyciestwa": {
+   "person": "roman-polko",
+   "thesis": "Ukraina nie może wygrać wojny, jeśli Rosjanie nadal będą mogli bezkarnie ostrzeliwać ją z odległości kilkudziesięciu kilometrów, a ona nie będzie miała czym na to odpowiedzieć.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem był dalszy brak broni zdolnej dosięgnąć rosyjskich składów i artylerii. Ukraina ją dostała: HIMARS w 2022 r., a później ATACMS.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine devastates Russian artillery depots ahead of offensive",
+     "url": "https://www.aljazeera.com/news/2022/7/14/ukraine-devastates-russian-artillery-depots-ahead-of-offensive"
+    },
+    {
+     "title": "In rare strike, Ukraine uses ATACMS to hit Russian command posts",
+     "url": "https://kyivindependent.com/in-rare-strike-ukraine-uses-atacams-to-hit-russian-command-posts"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Latem 2022 r. Ukraina dostała systemy HIMARS i M270 i zniszczyła nimi szereg rosyjskich składów amunicji.",
+      "data": "2022-07-14",
+      "url": "https://www.aljazeera.com/news/2022/7/14/ukraine-devastates-russian-artillery-depots-ahead-of-offensive",
+      "title": "Ukraine devastates Russian artillery depots ahead of offensive"
+     },
+     {
+      "fakt": "Ukraina dostała ATACMS od jesieni 2023 r., od 2024 r. o zasięgu do 300 km, i nadal ich używała w 2026 r.",
+      "data": "2026-02-24",
+      "url": "https://kyivindependent.com/in-rare-strike-ukraine-uses-atacams-to-hit-russian-command-posts",
+      "title": "In rare strike, Ukraine uses ATACMS to hit Russian command posts"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-rosja-nie-okupuje-calej-ukrainy": {
+   "person": "roman-polko",
+   "thesis": "Rosja nie będzie w stanie zrealizować głównego celu, czyli okupacji całej Ukrainy.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W marcu 2022 r. Rosja zajmowała około 27% Ukrainy, pod koniec 2022 r. około 19%, a w lutym 2026 r. około 20%. W całym 2025 r. zdobyła niecały 1% terytorium. Całej Ukrainy nie zajęła i jest od tego bardzo daleko, choć wojna wciąż trwa.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Mapping Russian attacks and territorial gains across Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/2/24/mapping-russian-attacks-and-territorial-gains-across-ukraine"
+    },
+    {
+     "title": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war",
+     "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku kwietnia 2022 r. Rosja wycofywała się spod Kijowa i ogłaszała skupienie się na Donbasie, więc zajęcie całej Ukrainy uchodziło za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Udział Ukrainy pod rosyjską okupacją spadł z ok. 27% w marcu 2022 r. do ok. 20% w lutym 2026 r.; w 2025 r. Rosja zyskała ok. 0,8% terytorium.",
+      "data": "2026-02-24",
+      "url": "https://www.aljazeera.com/news/2026/2/24/mapping-russian-attacks-and-territorial-gains-across-ukraine",
+      "title": "Mapping Russian attacks and territorial gains across Ukraine"
+     },
+     {
+      "fakt": "15 grudnia 2026 r. wojna nadal trwała (blisko pięć lat); Putin na szczycie G20 zaprzeczał, że Rosja dokonała inwazji.",
+      "data": "2026-12-15",
+      "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
+      "title": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na słabe morale i przestarzały model armii; Rosja faktycznie nie zdołała zająć kraju, ale fakty nie pozwalają przypisać tego wyłącznie tym cechom."
+    }
+   }
+  },
+  "pos-brak-ofensywy-na-naddniestrze": {
+   "person": "roman-polko",
+   "thesis": "Rosyjska ofensywa w kierunku Naddniestrza najprawdopodobniej nie nastąpi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja nie przeprowadziła ofensywy, która doszłaby do Naddniestrza. W listopadzie 2022 r. wycofała się nawet z Chersonia i całego prawego brzegu Dniepru, tracąc przyczółek w kierunku Mikołajowa i Odessy.",
+   "outcomeDate": "2022-11-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia announces withdrawal from key Ukrainian city of Kherson in another setback for invasion",
+     "url": "https://www.pbs.org/newshour/world/russia-announces-withdrawal-from-key-ukrainian-city-of-kherson-in-another-setback-for-invasion"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2022 r. Rosja skupiała siły w Donbasie, a front na południu stał pod Mikołajowem; mimo wcześniejszych rosyjskich zapowiedzi korytarza do Naddniestrza mało kto spodziewał się takiej operacji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "9 listopada 2022 r. rosyjskie dowództwo ogłosiło wycofanie z Chersonia i zachodniego brzegu Dniepru, uznając, że nie da się go zaopatrywać.",
+      "data": "2022-11-09",
+      "url": "https://www.pbs.org/newshour/world/russia-announces-withdrawal-from-key-ukrainian-city-of-kherson-in-another-setback-for-invasion",
+      "title": "Russia announces withdrawal from key Ukrainian city of Kherson in another setback for invasion"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Rosji nie starczy sił na dwa kierunki, i faktycznie nie zdołała utrzymać nawet przyczółka za Dnieprem."
+    }
+   }
+  },
+  "pos-stale-bazy-usa-tansze-niz-rotacja": {
+   "person": "roman-polko",
+   "thesis": "Stałe bazy wojsk USA w Polsce będą w dłuższej perspektywie tańsze w utrzymaniu niż obecność rotacyjna.",
+   "outcome": "otwarta",
+   "outcomeNote": "Stała baza dla amerykańskich żołnierzy w Polsce jeszcze nie powstała; w listopadzie 2026 r. polska strona mówiła o zgodzie Pentagonu i gotowości wydania około 4 mld dolarów na budowę. Analiza z 2024 r. szacowała, że rotacja brygady pancernej kosztuje o około 70 mln dolarów więcej niż jej stałe stacjonowanie, ale rzeczywistych kosztów w Polsce nie da się jeszcze porównać.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland says Pentagon has approved new US base",
+     "url": "https://www.stripes.com/theaters/europe/2026-11-11/american-poland-military-base-plan-23431315.html"
+    },
+    {
+     "title": "Dropping European rotations in favor of permanent basing would save Army millions, report finds",
+     "url": "https://stripes.com/branches/army/2024-12-19/army-tank-brigade-rotations-europe-16215055.html"
+    }
+   ],
+   "prior": 0.5,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2022 r., po pełnej inwazji Rosji, dyskutowano o stałej obecności wojsk NATO na wschodniej flance; rachunek kosztów zależał od tego, kto sfinansuje infrastrukturę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2026 r. polskie władze mówiły o zgodzie Pentagonu na nową bazę i gotowości wydania około 4 mld dolarów; ostateczna decyzja Białego Domu była dopiero oczekiwana.",
+      "data": "2026-11-11",
+      "url": "https://www.stripes.com/theaters/europe/2026-11-11/american-poland-military-base-plan-23431315.html",
+      "title": "Poland says Pentagon has approved new US base"
+     },
+     {
+      "fakt": "Raport Atlantic Council wyliczył, że dziewięciomiesięczna rotacja brygady pancernej kosztuje ok. 1,14 mld dolarów, o ok. 70 mln więcej niż stałe stacjonowanie w Niemczech lub Polsce.",
+      "data": "2024-12-19",
+      "url": "https://stripes.com/branches/army/2024-12-19/army-tank-brigade-rotations-europe-16215055.html",
+      "title": "Dropping European rotations in favor of permanent basing would save Army millions, report finds"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-polska-armia-przyjmie-pierwsze-uderzenie": {
+   "person": "roman-polko",
+   "thesis": "W razie agresji Rosji na Polskę pierwsze uderzenie będą musiały przyjąć na siebie polskie siły zbrojne.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź dotyczy wojny Rosji z Polską, a do 23 grudnia 2026 r. do niej nie doszło. Były naruszenia przestrzeni powietrznej, m.in. upadek rosyjskich rakiet w listopadzie 2026 r., ale nie zbrojna napaść.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Russian missiles hit Poland: What happened, and could NATO respond?",
+     "url": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond"
+    },
+    {
+     "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
+     "url": "https://pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "20 listopada 2026 r. dwie rosyjskie rakiety i dron spadły w południowo-wschodniej Polsce; potraktowano to jako naruszenie przestrzeni powietrznej, a nie zbrojną napaść uruchamiającą art. 5.",
+      "data": "2026-11-21",
+      "url": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond",
+      "title": "Russian missiles hit Poland: What happened, and could NATO respond?"
+     },
+     {
+      "fakt": "20 grudnia 2026 r. przedstawiciel NATO mówił, że nic nie wskazuje na bliski atak Rosji na Sojusz.",
+      "data": "2026-12-20",
+      "url": "https://pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom",
+      "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-usa-wespra-polske-w-razie-agresji": {
+   "person": "roman-polko",
+   "thesis": "W razie agresji Rosji na Polskę będzie można liczyć na wsparcie wojsk amerykańskich.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Wsparcie Amerykanów sprawdziłoby się dopiero przy agresji Rosji na Polskę. Do 23 grudnia 2026 r. do niej nie doszło, choć w listopadzie 2026 r. rosyjskie rakiety spadły na polskim terytorium.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Russian missiles hit Poland: What happened, and could NATO respond?",
+     "url": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond"
+    },
+    {
+     "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
+     "url": "https://pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "20 listopada 2026 r. dwie rosyjskie rakiety i dron spadły w południowo-wschodniej Polsce; potraktowano to jako naruszenie przestrzeni powietrznej, a nie zbrojną napaść uruchamiającą art. 5.",
+      "data": "2026-11-21",
+      "url": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond",
+      "title": "Russian missiles hit Poland: What happened, and could NATO respond?"
+     },
+     {
+      "fakt": "20 grudnia 2026 r. przedstawiciel NATO mówił, że nic nie wskazuje na bliski atak Rosji na Sojusz.",
+      "data": "2026-12-20",
+      "url": "https://pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom",
+      "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-bez-ciezkiej-broni-rosjanie-zostana": {
+   "person": "roman-polko",
+   "thesis": "Bez dostaw ciężkiego uzbrojenia (rakiet, artylerii, czołgów i samolotów) Ukraina nie zdoła wyprzeć Rosjan z zajętych terenów.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź mówi, co stanie się bez dostaw ciężkiej broni. Ukraina ją jednak dostawała, m.in. wyrzutnie rakietowe w 2022 r. i myśliwce F-16 w 2024 r., więc tego wariantu nie da się sprawdzić.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine devastates Russian artillery depots ahead of offensive",
+     "url": "https://www.aljazeera.com/news/2022/7/14/ukraine-devastates-russian-artillery-depots-ahead-of-offensive"
+    },
+    {
+     "title": "F-16 fighter jets arrive in Ukraine that Zelenskyy says will boost fight against Russia",
+     "url": "https://www.cbsnews.com/amp/news/f16-fighter-jets-arrive-ukraine-zelenskyy-war-russia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Latem 2022 r. Ukraina dostała systemy HIMARS i M270 i zniszczyła nimi szereg rosyjskich składów amunicji.",
+      "data": "2022-07-14",
+      "url": "https://www.aljazeera.com/news/2022/7/14/ukraine-devastates-russian-artillery-depots-ahead-of-offensive",
+      "title": "Ukraine devastates Russian artillery depots ahead of offensive"
+     },
+     {
+      "fakt": "W sierpniu 2024 r. na Ukrainę dotarły pierwsze myśliwce F-16.",
+      "data": "2024-08-04",
+      "url": "https://www.cbsnews.com/amp/news/f16-fighter-jets-arrive-ukraine-zelenskyy-war-russia",
+      "title": "F-16 fighter jets arrive in Ukraine that Zelenskyy says will boost fight against Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-ponowny-atak-na-kijow-bez-szans": {
+   "person": "roman-polko",
+   "thesis": "Gdyby Rosja ponownie ruszyła na Kijów, nie miałaby żadnych szans na sukces.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Ocena dotyczy ponownej lądowej ofensywy na Kijów. Do grudnia 2026 r. Rosja jej nie podjęła; jej postępy w 2025 r. dotyczyły głównie wschodu i południa kraju.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia occupied 0.72% of Ukraine's territory in 2025, DeepState reports",
+     "url": "https://euromaidanpress.com/2026/01/02/russia-seized-4336-km%c2%b2-of-ukraine-in-2025-nearly-double-2023-2024-combined-losses"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku 2026 r. Rosja okupowała 19,25% Ukrainy, w tym cały Krym; Ukraina jako państwo nie upadła.",
+      "data": "2026-01-02",
+      "url": "https://euromaidanpress.com/2026/01/02/russia-seized-4336-km%c2%b2-of-ukraine-in-2025-nearly-double-2023-2024-combined-losses",
+      "title": "Russia occupied 0.72% of Ukraine's territory in 2025, DeepState reports"
+     },
+     {
+      "fakt": "Na 10 grudnia 2026 r. trwały dopiero uzgodnienia co do dalszych rozmów pokojowych, bez porozumienia i bez zakończenia wojny.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-ukraina-moze-odzyskac-krym": {
+   "person": "roman-polko",
+   "thesis": "Odzyskanie Krymu przez Ukrainę jest całkiem możliwe, a dogodne warunki stworzyłoby zniszczenie mostu krymskiego, zajęcie Melitopola i odcięcie lądowego zasilania półwyspu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor uznał odzyskanie Krymu za możliwe i wskazał, co by je ułatwiło. Nie zapowiedział, że Ukraina to zrobi.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "pos-utrata-krymu-obali-putina": {
+   "person": "roman-polko",
+   "thesis": "Utrata Krymu przez Rosję oznaczałaby prawdopodobnie obalenie władzy Putina.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Skutek miał nastąpić po utracie Krymu przez Rosję. Na początku 2026 r. Krym był nadal w całości okupowany i do grudnia 2026 r. nie było porozumienia, które by to zmieniło.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia occupied 0.72% of Ukraine's territory in 2025, DeepState reports",
+     "url": "https://euromaidanpress.com/2026/01/02/russia-seized-4336-km%c2%b2-of-ukraine-in-2025-nearly-double-2023-2024-combined-losses"
+    },
+    {
+     "title": "Kushner says ‘considerable’ work left to end Ukraine war",
+     "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku 2026 r. Rosja okupowała 19,25% Ukrainy, w tym cały Krym; Ukraina jako państwo nie upadła.",
+      "data": "2026-01-02",
+      "url": "https://euromaidanpress.com/2026/01/02/russia-seized-4336-km%c2%b2-of-ukraine-in-2025-nearly-double-2023-2024-combined-losses",
+      "title": "Russia occupied 0.72% of Ukraine's territory in 2025, DeepState reports"
+     },
+     {
+      "fakt": "Na 11 grudnia 2026 r. nie było porozumienia kończącego wojnę; wysłannik USA mówił, że zostało jeszcze dużo pracy i nie ma ostatecznych zobowiązań.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says ‘considerable’ work left to end Ukraine war"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-ukraina-przezbrojona-w-systemy-natowskie": {
+   "person": "roman-polko",
+   "thesis": "W dłuższej perspektywie Ukraina zostanie przezbrojona na systemy natowskie.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Ukraina otrzymała m.in. F-16 i Mirage 2000, w 2026 r. umówiła się na szwedzkie Gripeny, a w grudniu 2026 r. zapowiedziała wycofywanie części starych dział i ujednolicanie artylerii wokół kalibru 155 mm. Przezbrojenie nie jest jednak zakończone: w służbie pozostaje m.in. sprzęt kalibru 122 mm.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Air Force Capability Coalition: how partners are helping build the future of Ukraine's Air Force",
+     "url": "https://mod.gov.ua/en/explainers/air-force-capability-coalition-how-partners-are-helping-build-the-future-of-ukraine-s-air-force"
+    },
+    {
+     "title": "Ukraine Plans to Retire Older Howitzers in Shift to 155mm Standard",
+     "url": "https://thedefensepost.com/2026/12/03/ukraine-retire-older-howitzers/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2023 r. Zachód przekazywał już Ukrainie natowską artylerię, IRIS-T i zapowiedział Patrioty, a zapasy radzieckiego sprzętu i amunicji się kurczyły.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od 2023 r. lotnictwo Ukrainy przechodzi z samolotów radzieckich na zachodnie: F-16, Mirage 2000 i Gripen, w tym 16 Gripenów E z dostawami od 2029 r.",
+      "data": "2026-09-05",
+      "url": "https://mod.gov.ua/en/explainers/air-force-capability-coalition-how-partners-are-helping-build-the-future-of-ukraine-s-air-force",
+      "title": "Air Force Capability Coalition: how partners are helping build the future of Ukraine's Air Force"
+     },
+     {
+      "fakt": "Sztab Generalny Ukrainy planuje ujednolicić artylerię wokół dział 155 mm i wycofywać m.in. radzieckie działa 152 mm; działa 105 i 122 mm zostają.",
+      "data": "2026-12-03",
+      "url": "https://thedefensepost.com/2026/12/03/ukraine-retire-older-howitzers/",
+      "title": "Ukraine Plans to Retire Older Howitzers in Shift to 155mm Standard"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-ustepstwa-zachodu-zacheca-putina": {
+   "person": "roman-polko",
+   "thesis": "Jeśli Zachód wróci do ustępstw, Putin bardzo szybko znajdzie sposobność, by znów po kawałku zajmować Ukrainę.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Tydzień po wypowiedzi Rosja rozpoczęła pełnoskalową inwazję, a Zachód odpowiedział sankcjami, więc scenariusz powrotu do ustępstw w opisanej sytuacji nie zaistniał.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W połowie lutego 2022 r. Rosja gromadziła wojska przy granicy Ukrainy i mówiła o częściowym wycofaniu, a Zachód spierał się o skalę ustępstw i sankcji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "pos-ramstein-o-broni-dalekiego-zasiegu": {
+   "person": "roman-polko",
+   "thesis": "Na spotkaniu w Ramstein 20 stycznia 2023 r. będzie dyskutowana sprawa odblokowania przekazania Ukrainie broni średniego i dalekiego zasięgu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "20 stycznia 2023 r. prezydent Zełenski, zwracając się do uczestników spotkania w Ramstein, poprosił o pociski o większym zasięgu i samoloty F-16. Dzień wcześniej grupa państw z Wielką Brytanią na czele wezwała do dostarczania dalszych środków głębokiego precyzyjnego rażenia.",
+   "outcomeDate": "2023-01-20",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Zelenskyy Appeals to Ramstein Participants to Provide Ukraine with F-16 Fighters",
+     "url": "https://www.eurointegration.com.ua/eng/news/2023/01/20/7154527/"
+    },
+    {
+     "title": "US, European allies pledge more military firepower for Ukraine",
+     "url": "https://www.aljazeera.com/news/2023/1/20/us-european-allies-to-boost-ukraine-military-assistance"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "Przed spotkaniem Ukraina otwarcie domagała się czołgów i pocisków dalekiego zasięgu, a media i politycy w USA szeroko o tym dyskutowali.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zełenski na koniec wystąpienia do grupy kontaktowej w Ramstein poprosił o pociski o większym zasięgu i F-16.",
+      "data": "2023-01-20",
+      "url": "https://www.eurointegration.com.ua/eng/news/2023/01/20/7154527/",
+      "title": "Zelenskyy Appeals to Ramstein Participants to Provide Ukraine with F-16 Fighters"
+     },
+     {
+      "fakt": "Przed Ramstein Wielka Brytania i dziewięć państw europejskich wezwały do dalszego dostarczania środków głębokiego precyzyjnego rażenia celów na okupowanych terenach.",
+      "data": "2023-01-19",
+      "url": "https://www.aljazeera.com/news/2023/1/20/us-european-allies-to-boost-ukraine-military-assistance",
+      "title": "US, European allies pledge more military firepower for Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-bez-kontrofensywy-oslabnie-pomoc": {
+   "person": "roman-polko",
+   "thesis": "Jeśli Ukraina latem lub jesienią 2023 r. nie przeprowadzi zdecydowanej kontrofensywy wypierającej Rosjan, chęć pomocy dla niej osłabnie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Kontrofensywa nie przyniosła zakładanych efektów, a nowe deklaracje pomocy od sierpnia do października 2023 r. spadły o 87% rok do roku, do 2,11 mld euro – najmniej od stycznia 2022 r.",
+   "outcomeDate": "2023-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine's Zelenskyy says 'we are not backing down' as war with Russia enters a new stage",
+     "url": "https://www.pbs.org/newshour/world/ukraines-zelenskyy-says-we-are-not-backing-down-as-war-with-russia-enters-a-new-stage"
+    },
+    {
+     "title": "Ukraine Support Tracker: New aid drops to lowest level since January 2022",
+     "url": "https://www.kielinstitut.de/publications/news/ukraine-support-tracker-new-aid-drops-to-lowest-level-since-january-2022"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2023 r. kontrofensywa właśnie ruszała, pomoc Zachodu była wysoka, a wielu obserwatorów ostrzegało, że brak postępów może wywołać zmęczenie wsparciem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "1 grudnia 2023 r. Zełenski przyznał, że letnia kontrofensywa nie przyniosła pożądanych rezultatów.",
+      "data": "2023-12-01",
+      "url": "https://www.pbs.org/newshour/world/ukraines-zelenskyy-says-we-are-not-backing-down-as-war-with-russia-enters-a-new-stage",
+      "title": "Ukraine's Zelenskyy says 'we are not backing down' as war with Russia enters a new stage"
+     },
+     {
+      "fakt": "Nowo zadeklarowana pomoc dla Ukrainy od sierpnia do października 2023 r. wyniosła 2,11 mld euro, o 87% mniej niż rok wcześniej; nowe pakiety ogłosiło tylko 20 z 42 darczyńców.",
+      "data": "2023-12-07",
+      "url": "https://www.kielinstitut.de/publications/news/ukraine-support-tracker-new-aid-drops-to-lowest-level-since-january-2022",
+      "title": "Ukraine Support Tracker: New aid drops to lowest level since January 2022"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-bialorus-nie-zaatakuje-ukrainy": {
+   "person": "roman-polko",
+   "thesis": "Białoruś nie zaatakuje Ukrainy.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do 23 grudnia 2026 r. Białoruś nie zaatakowała Ukrainy. W maju 2026 r. Łukaszenka oświadczył, że włączy się do wojny tylko w razie agresji na białoruskie terytorium, a w grudniu Białoruś była miejscem wymiany jeńców i rozmów. Wojna trwa, więc sprawa nie jest zamknięta.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Lukashenko says Belarus will not be dragged into Ukraine war, but will defend itself with Russia",
+     "url": "https://www.thestar.com.my/news/world/2026/05/22/lukashenko-says-belarus-will-not-be-dragged-into-ukraine-war-but-will-defend-itself-with-russia"
+    },
+    {
+     "title": "U.S. envoys Kushner and Witkoff arrive in Belarus, meet with Russian, Ukrainian officials",
+     "url": "https://meduza.io/en/news/2026/12/16/u-s-envoys-kushner-and-witkoff-arrive-in-belarus-meet-with-russian-ukrainian-officials"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2022 r. Białoruś i Rosja tworzyły wspólne zgrupowanie i krążyły doniesienia o ukrytej mobilizacji, ale większość analityków uważała bezpośredni atak białoruskiej armii za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Łukaszenka zapowiedział, że Białoruś zostanie wciągnięta w wojnę tylko w razie agresji na jej terytorium.",
+      "data": "2026-05-21",
+      "url": "https://www.thestar.com.my/news/world/2026/05/22/lukashenko-says-belarus-will-not-be-dragged-into-ukraine-war-but-will-defend-itself-with-russia",
+      "title": "Lukashenko says Belarus will not be dragged into Ukraine war, but will defend itself with Russia"
+     },
+     {
+      "fakt": "Na przejściu granicznym Nowaja Huta na Białorusi wysłannicy USA spotkali się z delegacjami Ukrainy, Rosji i Białorusi przy okazji wymiany jeńców.",
+      "data": "2026-12-16",
+      "url": "https://meduza.io/en/news/2026/12/16/u-s-envoys-kushner-and-witkoff-arrive-in-belarus-meet-with-russian-ukrainian-officials",
+      "title": "U.S. envoys Kushner and Witkoff arrive in Belarus, meet with Russian, Ukrainian officials"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Łukaszenka nie chce wiązać się z przegrywającym i boi się reakcji armii i społeczeństwa; Białoruś faktycznie trzymała się z dala od walk, choć motywów nie da się w pełni potwierdzić."
+    }
+   }
+  },
+  "pos-putin-nie-uzyje-broni-atomowej": {
+   "person": "roman-polko",
+   "thesis": "Putin nie użyje broni atomowej, bo mógłby spotkać się z oporem w Rosji, a Chiny i Indie nie chcą eskalacji.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. Rosja nie użyła broni jądrowej, także po wejściu wojsk ukraińskich do obwodu kurskiego w sierpniu 2024 r. Jednocześnie w listopadzie 2024 r. rozszerzyła warunki jej użycia, a wojna trwa, więc sprawa nie jest zamknięta.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "10 days of Ukraine's Kursk incursion – from first shot to dozens of settlements captured",
+     "url": "https://kyivindependent.com/10-days-of-kursk-from-first-shot-to-capture-of-sudzha"
+    },
+    {
+     "title": "Russian nuclear weapons, 2026",
+     "url": "https://thebulletin.org/2026/05/russian-nuclear-weapons-2026/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2022 r. po aneksji czterech obwodów i groźbach Putina obawy były największe od początku wojny, ale większość ekspertów nadal uważała użycie broni jądrowej za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "6 sierpnia 2024 r. wojska ukraińskie weszły do obwodu kurskiego; był to największy atak na terytorium Rosji od II wojny światowej, a Rosja nie odpowiedziała bronią jądrową.",
+      "data": "2024-08-17",
+      "url": "https://kyivindependent.com/10-days-of-kursk-from-first-shot-to-capture-of-sudzha",
+      "title": "10 days of Ukraine's Kursk incursion – from first shot to dozens of settlements captured"
+     },
+     {
+      "fakt": "Przegląd z maja 2026 r. opisuje rozszerzenie warunków użycia broni jądrowej w 2024 r. i rosyjskie sygnały nuklearne, ale nie odnotowuje żadnego jej użycia na Ukrainie.",
+      "data": "2026-05-14",
+      "url": "https://thebulletin.org/2026/05/russian-nuclear-weapons-2026/",
+      "title": "Russian nuclear weapons, 2026"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-rosja-ku-dnieprowi-i-kijowowi": {
+   "person": "roman-polko",
+   "thesis": "Rosja będzie dalej nacierać z północy, południa i wschodu, by osiągnąć linię Dniepru i okrążyć Kijów.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przez kolejne tygodnie marca 2022 r. Rosja prowadziła działania z północy, wschodu i południa i próbowała okrążyć Kijów. Celu nie osiągnęła: 29 marca ogłosiła wycofanie spod stolicy, a 2 kwietnia Ukraina odzyskała cały obwód kijowski.",
+   "outcomeDate": "2022-03-29",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Battle of Kyiv (2022)",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Kyiv_(2022)"
+    },
+    {
+     "title": "Southern Ukraine campaign",
+     "url": "https://en.wikipedia.org/wiki/Southern_Ukraine_campaign"
+    },
+    {
+     "title": "New phase in war opens up as Ukraine defeats Russia in battle of Kyiv",
+     "url": "https://kyivindependent.com/national/new-phase-in-war-opens-up-as-ukraine-defeats-russia-in-battle-of-kyiv"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "3 marca 2022 r. Rosja atakowała z trzech kierunków, pod Kijowem stała długa kolumna wojsk i powszechnie spodziewano się próby okrążenia stolicy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja próbowała otoczyć Kijów w marcu 2022 r.; 29 marca ogłosiła wycofanie, a 2 kwietnia Ukraina ogłosiła odzyskanie obwodu kijowskiego.",
+      "data": "2022-04-02",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kyiv_(2022)",
+      "title": "Battle of Kyiv (2022)"
+     },
+     {
+      "fakt": "Na południu Rosjanie po zajęciu Chersonia (2 marca) parli na Mikołajów i próbowali go otoczyć oraz oblegali Mariupol.",
+      "data": "2022",
+      "url": "https://en.wikipedia.org/wiki/Southern_Ukraine_campaign",
+      "title": "Southern Ukraine campaign"
+     },
+     {
+      "fakt": "Rosja próbowała posuwać się drogami od Czernihowa i Sum i nacierała na zachód od Kijowa, chcąc oskrzydlić miasto.",
+      "data": "2022-04-06",
+      "url": "https://kyivindependent.com/national/new-phase-in-war-opens-up-as-ukraine-defeats-russia-in-battle-of-kyiv",
+      "title": "New phase in war opens up as Ukraine defeats Russia in battle of Kyiv"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-glebsze-wejscie-poglebi-problemy-rosjan": {
+   "person": "roman-polko",
+   "thesis": "Jeśli Rosjanie wejdą głębiej na wschód Ukrainy, ich problemy się pogłębią: linie zaopatrzenia się wydłużą, a w zdobytych miastach może pojawić się partyzantka.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja zajęła dalsze miasta na wschodzie i południu, a we wrześniu 2022 r. jej obrona w obwodzie charkowskim załamała się i Ukraina odbiła Bałakliję, Kupiańsk i Izium. Na okupowanych terenach, m.in. w Chersoniu i Melitopolu, działała partyzantka.",
+   "outcomeDate": "2022-09-10",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Kupiansk, Izium liberated as Russian defenses collapse amid rapid Ukrainian advance in Kharkiv Oblast",
+     "url": "https://kyivindependent.com/national/kupiansk-izium-liberated-as-russian-defenses-collapse-amid-rapid-ukrainian-advance-in-kharkiv-oblast"
+    },
+    {
+     "title": "Ukraine's partisans won't win war but can 'wreak havoc': Analysts",
+     "url": "https://www.aljazeera.com/news/2022/9/6/ukraine-partisans-wont-win-war-but-can-wreak-havoc-analysts"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "3 marca 2022 r. rosyjska ofensywa już grzęzła na problemach logistycznych, a wielu analityków spodziewało się oporu i partyzantki na zajętych terenach.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Do 10 września 2022 r. ukraińskie wojska odbiły Bałakliję, Kupiańsk i Izium w obwodzie charkowskim, a rosyjska obrona się załamała.",
+      "data": "2022-09-10",
+      "url": "https://kyivindependent.com/national/kupiansk-izium-liberated-as-russian-defenses-collapse-amid-rapid-ukrainian-advance-in-kharkiv-oblast",
+      "title": "Kupiansk, Izium liberated as Russian defenses collapse amid rapid Ukrainian advance in Kharkiv Oblast"
+     },
+     {
+      "fakt": "Latem 2022 r. partyzanci działali na okupowanych terenach: w obwodzie chersońskim od 6 lipca do 2 sierpnia odnotowano 33 akcje oporu, w tym 16 z użyciem przemocy, a pod Melitopolem informowano o wysadzaniu pociągów.",
+      "data": "2022-09-06",
+      "url": "https://www.aljazeera.com/news/2022/9/6/ukraine-partisans-wont-win-war-but-can-wreak-havoc-analysts",
+      "title": "Ukraine's partisans won't win war but can 'wreak havoc': Analysts"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał wydłużone linie zaopatrzenia, partyzantkę i kontruderzenia; kontruderzenia i działania partyzanckie rzeczywiście nastąpiły."
+    }
+   }
+  },
+  "pos-ukrainskie-kontruderzenia-o-miasta": {
+   "person": "roman-polko",
+   "thesis": "Ukraina będzie próbowała kontruderzeń, by odzyskać miasta zajęte przez Rosję.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ukraina kontratakowała już w marcu 2022 r. pod Kijowem (m.in. Makarów i Irpień), we wrześniu odbiła duże obszary obwodu charkowskiego, a 11 listopada 2022 r. wróciła do Chersonia.",
+   "outcomeDate": "2022-11-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "New phase in war opens up as Ukraine defeats Russia in battle of Kyiv",
+     "url": "https://kyivindependent.com/national/new-phase-in-war-opens-up-as-ukraine-defeats-russia-in-battle-of-kyiv"
+    },
+    {
+     "title": "Russia pulls back from Kharkiv area as Ukrainian forces make major gains",
+     "url": "https://www.pbs.org/newshour/world/russia-taken-by-surprise-as-ukrainian-counteroffensive-retakes-areas-in-the-east"
+    },
+    {
+     "title": "2022 Kherson counteroffensive",
+     "url": "https://en.wikipedia.org/wiki/2022_Kherson_counteroffensive"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "Tydzień po inwazji Ukraina broniła się mocniej, niż oczekiwano, i już lokalnie kontratakowała, choć wielu obserwatorów nadal spodziewało się przewagi Rosji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ukraina odbiła Makarów 22 marca, a 28 marca ogłosiła wyzwolenie Irpienia.",
+      "data": "2022-03-28",
+      "url": "https://kyivindependent.com/national/new-phase-in-war-opens-up-as-ukraine-defeats-russia-in-battle-of-kyiv",
+      "title": "New phase in war opens up as Ukraine defeats Russia in battle of Kyiv"
+     },
+     {
+      "fakt": "We wrześniowej kontrofensywie w obwodzie charkowskim Ukraina odzyskała m.in. Bałakliję.",
+      "data": "2022-09-10",
+      "url": "https://www.pbs.org/newshour/world/russia-taken-by-surprise-as-ukrainian-counteroffensive-retakes-areas-in-the-east",
+      "title": "Russia pulls back from Kharkiv area as Ukrainian forces make major gains"
+     },
+     {
+      "fakt": "Wojska ukraińskie weszły do Chersonia 11 listopada 2022 r.",
+      "data": "2022-11-11",
+      "url": "https://en.wikipedia.org/wiki/2022_Kherson_counteroffensive",
+      "title": "2022 Kherson counteroffensive"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na determinację i morale Ukraińców oraz wydłużone linie zaopatrzenia Rosji; kłopoty logistyczne Rosji i skuteczne kontrataki to potwierdziły."
+    }
+   }
+  },
+  "pos-stala-obecnosc-sojusznikow-w-polsce": {
+   "person": "roman-polko",
+   "thesis": "Obecność wojsk sojuszniczych w Polsce przybierze charakter stały.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po czerwcu 2022 r. w Poznaniu powstały pierwsze stałe elementy wojsk USA: wysunięte dowództwo V Korpusu, dowództwo garnizonu i batalion wsparcia. Większość żołnierzy USA nadal jednak służy w Polsce rotacyjnie, a w połowie grudnia 2026 r. decyzji o dużej stałej bazie wciąż nie było.",
+   "outcomeDate": "2026-12-16",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "V Corps Soldiers, NATO partners protect eastern flank",
+     "url": "https://www.army.mil/article/279501"
+    },
+    {
+     "title": "Polish officials send mixed signals on Washington's support for base",
+     "url": "https://www.stripes.com/theaters/europe/2026-12-16/poland-us-base-uncertainty-23775742.html"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2022 r., tuż przed szczytem NATO w Madrycie, oczekiwano wzmocnienia wschodniej flanki, a Polska zabiegała o stałe bazy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W Camp Kościuszko w Poznaniu na stałe stacjonują wysunięte stanowisko dowodzenia V Korpusu, dowództwo garnizonu i batalion wsparcia.",
+      "data": "2024-09-09",
+      "url": "https://www.army.mil/article/279501",
+      "title": "V Corps Soldiers, NATO partners protect eastern flank"
+     },
+     {
+      "fakt": "Większość żołnierzy USA w Polsce służy rotacyjnie, a ostateczna decyzja o nowej stałej bazie nie zapadła.",
+      "data": "2026-12-16",
+      "url": "https://www.stripes.com/theaters/europe/2026-12-16/poland-us-base-uncertainty-23775742.html",
+      "title": "Polish officials send mixed signals on Washington's support for base"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał trwałe zagrożenie ze strony Rosji i koszty rotacji; obecność się utrzymała, lecz nadal opiera się głównie na rotacji."
+    }
+   }
+  },
+  "pos-baltyk-akwenem-nato": {
+   "person": "roman-polko",
+   "thesis": "Po akcesji Finlandii i Szwecji Morze Bałtyckie stanie się akwenem NATO.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Finlandia weszła do NATO w kwietniu 2023 r., a Szwecja 7 marca 2024 r. Od tego czasu wszystkie państwa nad Bałtykiem poza Rosją należą do Sojuszu.",
+   "outcomeDate": "2024-03-07",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "WATCH: Sweden officially joins NATO",
+     "url": "https://www.pbs.org/newshour/world/sweden-officially-joins-nato"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2022 r. oba państwa złożyły już wnioski, poparte przez większość sojuszników; przeszkodą był sprzeciw Turcji, który powszechnie uważano za do przezwyciężenia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "7 marca 2024 r. Szwecja oficjalnie została 32. członkiem NATO, rok po Finlandii.",
+      "data": "2024-03-07",
+      "url": "https://www.pbs.org/newshour/world/sweden-officially-joins-nato",
+      "title": "WATCH: Sweden officially joins NATO"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wiązał zmianę z wejściem Finlandii i Szwecji, i właśnie ich akcesja ją przyniosła."
+    }
+   }
+  },
+  "pos-zamrozenie-wojny-i-kolejne-podboje": {
+   "person": "roman-polko",
+   "thesis": "Rosja będzie prawdopodobnie dążyć do zamrożenia konfliktu po oderwaniu dużej części Ukrainy i odcięciu jej od Morza Czarnego, a potem do odbudowy potencjału, by posuwać się dalej (perspektywa 10–15 lat).",
+   "outcome": "otwarta",
+   "outcomeNote": "Perspektywa 10–15 lat od czerwca 2022 r. jeszcze nie minęła. Ukraina nie została odcięta od Morza Czarnego (porty rejonu Odessy w 2026 r. nadal przeładowywały towary), a w sierpniu 2026 r. Rosja odrzucała zamrożenie walk bez spełnienia jej warunków. Nie da się więc jeszcze ocenić, co zrobi po ewentualnym zamrożeniu.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ministry for Communities and Territories Development: Ukrainian ports have handled over 15 million tonnes of cargo",
+     "url": "https://www.kmu.gov.ua/en/news/minrozvytku-ukrainski-porty-z-pochatku-roku-obrobyly-ponad-15-mln-tonn-vantazhiv"
+    },
+    {
+     "title": "Russia rules out freezing war in Ukraine ahead of US envoy visits to Kyiv, Moscow",
+     "url": "https://kyivindependent.com/russia-rules-out-freezing-war-in-ukraine-ahead-of-us-envoy-visits-to-kyiv-moscow/"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2022 r. Rosja zdobywała teren w Donbasie i trzymała południe Ukrainy; często spodziewano się długiej wojny i tego, że Rosja będzie chciała utrwalić zdobycze, by później wrócić po więcej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od początku 2026 r. do 13 marca porty rejonu Wielkiej Odessy przeładowały 14,5 mln ton ładunków, w tym 8,5 mln ton zboża.",
+      "data": "2026-03-13",
+      "url": "https://www.kmu.gov.ua/en/news/minrozvytku-ukrainski-porty-z-pochatku-roku-obrobyly-ponad-15-mln-tonn-vantazhiv",
+      "title": "Ministry for Communities and Territories Development: Ukrainian ports have handled over 15 million tonnes of cargo"
+     },
+     {
+      "fakt": "Wiceszef MSZ Rosji Michaił Gałuzin oświadczył, że zamrożenie wojny nie jest możliwe bez usunięcia jej „źródłowych przyczyn”.",
+      "data": "2026-08-10",
+      "url": "https://kyivindependent.com/russia-rules-out-freezing-war-in-ukraine-ahead-of-us-envoy-visits-to-kyiv-moscow/",
+      "title": "Russia rules out freezing war in Ukraine ahead of US envoy visits to Kyiv, Moscow"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-rosja-bez-nowego-frontu-przy-baltach": {
+   "person": "roman-polko",
+   "thesis": "Rosja nie otworzy obecnie kolejnego frontu przeciw Przesmykowi Suwalskiemu, Litwie, Łotwie ani Estonii, bo nie ma do tego potencjału.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja nie zaatakowała państw bałtyckich ani Przesmyku Suwalskiego w 2022 r. ani później. Estoński wywiad w lutym 2023 r. oceniał, że atak na Estonię jest mało prawdopodobny, bo rosyjskie jednostki spod jej granicy walczą na Ukrainie.",
+   "outcomeDate": "2023-02-08",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "1.2 Russian Armed Forces near the Estonian border",
+     "url": "https://raport.valisluureamet.ee/2023/en/russian-armed-forces/russian-armed-forces-near-the-estonian-border/"
+    },
+    {
+     "title": "‘Russia has no intention of attacking Estonia or NATO this year,’ says Estonian intelligence report",
+     "url": "https://www.euronews.com/2026/02/11/russia-has-no-intention-of-attacking-estonia-or-nato-this-year-says-estonian-intelligence-"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec czerwca 2022 r. Rosja koncentrowała siły na Donbasie i ponosiła duże straty, a atak na państwo NATO uchodził za bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Raport estońskiego wywiadu z 8 lutego 2023 r.: atak na Estonię w 2023 r. mało prawdopodobny, bo jednostki rosyjskie spod granicy walczą na Ukrainie i poniosły ciężkie straty.",
+      "data": "2023-02-08",
+      "url": "https://raport.valisluureamet.ee/2023/en/russian-armed-forces/russian-armed-forces-near-the-estonian-border/",
+      "title": "1.2 Russian Armed Forces near the Estonian border"
+     },
+     {
+      "fakt": "Estoński wywiad w raporcie z lutego 2026 r. ocenił, że Rosja nie planuje w najbliższym czasie ataku zbrojnego na Estonię ani inne państwo NATO.",
+      "data": "2026-02-11",
+      "url": "https://www.euronews.com/2026/02/11/russia-has-no-intention-of-attacking-estonia-or-nato-this-year-says-estonian-intelligence-",
+      "title": "‘Russia has no intention of attacking Estonia or NATO this year,’ says Estonian intelligence report"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał brak sił i skupienie Rosji na Donbasie, a estoński wywiad potwierdził zaangażowanie jednostek spod granicy na Ukrainie."
+    }
+   }
+  },
+  "pos-propaganda-znow-zagrozi-atomem": {
+   "person": "roman-polko",
+   "thesis": "Rosyjscy propagandyści znów będą grozić światu bronią jądrową i np. zajęciem Warszawy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Groźby jądrowe były w rosyjskich mediach powtarzane przez cały 2022 r. i początek 2023 r. i padały także później, np. w maju 2024 r. Dmitrij Miedwiediew straszył Polskę „radioaktywnym popiołem”. Zapowiedź, że stale powtarzające się groźby usłyszymy znowu, była z góry niemal pewna, więc nie ma czego rozstrzygać.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Former Russian President Threatens Poland with 'Radioactive Ash'",
+     "url": "https://www.novinite.com/articles/226283/Former+Russian+President+Threatens+Poland+with+%27Radioactive+Ash%27"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2023 r. groźby jądrowe i ataki słowne na Polskę były stałym elementem rosyjskiej telewizji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Miedwiediew zagroził Polsce „radioaktywnym popiołem” w razie przyjęcia amerykańskiej broni jądrowej.",
+      "data": "2024-05-27",
+      "url": "https://www.novinite.com/articles/226283/Former+Russian+President+Threatens+Poland+with+%27Radioactive+Ash%27",
+      "title": "Former Russian President Threatens Poland with 'Radioactive Ash'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-bez-inicjatywy-do-2023-wojna-latami": {
+   "person": "roman-polko",
+   "thesis": "Jeśli Ukraina do końca 2023 r. nie przejmie inicjatywy, wojna rozciągnie się na lata.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Kontrofensywa z 2023 r. nie przyniosła przełomu, a wojna trwała nadal we wrześniu 2026 r., po czterech i pół roku od inwazji.",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine's Zelenskyy says 'we are not backing down' as war with Russia enters a new stage",
+     "url": "https://www.pbs.org/newshour/world/ukraines-zelenskyy-says-we-are-not-backing-down-as-war-with-russia-enters-a-new-stage"
+    },
+    {
+     "title": "US seeks to revive Russia-Ukraine ceasefire talks as seven killed in Kyiv",
+     "url": "https://www.aljazeera.com/amp/news/2026/9/25/us-seeking-to-revive-russia-ukraine-ceasefire-talks"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2023 r. oczekiwano ukraińskiej kontrofensywy, a wielu analityków już wtedy zakładało, że wojna może potrwać jeszcze długo.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "1 grudnia 2023 r. Zełenski przyznał, że letnia kontrofensywa nie przyniosła pożądanych rezultatów.",
+      "data": "2023-12-01",
+      "url": "https://www.pbs.org/newshour/world/ukraines-zelenskyy-says-we-are-not-backing-down-as-war-with-russia-enters-a-new-stage",
+      "title": "Ukraine's Zelenskyy says 'we are not backing down' as war with Russia enters a new stage"
+     },
+     {
+      "fakt": "We wrześniu 2026 r. wojna trwała już cztery i pół roku; USA dopiero próbowały wznowić rozmowy o zawieszeniu broni.",
+      "data": "2026-09-25",
+      "url": "https://www.aljazeera.com/amp/news/2026/9/25/us-seeking-to-revive-russia-ukraine-ceasefire-talks",
+      "title": "US seeks to revive Russia-Ukraine ceasefire talks as seven killed in Kyiv"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor zapowiadał wojnę na wyczerpanie i tak się stało; dalszej części o przegrywaniu całego Zachodu nie da się jednoznacznie sprawdzić."
+    }
+   }
+  },
+  "pos-wojna-nie-skonczy-sie-w-2023": {
+   "person": "roman-polko",
+   "thesis": "Wojna Rosji z Ukrainą nie zakończy się w 2023 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wojna nie skończyła się w 2023 r.: w grudniu walki trwały, a rok zamknął się impasem na froncie bez rozejmu. Zapowiedź się spełniła.",
+   "outcomeDate": "2023-12-31",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine ends year in disappointing stalemate with Russia and anxious about aid from allies",
+     "url": "https://www.pbs.org/newshour/world/ukraine-ends-year-in-disappointing-stalemate-with-russia-and-anxious-about-aid-from-allies"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W pierwszą rocznicę inwazji żadna strona nie chciała rozmów na warunkach drugiej, a obie szykowały ofensywy; koniec wojny w 2023 r. uchodził za bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "21 grudnia 2023 r. agencyjna analiza opisywała, że Ukraina kończy rok w impasie w wojnie z Rosją i z obawami o dalszą pomoc.",
+      "data": "2023-12-21",
+      "url": "https://www.pbs.org/newshour/world/ukraine-ends-year-in-disappointing-stalemate-with-russia-and-anxious-about-aid-from-allies",
+      "title": "Ukraine ends year in disappointing stalemate with Russia and anxious about aid from allies"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że budowanie zdolności, np. szkolenie pilotów F-16, potrwa; pierwsze F-16 rzeczywiście nie weszły do walki w 2023 r."
+    }
+   }
+  },
+  "pos-ukraincy-wypra-rosjan-do-wiosny-2024": {
+   "person": "roman-polko",
+   "thesis": "Najpóźniej wiosną 2024 r. Ukraińcy całkowicie wyprą Rosjan z okupowanych terytoriów.",
+   "outcome": "chybiona",
+   "outcomeNote": "Wiosną 2024 r. Rosja nadal okupowała niemal jedną piątą Ukrainy, a w ciągu 2024 r. zajmowała kolejne tereny. Ukraińcy nie wyparli agresora ani nie odcięli lądowego korytarza na Krym.",
+   "outcomeDate": "2024",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russians occupied 4,168 sq km of Ukrainian territory in 2024, losing 420,000 soldiers – ISW",
+     "url": "https://www.pravda.com.ua/eng/news/2025/01/01/7491569/"
+    },
+    {
+     "title": "Russian-occupied territories of Ukraine",
+     "url": "https://en.wikipedia.org/wiki/Russian-occupied_territories_of_Ukraine"
+    }
+   ],
+   "prior": 0.06,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2023 r., po udanych kontrofensywach pod Charkowem i Chersoniem, liczono na dalsze postępy, ale mało kto spodziewał się pełnego wyparcia Rosjan w nieco ponad rok.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2024 r. Rosja zdobyła ok. 4168 km² (na Ukrainie i w obwodzie kurskim), zajmując m.in. Awdijiwkę i Wuhłedar.",
+      "data": "2025-01-01",
+      "url": "https://www.pravda.com.ua/eng/news/2025/01/01/7491569/",
+      "title": "Russians occupied 4,168 sq km of Ukrainian territory in 2024, losing 420,000 soldiers – ISW"
+     },
+     {
+      "fakt": "Na 31 grudnia 2024 r. pod rosyjską kontrolą było ok. 19% Ukrainy (ok. 112 865 km²).",
+      "data": "2024-12-31",
+      "url": "https://en.wikipedia.org/wiki/Russian-occupied_territories_of_Ukraine",
+      "title": "Russian-occupied territories of Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor liczył na budowę ukraińskich zdolności, m.in. F-16, ale wyparcie Rosjan nie nastąpiło, a w 2024 r. to Rosja posuwała się naprzód."
+    }
+   }
+  },
+  "pos-rosja-bedzie-musiala-sie-poddac": {
+   "person": "roman-polko",
+   "thesis": "Rosja będzie musiała się poddać, przy wsparciu także Chin.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Do grudnia 2026 r. Rosja się nie poddała: wojna trwa niemal pięć lat, a Moskwa w negocjacjach stawia własne żądania. Chiny nie wymusiły ustępstw, a ich handel z Rosją w okresie styczeń–wrzesień 2026 r. wzrósł o 31% rok do roku.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    },
+    {
+     "title": "China-Russia Dashboard: Facts and figures on a special relationship",
+     "url": "https://merics.org/en/china-russia-dashboard"
+    }
+   ],
+   "prior": 0.03,
+   "priorConfidence": "wysoka",
+   "priorContext": "W rocznicę inwazji w lutym 2023 r. oczekiwano długiej wojny; Chiny ogłosiły stanowisko ws. pokoju, ale nie odcinały się od Rosji, a kapitulacji mocarstwa atomowego prawie nikt nie przewidywał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wojna trwa prawie pięć lat; Rosja domaga się m.in. prawnie wiążących ograniczeń działań NATO w Europie Wschodniej i na Ukrainie.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     },
+     {
+      "fakt": "Handel Chin z Rosją w okresie styczeń–wrzesień 2026 r. wzrósł o 31% rok do roku, a we wrześniu osiągnął rekordowe 29 mld USD.",
+      "data": "2026",
+      "url": "https://merics.org/en/china-russia-dashboard",
+      "title": "China-Russia Dashboard: Facts and figures on a special relationship"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że Chiny nie zaakceptują rosyjskich gróźb i pomogą zmusić Rosję do poddania się, tymczasem Chiny pozostały ważnym partnerem Rosji."
+    }
+   }
+  },
+  "pos-putin-sukces-na-rocznice-wojny": {
+   "person": "roman-polko",
+   "thesis": "Putin będzie za wszelką cenę szukał sukcesu swoich wojsk, który mógłby ogłosić w okolicy rocznicy wybuchu wojny (24 lutego 2023 r.).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przed rocznicą Rosja prowadziła kosztowne natarcia, przede wszystkim na Bachmut, który według ukraińskich władz chciała zdobyć do 24 lutego. Sukcesu na tę datę nie osiągnęła; Bachmut zdobyła dopiero w maju.",
+   "outcomeDate": "2023-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "ISW: Russia unlikely to achieve war anniversary goal of capturing Bakhmut",
+     "url": "https://kyivindependent.com/isw-russia-unlikely-to-achieve-war-anniversary-goal-of-capturing-bakhmut/"
+    },
+    {
+     "title": "Russia surrounds Bakhmut as Ukraine sends in troops",
+     "url": "https://www.aljazeera.com/news/2023/2/16/russia-surrounds-bakhmut-as-ukraine-sends-in-troops"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2023 r. Ukraina i Zachód spodziewały się rosyjskiej ofensywy przed rocznicą, a walki o Sołedar i Bachmut już trwały.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sekretarz ukraińskiej RBNiO Ołeksij Daniłow informował, że Rosja planuje zająć Bachmut do 24 lutego; ISW uznał to za mało realne.",
+      "data": "2023-02-17",
+      "url": "https://kyivindependent.com/isw-russia-unlikely-to-achieve-war-anniversary-goal-of-capturing-bakhmut/",
+      "title": "ISW: Russia unlikely to achieve war anniversary goal of capturing Bakhmut"
+     },
+     {
+      "fakt": "W lutym 2023 r. Rosja próbowała odciąć Bachmut, Wagner posunął się 2–3 km na północ od miasta, a resort obrony ogłosił zajęcie Krasnej Hory.",
+      "data": "2023-02-16",
+      "url": "https://www.aljazeera.com/news/2023/2/16/russia-surrounds-bakhmut-as-ukraine-sends-in-troops",
+      "title": "Russia surrounds Bakhmut as Ukraine sends in troops"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wiązał presję na sukces ze zbliżającą się rocznicą i gotowością poświęcania żołnierzy, co potwierdziły kosztowne szturmy."
+    }
+   }
+  },
+  "pos-kapitulacja-ukrainy-otworzy-kolejne-konflikty": {
+   "person": "roman-polko",
+   "thesis": "Zakończenie wojny planem opartym na kapitulacji Ukrainy otworzyłoby Rosji drogę do wszczynania konfliktów w Mołdawii, Gruzji, krajach bałkańskich, a zapewne również w Polsce.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Skutek miał nastąpić po zakończeniu wojny kapitulacją Ukrainy. Do grudnia 2026 r. wojna trwała i żadnego porozumienia nie zawarto.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Kushner says ‘considerable’ work left to end Ukraine war",
+     "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na 11 grudnia 2026 r. nie było porozumienia kończącego wojnę; wysłannik USA mówił, że zostało jeszcze dużo pracy i nie ma ostatecznych zobowiązań.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says ‘considerable’ work left to end Ukraine war"
+     },
+     {
+      "fakt": "Na 10 grudnia 2026 r. trwały dopiero uzgodnienia co do dalszych rozmów pokojowych, bez porozumienia i bez zakończenia wojny.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-spotkanie-trump-putin-bez-efektu": {
+   "person": "roman-polko",
+   "thesis": "Spotkanie prezydentów USA i Rosji zapowiedziane na sierpień 2025 r. do niczego nie doprowadzi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Szczyt na Alasce 15 sierpnia 2025 r. zakończył się bez porozumienia i bez zawieszenia broni. Pod koniec grudnia 2026 r. wojna nadal trwa.",
+   "outcomeDate": "2025-08-15",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "'No deal' at Trump-Putin meeting: Key takeaways from Alaska summit",
+     "url": "https://aljazeera.com/news/2025/8/16/no-deal-at-trump-putin-meeting-key-takeaways-from-alaska-summit"
+    },
+    {
+     "title": "On The Front Lines Against Russia, It's Not All Bad News For Ukraine",
+     "url": "https://rferl.org/a/ukraine-russia-frontlines-casualties-winter/33925864.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2025 r. sam Biały Dom tonował oczekiwania przed spotkaniem, a przełom w postaci rozejmu uchodził za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Szczyt Trump–Putin w Anchorage 15 sierpnia 2025 r. zakończył się bez porozumienia i bez ogłoszenia zawieszenia broni.",
+      "data": "2025-08-15",
+      "url": "https://aljazeera.com/news/2025/8/16/no-deal-at-trump-putin-meeting-key-takeaways-from-alaska-summit",
+      "title": "'No deal' at Trump-Putin meeting: Key takeaways from Alaska summit"
+     },
+     {
+      "fakt": "Pod koniec grudnia 2026 r. walki trwają, a Putin nadal stawia za cel zajęcie całego obwodu donieckiego.",
+      "data": "2026-12-23",
+      "url": "https://rferl.org/a/ukraine-russia-frontlines-casualties-winter/33925864.html",
+      "title": "On The Front Lines Against Russia, It's Not All Bad News For Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że odejście od polityki izolowania Putina i wiara w jego słowo nie dadzą efektu; rozmowy faktycznie nie przyniosły porozumienia, ale samego związku przyczynowego fakty nie rozstrzygają."
+    }
+   }
+  },
+  "pos-putin-nie-bedzie-przestrzegal-umow": {
+   "person": "roman-polko",
+   "thesis": "Putin nie będzie przestrzegał żadnych podpisanych z nim umów.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Od sierpnia 2025 r. nie doszło do podpisania porozumienia pokojowego Rosji z Ukrainą, na którym można by to sprawdzić. W grudniu 2026 r. uzgodniono jedynie krótkie świąteczne rozejmy w rozmowach telefonicznych, a wcześniejsze krótkie zawieszenia broni kończyły się wzajemnymi oskarżeniami o łamanie.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+     "url": "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W sierpniu 2025 r., przed spotkaniem na Alasce, powszechnie przypominano łamane przez Rosję porozumienia z Budapesztu i Mińska; żadnej nowej umowy nie było.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Krótkie świąteczne rozejmy z grudnia 2026 r. uzgodniono po telefonach Trumpa z Putinem i Zełenskim; poprzednie krótkie rozejmy (m.in. w kwietniu i maju 2026 r.) kończyły się wzajemnymi oskarżeniami o naruszenia.",
+      "data": "2026-12-12",
+      "url": "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+      "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-slaby-pokoj-przyniesie-kolejna-agresje": {
+   "person": "roman-polko",
+   "thesis": "Porozumienie z Rosją niepoparte siłą, na jej warunkach, byłoby tylko przerwą przed kolejną agresją, jak porozumienia mińskie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź zakłada, że najpierw dojdzie do porozumienia z Rosją. Do grudnia 2026 r. nie zawarto go, a rozmowy wciąż trwały.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Kushner says ‘considerable’ work left to end Ukraine war",
+     "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na 11 grudnia 2026 r. nie było porozumienia kończącego wojnę; wysłannik USA mówił, że zostało jeszcze dużo pracy i nie ma ostatecznych zobowiązań.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says ‘considerable’ work left to end Ukraine war"
+     },
+     {
+      "fakt": "Na 10 grudnia 2026 r. trwały dopiero uzgodnienia co do dalszych rozmów pokojowych, bez porozumienia i bez zakończenia wojny.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-po-porazce-ukrainy-cel-polska": {
+   "person": "roman-polko",
+   "thesis": "Jeśli Ukraina przegra wojnę i powstanie tam marionetkowy rząd, Polska będzie kolejnym celem Rosji.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest przegrana Ukrainy i marionetkowy rząd w Kijowie. Do grudnia 2026 r. nic takiego nie nastąpiło: Ukraina nadal walczyła i negocjowała.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Kushner says ‘considerable’ work left to end Ukraine war",
+     "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na 11 grudnia 2026 r. nie było porozumienia kończącego wojnę; wysłannik USA mówił, że zostało jeszcze dużo pracy i nie ma ostatecznych zobowiązań.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says ‘considerable’ work left to end Ukraine war"
+     },
+     {
+      "fakt": "Na 10 grudnia 2026 r. trwały dopiero uzgodnienia co do dalszych rozmów pokojowych, bez porozumienia i bez zakończenia wojny.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-po-opanowaniu-ukrainy-nowe-zadania-rosji": {
+   "person": "roman-polko",
+   "thesis": "Jeśli Europa pozwoli Rosji opanować Ukrainę, Rosja nie przestanie być agresywna i zacznie wysuwać dalsze żądania, np. wyjścia Polski z NATO.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Skutek miał nastąpić po opanowaniu całej Ukrainy przez Rosję. Na początku 2026 r. okupowała ona niecałe 20% kraju i do grudnia 2026 r. wojna nie była rozstrzygnięta.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia occupied 0.72% of Ukraine's territory in 2025, DeepState reports",
+     "url": "https://euromaidanpress.com/2026/01/02/russia-seized-4336-km%c2%b2-of-ukraine-in-2025-nearly-double-2023-2024-combined-losses"
+    },
+    {
+     "title": "Kushner says ‘considerable’ work left to end Ukraine war",
+     "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku 2026 r. Rosja okupowała 19,25% Ukrainy, w tym cały Krym; Ukraina jako państwo nie upadła.",
+      "data": "2026-01-02",
+      "url": "https://euromaidanpress.com/2026/01/02/russia-seized-4336-km%c2%b2-of-ukraine-in-2025-nearly-double-2023-2024-combined-losses",
+      "title": "Russia occupied 0.72% of Ukraine's territory in 2025, DeepState reports"
+     },
+     {
+      "fakt": "Na 11 grudnia 2026 r. nie było porozumienia kończącego wojnę; wysłannik USA mówił, że zostało jeszcze dużo pracy i nie ma ostatecznych zobowiązań.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says ‘considerable’ work left to end Ukraine war"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-brak-pokoju-na-horyzoncie-2026": {
+   "person": "roman-polko",
+   "thesis": "Porozumienie pokojowe kończące wojnę Rosji z Ukrainą nie jest na horyzoncie (nie nastąpi w najbliższych miesiącach).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przez cały 2026 r. nie zawarto porozumienia pokojowego. W grudniu uzgadniano jedynie krótkie rozejmy świąteczne, a kolejną rundę rozmów zapowiadano dopiero po Nowym Roku.",
+   "outcomeDate": "2026-12-23",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+    },
+    {
+     "title": "Zelenskyy says new round of Ukraine peace talks in Abu Dhabi possible after New Year",
+     "url": "https://www.anews.com.tr/world/2026/12/18/zelenskyy-says-new-round-of-ukraine-peace-talks-in-abu-dhabi-possible-after-new-year"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "Na przełomie 2025 i 2026 r. trwały intensywne rozmowy pod egidą USA, a Tusk mówił o pokoju na horyzoncie, lecz spór o terytoria pozostawał nierozwiązany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 grudnia 2026 r. Putin i Zełenski poparli tylko czasowe rozejmy świąteczne; wojna trwała nadal.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
+      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire"
+     },
+     {
+      "fakt": "Zełenski mówił, że nowa runda rozmów z udziałem USA może odbyć się w Abu Zabi dopiero po Nowym Roku.",
+      "data": "2026-12-18",
+      "url": "https://www.anews.com.tr/world/2026/12/18/zelenskyy-says-new-round-of-ukraine-peace-talks-in-abu-dhabi-possible-after-new-year",
+      "title": "Zelenskyy says new round of Ukraine peace talks in Abu Dhabi possible after New Year"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał brak rosyjskich ustępstw, a do grudnia 2026 r. strony uzgodniły jedynie czasowe rozejmy i wymiany jeńców, bez porozumienia kończącego wojnę."
+    }
+   }
+  },
+  "pos-oddanie-umocnien-donbasu-tylko-pauza": {
+   "person": "roman-polko",
+   "thesis": "Przekazanie Rosji pasa umocnień w Donbasie dałoby tylko kilkumiesięczną pauzę, w której Rosja odbudowałaby potencjał i zyskała podstawę do kolejnego ataku.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest oddanie Rosji umocnień w Donbasie. Do grudnia 2026 r. nie zawarto porozumienia, w którym Ukraina by się na to zgodziła.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Kushner says ‘considerable’ work left to end Ukraine war",
+     "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na 11 grudnia 2026 r. nie było porozumienia kończącego wojnę; wysłannik USA mówił, że zostało jeszcze dużo pracy i nie ma ostatecznych zobowiązań.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says ‘considerable’ work left to end Ukraine war"
+     },
+     {
+      "fakt": "Na 10 grudnia 2026 r. trwały dopiero uzgodnienia co do dalszych rozmów pokojowych, bez porozumienia i bez zakończenia wojny.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-putin-nie-porzuci-celu-calej-ukrainy": {
+   "person": "roman-polko",
+   "thesis": "Putin nie zrezygnuje z celu, jakim jest opanowanie całej Ukrainy.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. Rosja nie zawarła pokoju i według doniesień z 2026 r. nadal uzależniała rozejm od wycofania się Ukrainy z reszty Donbasu. Nie widać rezygnacji z szerszych celów, ale takie żądania nie pozwalają też potwierdzić, że celem pozostaje cała Ukraina; teza nie ma terminu.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2026 r. Putin powtarzał, że osiągnie cele wojny dyplomacją lub siłą, i żądał m.in. całego Donbasu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. Rosja i Ukraina uzgadniały tylko czasowe rozejmy świąteczne, bez porozumienia kończącego wojnę.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
+      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-upadek-ukrainy-kolejna-ofensywa-rosji": {
+   "person": "roman-polko",
+   "thesis": "Upadek Ukrainy byłby wstępem do przygotowania przez Rosję kolejnej ofensywy, mającej zabezpieczyć jej dominację w Europie Środkowo-Wschodniej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź dotyczy sytuacji po upadku Ukrainy. Do grudnia 2026 r. Ukraina nie upadła: nadal walczyła i prowadziła rozmowy pokojowe.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Kushner says ‘considerable’ work left to end Ukraine war",
+     "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    },
+    {
+     "title": "Russia occupied 0.72% of Ukraine's territory in 2025, DeepState reports",
+     "url": "https://euromaidanpress.com/2026/01/02/russia-seized-4336-km%c2%b2-of-ukraine-in-2025-nearly-double-2023-2024-combined-losses"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na 11 grudnia 2026 r. nie było porozumienia kończącego wojnę; wysłannik USA mówił, że zostało jeszcze dużo pracy i nie ma ostatecznych zobowiązań.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says ‘considerable’ work left to end Ukraine war"
+     },
+     {
+      "fakt": "Na początku 2026 r. Rosja okupowała 19,25% Ukrainy, w tym cały Krym; Ukraina jako państwo nie upadła.",
+      "data": "2026-01-02",
+      "url": "https://euromaidanpress.com/2026/01/02/russia-seized-4336-km%c2%b2-of-ukraine-in-2025-nearly-double-2023-2024-combined-losses",
+      "title": "Russia occupied 0.72% of Ukraine's territory in 2025, DeepState reports"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-korea-poludniowa-wysle-sily-na-ukraine": {
+   "person": "roman-polko",
+   "thesis": "Skoro Korea Północna wysyła żołnierzy na wojnę z Ukrainą, Korea Południowa też będzie musiała wysłać tam swoje siły, choćby specjalne.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Korea Południowa nie wysłała wojsk. 1 listopada 2024 r. doradca prezydenta ds. bezpieczeństwa oświadczył, że wysłanie żołnierzy w ogóle nie jest rozważane, a w sierpniu 2026 r. Seul wykluczył nawet dostawy broni dla Ukrainy.",
+   "outcomeDate": "2026-08-11",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "S. Korea not considering troop dispatch to Ukraine: Yoon's nat'l security adviser",
+     "url": "https://koreatimes.co.kr/www/nation/2024/11/113_385492.html"
+    },
+    {
+     "title": "South Korea rules out supplying Ukraine with weapons and air defence systems",
+     "url": "https://www.pravda.com.ua/eng/news/2026/08/11/8048174/"
+    }
+   ],
+   "prior": 0.04,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2024 r. po doniesieniach o północnokoreańskich żołnierzach Seul rozważał broń i obserwatorów, ale wysłanie oddziałów bojowych uchodziło za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Doradca ds. bezpieczeństwa narodowego Shin Won-sik powiedział, że Korea Południowa w ogóle nie rozważa wysłania wojsk na Ukrainę; mówił natomiast o potrzebie wysłania obserwatorów.",
+      "data": "2024-11-01",
+      "url": "https://koreatimes.co.kr/www/nation/2024/11/113_385492.html",
+      "title": "S. Korea not considering troop dispatch to Ukraine: Yoon's nat'l security adviser"
+     },
+     {
+      "fakt": "MSZ w Seulu zapowiedział, że nie przekaże Ukrainie broni śmiercionośnej ani systemów obrony powietrznej i ograniczy się do pomocy humanitarnej.",
+      "data": "2026-08-11",
+      "url": "https://www.pravda.com.ua/eng/news/2026/08/11/8048174/",
+      "title": "South Korea rules out supplying Ukraine with weapons and air defence systems"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-brak-bezposredniego-wsparcia-lotnictwa-usa": {
+   "person": "roman-polko",
+   "thesis": "Amerykańskie lotnictwo strategiczne raczej nie będzie bezpośrednio wspierać Izraela w atakach na Iran.",
+   "outcome": "chybiona",
+   "outcomeNote": "Pięć dni po tej wypowiedzi, w nocy z 21 na 22 czerwca 2025 r., amerykańskie bombowce strategiczne B-2 uderzyły w irański ośrodek wzbogacania uranu w Fordo.",
+   "outcomeDate": "2025-06-22",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "'Historically successful' strike on Iranian nuclear site was 15 years in the making",
+     "url": "https://www.army.mil/article/286669/historically_successful_strike_on_iranian_nuclear_site_was_15_years_in_the_making"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "srednia",
+   "priorContext": "W połowie czerwca 2025 r. trwała otwarta dyskusja, czy USA dołączą do Izraela i użyją B-2 z ciężkimi bombami przeciw Fordo; decyzja nie była jeszcze ogłoszona.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W ramach operacji Midnight Hammer bombowce B-2 z bazy Whiteman uderzyły 22 czerwca 2025 r. (czasu irańskiego) w zakład wzbogacania uranu Fordo.",
+      "data": "2025-06-22",
+      "url": "https://www.army.mil/article/286669/historically_successful_strike_on_iranian_nuclear_site_was_15_years_in_the_making",
+      "title": "'Historically successful' strike on Iranian nuclear site was 15 years in the making"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał, że Izrael ma własne zdolności i wystarczy demonstracja obecności USA, tymczasem USA same zbombardowały irańskie obiekty jądrowe."
+    }
+   }
+  },
+  "pos-usa-nie-zgodza-na-atak-nuklearny": {
+   "person": "roman-polko",
+   "thesis": "USA prawdopodobnie nie zgodzą się na izraelski odwet uderzający w irańskie instalacje nuklearne.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "2 października 2024 r. Joe Biden powiedział, że nie poprze uderzeń w irańskie obiekty nuklearne. 26 października Izrael zaatakował obronę przeciwlotniczą i produkcję rakiet, omijając główne instalacje nuklearne, choć uderzył też w wojskowy kompleks Parczin, związany z dawnym programem broni jądrowej.",
+   "outcomeDate": "2024-10-26",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Under U.S. Pressure, Israel Avoids Iran Nuclear Targets",
+     "url": "https://www.armscontrol.org/act/2024-11/news/under-us-pressure-israel-avoids-iran-nuclear-targets"
+    }
+   ],
+   "prior": 0.82,
+   "priorConfidence": "srednia",
+   "priorContext": "Po irańskim ataku rakietowym z 1 października 2024 r. rozważano różne cele odwetu, a administracja Bidena tuż przed wyborami starała się ograniczyć eskalację.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Biden przed odwetem zapowiedział, że USA nie poprą uderzeń w obiekty nuklearne; 26 października Izrael uderzył w obronę przeciwlotniczą i produkcję rakiet, a także w Parczin.",
+      "data": "2024-11-01",
+      "url": "https://www.armscontrol.org/act/2024-11/news/under-us-pressure-israel-avoids-iran-nuclear-targets",
+      "title": "Under U.S. Pressure, Israel Avoids Iran Nuclear Targets"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał amerykańską niechęć do rozszerzania wojny, co zgadza się z odmową Bidena i apelem o proporcjonalny odwet, lecz skali możliwej reakcji Iranu nie dało się sprawdzić."
+    }
+   }
+  },
+  "pos-atak-na-instalacje-mocniejszy-odwet-iranu": {
+   "person": "roman-polko",
+   "thesis": "Jeśli Izrael uderzy w irańskie instalacje nuklearne, Iran odpowie zdecydowanie mocniejszym odwetem.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "13 czerwca 2025 r. Izrael zaczął uderzać m.in. w ośrodki w Natanz i Isfahanie. Przez 12 dni Iran wystrzelił na Izrael około 550 rakiet balistycznych i około 1000 dronów, wobec 181 rakiet 1 października 2024 r.; zginęło 28 osób.",
+   "outcomeDate": "2025-06-24",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "The Israel-Iran war by the numbers, after 12 days of fighting",
+     "url": "https://www.timesofisrael.com/the-israel-iran-war-by-the-numbers-after-12-days-of-fighting/"
+    },
+    {
+     "title": "Iran fires 181 missiles at Israel; PM: They made a ‘big mistake’ and ‘will pay for it’",
+     "url": "https://www.timesofisrael.com/israel-warns-of-consequences-after-iran-launches-181-missiles-in-major-attack/amp/"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "niska",
+   "priorContext": "Po irańskim ataku rakietowym z 1 października 2024 r. spodziewano się izraelskiej odpowiedzi, a Teheran groził mocniejszym uderzeniem; USA publicznie odradzały atak na obiekty jądrowe.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 12-dniowej wojnie w czerwcu 2025 r. Izrael uderzył m.in. w Natanz i Isfahan, a Iran wystrzelił na Izrael około 550 rakiet balistycznych i około 1000 dronów; w Izraelu zginęło 28 osób.",
+      "data": "2025-06-24",
+      "url": "https://www.timesofisrael.com/the-israel-iran-war-by-the-numbers-after-12-days-of-fighting/",
+      "title": "The Israel-Iran war by the numbers, after 12 days of fighting"
+     },
+     {
+      "fakt": "1 października 2024 r. Iran wystrzelił na Izrael 181 rakiet.",
+      "data": "2024-10-01",
+      "url": "https://www.timesofisrael.com/israel-warns-of-consequences-after-iran-launches-181-missiles-in-major-attack/amp/",
+      "title": "Iran fires 181 missiles at Israel; PM: They made a ‘big mistake’ and ‘will pay for it’"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-iran-dalej-wojna-przez-posrednikow": {
+   "person": "roman-polko",
+   "thesis": "Iran będzie nadal prowadził pełzającą wojnę za pomocą organizacji terrorystycznych, lokalnych milicji i prowokacji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Iran nadal posługiwał się sprzymierzonymi zbrojnymi grupami. Po ataku USA i Izraela na Iran 28 lutego 2026 r. do walki włączyły się te ugrupowania: od lipca 2026 r. jemeńscy Huti przeprowadzili kilkanaście ataków na saudyjskie instalacje naftowe i tankowce, a iraccy bojówkarze atakowali instalacje dronami.",
+   "outcomeDate": "2026",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "With Hezbollah battered, Iran's emerging proxy network of Houthis and Iraqi militias target Saudi Arabia and other U.S. allies",
+     "url": "https://fortune.com/2026/09/09/iran-hezbollah-houthis-saudi-arabia/"
+    },
+    {
+     "title": "Iran's allied militias prove their value in Tehran's widening war",
+     "url": "https://keyt.com/news/national-world/cnn-world/2026/08/01/irans-allied-militias-prove-their-value-in-tehrans-widening-war/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2024 r., po irańskim ostrzale Izraela, Iran od dziesięcioleci opierał strategię na Hezbollahu, Huti i milicjach w Iraku; trudno było oczekiwać, że z niej zrezygnuje.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po ataku USA i Izraela z 28 lutego 2026 r. Iran i jego sojusznicy ostrzeliwali państwa Zatoki; od końca lipca Huti przeprowadzili ponad tuzin ataków na saudyjskie instalacje naftowe i tankowce (dane ACLED), a w lipcu irackie milicje wspierane przez Iran obwiniono o ataki dronów.",
+      "data": "2026-09-09",
+      "url": "https://fortune.com/2026/09/09/iran-hezbollah-houthis-saudi-arabia/",
+      "title": "With Hezbollah battered, Iran's emerging proxy network of Houthis and Iraqi militias target Saudi Arabia and other U.S. allies"
+     },
+     {
+      "fakt": "CNN opisywała, że sprzymierzone z Iranem grupy odbudowują się i wzmacniają pozycję Teheranu w wojnie z USA i Izraelem; Huti ostrzelali rakietami saudyjskie kompleksy naftowe i zaatakowali dwa tankowce.",
+      "data": "2026-08-01",
+      "url": "https://keyt.com/news/national-world/cnn-world/2026/08/01/irans-allied-militias-prove-their-value-in-tehrans-widening-war/",
+      "title": "Iran's allied militias prove their value in Tehran's widening war"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-izrael-bez-bezposredniej-konfrontacji-z-iranem": {
+   "person": "roman-polko",
+   "thesis": "Izrael nie pójdzie na bezpośrednią konfrontację z Iranem, lecz odpowie działaniami wywiadowczymi, likwidacją kluczowych ludzi i operacją w południowym Libanie.",
+   "outcome": "chybiona",
+   "outcomeNote": "26 października 2024 r. izraelskie lotnictwo jawnie zaatakowało cele wojskowe w Iranie, m.in. zakłady produkcji rakiet i stanowiska obrony przeciwlotniczej, w odwecie za ostrzał z 1 października.",
+   "outcomeDate": "2024-10-26",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Israel says it launched strikes on military targets in Iran after explosions heard near Tehran",
+     "url": "https://www.pbs.org/newshour/world/israel-says-it-launched-strikes-on-military-targets-in-iran-after-explosions-heard-near-tehran"
+    }
+   ],
+   "prior": 0.07,
+   "priorConfidence": "wysoka",
+   "priorContext": "2 października 2024 r., dzień po irańskim ostrzale, władze Izraela zapowiadały, że Iran za to zapłaci, i powszechnie oczekiwano bezpośredniego uderzenia; spór dotyczył głównie celów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Izrael przeprowadził naloty na cele wojskowe w Iranie w odwecie za irański atak rakietowy; był to pierwszy otwarty atak izraelskiego wojska na Iran.",
+      "data": "2024-10-26",
+      "url": "https://www.pbs.org/newshour/world/israel-says-it-launched-strikes-on-military-targets-in-iran-after-explosions-heard-near-tehran",
+      "title": "Israel says it launched strikes on military targets in Iran after explosions heard near Tehran"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-kolejne-akty-dywersji-rosji-w-polsce": {
+   "person": "roman-polko",
+   "thesis": "Ostatnie akty dywersji na kolei nie będą ostatnimi działaniami dywersyjnymi Rosji w Polsce; szczególnie niebezpiecznie może być przed Bożym Narodzeniem.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po listopadzie 2025 r. polskie władze przypisywały Rosji kolejne działania, m.in. podpalenie stacji Starlinka we wrześniu 2026 r. i udaremnioną w grudniu 2026 r. próbę podpalenia w Gdańsku.",
+   "outcomeDate": "2026-09-23",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland blames Starlink sabotage on Russia",
+     "url": "https://www.ksat.com/news/world/2026/10/13/poland-blames-starlink-sabotage-on-russia/"
+    },
+    {
+     "title": "Poland says it foiled planned Russian arson attack on Ukrainian supply store",
+     "url": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store/"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2025 r., tuż po wysadzeniu torów na trasie do Lublina, rząd i służby powszechnie ostrzegały przed dalszymi aktami rosyjskiej dywersji po serii podpaleń z lat 2024–2025.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "23 września 2026 r. podpalono stację naziemną Starlinka w Woli Krobowskiej; 12 października polskie władze przypisały sabotaż rosyjskim służbom, a dwóch obywateli Turcji zatrzymano w Niemczech.",
+      "data": "2026-10-13",
+      "url": "https://www.ksat.com/news/world/2026/10/13/poland-blames-starlink-sabotage-on-russia/",
+      "title": "Poland blames Starlink sabotage on Russia"
+     },
+     {
+      "fakt": "21 grudnia 2026 r. ABW poinformowała o udaremnieniu podpalenia w Gdańsku obiektu z zaopatrzeniem dla armii Ukrainy, zleconego według agencji przez GRU; zatrzymano czterech Polaków.",
+      "data": "2026-12-21",
+      "url": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store/",
+      "title": "Poland says it foiled planned Russian arson attack on Ukrainian supply store"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że Rosja eskaluje, bo nie napotyka oporu; kolejne akty nastąpiły, ale samego motywu nie da się sprawdzić."
+    }
+   }
+  },
+  "pos-elity-obwinia-ukraincow-za-dywersje": {
+   "person": "roman-polko",
+   "thesis": "Część polskiej elity politycznej zacznie wkrótce powtarzać, że dywersja na kolei to sprawka Ukraińców, którzy chcą wciągnąć Polskę w wojnę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W dniach po dywersji (listopad 2025) Grzegorz Braun nazwał ją prowokacją podżegaczy wojennych, a według Onetu Braun, Sławomir Mentzen i Leszek Miller sugerowali, że za zamachem mogli stać Ukraińcy. Śledczy wiązali sprawców, dwóch obywateli Ukrainy, z rosyjskim wywiadem.",
+   "outcomeDate": "2025-11-23",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "„Stan Wyjątkowy\". Awantura o dywersję na torach. Sikorski atakuje Nawrockiego. Komuniści Kaczyńskiego lepsi od Czarzastego",
+     "url": "https://wiadomosci.onet.pl/kraj/stan-wyjatkowy-awantura-o-dywersje-na-torach-sikorski-atakuje-nawrockiego-komunisci/bztww53"
+    },
+    {
+     "title": "\"Ociera się o zdradę\". Radosław Sikorski reaguje na słowa Brauna",
+     "url": "https://wydarzenia.interia.pl/kraj/news-ociera-sie-o-zdrade-radoslaw-sikorski-reaguje-na-slowa-braun,nId,22455619"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Po incydencie z dronami we wrześniu 2025 r. część skrajnej prawicy już oskarżała Ukrainę o prowokację, a w dniu po dywersji pojawiały się pierwsze aluzje, więc powtórka narracji była bardzo prawdopodobna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Onet podał, że Braun, Mentzen i Miller przekonują, iż za próbą zamachu mogą stać Ukraińcy; wpis Brauna o „bitwie o szyny” jako prowokacji odczytał jako tezę o wciąganiu Polski w wojnę.",
+      "data": "2025-11-23",
+      "url": "https://wiadomosci.onet.pl/kraj/stan-wyjatkowy-awantura-o-dywersje-na-torach-sikorski-atakuje-nawrockiego-komunisci/bztww53",
+      "title": "„Stan Wyjątkowy\". Awantura o dywersję na torach. Sikorski atakuje Nawrockiego. Komuniści Kaczyńskiego lepsi od Czarzastego"
+     },
+     {
+      "fakt": "Radosław Sikorski zarzucił Braunowi, że od razu obwinia Ukraińców, po jego wpisie o „bitwie o szyny” jako prowokacji podżegaczy wojennych.",
+      "data": "2025-11",
+      "url": "https://wydarzenia.interia.pl/kraj/news-ociera-sie-o-zdrade-radoslaw-sikorski-reaguje-na-slowa-braun,nId,22455619",
+      "title": "\"Ociera się o zdradę\". Radosław Sikorski reaguje na słowa Brauna"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-rozejm-2025-czas-na-przygotowanie-rosji": {
+   "person": "roman-polko",
+   "thesis": "Jeśli w 2025 r. zostanie podpisany rozejm w sprawie Ukrainy, Putin wykorzysta ten czas do przygotowania kolejnej konfrontacji.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem był rozejm podpisany w 2025 r. Nie doszło do niego, a jeszcze w grudniu 2026 r. nie było porozumienia kończącego wojnę.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Kushner says ‘considerable’ work left to end Ukraine war",
+     "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na 11 grudnia 2026 r. nie było porozumienia kończącego wojnę; wysłannik USA mówił, że zostało jeszcze dużo pracy i nie ma ostatecznych zobowiązań.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says ‘considerable’ work left to end Ukraine war"
+     },
+     {
+      "fakt": "Na 10 grudnia 2026 r. trwały dopiero uzgodnienia co do dalszych rozmów pokojowych, bez porozumienia i bez zakończenia wojny.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-operacja-nie-obali-rzadu-w-iranie": {
+   "person": "roman-polko",
+   "thesis": "Operacja USA i Izraela nie doprowadzi do obalenia rządu w Iranie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po zabiciu Alego Chameneiego 8 marca 2026 r. władzę przejął jego syn Modżtaba. W grudniu 2026 r. Modżtaba Chamenei nadal był najwyższym przywódcą, a Republika Islamska przetrwała.",
+   "outcomeDate": "2026-12-14",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Mojtaba Khamenei, a son of Iran's late supreme leader, is chosen to replace his father",
+     "url": "https://www.pbs.org/newshour/world/mojtaba-khamenei-a-son-of-irans-late-supreme-leader-is-chosen-to-replace-his-father"
+    },
+    {
+     "title": "Iran's supreme leader rejects top clerical rank amid power consolidation",
+     "url": "https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation"
+    }
+   ],
+   "prior": 0.82,
+   "priorConfidence": "srednia",
+   "priorContext": "3 marca 2026 r., kilka dni po rozpoczęciu uderzeń i śmierci Alego Chameneiego, władze w Teheranie nadal działały, a same naloty bez wojsk lądowych rzadko obalają rządy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "8 marca 2026 r. następcą zabitego Alego Chameneiego ogłoszono jego syna Modżtabę.",
+      "data": "2026-03-08",
+      "url": "https://www.pbs.org/newshour/world/mojtaba-khamenei-a-son-of-irans-late-supreme-leader-is-chosen-to-replace-his-father",
+      "title": "Mojtaba Khamenei, a son of Iran's late supreme leader, is chosen to replace his father"
+     },
+     {
+      "fakt": "14 grudnia 2026 r. Modżtaba Chamenei był najwyższym przywódcą Iranu, a system władzy Republiki Islamskiej trwał.",
+      "data": "2026-12-14",
+      "url": "https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation",
+      "title": "Iran's supreme leader rejects top clerical rank amid power consolidation"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-brak-demokratyzacji-iranu-po-operacji": {
+   "person": "roman-polko",
+   "thesis": "Obecna operacja przeciw Iranowi nie doprowadzi do demokratycznych zmian w Iranie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po śmierci Alego Chameneiego najwyższym przywódcą został w marcu 2026 r. jego syn Modżtaba, a 6 maja 2026 r. USA ogłosiły koniec operacji „Epic Fury”. Demokratyzacji nie było: władze nadal rządzą, a od marca do końca sierpnia wykonały polityczne wyroki śmierci na co najmniej 59 mężczyznach.",
+   "outcomeDate": "2026-05-06",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Iran authorities support continuity with backing for Mojtaba Khamenei",
+     "url": "https://www.aljazeera.com/news/2026/3/9/irans-authorities-showcase-continuity-as-they-back-new-leader-during-war"
+    },
+    {
+     "title": "'Epic Fury', offensive stage of Iran war, is 'over': Rubio",
+     "url": "https://gulfnews.com/amp/story/world%2Famericas%2Frubio-says-epic-fury-offensive-stage-of-iran-war-is-over-1.500530428"
+    },
+    {
+     "title": "Iran: Ongoing Unlawful Execution Campaign Against Protesters",
+     "url": "https://hrw.org/news/2026/09/10/iran-ongoing-unlawful-execution-campaign-against-protesters"
+    }
+   ],
+   "prior": 0.94,
+   "priorConfidence": "srednia",
+   "priorContext": "W pierwszych dniach po rozpoczęciu uderzeń i śmierci Chameneiego pojawiały się nadzieje na upadek reżimu, ale opozycja nie miała siły zbrojnej ani przywództwa w kraju, a naloty rzadko same zmieniają ustrój.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zgromadzenie Ekspertów wybrało Modżtabę Chameneiego, syna zabitego przywódcy, na najwyższego przywódcę.",
+      "data": "2026-03-09",
+      "url": "https://www.aljazeera.com/news/2026/3/9/irans-authorities-showcase-continuity-as-they-back-new-leader-during-war",
+      "title": "Iran authorities support continuity with backing for Mojtaba Khamenei"
+     },
+     {
+      "fakt": "Rubio ogłosił, że operacja „Epic Fury” jest zakończona.",
+      "data": "2026-05-06",
+      "url": "https://gulfnews.com/amp/story/world%2Famericas%2Frubio-says-epic-fury-offensive-stage-of-iran-war-is-over-1.500530428",
+      "title": "'Epic Fury', offensive stage of Iran war, is 'over': Rubio"
+     },
+     {
+      "fakt": "Od 18 marca do końca sierpnia 2026 r. władze Iranu wykonały egzekucje co najmniej 59 mężczyzn z politycznych oskarżeń, w tym 29 zatrzymanych w związku z protestami.",
+      "data": "2026-09-10",
+      "url": "https://hrw.org/news/2026/09/10/iran-ongoing-unlawful-execution-campaign-against-protesters",
+      "title": "Iran: Ongoing Unlawful Execution Campaign Against Protesters"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-rakiety-dla-ukrainy-trafia-na-bliski-wschod": {
+   "person": "roman-polko",
+   "thesis": "Z powodu operacji przeciw Iranowi wiele rakiet, które mogłyby wesprzeć Ukrainę, nie trafi na front, bo USA skupią się na obronie swoich baz na Bliskim Wschodzie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W wojnie z Iranem USA zużyły dużą część zapasu pocisków Patriot (według ośrodka CSIS zapas spadł z ponad 2300 do około 800). 5 sierpnia 2026 r. Zełenski podał, że Ukraina dostaje trzy razy mniej rakiet obrony powietrznej niż w 2025 r.",
+   "outcomeDate": "2026-08-05",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "The soaring demand for Patriot missiles, from the Middle East to Ukraine",
+     "url": "https://www.kuow.org/npr-news/2026-08-04/the-soaring-demand-for-patriot-missiles-from-the-middle-east-to-ukraine"
+    },
+    {
+     "title": "Zelenskyy: Air defence missile supplies to Ukraine have fallen threefold since 2025",
+     "url": "https://www.pravda.com.ua/eng/news/2026/08/05/8047371/"
+    },
+    {
+     "title": "Zelenskiy urges faster Patriot deliveries as Europe’s PULR programme weapons funding dries up",
+     "url": "https://www.intellinews.com/zelenskiy-urges-faster-patriot-deliveries-as-europe-s-pulr-programme-weapons-funding-dries-up-446683/"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "3 marca 2026 r., kilka dni po rozpoczęciu uderzeń na Iran, powszechnie obawiano się, że masowe zużycie pocisków przechwytujących ograniczy dostawy dla Ukrainy, choć skala i czas trwania wojny były nieznane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zapas amerykańskich pocisków Patriot spadł z ponad 2300 przed wojną z Iranem (28 lutego 2026 r.) do około 800 według CSIS.",
+      "data": "2026-08-04",
+      "url": "https://www.kuow.org/npr-news/2026-08-04/the-soaring-demand-for-patriot-missiles-from-the-middle-east-to-ukraine",
+      "title": "The soaring demand for Patriot missiles, from the Middle East to Ukraine"
+     },
+     {
+      "fakt": "Zełenski podał, że dostawy rakiet obrony powietrznej dla Ukrainy w 2026 r. spadły trzykrotnie wobec 2025 r.",
+      "data": "2026-08-05",
+      "url": "https://www.pravda.com.ua/eng/news/2026/08/05/8047371/",
+      "title": "Zelenskyy: Air defence missile supplies to Ukraine have fallen threefold since 2025"
+     },
+     {
+      "fakt": "4 czerwca 2026 r. Zełenski mówił, że liczba dostaw gwałtownie spadła, częściowo z powodu wojny z Iranem i braków pocisków Patriot.",
+      "data": "2026-06-04",
+      "url": "https://www.intellinews.com/zelenskiy-urges-faster-patriot-deliveries-as-europe-s-pulr-programme-weapons-funding-dries-up-446683/",
+      "title": "Zelenskiy urges faster Patriot deliveries as Europe’s PULR programme weapons funding dries up"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał przekierowanie uwagi i zasobów na obronę w regionie, a fakty pokazały duże zużycie pocisków tam i spadek dostaw dla Ukrainy."
+    }
+   }
+  },
+  "pos-pokoj-witkoffa-oznacza-przejecie-ukrainy": {
+   "person": "roman-polko",
+   "thesis": "Pokój w wersji negocjowanej przez Witkoffa oznaczałby, że Rosja przejmie całą Ukrainę, osadzi marionetkowy rząd, będzie mordować walczących o niepodległość i wcielać młodych ludzi do dalszej ekspansji.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Skutek miał wynikać z zawarcia pokoju negocjowanego przez Witkoffa. Do grudnia 2026 r. takiego porozumienia nie zawarto.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Kushner says ‘considerable’ work left to end Ukraine war",
+     "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na 11 grudnia 2026 r. nie było porozumienia kończącego wojnę; wysłannik USA mówił, że zostało jeszcze dużo pracy i nie ma ostatecznych zobowiązań.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says ‘considerable’ work left to end Ukraine war"
+     },
+     {
+      "fakt": "Na 10 grudnia 2026 r. trwały dopiero uzgodnienia co do dalszych rozmów pokojowych, bez porozumienia i bez zakończenia wojny.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-szwecja-wkrotce-w-nato": {
+   "person": "roman-polko",
+   "thesis": "Szwecja wkrótce dołączy do NATO.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Szwecja formalnie została 32. członkiem NATO 7 marca 2024 r., niecałe dwa tygodnie po wypowiedzi.",
+   "outcomeDate": "2024-03-07",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "WATCH: Sweden officially joins NATO",
+     "url": "https://www.pbs.org/newshour/world/sweden-officially-joins-nato"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "24 lutego 2024 r. Turcja już ratyfikowała akcesję, a węgierski parlament miał głosować w najbliższych dniach po zapowiedziach rządu, że ją poprze.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Szwecja formalnie przystąpiła do NATO 7 marca 2024 r.",
+      "data": "2024-03-07",
+      "url": "https://www.pbs.org/newshour/world/sweden-officially-joins-nato",
+      "title": "WATCH: Sweden officially joins NATO"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-putin-wygra-wybory-2024": {
+   "person": "roman-polko",
+   "thesis": "Putin wygra wybory prezydenckie w Rosji w 2024 roku.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W wyborach 15–17 marca 2024 r. Putin otrzymał według Centralnej Komisji Wyborczej 87,28% głosów i został ogłoszony zwycięzcą 21 marca. Wybory krytykowano jako niewolne.",
+   "outcomeDate": "2024-03-21",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian electoral authority officially declares Putin winner in presidential poll",
+     "url": "https://www.aa.com.tr/en/asia-pacific/russian-electoral-authority-officially-declares-putin-winner-in-presidential-poll/3170664"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2024 r. władze nie dopuściły realnych konkurentów, Nawalny zmarł w kolonii karnej i zwycięstwo Putina było powszechnie uznawane za przesądzone.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "21 marca 2024 r. Centralna Komisja Wyborcza zatwierdziła zwycięstwo Putina z wynikiem 87,28% przy frekwencji 77,49%.",
+      "data": "2024-03-21",
+      "url": "https://www.aa.com.tr/en/asia-pacific/russian-electoral-authority-officially-declares-putin-winner-in-presidential-poll/3170664",
+      "title": "Russian electoral authority officially declares Putin winner in presidential poll"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-polsce-nie-grozi-wojna-filmowa": {
+   "person": "roman-polko",
+   "thesis": "Polsce nie grozi konwencjonalna wojna znana z filmów, natomiast możliwe są działania hybrydowe, terrorystyczne i uderzenia w infrastrukturę krytyczną.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. Polska nie została zaatakowana w otwartej wojnie, a estoński wywiad w lutym 2026 r. nie widział planów rosyjskiego ataku na NATO. Były natomiast wtargnięcie rosyjskich dronów (10 września 2025 r.) i dywersja na linii kolejowej Warszawa–Dorohusk (listopad 2025 r.). Teza nie ma terminu, więc ostatecznie rozstrzygnąć jej nie można.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland says it shot down Russian drones that violated its airspace during strikes on Ukraine",
+     "url": "https://www.pbs.org/newshour/world/poland-says-it-shot-down-russian-drones-that-violated-its-airspace-during-strikes-on-ukraine"
+    },
+    {
+     "title": "Śledztwo w sprawie aktów dywersji przeciwko infrastrukturze kolejowej",
+     "url": "https://www.gov.pl/web/prokuratura-krajowa/akty-sabotazu-kolej"
+    },
+    {
+     "title": "‘Russia has no intention of attacking Estonia or NATO this year,’ says Estonian intelligence report",
+     "url": "https://www.euronews.com/2026/02/11/russia-has-no-intention-of-attacking-estonia-or-nato-this-year-says-estonian-intelligence-"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2024 r. część polityków i wojskowych ostrzegała przed wojną z Rosją w perspektywie kilku lat, ale bliski pełnoskalowy atak na państwo NATO uchodził za mało prawdopodobny, a sabotaż i działania hybrydowe już trwały.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 września 2025 r. rosyjskie drony naruszyły polską przestrzeń powietrzną (19 naruszeń), część zestrzelono.",
+      "data": "2025-09-10",
+      "url": "https://www.pbs.org/newshour/world/poland-says-it-shot-down-russian-drones-that-violated-its-airspace-during-strikes-on-ukraine",
+      "title": "Poland says it shot down Russian drones that violated its airspace during strikes on Ukraine"
+     },
+     {
+      "fakt": "17 listopada 2025 r. prokuratura wszczęła śledztwo w sprawie dywersji o charakterze terrorystycznym na linii kolejowej nr 7, m.in. z użyciem materiałów wybuchowych.",
+      "data": "2025-11-17",
+      "url": "https://www.gov.pl/web/prokuratura-krajowa/akty-sabotazu-kolej",
+      "title": "Śledztwo w sprawie aktów dywersji przeciwko infrastrukturze kolejowej"
+     },
+     {
+      "fakt": "Estoński wywiad w raporcie z lutego 2026 r. ocenił, że Rosja nie planuje w najbliższym czasie ataku zbrojnego na Estonię ani inne państwo NATO.",
+      "data": "2026-02-11",
+      "url": "https://www.euronews.com/2026/02/11/russia-has-no-intention-of-attacking-estonia-or-nato-this-year-says-estonian-intelligence-",
+      "title": "‘Russia has no intention of attacking Estonia or NATO this year,’ says Estonian intelligence report"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-inny-prezydent-usa-za-kilka-lat": {
+   "person": "roman-polko",
+   "thesis": "Za kilka lat Stany Zjednoczone będą prawdopodobnie miały innego prezydenta.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do 23 grudnia 2026 r. prezydentem USA pozostaje Donald Trump, więc zapowiadany termin „za kilka lat” jeszcze nie nadszedł. Jego kadencja kończy się w styczniu 2029 r., a w październiku 2025 r. sam przyznał, że nie może kandydować po raz kolejny.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "'It's Pretty Clear': Trump Gives Surprise Update On 2028 'Third Term' Talk",
+     "url": "https://www.yahoo.com/news/articles/pretty-clear-trump-gives-surprise-040507104.html"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2026 r. Trump był w drugiej kadencji kończącej się w styczniu 2029 r., a 22. poprawka zabrania trzeciego wyboru.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "29 października 2025 r. cytowano słowa Trumpa o trzeciej kadencji: „it's pretty clear. I'm not allowed to run”.",
+      "data": "2025-10-29",
+      "url": "https://www.yahoo.com/news/articles/pretty-clear-trump-gives-surprise-040507104.html",
+      "title": "'It's Pretty Clear': Trump Gives Surprise Update On 2028 'Third Term' Talk"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-moldawia-nastepna-potem-tranzyt-do-krolewca": {
+   "person": "roman-polko",
+   "thesis": "Jeśli Putin zobaczy, że może zagarniać terytoria, następna będzie Mołdawia, a później Rosja upomni się o przejazd przez Litwę lub Polskę do obwodu królewieckiego.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest pokazanie Rosji, że może bezkarnie brać cudze ziemie, czyli zgoda na ustępstwa. Do grudnia 2026 r. nie zawarto porozumienia oddającego Rosji terytoria.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Kushner says ‘considerable’ work left to end Ukraine war",
+     "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na 11 grudnia 2026 r. nie było porozumienia kończącego wojnę; wysłannik USA mówił, że zostało jeszcze dużo pracy i nie ma ostatecznych zobowiązań.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says ‘considerable’ work left to end Ukraine war"
+     },
+     {
+      "fakt": "Na 10 grudnia 2026 r. trwały dopiero uzgodnienia co do dalszych rozmów pokojowych, bez porozumienia i bez zakończenia wojny.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pos-putin-nie-zrezygnuje-z-prowadzenia-wojny": {
+   "person": "roman-polko",
+   "thesis": "Putin nie zrezygnuje z prowadzenia wojny.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Od marca 2025 r. do grudnia 2026 r. Rosja nie zakończyła wojny. W grudniu 2026 r. zgodziła się tylko na krótkie świąteczne przerwy w walkach, a Putin nadal odrzucał nazwanie swoich działań inwazją. Teza nie ma terminu, więc nie jest jeszcze rozstrzygnięta ostatecznie, ale dotychczasowy przebieg wydarzeń ją potwierdza.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+    },
+    {
+     "title": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war",
+     "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war"
+    }
+   ],
+   "prior": 0.82,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2025 r. administracja Trumpa forsowała szybkie zawieszenie broni i część obserwatorów liczyła na porozumienie w 2025 r., choć żądania Rosji pozostawały maksymalistyczne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 grudnia 2026 r. Trump ogłosił, a Moskwa potwierdziła jedynie krótkie świąteczne rozejmy (31 XII–2 I i 6–8 I); trwałego zawieszenia broni nie ma.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
+      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire"
+     },
+     {
+      "fakt": "15 grudnia 2026 r. wojna nadal trwała (blisko pięć lat); Putin na szczycie G20 zaprzeczał, że Rosja dokonała inwazji.",
+      "data": "2026-12-15",
+      "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
+      "title": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

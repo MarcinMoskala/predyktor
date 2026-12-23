@@ -1,0 +1,3784 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "jws-brak-ofensywy-ukrainy-pod-chersoniem",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-kosztowna-rywalizacja-turcji-na-wielu-kierunkach",
+   "wzorzec": "kierunek-niezgodny",
+   "ocena": "kierunek-niezgodny",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "mlt-usa-rosja-nie-polacza-sil-przeciw-chinom": {
+   "person": "michal-lubina",
+   "thesis": "USA i Rosja nie połączą sił przeciwko Chinom (nie będzie odwróconego manewru Nixona).",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. Rosja nie przyłączyła się do USA przeciw Chinom. Przeciwnie, 20 maja 2026 r. w Pekinie Putin i Xi podpisali ponad 40 porozumień i zgodzili się przedłużyć traktat o przyjaźni, a Chiny od 2022 r. są głównym partnerem handlowym Rosji. Prognoza nie ma terminu.",
+   "outcomeDate": "2026-05-20",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Putin and Xi hail their friendship and growing energy trade at their meeting in Beijing",
+     "url": "https://www.pbs.org/newshour/world/putin-and-xi-hail-their-friendship-and-growing-energy-trade-at-their-meeting-in-beijing"
+    },
+    {
+     "title": "How China became Russia's economic lifeline",
+     "url": "https://www.hellenicshippingnews.com/how-china-became-russias-economic-lifeline/"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2018 r. po szczycie w Helsinkach mówiono o resecie, ale relacje USA–Rosja były bardzo złe, a Rosja ćwiczyła z Chinami; sojusz przeciw Chinom uważano za nierealny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Putin i Xi podpisali w Pekinie ponad 40 porozumień, uzgodnili przedłużenie traktatu z 2001 r.; Chiny są największym partnerem handlowym Rosji od 2022 r.",
+      "data": "2026-05-20",
+      "url": "https://www.pbs.org/newshour/world/putin-and-xi-hail-their-friendship-and-growing-energy-trade-at-their-meeting-in-beijing",
+      "title": "Putin and Xi hail their friendship and growing energy trade at their meeting in Beijing"
+     },
+     {
+      "fakt": "Chiny dostarczyły ok. 90% rosyjskiego importu technologii objętych sankcjami w 2025 r.",
+      "data": "2026-05-21",
+      "url": "https://www.hellenicshippingnews.com/how-china-became-russias-economic-lifeline/",
+      "title": "How China became Russia's economic lifeline"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że Rosja podporządkowuje się Chinom tylko tymczasowo, dążąc do statusu mocarstwa; bliskość z Chinami trwa, a tymczasowości nie widać."
+    }
+   }
+  },
+  "mlt-rosja-dostarczy-chinom-56-mln-ton-ropy": {
+   "person": "michal-lubina",
+   "thesis": "Do 2020 r. Rosja dostarczy Chinom 56 mln ton ropy, czyli około 20% całego rosyjskiego eksportu.",
+   "outcome": "chybiona",
+   "outcomeNote": "W 2020 r. Rosja dostarczyła Chinom 83,57 mln ton ropy przy całym eksporcie około 239 mln ton, czyli mniej więcej 35%. To o prawie połowę więcej, niż zapowiadano, i znacznie większy udział niż 20%.",
+   "outcomeDate": "2020",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russia becomes second largest oil exporter to China in 2020",
+     "url": "https://tass.com/economy/1246869"
+    },
+    {
+     "title": "Russia's crude oil exports declined by 11% to 239 Mt in 2020",
+     "url": "https://www.enerdata.net/publications/daily-energy-news/russias-crude-oil-exports-declined-11-239-mt-2020.html"
+    }
+   ],
+   "prior": 0.08,
+   "priorConfidence": "niska",
+   "priorContext": "W październiku 2018 r. Rosja była już największym dostawcą ropy do Chin i jej dostawy szybko rosły po rozbudowie ropociągu WSTO, więc poziom 56 mln ton był już przekroczony.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według chińskiej administracji celnej Rosja dostarczyła Chinom w 2020 r. ponad 83,57 mln ton ropy.",
+      "data": "2021-01-20",
+      "url": "https://tass.com/economy/1246869",
+      "title": "Russia becomes second largest oil exporter to China in 2020"
+     },
+     {
+      "fakt": "Cały rosyjski eksport ropy w 2020 r. spadł o 11%, do 239 mln ton.",
+      "data": "2021",
+      "url": "https://www.enerdata.net/publications/daily-energy-news/russias-crude-oil-exports-declined-11-239-mt-2020.html",
+      "title": "Russia's crude oil exports declined by 11% to 239 Mt in 2020"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał zwrot Rosji ku Chinom po kryzysie 2008 r. i on rzeczywiście trwał, ale skalę dostaw mocno zaniżył."
+    }
+   }
+  },
+  "mlt-chiny-zrodlem-technologii-dla-rosji": {
+   "person": "michal-lubina",
+   "thesis": "Chiny prawdopodobnie staną się dla Rosji źródłem zaawansowanej technologii.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chiny stały się głównym zagranicznym źródłem technologii dla Rosji. Według Bloomberga w 2025 r. dostarczały około 90% objętych sankcjami technologii sprowadzanych przez Rosję, wobec około 80% rok wcześniej.",
+   "outcomeDate": "2025",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China Now Supplies 90% of Russia's Sanctioned Tech Imports – Bloomberg",
+     "url": "https://themoscowtimes.com/2026/05/01/china-now-supplies-90-of-russias-sanctioned-tech-imports-bloomberg-a92662"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec 2014 r., po pierwszych sankcjach za Krym, Rosja zwracała się ku Chinom, które szybko rozwijały własny przemysł elektroniczny i maszynowy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Udział Chin w rosyjskim imporcie technologii objętych sankcjami sięgnął 90%, wobec około 80% rok wcześniej; Chiny dostarczały też 36% całego rosyjskiego importu.",
+      "data": "2026-05-01",
+      "url": "https://themoscowtimes.com/2026/05/01/china-now-supplies-90-of-russias-sanctioned-tech-imports-bloomberg-a92662",
+      "title": "China Now Supplies 90% of Russia's Sanctioned Tech Imports – Bloomberg"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-azja-nie-zrownowazy-handlu-z-europa": {
+   "person": "michal-lubina",
+   "thesis": "Rosja w najbliższym czasie nie zdoła zrównoważyć handlu z Europą handlem z Chinami i resztą Azji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2015 r. do UE trafiała prawie połowa rosyjskiego eksportu, a do Chin niewiele ponad 8%. Jeszcze w 2019 r. UE miała około 45% eksportu i 36% importu Rosji, a Chiny odpowiednio 13% i 22%.",
+   "outcomeDate": "2019",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Minor shifts in the structure of Russian foreign trade",
+     "url": "https://www.bofit.fi/en/monitoring/weekly/2016/vw201606_3"
+    },
+    {
+     "title": "Sluggish trends in Russian goods trade last year",
+     "url": "https://www.bofit.fi/en/monitoring/weekly/2020/vw202009_2/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec 2014 r. UE miała około połowy rosyjskiego handlu, a nowe gazociągi na wschód miały ruszyć dopiero po kilku latach.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2015 r. UE: prawie połowa eksportu i niecałe 40% importu Rosji; Chiny: ponad 8% eksportu i prawie 20% importu.",
+      "data": "2016",
+      "url": "https://www.bofit.fi/en/monitoring/weekly/2016/vw201606_3",
+      "title": "Minor shifts in the structure of Russian foreign trade"
+     },
+     {
+      "fakt": "W 2019 r. UE: około 45% eksportu i 36% importu Rosji; Chiny: około 13% eksportu i 22% importu.",
+      "data": "2020-02-28",
+      "url": "https://www.bofit.fi/en/monitoring/weekly/2020/vw202009_2/",
+      "title": "Sluggish trends in Russian goods trade last year"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na skalę udziału UE w handlu i inwestycjach, której nie dało się szybko zastąpić; dane to potwierdziły."
+    }
+   }
+  },
+  "mlt-koniec-dyktatury-bez-konca-dominacji-wojska": {
+   "person": "michal-lubina",
+   "thesis": "Po zwycięstwie NLD w Birmie skończy się dyktatura, ale nie dominacja wojska: Suu Kyi będzie współrządzić z armią.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od 2016 r. rządziła NLD z Suu Kyi na czele, a wojsko zachowało około jednej czwartej miejsc w parlamencie, weto wobec zmian konstytucji i kontrolę nad bezpieczeństwem. Ten układ trwał do zamachu stanu 1 lutego 2021 r.",
+   "outcomeDate": "2016-04-06",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "State Counsellor of Myanmar",
+     "url": "https://en.wikipedia.org/wiki/State_Counsellor_(Myanmar)"
+    },
+    {
+     "title": "End of Myanmar's Rocky Road to Democracy?",
+     "url": "https://carnegieendowment.org/russia-eurasia/posts/2021/02/end-of-myanmars-rocky-road-to-democracy"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2015 r. armia zapowiadała uznanie wyniku, a konstytucja z 2008 r. gwarantowała jej resorty siłowe i weto, więc oczekiwano współrządzenia, choć z obawami o zachowanie wojska.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "6 kwietnia 2016 r. utworzono urząd Radcy Stanu, faktycznego szefa rządu, który objęła Suu Kyi.",
+      "data": "2016-04-06",
+      "url": "https://en.wikipedia.org/wiki/State_Counsellor_(Myanmar)",
+      "title": "State Counsellor of Myanmar"
+     },
+     {
+      "fakt": "W rządach NLD wojsko zachowało około jednej czwartej miejsc w parlamencie, weto wobec zmian konstytucji i kontrolę nad bezpieczeństwem, a 1 lutego 2021 r. dokonało zamachu stanu.",
+      "data": "2021-02-02",
+      "url": "https://carnegieendowment.org/russia-eurasia/posts/2021/02/end-of-myanmars-rocky-road-to-democracy",
+      "title": "End of Myanmar's Rocky Road to Democracy?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał konstytucyjne uprawnienia armii, w tym możliwość obalenia rządu, i to one określiły układ oraz jego koniec."
+    }
+   }
+  },
+  "mlt-suu-kyi-wyznaczy-zaleznego-prezydenta": {
+   "person": "michal-lubina",
+   "thesis": "Suu Kyi wyznaczy na prezydenta Birmy osobę od siebie zależną i będzie nią sterować.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "15 marca 2016 r. parlament wybrał na prezydenta Htin Kyawa, bliskiego doradcę i przyjaciela Suu Kyi z jej partii. 6 kwietnia 2016 r. powstał dla niej urząd Radcy Stanu, dzięki któremu faktycznie kierowała rządem.",
+   "outcomeDate": "2016-04-06",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Myanmar parliament elects Htin Kyaw as first civilian president in 53 years",
+     "url": "https://data.unhcr.org/es/news/14666"
+    },
+    {
+     "title": "State Counsellor of Myanmar",
+     "url": "https://en.wikipedia.org/wiki/State_Counsellor_(Myanmar)"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2015 r., po zwycięstwie NLD, Suu Kyi sama zapowiadała, że będzie „ponad prezydentem”, więc wybór lojalnej osoby był powszechnie oczekiwany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "15 marca 2016 r. prezydentem został Htin Kyaw, nominowany przez NLD bliski doradca i przyjaciel Suu Kyi.",
+      "data": "2016-03-15",
+      "url": "https://data.unhcr.org/es/news/14666",
+      "title": "Myanmar parliament elects Htin Kyaw as first civilian president in 53 years"
+     },
+     {
+      "fakt": "6 kwietnia 2016 r. utworzono urząd Radcy Stanu, faktycznego szefa rządu, który objęła Suu Kyi.",
+      "data": "2016-04-06",
+      "url": "https://en.wikipedia.org/wiki/State_Counsellor_(Myanmar)",
+      "title": "State Counsellor of Myanmar"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał konstytucyjny zakaz objęcia urzędu i jej zapowiedź rządzenia „ponad prezydentem”, co się potwierdziło."
+    }
+   }
+  },
+  "mlt-brak-porozumienia-z-armia-grozi-kryzysem": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli Suu Kyi nie porozumie się z armią, w Birmie staną reformy, będą konflikty wewnętrzne, a być może nawet zamach stanu i zamknięcie kraju.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Trwałego porozumienia nie było: w 2020 r. posłowie wojskowi zablokowali zmiany konstytucji ograniczające rolę armii, a 1 lutego 2021 r. armia dokonała zamachu stanu. Wcześniej, w 2017 r., doszło do brutalnej operacji przeciw Rohingjom, a po zamachu wybuchła wojna domowa.",
+   "outcomeDate": "2021-02-01",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "World Report 2018: Burma | Human Rights Watch",
+     "url": "https://www.hrw.org/world-report/2018/country-chapters/burma"
+    },
+    {
+     "title": "Myanmar army blocks bid to slash parliamentary power base",
+     "url": "https://www.aljazeera.com/news/2020/03/11/myanmar-army-blocks-bid-to-slash-parliamentary-power-base/"
+    },
+    {
+     "title": "2021 Myanmar coup d'état",
+     "url": "https://en.wikipedia.org/wiki/2021_Myanmar_coup_d%27%C3%A9tat"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "Po wygranej NLD w listopadzie 2015 r. panował optymizm co do reform, choć armia zachowała 25% mandatów i kluczowe resorty, a konflikty etniczne trwały.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od 25 sierpnia 2017 r. operacja sił bezpieczeństwa w stanie Rakhine zmusiła ponad 650 tys. Rohingjów do ucieczki do Bangladeszu.",
+      "data": "2017-08-25",
+      "url": "https://www.hrw.org/world-report/2018/country-chapters/burma",
+      "title": "World Report 2018: Burma | Human Rights Watch"
+     },
+     {
+      "fakt": "W marcu 2020 r. poprawki zmniejszające udział wojska w parlamencie zdobyły 404 z 633 głosów, za mało wobec wymaganych 75%.",
+      "data": "2020-03-11",
+      "url": "https://www.aljazeera.com/news/2020/03/11/myanmar-army-blocks-bid-to-slash-parliamentary-power-base/",
+      "title": "Myanmar army blocks bid to slash parliamentary power base"
+     },
+     {
+      "fakt": "1 lutego 2021 r. armia obaliła rząd NLD, po czym wybuchła wielostronna wojna domowa.",
+      "data": "2021-02-01",
+      "url": "https://en.wikipedia.org/wiki/2021_Myanmar_coup_d%27%C3%A9tat",
+      "title": "2021 Myanmar coup d'état"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał stosunki Suu Kyi z armią za klucz, a właśnie ten konflikt zakończył się zamachem stanu."
+    }
+   }
+  },
+  "mlt-fala-inwestorow-po-wyborach-w-birmie": {
+   "person": "michal-lubina",
+   "thesis": "Po wyborach z 2015 r. do Birmy ruszy fala inwestorów.",
+   "outcome": "chybiona",
+   "outcomeNote": "Fali nie było. Zatwierdzone inwestycje zagraniczne spadły z 9,5 mld dol. w roku budżetowym 2015/16 do 6,7 mld i 5,8 mld w dwóch kolejnych latach, a faktyczny napływ netto, po 4,8 mld dol. w 2017 r., spadł do ok. 1,8 mld w 2018 r. i 1,7 mld w 2019 r.",
+   "outcomeDate": "2018",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Myanmar policy reforms friendlier to foreign trade and investment",
+     "url": "https://oxfordbusinessgroup.com/reports/myanmar/2019-report/economy/outwards-and-upwards-new-policies-are-creating-a-friendlier-environment-for-foreign-companies-and-investment"
+    },
+    {
+     "title": "Foreign direct investment, net inflows (BoP, current US$)",
+     "url": "https://api.worldbank.org/v2/country/MMR/indicator/BX.KLT.DINV.CD.WD?date=2012:2022&format=json"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2015 r. po zwycięstwie partii Aung San Suu Kyi panował duży optymizm i oczekiwano zniesienia reszty sankcji oraz napływu kapitału.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zatwierdzone inwestycje zagraniczne: 9,5 mld dol. w 2015/16, 6,7 mld w 2016/17, 5,8 mld w 2017/18.",
+      "data": "2019",
+      "url": "https://oxfordbusinessgroup.com/reports/myanmar/2019-report/economy/outwards-and-upwards-new-policies-are-creating-a-friendlier-environment-for-foreign-companies-and-investment",
+      "title": "Myanmar policy reforms friendlier to foreign trade and investment"
+     },
+     {
+      "fakt": "Napływ netto bezpośrednich inwestycji zagranicznych do Birmy: 4,08 mld dol. w 2015 r., 3,28 mld w 2016, 4,80 mld w 2017, 1,77 mld w 2018, 1,74 mld w 2019.",
+      "data": "2019",
+      "url": "https://api.worldbank.org/v2/country/MMR/indicator/BX.KLT.DINV.CD.WD?date=2012:2022&format=json",
+      "title": "Foreign direct investment, net inflows (BoP, current US$)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor liczył na otwarcie kraju i duże możliwości, pod warunkiem że elity nie zmarnują szansy, a zapału inwestorów nie było mimo pokojowego przekazania władzy."
+    }
+   }
+  },
+  "mlt-wojskowi-zaakceptuja-wynik-wyborow-2015": {
+   "person": "michal-lubina",
+   "thesis": "Birmańscy wojskowi zaakceptują wynik wyborów z 2015 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "30 marca 2016 r. Htin Kyaw ze zwycięskiej Narodowej Ligi na rzecz Demokracji został zaprzysiężony na prezydenta, zastępując Theina Seina. Armia zachowała trzy resorty siłowe, ale władzę przekazano.",
+   "outcomeDate": "2016-03-30",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Landmark presidential shift in Myanmar",
+     "url": "https://www.rnz.co.nz/news/world/300269/landmark-presidential-shift-in-myanmar"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec listopada 2015 r. prezydent i dowódca armii publicznie zapowiedzieli już uszanowanie wyniku.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 marca 2016 r. Htin Kyaw z NLD został zaprzysiężony na prezydenta przed obiema izbami parlamentu; wojsko obsadziło resorty obrony, spraw wewnętrznych i granic.",
+      "data": "2016-03-30",
+      "url": "https://www.rnz.co.nz/news/world/300269/landmark-presidential-shift-in-myanmar",
+      "title": "Landmark presidential shift in Myanmar"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-reformy-w-birmie-tylko-z-wola-armii": {
+   "person": "michal-lubina",
+   "thesis": "Reformy w Birmie będą trwały tylko tak długo, jak długo będzie to odpowiadać armii, która je rozpoczęła i prowadzi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "1 lutego 2021 r. armia dokonała zamachu stanu, zatrzymała Aung San Suu Kyi i prezydenta oraz ogłosiła stan wyjątkowy, kończąc okres reform. To wojskowi zdecydowali, kiedy odwilż się skończy.",
+   "outcomeDate": "2021-02-01",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "End of Myanmar's Rocky Road to Democracy?",
+     "url": "https://carnegieendowment.org/posts/2021/02/end-of-myanmars-rocky-road-to-democracy"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2013 r. odwilż w Birmie budziła duży optymizm na Zachodzie, choć wiadomo było, że konstytucja z 2008 r. zostawia armii silną pozycję i prawo weta.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "1 lutego 2021 r. birmańska armia przejęła władzę, zatrzymała przywódców zwycięskiej partii NLD i ogłosiła stan wyjątkowy.",
+      "data": "2021-02-01",
+      "url": "https://carnegieendowment.org/posts/2021/02/end-of-myanmars-rocky-road-to-democracy",
+      "title": "End of Myanmar's Rocky Road to Democracy?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że reformy zależą od interesu armii, i to armia je zakończyła po przegranej swojego zaplecza w wyborach."
+    }
+   }
+  },
+  "mlt-armia-nie-zmieni-konstytucji-przed-2015": {
+   "person": "michal-lubina",
+   "thesis": "Armia prawdopodobnie nie zmieni przed wyborami w 2015 r. konstytucji tak, by Suu Kyi mogła kandydować na prezydenta, a Zachód nie będzie o to walczył.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "25 czerwca 2015 r. parlament odrzucił zmianę przepisu blokującego Suu Kyi drogę do prezydentury (371 głosów za, 212 przeciw, przy wymaganych ponad 75%). USA popierały zmiany i krytykowały weto armii, ale nie uzależniły od nich uznania wyborów.",
+   "outcomeDate": "2015-06-25",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Burma's Parliament Defeats Constitutional Amendments",
+     "url": "https://www.everycrsreport.com/files/20150630_IN10307_843cb16f765d2adb03f1c8de8c255938c38f6bd6.html"
+    },
+    {
+     "title": "US: Failure to Amend Myanmar Constitution 'Raises Questions' on Reform",
+     "url": "https://www.voanews.com/a/reu-us-failure-to-amend-myanmar-constitution-raises-questions-on-reform/2710162.html"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2013 r. komisja parlamentarna dopiero zbierała propozycje zmian, a armia miała w parlamencie 25% miejsc i faktyczne weto.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Poprawka do art. 59(f) upadła (371 za, 212 przeciw); po głosowaniu ambasada USA skrytykowała weto armii.",
+      "data": "2015-06-30",
+      "url": "https://www.everycrsreport.com/files/20150630_IN10307_843cb16f765d2adb03f1c8de8c255938c38f6bd6.html",
+      "title": "Burma's Parliament Defeats Constitutional Amendments"
+     },
+     {
+      "fakt": "Ambasada USA wezwała do zmian w konstytucji, ale nie powiązała ich z prawomocnością nadchodzących wyborów.",
+      "data": "2015-04-07",
+      "url": "https://www.voanews.com/a/reu-us-failure-to-amend-myanmar-constitution-raises-questions-on-reform/2710162.html",
+      "title": "US: Failure to Amend Myanmar Constitution 'Raises Questions' on Reform"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że armia jest silna i nie musi dotrzymać umowy, a Zachód ma już interesy w kraju; blokada armii i łagodna reakcja się potwierdziły, istnienia samej umowy nie da się tu sprawdzić."
+    }
+   }
+  },
+  "mlt-rozejm-z-mniejszosciami-grozi-walkami": {
+   "person": "michal-lubina",
+   "thesis": "Kruchy rozejm z mniejszościami etnicznymi w Birmie w każdej chwili grozi wznowieniem walk.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Walki wybuchły ponownie: w lutym 2015 r. rozpoczęły się ciężkie starcia w regionie Kokang w stanie Szan między armią a partyzantami MNDAA, wspieranymi przez inne grupy etniczne. Zniweczyło to też plan ogólnokrajowego rozejmu w tym terminie.",
+   "outcomeDate": "2015-02-09",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Kokang Rebels And Military Troops Clash in Myanmar's Shan State",
+     "url": "https://www.rfa.org/english/news/myanmar/clash-02102015181545.html"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "We wrześniu 2013 r. rząd Thein Seina negocjował rozejmy z grupami etnicznymi, a w Kaczinie dochodziło wcześniej do ciężkich walk, więc ich wznowienie uważano za bardzo prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W lutym 2015 r. w Kokangu wybuchły walki między MNDAA a wojskiem, a cywile uciekali do Chin.",
+      "data": "2015-02-10",
+      "url": "https://www.rfa.org/english/news/myanmar/clash-02102015181545.html",
+      "title": "Kokang Rebels And Military Troops Clash in Myanmar's Shan State"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał nieuregulowany status mniejszości; brak porozumienia politycznego rzeczywiście sprzyjał nowym walkom."
+    }
+   }
+  },
+  "mlt-usa-zaakceptuja-atomowa-koree-polnocna": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli Zachód nie zaatakuje Korei Północnej, USA wkrótce będą musiały zaakceptować ją jako mocarstwo atomowe zdolne do ataku na USA.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "USA nie zaatakowały, a już 29 listopada 2017 r. Korea Północna przetestowała rakietę o zasięgu obejmującym całe kontynentalne USA i Waszyngton musiał z tym żyć. Formalnie USA nadal nie uznają jej statusu i w sierpniu 2026 r. powtarzały, że chcą pełnej denuklearyzacji.",
+   "outcomeDate": "2017-11-29",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "North Korea Tests New Long-Range Missile",
+     "url": "https://www.armscontrol.org/act/2018-01/news/north-korea-tests-new-long-range-missile"
+    },
+    {
+     "title": "State Dept. reaffirms US commitment to 'complete' denuclearization of N. Korea",
+     "url": "https://www.koreatimes.co.kr/world/20260827/state-dept-reaffirms-us-commitment-to-complete-denuclearization-of-n-korea"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2017 r. Korea Północna przyspieszała testy rakiet, atak USA uważano za bardzo mało prawdopodobny ze względu na zagrożenie dla Korei Południowej, a rakiety zdolnej razić USA spodziewano się w ciągu kilku lat.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "29 listopada 2017 r. Korea Północna przetestowała rakietę Hwasong-15; zasięg oszacowano na 13 000 km, co obejmuje całe kontynentalne USA.",
+      "data": "2017-11-29",
+      "url": "https://www.armscontrol.org/act/2018-01/news/north-korea-tests-new-long-range-missile",
+      "title": "North Korea Tests New Long-Range Missile"
+     },
+     {
+      "fakt": "W sierpniu 2026 r. Departament Stanu oświadczył, że USA nadal dążą do pełnej denuklearyzacji Korei Północnej.",
+      "data": "2026-08",
+      "url": "https://www.koreatimes.co.kr/world/20260827/state-dept-reaffirms-us-commitment-to-complete-denuclearization-of-n-korea",
+      "title": "State Dept. reaffirms US commitment to 'complete' denuclearization of N. Korea"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na szybki postęp programu rakietowego i koszt ataku; test z listopada 2017 r. i brak ataku to potwierdziły."
+    }
+   }
+  },
+  "mlt-atak-usa-uderzylby-w-koree-poludniowa": {
+   "person": "michal-lubina",
+   "thesis": "Atak USA na Koreę Północną spowodowałby prawdopodobnie duże straty w Korei Południowej, a Korea Północna nie mogłaby odpowiedzieć uderzeniem na USA.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Ocena dotyczy skutków amerykańskiego ataku na Koreę Północną, a do takiego ataku nie doszło. W grudniu 2026 r. Trump zapowiadał raczej kolejne spotkanie z Kim Dzong Unem.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Trump says a meeting with North Korea's Kim Jong Un will be 'sometime next year'",
+     "url": "https://www.live5news.com/2026/12/18/trump-says-meeting-with-north-koreas-kim-jong-un-will-be-sometime-next-year/?outputType=amp"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA nie zaatakowały Korei Północnej; Trump zapowiedział spotkanie z Kim Dzong Unem w przyszłym roku.",
+      "data": "2026-12-18",
+      "url": "https://www.live5news.com/2026/12/18/trump-says-meeting-with-north-koreas-kim-jong-un-will-be-sometime-next-year/?outputType=amp",
+      "title": "Trump says a meeting with North Korea's Kim Jong Un will be 'sometime next year'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-korea-polnocna-nie-uzyje-broni-jadrowej": {
+   "person": "michal-lubina",
+   "thesis": "Korea Północna raczej nie użyje broni jądrowej przeciwko nikomu.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. Korea Północna nie użyła broni jądrowej, choć rozbudowała arsenał: SIPRI szacuje go na około 60 głowic i pisze o dalszym przyspieszaniu produkcji materiału rozszczepialnego. Prognoza nie ma terminu, więc pozostaje otwarta.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Increasing focus on nuclear weapons amid heightened escalation risks—new SIPRI Yearbook out now",
+     "url": "https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2017 r. trwał ostry kryzys wokół testów rakietowych, ale eksperci powszechnie uznawali północnokoreańską broń za narzędzie odstraszania i jej użycie za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "SIPRI szacował, że Korea Północna złożyła około 60 głowic i ma materiał na co najmniej 30 kolejnych; przegląd nie odnotował użycia broni jądrowej.",
+      "data": "2026-06-08",
+      "url": "https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now",
+      "title": "Increasing focus on nuclear weapons amid heightened escalation risks—new SIPRI Yearbook out now"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-odprezenie-miedzy-koreami-za-moona": {
+   "person": "michal-lubina",
+   "thesis": "Po wyborze Moon Jae-ina nastąpi odprężenie w relacjach obu Korei i częściowy powrót do słonecznej polityki.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2018 r. Moon Jae-in i Kim Dzong Un spotkali się trzy razy (w kwietniu, maju i wrześniu) i podpisali deklaracje o poprawie stosunków i zmniejszaniu napięć wojskowych. Później odwilż wygasła.",
+   "outcomeDate": "2018-09",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Panmunjom Declaration",
+     "url": "https://en.wikipedia.org/wiki/Panmunjom_Declaration"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2017 r. Moon zapowiadał dialog z Północą, ale trwała seria testów rakietowych i ostry spór Pjongjangu z USA.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "27 kwietnia 2018 r. Moon i Kim przyjęli Deklarację z Panmundżomu o pokoju i poprawie stosunków; kolejne szczyty odbyły się w maju i wrześniu 2018 r.",
+      "data": "2018-04-27",
+      "url": "https://en.wikipedia.org/wiki/Panmunjom_Declaration",
+      "title": "Panmunjom Declaration"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na gołębie poglądy i przeszłość Moona; nowy prezydent rzeczywiście postawił na dialog."
+    }
+   }
+  },
+  "mlt-chiny-nie-dopuszcza-wojsk-usa-nad-jalu": {
+   "person": "michal-lubina",
+   "thesis": "Chiny zrobią wszystko, by nie dopuścić do obecności wojsk amerykańskich nad rzeką Jalu.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Wojska USA nie znalazły się nad Jalu, a Chiny nadal podtrzymywały Koreę Północną jako strefę buforową: w maju 2022 r. wraz z Rosją zawetowały nowe sankcje ONZ, a w czerwcu 2026 r. Xi Jinping odwiedził Pjongjang. Nie doszło jednak do kryzysu, który sprawdziłby, jak daleko Chiny są gotowe się posunąć.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "North Korea escapes further sanctions as Russia, China wield veto",
+     "url": "https://www.aljazeera.com/news/2022/5/27/north-korea-escapes-further-sanction-as-russia-china-wield-veto"
+    },
+    {
+     "title": "China’s Xi Jinping arrives in North Korea on rare state visit",
+     "url": "https://www.aljazeera.com/amp/news/2026/6/8/chinas-xi-jinping-arrives-in-north-korea-on-rare-state-visit"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2017 r. przy napięciu wokół prób rakietowych Pjongjangu powszechnie uznawano, że Chiny nie zaakceptują amerykańskich wojsk przy swojej granicy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chiny i Rosja zawetowały w Radzie Bezpieczeństwa amerykański projekt nowych sankcji na Koreę Północną.",
+      "data": "2022-05-27",
+      "url": "https://www.aljazeera.com/news/2022/5/27/north-korea-escapes-further-sanction-as-russia-china-wield-veto",
+      "title": "North Korea escapes further sanctions as Russia, China wield veto"
+     },
+     {
+      "fakt": "Xi Jinping przybył do Korei Północnej z wizytą państwową.",
+      "data": "2026-06-08",
+      "url": "https://www.aljazeera.com/amp/news/2026/6/8/chinas-xi-jinping-arrives-in-north-korea-on-rare-state-visit",
+      "title": "China’s Xi Jinping arrives in North Korea on rare state visit"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-rosja-nie-popsuje-relacji-z-chinami": {
+   "person": "michal-lubina",
+   "thesis": "Rosja nie zrobi nic, co znacząco popsułoby jej relacje z Chinami, także w sprawie Korei Północnej.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Rosja mocno zbliżyła się do Korei Północnej: w 2024 r. zawarła z nią układ o partnerstwie i zawetowała przedłużenie panelu ONZ ds. sankcji (Chiny się wstrzymały), a potem przyjęła północnokoreańskie wojska. Pekin publicznie uznał to za sprawę obu państw. W maju 2026 r. Xi i Putin podpisali w Pekinie ponad 40 porozumień.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian veto effectively ends the UN panel that monitors North Korea nuclear sanctions",
+     "url": "https://www.pbs.org/newshour/politics/russian-veto-effectively-ends-the-un-panel-that-monitors-north-korea-nuclear-sanctions"
+    },
+    {
+     "title": "'It's their own business' — China refuses to comment on North Korean troops fighting for Russia in Ukraine",
+     "url": "https://kyivindependent.com/its-their-own-business-china-refuses-to-comment-on-north-korean-troops-fighting-for-russia-in-ukraine"
+    },
+    {
+     "title": "Putin and Xi hail their friendship and growing energy trade at their meeting in Beijing",
+     "url": "https://www.pbs.org/newshour/world/putin-and-xi-hail-their-friendship-and-growing-energy-trade-at-their-meeting-in-beijing"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2017 r., po sankcjach Zachodu, Rosja zacieśniała partnerstwo z Chinami i wspólnie z nimi wypowiadała się w sprawie Korei Północnej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "28 marca 2024 r. Rosja zawetowała przedłużenie mandatu panelu ONZ monitorującego sankcje wobec KRLD; Chiny wstrzymały się od głosu.",
+      "data": "2024-03-28",
+      "url": "https://www.pbs.org/newshour/politics/russian-veto-effectively-ends-the-un-panel-that-monitors-north-korea-nuclear-sanctions",
+      "title": "Russian veto effectively ends the UN panel that monitors North Korea nuclear sanctions"
+     },
+     {
+      "fakt": "Po potwierdzeniu udziału wojsk KRLD w walkach w Rosji rzecznik MSZ Chin powiedział, że to sprawa obu państw.",
+      "data": "2025-04-28",
+      "url": "https://kyivindependent.com/its-their-own-business-china-refuses-to-comment-on-north-korean-troops-fighting-for-russia-in-ukraine",
+      "title": "'It's their own business' — China refuses to comment on North Korean troops fighting for Russia in Ukraine"
+     },
+     {
+      "fakt": "20 maja 2026 r. Xi i Putin podpisali ponad 40 porozumień i uzgodnili przedłużenie traktatu o przyjaźni.",
+      "data": "2026-05-20",
+      "url": "https://www.pbs.org/newshour/world/putin-and-xi-hail-their-friendship-and-growing-energy-trade-at-their-meeting-in-beijing",
+      "title": "Putin and Xi hail their friendship and growing energy trade at their meeting in Beijing"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Uzależnienie od Chin nie pogorszyło relacji, ale nie powstrzymało Rosji przed samodzielnym, politycznie istotnym zbliżeniem z Pjongjangiem."
+    }
+   }
+  },
+  "mlt-zjednoczenie-korei-dopiero-za-zgoda-mocarstw": {
+   "person": "michal-lubina",
+   "thesis": "Zjednoczenie Korei nie będzie możliwe bez zgody mocarstw i jest bardzo odległą perspektywą.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. Korea się nie zjednoczyła i perspektywa się oddaliła: w marcu 2026 r. Korea Północna usunęła z konstytucji wszystkie odniesienia do zjednoczenia.",
+   "outcomeDate": "2026-03",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "N. Korea's revised constitution defines territory, drops reunification references",
+     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20260506/n-koreas-revised-constitution-defines-territory-drops-reunification-references"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2017 r., przy ostrym kryzysie wokół północnokoreańskich rakiet i broni jądrowej, praktycznie nikt nie oczekiwał rychłego zjednoczenia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Znowelizowana w marcu 2026 r. konstytucja Korei Północnej nie zawiera już żadnych odniesień do zjednoczenia i określa terytorium państwa.",
+      "data": "2026-05-06",
+      "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20260506/n-koreas-revised-constitution-defines-territory-drops-reunification-references",
+      "title": "N. Korea's revised constitution defines territory, drops reunification references"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor tłumaczył to niechęcią mocarstw; brak zjednoczenia się potwierdził, a najwyraźniejszy krok w przeciwną stronę zrobiła sama Korea Północna."
+    }
+   }
+  },
+  "mlt-korea-poludniowa-nie-odrzuci-zjednoczenia-otwarcie": {
+   "person": "michal-lubina",
+   "thesis": "Władze i mieszkańcy Korei Południowej nigdy nie powiedzą otwarcie, że nie chcą zjednoczenia; publicznie będą głosić jego konieczność.",
+   "outcome": "chybiona",
+   "outcomeNote": "We wrześniu 2024 r. Im Jong-seok, były szef kancelarii prezydenta Moona, publicznie wezwał, by nie dążyć do zjednoczenia i przyjąć dwa państwa. W sondażu KINU z 2025 r. 51% Koreańczyków z Południa otwarcie uznało zjednoczenie za niepotrzebne.",
+   "outcomeDate": "2025-10-20",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Im Jong-seok \"Let's Not Unify... We Must Accept the Reality of 'Two Separate States'\"",
+     "url": "https://view.asiae.co.kr/en/article/2024091919583378798"
+    },
+    {
+     "title": "More Than Half of South Koreans Say \"Unification Is Not Necessary,\" Surpassing Those Who Say \"It Is Necessary\"",
+     "url": "https://view.asiae.co.kr/en/article/2025102017320041564"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2017 r. zjednoczenie było celem konstytucyjnym i rządowym, ale już wtedy sondaże pokazywały sporą grupę, zwłaszcza młodych, uważającą je za niepotrzebne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "19 września 2024 r. Im Jong-seok publicznie powiedział, by porzucić obsesję, że zjednoczenie musi nastąpić, i zaakceptować dwa odrębne państwa.",
+      "data": "2024-09-19",
+      "url": "https://view.asiae.co.kr/en/article/2024091919583378798",
+      "title": "Im Jong-seok \"Let's Not Unify... We Must Accept the Reality of 'Two Separate States'\""
+     },
+     {
+      "fakt": "W badaniu KINU z lipca–sierpnia 2025 r. 51% ankietowanych uznało zjednoczenie za niepotrzebne (rekord od 2014 r.).",
+      "data": "2025-10-20",
+      "url": "https://view.asiae.co.kr/en/article/2025102017320041564",
+      "title": "More Than Half of South Koreans Say \"Unification Is Not Necessary,\" Surpassing Those Who Say \"It Is Necessary\""
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor słusznie wskazał koszty jako źródło niechęci (w sondażu SNU to najczęstszy powód), ale mylił się, że nie będzie ona wyrażana otwarcie."
+    }
+   }
+  },
+  "mlt-chiny-hegemonem-za-kilkadziesiat-lat": {
+   "person": "michal-lubina",
+   "thesis": "Chiny zostaną światowym hegemonem za kilkadziesiąt lat.",
+   "outcome": "otwarta",
+   "outcomeNote": "Termin jeszcze nie minął. Nominalny PKB Chin wzrósł z około 58% amerykańskiego w 2013 r. do około 77% w 2021 r., po czym spadł do około 63% w 2025 r., więc kierunek nie jest jednoznaczny.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Comparing United States and China by Economy - StatisticsTimes.com",
+     "url": "https://statisticstimes.com/economy/united-states-vs-china-economy.php"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "niska",
+   "priorContext": "W 2013 r. Chiny szybko rosły i powszechnie spodziewano się, że wkrótce wyprzedzą USA pod względem PKB, ale pełna hegemonia uchodziła za znacznie mniej pewną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Nominalny PKB Chin jako część PKB USA: ok. 58% w 2013, 77% w 2021 i 63% w 2025 r.",
+      "data": "2025",
+      "url": "https://statisticstimes.com/economy/united-states-vs-china-economy.php",
+      "title": "Comparing United States and China by Economy - StatisticsTimes.com"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-pekin-bedzie-odciagal-rosje-od-zachodu": {
+   "person": "michal-lubina",
+   "thesis": "Pekin będzie nadal starał się odciągnąć Rosję od Zachodu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chiny konsekwentnie zacieśniały związki z Rosją. W maju 2026 r. Xi i Putin w Pekinie zademonstrowali wspólny front wobec USA i skrytykowali amerykański system obrony przeciwrakietowej, a Chiny dostarczały w 2025 r. 36% rosyjskiego importu.",
+   "outcomeDate": "2026-05-20",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Xi and Putin signal united front against US in Beijing talks",
+     "url": "https://www.aljazeera.com/amp/news/2026/5/20/chinas-xi-jinping-and-russian-president-vladimir-putin-meet-in-beijing"
+    },
+    {
+     "title": "China Now Supplies 90% of Russia's Sanctioned Tech Imports – Bloomberg",
+     "url": "https://themoscowtimes.com/2026/05/01/china-now-supplies-90-of-russias-sanctioned-tech-imports-bloomberg-a92662"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2013 r. Xi Jinping w pierwszej zagranicznej podróży odwiedził Moskwę, a oba państwa zacieśniały współpracę energetyczną i polityczną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Xi i Putin w Pekinie zasygnalizowali wspólny front przeciw Waszyngtonowi i we wspólnym oświadczeniu skrytykowali plan „Golden Dome”.",
+      "data": "2026-05-20",
+      "url": "https://www.aljazeera.com/amp/news/2026/5/20/chinas-xi-jinping-and-russian-president-vladimir-putin-meet-in-beijing",
+      "title": "Xi and Putin signal united front against US in Beijing talks"
+     },
+     {
+      "fakt": "W 2025 r. Chiny kupiły 27% rosyjskiego eksportu i dostarczyły 36% rosyjskiego importu.",
+      "data": "2026-05-01",
+      "url": "https://themoscowtimes.com/2026/05/01/china-now-supplies-90-of-russias-sanctioned-tech-imports-bloomberg-a92662",
+      "title": "China Now Supplies 90% of Russia's Sanctioned Tech Imports – Bloomberg"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Chinom zależy na bezpiecznej północnej granicy bez obecności USA, i Pekin rzeczywiście pielęgnował bliskie relacje z Rosją."
+    }
+   }
+  },
+  "mlt-odzyskiwanie-ziem-raczej-metodami-niemilitarnymi": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli Chiny kiedyś zechcą odzyskać ziemie utracone na rzecz Rosji, zrobią to raczej metodami polityczno-dyplomatyczno-ekonomicznymi niż militarnie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Teza mówi o sposobie, w jaki Chiny działałyby, gdyby chciały odzyskać utracone ziemie. Nie podjęły takiej próby, a w maju 2026 r. zgodziły się z Rosją przedłużyć traktat o dobrosąsiedztwie.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "President Xi Jinping Holds Talks with Russian President Vladimir Putin",
+     "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202605/t20260520_11914648.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Xi i Putin zgodzili się ponownie przedłużyć traktat o dobrosąsiedztwie i przyjaznej współpracy; Chiny nie wystąpiły z żądaniem zwrotu ziem.",
+      "data": "2026-05-20",
+      "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202605/t20260520_11914648.html",
+      "title": "President Xi Jinping Holds Talks with Russian President Vladimir Putin"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-chiny-kupia-mysliwce-su-35": {
+   "person": "michal-lubina",
+   "thesis": "Chiny prawdopodobnie kupią w 2015 r. rosyjskie myśliwce Su-35.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W listopadzie 2015 r. potwierdzono kontrakt na 24 myśliwce Su-35 dla Chin, wart około 2 mld dolarów.",
+   "outcomeDate": "2015-11",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China Finally Signs for Sukhoi Su-35 Warplanes",
+     "url": "https://ainonline.com/aviation-news/defense/2015-11-23/china-finally-signs-sukhoi-su-35-warplanes"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2015 r. negocjacje o Su-35 trwały od lat, a po kryzysie ukraińskim i zbliżeniu Rosji z Chinami wielu obserwatorów spodziewało się rychłej umowy, choć terminy wcześniej się przesuwały.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chiny zamówiły 24 myśliwce Su-35 o szacowanej wartości 2 mld dolarów jako pierwszy klient eksportowy.",
+      "data": "2015-11-23",
+      "url": "https://ainonline.com/aviation-news/defense/2015-11-23/china-finally-signs-sukhoi-su-35-warplanes",
+      "title": "China Finally Signs for Sukhoi Su-35 Warplanes"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał potrzebę gotówki i sytuację geopolityczną Rosji; sam zakup nastąpił, ale tych motywów źródło o umowie nie rozstrzyga."
+    }
+   }
+  },
+  "mlt-chiny-moga-zakonczyc-hegemonie-amerykanska": {
+   "person": "michal-lubina",
+   "thesis": "Chiny wkrótce będą główną gospodarką świata i w ciągu najbliższych dekad mogą zakończyć hegemonię amerykańską.",
+   "outcome": "chybiona",
+   "outcomeNote": "Dwanaście lat później Chiny nadal są drugą gospodarką świata w cenach bieżących: według prognoz MFW na 2026 r. ich PKB to około 20 bln dolarów, a USA ponad 30 bln. Według parytetu siły nabywczej Chiny wyprzedziły USA już około 2014 r., więc nie była to zapowiedź przyszłości. Część o końcu hegemonii autor podał tylko jako możliwość w perspektywie dekad.",
+   "outcomeDate": "2026",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Trump in Beijing: How do the US and China compare as economic superpowers?",
+     "url": "https://euronews.com/2026/05/13/trump-in-beijing-how-do-america-and-china-compare-as-economic-superpowers"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2014 r. głośno było o szacunkach MFW, że Chiny wyprzedziły USA według parytetu siły nabywczej, a w cenach bieżących prognozy spodziewały się wyprzedzenia dopiero w latach dwudziestych lub później.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według prognoz MFW na 2026 r. nominalny PKB USA przekracza 30 bln dolarów, a Chin wynosi około 20 bln dolarów.",
+      "data": "2026-05-13",
+      "url": "https://euronews.com/2026/05/13/trump-in-beijing-how-do-america-and-china-compare-as-economic-superpowers",
+      "title": "Trump in Beijing: How do the US and China compare as economic superpowers?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał lepsze zasoby i lepszą politykę Chin, co pomogło im urosnąć, ale nie wystarczyło, by szybko przegonić USA."
+    }
+   }
+  },
+  "mlt-wzajemne-wsparcie-chroni-przed-pelna-izolacja": {
+   "person": "michal-lubina",
+   "thesis": "Dopóki Rosja i Chiny będą się wzajemnie wspierać, żadne z nich nie będzie w pełni izolowane na arenie międzynarodowej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Twierdzenie wynika niemal wprost z samych słów: państwo, które ma poparcie drugiego mocarstwa, nie jest w pełni izolowane. Nie ma więc zdarzenia, które mogłoby mu zaprzeczyć, dopóki wsparcie trwa.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2017 r. Rosja po aneksji Krymu była objęta sankcjami Zachodu, ale utrzymywała bliskie relacje z Chinami i innymi państwami.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "mlt-chiny-nie-popsuja-relacji-dla-ukrainy-gruzji": {
+   "person": "michal-lubina",
+   "thesis": "Chiny nie będą psuły relacji z Rosją po to, by mocniej angażować się w antyrosyjskich państwach jej bliskiej zagranicy, takich jak Ukraina czy Gruzja.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po inwazji na Ukrainę w 2022 r. Chiny stały się najważniejszym partnerem Rosji, a w maju 2026 r. Xi i Putin ponownie przedłużyli traktat o przyjaźni. Partnerstwo strategiczne z Gruzją z lipca 2023 r. nie naruszyło stosunków Pekinu z Moskwą.",
+   "outcomeDate": "2026-05-20",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Xi tells Putin it's 'imperative' to stop conflict in Middle East – but not Ukraine",
+     "url": "https://www.euronews.com/my-europe/2026/05/20/xi-tells-putin-its-imperative-to-stop-conflict-in-middle-east-but-not-ukraine"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec 2017 r. Chiny i Rosja zacieśniały partnerstwo, a Pekin nie uznał aneksji Krymu, lecz też jej nie potępił i nie przyłączył się do sankcji. Otwartego konfliktu z Moskwą o Ukrainę czy Gruzję nie oczekiwano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Xi i Putin spotkali się w Pekinie; od pełnoskalowej inwazji Chiny są najważniejszym międzynarodowym partnerem Rosji, a traktat o dobrosąsiedztwie ponownie przedłużono.",
+      "data": "2026-05-20",
+      "url": "https://www.euronews.com/my-europe/2026/05/20/xi-tells-putin-its-imperative-to-stop-conflict-in-middle-east-but-not-ukraine",
+      "title": "Xi tells Putin it's 'imperative' to stop conflict in Middle East – but not Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Chiny potrzebują Rosji (bezpieczeństwo granicy, surowce, broń, Rada Bezpieczeństwa), i Pekin rzeczywiście utrzymał bliskie partnerstwo."
+    }
+   }
+  },
+  "mlt-asymetryczny-uklad-potrwa-chyba-ze-przesadza": {
+   "person": "michal-lubina",
+   "thesis": "Asymetryczny, oparty na chińskich warunkach układ Rosji z Chinami będzie trwał, o ile Chiny nie przesadzą i nie obudzą rosyjskich lęków.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Układ nie tylko przetrwał, ale się zacieśnił: handel wzrósł z 84 mld dolarów w 2017 r. do 228 mld w 2025 r. W maju 2026 r. Putin znów był w Pekinie, gdzie Chiny nie przystały na rosyjską cenę gazu z nowego gazociągu.",
+   "outcomeDate": "2026-05-20",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Russian-Chinese trade up 20.8% in 2017, to $84.07 bln",
+     "url": "https://tass.com/economy/984768"
+    },
+    {
+     "title": "Trade turnover between China, Russia down 6.9% in 2025 to $228 bln — customs",
+     "url": "https://tass.com/economy/2070849"
+    },
+    {
+     "title": "Xi, Putin resurrect Siberia gas pipeline talks but fail to reach deal",
+     "url": "https://www.upi.com/Top_News/World-News/2026/05/20/7361779277200/"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec 2017 r., po aneksji Krymu i sankcjach, powszechnie oczekiwano dalszego zbliżenia Rosji z Chinami przy rosnącej przewadze Pekinu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Obroty handlowe Rosji z Chinami w 2017 r. wyniosły 84,07 mld dolarów.",
+      "data": "2018-01-12",
+      "url": "https://tass.com/economy/984768",
+      "title": "Russian-Chinese trade up 20.8% in 2017, to $84.07 bln"
+     },
+     {
+      "fakt": "W 2025 r. obroty handlowe Chin i Rosji wyniosły 228,1 mld dolarów (o 6,9% mniej niż w 2024 r.).",
+      "data": "2026-01-14",
+      "url": "https://tass.com/economy/2070849",
+      "title": "Trade turnover between China, Russia down 6.9% in 2025 to $228 bln — customs"
+     },
+     {
+      "fakt": "20 maja 2026 r. Putin i Xi nie domknęli umowy o gazociągu Siła Syberii 2: rozmowy utknęły na terminie, finansowaniu i cenie, a Pekin trzymał się ok. 12–13 centów za metr sześcienny, co najmniej o połowę mniej, niż chciała Rosja.",
+      "data": "2026-05-20",
+      "url": "https://www.upi.com/Top_News/World-News/2026/05/20/7361779277200/",
+      "title": "Xi, Putin resurrect Siberia gas pipeline talks but fail to reach deal"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał, że układ nie zagraża ekipie Putina, dopóki Chiny są powściągliwe; fakty pokazują dalsze zbliżenie bez rosyjskiego zwrotu."
+    }
+   }
+  },
+  "mlt-kolejne-poglebienia-najlepszych-relacji": {
+   "person": "michal-lubina",
+   "thesis": "Przez najbliższe lata Rosja i Chiny będą ogłaszać kolejne pogłębienia swoich najlepszych w historii relacji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W czerwcu 2019 r. Rosja i Chiny ogłosiły podniesienie relacji do partnerstwa „nowej ery”, w lutym 2022 r. przyjaźń „bez granic”, a w marcu 2023 r. napisały, że relacje osiągnęły najwyższy poziom w historii i nadal się rozwijają.",
+   "outcomeDate": "2023-03-21",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "中华人民共和国和俄罗斯联邦关于发展新时代全面战略协作伙伴关系的联合声明（全文）",
+     "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/oz_678770/1206_679110/1207_679122/201906/t20190606_9337173.shtml"
+    },
+    {
+     "title": "Russia-China Joint Statement on International Relations, February 4, 2022",
+     "url": "https://china.usc.edu/node/21199"
+    },
+    {
+     "title": "中华人民共和国和俄罗斯联邦关于深化新时代全面战略协作伙伴关系的联合声明_中华人民共和国外交部",
+     "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202303/t20230322_11046188.shtml"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec 2017 r. Xi i Putin regularnie mówili o najlepszych relacjach w historii i nic nie zapowiadało zerwania.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wspólne oświadczenie Xi i Putina: relacje wchodzą w nową erę, partnerstwo strategiczne podniesione, cel to najlepszy poziom w historii.",
+      "data": "2019-06-05",
+      "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/oz_678770/1206_679110/1207_679122/201906/t20190606_9337173.shtml",
+      "title": "中华人民共和国和俄罗斯联邦关于发展新时代全面战略协作伙伴关系的联合声明（全文）"
+     },
+     {
+      "fakt": "Wspólne oświadczenie: przyjaźń obu państw nie ma granic.",
+      "data": "2022-02-04",
+      "url": "https://china.usc.edu/node/21199",
+      "title": "Russia-China Joint Statement on International Relations, February 4, 2022"
+     },
+     {
+      "fakt": "Wspólne oświadczenie o pogłębieniu partnerstwa: relacje osiągnęły najwyższy poziom w historii i nadal się rozwijają.",
+      "data": "2023-03-21",
+      "url": "https://www.mfa.gov.cn/web/ziliao_674904/1179_674909/202303/t20230322_11046188.shtml",
+      "title": "中华人民共和国和俄罗斯联邦关于深化新时代全面战略协作伙伴关系的联合声明_中华人民共和国外交部"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że hasło o najlepszych relacjach służy protokołowi i prestiżowi Rosji; deklaracje rzeczywiście były powtarzane."
+    }
+   }
+  },
+  "mlt-partnerstwo-rosji-i-chin-nie-peknie": {
+   "person": "michal-lubina",
+   "thesis": "W krótkim i średnim terminie nic nie zagrozi bliskim relacjom Rosji i Chin i ich partnerstwo się nie rozpadnie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przez dziewięć lat od pierwszej wypowiedzi partnerstwo przetrwało, także wojnę w Ukrainie. W maju 2026 r. Xi i Putin zgodzili się przedłużyć traktat o przyjaźni i podpisali ponad 40 porozumień.",
+   "outcomeDate": "2026-05-20",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Putin and Xi hail their friendship and growing energy trade at their meeting in Beijing",
+     "url": "https://www.pbs.org/newshour/world/putin-and-xi-hail-their-friendship-and-growing-energy-trade-at-their-meeting-in-beijing"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec 2017 r. i na początku 2022 r. relacje Moskwy i Pekinu były bliskie i mało kto przewidywał ich rychłe zerwanie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "20 maja 2026 r. w Pekinie Xi i Putin zgodzili się przedłużyć traktat o przyjaźni z 2001 r. i nadzorowali podpisanie ponad 40 porozumień.",
+      "data": "2026-05-20",
+      "url": "https://www.pbs.org/newshour/world/putin-and-xi-hail-their-friendship-and-growing-energy-trade-at-their-meeting-in-beijing",
+      "title": "Putin and Xi hail their friendship and growing energy trade at their meeting in Beijing"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał pragmatyczne interesy i brak alternatywnych partnerów; współpraca rzeczywiście trwała i rosła."
+    }
+   }
+  },
+  "mlt-liczba-chinczykow-na-syberii-bedzie-malec": {
+   "person": "michal-lubina",
+   "thesis": "Liczba Chińczyków na Syberii i Dalekim Wschodzie będzie dalej maleć.",
+   "outcome": "otwarta",
+   "outcomeNote": "Nie ma wiarygodnych, porównywalnych danych o liczbie Chińczyków na samej Syberii po 2017 r. W całej Rosji w pierwszej połowie 2026 r. wydano obywatelom Chin 70,4 tys. pozwoleń na pracę, około 1,5 razy więcej niż rok wcześniej, ale nie wiadomo, ilu z nich trafiło na Syberię. Prognoza nie miała terminu i na razie nie da się jej rozstrzygnąć.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "В Россию с начала года завезли более 100 тысяч мигрантов из Китая, Индии и Индонезии из-за нехватки рабочих рук",
+     "url": "https://ru.themoscowtimes.com/2026/07/31/v-rossiyu-s-nachala-goda-zavezli-bolee-100-tisyach-migrantov-iz-kitaya-indii-i-indonezii-iz-za-nehvatki-rabochih-ruk-a202376"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "niska",
+   "priorContext": "W 2017 r., po załamaniu rubla z lat 2014–2015, specjaliści opisywali odpływ chińskich pracowników z Rosji i uznawali opowieści o milionach Chińczyków na Syberii za mit.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W styczniu–czerwcu 2026 r. obywatele Chin dostali w Rosji 70,4 tys. pozwoleń na pracę, około 1,5 razy więcej niż rok wcześniej (dane ogólnorosyjskie).",
+      "data": "2026-07-31",
+      "url": "https://ru.themoscowtimes.com/2026/07/31/v-rossiyu-s-nachala-goda-zavezli-bolee-100-tisyach-migrantov-iz-kitaya-indii-i-indonezii-iz-za-nehvatki-rabochih-ruk-a202376",
+      "title": "В Россию с начала года завезли более 100 тысяч мигрантов из Китая, Индии и Индонезии из-за нехватки рабочих рук"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-duterte-nie-stanie-przed-sadem": {
+   "person": "michal-lubina",
+   "thesis": "Duterte nie zostanie postawiony przed sądem za zabójstwa pozasądowe.",
+   "outcome": "chybiona",
+   "outcomeNote": "Duterte został aresztowany w marcu 2025 r. i przekazany do Hagi, a 30 listopada 2026 r. ruszył jego proces przed Międzynarodowym Trybunałem Karnym o zbrodnie przeciwko ludzkości związane z wojną z narkotykami. Wyrok jeszcze nie zapadł.",
+   "outcomeDate": "2026-11-30",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+     "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lipcu 2019 r. Duterte był bardzo popularny, świeżo wygrał wybory uzupełniające, a Filipiny wystąpiły z MTK.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Proces Rodrigo Duterte przed MTK rozpoczął się w Hadze; oskarżony nie przyznał się do trzech zarzutów zabójstwa lub usiłowania zabójstwa.",
+      "data": "2026-11-30",
+      "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial",
+      "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor liczył, że ochronią go Chiny i względy Japonii oraz USA, a o aresztowaniu przesądziła zmiana władzy i układu sił na Filipinach, czego nie przewidział."
+    }
+   }
+  },
+  "mlt-suu-kyi-nigdy-nie-wroci-do-wladzy": {
+   "person": "michal-lubina",
+   "thesis": "Aung San Suu Kyi raczej nigdy nie powróci do władzy w Birmie.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Suu Kyi nie wróciła do władzy: w kwietniu 2026 r., mając 80 lat, została przeniesiona z więzienia do aresztu domowego z ponad 13 latami kary do odbycia, a jej partię rozwiązano przed wyborami. Prognoza nie ma terminu, więc ostateczne rozstrzygnięcie jest jeszcze niemożliwe.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Myanmar's former leader Aung San Suu Kyi moved to house arrest",
+     "url": "https://www.aljazeera.com/amp/news/2026/4/30/myanmars-former-leader-aung-san-suu-kyi-moved-from-prison-to-house-arrest"
+    },
+    {
+     "title": "Myanmar election delivers victory for military-backed party amid civil war",
+     "url": "https://www.thestar.com.my/news/world/2026/01/30/myanmar-election-delivers-victory-for-military-backed-party-amid-civil-war"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "Tuż po zamachu stanu z 1 lutego 2021 r. Suu Kyi miała 75 lat i była aresztowana, ale cieszyła się ogromnym poparciem i wracała już z wieloletniego aresztu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Suu Kyi, lat 80, przeniesiono do aresztu domowego; z wyroku zostało ponad 13 lat.",
+      "data": "2026-04-30",
+      "url": "https://www.aljazeera.com/amp/news/2026/4/30/myanmars-former-leader-aung-san-suu-kyi-moved-from-prison-to-house-arrest",
+      "title": "Myanmar's former leader Aung San Suu Kyi moved to house arrest"
+     },
+     {
+      "fakt": "Narodową Ligę na rzecz Demokracji rozwiązano, a wybory wygrała partia związana z armią.",
+      "data": "2026-01-30",
+      "url": "https://www.thestar.com.my/news/world/2026/01/30/myanmar-election-delivers-victory-for-military-backed-party-amid-civil-war",
+      "title": "Myanmar election delivers victory for military-backed party amid civil war"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor mówił o powolnym zmierzchu jej kariery przy dominacji wojska; armia nadal rządzi, a Suu Kyi jest odsunięta."
+    }
+   }
+  },
+  "mlt-suu-kyi-nie-wyjdzie-szybko-z-aresztu": {
+   "person": "michal-lubina",
+   "thesis": "Aung San Suu Kyi nie zostanie szybko zwolniona z aresztu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Suu Kyi, zatrzymana 1 lutego 2021 r., została skazana łącznie na 33 lata i nie wyszła na wolność. 30 kwietnia 2026 r. junta przeniosła ją do aresztu domowego, skracając wyrok, ale nadal pozostaje zatrzymana.",
+   "outcomeDate": "2026-04-30",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Myanmar's former leader Aung San Suu Kyi moved to house arrest",
+     "url": "https://www.aljazeera.com/amp/news/2026/4/30/myanmars-former-leader-aung-san-suu-kyi-moved-from-prison-to-house-arrest"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "Tuż po zamachu stanu z 1 lutego 2021 r. armia ogłosiła stan wyjątkowy na rok, a Suu Kyi miała już za sobą wiele lat aresztu pod rządami wojska, więc szybkiego zwolnienia mało kto się spodziewał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 kwietnia 2026 r. Suu Kyi, zatrzymaną od 1 lutego 2021 r., przeniesiono do aresztu domowego; z wyroku zostało ponad 13 lat.",
+      "data": "2026-04-30",
+      "url": "https://www.aljazeera.com/amp/news/2026/4/30/myanmars-former-leader-aung-san-suu-kyi-moved-from-prison-to-house-arrest",
+      "title": "Myanmar's former leader Aung San Suu Kyi moved to house arrest"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał zarzuty za pretekst do wyeliminowania jej z polityki, a kolejne procesy i wieloletnie wyroki to potwierdziły."
+    }
+   }
+  },
+  "mlt-junta-przeprowadzi-wybory-z-suu-kyi-w-areszcie": {
+   "person": "michal-lubina",
+   "thesis": "Birmańska junta przeprowadzi wybory, być może później niż za obiecany rok, w czasie gdy Aung San Suu Kyi nadal będzie pozbawiona wolności, bez udziału NLD i ze zwycięstwem USDP.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Junta przeprowadziła wybory w trzech turach od 28 grudnia 2025 do stycznia 2026 r., gdy Suu Kyi pozostawała uwięziona, a jej partia NLD była rozwiązana. Wygrała armijna USDP, a 10 kwietnia 2026 r. prezydentem został przywódca puczu gen. Min Aung Hlaing.",
+   "outcomeDate": "2026-01",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Myanmar election delivers walkover win for military-backed political party",
+     "url": "https://www.aljazeera.com/news/2026/1/31/myanmar-election-delivers-walkover-win-for-military-backed-political-party"
+    },
+    {
+     "title": "Myanmar's coup leader Min Aung Hlaing sworn in as president",
+     "url": "https://www.aljazeera.com/news/2026/4/10/myanmars-coup-leader-min-aung-hlaing-sworn-in-as-president"
+    },
+    {
+     "title": "Myanmar's former leader Aung San Suu Kyi moved to house arrest",
+     "url": "https://www.aljazeera.com/amp/news/2026/4/30/myanmars-former-leader-aung-san-suu-kyi-moved-from-prison-to-house-arrest"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku lutego 2021 r., kilka dni po puczu, junta obiecała wybory po rocznym stanie wyjątkowym; oczekiwano, że będą kontrolowane przez wojsko, ale termin był niepewny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W wyborach od 28 grudnia 2025 do stycznia 2026 r. USDP zdobyła 232 z 263 mandatów w izbie niższej; NLD była rozwiązana.",
+      "data": "2026-01-31",
+      "url": "https://www.aljazeera.com/news/2026/1/31/myanmar-election-delivers-walkover-win-for-military-backed-political-party",
+      "title": "Myanmar election delivers walkover win for military-backed political party"
+     },
+     {
+      "fakt": "Min Aung Hlaing został zaprzysiężony na prezydenta 10 kwietnia 2026 r.",
+      "data": "2026-04-10",
+      "url": "https://www.aljazeera.com/news/2026/4/10/myanmars-coup-leader-min-aung-hlaing-sworn-in-as-president",
+      "title": "Myanmar's coup leader Min Aung Hlaing sworn in as president"
+     },
+     {
+      "fakt": "Dopiero 30 kwietnia 2026 r. Suu Kyi przeniesiono z więzienia do aresztu domowego.",
+      "data": "2026-04-30",
+      "url": "https://www.aljazeera.com/amp/news/2026/4/30/myanmars-former-leader-aung-san-suu-kyi-moved-from-prison-to-house-arrest",
+      "title": "Myanmar's former leader Aung San Suu Kyi moved to house arrest"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor oparł się na powtarzalnym schemacie junty z 2010 r.: wybory bez NLD jako dekoracja dla władzy wojskowych, co się powtórzyło."
+    }
+   }
+  },
+  "mlt-wybory-junty-bez-udzialu-nld": {
+   "person": "michal-lubina",
+   "thesis": "Wybory zorganizowane przez birmańską juntę odbędą się bez udziału Narodowej Ligi na rzecz Demokracji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Junta przeprowadziła wybory na przełomie 2025 i 2026 r. bez NLD, którą wcześniej rozwiązano. Wygrała związana z armią partia USDP, zdobywając 339 miejsc.",
+   "outcomeDate": "2026-01",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Myanmar election delivers victory for military-backed party amid civil war",
+     "url": "https://www.thestar.com.my/news/world/2026/01/30/myanmar-election-delivers-victory-for-military-backed-party-amid-civil-war"
+    },
+    {
+     "title": "Myanmar military-backed party declared election winner as army plans new body to maintain control",
+     "url": "https://www.nbcnews.com/world/asia/myanmar-military-backed-party-declared-election-winner-rcna257528"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2021 r. junta obiecywała nowe wybory po stanie wyjątkowym; znając wybory z 2010 r., obserwatorzy spodziewali się marginalizacji NLD, choć jej zakaz nie był przesądzony.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Narodową Ligę na rzecz Demokracji rozwiązano wraz z dziesiątkami innych partii; wybory wygrała partia związana z armią.",
+      "data": "2026-01-30",
+      "url": "https://www.thestar.com.my/news/world/2026/01/30/myanmar-election-delivers-victory-for-military-backed-party-amid-civil-war",
+      "title": "Myanmar election delivers victory for military-backed party amid civil war"
+     },
+     {
+      "fakt": "USDP zdobyła 339 z 586 miejsc w parlamencie.",
+      "data": "2026-02-05",
+      "url": "https://www.nbcnews.com/world/asia/myanmar-military-backed-party-declared-election-winner-rcna257528",
+      "title": "Myanmar military-backed party declared election winner as army plans new body to maintain control"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor przewidywał, że wojskowi ustawią wybory tak, by wykluczyć NLD i dać zwycięstwo USDP – tak się stało."
+    }
+   }
+  },
+  "mlt-zachod-lagodniej-potepi-suu-kyi": {
+   "person": "michal-lubina",
+   "thesis": "Aung San Suu Kyi nie będzie już potępiana na Zachodzie tak ostro jak w 2017 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po zamachu stanu w 2021 r. państwa Zachodu nie potępiały jej, lecz domagały się jej uwolnienia, m.in. we wspólnym oświadczeniu UE, USA i innych krajów w 2023 r.",
+   "outcomeDate": "2023-02",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Myanmar: Joint Statement on the two year anniversary of the military coup",
+     "url": "https://www.eeas.europa.eu/eeas/myanmar-joint-statement-two-year-anniversary-military-coup_en"
+    },
+    {
+     "title": "EU agrees to sanctions on Myanmar military, Russian officials",
+     "url": "https://www.aljazeera.com/news/2021/2/22/eu-agrees-to-sanctions-on-myanmar-military-russian-officials"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Tuż po zamachu z 1 lutego 2021 r. rządy Zachodu domagały się uwolnienia Suu Kyi, choć jej reputacja była nadszarpnięta sprawą Rohindżów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W drugą rocznicę zamachu UE, USA, Wielka Brytania i inne kraje przypomniały rezolucję RB ONZ 2669 żądającą natychmiastowego uwolnienia m.in. Aung San Suu Kyi.",
+      "data": "2023-02",
+      "url": "https://www.eeas.europa.eu/eeas/myanmar-joint-statement-two-year-anniversary-military-coup_en",
+      "title": "Myanmar: Joint Statement on the two year anniversary of the military coup"
+     },
+     {
+      "fakt": "Po zamachu z 1 lutego 2021 r. UE uzgodniła sankcje przeciw wojskowym.",
+      "data": "2021-02-22",
+      "url": "https://www.aljazeera.com/news/2021/2/22/eu-agrees-to-sanctions-on-myanmar-military-russian-officials",
+      "title": "EU agrees to sanctions on Myanmar military, Russian officials"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor spodziewał się, że aresztowanie częściowo poprawi jej wizerunek; państwa Zachodu upominały się o jej uwolnienie."
+    }
+   }
+  },
+  "mlt-armia-nie-odda-wladzy-mimo-presji": {
+   "person": "michal-lubina",
+   "thesis": "Birmańska armia nie odda władzy, nawet jeśli pojawi się presja społeczna.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po zamachu z 2021 r. wybuchły masowe protesty i zbrojny opór, a wojsko władzy nie oddało. 3 kwietnia 2026 r. zdominowany przez armię parlament wybrał na prezydenta dotychczasowego szefa junty Min Aung Hlainga (429 z 584 głosów).",
+   "outcomeDate": "2026-04-03",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Myanmar's coup leader elected president by pro-military parliament",
+     "url": "https://www.aljazeera.com/news/2026/4/3/myanmars-coup-leader-elected-president-by-pro-military-parliament"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "Kilka dni po zamachu z 1 lutego 2021 r. zaczynały się protesty; armia rządziła Birmą przez dekady i tłumiła wcześniejsze wystąpienia, więc szybkiego oddania władzy nie oczekiwano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Parlament wybrał na prezydenta przywódcę zamachu Min Aung Hlainga (429 z 584 głosów); zamach wywołał masowe protesty i zbrojny opór, a proarmijna partia USDP zdobyła ponad 80% obsadzanych mandatów.",
+      "data": "2026-04-03",
+      "url": "https://www.aljazeera.com/news/2026/4/3/myanmars-coup-leader-elected-president-by-pro-military-parliament",
+      "title": "Myanmar's coup leader elected president by pro-military parliament"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na lojalność i przywileje kasty wojskowej, a przywództwo armii utrzymało władzę i przekazało dowództwo bliskiemu sojusznikowi."
+    }
+   }
+  },
+  "mlt-generalowie-nie-przejda-na-strone-protestujacych": {
+   "person": "michal-lubina",
+   "thesis": "Żaden birmański generał nie wyłamie się z lojalności wobec armii i nie przejdzie na stronę protestujących.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Żaden generał nie przeszedł otwarcie na stronę przeciwników zamachu. Pogłoski o gen. Phyo Thancie z 2021 r. nie zostały potwierdzone: zaprzeczał im, a w styczniu 2022 r. został wiceministrem w rządzie wojskowym. Protesty stłumiono, a w kwietniu 2026 r. przywódca zamachu został prezydentem.",
+   "outcomeDate": "2026-04-03",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Phyo Thant",
+     "url": "https://en.wikipedia.org/wiki/Phyo_Thant"
+    },
+    {
+     "title": "Myanmar’s coup leader Min Aung Hlaing elected president by pro-military parliament",
+     "url": "https://www.nationthailand.com/news/asean/40064639"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Trzy dni po zamachu z 1 lutego 2021 r. armię uważano za bardzo spójną, a w poprzednich protestach (1988, 2007) nie doszło do rozłamu w jej kierownictwie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Gen. bryg. Phyo Thant, o którym w 2021 r. krążyły pogłoski o planie przejścia na drugą stronę, zaprzeczał im, a 6 stycznia 2022 r. został wiceministrem spraw granicznych.",
+      "data": "2022-01-06",
+      "url": "https://en.wikipedia.org/wiki/Phyo_Thant",
+      "title": "Phyo Thant"
+     },
+     {
+      "fakt": "Parlament zdominowany przez wojsko wybrał przywódcę zamachu Min Aung Hlainga na prezydenta, a armię przejął jego lojalny następca.",
+      "data": "2026-04-03",
+      "url": "https://www.nationthailand.com/news/asean/40064639",
+      "title": "Myanmar’s coup leader Min Aung Hlaing elected president by pro-military parliament"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał przywileje i lojalność wojskowej kasty wobec samej siebie; elita armii pozostała spójna, choć wśród niższych rang były dezercje."
+    }
+   }
+  },
+  "mlt-suu-kyi-nie-zmieni-konstytucji": {
+   "person": "michal-lubina",
+   "thesis": "Suu Kyi nie zdoła zmienić birmańskiej konstytucji ani wyjść z układu zdominowanego przez armię.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W marcu 2020 r. wojskowi zablokowali poprawki ograniczające ich władzę, a w lutym 2021 r. armia obaliła rząd Suu Kyi. W 2026 r. była przywódczyni nadal była pozbawiona wolności.",
+   "outcomeDate": "2021",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Myanmar army blocks bid to slash parliamentary power base",
+     "url": "https://www.aljazeera.com/news/2020/03/11/myanmar-army-blocks-bid-to-slash-parliamentary-power-base/"
+    },
+    {
+     "title": "Myanmar's former leader Aung San Suu Kyi moved to house arrest",
+     "url": "https://www.aljazeera.com/amp/news/2026/4/30/myanmars-former-leader-aung-san-suu-kyi-moved-from-prison-to-house-arrest"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2019 r. NLD właśnie powoływała komisję ds. zmian w konstytucji, a wojskowe weto (25% mandatów) powszechnie uznawano za przeszkodę nie do pokonania.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 marca 2020 r. poprawka zmniejszająca udział wojskowych w parlamencie dostała 404 z 633 głosów, poniżej wymaganych 75%.",
+      "data": "2020-03-11",
+      "url": "https://www.aljazeera.com/news/2020/03/11/myanmar-army-blocks-bid-to-slash-parliamentary-power-base/",
+      "title": "Myanmar army blocks bid to slash parliamentary power base"
+     },
+     {
+      "fakt": "Armia odsunęła rząd Suu Kyi w zamachu w lutym 2021 r.; 30 kwietnia 2026 r. ogłoszono jedynie przeniesienie jej z więzienia do aresztu domowego.",
+      "data": "2026-04-30",
+      "url": "https://www.aljazeera.com/amp/news/2026/4/30/myanmars-former-leader-aung-san-suu-kyi-moved-from-prison-to-house-arrest",
+      "title": "Myanmar's former leader Aung San Suu Kyi moved to house arrest"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że system jest zdominowany przez armię bez względu na to, kto rządzi, co potwierdziły weto wojskowych i zamach."
+    }
+   }
+  },
+  "mlt-trudne-zdecydowane-zwyciestwo-suu-kyi": {
+   "person": "michal-lubina",
+   "thesis": "Zdecydowane zwycięstwo w wyborach 2020 r. będzie dla Suu Kyi trudne: mniejszości etniczne raczej nie poprą jej w pełni i może nie zdobyć wymaganych 67% głosów.",
+   "outcome": "chybiona",
+   "outcomeNote": "W wyborach z 8 listopada 2020 r. partia Suu Kyi (NLD) zdobyła 396 mandatów w obu izbach parlamentu krajowego, o 6 więcej niż w 2015 r. To około 83% z 476 mandatów, o które się ubiegano, czyli znacznie powyżej progu potrzebnego do rządzenia.",
+   "outcomeDate": "2020-11-14",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Union Election Commission finally announces 2020 election result, NLD win 396 seats",
+     "url": "https://elevenmyanmar.com/node/197902"
+    },
+    {
+     "title": "Aung San Suu Kyi’s party confirmed winner in Myanmar election",
+     "url": "https://www.aljazeera.com/news/2020/11/13/aung-san-suu-kyis-party-confirmed-winner-in-myanmar-election"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "niska",
+   "priorContext": "Na początku 2019 r. NLD miała za sobą słabsze wybory uzupełniające i spory z partiami mniejszości, więc wielu obserwatorów wątpiło w powtórkę zwycięstwa z 2015 r., choć partia pozostawała faworytem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Komisja wyborcza ogłosiła 14 listopada 2020 r., że NLD zdobyła 396 mandatów (258 w izbie niższej i 138 w wyższej), o 6 więcej niż w 2015 r.",
+      "data": "2020-11-16",
+      "url": "https://elevenmyanmar.com/node/197902",
+      "title": "Union Election Commission finally announces 2020 election result, NLD win 396 seats"
+     },
+     {
+      "fakt": "Do utworzenia rządu NLD potrzebowała 322 mandatów; przy 412 ogłoszonych i 64 oczekujących miała już 346.",
+      "data": "2020-11-13",
+      "url": "https://www.aljazeera.com/news/2020/11/13/aung-san-suu-kyis-party-confirmed-winner-in-myanmar-election",
+      "title": "Aung San Suu Kyi’s party confirmed winner in Myanmar election"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazał niepełne poparcie mniejszości etnicznych jako przeszkodę, tymczasem NLD zdobyła nawet więcej mandatów niż w 2015 r."
+    }
+   }
+  },
+  "mlt-rzady-zza-kulis-po-wyborach-2020": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli Suu Kyi zdecydowanie wygra wybory 2020 r., nadal będzie rządzić Birmą zza kulis; jeśli nie, na kolejną szansę poczeka pięć lat.",
+   "outcome": "chybiona",
+   "outcomeNote": "NLD wygrała wybory z listopada 2020 r. zdecydowanie, zdobywając 396 mandatów w parlamencie krajowym, ale 1 lutego 2021 r. wojsko dokonało puczu i zatrzymało Suu Kyi, więc przestała rządzić.",
+   "outcomeDate": "2021-02-01",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Myanmar's Army Seizes Power Amid Disputed NLD Election Win",
+     "url": "https://fortune.com/2021/01/31/myanmar-military-power-coup-aung-san-suu-kyi-detain/"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2019 r. Suu Kyi rządziła jako doradczyni stanu i oczekiwano, że po zwycięstwie utrzyma tę pozycję; puczu mało kto się spodziewał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "NLD zdobyła 396 mandatów, a 1 lutego 2021 r. wojsko przejęło władzę i zatrzymało Aung San Suu Kyi.",
+      "data": "2021-02-01",
+      "url": "https://fortune.com/2021/01/31/myanmar-military-power-coup-aung-san-suu-kyi-detain/",
+      "title": "Myanmar's Army Seizes Power Amid Disputed NLD Election Win"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że o władzy zdecyduje wynik wyborów; armia unieważniła go siłą."
+    }
+   }
+  },
+  "mlt-wygrane-wybory-dopoki-trzyma-armie-z-dala": {
+   "person": "michal-lubina",
+   "thesis": "Dopóki Aung San Suu Kyi gwarantuje trzymanie armii z dala od codziennego życia, będzie wygrywać wybory.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Dzień po wypowiedzi, 8 listopada 2020 r., partia Suu Kyi zdobyła 396 z 476 wybieranych mandatów, więcej niż w 2015 r. Były to ostatnie wolne wybory, bo 1 lutego 2021 r. armia dokonała zamachu stanu i uwięziła Suu Kyi.",
+   "outcomeDate": "2020-11-08",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "2021 Myanmar coup d'état",
+     "url": "https://en.wikipedia.org/wiki/2021_Myanmar_coup_d%27%C3%A9tat"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Przed wyborami w listopadzie 2020 r. zwycięstwo NLD uważano za niemal pewne, spierano się tylko o jego rozmiary.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "NLD zdobyła 396 z 476 mandatów w wyborach 8 listopada 2020 r.; 1 lutego 2021 r. armia przejęła władzę.",
+      "data": "2020-11-08",
+      "url": "https://en.wikipedia.org/wiki/2021_Myanmar_coup_d%27%C3%A9tat",
+      "title": "2021 Myanmar coup d'état"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na autorytet moralny Suu Kyi i lęk przed powrotem generałów; zwycięstwo to potwierdza, ale samych motywów wyborców dane nie rozstrzygają."
+    }
+   }
+  },
+  "mlt-usdp-nie-odbierze-wielu-glosow": {
+   "person": "michal-lubina",
+   "thesis": "Związana z wojskiem partia USDP nie odbierze wielu głosów partii Aung San Suu Kyi w wyborach w 2020 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W listopadzie 2020 r. partia Suu Kyi wygrała miażdżąco, a USDP zdobyła w parlamencie krajowym tylko 33 mandaty (6,9% wybieralnych), o 8 mniej niż w 2015 r. Armia unieważniła potem wynik zamachem stanu.",
+   "outcomeDate": "2020-11",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Myanmar's military-backed opposition party stares into political abyss",
+     "url": "https://www.lowyinstitute.org/the-interpreter/myanmar-s-military-backed-opposition-party-stares-political-abyss"
+    },
+    {
+     "title": "Aung San Suu Kyi’s party confirmed winner in Myanmar election",
+     "url": "https://www.aljazeera.com/news/2020/11/13/aung-san-suu-kyis-party-confirmed-winner-in-myanmar-election"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "Przed wyborami z 8 listopada 2020 r. powszechnie oczekiwano ponownej wygranej NLD, z możliwymi stratami głównie na rzecz partii mniejszości.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USDP zdobyła w 2020 r. 33 mandaty w parlamencie krajowym (6,9% wybieralnych), o 8 mniej niż w 2015 r.",
+      "data": "2020",
+      "url": "https://www.lowyinstitute.org/the-interpreter/myanmar-s-military-backed-opposition-party-stares-political-abyss",
+      "title": "Myanmar's military-backed opposition party stares into political abyss"
+     },
+     {
+      "fakt": "13 listopada 2020 r. NLD miała 346 z 412 ogłoszonych mandatów, a USDP 24 (wyniki częściowe).",
+      "data": "2020-11-13",
+      "url": "https://www.aljazeera.com/news/2020/11/13/aung-san-suu-kyis-party-confirmed-winner-in-myanmar-election",
+      "title": "Aung San Suu Kyi’s party confirmed winner in Myanmar election"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał pamięć o dyktaturze armii; wynik potwierdził słabość partii wojskowych, choć motywów wyborców sam wynik nie dowodzi."
+    }
+   }
+  },
+  "mlt-brak-chinskiego-ataku-na-tajwan-wkrotce": {
+   "person": "michal-lubina",
+   "thesis": "Chiny nie zaatakują Tajwanu w najbliższym czasie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ani w 2023 r., ani w następnych latach Chiny nie zaatakowały Tajwanu; organizowały duże ćwiczenia wokół wyspy. W marcu 2026 r. wywiad USA oceniał, że Pekin nie planuje inwazji w 2027 r.",
+   "outcomeDate": "2024",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China and Taiwan: Joint Sword 2024B",
+     "url": "https://chinapower.csis.org/china-taiwan-joint-sword-2024b-coast-guard/"
+    },
+    {
+     "title": "US assesses China not planning to invade Taiwan in 2027",
+     "url": "https://www.yahoo.com/news/articles/us-assesses-china-not-currently-151356368.html"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po wizycie Pelosi w 2022 r. napięcie było duże, ale mało kto oczekiwał inwazji w ciągu najbliższego roku.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chiny przeprowadziły ćwiczenia Joint Sword-2024B wokół Tajwanu, bez ataku na wyspę.",
+      "data": "2024-10-14",
+      "url": "https://chinapower.csis.org/china-taiwan-joint-sword-2024b-coast-guard/",
+      "title": "China and Taiwan: Joint Sword 2024B"
+     },
+     {
+      "fakt": "Wywiad USA ocenił, że władze Chin nie planują obecnie inwazji w 2027 r.",
+      "data": "2026-03-18",
+      "url": "https://www.yahoo.com/news/articles/us-assesses-china-not-currently-151356368.html",
+      "title": "US assesses China not planning to invade Taiwan in 2027"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał m.in. zależność Chin od importu surowców; inwazji nie było, choć samego mechanizmu fakty nie rozstrzygają."
+    }
+   }
+  },
+  "mlt-inwazja-malo-prawdopodobna-mimo-zwyciestwa-rosji": {
+   "person": "michal-lubina",
+   "thesis": "Nawet gdyby Rosja pokonała Ukrainę, pełnoskalowa inwazja Chin na Tajwan nie byłaby prawdopodobna.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź dotyczyła sytuacji po rosyjskim zwycięstwie nad Ukrainą, a do niego nie doszło: w grudniu 2026 r. wojna nadal trwała. Chiny ćwiczyły blokadę wyspy, ale inwazji nie przeprowadziły.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+     "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 grudnia 2026 r. wojna rosyjsko-ukraińska nadal trwała, a siły rosyjskie robiły niewielkie postępy lub żadnych.",
+      "data": "2026-12-18",
+      "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield",
+      "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-blokada-morska-zamiast-desantu": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli Chiny zdecydują się na działanie zbrojne wobec Tajwanu, spróbują raczej blokady morskiej niż desantu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Do grudnia 2026 r. Chiny nie podjęły działań zbrojnych przeciw Tajwanowi, więc nie wiadomo, jaki wariant by wybrały. Prowadziły ćwiczenia z pozorowaną blokadą portów, m.in. pod koniec grudnia 2025 r., ale manewry to nie konflikt.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China launches drills around Taiwan in ‘stern warning’ to external forces",
+     "url": "https://www.aljazeera.com/news/2025/12/29/china-to-stage-drills-around-taiwan-in-stern-warning-to-external-forces"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "Po wizycie Pelosi w 2022 r. Chiny ćwiczyły okrążanie Tajwanu, a analitycy często wskazywali blokadę jako mniej ryzykowną niż desant.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "29 grudnia 2025 r. Chiny rozpoczęły manewry wokół Tajwanu obejmujące ćwiczenie blokady głównych portów i okrążenia wyspy.",
+      "data": "2025-12-29",
+      "url": "https://www.aljazeera.com/news/2025/12/29/china-to-stage-drills-around-taiwan-in-stern-warning-to-external-forces",
+      "title": "China launches drills around Taiwan in ‘stern warning’ to external forces"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-tajwan-wytrzyma-blokade-okolo-tygodnia": {
+   "person": "michal-lubina",
+   "thesis": "W razie morskiej blokady odcinającej import surowców energetycznych Tajwan wytrzyma mniej więcej tydzień.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Teza dotyczy blokady morskiej Tajwanu, której do tej pory nie było. W październiku 2026 r. chińskie ćwiczenia odbywały się u wybrzeży Chin.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "PLA drills not close to Taiwan: Defense Minister Koo",
+     "url": "https://focustaiwan.tw/politics/202610120006"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Minister obrony Tajwanu informował o ćwiczeniach chińskich u wybrzeży Chin i o codziennej aktywności samolotów i okrętów wokół wyspy; Tajwanem nadal rządzi prezydent Lai Ching-te z DPP, nie ma inwazji ani blokady.",
+      "data": "2026-10-12",
+      "url": "https://focustaiwan.tw/politics/202610120006",
+      "title": "PLA drills not close to Taiwan: Defense Minister Koo"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-japonia-wysle-tajwanowi-bron": {
+   "person": "michal-lubina",
+   "thesis": "W razie chińskiej inwazji na Tajwan Japończycy mają motywację, by przynajmniej wysłać Tajwańczykom broń.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź dotyczy zachowania Japonii w razie chińskiej inwazji, a do niej nie doszło. W październiku 2026 r. Tajwan nie był atakowany.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "PLA drills not close to Taiwan: Defense Minister Koo",
+     "url": "https://focustaiwan.tw/politics/202610120006"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Minister obrony Tajwanu informował o ćwiczeniach chińskich u wybrzeży Chin i o codziennej aktywności samolotów i okrętów wokół wyspy; Tajwanem nadal rządzi prezydent Lai Ching-te z DPP, nie ma inwazji ani blokady.",
+      "data": "2026-10-12",
+      "url": "https://focustaiwan.tw/politics/202610120006",
+      "title": "PLA drills not close to Taiwan: Defense Minister Koo"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-rosja-duzo-slabsza-po-wojnie": {
+   "person": "michal-lubina",
+   "thesis": "Po wojnie i sankcjach Rosja będzie dużo słabszym krajem niż przed wojną.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Wojna jeszcze trwa, więc stanu po niej ocenić nie można. Dotychczasowe dane idą w przewidywaną stronę: płynne aktywa rosyjskiego funduszu rezerwowego spadły ze 113,5 mld dolarów przed inwazją do 46 mld w sierpniu 2026 r., a dostawy gazu Gazpromu do Europy w 2025 r. spadły do 18 mld m³ wobec 170–180 mld w szczycie z lat 2018–2019.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia to Tap National Wealth Fund at Record Pace as Oil and Gas Revenues Slump",
+     "url": "https://www.themoscowtimes.com/2026/01/16/russia-to-tap-national-wealth-fund-at-record-pace-as-oil-and-gas-revenues-slump-a91696"
+    },
+    {
+     "title": "Russia's NWF shrinks by 383.3 bln rubles to 12.72 trln rubles in July, liquid portion 1.6% of GDP",
+     "url": "https://interfax.com/newsroom/top-stories/118661/"
+    },
+    {
+     "title": "Gazprom's Gas Exports to Europe Fall to Lowest Level Since Early 1970s",
+     "url": "https://www.themoscowtimes.com/2025/12/30/gazproms-gas-exports-to-europe-fall-to-lowest-level-since-early-1970s-a91591"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r., po nałożeniu bezprecedensowych sankcji, powszechnie spodziewano się głębokiej recesji i trwałego osłabienia Rosji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Płynna część Funduszu Narodowego Dobrobytu przed wojną wynosiła 113,5 mld dolarów.",
+      "data": "2026-01-16",
+      "url": "https://www.themoscowtimes.com/2026/01/16/russia-to-tap-national-wealth-fund-at-record-pace-as-oil-and-gas-revenues-slump-a91696",
+      "title": "Russia to Tap National Wealth Fund at Record Pace as Oil and Gas Revenues Slump"
+     },
+     {
+      "fakt": "Na początku sierpnia 2026 r. płynne aktywa funduszu wynosiły 3,693 bln rubli (46,2 mld dolarów).",
+      "data": "2026-08-10",
+      "url": "https://interfax.com/newsroom/top-stories/118661/",
+      "title": "Russia's NWF shrinks by 383.3 bln rubles to 12.72 trln rubles in July, liquid portion 1.6% of GDP"
+     },
+     {
+      "fakt": "Dostawy gazu Gazpromu do Europy spadły w 2025 r. do 18 mld m³, najniżej od początku lat 70.",
+      "data": "2025-12-30",
+      "url": "https://www.themoscowtimes.com/2025/12/30/gazproms-gas-exports-to-europe-fall-to-lowest-level-since-early-1970s-a91591",
+      "title": "Gazprom's Gas Exports to Europe Fall to Lowest Level Since Early 1970s"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał sankcje i rosnącą zależność od Chin; utrata europejskiego rynku gazu to potwierdza, choć załamanie nie było tak szybkie, jak można było sądzić."
+    }
+   }
+  },
+  "mlt-chiny-relatywnie-potezniejsze-od-rosji": {
+   "person": "michal-lubina",
+   "thesis": "W wyniku osłabienia Rosji Chiny staną się od niej relatywnie dużo potężniejsze.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Gospodarka Chin urosła realnie w latach 2022–2025 łącznie o około 20%, a Rosji o około 9%. Wzrosła też zależność handlowa Rosji od Chin: z ok. 16% eksportu i 30% importu na początku 2022 r. do ok. 30% i 35% w połowie 2025 r. W wydatkach wojskowych przewaga Chin zmalała, bo Rosja gwałtownie je zwiększyła.",
+   "outcomeDate": "2025",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "GDP growth (annual %)",
+     "url": "https://api.worldbank.org/v2/country/CN;RU/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2022:2025"
+    },
+    {
+     "title": "Russia is shifting its foreign trade massively towards China",
+     "url": "https://wiiw.ac.at/n-695.html"
+    },
+    {
+     "title": "Global military spending rise continues as European and Asian expenditures surge",
+     "url": "https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r., po nałożeniu bezprecedensowych sankcji, powszechnie spodziewano się głębokiej recesji w Rosji i jej rosnącej zależności od Chin, które już wtedy były wielokrotnie większą gospodarką.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Realny wzrost PKB: Chiny 3,1% (2022), 5,4% (2023), 5,0% (2024), 5,0% (2025); Rosja -1,4%, 4,1%, 4,9%, 1,0%.",
+      "data": "2025",
+      "url": "https://api.worldbank.org/v2/country/CN;RU/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2022:2025",
+      "title": "GDP growth (annual %)"
+     },
+     {
+      "fakt": "Udział Chin w eksporcie Rosji wzrósł z ok. 16% do ok. 30%, a w imporcie z ok. 30% do ok. 35% (od 2022 r. do połowy 2025 r.).",
+      "data": "2025-10-02",
+      "url": "https://wiiw.ac.at/n-695.html",
+      "title": "Russia is shifting its foreign trade massively towards China"
+     },
+     {
+      "fakt": "W 2025 r. Chiny wydały na wojsko ok. 336 mld USD, a Rosja 190 mld USD (7,5% PKB).",
+      "data": "2026",
+      "url": "https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge",
+      "title": "Global military spending rise continues as European and Asian expenditures surge"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał sankcje Zachodu osłabiające Rosję; Rosja mocniej uzależniła się od Chin, lecz jej gospodarka w latach 2023–2024 rosła zbliżonym tempem."
+    }
+   }
+  },
+  "mlt-sankcje-na-rosje-moga-sie-nie-utrzymac": {
+   "person": "michal-lubina",
+   "thesis": "Zachodnie sankcje na Rosję mogą się nie utrzymać: gdy presja społeczna osłabnie, politycy wrócą do robienia interesów z Rosją.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Unia Europejska sankcje nie tylko utrzymała, ale rozszerzała: 17 grudnia 2026 r. przyjęła 22. pakiet i przedłużyła sankcje gospodarcze do końca 2029 r. Wyłomem były czasowe zwolnienia USA dla rosyjskiej ropy w 2026 r., wprowadzone z powodu skoku cen po ataku na Iran.",
+   "outcomeDate": "2026-12-17",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "22nd package of sanctions: EU extends sanctions for three more years",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/22nd-package-sanctions-eu-extends-sanctions-three-more-years-and-cuts-russias-financial-networks_en"
+    },
+    {
+     "title": "EU Dismayed as US Eases Oil Sanctions on Russia",
+     "url": "https://www.kyivpost.com/amp/post/76497"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r. sankcje były bezprecedensowe, lecz wielu pamiętało szybki powrót do interesów po 2014 r. i wątpiło w ich trwałość.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 grudnia 2026 r. Rada UE przyjęła 22. pakiet i przedłużyła sankcje gospodarcze o 36 miesięcy, do końca 2029 r.",
+      "data": "2026-12-17",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/22nd-package-sanctions-eu-extends-sanctions-three-more-years-and-cuts-russias-financial-networks_en",
+      "title": "22nd package of sanctions: EU extends sanctions for three more years"
+     },
+     {
+      "fakt": "Wiosną 2026 r. USA po raz drugi przedłużyły o 30 dni zwolnienie z sankcji dla rosyjskiej ropy znajdującej się już na morzu.",
+      "data": "2026",
+      "url": "https://www.kyivpost.com/amp/post/76497",
+      "title": "EU Dismayed as US Eases Oil Sanctions on Russia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał podatność polityków na zysk po opadnięciu emocji; część tego widać w ustępstwach USA, ale UE zaostrzała sankcje."
+    }
+   }
+  },
+  "mlt-chiny-po-przegranej-rosji-zdystansuja-sie": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli Rosja przegra wojnę, Chiny będą mówić, że stały z boku i nawoływały do negocjacji pokojowych.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem była przegrana Rosji w wojnie z Ukrainą. W grudniu 2026 r. wojna wciąż trwa i nie jest rozstrzygnięta.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wojna Rosji z Ukrainą nadal trwa; według ISW Rosja zyskała w 2026 r. tylko ok. 83 km², a Ukraina utrzymuje m.in. ok. 19% Donbasu.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-uklad-sil-wojskowych-na-korzysc-chin": {
+   "person": "michal-lubina",
+   "thesis": "Z czasem układ sił wojskowych między Rosją a Chinami będzie się przesuwał na korzyść Chin.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Od 2022 r. Rosja straciła w Ukrainie ponad 3 tys. czołgów, a Chiny rozbudowały flotę (m.in. trzeci lotniskowiec) i zwiększyły arsenał jądrowy z 350 głowic w 2022 r. do ok. 620 w 2026 r., przy stabilnym rosyjskim. Obraz nie jest jednostronny: Rosja mocno zwiększyła wydatki wojskowe i odtworzyła siły.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Russia has lost more tanks than it had before the Ukraine war, says think tank",
+     "url": "https://uk.news.yahoo.com/russia-lost-more-tanks-had-044739090.html"
+    },
+    {
+     "title": "States invest in nuclear arsenals as geopolitical relations deteriorate—New SIPRI Yearbook out now",
+     "url": "https://sipri.org/media/press-release/2023/states-invest-nuclear-arsenals-geopolitical-relations-deteriorate-new-sipri-yearbook-out-now"
+    },
+    {
+     "title": "Increasing focus on nuclear weapons amid heightened escalation risks—new SIPRI Yearbook out now",
+     "url": "https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now"
+    },
+    {
+     "title": "Global defence spending hits 2.63 trillion dollars",
+     "url": "https://ukdefencejournal.org.uk/?p=67041"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r. przewaga gospodarcza Chin i tempo modernizacji ich armii były powszechnie znane, a Rosja właśnie ponosiła duże straty w Ukrainie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według IISS rosyjskie straty czołgów od początku inwazji przekroczyły 3 tys., więcej niż Rosja miała na polu walki na jej początku.",
+      "data": "2024-02-14",
+      "url": "https://uk.news.yahoo.com/russia-lost-more-tanks-had-044739090.html",
+      "title": "Russia has lost more tanks than it had before the Ukraine war, says think tank"
+     },
+     {
+      "fakt": "Chiny miały 350 głowic jądrowych w styczniu 2022 r. i 410 w styczniu 2023 r.",
+      "data": "2023",
+      "url": "https://sipri.org/media/press-release/2023/states-invest-nuclear-arsenals-geopolitical-relations-deteriorate-new-sipri-yearbook-out-now",
+      "title": "States invest in nuclear arsenals as geopolitical relations deteriorate—New SIPRI Yearbook out now"
+     },
+     {
+      "fakt": "W 2026 r. SIPRI szacuje chiński arsenał na ok. 620 głowic, a rosyjski zapas uznaje za stosunkowo stabilny.",
+      "data": "2026",
+      "url": "https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now",
+      "title": "Increasing focus on nuclear weapons amid heightened escalation risks—new SIPRI Yearbook out now"
+     },
+     {
+      "fakt": "Chińska marynarka przyjęła lotniskowiec Fujian i co najmniej dziewięć dużych okrętów; Rosja według IISS mimo strat odtworzyła siły, a jej wydatki są ok. trzy razy większe niż w 2021 r.",
+      "data": "2026-02-24",
+      "url": "https://ukdefencejournal.org.uk/?p=67041",
+      "title": "Global defence spending hits 2.63 trillion dollars"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na szybszą modernizację armii chińskiej, co się potwierdza; wielkiego wzrostu rosyjskich wydatków nie przewidział."
+    }
+   }
+  },
+  "mlt-wiekszy-eksport-rosyjskiej-broni-do-chin": {
+   "person": "michal-lubina",
+   "thesis": "Po ataku na Ukrainę Rosja będzie sprzedawać Chinom znacznie więcej sprzętu wojskowego niż dotąd, m.in. by łatać dziury w budżecie.",
+   "outcome": "chybiona",
+   "outcomeNote": "Według SIPRI dostawy głównych rodzajów uzbrojenia z Rosji do Chin nie wzrosły, lecz spadły: z 467 mln jednostek TIV w 2021 r. i 499 mln w 2022 r. do 327 mln w 2023 r., 30 mln w 2024 r. i 25 mln w 2025 r.",
+   "outcomeDate": "2025",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Arms transfer database",
+     "url": "https://armstransfers.sipri.org/ArmsTransfer/ImportExport"
+    },
+    {
+     "title": "Joint military exercises signal deepening Russia-China strategic alignment",
+     "url": "https://merics.org/index%2ephp/en/comment/joint-military-exercises-signal-deepening-russia-china-strategic-alignment"
+    }
+   ],
+   "prior": 0.15,
+   "priorConfidence": "srednia",
+   "priorContext": "Wiosną 2022 r. chiński import broni z Rosji od kilku lat malał, bo Chiny rozwijały własny przemysł, a Rosja potrzebowała sprzętu na wojnie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Dostawy Rosja–Chiny wg SIPRI (mln TIV): 2021 – 467, 2022 – 499, 2023 – 327, 2024 – 30, 2025 – 25.",
+      "data": "2025",
+      "url": "https://armstransfers.sipri.org/ArmsTransfer/ImportExport",
+      "title": "Arms transfer database"
+     },
+     {
+      "fakt": "Rosyjski eksport broni do Chin po 2022 r. wyraźnie spadł wraz z rosnącą samowystarczalnością Chin i potrzebami Rosji na wojnie.",
+      "data": "2025-05-07",
+      "url": "https://merics.org/index%2ephp/en/comment/joint-military-exercises-signal-deepening-russia-china-strategic-alignment",
+      "title": "Joint military exercises signal deepening Russia-China strategic alignment"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor liczył, że Rosja będzie łatać budżet sprzedażą broni Chinom, tymczasem dostawy spadły, a Chiny coraz częściej zastępują import własną produkcją."
+    }
+   }
+  },
+  "mlt-wiecej-wspolnych-cwiczen-chin-i-rosji": {
+   "person": "michal-lubina",
+   "thesis": "Wspólnych ćwiczeń wojskowych Chin i Rosji będzie więcej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po inwazji z lutego 2022 r. ćwiczeń przybyło: blisko jedna trzecia z ponad 90 wspólnych ćwiczeń od 2003 r. odbyła się w nieco ponad trzy lata po tej dacie, a w 2024 r. było ich 11, najwięcej w historii. W 2025 r. ich liczba spadła.",
+   "outcomeDate": "2024",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Joint military exercises signal deepening Russia-China strategic alignment",
+     "url": "https://merics.org/en/comment/joint-military-exercises-signal-deepening-russia-china-strategic-alignment"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r. partnerstwo Rosji i Chin zacieśniało się od lat, więc dalsze ćwiczenia uważano za prawdopodobne, choć wojna budziła niepewność co do możliwości Rosji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Z ponad 90 wspólnych ćwiczeń Chin i Rosji od 2003 r. blisko jedna trzecia przypadła na okres po lutym 2022 r., a w 2024 r. odbyło się ich rekordowe 11.",
+      "data": "2025-05-07",
+      "url": "https://merics.org/en/comment/joint-military-exercises-signal-deepening-russia-china-strategic-alignment",
+      "title": "Joint military exercises signal deepening Russia-China strategic alignment"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że Chińczycy będą o ćwiczenia prosić, a osłabiona Rosja się zgodzi; wzrost nastąpił, ale dane o liczbie ćwiczeń nie pokazują, kto go inicjował."
+    }
+   }
+  },
+  "mlt-chiny-szybko-zniszcza-narod-tajwanski": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli Chiny zdobędą Tajwan, pokojowo lub siłą, szybko zaprowadzą tam swoje porządki i zniszczą naród tajwański.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest przejęcie Tajwanu przez Chiny. Nie nastąpiło: w październiku 2026 r. wyspą nadal rządził prezydent Lai Ching-te.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "PLA drills not close to Taiwan: Defense Minister Koo",
+     "url": "https://focustaiwan.tw/politics/202610120006"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Minister obrony Tajwanu informował o ćwiczeniach chińskich u wybrzeży Chin i o codziennej aktywności samolotów i okrętów wokół wyspy; Tajwanem nadal rządzi prezydent Lai Ching-te z DPP, nie ma inwazji ani blokady.",
+      "data": "2026-10-12",
+      "url": "https://focustaiwan.tw/politics/202610120006",
+      "title": "PLA drills not close to Taiwan: Defense Minister Koo"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-desant-na-tajwan-oznacza-krwawa-jatke": {
+   "person": "michal-lubina",
+   "thesis": "Gdyby Chiny przeprowadziły desant na Tajwan, doszłoby do ogromnego rozlewu krwi.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Teza opisuje skutki desantu na Tajwan, a Chiny go nie przeprowadziły. W październiku 2026 r. ich ćwiczenia odbywały się u własnych wybrzeży.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "PLA drills not close to Taiwan: Defense Minister Koo",
+     "url": "https://focustaiwan.tw/politics/202610120006"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Minister obrony Tajwanu informował o ćwiczeniach chińskich u wybrzeży Chin i o codziennej aktywności samolotów i okrętów wokół wyspy; Tajwanem nadal rządzi prezydent Lai Ching-te z DPP, nie ma inwazji ani blokady.",
+      "data": "2026-10-12",
+      "url": "https://focustaiwan.tw/politics/202610120006",
+      "title": "PLA drills not close to Taiwan: Defense Minister Koo"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-jedwabny-szlak-po-szybkim-zajeciu-ukrainy": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli Rosja szybko zajmie Ukrainę, pociągi po Jedwabnym Szlaku będą kursowały dalej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem było szybkie zajęcie Ukrainy przez Rosję. Tak się nie stało: w grudniu 2026 r. wojna nadal trwa.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wojna Rosji z Ukrainą nadal trwa; według ISW Rosja zyskała w 2026 r. tylko ok. 83 km², a Ukraina utrzymuje m.in. ok. 19% Donbasu.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-chiny-nie-wykorzystaja-wojny-przeciw-tajwanowi": {
+   "person": "michal-lubina",
+   "thesis": "Chiny nie wykorzystają wojny w Ukrainie do inwazji na Tajwan.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Od lutego 2022 r. do grudnia 2026 r. Chiny nie zaatakowały Tajwanu. Zwiększały presję, m.in. ćwiczyły blokadę w grudniu 2025 r. i patrolowały wody na wschód od wyspy w 2026 r. Wojna w Ukrainie jeszcze się nie skończyła.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Tracking China's Increased Military Activities in the Indo-Pacific in 2025",
+     "url": "https://chinapower.csis.org/china-increased-military-activities-indo-pacific-2025/"
+    },
+    {
+     "title": "China puts the 'squeeze' on Taiwan with new maritime patrols",
+     "url": "https://www.aljazeera.com/news/2026/7/29/china-puts-squeeze-on-taiwan-with-new-maritime-patrols"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2022 r. spekulowano o wykorzystaniu wojny przez Pekin, ale większość ekspertów uznawała rychłą inwazję za bardzo mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "29–30 grudnia 2025 r. Chiny przeprowadziły manewry symulujące blokadę Tajwanu, bez działań zbrojnych przeciw wyspie.",
+      "data": "2025-12-30",
+      "url": "https://chinapower.csis.org/china-increased-military-activities-indo-pacific-2025/",
+      "title": "Tracking China's Increased Military Activities in the Indo-Pacific in 2025"
+     },
+     {
+      "fakt": "W lipcu 2026 r. opisywano rozszerzone chińskie patrole na wschód od Tajwanu, bez inwazji ani blokady.",
+      "data": "2026-07-29",
+      "url": "https://www.aljazeera.com/news/2026/7/29/china-puts-squeeze-on-taiwan-with-new-maritime-patrols",
+      "title": "China puts the 'squeeze' on Taiwan with new maritime patrols"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-proba-przejecia-tajwanu-za-dekade": {
+   "person": "michal-lubina",
+   "thesis": "Chiny spróbują przejąć Tajwan nie wcześniej niż za około dekadę, choć do tego czasu będą tam prowokować, testując reakcję USA.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. Chiny nie próbowały przejąć Tajwanu, za to wielokrotnie prowadziły wokół niego duże ćwiczenia, m.in. z odpalaniem rakiet w sierpniu 2022 r. i z symulacją blokady w grudniu 2025 r. Dekada, o której mowa, jeszcze nie minęła.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "2022 Chinese military exercises around Taiwan",
+     "url": "https://en.wikipedia.org/wiki/2022_Chinese_military_exercises_around_Taiwan"
+    },
+    {
+     "title": "China Conducts 'Justice Mission 2025' Exercise Around Taiwan",
+     "url": "https://theaviationist.com/2025/12/31/china-justice-mission-exercise-around-taiwan/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2022 r. Chiny nasilały loty w strefie identyfikacji Tajwanu; większość analityków nie spodziewała się inwazji w najbliższych latach, choć część wskazywała rok 2027.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W sierpniu 2022 r. Chiny prowadziły ćwiczenia wokół Tajwanu i wystrzeliły 11 rakiet na okoliczne wody.",
+      "data": "2022-08",
+      "url": "https://en.wikipedia.org/wiki/2022_Chinese_military_exercises_around_Taiwan",
+      "title": "2022 Chinese military exercises around Taiwan"
+     },
+     {
+      "fakt": "29–30 grudnia 2025 r. Chiny przeprowadziły ćwiczenia „Justice Mission 2025”; Tajwan naliczył jednego dnia 89 lotów samolotów i 28 okrętów.",
+      "data": "2025-12-29",
+      "url": "https://theaviationist.com/2025/12/31/china-justice-mission-exercise-around-taiwan/",
+      "title": "China Conducts 'Justice Mission 2025' Exercise Around Taiwan"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-list-gonczy-utrudni-spotkania-z-putinem": {
+   "person": "michal-lubina",
+   "thesis": "Po wydaniu przez Międzynarodowy Trybunał Karny listu gończego za Putinem przywódcom innych państw będzie jeszcze trudniej się z nim spotykać.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Nakaz ograniczył część wyjazdów, np. Putin nie pojechał w 2023 r. na szczyt BRICS do RPA. Kontaktów z przywódcami jednak nie ubyło: w 2024 r. przyjęła go należąca do Trybunału Mongolia, na paradę w Moskwie w maju 2025 r. przyjechało znacznie więcej szefów państw niż w 2023 r., a w sierpniu 2025 r. Putin spotkał się z Trumpem na Alasce.",
+   "outcomeDate": "2025",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "S.Africa Confirms Putin Will Skip BRICS Summit",
+     "url": "https://www.themoscowtimes.com/2023/07/19/safrica-confirms-putin-will-skip-brics-summit-a81892"
+    },
+    {
+     "title": "Putin Arrives in Mongolia, His First Visit to ICC Member Since Arrest Warrant",
+     "url": "https://www.themoscowtimes.com/2024/09/02/putin-arrives-in-mongolia-his-first-visit-to-icc-member-since-arrest-warrant-a86231"
+    },
+    {
+     "title": "2025 Moscow Victory Day Parade",
+     "url": "https://en.wikipedia.org/wiki/2025_Moscow_Victory_Day_Parade"
+    },
+    {
+     "title": "2025 Russia–United States summit",
+     "url": "https://en.wikipedia.org/wiki/2025_Russia%E2%80%93United_States_summit"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2023 r. Putin był już izolowany przez Zachód, a nakaz Trybunału powszechnie uznawano za utrudnienie podróży i kontaktów, zwłaszcza z 123 państwami należącymi do Trybunału.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "19 lipca 2023 r. RPA ogłosiła, że Putin nie przyjedzie na szczyt BRICS; zastąpił go Ławrow.",
+      "data": "2023-07-19",
+      "url": "https://www.themoscowtimes.com/2023/07/19/safrica-confirms-putin-will-skip-brics-summit-a81892",
+      "title": "S.Africa Confirms Putin Will Skip BRICS Summit"
+     },
+     {
+      "fakt": "2 września 2024 r. Putin przyleciał do Mongolii, pierwszego odwiedzonego państwa członkowskiego Trybunału od wydania nakazu.",
+      "data": "2024-09-02",
+      "url": "https://www.themoscowtimes.com/2024/09/02/putin-arrives-in-mongolia-his-first-visit-to-icc-member-since-arrest-warrant-a86231",
+      "title": "Putin Arrives in Mongolia, His First Visit to ICC Member Since Arrest Warrant"
+     },
+     {
+      "fakt": "Na paradzie w Moskwie w 2023 r. było siedmiu przywódców państw poradzieckich, a na 2025 r. Kreml zapowiedział przywódców 29 państw, z których niemal wszyscy przyjechali.",
+      "data": "2025-05-09",
+      "url": "https://en.wikipedia.org/wiki/2025_Moscow_Victory_Day_Parade",
+      "title": "2025 Moscow Victory Day Parade"
+     },
+     {
+      "fakt": "15 sierpnia 2025 r. Putin spotkał się z Donaldem Trumpem w bazie w Anchorage na Alasce.",
+      "data": "2025-08-15",
+      "url": "https://en.wikipedia.org/wiki/2025_Russia%E2%80%93United_States_summit",
+      "title": "2025 Russia–United States summit"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że nakaz dodatkowo odstraszy przywódców; w praktyce spotykali się z nim w Rosji i poza nią, także w USA."
+    }
+   }
+  },
+  "mlt-chinska-mediacja-skonczy-sie-niepowodzeniem": {
+   "person": "michal-lubina",
+   "thesis": "Chińskie działania mediacyjne w sprawie wojny w Ukrainie niemal na pewno zakończą się klęską i wojna na razie się nie skończy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chiński wysłannik Li Hui prowadził od maja 2023 r. kolejne rundy rozmów, które nie przyniosły rozejmu ani porozumienia. W grudniu 2026 r. wojna nadal trwała, a rozmowy pokojowe toczyły się z pośrednictwem USA.",
+   "outcomeDate": "2024",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "EXPLAINED: Chinese ‘Shuttle Diplomacy’ Between Ukraine, Russia – What’s the Implication?",
+     "url": "https://www.kyivpost.com/post/29179"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2023 r., po 12-punktowym dokumencie Chin i wizycie Xi w Moskwie, Zachód przyjmował chińską inicjatywę sceptycznie, a obie strony szykowały się do dalszych walk.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Misja Li Huiego z maja 2023 r. przyniosła jedynie dyplomatyczne formalności, a po kolejnej turze w marcu 2024 r. nie było konkretnych rezultatów.",
+      "data": "2024-03-08",
+      "url": "https://www.kyivpost.com/post/29179",
+      "title": "EXPLAINED: Chinese ‘Shuttle Diplomacy’ Between Ukraine, Russia – What’s the Implication?"
+     },
+     {
+      "fakt": "W grudniu 2026 r. wojna trwała; sekretarz stanu USA mówił, że wojna trwająca prawie pięć lat nie jest bliska rozwiązania.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że zakończenie wojny to dla Putina sprawa być albo nie być; wojna rzeczywiście trwa, ale motywów stron nie da się wprost potwierdzić."
+    }
+   }
+  },
+  "mlt-wojna-jeszcze-sie-nie-skonczy": {
+   "person": "michal-lubina",
+   "thesis": "Wojna w Ukrainie jeszcze się nie skończy, mimo że Chiny chcą jej końca.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po marcu 2023 r. wojna trwała przez kolejne lata i w grudniu 2026 r. nadal nie ma zawieszenia broni.",
+   "outcomeDate": "2026-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2023 r. trwały walki o Bachmut, obie strony szykowały ofensywy, a chińskie propozycje pokojowe przyjęto sceptycznie. Szybkiego końca wojny prawie nikt się nie spodziewał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. walki trwają: Putin mówi o zdobyczach terytorialnych z 2026 r., a Zełenski zapowiada nowe operacje w 2027 r.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-jedwabny-szlak-trwa-za-rzadow-xi": {
+   "person": "michal-lubina",
+   "thesis": "Nowy jedwabny szlak na pewno nie zostanie porzucony, dopóki Xi Jinping pozostaje u władzy.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Xi Jinping nadal rządzi, a inicjatywa nie tylko trwa, lecz rośnie: w pierwszej połowie 2026 r. zaangażowanie w jej ramach wyniosło 126,4 mld dolarów, najwięcej w historii pierwszych półroczy. Ostatecznie tezę będzie można rozliczyć dopiero po odejściu Xi.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China's investment and construction engagement in the Belt and Road Initiative (BRI) 2026 H1",
+     "url": "https://greenfdc.org/?p=6010"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2023 r. Pas i Szlak był wpisany do statutu partii, a Xi właśnie rozpoczął trzecią kadencję; spodziewano się korekty skali, nie porzucenia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W I półroczu 2026 r. kontrakty budowlane i inwestycje w ramach Pasa i Szlaku wyniosły razem 126,4 mld USD (76,5 mld i 49,8 mld), rekord dla pierwszego półrocza.",
+      "data": "2026-07-26",
+      "url": "https://greenfdc.org/?p=6010",
+      "title": "China's investment and construction engagement in the Belt and Road Initiative (BRI) 2026 H1"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uzasadniał to tym, że to sztandarowy pomysł Xi o rozmytych granicach; projekt trwa, choć samego mechanizmu nie da się wprost zweryfikować."
+    }
+   }
+  },
+  "mlt-chiny-upomna-sie-kiedys-o-utracone-ziemie": {
+   "person": "michal-lubina",
+   "thesis": "Chiny kiedyś upomną się o ziemie utracone na rzecz Rosji, ale w perspektywie wieku, nie dekady.",
+   "outcome": "otwarta",
+   "outcomeNote": "Horyzont prognozy to dziesiątki lat. Mapa wydana w Chinach w 2023 r. pokazała całą Wielką Wyspę Ussuryjską jako chińską, ale oficjalnego żądania zwrotu ziem nie ma, a w maju 2026 r. Chiny i Rosja przedłużyły traktat o przyjaźni.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Beijing's Map Draws Neighbors' Ire With Bold Territorial Claims",
+     "url": "https://www.voanews.com/a/7250571.html"
+    },
+    {
+     "title": "China, Russia to further extend landmark friendship treaty",
+     "url": "https://asianews.network/china-russia-to-further-extend-landmark-friendship-treaty/"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "niska",
+   "priorContext": "W 2023 r. Chiny i Rosja deklarowały partnerstwo bez granic, a spór graniczny uznawano oficjalnie za zamknięty porozumieniami z lat 2004–2008.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chińska mapa z 2023 r. zdaje się pokazywać całą Wielką Wyspę Ussuryjską jako chińską, choć w 2008 r. wyspę podzielono.",
+      "data": "2023-09-01",
+      "url": "https://www.voanews.com/a/7250571.html",
+      "title": "Beijing's Map Draws Neighbors' Ire With Bold Territorial Claims"
+     },
+     {
+      "fakt": "Xi i Putin zgodzili się dalej przedłużyć traktat o dobrym sąsiedztwie i przyjaznej współpracy.",
+      "data": "2026-05-21",
+      "url": "https://asianews.network/china-russia-to-further-extend-landmark-friendship-treaty/",
+      "title": "China, Russia to further extend landmark friendship treaty"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-tanszy-gaz-z-sily-syberii-2": {
+   "person": "michal-lubina",
+   "thesis": "W przyszłości gazociąg Siła Syberii 2 i płynący nim gaz będą dla Chin jeszcze tańsze.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. nie ma kontraktu cenowego ani działającego gazociągu. W maju 2026 r. Putin wyjechał z Pekinu bez porozumienia, a Chiny miały żądać ceny około 120 dolarów za tysiąc m³, wobec średniej 249 dolarów płaconych Rosji w 2025 r. Nie wiadomo jeszcze, na jakich warunkach gaz popłynie.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Putin leaves Beijing with no Power of Siberia pipeline deal",
+     "url": "https://www.intellinews.com/putin-leaves-beijing-with-no-power-of-siberia-pipeline-deal-443985/"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "niska",
+   "priorContext": "W październiku 2023 r. Rosja po utracie rynku europejskiego zabiegała o kontrakt, a Chiny się nie spieszyły, co dawało im przewagę negocjacyjną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W maju 2026 r. nie uzgodniono ceny gazu dla Siły Syberii 2; Pekin miał chcieć około 120 USD za tys. m³ wobec średniej rosyjskiej ceny dla Chin 249 USD w 2025 r.",
+      "data": "2026-05-20",
+      "url": "https://www.intellinews.com/putin-leaves-beijing-with-no-power-of-siberia-pipeline-deal-443985/",
+      "title": "Putin leaves Beijing with no Power of Siberia pipeline deal"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-chiny-odetna-sie-od-przegranego-putina": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli Putin rzeczywiście przegra, Chiny prędzej czy później się od niego odetną, a Xi może, choć nie musi, wyjść z tego bez szwanku.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem była porażka Putina. Do grudnia 2026 r. nie doszło do niej: wojna trwa, a Chiny i Rosja w maju 2026 r. przedłużyły traktat o przyjaźni.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    },
+    {
+     "title": "President Xi Jinping Holds Talks with Russian President Vladimir Putin",
+     "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202605/t20260520_11914648.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wojna Rosji z Ukrainą nadal trwa; według ISW Rosja zyskała w 2026 r. tylko ok. 83 km², a Ukraina utrzymuje m.in. ok. 19% Donbasu.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+     },
+     {
+      "fakt": "Xi i Putin zgodzili się ponownie przedłużyć traktat o dobrosąsiedztwie i przyjaznej współpracy; Chiny nie wystąpiły z żądaniem zwrotu ziem.",
+      "data": "2026-05-20",
+      "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202605/t20260520_11914648.html",
+      "title": "President Xi Jinping Holds Talks with Russian President Vladimir Putin"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-chiny-zdominuja-rosje-technologicznie": {
+   "person": "michal-lubina",
+   "thesis": "Rosja w sferze technologicznej zostanie zdominowana przez Chiny.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po sankcjach Rosja uzależniła się od chińskich dostaw: według Bloomberga w 2025 r. z Chin pochodziło ok. 90% objętych sankcjami technologii importowanych przez Rosję, wobec 80% rok wcześniej. Chiny są też od 2022 r. jej największym partnerem handlowym.",
+   "outcomeDate": "2025",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "How China became Russia's economic lifeline",
+     "url": "https://www.hellenicshippingnews.com/how-china-became-russias-economic-lifeline/"
+    },
+    {
+     "title": "Putin and Xi hail their friendship and growing energy trade at their meeting in Beijing",
+     "url": "https://www.pbs.org/newshour/world/putin-and-xi-hail-their-friendship-and-growing-energy-trade-at-their-meeting-in-beijing"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r. zachodnie firmy masowo opuszczały Rosję i powszechnie przewidywano wzrost jej zależności od Chin, choć pytano o obawy Pekinu przed sankcjami wtórnymi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chiny dostarczyły ok. 90% rosyjskiego importu technologii objętych sankcjami w 2025 r. (80% w 2024 r.), według Bloomberga.",
+      "data": "2026-05-21",
+      "url": "https://www.hellenicshippingnews.com/how-china-became-russias-economic-lifeline/",
+      "title": "How China became Russia's economic lifeline"
+     },
+     {
+      "fakt": "Chiny są głównym partnerem handlowym Rosji od 2022 r.; w 2025 r. obroty wyniosły ok. 228 mld dolarów.",
+      "data": "2026-05-20",
+      "url": "https://www.pbs.org/newshour/world/putin-and-xi-hail-their-friendship-and-growing-energy-trade-at-their-meeting-in-beijing",
+      "title": "Putin and Xi hail their friendship and growing energy trade at their meeting in Beijing"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał wycofanie firm zachodnich i sankcje, po których lukę częściowo wypełnią Chiny, co się stało."
+    }
+   }
+  },
+  "mlt-obrona-ukrainy-chiny-niewiele-straca": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli Ukraina się obroni, Chiny niewiele stracą i prędzej czy później i tak znajdą sposoby na zarabianie w Ukrainie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ukraina zachowała niepodległość, choć wojna trwa, a Chiny nadal na niej zarabiają: w 2021 r. sprzedały jej towary za około 11 mld dolarów, a w samych pierwszych ośmiu miesiącach 2026 r. za 19,6 mld. Mocno spadł natomiast ukraiński eksport do Chin, z 8 mld do 0,9 mld dolarów w tych miesiącach.",
+   "outcomeDate": "2026",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China’s business and economic interests in Ukraine",
+     "url": "https://cyprus-mail.com/2022/02/25/chinas-business-and-economic-interests-in-ukraine"
+    },
+    {
+     "title": "Ukraine's Foreign Trade Deficit Approached $40 Billion in First Eight Months of 2026",
+     "url": "https://en.interfax.com.ua/news/projects/1217001.html"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2022 r. Chiny stały politycznie przy Rosji i spekulowano, że mogą stracić na Ukrainie, która była dla nich dostawcą kukurydzy i rudy, ale partnerem znacznie mniej ważnym niż Rosja.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2021 r. Ukraina sprowadziła z Chin towary za 10,97 mld dolarów, a wyeksportowała tam za 8 mld.",
+      "data": "2021",
+      "url": "https://cyprus-mail.com/2022/02/25/chinas-business-and-economic-interests-in-ukraine",
+      "title": "China’s business and economic interests in Ukraine"
+     },
+     {
+      "fakt": "W okresie styczeń–sierpień 2026 r. import Ukrainy z Chin wyniósł 19,64 mld dolarów, a eksport do Chin 924 mln.",
+      "data": "2026-08-31",
+      "url": "https://en.interfax.com.ua/news/projects/1217001.html",
+      "title": "Ukraine's Foreign Trade Deficit Approached $40 Billion in First Eight Months of 2026"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał Ukrainę za partnera mało ważnego wobec Rosji, ale wciąż otwartego na zarobek; handel po 2022 r. to potwierdza."
+    }
+   }
+  },
+  "mlt-chiny-bez-oficjalnych-sankcji-na-rosje": {
+   "person": "michal-lubina",
+   "thesis": "Chiny nie przyłączą się oficjalnie do zachodnich sankcji na Rosję, nawet jeśli część chińskich banków i firm faktycznie się do nich zastosuje.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. Chiny nie przyłączyły się do sankcji i nadal otwarcie sprzeciwiały się jednostronnym restrykcjom. Jednocześnie od 2024 r. część chińskich banków z obawy przed sankcjami wtórnymi wstrzymywała lub odrzucała rosyjskie płatności. Wojna i sankcje trwają.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China will not join sanctions against Russia, banking regulator says",
+     "url": "https://www.cnbc.com/2022/03/02/china-will-not-join-sanctions-against-russia-banking-regulator-says.html"
+    },
+    {
+     "title": "China warns EU against sanctions targeting Chinese entities over Russia ties",
+     "url": "https://aa.com.tr/en/asia-pacific/china-warns-eu-against-sanctions-targeting-chinese-entities-over-russia-ties/3962707"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2022 r. Pekin już otwarcie odrzucał sankcje i nikt poważnie nie oczekiwał, że się do nich przyłączy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Szef chińskiego nadzoru bankowego oświadczył, że Chiny nie przyłączą się do sankcji na Rosję.",
+      "data": "2022-03-02",
+      "url": "https://www.cnbc.com/2022/03/02/china-will-not-join-sanctions-against-russia-banking-regulator-says.html",
+      "title": "China will not join sanctions against Russia, banking regulator says"
+     },
+     {
+      "fakt": "Chiny skrytykowały 21. pakiet sankcji UE i sprzeciwiły się sankcjom przyjętym bez zgody Rady Bezpieczeństwa ONZ.",
+      "data": "2026-06-10",
+      "url": "https://aa.com.tr/en/asia-pacific/china-warns-eu-against-sanctions-targeting-chinese-entities-over-russia-ties/3962707",
+      "title": "China warns EU against sanctions targeting Chinese entities over Russia ties"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na prorosyjskość Chin przy gospodarczej zależności od Zachodu, co pasuje do oficjalnego sprzeciwu i ostrożności banków."
+    }
+   }
+  },
+  "mlt-odwrot-od-chinskich-produktow-dopiero-pozniej": {
+   "person": "michal-lubina",
+   "thesis": "Na razie Chinom nie grozi, że zachodni odbiorcy odwrócą się od chińskich produktów z powodu wspierania Rosji, choć w przyszłości może im to zagrozić.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2022 r. Zachód nie odwrócił się od chińskich towarów: UE sprowadziła z Chin towary za 626 mld euro, czyli 20,8% swojego importu, a USA za 537 mld dolarów, niemal tyle co w rekordowym 2018 r.",
+   "outcomeDate": "2022-12-31",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "EU-China Relations – Trade, Investment, and Recent Developments",
+     "url": "https://www.china-briefing.com/news/eu-china-relations-trade-investment-and-recent-developments/"
+    },
+    {
+     "title": "US imports from China are both decoupling and reaching new highs. Here's how.",
+     "url": "https://www.piie.com/research/piie-charts/2023/us-imports-china-are-both-decoupling-and-reaching-new-highs-heres-how"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2022 r. nie było na Zachodzie szerokiego ruchu bojkotu chińskich towarów, a zależność importowa od Chin była duża.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Import towarów UE z Chin w 2022 r. wyniósł 626 mld EUR (20,8% importu UE).",
+      "data": "2023-04-04",
+      "url": "https://www.china-briefing.com/news/eu-china-relations-trade-investment-and-recent-developments/",
+      "title": "EU-China Relations – Trade, Investment, and Recent Developments"
+     },
+     {
+      "fakt": "Import towarów USA z Chin w 2022 r. wyniósł 537 mld USD wobec 539 mld w 2018 r.",
+      "data": "2023-03-31",
+      "url": "https://www.piie.com/research/piie-charts/2023/us-imports-china-are-both-decoupling-and-reaching-new-highs-heres-how",
+      "title": "US imports from China are both decoupling and reaching new highs. Here's how."
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-sankcje-dadza-chinom-lepsze-rurociagi": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli sankcje Zachodu wobec Rosji się utrzymają, Chiny będą w stanie wymusić na niej nowe gazociągi i ropociągi na jeszcze korzystniejszych dla siebie warunkach, a Rosja nie będzie mogła odmówić.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Sankcje się utrzymały, a we wrześniu 2025 r. ogłoszono wiążące memorandum o gazociągu Siła Syberii 2 (50 mld m³ rocznie przez 30 lat, bez ujawnienia ceny) i zwiększenie dostaw istniejącymi trasami. W maju 2026 r. umowy wciąż nie domknięto: Pekin trzymał się ceny o co najmniej połowę niższej, niż chciała Rosja. Widać więc przewagę Chin, ale Rosja jak dotąd nie przyjęła ich warunków dla nowego gazociągu.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Binding memorandum on Power of Siberia 2 signed, Russia to increase gas exports to China via existing and new routes",
+     "url": "https://interfax.com/newsroom/top-stories/113563/"
+    },
+    {
+     "title": "Xi, Putin resurrect Siberia gas pipeline talks but fail to reach deal",
+     "url": "https://www.upi.com/Top_News/World-News/2026/05/20/7361779277200/"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2022 r. po inwazji i pierwszych sankcjach powszechnie spodziewano się wzrostu zależności Rosji od Chin; Siła Syberii 2 była już projektowana, a Rosja sama o nią zabiegała.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2025 r. w Pekinie podpisano wiążące memorandum o Sile Syberii 2 (50 mld m³ rocznie przez 30 lat) bez ujawnienia ceny; dostawy Siłą Syberii 1 mają wzrosnąć z 38 do 44 mld m³ rocznie.",
+      "data": "2025-09-02",
+      "url": "https://interfax.com/newsroom/top-stories/113563/",
+      "title": "Binding memorandum on Power of Siberia 2 signed, Russia to increase gas exports to China via existing and new routes"
+     },
+     {
+      "fakt": "20 maja 2026 r. rozmowy Putina i Xi nie przyniosły umowy: spór o termin, finansowanie i cenę; Chiny chciały ok. 12–13 centów za m³, a Rosja ceny co najmniej dwa razy wyższej.",
+      "data": "2026-05-20",
+      "url": "https://www.upi.com/Top_News/World-News/2026/05/20/7361779277200/",
+      "title": "Xi, Putin resurrect Siberia gas pipeline talks but fail to reach deal"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że sankcje uzależnią Rosję od chińskiego odbiorcy i dadzą Pekinowi przewagę, co widać w przeciąganiu rozmów o cenie po utracie przez Rosję dużej części rynku europejskiego."
+    }
+   }
+  },
+  "mlt-przejecie-rosyjskiej-gospodarki-sciagnie-sankcje-wtorne": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli Chiny wejdą w rosyjską gospodarkę i faktycznie ją przejmą, spadną na nie zachodnie sankcje wtórne.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem było przejęcie rosyjskiej gospodarki przez Chiny. Do tego nie doszło: według analizy z grudnia 2025 r. Chiny są głównym odbiorcą surowców i twardo negocjują, ale nie przejmują rosyjskich firm.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Closing ranks: Russia-China energy cooperation amid escalating confrontation with the West",
+     "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-12-12/closing-ranks-russia-china-energy-cooperation-amid-escalating?page=1"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chiny są dominującym odbiorcą rosyjskich surowców i twardo negocjują warunki dostaw (m.in. Siły Syberii 2); analiza nie odnotowuje żądań udziałów ani przejmowania kontroli nad rosyjskimi koncernami.",
+      "data": "2025-12-12",
+      "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-12-12/closing-ranks-russia-china-energy-cooperation-amid-escalating?page=1",
+      "title": "Closing ranks: Russia-China energy cooperation amid escalating confrontation with the West"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-brak-inwazji-na-tajwan-przed-zjazdem": {
+   "person": "michal-lubina",
+   "thesis": "Chiny nie dokonają inwazji na Tajwan przed XX zjazdem KPCh, choć możliwe będą incydenty i prowokacje.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do XX zjazdu KPCh (16–22 października 2022 r.) Chiny nie zaatakowały Tajwanu. W sierpniu, po wizycie Nancy Pelosi, przeprowadziły natomiast duże manewry z odpalaniem rakiet nad Tajpej i przekraczaniem linii środkowej cieśniny.",
+   "outcomeDate": "2022-10-16",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "With Taiwan drills, Xi tries to salvage Pelosi crisis",
+     "url": "https://www.euronews.com/2022/08/08/uk-asia-pelosi-xi-analysis"
+    },
+    {
+     "title": "Xi warns against foreign interference in Taiwan, says China will \"never promise to renounce\" force",
+     "url": "https://www.cnbc.com/2022/10/16/xi-warns-against-taiwan-interference-at-chinas-cpc-national-congress.html"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2022 r. po inwazji Rosji na Ukrainę mówiono o Tajwanie, ale mało kto oczekiwał chińskiej inwazji przed jesiennym zjazdem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wizycie Pelosi Chiny pierwszy raz wystrzeliły rakiety nad Tajpej, a okręty przekroczyły linię środkową cieśniny; były to ćwiczenia, nie inwazja.",
+      "data": "2022-08-08",
+      "url": "https://www.euronews.com/2022/08/08/uk-asia-pelosi-xi-analysis",
+      "title": "With Taiwan drills, Xi tries to salvage Pelosi crisis"
+     },
+     {
+      "fakt": "Na otwarciu XX zjazdu 16 października 2022 r. Xi mówił o pokojowym zjednoczeniu, nie rezygnując z użycia siły.",
+      "data": "2022-10-16",
+      "url": "https://www.cnbc.com/2022/10/16/xi-warns-against-taiwan-interference-at-chinas-cpc-national-congress.html",
+      "title": "Xi warns against foreign interference in Taiwan, says China will \"never promise to renounce\" force"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-biden-nie-zmieni-polityki-wobec-chin": {
+   "person": "michal-lubina",
+   "thesis": "Biden nie zmieni zasadniczo swojej polityki wobec Chin, polegającej na powstrzymywaniu ich wzrostu i ekspansji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do końca kadencji w styczniu 2025 r. Biden utrzymał kurs: w październiku 2022 r. ograniczył eksport zaawansowanych chipów i sprzętu do ich produkcji do Chin, a w maju 2024 r. podniósł cła, m.in. na chińskie auta elektryczne z 25% do 100%.",
+   "outcomeDate": "2025-01",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Commerce Implements New Export Controls on Advanced Computing and Semiconductor Manufacturing Items to the People's Republic of China (PRC)",
+     "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples"
+    },
+    {
+     "title": "FACT SHEET: President Biden Takes Action to Protect American Workers and Businesses from China's Unfair Trade Practices",
+     "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/05/14/fact-sheet-president-biden-takes-action-to-protect-american-workers-and-businesses-from-chinas-unfair-trade-practices"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2022 r. rywalizacja z Chinami miała w USA ponadpartyjne poparcie, a administracja Bidena utrzymywała cła Trumpa; zwrotu nie oczekiwano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Departament Handlu nałożył szerokie ograniczenia eksportu zaawansowanych chipów i sprzętu do ich produkcji do Chin.",
+      "data": "2022-10-07",
+      "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples",
+      "title": "Commerce Implements New Export Controls on Advanced Computing and Semiconductor Manufacturing Items to the People's Republic of China (PRC)"
+     },
+     {
+      "fakt": "Biden podniósł cła na chińskie samochody elektryczne z 25% do 100%, na półprzewodniki z 25% do 50% i na inne towary.",
+      "data": "2024-05-14",
+      "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/05/14/fact-sheet-president-biden-takes-action-to-protect-american-workers-and-businesses-from-chinas-unfair-trade-practices",
+      "title": "FACT SHEET: President Biden Takes Action to Protect American Workers and Businesses from China's Unfair Trade Practices"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Biden kontynuuje politykę powstrzymywania Trumpa i buduje koalicje, co potwierdziły kolejne ograniczenia."
+    }
+   }
+  },
+  "mlt-xi-z-kolejna-kadencja-na-zjezdzie": {
+   "person": "michal-lubina",
+   "thesis": "Xi Jinping niemal na pewno uzyska kolejną kadencję na XX zjeździe KPCh.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "23 października 2022 r., po XX zjeździe, Komitet Centralny wybrał Xi Jinpinga na trzecią kadencję sekretarza generalnego, a w nowym Stałym Komitecie znaleźli się jego sojusznicy.",
+   "outcomeDate": "2022-10-23",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China’s Xi secures third term, stacks leadership team with allies",
+     "url": "https://www.aljazeera.com/news/2022/10/23/xi-jinping-secures-historic-third-term-as-chinas-leader"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po zniesieniu limitu kadencji przewodniczącego ChRL w 2018 r. trzecia kadencja Xi była powszechnie oczekiwana, mimo napięć wokół polityki zero-covid i wojny w Ukrainie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "23 października 2022 r. Xi został wybrany na trzecią pięcioletnią kadencję sekretarza generalnego i przewodniczącego Centralnej Komisji Wojskowej.",
+      "data": "2022-10-23",
+      "url": "https://www.aljazeera.com/news/2022/10/23/xi-jinping-secures-historic-third-term-as-chinas-leader",
+      "title": "China’s Xi secures third term, stacks leadership team with allies"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał przewagę ludzi Xi w Biurze Politycznym i neutralizację przeciwników, a zjazd potwierdził jego dominację."
+    }
+   }
+  },
+  "mlt-utrata-wladzy-dpp-przyhamuje-oddalanie-tajwanu": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli DPP straci władzę na Tajwanie, proces oddalania się wyspy od Chin zostanie przyhamowany.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem była utrata władzy przez DPP. Jej kandydat Lai Ching-te został prezydentem i w październiku 2026 r. nadal rządził.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "PLA drills not close to Taiwan: Defense Minister Koo",
+     "url": "https://focustaiwan.tw/politics/202610120006"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Minister obrony Tajwanu informował o ćwiczeniach chińskich u wybrzeży Chin i o codziennej aktywności samolotów i okrętów wokół wyspy; Tajwanem nadal rządzi prezydent Lai Ching-te z DPP, nie ma inwazji ani blokady.",
+      "data": "2026-10-12",
+      "url": "https://focustaiwan.tw/politics/202610120006",
+      "title": "PLA drills not close to Taiwan: Defense Minister Koo"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-wstrzymana-pomoc-trumpa-szansa-putina": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli Trump wstrzyma pomoc dla Ukrainy, Putin będzie miał realną szansę wygrać wojnę, co oznaczałoby koniec Pax Americana.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Po powrocie Trumpa nowa amerykańska pomoc dla Ukrainy w praktyce ustała, a Europa częściowo ją zastąpiła. Wojna w grudniu 2026 r. trwa bez zwycięstwa Rosji, a tego, czy Putin ma realną szansę na wygraną, nie da się zmierzyć.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine support after 4 years of war: Europe steps up",
+     "url": "https://nachrichten.idw-online.de/2026/02/11/ukraine-support-after-4-years-of-war-europe-steps-up"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "Na początku 2024 r. pakiet pomocy tkwił w Kongresie, ukraińska kontrofensywa zawiodła i powszechnie obawiano się, że wygrana Trumpa mocno poprawi położenie Rosji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. łączna pomoc wojskowa dla Ukrainy była o 13% niższa od średniej z lat 2022–2024, co instytut kiloński wiąże z całkowitym wycofaniem się USA.",
+      "data": "2026-02-11",
+      "url": "https://nachrichten.idw-online.de/2026/02/11/ukraine-support-after-4-years-of-war-europe-steps-up",
+      "title": "Ukraine support after 4 years of war: Europe steps up"
+     },
+     {
+      "fakt": "Według ISW Rosja zyskała w 2026 r. netto tylko 83 km², a wojna trwa.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/amp/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-tajwan-bez-referendum-i-niepodleglosci": {
+   "person": "michal-lubina",
+   "thesis": "Tajwan nie przeprowadzi referendum niepodległościowego i nie ogłosi niepodległości.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. nie doszło ani do referendum niepodległościowego, ani do ogłoszenia niepodległości. W styczniu 2024 r. partia DPP straciła większość w parlamencie, a prezydent Lai w lipcu 2026 r. mówił, że Tajwan już jest niepodległy pod nazwą Republiki Chińskiej. Teza nie ma terminu, więc nie jest ostatecznie rozstrzygnięta.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Taiwan election 2024: Ruling DPP fails to retain legislative majority after winning presidential race",
+     "url": "https://hongkongfp.com/2024/01/13/taiwan-election-2024-ruling-dpp-fails-to-retain-legislative-majority-after-winning-presidential-race/"
+    },
+    {
+     "title": "Democratic Taiwan Must Not Become ‘China’s Taiwan’, President Says",
+     "url": "https://english.aawsat.com/node/5297636"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2024 r. wszyscy główni kandydaci deklarowali utrzymanie status quo, a Chiny groziły użyciem siły w razie ogłoszenia niepodległości.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W wyborach 13 stycznia 2024 r. DPP straciła większość w parlamencie (51 mandatów, Kuomintang 52 na 113).",
+      "data": "2024-01-13",
+      "url": "https://hongkongfp.com/2024/01/13/taiwan-election-2024-ruling-dpp-fails-to-retain-legislative-majority-after-winning-presidential-race/",
+      "title": "Taiwan election 2024: Ruling DPP fails to retain legislative majority after winning presidential race"
+     },
+     {
+      "fakt": "Prezydent Lai stwierdził, że Tajwan już jest niepodległym państwem o konstytucyjnej nazwie Republika Chińska, czyli nie ogłaszał nowej niepodległości.",
+      "data": "2026-07-19",
+      "url": "https://english.aawsat.com/node/5297636",
+      "title": "Democratic Taiwan Must Not Become ‘China’s Taiwan’, President Says"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał sprzeciw Chin i groźbę inwazji, a władze Tajwanu rzeczywiście trzymają się status quo."
+    }
+   }
+  },
+  "mlt-dlugi-opor-tajwanu-zwiekszy-szanse-pomocy": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli Tajwan będzie opierał się inwazji lub blokadzie tak długo jak Ukraina, wzrosną szanse, że USA i Japonia przyjdą mu z pomocą.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Teza dotyczy przebiegu inwazji lub blokady Tajwanu, a żadna z nich nie nastąpiła. W październiku 2026 r. chińskie ćwiczenia odbywały się u wybrzeży Chin.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "PLA drills not close to Taiwan: Defense Minister Koo",
+     "url": "https://focustaiwan.tw/politics/202610120006"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Minister obrony Tajwanu informował o ćwiczeniach chińskich u wybrzeży Chin i o codziennej aktywności samolotów i okrętów wokół wyspy; Tajwanem nadal rządzi prezydent Lai Ching-te z DPP, nie ma inwazji ani blokady.",
+      "data": "2026-10-12",
+      "url": "https://focustaiwan.tw/politics/202610120006",
+      "title": "PLA drills not close to Taiwan: Defense Minister Koo"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-protesty-przy-blokadzie-zniecheca-usa": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli w czasie blokady Tajwańczycy szybko zaczną protestować i żądać porozumienia z Chinami, USA raczej nie zaryzykują III wojny światowej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Teza dotyczy zachowania Tajwańczyków i USA w czasie blokady, a Chiny takiej blokady nie ogłosiły ani nie przeprowadziły. W październiku 2026 r. ich ćwiczenia odbywały się u własnych wybrzeży.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "PLA drills not close to Taiwan: Defense Minister Koo",
+     "url": "https://focustaiwan.tw/politics/202610120006"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Minister obrony Tajwanu informował o ćwiczeniach chińskich u wybrzeży Chin i o codziennej aktywności samolotów i okrętów wokół wyspy; Tajwanem nadal rządzi prezydent Lai Ching-te z DPP, nie ma inwazji ani blokady.",
+      "data": "2026-10-12",
+      "url": "https://focustaiwan.tw/politics/202610120006",
+      "title": "PLA drills not close to Taiwan: Defense Minister Koo"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-chiny-niezdolne-jeszcze-do-blokady-tajwanu": {
+   "person": "michal-lubina",
+   "thesis": "Chiny nie są jeszcze zdolne do całkowitej wojskowej blokady Tajwanu i potrzebują na to co najmniej kilku lat.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Chiny nie podjęły próby blokady Tajwanu, więc nie ma twardego sprawdzianu ich zdolności. W grudniu 2025 r. przećwiczyły symulowaną blokadę i okrążenie wyspy, a latem 2026 r. rozszerzyły patrole straży wybrzeża na wschód od Tajwanu. Ćwiczenia nie pokazują, czy potrafiłyby utrzymać pełną blokadę.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Tracking China's Increased Military Activities in the Indo-Pacific in 2025",
+     "url": "https://chinapower.csis.org/china-increased-military-activities-indo-pacific-2025/"
+    },
+    {
+     "title": "China puts the 'squeeze' on Taiwan with new maritime patrols",
+     "url": "https://www.aljazeera.com/news/2026/7/29/china-puts-squeeze-on-taiwan-with-new-maritime-patrols"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W styczniu 2024 r. wielu analityków uważało, że Chiny mają już znaczną zdolność blokady, a za datę gotowości do operacji przeciw Tajwanowi wskazywano 2027 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "29–30 grudnia 2025 r. manewry Justice Mission-2025 symulowały blokadę i okrążenie Tajwanu; dotknęły 857 lotów międzynarodowych.",
+      "data": "2025-12-30",
+      "url": "https://chinapower.csis.org/china-increased-military-activities-indo-pacific-2025/",
+      "title": "Tracking China's Increased Military Activities in the Indo-Pacific in 2025"
+     },
+     {
+      "fakt": "W czerwcu i lipcu 2026 r. chińska straż wybrzeża prowadziła patrole na wschód od Tajwanu; blokady nie ogłoszono.",
+      "data": "2026-07-29",
+      "url": "https://www.aljazeera.com/news/2026/7/29/china-puts-squeeze-on-taiwan-with-new-maritime-patrols",
+      "title": "China puts the 'squeeze' on Taiwan with new maritime patrols"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-zwloka-z-sila-syberii-poprawi-warunki": {
+   "person": "michal-lubina",
+   "thesis": "Czas działa na korzyść Chin: im później zdecydują o gazociągu Siła Syberii 2, tym lepsze warunki uzyskają.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Nie da się sprawdzić, czy późniejsza decyzja daje Chinom lepsze warunki niż wcześniejsza, bo nie wiadomo, jakie warunki dostałyby wtedy. Brakuje też punktu odniesienia i progu, od którego warunki byłyby „lepsze”.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "mlt-konflikt-tajlandia-kambodza-najwyzej-przerwa": {
+   "person": "michal-lubina",
+   "thesis": "Pierwotnych źródeł konfliktu granicznego Tajlandii z Kambodżą nie da się usunąć, więc przerwa w walkach to najwięcej, na co można liczyć.",
+   "outcome": "otwarta",
+   "outcomeNote": "Rozejm z 27 grudnia 2025 r. przetrwał niemal rok, ale spór nie został rozwiązany: w grudniu 2026 r. Kambodża nadal zarzucała Tajlandii zajmowanie części swojego terytorium. W maju 2026 r. Tajlandia wypowiedziała porozumienie z 2001 r. o spornych wodach, a Kambodża zapowiedziała postępowanie pojednawcze. Teza nie ma terminu, więc jest za wcześnie, by ją rozliczyć.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "One year after renewed Cambodia-Thailand fighting, questions remain over ceasefire",
+     "url": "https://asianews.network/one-year-after-renewed-cambodia-thailand-fighting-questions-remain-over-ceasefire/"
+    },
+    {
+     "title": "Thailand scraps 25-year-old agreement with Cambodia on joint energy exploration",
+     "url": "https://www.thestar.com.my/news/world/2026/05/05/thailand-scraps-25-year-old-agreement-with-cambodia-on-joint-energy-exploration"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2026 r. rozejm miał niespełna miesiąc, był już drugim po zerwanym z lipca 2025 r., a spór graniczny ciągnął się od dziesięcioleci; szybkiego rozwiązania nikt się nie spodziewał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rok po wznowieniu walk spór pozostawał nierozwiązany: Kambodża protestowała przeciw zajmowaniu części jej terytorium przez Tajlandię, a ok. 20 tys. cywilów było nadal przesiedlonych.",
+      "data": "2026-12-08",
+      "url": "https://asianews.network/one-year-after-renewed-cambodia-thailand-fighting-questions-remain-over-ceasefire/",
+      "title": "One year after renewed Cambodia-Thailand fighting, questions remain over ceasefire"
+     },
+     {
+      "fakt": "Rząd Tajlandii jednostronnie wypowiedział porozumienie MOU 44 o spornym obszarze morskim; Kambodża zapowiedziała obowiązkową koncyliację na podstawie UNCLOS.",
+      "data": "2026-05-05",
+      "url": "https://www.thestar.com.my/news/world/2026/05/05/thailand-scraps-25-year-old-agreement-with-cambodia-on-joint-energy-exploration",
+      "title": "Thailand scraps 25-year-old agreement with Cambodia on joint energy exploration"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-junta-padnie-dopiero-po-wyparciu-z-centrum": {
+   "person": "michal-lubina",
+   "thesis": "Rządy junty w Birmie nie skończą się, dopóki partyzanci nie wyprą jej z centrum kraju.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Wojsko nie oddało władzy: po wyborach z przełomu 2025 i 2026 r., wygranych przez partię popieraną przez armię, przywódca puczu Min Aung Hlaing został 10 kwietnia 2026 r. prezydentem. Warunek może się jeszcze spełnić lub nie, więc zapowiedź nie jest ostatecznie rozliczona.",
+   "outcomeDate": "2026-04-10",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Myanmar's coup leader Min Aung Hlaing sworn in as president",
+     "url": "https://www.aljazeera.com/news/2026/4/10/myanmars-coup-leader-min-aung-hlaing-sworn-in-as-president"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2025 r. junta traciła tereny przygraniczne, ale utrzymywała główne miasta centrum i zapowiadała wybory, a jej rychłego upadku nie uważano za prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Lider puczu gen. Min Aung Hlaing został 10 kwietnia 2026 r. zaprzysiężony na prezydenta Birmy.",
+      "data": "2026-04-10",
+      "url": "https://www.aljazeera.com/news/2026/4/10/myanmars-coup-leader-min-aung-hlaing-sworn-in-as-president",
+      "title": "Myanmar's coup leader Min Aung Hlaing sworn in as president"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że kto kontroluje centrum, ten rządzi; junta utrzymała władzę i przeprowadziła wybory na swoich warunkach."
+    }
+   }
+  },
+  "mlt-krwawe-wybory-w-birmie-2025": {
+   "person": "michal-lubina",
+   "thesis": "Wybory w Birmie zaplanowane na listopad 2025 r. będą krwawe.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wybory odbyły się w trzech turach od grudnia 2025 do stycznia 2026 r. W czasie głosowania ONZ potwierdziła co najmniej 170 cywilów zabitych w nalotach, a grupy zbrojne atakowały też część lokali i urzędników wyborczych.",
+   "outcomeDate": "2026-01-30",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "At least 170 civilians killed in Myanmar air strikes during election: UN",
+     "url": "https://ewn.co.za/2026/01/30/at-least-170-civilians-killed-in-myanmar-air-strikes-during-election-un"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2025 r. w Birmie trwała wojna domowa, a opozycja zapowiadała bojkot i ataki, więc przemoc przy wyborach była powszechnie oczekiwana.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W okresie głosowania (grudzień 2025 – styczeń 2026) co najmniej 170 cywilów zginęło w atakach z powietrza; źródła otwarte odnotowały 408 takich ataków.",
+      "data": "2026-01-30",
+      "url": "https://ewn.co.za/2026/01/30/at-least-170-civilians-killed-in-myanmar-air-strikes-during-election-un",
+      "title": "At least 170 civilians killed in Myanmar air strikes during election: UN"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał zapowiedzi ataków ruchu oporu na komisje; takie ataki były, ale potwierdzone ofiary cywilne pochodziły głównie z nalotów junty."
+    }
+   }
+  },
+  "mlt-partyzantki-etniczne-nie-zdobeda-latwo-centrum": {
+   "person": "michal-lubina",
+   "thesis": "Partyzantki mniejszości etnicznych z obrzeży Birmy będą miały problem z wkroczeniem do centrum kraju i jego zdobyciem.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do grudnia 2026 r. partyzantki mniejszości nie zdobyły centrum Birmy ani jego głównych miast. Armia odbiła część utraconych miejscowości, m.in. Kyaukme 2 października 2025 r., a opozycja przeszła głównie do obrony.",
+   "outcomeDate": "2026",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Myanmar civil war (2021–present)",
+     "url": "https://en.wikipedia.org/wiki/Myanmar_civil_war_(2021%E2%80%93present)"
+    },
+    {
+     "title": "Air raids, conscripts and China: How Myanmar's military is regaining ground",
+     "url": "https://aljazeera.com/news/2026/8/30/air-raids-conscripts-and-china-how-myanmars-military-is-regaining-ground"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2025 r. rebelianci mieli za sobą duże zdobycze na obrzeżach (m.in. Lashio), ale junta trzymała Naypyidaw, Rangun i Mandalaj, a zdobycia centrum w bliskim czasie mało kto oczekiwał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Armia Birmy odbiła 2 października 2025 r. Kyaukme i nadal kontroluje większość głównych ośrodków ludności.",
+      "data": "2025-10-02",
+      "url": "https://en.wikipedia.org/wiki/Myanmar_civil_war_(2021%E2%80%93present)",
+      "title": "Myanmar civil war (2021–present)"
+     },
+     {
+      "fakt": "Według ISP-Myanmar armia odzyskała 22 ze 101 miast utraconych po zamachu z 2021 r., a opozycja wycofuje się z zajętych ośrodków i przechodzi do obronnej walki partyzanckiej.",
+      "data": "2026-08-30",
+      "url": "https://aljazeera.com/news/2026/8/30/air-raids-conscripts-and-china-how-myanmars-military-is-regaining-ground",
+      "title": "Air raids, conscripts and China: How Myanmar's military is regaining ground"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na trudność przejścia z gór na równiny i ciężki sprzęt armii; fakty pokazują, że pomogły jej lotnictwo i pobór, ale także presja Chin."
+    }
+   }
+  },
+  "mlt-rohingja-bez-szans-na-powrot": {
+   "person": "michal-lubina",
+   "thesis": "Wypędzeni Rohingja w warunkach wojny domowej nie mają szans na uzgodnienie powrotu do Birmy.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Wojna domowa trwa, a do sierpnia 2026 r. nie ruszył żaden program powrotu. Władze Birmy zweryfikowały 308 797 osób z list z Bangladeszu, ale uzależniły powrót od poprawy bezpieczeństwa w Arakanie.",
+   "outcomeDate": "2026-08-17",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Myanmar confirms nearly 309,000 Rohingya in Bangladesh, says security issues delaying repatriation",
+     "url": "https://www.thestar.com.my/news/world/2026/08/17/myanmar-confirms-nearly-309000-rohingya-in-bangladesh-says-security-issues-delaying-repatriation"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2025 r. Armia Arakanu kontrolowała większość stanu, a repatriacja stała w miejscu od lat, mimo deklaracji władz Bangladeszu o chęci jej wznowienia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W sierpniu 2026 r. rząd Birmy potwierdził 308 797 uchodźców jako dawnych mieszkańców Arakanu, ale zapowiedział repatriację dopiero po poprawie bezpieczeństwa; porozumienia z 2018 i 2019 r. nie przyniosły żadnych powrotów.",
+      "data": "2026-08-17",
+      "url": "https://www.thestar.com.my/news/world/2026/08/17/myanmar-confirms-nearly-309000-rohingya-in-bangladesh-says-security-issues-delaying-repatriation",
+      "title": "Myanmar confirms nearly 309,000 Rohingya in Bangladesh, says security issues delaying repatriation"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał wojnę i kontrolę Arakanu przez wrogą Rohingjom Armię Arakanu; władze same tłumaczą zwłokę brakiem bezpieczeństwa w tym regionie."
+    }
+   }
+  },
+  "mlt-partyzantki-nie-poddadza-sie-z-woli-chin": {
+   "person": "michal-lubina",
+   "thesis": "Niezależne od Chin birmańskie partyzantki etniczne i Ludowe Siły Samoobrony nie poddadzą się tylko dlatego, że Pekin chce spokoju, i wojna będzie trwać.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Dwa lata później wojna nadal trwa. W grudniu 2026 r. Armia Wyzwolenia Kaczinu walczyła z juntą w rejonie Bhamo, utrzymywała z sojusznikami Mansi, a starcia objęły też stany Karen, Karenni, Arakan, Czin i Mon.",
+   "outcomeDate": "2026-12-15",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Fighting continues in Bhamo as junta pushes toward Mansi, KIA says",
+     "url": "https://www.bnionline.net/en/news/fighting-continues-bhamo-junta-pushes-toward-mansi-kia-says"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2024 r. partyzantki miały duże zdobycze po operacji 1027 i nic nie zapowiadało ich kapitulacji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. trwały walki w Bhamo; KIA z sojusznikami kontrolowała Mansi, a walki objęły stany Karen, Karenni, Arakan, Czin i Mon.",
+      "data": "2026-12-15",
+      "url": "https://www.bnionline.net/en/news/fighting-continues-bhamo-junta-pushes-toward-mansi-kia-says",
+      "title": "Fighting continues in Bhamo as junta pushes toward Mansi, KIA says"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał, że Pekin nie kontroluje części partyzantek; właśnie te ugrupowania, np. KIA, walczą dalej."
+    }
+   }
+  },
+  "mlt-po-tajwanie-kolej-na-morze-poludniowochinskie": {
+   "person": "michal-lubina",
+   "thesis": "Jeśli Chiny zajmą Tajwan, ich następnym krokiem będzie zdominowanie Morza Południowochińskiego.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależy od zajęcia Tajwanu przez Chiny, a to nie nastąpiło: w grudniu 2026 r. wyspą nadal rządził jej własny prezydent Lai Ching-te.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Boosting defense budget a responsibility, not provocation against China: Lai",
+     "url": "https://focustaiwan.tw/politics/202612050009"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "5 grudnia 2026 r. prezydent Tajwanu Lai Ching-te bronił zwiększenia budżetu obronnego, a tajwański parlament rozpatrywał projekt budżetu obrony na 2027 r.",
+      "data": "2026-12-05",
+      "url": "https://focustaiwan.tw/politics/202612050009",
+      "title": "Boosting defense budget a responsibility, not provocation against China: Lai"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "mlt-problemy-gospodarcze-nie-zalamia-chin": {
+   "person": "michal-lubina",
+   "thesis": "Obecne problemy gospodarcze Chin są za małe, żeby doprowadziły do załamania państwa.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Państwo chińskie nie załamało się: w 2025 r. PKB wzrósł według oficjalnych danych o 5%, do 140 187,9 mld juanów.",
+   "outcomeDate": "2026-01-19",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "National Economy Pushed Forward with Innovation-led and High-quality Development and Expected Targets Achieved Successfully in 2025",
+     "url": "https://www.stats.gov.cn/english/PressRelease/202601/t20260119_1962328.html"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku 2024 r. mówiono o kryzysie nieruchomości i deflacji, ale praktycznie nikt poważny nie spodziewał się rychłego upadku państwa.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chiński PKB w 2025 r. wyniósł 140 187,9 mld juanów, o 5,0% więcej niż w 2024 r.",
+      "data": "2026-01-19",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202601/t20260119_1962328.html",
+      "title": "National Economy Pushed Forward with Innovation-led and High-quality Development and Expected Targets Achieved Successfully in 2025"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał czterdzieści lat poprawy warunków życia i ogromną skalę Chin; trwałość państwa się potwierdziła, choć tego mechanizmu nie da się bezpośrednio sprawdzić."
+    }
+   }
+  },
+  "mlt-chiny-bez-dominacji-i-bez-upadku": {
+   "person": "michal-lubina",
+   "thesis": "Chiny nie będą w stanie zdominować świata, ale też nie upadną, bo są za duże i już zbyt zamożne.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. Chiny ani nie zdominowały świata, ani nie upadły: w 2025 r. ich PKB wyniósł ok. 140,2 bln juanów i wzrósł realnie o 5%. Teza nie ma terminu, więc może się jeszcze rozstrzygnąć w obie strony.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Statistical Communiqué of the People's Republic of China on the 2025 National Economic and Social Development",
+     "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2024 r. Chiny zmagały się z kryzysem nieruchomości i słabszym wzrostem, ale pozostawały drugą gospodarką świata. Ani globalna dominacja, ani załamanie państwa nie były powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKB Chin w 2025 r. wyniósł 140 187,9 mld juanów, o 5,0% więcej niż w 2024 r.",
+      "data": "2026-02-28",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html",
+      "title": "Statistical Communiqué of the People's Republic of China on the 2025 National Economic and Social Development"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

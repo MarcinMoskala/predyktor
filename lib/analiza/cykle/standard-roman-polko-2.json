@@ -1,0 +1,18 @@
+{
+ "title": "Materiały według standardu",
+ "person": "roman-polko",
+ "prefiks": "pot",
+ "dopisz": true,
+ "uwagi": "Materiały wybrane według docs/standard-materialow.md.",
+ "maskuj": [
+  "Roman\\w* Pol(?:ko|ki|ce|kę|ką)\\b",
+  "(?:[Gg]en(?:\\.|erał\\w*) )Pol(?:ko|ki|ce|kę|ką)\\b",
+  "\\bPolko\\b",
+  "(?<=[Pp]anie )(generale)"
+ ],
+ "materialy": {
+  "a3c7a1b4b0f559c06a19": [
+   "a3c7a1b4b0f559c06a19--0"
+  ]
+ }
+}

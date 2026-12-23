@@ -1,0 +1,68 @@
+{
+ "sourceId": "7889a8622fbec781e3ef",
+ "kind": "article",
+ "person": "roman-polko",
+ "speakerShare": 0.4,
+ "notes": "Artykuł „Super Expressu” z sondażem; cytaty Polki i relacja redakcji.",
+ "statements": [
+  {
+   "quote": "Generał Roman Polko (63 l.) nie wierzy, że dojdzie do zakończenia wojny także w roku 2026.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Wojna rosyjsko-ukraińska nie zakończy się w 2026 r.",
+   "topic": "wojna-ukraina-koniec",
+   "type": "prognoza",
+   "horizon": "2026",
+   "certainty": "srednia",
+   "certaintyWords": "„nie wierzy”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "wojna w Ukrainie"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "sprawdzalne"
+    ],
+    "termin": [
+     true,
+     "rok 2026"
+    ],
+    "kierunek": [
+     true,
+     "nie zakończy się"
+    ]
+   }
+  },
+  {
+   "quote": "Jeżeli przyszły rok może przynieść jakąś zmianę, to przyniesie pauzę strategiczną, o którą w istocie bardziej zabiega Rosja niż Ukraina",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli 2026 r. przyniesie jakąś zmianę w wojnie, to będzie to pauza strategiczna, o którą bardziej zabiega Rosja niż Ukraina.",
+   "topic": "wojna-ukraina-pauza",
+   "type": "warunkowa",
+   "horizon": "2026",
+   "certainty": "srednia",
+   "certaintyWords": "„Jeżeli… może przynieść”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "wojna w Ukrainie"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "pauzę da się stwierdzić"
+    ],
+    "termin": [
+     true,
+     "2026"
+    ],
+    "kierunek": [
+     false,
+     "warunkowe"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

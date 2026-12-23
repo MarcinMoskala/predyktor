@@ -1,0 +1,97 @@
+{
+ "sourceId": "a933a882b3c33e2d99c9",
+ "kind": "article",
+ "person": "roman-polko",
+ "speakerShare": 0.6,
+ "notes": "Omówienie audycji radiowej, częściowo w mowie zależnej.",
+ "statements": [
+  {
+   "quote": "Rosyjski dyktator za wszelką cenę będzie szukał jakiegoś punktu, aby koniecznie podkreślić jakikolwiek sukces jego wojsk przy okazji zbliżającej się rocznicy wybuchu wojny na Ukrainie.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Putin będzie za wszelką cenę szukał sukcesu swoich wojsk, który mógłby ogłosić w okolicy rocznicy wybuchu wojny (24 lutego 2023 r.).",
+   "topic": "rosja-sukces-na-rocznice",
+   "type": "prognoza",
+   "horizon": "24 lutego 2023",
+   "certainty": "wysoka",
+   "certaintyWords": "„za wszelką cenę będzie szukał”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Putin, sukces na rocznicę"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "działania przed rocznicą da się obserwować"
+    ],
+    "termin": [
+     true,
+     "do rocznicy wojny"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne"
+    ]
+   }
+  },
+  {
+   "quote": "Zaznaczył przy tym, że z tym zagrożeniem trzeba się liczyć, ale jest przekonany, że Ukraińcy „doskonale sobie z nim dadzą radę”.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli Białoruś zostanie wciągnięta do wojny, Ukraińcy dadzą sobie z tym zagrożeniem radę.",
+   "topic": "bialorus-atak-na-ukraine",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "„jest przekonany”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Ukraina wobec ataku z Białorusi"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "warunek może się nie ziścić"
+    ],
+    "termin": [
+     false,
+     "brak terminu"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne"
+    ]
+   }
+  },
+  {
+   "quote": "odpowiedział, że mogą próbować, ale jeśli nie były w stanie utrzymać Chersonia, to byłby to tylko kolejny błąd i działanie wbrew wojskowej sztuce operacyjnej.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Rosjanie mogą próbować ponownie ruszyć na Kijów, ale byłby to tylko kolejny błąd, skoro nie zdołali utrzymać Chersonia.",
+   "topic": "rosja-ponowny-atak-na-kijow",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„byłby to tylko kolejny błąd”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "atak na Kijów"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "warunkowe"
+    ],
+    "termin": [
+     false,
+     "brak terminu"
+    ],
+    "kierunek": [
+     true,
+     "atak byłby błędem"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

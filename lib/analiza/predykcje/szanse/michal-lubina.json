@@ -988,5 +988,1115 @@
     "priorContext": "Junta w Birmie szykowała wybory w warunkach wojny domowej i bez głównych partii opozycji. Państwa zachodnie je krytykowały, a ugrupowania zbrojne zapowiadały sprzeciw."
    }
   ]
+ },
+ "mlt-armia-nie-odda-wladzy-mimo-presji": {
+  "thesis": "Birmańska armia nie odda władzy, nawet jeśli pojawi się presja społeczna.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po zamachu stanu armia ogłosiła stan wyjątkowy i zapowiadała wybory. Rządziła wcześniej Birmą przez dekady i przetrwała masowe protesty."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku lutego 2021 roku armia dokonała zamachu stanu, a w kraju zaczynał się opór. Poprzednie protesty w 1988 i 2007 roku wojsko stłumiło siłą."
+   }
+  ]
+ },
+ "mlt-armia-nie-zmieni-konstytucji-przed-2015": {
+  "thesis": "Armia prawdopodobnie nie zmieni przed wyborami w 2015 r. konstytucji tak, by Suu Kyi mogła kandydować na prezydenta, a Zachód nie będzie o to walczył.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2013 r. Birma otwierała się na świat, a Suu Kyi mówiła o chęci kandydowania. Zmiana konstytucji wymagała ponad 75% głosów, więc bez zgody wojska była niemożliwa, a Zachód stawiał na dalsze reformy i współpracę z rządem."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2013 r. reformy w Birmie trwały, a NLD domagała się zmiany konstytucji, która blokowała Suu Kyi prezydenturę. Armia miała prawo weta."
+   }
+  ]
+ },
+ "mlt-asymetryczny-uklad-potrwa-chyba-ze-przesadza": {
+  "thesis": "Asymetryczny, oparty na chińskich warunkach układ Rosji z Chinami będzie trwał, o ile Chiny nie przesadzą i nie obudzą rosyjskich lęków.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2017 r. Rosja, objęta zachodnimi sankcjami, zacieśniała współpracę z Chinami jako słabszy partner gospodarczy. Relacje obu państw uchodziły za stabilne."
+   },
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po aneksji Krymu i sankcjach Rosja zbliżyła się do Chin, które były coraz wyraźniej silniejszym partnerem."
+   }
+  ]
+ },
+ "mlt-azja-nie-zrownowazy-handlu-z-europa": {
+  "thesis": "Rosja w najbliższym czasie nie zdoła zrównoważyć handlu z Europą handlem z Chinami i resztą Azji.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "UE odpowiadała za około połowę handlu Rosji, a Chiny za kilkanaście procent lub mniej. Gazociąg do Chin miał ruszyć dopiero za kilka lat."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W końcu 2014 r. Rosja po sankcjach ogłaszała zwrot ku Azji, ale handel z Chinami był kilka razy mniejszy niż z Unią."
+   }
+  ]
+ },
+ "mlt-biden-nie-zmieni-polityki-wobec-chin": {
+  "thesis": "Biden nie zmieni zasadniczo swojej polityki wobec Chin, polegającej na powstrzymywaniu ich wzrostu i ekspansji.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W kwietniu 2022 roku administracja Bidena utrzymywała cła z czasów Trumpa i budowała koalicje w Azji. W Kongresie dominowało twarde nastawienie wobec Chin."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W kwietniu 2022 roku Biden utrzymywał cła z czasów Trumpa, rozwijał AUKUS i Quad oraz ostrzegał Pekin przed pomocą Rosji."
+   }
+  ]
+ },
+ "mlt-brak-chinskiego-ataku-na-tajwan-wkrotce": {
+  "thesis": "Chiny nie zaatakują Tajwanu w najbliższym czasie.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2022 r. po wizycie Pelosi i manewrach Chiny wychodziły z polityki zero covid. Większość ekspertów nie oczekiwała inwazji w krótkim terminie."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2022 roku Chiny porzucały politykę zero covid w warunkach fali zakażeń. Po sierpniowych manewrach nie było oznak przygotowań do inwazji."
+   }
+  ]
+ },
+ "mlt-brak-inwazji-na-tajwan-przed-zjazdem": {
+  "thesis": "Chiny nie dokonają inwazji na Tajwan przed XX zjazdem KPCh, choć możliwe będą incydenty i prowokacje.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Dwa miesiące po rosyjskiej inwazji na Ukrainę dyskutowano o Tajwanie. Chiny przygotowywały się do jesiennego zjazdu partii i nie było oznak mobilizacji inwazyjnej."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po rosyjskiej inwazji na Ukrainę pytano o Tajwan, ale nie było oznak chińskiej mobilizacji. Jesienią 2022 roku planowany był XX zjazd KPCh."
+   }
+  ]
+ },
+ "mlt-brak-porozumienia-z-armia-grozi-kryzysem": {
+  "thesis": "Jeśli Suu Kyi nie porozumie się z armią, w Birmie staną reformy, będą konflikty wewnętrzne, a być może nawet zamach stanu i zamknięcie kraju.",
+  "rundy": [
+   {
+    "prior": 0.7,
+    "priorConfidence": "niska",
+    "priorContext": "Pod koniec listopada 2015 r. partia Suu Kyi właśnie wygrała wybory z ogromną przewagą. Armia zachowywała konstytucyjne wpływy, a przebieg przekazania władzy był niewiadomą."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "NLD wygrała wybory, ale armia zachowała jedną czwartą mandatów i kluczowe ministerstwa. Trwały pytania o współpracę Suu Kyi z generałami."
+   }
+  ]
+ },
+ "mlt-chinska-mediacja-skonczy-sie-niepowodzeniem": {
+  "thesis": "Chińskie działania mediacyjne w sprawie wojny w Ukrainie niemal na pewno zakończą się klęską i wojna na razie się nie skończy.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2023 r. Xi odwiedził Moskwę po publikacji chińskiego dokumentu o pokoju. Zachód przyjął go sceptycznie, a walki trwały, m.in. pod Bachmutem."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Xi właśnie był w Moskwie, a Chiny przedstawiły dokument o wojnie. Ukraina przygotowywała kontrofensywę."
+   }
+  ]
+ },
+ "mlt-chiny-bez-dominacji-i-bez-upadku": {
+  "thesis": "Chiny nie będą w stanie zdominować świata, ale też nie upadną, bo są za duże i już zbyt zamożne.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2024 r. Chiny zmagały się z kryzysem nieruchomości i spowolnieniem, pozostając drugą gospodarką świata."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny zmagały się z kryzysem nieruchomości i demografią, a jednocześnie były drugą gospodarką świata."
+   }
+  ]
+ },
+ "mlt-chiny-bez-oficjalnych-sankcji-na-rosje": {
+  "thesis": "Chiny nie przyłączą się oficjalnie do zachodnich sankcji na Rosję, nawet jeśli część chińskich banków i firm faktycznie się do nich zastosuje.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny nie potępiły inwazji i krytykowały sankcje. Część chińskich firm ostrożnie ograniczała interesy z Rosją."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wiosną 2022 r. Chiny publicznie krytykowały sankcje, a pojawiały się doniesienia, że niektóre chińskie banki i firmy ograniczają transakcje z Rosją."
+   }
+  ]
+ },
+ "mlt-chiny-hegemonem-za-kilkadziesiat-lat": {
+  "thesis": "Chiny zostaną światowym hegemonem za kilkadziesiąt lat.",
+  "rundy": [
+   {
+    "prior": 0.17,
+    "priorConfidence": "niska",
+    "priorContext": "Chiny były drugą gospodarką świata i szybko się rozwijały. USA miały wyraźną przewagę militarną, a o przyszłym układzie sił mocno się spierano."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "niska",
+    "priorContext": "Chiny były drugą gospodarką świata i szybko rosły, ale militarnie i finansowo wyraźnie ustępowały USA."
+   }
+  ]
+ },
+ "mlt-chiny-kupia-mysliwce-su-35": {
+  "thesis": "Chiny prawdopodobnie kupią w 2015 r. rosyjskie myśliwce Su-35.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "Rozmowy o sprzedaży Su-35 ciągnęły się od kilku lat, a po 2014 r. Rosja zbliżyła się do Chin i była bardziej skłonna sprzedawać nowoczesne uzbrojenie."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Rosja i Chiny od kilku lat negocjowały sprzedaż Su-35. Po 2014 roku Moskwa zbliżała się do Pekinu."
+   }
+  ]
+ },
+ "mlt-chiny-moga-zakonczyc-hegemonie-amerykanska": {
+  "thesis": "Chiny wkrótce będą główną gospodarką świata i w ciągu najbliższych dekad mogą zakończyć hegemonię amerykańską.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2014 r. MFW podał, że Chiny wyprzedziły USA w PKB liczonym parytetem siły nabywczej, choć nominalnie były wyraźnie mniejsze. Wielu prognozowało dalsze szybkie doganianie."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "niska",
+    "priorContext": "W 2014 roku MFW podał, że gospodarka Chin przewyższyła amerykańską według parytetu siły nabywczej. Nominalnie USA pozostawały wyraźnie większe i dominowały militarnie."
+   }
+  ]
+ },
+ "mlt-chiny-nie-dopuszcza-wojsk-usa-nad-jalu": {
+  "thesis": "Chiny zrobią wszystko, by nie dopuścić do obecności wojsk amerykańskich nad rzeką Jalu.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wiosną 2017 roku rosło napięcie wokół programu atomowego Korei Północnej. Chiny konsekwentnie sprzeciwiały się upadkowi tego państwa i obecności wojsk USA przy swojej granicy."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2017 r. narastał kryzys wokół północnokoreańskich prób rakietowych i padały pytania o amerykańską opcję siłową. Chiny sprzeciwiały się zarówno wojnie, jak i upadkowi reżimu."
+   }
+  ]
+ },
+ "mlt-chiny-nie-popsuja-relacji-dla-ukrainy-gruzji": {
+  "thesis": "Chiny nie będą psuły relacji z Rosją po to, by mocniej angażować się w antyrosyjskich państwach jej bliskiej zagranicy, takich jak Ukraina czy Gruzja.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2017 roku Chiny handlowały z Ukrainą i Gruzją, ale unikały zajmowania stanowiska w ich sporach z Rosją. Partnerstwo z Moskwą się zacieśniało."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2017 roku Chiny handlowały z Ukrainą i Gruzją, ale unikały zajmowania stanowiska w ich sporach z Rosją. Partnerstwo z Moskwą się zacieśniało."
+   }
+  ]
+ },
+ "mlt-chiny-nie-wykorzystaja-wojny-przeciw-tajwanowi": {
+  "thesis": "Chiny nie wykorzystają wojny w Ukrainie do inwazji na Tajwan.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po inwazji Rosji na Ukrainę pytano, czy Chiny zrobią to samo z Tajwanem. Nie widać było przygotowań do takiej operacji."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Dwa dni po inwazji Rosji spekulowano, czy Chiny pójdą w jej ślady. Nie widać było chińskich przygotowań do desantu, a władze Tajwanu nie zgłaszały nadzwyczajnych ruchów."
+   }
+  ]
+ },
+ "mlt-chiny-relatywnie-potezniejsze-od-rosji": {
+  "thesis": "W wyniku osłabienia Rosji Chiny staną się od niej relatywnie dużo potężniejsze.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "Trzy tygodnie po inwazji Rosja została objęta szerokimi sankcjami, a jej armia napotkała silny opór. Oczekiwano rosnącej zależności Moskwy od Pekinu."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chińska gospodarka była około dziesięć razy większa od rosyjskiej, a na Rosję spadły bardzo szerokie sankcje."
+   }
+  ]
+ },
+ "mlt-chiny-upomna-sie-kiedys-o-utracone-ziemie": {
+  "thesis": "Chiny kiedyś upomną się o ziemie utracone na rzecz Rosji, ale w perspektywie wieku, nie dekady.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "Na początku 2023 r. Chiny i Rosja deklarowały bliskie partnerstwo, a granica była uregulowana traktatami. W Chinach pamięć o „nierównych traktatach” pozostawała żywa."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "niska",
+    "priorContext": "Granica chińsko-rosyjska została ostatecznie uregulowana w latach 2000., a oba państwa deklarowały bliskie partnerstwo."
+   }
+  ]
+ },
+ "mlt-chiny-zdominuja-rosje-technologicznie": {
+  "thesis": "Rosja w sferze technologicznej zostanie zdominowana przez Chiny.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 roku Zachód ograniczał eksport technologii do Rosji, a firmy wycofywały się z tego rynku. Chiny były oczywistym alternatywnym dostawcą."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Zachodnie firmy technologiczne wycofywały się z Rosji po inwazji. Chiny były głównym alternatywnym dostawcą."
+   }
+  ]
+ },
+ "mlt-chiny-zrodlem-technologii-dla-rosji": {
+  "thesis": "Chiny prawdopodobnie staną się dla Rosji źródłem zaawansowanej technologii.",
+  "rundy": [
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "Po aneksji Krymu Zachód ograniczył Rosji dostęp do części technologii, a Moskwa ogłaszała zwrot ku Azji, m.in. kontrakt gazowy z Chinami."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2014 r. zachodnie sankcje ograniczały Rosji dostęp do technologii, a Moskwa zwracała się ku Chinom. Podpisano wielkie kontrakty gazowe."
+   }
+  ]
+ },
+ "mlt-duterte-nie-stanie-przed-sadem": {
+  "thesis": "Duterte nie zostanie postawiony przed sądem za zabójstwa pozasądowe.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2019 r. Duterte miał wysokie poparcie, a Filipiny wystąpiły z MTK, który prowadził wstępne badanie zabójstw w wojnie z narkotykami."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2019 r. Duterte był bardzo popularny, a Filipiny wystąpiły z MTK, którego prokurator prowadził wstępne badanie. Kadencja prezydenta kończyła się w 2022 r."
+   }
+  ]
+ },
+ "mlt-fala-inwestorow-po-wyborach-w-birmie": {
+  "thesis": "Po wyborach z 2015 r. do Birmy ruszy fala inwestorów.",
+  "rundy": [
+   {
+    "prior": 0.35,
+    "priorConfidence": "srednia",
+    "priorContext": "W listopadzie 2015 roku NLD wygrała wybory w Birmie. Kraj uchodził za jeden z ostatnich dużych nieodkrytych rynków Azji, ale miał słabą infrastrukturę i instytucje."
+   },
+   {
+    "prior": 0.45,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2015 r., po zwycięstwie NLD, Birmę uważano za obiecujący rynek wschodzący. Inwestycje zagraniczne rosły już od kilku lat, a część sankcji nadal obowiązywała."
+   }
+  ]
+ },
+ "mlt-generalowie-nie-przejda-na-strone-protestujacych": {
+  "thesis": "Żaden birmański generał nie wyłamie się z lojalności wobec armii i nie przejdzie na stronę protestujących.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wojsko dopiero co przejęło władzę, a w kraju rodził się sprzeciw. Birmańska armia uchodziła od dekad za bardzo zwartą."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Armia Birmy przejęła władzę 1 lutego. Historycznie zachowywała spójność, także w czasie protestów 1988 i 2007 roku."
+   }
+  ]
+ },
+ "mlt-inwazja-malo-prawdopodobna-mimo-zwyciestwa-rosji": {
+  "thesis": "Nawet gdyby Rosja pokonała Ukrainę, pełnoskalowa inwazja Chin na Tajwan nie byłaby prawdopodobna.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po sierpniowych manewrach wokół Tajwanu i rosyjskiej inwazji na Ukrainę dużo dyskutowano o ryzyku ataku Chin. Większość ekspertów nie spodziewała się inwazji w najbliższych latach."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po sierpniowej wizycie Nancy Pelosi w Tajpej Chiny przeprowadziły wielkie manewry wokół wyspy. Jednocześnie trwała wojna w Ukrainie, w której Rosja poniosła poważne niepowodzenia."
+   }
+  ]
+ },
+ "mlt-jedwabny-szlak-trwa-za-rzadow-xi": {
+  "thesis": "Nowy jedwabny szlak na pewno nie zostanie porzucony, dopóki Xi Jinping pozostaje u władzy.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2023 r. Inicjatywa Pasa i Szlaku trwała mimo spadku finansowania i kłopotów zadłużonych państw. Od 2017 r. figurowała w statucie KPCh."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Inicjatywa Pasa i Szlaku miała problemy z zadłużeniem partnerów, a chińskie kredyty malały. Xi zaczynał jednak trzecią kadencję jako przywódca partii."
+   }
+  ]
+ },
+ "mlt-junta-padnie-dopiero-po-wyparciu-z-centrum": {
+  "thesis": "Rządy junty w Birmie nie skończą się, dopóki partyzanci nie wyprą jej z centrum kraju.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2025 r. junta straciła duże obszary pogranicza, ale nadal kontrolowała środkową część kraju i główne miasta. Zapowiadała wybory na przełom 2025 i 2026 r."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2025 r. junta traciła peryferie po ofensywie z 2023 r., ale utrzymywała centrum z Naypyidaw i Rangunem. Chiny naciskały na rozejmy."
+   }
+  ]
+ },
+ "mlt-junta-przeprowadzi-wybory-z-suu-kyi-w-areszcie": {
+  "thesis": "Birmańska junta przeprowadzi wybory, być może później niż za obiecany rok, w czasie gdy Aung San Suu Kyi nadal będzie pozbawiona wolności, bez udziału NLD i ze zwycięstwem USDP.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Armia przejęła władzę, zarzucając oszustwa wyborcze, i obiecała wybory po rocznym stanie wyjątkowym. Aung San Suu Kyi została zatrzymana."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku lutego 2021 r., kilka dni po zamachu stanu, junta obiecała wybory po rocznym stanie wyjątkowym. Suu Kyi była zatrzymana."
+   }
+  ]
+ },
+ "mlt-kolejne-poglebienia-najlepszych-relacji": {
+  "thesis": "Przez najbliższe lata Rosja i Chiny będą ogłaszać kolejne pogłębienia swoich najlepszych w historii relacji.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja i Chiny od 2014 r. mocno się zbliżyły, a przywódcy regularnie mówili o najlepszych relacjach w historii."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja i Chiny regularnie określały swoje stosunki jako najlepsze w historii. Obie miały napięte relacje z Zachodem."
+   }
+  ]
+ },
+ "mlt-konflikt-tajlandia-kambodza-najwyzej-przerwa": {
+  "thesis": "Pierwotnych źródeł konfliktu granicznego Tajlandii z Kambodżą nie da się usunąć, więc przerwa w walkach to najwięcej, na co można liczyć.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "Po walkach w 2025 r. obowiązywał rozejm z końca grudnia. Spór o przebieg granicy pozostawał nierozstrzygnięty."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po walkach z 2025 roku obowiązywało kruche zawieszenie broni. Granica pozostawała sporna."
+   }
+  ]
+ },
+ "mlt-koniec-dyktatury-bez-konca-dominacji-wojska": {
+  "thesis": "Po zwycięstwie NLD w Birmie skończy się dyktatura, ale nie dominacja wojska: Suu Kyi będzie współrządzić z armią.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "NLD wygrała wybory w listopadzie 2015 r. Konstytucja z 2008 r. zapewniała armii weto wobec zmian i resorty siłowe."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec listopada 2015 r. NLD wygrała wybory, a dowództwo armii deklarowało uznanie wyniku. Konstytucja z 2008 r. zapewniała wojsku silną pozycję."
+   }
+  ]
+ },
+ "mlt-korea-polnocna-nie-uzyje-broni-jadrowej": {
+  "thesis": "Korea Północna raczej nie użyje broni jądrowej przeciwko nikomu.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2017 r. Korea Północna testowała rakiety, a USA groziły twardą odpowiedzią. Eksperci uważali użycie broni jądrowej za skrajnie mało prawdopodobne."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2017 r. Korea Północna przyspieszyła próby rakietowe, a Waszyngton groził reakcją. Większość ekspertów uważała broń za środek odstraszania."
+   }
+  ]
+ },
+ "mlt-korea-poludniowa-nie-odrzuci-zjednoczenia-otwarcie": {
+  "thesis": "Władze i mieszkańcy Korei Południowej nigdy nie powiedzą otwarcie, że nie chcą zjednoczenia; publicznie będą głosić jego konieczność.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "Zjednoczenie było zapisane w konstytucji Korei Południowej jako cel, a sondaże pokazywały malejące poparcie dla niego, zwłaszcza wśród młodych. Część komentatorów otwarcie kwestionowała sens zjednoczenia."
+   },
+   {
+    "prior": 0.65,
+    "priorConfidence": "srednia",
+    "priorContext": "Konstytucja Korei Południowej zobowiązuje do dążenia do zjednoczenia, choć sondaże pokazywały spadające poparcie, szczególnie wśród młodych."
+   }
+  ]
+ },
+ "mlt-krwawe-wybory-w-birmie-2025": {
+  "thesis": "Wybory w Birmie zaplanowane na listopad 2025 r. będą krwawe.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W Birmie trwała wojna domowa, a junta nie kontrolowała dużej części kraju. Ruch oporu odrzucał zapowiadane wybory i groził ich zakłócaniem."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W Birmie trwała wojna domowa, a junta nie kontrolowała dużej części kraju. Ruch oporu odrzucał zapowiadane wybory i groził ich zakłócaniem."
+   }
+  ]
+ },
+ "mlt-liczba-chinczykow-na-syberii-bedzie-malec": {
+  "thesis": "Liczba Chińczyków na Syberii i Dalekim Wschodzie będzie dalej maleć.",
+  "rundy": [
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2017 r. po osłabieniu rubla praca w Rosji stała się dla Chińczyków mniej opłacalna. Szacunki ich liczby były bardzo rozbieżne."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "Obawy o masowe osiedlanie się Chińczyków na Dalekim Wschodzie nie znajdowały potwierdzenia w danych. Po spadku rubla pracy w Rosji szukało ich mniej."
+   }
+  ]
+ },
+ "mlt-list-gonczy-utrudni-spotkania-z-putinem": {
+  "thesis": "Po wydaniu przez Międzynarodowy Trybunał Karny listu gończego za Putinem przywódcom innych państw będzie jeszcze trudniej się z nim spotykać.",
+  "rundy": [
+   {
+    "prior": 0.45,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2023 r. MTK wydał nakaz aresztowania Putina, a chwilę potem odwiedził go w Moskwie Xi Jinping. Jurysdykcji trybunału nie uznają m.in. USA, Chiny i Indie."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "Trybunał w Hadze właśnie wydał nakaz aresztowania Putina. Ponad sto dwadzieścia państw jest jego stronami, ale nie USA, Chiny ani Indie."
+   }
+  ]
+ },
+ "mlt-obrona-ukrainy-chiny-niewiele-straca": {
+  "thesis": "Jeśli Ukraina się obroni, Chiny niewiele stracą i prędzej czy później i tak znajdą sposoby na zarabianie w Ukrainie.",
+  "rundy": [
+   {
+    "prior": 0.65,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 roku trwała rosyjska inwazja, a Chiny zachowywały postawę przychylną Moskwie. Przed wojną były największym partnerem handlowym Ukrainy."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Przed wojną Chiny były największym partnerem handlowym Ukrainy. W pierwszych tygodniach inwazji Pekin zajmował dwuznaczne stanowisko."
+   }
+  ]
+ },
+ "mlt-odprezenie-miedzy-koreami-za-moona": {
+  "thesis": "Po wyborze Moon Jae-ina nastąpi odprężenie w relacjach obu Korei i częściowy powrót do słonecznej polityki.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2017 r. Moon objął urząd wśród ostrych napięć po kolejnych testach rakiet Północy i gróźb ze strony USA. Obiecywał dialog, ale przy zachowaniu sojuszu."
+   },
+   {
+    "prior": 0.72,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2017 r. prezydentem został Moon Jae-in, zwolennik rozmów, a Korea Północna właśnie testowała kolejne rakiety i napięcie z USA było wysokie."
+   }
+  ]
+ },
+ "mlt-odwrot-od-chinskich-produktow-dopiero-pozniej": {
+  "thesis": "Na razie Chinom nie grozi, że zachodni odbiorcy odwrócą się od chińskich produktów z powodu wspierania Rosji, choć w przyszłości może im to zagrozić.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "srednia",
+    "priorContext": "W kwietniu 2022 r. USA ostrzegały Chiny przed wspieraniem Rosji, ale handel Zachodu z Chinami trwał bez zmian."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "W kwietniu 2022 roku Chiny nie potępiły Rosji, a Zachód ostrzegał je przed pomocą. Nie było szerokiego bojkotu chińskich towarów, a eksport Chin pozostawał wysoki."
+   }
+  ]
+ },
+ "mlt-partnerstwo-rosji-i-chin-nie-peknie": {
+  "thesis": "W krótkim i średnim terminie nic nie zagrozi bliskim relacjom Rosji i Chin i ich partnerstwo się nie rozpadnie.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2017 r. Rosja i Chiny pogłębiały współpracę gospodarczą i wojskową w cieniu sporów obu państw z USA."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2017 roku Rosja po sankcjach zbliżała się do Chin, a przywódcy obu państw często się spotykali. Część ekspertów wskazywała jednak na nierówność tej relacji."
+   }
+  ]
+ },
+ "mlt-partyzantki-etniczne-nie-zdobeda-latwo-centrum": {
+  "thesis": "Partyzantki mniejszości etnicznych z obrzeży Birmy będą miały problem z wkroczeniem do centrum kraju i jego zdobyciem.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2025 r. junta straciła duże obszary na obrzeżach kraju, ale utrzymywała centralne niziny i główne miasta. Siły oporu były podzielone."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2025 roku junta straciła duże obszary pogranicza, ale utrzymywała główne miasta. Chiny naciskały na rozejmy z częścią ugrupowań."
+   }
+  ]
+ },
+ "mlt-partyzantki-nie-poddadza-sie-z-woli-chin": {
+  "thesis": "Niezależne od Chin birmańskie partyzantki etniczne i Ludowe Siły Samoobrony nie poddadzą się tylko dlatego, że Pekin chce spokoju, i wojna będzie trwać.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2024 roku junta była osłabiona po ofensywach rebeliantów, a Chiny naciskały na rozejm. Wiele ugrupowań oporu działało poza chińskim wpływem."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2024 r. birmańska junta po serii porażek traciła teren, a Chiny naciskały na zawieszenie broni przy granicy. Ruch oporu poza strefą chińskich wpływów nie zapowiadał rozmów."
+   }
+  ]
+ },
+ "mlt-pekin-bedzie-odciagal-rosje-od-zachodu": {
+  "thesis": "Pekin będzie nadal starał się odciągnąć Rosję od Zachodu.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Xi Jinping w pierwszą podróż zagraniczną poleciał do Moskwy. Współpraca energetyczna i polityczna Chin i Rosji się pogłębiała."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Xi Jinping w pierwszą podróż zagraniczną poleciał do Moskwy. Współpraca obu państw się pogłębiała."
+   }
+  ]
+ },
+ "mlt-proba-przejecia-tajwanu-za-dekade": {
+  "thesis": "Chiny spróbują przejąć Tajwan nie wcześniej niż za około dekadę, choć do tego czasu będą tam prowokować, testując reakcję USA.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "W lutym 2022 r., tuż po ataku Rosji na Ukrainę, pytano o Tajwan. Chińskie samoloty regularnie naruszały strefę identyfikacji wyspy, a ocena gotowości Chin wskazywała na okolice 2027 r."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec lutego 2022 r., tuż po rosyjskiej inwazji na Ukrainę, pytano o los Tajwanu. Chiny regularnie wysyłały samoloty w pobliże wyspy, a część amerykańskich wojskowych wskazywała na ryzyko przed 2027 r."
+   }
+  ]
+ },
+ "mlt-problemy-gospodarcze-nie-zalamia-chin": {
+  "thesis": "Obecne problemy gospodarcze Chin są za małe, żeby doprowadziły do załamania państwa.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2024 roku Chiny zmagały się z kryzysem nieruchomości, słabym popytem i zadłużeniem samorządów. Władza partii pozostawała stabilna."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2024 r. Chiny zmagały się z kryzysem nieruchomości i deflacją, ale gospodarka rosła w tempie około 5 procent."
+   }
+  ]
+ },
+ "mlt-reformy-w-birmie-tylko-z-wola-armii": {
+  "thesis": "Reformy w Birmie będą trwały tylko tak długo, jak długo będzie to odpowiadać armii, która je rozpoczęła i prowadzi.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "Birma od 2011 roku przechodziła reformy kierowane przez rząd wywodzący się z wojska. Konstytucja z 2008 roku gwarantowała armii dużą władzę i możliwość przejęcia rządów."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Birma od 2011 roku się otwierała pod rządem wywodzącym się z armii. Wojsko zachowało 25% miejsc w parlamencie i kontrolę nad resortami siłowymi."
+   }
+  ]
+ },
+ "mlt-rohingja-bez-szans-na-powrot": {
+  "thesis": "Wypędzeni Rohingja w warunkach wojny domowej nie mają szans na uzgodnienie powrotu do Birmy.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Większą część pogranicza z Bangladeszem opanowała Arakan Army, a kraj był w wojnie domowej. Wcześniejsze próby repatriacji się nie powiodły."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2025 r. w Birmie trwała wojna domowa, a stan Arakan w dużej części kontrolowała Armia Arakanu. Wcześniejsze próby repatriacji Rohingjów kończyły się niczym."
+   }
+  ]
+ },
+ "mlt-rosja-dostarczy-chinom-56-mln-ton-ropy": {
+  "thesis": "Do 2020 r. Rosja dostarczy Chinom 56 mln ton ropy, czyli około 20% całego rosyjskiego eksportu.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "niska",
+    "priorContext": "W 2018 r. Rosja była największym dostawcą ropy do Chin, a po rozbudowie ropociągu do Daqing dostawy szybko rosły."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "niska",
+    "priorContext": "Rozbudowano rurociąg do Chin, a Rosja stała się jednym z ich głównych dostawców ropy. Eksport do Chin szybko rósł."
+   }
+  ]
+ },
+ "mlt-rosja-duzo-slabsza-po-wojnie": {
+  "thesis": "Po wojnie i sankcjach Rosja będzie dużo słabszym krajem niż przed wojną.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "Trzy tygodnie po inwazji Rosję objęły bezprecedensowe sankcje, a jej wojska napotkały silny opór. Przewidywano głęboką recesję."
+   },
+   {
+    "prior": 0.77,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 r. rosyjska ofensywa grzęzła, a Zachód nałożył bezprecedensowe sankcje. Prognozowano głęboką recesję w Rosji."
+   }
+  ]
+ },
+ "mlt-rosja-nie-popsuje-relacji-z-chinami": {
+  "thesis": "Rosja nie zrobi nic, co znacząco popsułoby jej relacje z Chinami, także w sprawie Korei Północnej.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2017 r. Rosja i Chiny bliżej współpracowały i wspólnie sprzeciwiały się zarówno próbom północnokoreańskim, jak i amerykańskiej eskalacji."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2017 r. Rosja i Chiny blisko współpracowały i wspólnie sprzeciwiały się zaostrzaniu presji militarnej na Koreę Północną, a Rosja po sankcjach Zachodu zwróciła się ku Azji."
+   }
+  ]
+ },
+ "mlt-rozejm-z-mniejszosciami-grozi-walkami": {
+  "thesis": "Kruchy rozejm z mniejszościami etnicznymi w Birmie w każdej chwili grozi wznowieniem walk.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rząd Birmy prowadził rozmowy o zawieszeniu broni z grupami etnicznymi. Miejscami, zwłaszcza w stanie Kaczin, niedawno toczyły się walki."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2013 r. rząd Mjanmy negocjował ogólnokrajowy rozejm, ale w części stanów, m.in. Kaczin i Szan, wciąż dochodziło do starć."
+   }
+  ]
+ },
+ "mlt-rzady-zza-kulis-po-wyborach-2020": {
+  "thesis": "Jeśli Suu Kyi zdecydowanie wygra wybory 2020 r., nadal będzie rządzić Birmą zza kulis; jeśli nie, na kolejną szansę poczeka pięć lat.",
+  "rundy": [
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "NLD rządziła od 2016 roku, a Suu Kyi kierowała rządem jako doradczyni stanu. Armia zachowała dużą władzę, a w 2020 roku planowano wybory."
+   },
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "Na początku 2019 roku Suu Kyi rządziła jako doradczyni stanu, a armia zachowywała silną pozycję konstytucyjną. NLD traciła część poparcia w regionach mniejszości, ale pozostawała faworytem wyborów 2020."
+   }
+  ]
+ },
+ "mlt-sankcje-dadza-chinom-lepsze-rurociagi": {
+  "thesis": "Jeśli sankcje Zachodu wobec Rosji się utrzymają, Chiny będą w stanie wymusić na niej nowe gazociągi i ropociągi na jeszcze korzystniejszych dla siebie warunkach, a Rosja nie będzie mogła odmówić.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "Zachód nakładał na Rosję kolejne sankcje, a Europa zapowiadała odejście od jej surowców. Rozmawiano o gazociągu Siła Syberii 2, bez uzgodnionej ceny."
+   },
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "Zachód zapowiadał odchodzenie od rosyjskich surowców. Rosja od dawna zabiegała o nowy gazociąg do Chin, a rozmowy o cenie się przeciągały."
+   }
+  ]
+ },
+ "mlt-sankcje-na-rosje-moga-sie-nie-utrzymac": {
+  "thesis": "Zachodnie sankcje na Rosję mogą się nie utrzymać: gdy presja społeczna osłabnie, politycy wrócą do robienia interesów z Rosją.",
+  "rundy": [
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 r. Zachód nałożył bezprecedensowe sankcje, ale Europa nadal kupowała rosyjski gaz i ropę. Po 2014 r. część państw szybko wracała do interesów z Rosją."
+   },
+   {
+    "prior": 0.13,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 r. Zachód nałożył na Rosję bardzo szerokie sankcje przy silnym poparciu opinii publicznej. Po 2014 r. część biznesu i polityków dążyła do powrotu do współpracy."
+   }
+  ]
+ },
+ "mlt-suu-kyi-nie-wyjdzie-szybko-z-aresztu": {
+  "thesis": "Aung San Suu Kyi nie zostanie szybko zwolniona z aresztu.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Kilka dni wcześniej birmańska armia dokonała zamachu stanu i zatrzymała Aung San Suu Kyi, stawiając jej drobne zarzuty. Wojsko już wcześniej trzymało ją w areszcie przez wiele lat."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku lutego 2021 roku po zamachu stanu Suu Kyi została zatrzymana i postawiono jej drobne zarzuty. W przeszłości spędziła wiele lat w areszcie domowym."
+   }
+  ]
+ },
+ "mlt-suu-kyi-nie-zmieni-konstytucji": {
+  "thesis": "Suu Kyi nie zdoła zmienić birmańskiej konstytucji ani wyjść z układu zdominowanego przez armię.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Konstytucja z 2008 r. wymaga do zmian ponad 75% głosów, a wojsko ma zagwarantowane 25% miejsc w parlamencie. Partia Aung San Suu Kyi na początku 2019 r. powołała komisję do spraw poprawek, przeciw czemu protestowali wojskowi."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2019 r. partia Suu Kyi powołała komisję do zmiany konstytucji, lecz poprawki wymagały ponad 75 procent głosów, a jedną czwartą miejsc miało wojsko."
+   }
+  ]
+ },
+ "mlt-suu-kyi-nigdy-nie-wroci-do-wladzy": {
+  "thesis": "Aung San Suu Kyi raczej nigdy nie powróci do władzy w Birmie.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Trzy dni wcześniej armia przejęła władzę i aresztowała Suu Kyi mimo wysokiego zwycięstwa NLD w wyborach. W przeszłości Birma miała długie rządy wojska."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "1 lutego 2021 r. armia dokonała zamachu stanu i aresztowała Suu Kyi. Miała 75 lat, a jej partia właśnie wysoko wygrała wybory."
+   }
+  ]
+ },
+ "mlt-suu-kyi-wyznaczy-zaleznego-prezydenta": {
+  "thesis": "Suu Kyi wyznaczy na prezydenta Birmy osobę od siebie zależną i będzie nią sterować.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W listopadzie 2015 r. NLD wygrała wybory, a Suu Kyi, która nie mogła zostać prezydentem, mówiła, że będzie „ponad prezydentem”."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "NLD wygrała wybory, ale konstytucja nie pozwalała Suu Kyi zostać prezydentem. Sama mówiła, że będzie stała ponad prezydentem."
+   }
+  ]
+ },
+ "mlt-tajwan-bez-referendum-i-niepodleglosci": {
+  "thesis": "Tajwan nie przeprowadzi referendum niepodległościowego i nie ogłosi niepodległości.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Przed wyborami w styczniu 2024 r. Lai Ching-te mówił, że formalne ogłoszenie niepodległości nie jest potrzebne, a większość Tajwańczyków popierała status quo."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Przed wyborami na Tajwanie nawet faworyt z DPP deklarował utrzymanie status quo. Chiny groziły użyciem siły."
+   }
+  ]
+ },
+ "mlt-tanszy-gaz-z-sily-syberii-2": {
+  "thesis": "W przyszłości gazociąg Siła Syberii 2 i płynący nim gaz będą dla Chin jeszcze tańsze.",
+  "rundy": [
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "Jesienią 2023 r. Rosja zabiegała o umowę na Siłę Syberii 2, a Chiny nie spieszyły się z podpisem i miały inne źródła dostaw."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "niska",
+    "priorContext": "Rosja straciła większość europejskiego rynku gazu i zabiegała o Siłę Syberii 2. Pekin nie spieszył się z umową."
+   }
+  ]
+ },
+ "mlt-trudne-zdecydowane-zwyciestwo-suu-kyi": {
+  "thesis": "Zdecydowane zwycięstwo w wyborach 2020 r. będzie dla Suu Kyi trudne: mniejszości etniczne raczej nie poprą jej w pełni i może nie zdobyć wymaganych 67% głosów.",
+  "rundy": [
+   {
+    "prior": 0.45,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2019 roku NLD traciła część poparcia po słabych wyborach uzupełniających, zwłaszcza na terenach mniejszości. Armia miała zagwarantowaną jedną czwartą miejsc w parlamencie."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "Po 2015 r. rząd NLD rozczarował część mniejszości etnicznych, a partie etniczne zaczęły się łączyć. Do przejęcia władzy przy 25% mandatów dla armii potrzeba dwóch trzecich wybieranych miejsc."
+   }
+  ]
+ },
+ "mlt-uklad-sil-wojskowych-na-korzysc-chin": {
+  "thesis": "Z czasem układ sił wojskowych między Rosją a Chinami będzie się przesuwał na korzyść Chin.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trzy tygodnie po inwazji na Ukrainę Rosja była objęta ostrymi sankcjami. Chiny od lat wydawały na obronę kilkakrotnie więcej niż Rosja i szybko rozbudowywały armię."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny od lat zwiększały wydatki wojskowe znacznie szybciej niż Rosja mogła. Rosja właśnie ugrzęzła w wojnie z Ukrainą."
+   }
+  ]
+ },
+ "mlt-usa-rosja-nie-polacza-sil-przeciw-chinom": {
+  "thesis": "USA i Rosja nie połączą sił przeciwko Chinom (nie będzie odwróconego manewru Nixona).",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Relacje USA–Rosja były bardzo złe, Kongres rozszerzał sankcje, a Rosja i Chiny zacieśniały współpracę, m.in. ćwiczeniami Wostok 2018."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Jesienią 2018 r. USA prowadziły wojnę handlową z Chinami i nakładały sankcje na Rosję, a Moskwa i Pekin ćwiczyły razem na manewrach Wostok."
+   }
+  ]
+ },
+ "mlt-usa-zaakceptuja-atomowa-koree-polnocna": {
+  "thesis": "Jeśli Zachód nie zaatakuje Korei Północnej, USA wkrótce będą musiały zaakceptować ją jako mocarstwo atomowe zdolne do ataku na USA.",
+  "rundy": [
+   {
+    "prior": 0.55,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2017 roku Korea Północna przyspieszała próby rakietowe, a administracja Trumpa mówiła o wszystkich opcjach na stole. Pocisku międzykontynentalnego jeszcze wtedy nie przetestowała."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Korea Północna przeprowadziła w maju udany test rakiety o wydłużonym zasięgu. Waszyngton prowadził politykę maksymalnej presji i mówił, że wszystkie opcje są na stole."
+   }
+  ]
+ },
+ "mlt-usdp-nie-odbierze-wielu-glosow": {
+  "thesis": "Związana z wojskiem partia USDP nie odbierze wielu głosów partii Aung San Suu Kyi w wyborach w 2020 r.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Przed wyborami 8 listopada 2020 r. NLD była faworytem, a USDP miała ograniczone poparcie, choć liczono się z pewnymi stratami NLD w regionach etnicznych."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wybory odbywały się 8 listopada 2020 r. NLD w 2015 r. wygrała z wielką przewagą, a Suu Kyi zachowała popularność wśród Birmańczyków."
+   }
+  ]
+ },
+ "mlt-wiecej-wspolnych-cwiczen-chin-i-rosji": {
+  "thesis": "Wspólnych ćwiczeń wojskowych Chin i Rosji będzie więcej.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 r. Chiny i Rosja regularnie ćwiczyły razem, a tuż przed wojną ogłosiły partnerstwo bez ograniczeń."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lutym 2022 r. Rosja i Chiny ogłosiły partnerstwo „bez granic”, a ich wspólne manewry odbywały się od lat regularnie."
+   }
+  ]
+ },
+ "mlt-wiekszy-eksport-rosyjskiej-broni-do-chin": {
+  "thesis": "Po ataku na Ukrainę Rosja będzie sprzedawać Chinom znacznie więcej sprzętu wojskowego niż dotąd, m.in. by łatać dziury w budżecie.",
+  "rundy": [
+   {
+    "prior": 0.09,
+    "priorConfidence": "srednia",
+    "priorContext": "Rosja była głównym dostawcą broni do Chin, lecz Chiny coraz więcej uzbrojenia wytwarzały same. Rosyjska armia ponosiła duże straty sprzętu na Ukrainie."
+   },
+   {
+    "prior": 0.1,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 r. Rosja ponosiła duże straty sprzętu w Ukrainie. Udział rosyjskiej broni w chińskim imporcie pozostawał duży, ale Chiny rozwijały własną produkcję."
+   }
+  ]
+ },
+ "mlt-wojna-jeszcze-sie-nie-skonczy": {
+  "thesis": "Wojna w Ukrainie jeszcze się nie skończy, mimo że Chiny chcą jej końca.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2023 roku Xi Jinping był w Moskwie, a Chiny przedstawiły ogólne propozycje pokojowe. Trwały ciężkie walki o Bachmut i przygotowania do ukraińskiej kontrofensywy."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2023 roku Xi Jinping był w Moskwie, a Chiny przedstawiły ogólne propozycje pokojowe. Trwały ciężkie walki o Bachmut i przygotowania do ukraińskiej kontrofensywy."
+   }
+  ]
+ },
+ "mlt-wojskowi-zaakceptuja-wynik-wyborow-2015": {
+  "thesis": "Birmańscy wojskowi zaakceptują wynik wyborów z 2015 r.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Opozycyjna NLD wygrała wybory w listopadzie, a prezydent i szef armii obiecali przekazanie władzy. Wojsko zachowywało konstytucyjne przywileje."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W listopadzie 2015 roku NLD zdecydowanie wygrała wybory, a władze i dowództwo armii zapowiadały pokojowe przekazanie władzy. Pamiętano jednak o unieważnieniu wyborów z 1990 roku."
+   }
+  ]
+ },
+ "mlt-wybory-junty-bez-udzialu-nld": {
+  "thesis": "Wybory zorganizowane przez birmańską juntę odbędą się bez udziału Narodowej Ligi na rzecz Demokracji.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "srednia",
+    "priorContext": "Armia dokonała zamachu po miażdżącej wygranej NLD i zapowiedziała nowe wybory za około rok. Liderzy partii zostali zatrzymani."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "Kilka dni po zamachu wojsko trzymało liderów NLD w areszcie i zapowiadało nowe wybory po stanie wyjątkowym."
+   }
+  ]
+ },
+ "mlt-wygrane-wybory-dopoki-trzyma-armie-z-dala": {
+  "thesis": "Dopóki Aung San Suu Kyi gwarantuje trzymanie armii z dala od codziennego życia, będzie wygrywać wybory.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W przeddzień wyborów z listopada 2020 roku NLD była faworytem mimo rozczarowania mniejszości etnicznych. Armia zachowywała gwarantowane miejsca w parlamencie i kluczowe resorty."
+   },
+   {
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "NLD była na dzień przed wyborami wyraźnym faworytem. Wojsko zachowywało w konstytucji silną pozycję."
+   }
+  ]
+ },
+ "mlt-xi-z-kolejna-kadencja-na-zjezdzie": {
+  "thesis": "Xi Jinping niemal na pewno uzyska kolejną kadencję na XX zjeździe KPCh.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Limit kadencji przewodniczącego zniesiono w 2018 r. Mimo problemów z polityką zero covid nie było widać poważnego rywala dla Xi."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Limit kadencji przewodniczącego zniesiono w 2018 r. Mimo problemów z polityką zero covid nie było widać poważnego rywala dla Xi."
+   }
+  ]
+ },
+ "mlt-zachod-lagodniej-potepi-suu-kyi": {
+  "thesis": "Aung San Suu Kyi nie będzie już potępiana na Zachodzie tak ostro jak w 2017 r.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Kilka dni wcześniej wojsko przejęło władzę i zatrzymało Aung San Suu Kyi. Zachód potępił zamach i żądał jej uwolnienia."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po zamachu stanu 1 lutego 2021 r. Zachód potępił armię i domagał się uwolnienia Suu Kyi."
+   }
+  ]
+ },
+ "mlt-zjednoczenie-korei-dopiero-za-zgoda-mocarstw": {
+  "thesis": "Zjednoczenie Korei nie będzie możliwe bez zgody mocarstw i jest bardzo odległą perspektywą.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2017 r. Korea Północna testowała rakiety, a napięcie z USA rosło. Zjednoczenia nie było w żadnych realnych planach."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trwał kryzys wokół północnokoreańskich prób rakietowych i jądrowych. Nowy prezydent Korei Południowej opowiadał się za dialogiem, ale zjednoczenie uchodziło za odległe."
+   }
+  ]
  }
 }

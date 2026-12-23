@@ -1,0 +1,68 @@
+{
+ "sourceId": "5fd36d650331cc9ed74d",
+ "kind": "article",
+ "person": "roman-polko",
+ "speakerShare": 0.25,
+ "notes": "Krótki komentarz; reszta to tekst dziennikarza i słowa Skrzypczaka.",
+ "statements": [
+  {
+   "quote": "Po triumfie Donalda Trumpa rzeczywiście mógłby powstać jakiś zgniły kompromis w sprawie Ukrainy.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Po zwycięstwie Trumpa może powstać zgniły kompromis w sprawie Ukrainy.",
+   "topic": "zakonczenie-wojny-kompromis",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "„mógłby powstać”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "kompromis ws. Ukrainy po wygranej Trumpa"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "„zgniły kompromis” jest ocenny"
+    ],
+    "termin": [
+     false,
+     "brak okna czasowego"
+    ],
+    "kierunek": [
+     false,
+     "tylko możliwość"
+    ]
+   }
+  },
+  {
+   "quote": "Jeśli w 2025 roku podpisano by jakiś rodzaj rozejmu, to wiemy, że Putin wykorzysta ten czas do przygotowania kolejnej konfrontacji.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli w 2025 r. zostanie podpisany rozejm w sprawie Ukrainy, Putin wykorzysta ten czas do przygotowania kolejnej konfrontacji.",
+   "topic": "rosja-rozejm-przygotowania",
+   "type": "warunkowa",
+   "horizon": "2025 (rozejm)",
+   "certainty": "wysoka",
+   "certaintyWords": "„wiemy, że Putin wykorzysta”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Putin, przygotowania do konfrontacji po rozejmie"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "da się ocenić przygotowania i nową konfrontację"
+    ],
+    "termin": [
+     false,
+     "termin dotyczy tylko warunku"
+    ],
+    "kierunek": [
+     true,
+     "wykorzysta"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

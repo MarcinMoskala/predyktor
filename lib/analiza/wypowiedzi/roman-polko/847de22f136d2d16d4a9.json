@@ -1,0 +1,68 @@
+{
+ "sourceId": "847de22f136d2d16d4a9",
+ "kind": "article",
+ "person": "roman-polko",
+ "speakerShare": 0.4,
+ "notes": "Relacja z wywiadu radiowego; dużo mowy zależnej dziennikarza.",
+ "statements": [
+  {
+   "quote": "Jeżeli Korea Płn. wysyła żołnierzy na Ukrainę, to Korea Płd. również będzie musiała wysłać, chociażby siły specjalne",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli Korea Północna wysyła żołnierzy na Ukrainę, Korea Południowa również będzie musiała wysłać tam swoje siły, choćby specjalne.",
+   "topic": "korea-pld-wojska-ukraina",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„również będzie musiała wysłać”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Korea Południowa, wysłanie żołnierzy"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "da się stwierdzić, czy wysłała"
+    ],
+    "termin": [
+     false,
+     "brak okna czasowego"
+    ],
+    "kierunek": [
+     true,
+     "wyśle"
+    ]
+   }
+  },
+  {
+   "quote": "Ukraina otrzyma stosowne wsparcie ze strony Korei Południowej",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Ukraina otrzyma stosowne wsparcie od Korei Południowej.",
+   "topic": "korea-pld-wsparcie-ukrainy",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "„otrzyma”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Korea Południowa, wsparcie dla Ukrainy"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "„stosowne wsparcie” nie jest mierzalne"
+    ],
+    "termin": [
+     false,
+     "brak okna czasowego"
+    ],
+    "kierunek": [
+     true,
+     "otrzyma"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

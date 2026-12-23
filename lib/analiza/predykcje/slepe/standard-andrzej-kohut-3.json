@@ -1,0 +1,3980 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "kw-wlochy-kryzys-15",
+   "wzorzec": "kierunek-niezgodny",
+   "ocena": "kierunek-niezgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jbu-roboty-wspieraja-pracownikow-w-kosmosie",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "nierozstrzygalna",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jb-ai-fundamentalna-zmiana",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-rosja-bialorus-wojska-sygnal-4",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "lss7-putin-prosta-droga-do-prezydentury-2024",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-podporzadkowanie-unii-europejskiej-stanom-zjednoczonym",
+   "wzorzec": "chybiona",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "aku-usa-biden-powrot-do-porozumienia-paryskiego": {
+   "person": "andrzej-kohut",
+   "thesis": "USA pod rządami Bidena w pierwszym kroku wrócą do porozumienia paryskiego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Biden już w dniu objęcia urzędu, 20 stycznia 2021 r., uruchomił powrót do porozumienia paryskiego. USA formalnie wróciły do niego 19 lutego 2021 r.",
+   "outcomeDate": "2021-02-19",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "U.S. Rejoins the Paris Agreement",
+     "url": "https://climate.law.columbia.edu/content/us-rejoins-paris-agreement"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "Biden w kampanii obiecał powrót do porozumienia pierwszego dnia urzędowania.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "20 stycznia 2021 r. Biden rozpoczął 30-dniową procedurę powrotu, a 19 lutego 2021 r. USA ponownie stały się stroną porozumienia.",
+      "data": "2021-02-19",
+      "url": "https://climate.law.columbia.edu/content/us-rejoins-paris-agreement",
+      "title": "U.S. Rejoins the Paris Agreement"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na wagę, jaką Biden przykłada do klimatu i powołanie Kerry’ego, co znalazło odbicie w natychmiastowej decyzji."
+    }
+   }
+  },
+  "aku-prawa-czlowieka-zgrzyty-z-polska": {
+   "person": "andrzej-kohut",
+   "thesis": "Promowanie demokracji i praw człowieka przez nową administrację USA może oznaczać dla Polski zgrzyty w relacjach ze Stanami.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W 2021 r. doszło do otwartego sporu: sekretarz stanu Blinken mówił, że jest głęboko zaniepokojony przyjęciem przez Sejm ustawy uderzającej w TVN, a Warszawa odrzucała zarzuty. W grudniu 2021 r. prezydent Duda zawetował ustawę po wcześniejszych wezwaniach USA.",
+   "outcomeDate": "2021-12-27",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Poland’s PM rejects US criticism of ‘deeply troubling’ media bill",
+     "url": "https://www.irishtimes.com/news/world/europe/poland-s-pm-rejects-us-criticism-of-deeply-troubling-media-bill-1.4645499"
+    },
+    {
+     "title": "President vetoes media law that threatened Poland's biggest private broadcaster",
+     "url": "https://notesfrompoland.com/2021/12/27/president-vetoes-media-law-that-threatened-polands-biggest-private-broadcaster/"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "Po wygranej Bidena w listopadzie 2020 r. powszechnie spodziewano się chłodniejszych relacji z rządem PiS z powodu sądów, praw mniejszości i mediów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 sierpnia 2021 r. Sejm przyjął ustawę medialną, a Blinken oświadczył, że USA są nią głęboko zaniepokojone; premier Morawiecki odrzucił krytykę.",
+      "data": "2021-08-12",
+      "url": "https://www.irishtimes.com/news/world/europe/poland-s-pm-rejects-us-criticism-of-deeply-troubling-media-bill-1.4645499",
+      "title": "Poland’s PM rejects US criticism of ‘deeply troubling’ media bill"
+     },
+     {
+      "fakt": "27 grudnia 2021 r. prezydent Duda zawetował ustawę; przed wetem Departament Stanu i ambasada USA wzywały do jej odrzucenia.",
+      "data": "2021-12-27",
+      "url": "https://notesfrompoland.com/2021/12/27/president-vetoes-media-law-that-threatened-polands-biggest-private-broadcaster/",
+      "title": "President vetoes media law that threatened Poland's biggest private broadcaster"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na zapowiadaną przez Blinkena promocję demokracji i wcześniejszą krytykę Polski przez demokratów, co przełożyło się na spór o media."
+    }
+   }
+  },
+  "aku-trumpizm-przetrwa-przez-mit-sfalszowania": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli utrwali się opowieść o sfałszowanych wyborach, trumpizm nie zniknie wraz z prezydentem, lecz otworzy drogę naśladowcom i utrwali jego bazę wyborczą.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Opowieść o sfałszowanych wyborach się utrwaliła: w lipcu 2023 r. 69% Republikanów i ich sympatyków uważało wygraną Bidena za nieprawomocną. Trumpizm nie zniknął, a Trump w styczniu 2025 r. wrócił do Białego Domu.",
+   "outcomeDate": "2025-01-20",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "More Republicans Now Say Biden’s Win Was Illegitimate",
+     "url": "https://politicalwire.com/2023/08/03/more-republicans-now-say-bidens-win-was-illegitimate/"
+    },
+    {
+     "title": "Trump’s inauguration: Key takeaways as Trump sworn in as 47th US president",
+     "url": "https://www.aljazeera.com/news/2025/1/20/key-takeaways-as-donald-trump-is-sworn-in-as-47th-us-president"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2020 r. Trump ogłaszał fałszerstwa i zdobył ponad 70 mln głosów; większość obserwatorów zakładała, że jego wpływ w partii potrwa, choć spierano się o skalę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "69% Republikanów i sympatyków uważało zwycięstwo Bidena z 2020 r. za nieprawomocne (sondaż CNN), wobec 63% wcześniej w 2023 r.",
+      "data": "2023-08-03",
+      "url": "https://politicalwire.com/2023/08/03/more-republicans-now-say-bidens-win-was-illegitimate/",
+      "title": "More Republicans Now Say Biden’s Win Was Illegitimate"
+     },
+     {
+      "fakt": "Trump został zaprzysiężony jako 47. prezydent USA.",
+      "data": "2025-01-20",
+      "url": "https://www.aljazeera.com/news/2025/1/20/key-takeaways-as-donald-trump-is-sworn-in-as-47th-us-president",
+      "title": "Trump’s inauguration: Key takeaways as Trump sworn in as 47th US president"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał mit o skradzionych wyborach jako spoiwo elektoratu; przekonanie to utrzymało się wśród większości Republikanów, choć powrót Trumpa miał też inne przyczyny."
+    }
+   }
+  },
+  "aku-republikanie-dostosuja-sie-lub-radykalowie": {
+   "person": "andrzej-kohut",
+   "thesis": "Republikanie ostrożni wobec retoryki Trumpa o sfałszowanych wyborach będą musieli dostosować się do elektoratu albo zostaną zastąpieni przez bardziej radykalnych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Z dziesięciu republikanów w Izbie, którzy poparli impeachment Trumpa, po prawyborach 2022 r. na listach w listopadzie zostało dwóch: czterech przegrało prawybory (m.in. Liz Cheney), a czterech nie ubiegało się o reelekcję.",
+   "outcomeDate": "2022",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Here's how 10 House Republicans who voted to impeach Trump fared in the 2022 primary season",
+     "url": "https://www.cbsnews.com/news/liz-cheney-house-republicans-who-voted-to-impeach-trump-fates-primaries-2022"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2020 r. Trump kwestionował wynik wyborów i miał silne poparcie w partii, choć część komentatorów spodziewała się osłabienia jego wpływu po porażce.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Z 10 republikanów głosujących za impeachmentem czterech przegrało prawybory 2022 r., czterech nie kandydowało, a dwóch przeszło do wyborów listopadowych.",
+      "data": "2022",
+      "url": "https://www.cbsnews.com/news/liz-cheney-house-republicans-who-voted-to-impeach-trump-fates-primaries-2022",
+      "title": "Here's how 10 House Republicans who voted to impeach Trump fared in the 2022 primary season"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał utrwalenie opowieści o skradzionych wyborach w elektoracie republikanów, a krytycy Trumpa tracili potem nominacje lub rezygnowali."
+    }
+   }
+  },
+  "aku-plan-trumpa-nie-rozwiaze-konfliktu": {
+   "person": "andrzej-kohut",
+   "thesis": "Plan pokojowy Trumpa z 2020 r. nie doprowadzi do rozwiązania konfliktu izraelsko-palestyńskiego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Palestyńczycy od razu odrzucili plan ze stycznia 2020 r., a w październiku 2023 r. wybuchła wojna w Gazie. Konflikt nadal nie jest rozwiązany.",
+   "outcomeDate": "2023-10-07",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Trump unveils his Middle East plan amid Palestinian rejections",
+     "url": "https://www.aljazeera.com/news/2020/01/28/trump-unveils-his-middle-east-plan-amid-palestinian-rejections/"
+    },
+    {
+     "title": "Israeli-Palestinian Conflict | Global Conflict Tracker",
+     "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2020 r. Palestyńczycy odrzucili już plan, a prawie nikt nie oczekiwał, że zakończy on konflikt.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Palestyńskie władze odrzuciły plan Trumpa w dniu jego ogłoszenia.",
+      "data": "2020-01-28",
+      "url": "https://www.aljazeera.com/news/2020/01/28/trump-unveils-his-middle-east-plan-amid-palestinian-rejections/",
+      "title": "Trump unveils his Middle East plan amid Palestinian rejections"
+     },
+     {
+      "fakt": "Atak Hamasu 7 października 2023 r. rozpoczął wojnę, w której zginęło ponad 70 tys. Palestyńczyków; w grudniu 2026 r. nadal dochodzi do izraelskich uderzeń w Gazie.",
+      "data": "2026-12-22",
+      "url": "https://www.cfr.org/global-conflict-tracker/conflict/israeli-palestinian-conflict",
+      "title": "Israeli-Palestinian Conflict | Global Conflict Tracker"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-palestynczycy-odrzuca-plan-trumpa": {
+   "person": "andrzej-kohut",
+   "thesis": "Palestyńczycy nie zaakceptują nowego planu pokojowego Trumpa.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "1 lutego 2020 r. Mahmud Abbas odrzucił plan i zapowiedział zerwanie wszelkich kontaktów z Izraelem i USA, a Liga Arabska również go odrzuciła.",
+   "outcomeDate": "2020-02-01",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Arab League rejects Trump’s Middle East plan",
+     "url": "https://www.aljazeera.com/news/2020/02/01/arab-league-rejects-trumps-middle-east-plan/"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "Przed i w chwili publikacji planu pod koniec stycznia 2020 r. Palestyńczycy z góry go odrzucali.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "1 lutego 2020 r. Abbas nazwał plan hańbą i zapowiedział zerwanie stosunków, a Liga Arabska plan odrzuciła.",
+      "data": "2020-02-01",
+      "url": "https://www.aljazeera.com/news/2020/02/01/arab-league-rejects-trumps-middle-east-plan/",
+      "title": "Arab League rejects Trump’s Middle East plan"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że plan oddaje Izraelowi większość osiedli, Jerozolimę i Dolinę Jordanu; te punkty były podstawą odrzucenia."
+    }
+   }
+  },
+  "aku-proizraelscy-darczyncy-wespra-kampanie-trumpa": {
+   "person": "andrzej-kohut",
+   "thesis": "Zamożni proizraelscy darczyńcy chętnie wesprą finansowo kampanię Trumpa, o ile pozostanie on gwarantem silnie proizraelskiej polityki.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W kampanii 2020 r. Trump utrzymał proizraelski kurs, a Sheldon i Miriam Adelsonowie przekazali łącznie 90 mln dolarów komitetowi Preserve America, który wydał około 100 mln dolarów na jego poparcie.",
+   "outcomeDate": "2020",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Preserve America PAC",
+     "url": "https://en.wikipedia.org/wiki/Preserve_America_PAC"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2020 r. Trump właśnie ogłosił korzystny dla Izraela plan pokojowy, a Adelsonowie należeli już do największych darczyńców Republikanów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sheldon i Miriam Adelsonowie przekazali w 2020 r. łącznie 90 mln USD komitetowi Preserve America PAC, który wydał około 100 mln USD na poparcie Trumpa.",
+      "data": "2020",
+      "url": "https://en.wikipedia.org/wiki/Preserve_America_PAC",
+      "title": "Preserve America PAC"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor łączył wpłaty z proizraelską polityką Trumpa; wpłaty nastąpiły, ale same kwoty nie dowodzą, że to był jedyny motyw."
+    }
+   }
+  },
+  "aku-trump-bedzie-podwazal-glosy-korespondencyjne": {
+   "person": "andrzej-kohut",
+   "thesis": "Po wyborach 2020 r. Trump będzie próbował podważać i wyeliminować część głosów korespondencyjnych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po 3 listopada 2020 r. sztab Trumpa szedł do sądów, m.in. w Pensylwanii, żądając odrzucenia blisko 9 tys. głosów korespondencyjnych w Filadelfii. Sądy te żądania oddalały.",
+   "outcomeDate": "2020-11",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump campaign suffers new court loss in attempt to block Biden's win in Pennsylvania",
+     "url": "https://www.cnbc.com/amp/2020/11/23/trump-loses-pennsylvania-ballot-lawsuit-seeking-to-block-biden-win.html"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W dniu po wyborach Trump już publicznie ogłaszał zwycięstwo, mówił o oszustwie i zapowiadał pójście do Sądu Najwyższego.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sztab Trumpa domagał się w sądzie odrzucenia niespełna 9 tys. głosów korespondencyjnych w Filadelfii z powodu braków na kopertach; sąd najwyższy Pensylwanii odrzucił te argumenty.",
+      "data": "2020-11-23",
+      "url": "https://www.cnbc.com/amp/2020/11/23/trump-loses-pennsylvania-ballot-lawsuit-seeking-to-block-biden-win.html",
+      "title": "Trump campaign suffers new court loss in attempt to block Biden's win in Pennsylvania"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor odwołał się do wcześniejszych sporów Republikanów o głosy korespondencyjne i przekonania Trumpa o fałszerstwach; po wyborach ta taktyka była kontynuowana."
+    }
+   }
+  },
+  "aku-barrett-orzeknie-w-sprawach-wyborczych": {
+   "person": "andrzej-kohut",
+   "thesis": "Sędzia Amy Coney Barrett będzie orzekać w ewentualnych sprawach dotyczących wyborów prezydenckich 2020.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po wyborach Barrett nie wyłączała się z orzekania: 11 grudnia 2020 r. Sąd Najwyższy, w którym zasiadała, oddalił pozew Teksasu przeciw Pensylwanii i innym stanom, a w postanowieniu nie odnotowano jej wyłączenia. Wcześniej, tuż po zaprzysiężeniu, nie brała udziału w kilku sprawach przedwyborczych.",
+   "outcomeDate": "2020-12-11",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "(ORDER LIST: 592 U.S.)",
+     "url": "https://www.supremecourt.gov/orders/courtorders/121120zr_p860.pdf"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "Barrett została zaprzysiężona tydzień przed wyborami, nie zapowiedziała ogólnego wyłączenia się ze spraw wyborczych, choć pojawiały się wnioski o to.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 grudnia 2020 r. Sąd Najwyższy odrzucił pozew Teksasu z powodu braku legitymacji; odnotowano jedynie zdanie Alito i Thomasa, bez żadnego wyłączenia sędziego.",
+      "data": "2020-12-11",
+      "url": "https://www.supremecourt.gov/orders/courtorders/121120zr_p860.pdf",
+      "title": "(ORDER LIST: 592 U.S.)"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-republikanscy-senatorowie-zaglosuja-za-wina": {
+   "person": "andrzej-kohut",
+   "thesis": "Kilku republikańskich senatorów zagłosuje za uznaniem Trumpa winnym w procesie impeachmentu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "13 lutego 2021 r. siedmiu republikańskich senatorów głosowało za uznaniem Trumpa winnym. Wynik 57:43 nie dał wymaganych dwóch trzecich, więc Trump został uniewinniony.",
+   "outcomeDate": "2021-02-13",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Senate votes to acquit Trump for role in Capitol attack",
+     "url": "https://www.pbs.org/newshour/politics/senate-votes-to-acquit-trump-for-role-in-capitol-attack"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po szturmie na Kapitol kilku republikańskich senatorów otwarcie krytykowało Trumpa i spodziewano się, że choć jeden lub kilku zagłosuje za winą, a zebranie 17 głosów uważano za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Senat głosował 57:43; za uznaniem winy było siedmiu republikanów, m.in. Burr, Cassidy, Collins, Murkowski, Romney, Sasse i Toomey.",
+      "data": "2021-02-13",
+      "url": "https://www.pbs.org/newshour/politics/senate-votes-to-acquit-trump-for-role-in-capitol-attack",
+      "title": "Senate votes to acquit Trump for role in Capitol attack"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał senatorów od dawna krytycznych wobec Trumpa i sygnały od McConnella; krytycy rzeczywiście się wyłamali, choć sam McConnell głosował przeciw."
+    }
+   }
+  },
+  "aku-impeachment-2021-bez-uznania-winy": {
+   "person": "andrzej-kohut",
+   "thesis": "Proces impeachmentu Trumpa w Senacie zakończy się niepowodzeniem i nie zostanie on uznany za winnego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "13 lutego 2021 r. Senat uniewinnił Trumpa: za skazaniem było 57 senatorów, przeciw 43, a potrzeba było 67 głosów.",
+   "outcomeDate": "2021-02-13",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Senate votes to acquit Trump for role in Capitol attack",
+     "url": "https://www.pbs.org/newshour/politics/senate-votes-to-acquit-trump-for-role-in-capitol-attack"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "wysoka",
+   "priorContext": "W połowie stycznia 2021 r. Izba właśnie postawiła Trumpa w stan oskarżenia; zebranie 17 głosów republikanów uważano za mało prawdopodobne, choć niewykluczone.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "13 lutego 2021 r. Senat uniewinnił Trumpa stosunkiem 57 do 43; do skazania potrzeba było 67 głosów.",
+      "data": "2021-02-13",
+      "url": "https://www.pbs.org/newshour/politics/senate-votes-to-acquit-trump-for-role-in-capitol-attack",
+      "title": "Senate votes to acquit Trump for role in Capitol attack"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że trudno będzie znaleźć dość republikanów gotowych skazać Trumpa, i zabrakło dziesięciu głosów."
+    }
+   }
+  },
+  "aku-administracja-bidena-zdystansuje-sie-od-rzadu": {
+   "person": "andrzej-kohut",
+   "thesis": "Administracja Bidena będzie przynajmniej symbolicznie dystansować się od polskiego rządu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W sierpniu 2021 r. sekretarz stanu Antony Blinken publicznie skrytykował przyjętą przez Sejm ustawę uderzającą w TVN i ostrzegł, że może ona zaszkodzić relacjom z USA. Po inwazji Rosji na Ukrainę w 2022 r. stosunki wyraźnie się jednak zacieśniły.",
+   "outcomeDate": "2021-08-11",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "EU, US and UK criticise Poland's media law, but Polish PM says they misunderstand it",
+     "url": "https://notesfrompoland.com/2021/08/12/eu-us-and-uk-criticise-polands-media-law-but-polish-pm-says-they-misunderstand-it/"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2021 r. relacje Warszawy z nową administracją były chłodne (Biden krytykował Polskę w kampanii, spotkanie z Dudą na szczycie NATO było krótkie), a spory o praworządność i media zapowiadały dalsze napięcia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Blinken oświadczył, że jest „głęboko zaniepokojony” ustawą medialną przyjętą przez Sejm, i ostrzegł przed szkodą dla relacji dwustronnych; rzecznik Departamentu Stanu nazwał ją niezgodną ze wspólnymi wartościami demokratycznymi.",
+      "data": "2021-08-12",
+      "url": "https://notesfrompoland.com/2021/08/12/eu-us-and-uk-criticise-polands-media-law-but-polish-pm-says-they-misunderstand-it/",
+      "title": "EU, US and UK criticise Poland's media law, but Polish PM says they misunderstand it"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-sytuacja-wewnetrzna-rozstrzygnie-wybory-2020": {
+   "person": "andrzej-kohut",
+   "thesis": "O wyniku wyborów prezydenckich w USA w 2020 r. bardziej niż Bliski Wschód zadecyduje sytuacja wewnętrzna, chyba że wydarzy się coś nieoczekiwanego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wybory w listopadzie 2020 r. toczyły się wokół spraw krajowych. W sierpniowym sondażu Pew za bardzo ważne dla swojego głosu 79% wyborców uznało gospodarkę, 68% opiekę zdrowotną, 62% pandemię, a 57% całą politykę zagraniczną.",
+   "outcomeDate": "2020-11-03",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "4. Important issues in the 2020 election",
+     "url": "https://www.pewresearch.org/politics/2020/08/13/important-issues-in-the-2020-election/"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2020 r., tuż po zabiciu Sulejmaniego i w trakcie impeachmentu, zakładano, że o wyborach w USA rozstrzygają głównie gospodarka i sprawy krajowe.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Gospodarka (79%), opieka zdrowotna (68%) i koronawirus (62%) były dla wyborców ważniejsze niż polityka zagraniczna (57%).",
+      "data": "2020-08-13",
+      "url": "https://www.pewresearch.org/politics/2020/08/13/important-issues-in-the-2020-election/",
+      "title": "4. Important issues in the 2020 election"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-impeachment-2020-nie-usunie-trumpa": {
+   "person": "andrzej-kohut",
+   "thesis": "Procedura impeachmentu nie doprowadzi do usunięcia Donalda Trumpa z urzędu w Senacie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "5 lutego 2020 r. Senat uniewinnił Trumpa od obu zarzutów, stosunkiem 52 do 48 i 53 do 47, więc pozostał na urzędzie.",
+   "outcomeDate": "2020-02-05",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "WATCH: Trump is acquitted of both articles of impeachment",
+     "url": "https://www.pbs.org/newshour/politics/trump-is-acquitted-of-both-articles-of-impeachment"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2020 r. Republikanie mieli 53 miejsca w Senacie, a do skazania potrzeba było 67 głosów; uniewinnienie uważano za niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Senat uniewinnił Trumpa: 52–48 w sprawie nadużycia władzy i 53–47 w sprawie utrudniania prac Kongresu.",
+      "data": "2020-02-05",
+      "url": "https://www.pbs.org/newshour/politics/trump-is-acquitted-of-both-articles-of-impeachment",
+      "title": "WATCH: Trump is acquitted of both articles of impeachment"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że potrzeba dwóch trzecich Senatu, w którym większość mieli Republikanie; głosowanie przebiegło niemal dokładnie według podziału partyjnego."
+    }
+   }
+  },
+  "aku-bloomberg-po-superwtorku-glowny-umiarkowany": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli Michael Bloomberg pokona Joe Bidena w superwtorek 3 marca 2020 r., szybko uwiarygodni się jako główny kandydat umiarkowanych wyborców.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależała od tego, że Bloomberg pokona Bidena w superwtorek. Tak się nie stało: Bloomberg wygrał tylko na Samoa Amerykańskim i już 4 marca 2020 r. wycofał się, popierając Bidena.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "WATCH: Mike Bloomberg drops out of presidential race, endorses Biden",
+     "url": "https://www.pbs.org/newshour/politics/mike-bloomberg-ends-presidential-campaign-after-poor-super-tuesday-finish"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "4 marca 2020 r., po słabym wyniku w superwtorek (wygrana tylko na Samoa Amerykańskim), Michael Bloomberg wycofał się i poparł Joe Bidena.",
+      "data": "2020-03-04",
+      "url": "https://www.pbs.org/newshour/politics/mike-bloomberg-ends-presidential-campaign-after-poor-super-tuesday-finish",
+      "title": "WATCH: Mike Bloomberg drops out of presidential race, endorses Biden"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-bagatelizowanie-pandemii-zaszkodzi-reelekcji": {
+   "person": "andrzej-kohut",
+   "thesis": "Utrwalenie się w opinii publicznej, że Trump bagatelizował pandemię, może poważnie zaszkodzić jego szansom na reelekcję.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Dopuszczono tylko możliwość, że wizerunek prezydenta bagatelizującego pandemię zaszkodzi mu w wyborach. Nie padła zapowiedź, że tak się stanie ani że Trump z tego powodu przegra.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "aku-grozby-wobec-who-moga-sie-spelnic": {
+   "person": "andrzej-kohut",
+   "thesis": "Zapowiedzi USA o całkowitym wstrzymaniu finansowania WHO i rozważeniu wystąpienia z niej nie są czczą groźbą i mogą zostać spełnione.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "6 lipca 2020 r. USA formalnie zawiadomiły ONZ o wystąpieniu z WHO ze skutkiem od 6 lipca 2021 r. Biden po objęciu urzędu cofnął tę decyzję, ale po nowym rozporządzeniu Trumpa ze stycznia 2025 r. USA wstrzymały finansowanie i 22 stycznia 2026 r. zakończyły wystąpienie.",
+   "outcomeDate": "2020-07-06",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "U.S. notifies U.N. of withdrawal from World Health Organization",
+     "url": "https://www.pbs.org/newshour/health/u-s-notifies-u-n-of-withdrawal-from-world-health-organization"
+    },
+    {
+     "title": "United States Completes WHO Withdrawal",
+     "url": "https://www.cdc.gov/media/releases/2026/united-states-completes-who-withdrawal.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2020 r. USA miały już zawieszone wpłaty do WHO, a Trump dał organizacji 30-dniowe ultimatum; spełnienie groźby uchodziło za prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "6 lipca 2020 r. USA zawiadomiły ONZ o wystąpieniu z WHO, ze skutkiem od 6 lipca 2021 r.",
+      "data": "2020-07-07",
+      "url": "https://www.pbs.org/newshour/health/u-s-notifies-u-n-of-withdrawal-from-world-health-organization",
+      "title": "U.S. notifies U.N. of withdrawal from World Health Organization"
+     },
+     {
+      "fakt": "22 stycznia 2026 r. USA ogłosiły zakończenie wystąpienia z WHO; w trakcie procedury wstrzymały finansowanie.",
+      "data": "2026-01-22",
+      "url": "https://www.cdc.gov/media/releases/2026/united-states-completes-who-withdrawal.html",
+      "title": "United States Completes WHO Withdrawal"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał wcześniejsze wyjścia USA z UNHRC i UNESCO jako dowód, że to nie puste słowa, i USA faktycznie tak postąpiły."
+    }
+   }
+  },
+  "aku-weto-rezolucji-o-stanie-wyjatkowym": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli Kongres przyjmie rezolucję kończącą stan wyjątkowy, Trump ją zawetuje.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Senat przyjął rezolucję 14 marca 2019 r. z poparciem tuzina republikanów, a 15 marca Trump zawetował ją – było to pierwsze weto jego prezydentury.",
+   "outcomeDate": "2019-03-15",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "WATCH: Trump issues first veto after rebuke of border emergency order",
+     "url": "https://www.pbs.org/newshour/politics/trump-issues-first-veto-after-rebuke-of-border-order"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2019 r. mur był sztandarową obietnicą Trumpa, a Biały Dom otwarcie zapowiadał weto wobec rezolucji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "15 marca 2019 r. Trump zawetował przyjętą dzień wcześniej przez Senat rezolucję kończącą stan wyjątkowy na granicy.",
+      "data": "2019-03-15",
+      "url": "https://www.pbs.org/newshour/politics/trump-issues-first-veto-after-rebuke-of-border-order",
+      "title": "WATCH: Trump issues first veto after rebuke of border emergency order"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-kongres-nie-odrzuci-weta-trumpa": {
+   "person": "andrzej-kohut",
+   "thesis": "Kongres nie odrzuci większością 2/3 weta Trumpa do rezolucji kończącej stan wyjątkowy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "26 marca 2019 r. Izba Reprezentantów nie zdołała odrzucić weta: głosowało za tym 248 posłów przy 181 przeciw, czyli poniżej wymaganych dwóch trzecich. Stan wyjątkowy pozostał w mocy.",
+   "outcomeDate": "2019-03-26",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "House fails to overturn Trump's veto on emergency declaration repeal",
+     "url": "https://www.nbcnews.com/politics/congress/house-fails-overturn-trump-s-veto-emergency-declaration-repeal-n987476"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2019 r. Demokraci nie mieli większości 2/3, a tylko nieliczni republikanie popierali rezolucję.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Izba Reprezentantów nie odrzuciła weta Trumpa; wynik 248–181 nie dał większości 2/3.",
+      "data": "2019-03-26",
+      "url": "https://www.nbcnews.com/politics/congress/house-fails-overturn-trump-s-veto-emergency-declaration-repeal-n987476",
+      "title": "House fails to overturn Trump's veto on emergency declaration repeal"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor powołał się na próg 2/3 i rzadkość odrzucania wet, a za mało republikanów wyłamało się, by próg osiągnąć."
+    }
+   }
+  },
+  "aku-sad-w-san-francisco-przychyli-sie-stanom": {
+   "person": "andrzej-kohut",
+   "thesis": "Sąd w San Francisco rozpatrujący pozew stanów prawdopodobnie przychyli się do racji pozywających przeciw stanowi wyjątkowemu Trumpa.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "28 czerwca 2019 r. sąd federalny dla północnej Kalifornii częściowo uwzględnił wniosek Kalifornii i Nowego Meksyku, uznał przesunięcie 2,5 mld dolarów na mur za bezprawne i zakazał go. Później, w lipcu 2019 r., Sąd Najwyższy zawiesił tę blokadę.",
+   "outcomeDate": "2019-06-28",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Attorney General Becerra Applauds Ruling Blocking Trump’s Illegal Diversion of Funding for Border Wall",
+     "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-becerra-applauds-ruling-blocking-trump%E2%80%99s-illegal-diversion"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2019 r. po pozwie 16 stanów w sądzie znanym z orzeczeń niekorzystnych dla administracji spodziewano się przynajmniej częściowej wygranej w pierwszej instancji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "28 czerwca 2019 r. Sąd Okręgowy dla północnej Kalifornii uznał przesunięcie 2,5 mld USD na mur za bezprawne i trwale je zablokował, częściowo uwzględniając wniosek Kalifornii i Nowego Meksyku.",
+      "data": "2019-06-28",
+      "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-becerra-applauds-ruling-blocking-trump%E2%80%99s-illegal-diversion",
+      "title": "Attorney General Becerra Applauds Ruling Blocking Trump’s Illegal Diversion of Funding for Border Wall"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał liberalne nastawienie sądu; wyrok zapadł po myśli skarżących, ale uzasadniono go brakiem ustawowych uprawnień do przesunięcia pieniędzy."
+    }
+   }
+  },
+  "aku-wyrok-sadu-najwyzszego-koniec-muru": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli Sąd Najwyższy orzeknie przeciw Trumpowi w sprawie stanu wyjątkowego, najprawdopodobniej będzie to koniec planu budowy muru.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem było niekorzystne dla Trumpa orzeczenie Sądu Najwyższego. Do takiego nie doszło: w lipcu 2019 r. sąd pozwolił rządowi wydawać na mur sporne 2,5 mld dolarów z funduszy Pentagonu na czas trwania sporu.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Justices allow government to go ahead with funding for border wall",
+     "url": "https://www.scotusblog.com/2019/07/justices-allow-government-to-go-ahead-with-funding-for-border-wall"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sąd Najwyższy zawiesił wyrok niższej instancji i pozwolił rządowi wydawać 2,5 mld dolarów z funduszy Pentagonu na mur na czas apelacji.",
+      "data": "2019-07-26",
+      "url": "https://www.scotusblog.com/2019/07/justices-allow-government-to-go-ahead-with-funding-for-border-wall",
+      "title": "Justices allow government to go ahead with funding for border wall"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-rozlam-republikanow-trumpisci-wieksza-frakcja": {
+   "person": "andrzej-kohut",
+   "thesis": "W Partii Republikańskiej nastąpi postępujący rozłam, a trumpiści mogą okazać się frakcją większościową.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Partia podzieliła się w sprawie Trumpa: z dziesięciu kongresmenów, którzy głosowali za jego impeachmentem, po wyborach 2022 r. mandaty zachowało tylko dwóch. Trumpiści zdobyli przewagę, a w lipcu 2024 r. Trump ponownie został kandydatem partii na prezydenta.",
+   "outcomeDate": "2024-07-15",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Only 2 Of 10 House Republicans Who Voted To Impeach Donald Trump Keep Their Seats",
+     "url": "https://sg.news.yahoo.com/only-2-10-house-republicans-032635256.html"
+    },
+    {
+     "title": "WATCH: States pledge delegates for Trump nomination in 2024 RNC roll call",
+     "url": "https://www.pbs.org/newshour/politics/cheering-republican-delegates-formally-nominate-trump-for-president-as-he-announces-vance-as-running-mate"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "Tuż po szturmie na Kapitol wielu komentatorów spodziewało się, że partia może odciąć się od Trumpa, choć sondaże pokazywały jego duże poparcie wśród wyborców republikanów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Z 10 republikanów w Izbie, którzy głosowali za impeachmentem Trumpa, mandaty po wyborach 2022 r. zachowało tylko dwóch.",
+      "data": "2022-11-22",
+      "url": "https://sg.news.yahoo.com/only-2-10-house-republicans-032635256.html",
+      "title": "Only 2 Of 10 House Republicans Who Voted To Impeach Donald Trump Keep Their Seats"
+     },
+     {
+      "fakt": "15 lipca 2024 r. delegaci konwencji republikanów w głosowaniu stanami nominowali Trumpa.",
+      "data": "2024-07-15",
+      "url": "https://www.pbs.org/newshour/politics/cheering-republican-delegates-formally-nominate-trump-for-president-as-he-announces-vance-as-running-mate",
+      "title": "WATCH: States pledge delegates for Trump nomination in 2024 RNC roll call"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na siłę Trumpa wśród wyborców i groźbę radykalnej konkurencji w prawyborach; przeciwnicy Trumpa rzeczywiście tracili mandaty lub rezygnowali."
+    }
+   }
+  },
+  "aku-niechec-do-restrykcji-i-koniec-pomocy": {
+   "person": "andrzej-kohut",
+   "thesis": "Restrykcje pandemiczne będą w USA przyjmowane z rosnącą niechęcią, a rządowe programy pomocowe nie będą trwać bez końca.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2021 r. Amerykanie coraz rzadziej stosowali się do zaleceń izolacji (z 38% w marcu do 18% w czerwcu), wiele stanów ograniczało uprawnienia gubernatorów, a federalne dodatki dla bezrobotnych wygasły na początku września 2021 r.",
+   "outcomeDate": "2021-09-06",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Strict Social Distancing in the U.S. Dwindles to 18%",
+     "url": "https://news.gallup.com/poll/352166/strict-social-distancing-dwindles.aspx"
+    },
+    {
+     "title": "4 steps to take now that pandemic unemployment insurance programs have expired",
+     "url": "https://www.cnbc.com/2021/09/09/what-to-do-now-that-pandemic-unemployment-insurance-programs-expired.html"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2021 r. znużenie restrykcjami było już widoczne w sondażach, a programy pomocowe miały ustawowe daty wygaśnięcia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Odsetek Amerykanów deklarujących pełną lub prawie pełną izolację spadł z 38% w marcu do 18% w czerwcu 2021 r.",
+      "data": "2021-07-08",
+      "url": "https://news.gallup.com/poll/352166/strict-social-distancing-dwindles.aspx",
+      "title": "Strict Social Distancing in the U.S. Dwindles to 18%"
+     },
+     {
+      "fakt": "6 września 2021 r. wygasły federalne pandemiczne programy dla bezrobotnych; miliony osób straciły świadczenia lub dodatek 300 USD.",
+      "data": "2021-09-09",
+      "url": "https://www.cnbc.com/2021/09/09/what-to-do-now-that-pandemic-unemployment-insurance-programs-expired.html",
+      "title": "4 steps to take now that pandemic unemployment insurance programs have expired"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor łączył koniec pomocy z falą bankructw i eksmisji; programy rzeczywiście wygasły, ale ta część prognozy nie jest tu rozliczana."
+    }
+   }
+  },
+  "aku-szturm-na-kapitol-nie-konczy-trumpa": {
+   "person": "andrzej-kohut",
+   "thesis": "Szturm na Kapitol nie oznacza końca Donalda Trumpa w amerykańskiej polityce.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Trump pozostał w polityce, wygrał wybory prezydenckie w 2024 roku i 20 stycznia 2025 roku został zaprzysiężony jako 47. prezydent USA.",
+   "outcomeDate": "2025-01-20",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump’s inauguration: Key takeaways as Trump sworn in as 47th US president",
+     "url": "https://www.aljazeera.com/news/2025/1/20/key-takeaways-as-donald-trump-is-sworn-in-as-47th-us-president"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "W dzień po szturmie wielu komentatorów uważało Trumpa za politycznie skompromitowanego, a w Kongresie mówiono o impeachmencie; zachował jednak silne poparcie bazy republikańskiej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Donald Trump został 20 stycznia 2025 roku zaprzysiężony jako 47. prezydent USA.",
+      "data": "2025-01-20",
+      "url": "https://www.aljazeera.com/news/2025/1/20/key-takeaways-as-donald-trump-is-sworn-in-as-47th-us-president",
+      "title": "Trump’s inauguration: Key takeaways as Trump sworn in as 47th US president"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na utrzymującą się popularność Trumpa wśród wyborców republikańskich, a Trump rzeczywiście wrócił do władzy."
+    }
+   }
+  },
+  "aku-utrata-senatu-pchnie-republikanow-ku-trumpowi": {
+   "person": "andrzej-kohut",
+   "thesis": "Po utracie przez Republikanów większości w Senacie rosnąca grupa ich polityków będzie przesuwać się w stronę Trumpa, który pozostaje bardzo atrakcyjny dla wyborców tej partii.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W lutym 2021 r. za skazaniem Trumpa głosowało 7 republikańskich senatorów. W maju 2021 r. Liz Cheney, jego krytyczkę, usunięto z kierownictwa klubu w Izbie, a w 2022 r. przegrała prawybory z kandydatką popieraną przez Trumpa. Do 6 marca 2024 r. poparło go 162 republikańskich członków Izby, 33 senatorów i 16 gubernatorów.",
+   "outcomeDate": "2024",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Second impeachment trial of Donald Trump",
+     "url": "https://en.wikipedia.org/wiki/Second_impeachment_trial_of_Donald_Trump"
+    },
+    {
+     "title": "Liz Cheney - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Liz_Cheney"
+    },
+    {
+     "title": "Endorsements in the 2024 Republican Party presidential primaries",
+     "url": "https://en.wikipedia.org/wiki/Endorsements_in_the_2024_Republican_Party_presidential_primaries"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "Dzień po ataku na Kapitol wielu republikanów publicznie odcinało się od Trumpa i mówiono o zerwaniu partii z nim. Jednocześnie tej samej nocy większość republikanów w Izbie poparła sprzeciw wobec wyniku wyborów, a Trump zachowywał silne poparcie elektoratu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "13 lutego 2021 r. Senat uniewinnił Trumpa stosunkiem 57 do 43; za skazaniem głosowało 7 republikanów.",
+      "data": "2021-02-13",
+      "url": "https://en.wikipedia.org/wiki/Second_impeachment_trial_of_Donald_Trump",
+      "title": "Second impeachment trial of Donald Trump"
+     },
+     {
+      "fakt": "Liz Cheney usunięto z funkcji w kierownictwie republikanów w Izbie 12 maja 2021 r., a 16 sierpnia 2022 r. przegrała prawybory z Harriet Hageman (28,9% do 66,3%).",
+      "data": "2022-08-16",
+      "url": "https://en.wikipedia.org/wiki/Liz_Cheney",
+      "title": "Liz Cheney - Wikipedia"
+     },
+     {
+      "fakt": "Przed wycofaniem się Nikki Haley 6 marca 2024 r. Trumpa popierało 162 urzędujących republikańskich członków Izby Reprezentantów, 33 senatorów i 16 gubernatorów.",
+      "data": "2024-03-06",
+      "url": "https://en.wikipedia.org/wiki/Endorsements_in_the_2024_Republican_Party_presidential_primaries",
+      "title": "Endorsements in the 2024 Republican Party presidential primaries"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał atrakcyjność Trumpa dla wyborców w połączeniu z utratą Senatu; porażka Cheney w prawyborach potwierdza siłę pierwszego czynnika, ale wpływu utraty Senatu te fakty nie pokazują."
+    }
+   }
+  },
+  "aku-usa-nie-wroca-do-roli-policjanta": {
+   "person": "andrzej-kohut",
+   "thesis": "USA nie wrócą do roli światowego policjanta znanej z lat 90. i początku XXI wieku.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Strategia bezpieczeństwa USA z grudnia 2025 r. ogłosiła koniec podtrzymywania całego porządku światowego przez Amerykę, a w styczniu 2026 r. USA zarządziły wyjście z 66 organizacji międzynarodowych. USA nadal jednak używają siły w wybranych miejscach, np. w styczniu 2026 r. pojmały Maduro w Wenezueli.",
+   "outcomeDate": "2026-01",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump Administration Releases 2025 National Security Strategy",
+     "url": "https://www.lawfaremedia.org/article/trump-administration-releases-2025-national-security-strategy"
+    },
+    {
+     "title": "Maduro, Wife Captured by American Forces; U.S. to Oversee Venezuela Ahead of New Government, Trump Says",
+     "url": "https://news.usni.org/2026/01/03/maduro-wife-captured-by-american-forces-u-s-to-oversee-venezuela-ahead-of-new-government-trump-says"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2023 r. po wyjściu z Afganistanu powszechnie zakładano, że epoka amerykańskiego policjanta się skończyła, mimo zaangażowania na Ukrainie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Strategia bezpieczeństwa narodowego z grudnia 2025 r. stwierdza, że dni, w których USA podtrzymywały cały porządek światowy jak Atlas, minęły.",
+      "data": "2025-12-05",
+      "url": "https://www.lawfaremedia.org/article/trump-administration-releases-2025-national-security-strategy",
+      "title": "Trump Administration Releases 2025 National Security Strategy"
+     },
+     {
+      "fakt": "3 stycznia 2026 r. siły USA uderzyły na Wenezuelę i pojmały Maduro, co pokazuje, że wybiórcze interwencje trwają.",
+      "data": "2026-01-03",
+      "url": "https://news.usni.org/2026/01/03/maduro-wife-captured-by-american-forces-u-s-to-oversee-venezuela-ahead-of-new-government-trump-says",
+      "title": "Maduro, Wife Captured by American Forces; U.S. to Oversee Venezuela Ahead of New Government, Trump Says"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał zmianę światowego układu sił i brak izolacjonizmu; USA rzeczywiście dalej interweniują, choć deklarują węższą rolę."
+    }
+   }
+  },
+  "aku-usa-nie-popadna-w-izolacjonizm": {
+   "person": "andrzej-kohut",
+   "thesis": "USA nie wycofają się w izolacjonizm.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. USA nie wycofały się z działań poza własnym terytorium: 3 stycznia 2026 r. ich siły pojmały w Caracas Nicolása Maduro, a 28 lutego 2026 r. rozpoczęły duże operacje bojowe przeciw Iranowi. Jednocześnie wystąpiły m.in. z WHO, a prognoza nie ma terminu.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "How U.S. forces captured Venezuelan leader Nicolás Maduro in Caracas",
+     "url": "https://www.pbs.org/newshour/world/how-u-s-forces-captured-venezuelan-leader-nicolas-maduro-in-caracas"
+    },
+    {
+     "title": "Trump says 'major combat operations' in Iran have begun",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/2/28/trump-says-major-combat-operations-in-iran-have-begun"
+    },
+    {
+     "title": "United States Completes WHO Withdrawal",
+     "url": "https://www.cdc.gov/media/releases/2026/united-states-completes-who-withdrawal.html"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2023 r. USA silnie angażowały się w pomoc Ukrainie i odstraszanie Chin; pełny izolacjonizm uchodził za bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "3 stycznia 2026 r. siły USA pojmały w Caracas Nicolása Maduro.",
+      "data": "2026-01-03",
+      "url": "https://www.pbs.org/newshour/world/how-u-s-forces-captured-venezuelan-leader-nicolas-maduro-in-caracas",
+      "title": "How U.S. forces captured Venezuelan leader Nicolás Maduro in Caracas"
+     },
+     {
+      "fakt": "28 lutego 2026 r. Trump ogłosił rozpoczęcie dużych operacji bojowych w Iranie.",
+      "data": "2026-02-28",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/2/28/trump-says-major-combat-operations-in-iran-have-begun",
+      "title": "Trump says 'major combat operations' in Iran have begun"
+     },
+     {
+      "fakt": "22 stycznia 2026 r. USA zakończyły wystąpienie z WHO.",
+      "data": "2026-01-22",
+      "url": "https://www.cdc.gov/media/releases/2026/united-states-completes-who-withdrawal.html",
+      "title": "United States Completes WHO Withdrawal"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że żadna z dwóch głównych partii nie postuluje izolacji; USA pozostały aktywne militarnie, choć opuściły część organizacji."
+    }
+   }
+  },
+  "aku-trump-duze-szanse-w-prawyborach-2024": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli Trump wystartuje w prawyborach w 2024 r., będzie miał bardzo duże szanse mimo dobrego wyniku DeSantisa.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Trump wystartował, DeSantis wycofał się po przegranej w Iowa, a 12 marca 2024 r. Trump zapewnił sobie większość delegatów i nominację.",
+   "outcomeDate": "2024-03-12",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump clinches 2024 Republican nomination",
+     "url": "https://www.pbs.org/newshour/politics/trump-clinches-2024-republican-nomination"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "Po słabym wyniku Republikanów w wyborach z 2022 r. i wysokiej wygranej DeSantisa na Florydzie wielu komentatorów sądziło, że pozycja Trumpa słabnie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "12 marca 2024 r. Trump przekroczył próg 1215 delegatów; DeSantis wcześniej wycofał się po Iowa i go poparł.",
+      "data": "2024-03-12",
+      "url": "https://www.pbs.org/newshour/politics/trump-clinches-2024-republican-nomination",
+      "title": "Trump clinches 2024 Republican nomination"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na bardzo mocną pozycję Trumpa w partii, co potwierdził przebieg prawyborów."
+    }
+   }
+  },
+  "aku-trump-oglosi-start-w-2024": {
+   "person": "andrzej-kohut",
+   "thesis": "Trump prędzej czy później ogłosi start w wyborach prezydenckich 2024 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Donald Trump ogłosił start w wyborach 15 listopada 2022 r. w swojej rezydencji Mar-a-Lago, pięć dni po tej wypowiedzi.",
+   "outcomeDate": "2022-11-15",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Donald Trump announces 2024 presidential campaign",
+     "url": "https://www.upi.com/Top_News/US/2022/11/15/Donald-Trump-announces-2024-presidential-campaign/9951668527154/"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2022 r. otoczenie Trumpa otwarcie zapowiadało ogłoszenie w połowie miesiąca, a sam Trump dawał to do zrozumienia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "15 listopada 2022 r. Donald Trump ogłosił kandydaturę w wyborach prezydenckich 2024 r.",
+      "data": "2022-11-15",
+      "url": "https://www.upi.com/Top_News/US/2022/11/15/Donald-Trump-announces-2024-presidential-campaign/9951668527154/",
+      "title": "Donald Trump announces 2024 presidential campaign"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-kandydaci-ujawnia-sie-okolo-polowy-2023": {
+   "person": "andrzej-kohut",
+   "thesis": "Większość potencjalnych kandydatów na prezydenta USA ujawni się dopiero około połowy 2023 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Poza Trumpem (listopad 2022 r.) i kilkoma wczesnymi kandydatami większość ogłosiła start od kwietnia do czerwca 2023 r., m.in. Biden 25 kwietnia, DeSantis 24 maja, a Pence, Christie i Burgum w czerwcu.",
+   "outcomeDate": "2023-06",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Who's running for president in 2024 and who has dropped out - ABC News",
+     "url": "https://abcnews.com/Politics/running-president-2024/story?id=96849127"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2022 r., po słabszym od oczekiwań wyniku republikanów, spodziewano się, że główni rywale Trumpa, w tym DeSantis, poczekają z ogłoszeniem do wiosny lub lata 2023 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Daty startów: Haley i Ramaswamy w lutym, Biden 25 kwietnia, Scott 22 maja, DeSantis 24 maja, Christie 6 czerwca, Pence i Burgum 7 czerwca, Hurd 22 czerwca 2023 r.",
+      "data": "2023",
+      "url": "https://abcnews.com/Politics/running-president-2024/story?id=96849127",
+      "title": "Who's running for president in 2024 and who has dropped out - ABC News"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-gospodarka-zdominuje-kampanie-polowkowa-2022": {
+   "person": "andrzej-kohut",
+   "thesis": "W kampanii przed wyborami połówkowymi 2022 r. debatę publiczną zdominują tematy gospodarcze: inflacja, ceny paliw, kredyty i mieszkania.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W dniu wyborów inflacja była najczęściej wskazywaną najważniejszą sprawą (32% w sondażu exit poll NBC), a 65% mówiło, że ceny paliw uderzyły je finansowo. Bardzo silnym tematem stała się jednak także aborcja (27%).",
+   "outcomeDate": "2022-11-08",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Inflation and abortion lead the list of voter concerns, edging out crime, NBC News Exit Poll finds",
+     "url": "https://www.nbcnews.com/politics/2022-election/inflation-abortion-lead-list-voter-concerns-nbc-news-exit-poll-finds-rcna56258"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W lipcu 2022 r. inflacja w USA sięgała szczytu od 40 lat, a paliwa kosztowały rekordowo dużo. Tydzień wcześniej zapadł wyrok w sprawie Dobbs, który dodał mocny temat aborcji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W sondażu exit poll NBC inflację jako najważniejszą sprawę wskazało 32% wyborców, aborcję 27%, przestępczość 11%; 65% mówiło o trudnościach z powodu cen paliw.",
+      "data": "2022-11-08",
+      "url": "https://www.nbcnews.com/politics/2022-election/inflation-abortion-lead-list-voter-concerns-nbc-news-exit-poll-finds-rcna56258",
+      "title": "Inflation and abortion lead the list of voter concerns, edging out crime, NBC News Exit Poll finds"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał bezpośredni wpływ cen i kredytów na wyborców, co potwierdziły sondaże."
+    }
+   }
+  },
+  "aku-utrata-kongresu-nie-zmieni-polityki-zagranicznej": {
+   "person": "andrzej-kohut",
+   "thesis": "Utrata przez demokratów większości w Kongresie w wyborach 2022 r. nie zmieni zasadniczo polityki zagranicznej USA.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Demokraci stracili Izbę Reprezentantów (utrzymali Senat), a polityka zagraniczna pozostała zasadniczo ta sama. Pomoc dla Ukrainy utknęła na wiele miesięcy, ale w kwietniu 2024 r. Kongres ją przyjął i Biden podpisał ustawę z około 61 mld dolarów.",
+   "outcomeDate": "2024-04-24",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "2022 United States elections",
+     "url": "https://en.wikipedia.org/wiki/2022_United_States_elections"
+    },
+    {
+     "title": "House passes billions in aid for Ukraine and Israel, breaking long congressional stalemate",
+     "url": "https://www.pbs.org/newshour/politics/house-passes-new-61-billion-aid-package-for-ukraine-after-long-congressional-stalemate"
+    },
+    {
+     "title": "Biden signs $61 billion aid bill for Ukraine",
+     "url": "https://kyivindependent.com/breaking-biden-signs-aid-bill-into-law-in-final-step-of-securing-61-billion-of-aid-for-ukraine"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W połowie 2022 r. powszechnie spodziewano się utraty Izby przez demokratów, a poparcie dla Ukrainy w Kongresie było szerokie i ponadpartyjne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wyborach 2022 r. republikanie zdobyli Izbę Reprezentantów (222 do 213), a demokraci utrzymali Senat.",
+      "data": "2022",
+      "url": "https://en.wikipedia.org/wiki/2022_United_States_elections",
+      "title": "2022 United States elections"
+     },
+     {
+      "fakt": "20 kwietnia 2024 r. kontrolowana przez republikanów Izba przyjęła pakiet pomocy m.in. dla Ukrainy i Izraela po miesiącach pata.",
+      "data": "2024-04-20",
+      "url": "https://www.pbs.org/newshour/politics/house-passes-new-61-billion-aid-package-for-ukraine-after-long-congressional-stalemate",
+      "title": "House passes billions in aid for Ukraine and Israel, breaking long congressional stalemate"
+     },
+     {
+      "fakt": "24 kwietnia 2024 r. Biden podpisał ustawę z około 61 mld dolarów dla Ukrainy.",
+      "data": "2024-04-24",
+      "url": "https://kyivindependent.com/breaking-biden-signs-aid-bill-into-law-in-final-step-of-securing-61-billion-of-aid-for-ukraine",
+      "title": "Biden signs $61 billion aid bill for Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że politykę zagraniczną kształtuje prezydent, a ryzyko dotyczy finansowania pomocy przez Kongres – oba elementy potwierdził przebieg wydarzeń."
+    }
+   }
+  },
+  "aku-warszawskie-przemowienie-o-jednosci-sojusznikow": {
+   "person": "andrzej-kohut",
+   "thesis": "W przemówieniu w Warszawie Biden podkreśli konieczność jedności sojuszników.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "21 lutego 2023 r. na Zamku Królewskim w Warszawie Biden mówił o jedności Zachodu i zapewniał, że NATO nie da się podzielić i nie zmęczy się wspieraniem Ukrainy.",
+   "outcomeDate": "2023-02-21",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Remarks by President Biden Ahead of the One-Year Anniversary of Russia’s Brutal and Unprovoked Invasion of Ukraine",
+     "url": "https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2023/02/21/remarks-by-president-biden-ahead-of-the-one-year-anniversary-of-russias-brutal-and-unprovoked-invasion-of-ukraine"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "20 lutego 2023 r., w rocznicę inwazji i po wizycie Bidena w Kijowie, przesłanie o jedności NATO było niemal pewnym elementem zapowiadanego przemówienia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W warszawskim przemówieniu 21 lutego 2023 r. Biden powiedział m.in. „NATO will not be divided, and we will not tire”.",
+      "data": "2023-02-21",
+      "url": "https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2023/02/21/remarks-by-president-biden-ahead-of-the-one-year-anniversary-of-russias-brutal-and-unprovoked-invasion-of-ukraine",
+      "title": "Remarks by President Biden Ahead of the One-Year Anniversary of Russia’s Brutal and Unprovoked Invasion of Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że skuteczna pomoc Ukrainie wymaga jedności sojuszników, i ten wątek znalazł się w przemówieniu."
+    }
+   }
+  },
+  "aku-warszawskie-przemowienie-bez-duzych-ogloszen": {
+   "person": "andrzej-kohut",
+   "thesis": "Przemówienie Bidena w Warszawie raczej nie przyniesie dużych ogłoszeń.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "21 lutego 2023 r. Biden nie ogłosił w Warszawie nowej pomocy wojskowej, wojsk ani baz. Zapowiedział jedynie, że w tym tygodniu pojawią się kolejne sankcje, i wspomniał o przyszłym szczycie NATO w USA.",
+   "outcomeDate": "2023-02-21",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Remarks by President Biden Ahead of the One-Year Anniversary of Russia’s Brutal and Unprovoked Invasion of Ukraine",
+     "url": "https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2023/02/21/remarks-by-president-biden-ahead-of-the-one-year-anniversary-of-russias-brutal-and-unprovoked-invasion-of-ukraine"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Po niespodziewanej wizycie w Kijowie spekulowano o ogłoszeniach, ale Biały Dom przedstawiał warszawskie wystąpienie głównie jako przemówienie o jedności.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Przemówienie z 21 lutego 2023 r. zawierało zapowiedź kolejnych sankcji w tym tygodniu i wzmiankę o szczycie NATO w USA w 2024 r., bez nowych pakietów pomocy czy wojsk.",
+      "data": "2023-02-21",
+      "url": "https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2023/02/21/remarks-by-president-biden-ahead-of-the-one-year-anniversary-of-russias-brutal-and-unprovoked-invasion-of-ukraine",
+      "title": "Remarks by President Biden Ahead of the One-Year Anniversary of Russia’s Brutal and Unprovoked Invasion of Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-wsparcie-dla-ukrainy-ograniczone-nie-zamrozone": {
+   "person": "andrzej-kohut",
+   "thesis": "Po przejęciu części Kongresu przez republikanów wsparcie USA dla Ukrainy może w pewnej perspektywie zostać ograniczone, ale nie zostanie całkowicie zamrożone.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po przejęciu Izby Reprezentantów przez republikanów nowy pakiet utknął na wiele miesięcy i przeszedł dopiero w kwietniu 2024 r., a od 2025 r. nie uchwalono znaczącej nowej pomocy. Wsparcie nie zostało jednak całkowicie zamrożone.",
+   "outcomeDate": "2025",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Here's How Much Aid the United States Has Sent Ukraine | Council on Foreign Relations",
+     "url": "https://www.cfr.org/article/how-much-us-aid-going-ukraine"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2022 r. republikanie zdobywali Izbę, część z nich zapowiadała koniec czeków in blanco dla Ukrainy, ale większość przywódców partii popierała pomoc.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ok. 164 mld dolarów pochodziło z pięciu ustaw, ostatniej z kwietnia 2024 r.; od powrotu Trumpa nie uchwalono znaczącej nowej pomocy, a około 5 mld to wkłady sojuszników związane ze sprzedażą broni z USA.",
+      "data": "2026-10-23",
+      "url": "https://www.cfr.org/article/how-much-us-aid-going-ukraine",
+      "title": "Here's How Much Aid the United States Has Sent Ukraine | Council on Foreign Relations"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że radykalni przeciwnicy pomocy nie dominują wśród republikanów i że kłopoty gospodarcze mogą ją ograniczyć; o ograniczeniu przesądziły raczej spory w Kongresie i zmiana polityki po wyborach 2024 r."
+    }
+   }
+  },
+  "aku-republikanski-senat-utrzyma-konserwatywne-sady": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli Senat znajdzie się pod kontrolą Republikanów, zrobią wszystko, by w latach 2023–2024 utrzymać konserwatywną większość w Sądzie Najwyższym i zwiększyć liczbę konserwatywnych sędziów niższych szczebli.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem było przejęcie Senatu przez Republikanów po wyborach z 2022 r. Nie doszło do tego: w kadencji 2023–2024 większość (51 miejsc) mieli Demokraci.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Warnock win in Georgia runoff boosts Democrats' Senate control | Roll Call",
+     "url": "https://rollcall.com/2022/12/06/warnock-win-in-georgia-runoff-boosts-democrats-senate-control/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po dogrywce w Georgii Demokraci zapewnili sobie 51 miejsc i większość w Senacie następnej kadencji (2023–2024).",
+      "data": "2022-12-06",
+      "url": "https://rollcall.com/2022/12/06/warnock-win-in-georgia-runoff-boosts-democrats-senate-control/",
+      "title": "Warnock win in Georgia runoff boosts Democrats' Senate control | Roll Call"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-republikanie-zablokuja-liberala-w-sadzie": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli Republikanie przejmą Senat i w latach 2023–2024 zwolni się miejsce w Sądzie Najwyższym, nie pozwolą Bidenowi obsadzić go kolejnym liberałem.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem było przejęcie Senatu przez Republikanów w wyborach z 2022 r. Nie doszło do tego: w kadencji 2023–2024 większość (51 miejsc) mieli Demokraci.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Warnock win in Georgia runoff boosts Democrats' Senate control | Roll Call",
+     "url": "https://rollcall.com/2022/12/06/warnock-win-in-georgia-runoff-boosts-democrats-senate-control/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po dogrywce w Georgii Demokraci zapewnili sobie 51 miejsc i większość w Senacie następnej kadencji (2023–2024).",
+      "data": "2022-12-06",
+      "url": "https://rollcall.com/2022/12/06/warnock-win-in-georgia-runoff-boosts-democrats-senate-control/",
+      "title": "Warnock win in Georgia runoff boosts Democrats' Senate control | Roll Call"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-podzielony-kongres-nominacje-i-rozporzadzenia": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli Demokraci utrzymają Senat, a Republikanie zdobędą Izbę, nie będzie problemów z nominacjami, ale uprawnienia prezydenta będą ograniczone i wiele spraw będzie on rozstrzygał rozporządzeniami.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Taki układ Kongresu powstał i Senat zatwierdził łącznie 235 sędziów Bidena, choć przez około 10 miesięcy 2023 r. jeden senator blokował awanse wojskowe. Ustawodawstwo szło opornie, a gdy upadł kompromis w sprawie granicy, Biden w czerwcu 2024 r. ograniczył dostęp do azylu własną decyzją wykonawczą.",
+   "outcomeDate": "2024",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Biden edges out Trump's first-term federal judicial confirmations",
+     "url": "https://rollcall.com/2024/12/23/biden-edges-out-trumps-first-term-federal-judicial-confirmations/"
+    },
+    {
+     "title": "Senate approves remaining military promotions held up by Sen. Tuberville",
+     "url": "https://www.nbcnews.com/politics/congress/senate-approves-remaining-military-promotions-held-sen-tuberville-rcna130528"
+    },
+    {
+     "title": "FACT SHEET: President Biden Announces New Actions to Secure the Border",
+     "url": "https://www.presidency.ucsb.edu/documents/fact-sheet-president-biden-announces-new-actions-secure-the-border"
+    },
+    {
+     "title": "So Far, the 119th Congress Is Among the Least Productive of the Past 40 Years",
+     "url": "https://www.pewresearch.org/short-reads/2026/10/15/so-far-the-119th-congress-is-among-the-least-productive-of-the-past-40-years"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "Dzień po wyborach z listopada 2022 r. Izba skłaniała się ku Republikanom, a los Senatu był otwarty; skutki podzielonego Kongresu były dość przewidywalne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Senat zatwierdził 235 dożywotnich nominacji sędziowskich Bidena, o jedną więcej niż w pierwszej kadencji Trumpa.",
+      "data": "2024-12-23",
+      "url": "https://rollcall.com/2024/12/23/biden-edges-out-trumps-first-term-federal-judicial-confirmations/",
+      "title": "Biden edges out Trump's first-term federal judicial confirmations"
+     },
+     {
+      "fakt": "Senat zatwierdził ostatnie awanse wojskowe blokowane przez około 10 miesięcy przez senatora Tuberville’a (ponad 400 kandydatów).",
+      "data": "2023-12-19",
+      "url": "https://www.nbcnews.com/politics/congress/senate-approves-remaining-military-promotions-held-sen-tuberville-rcna130528",
+      "title": "Senate approves remaining military promotions held up by Sen. Tuberville"
+     },
+     {
+      "fakt": "Po dwukrotnym odrzuceniu kompromisowej ustawy granicznej Biden ograniczył azyl proklamacją i przepisem wykonawczym.",
+      "data": "2024-06-04",
+      "url": "https://www.presidency.ucsb.edu/documents/fact-sheet-president-biden-announces-new-actions-secure-the-border",
+      "title": "FACT SHEET: President Biden Announces New Actions to Secure the Border"
+     },
+     {
+      "fakt": "Do dnia wyborów 2024 r. 118. Kongres uchwalił tylko 106 ustaw, mniej niż obecny Kongres na tym samym etapie.",
+      "data": "2026-10-15",
+      "url": "https://www.pewresearch.org/short-reads/2026/10/15/so-far-the-119th-congress-is-among-the-least-productive-of-the-past-40-years",
+      "title": "So Far, the 119th Congress Is Among the Least Productive of the Past 40 Years"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na podział Kongresu, przy którym Senat zatwierdza nominacje, a Izba blokuje ustawy; tak to w dużej mierze wyglądało."
+    }
+   }
+  },
+  "aku-republikanie-beda-blokowac-wydatki": {
+   "person": "andrzej-kohut",
+   "thesis": "Republikanie będą próbowali powstrzymać ustawy oznaczające duże wydatki, a być może także ciąć istniejące, m.in. wykorzystując debatę o limicie zadłużenia.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2023 r. Republikanie uzależnili podniesienie limitu od cięć, początkowo żądając dziesięcioletnich limitów wydatków na poziomie z 2022 r. W czerwcu 2023 r. wynegocjowali ustawę z ograniczeniami wydatków na lata 2024 i 2025.",
+   "outcomeDate": "2023-06",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "What's in the debt ceiling deal — and what's not",
+     "url": "https://www.cbsnews.com/news/whats-in-2023-debt-ceiling-deal-bill-to-avoid-default"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Przed wyborami 2022 r. liderzy Republikanów otwarcie zapowiadali użycie limitu zadłużenia do wymuszenia cięć, a przejęcie Izby było prawie pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Republikanie chcieli dziesięcioletniego limitu wydatków na poziomie z 2022 r.; w porozumieniu wydatki niewojskowe w 2024 r. pozostały mniej więcej na poziomie z 2023 r., a na 2025 r. dopuszczono wzrost o ok. 1%.",
+      "data": "2023-06-02",
+      "url": "https://www.cbsnews.com/news/whats-in-2023-debt-ceiling-deal-bill-to-avoid-default",
+      "title": "What's in the debt ceiling deal — and what's not"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał kontrolę nad Izbą i limit zadłużenia jako narzędzie nacisku, co tak zadziałało w 2023 r."
+    }
+   }
+  },
+  "aku-zaangazowanie-usa-pomoc-ukrainie-dlugoterminowe": {
+   "person": "andrzej-kohut",
+   "thesis": "Zaangażowanie USA w pomoc Ukrainie będzie długoterminowe.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "W 2023 i 2024 r. USA nadal pomagały, ale od kwietnia 2024 r. Kongres nie przyznał istotnych nowych pieniędzy, a w 2025 r. Stany Zjednoczone według Instytutu w Kilonii wycofały się z przyznawania pomocy. Nie zerwały jednak całkiem: ogłaszają mniejsze pakiety, zapisały po 400 mln dolarów na lata 2026 i 2027, a sojusznicy kupują od nich broń dla Ukrainy.",
+   "outcomeDate": "2025",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "U.S. Security Assistance to Ukraine Since 2022",
+     "url": "https://www.everycrsreport.com/files/2026-12-11_IF12040_2f205736cd424ef71c8c65b43bb8f3b630b10877.html"
+    },
+    {
+     "title": "Ukraine support after 4 years of war: Europe steps up",
+     "url": "https://www.kielinstitut.de/publications/news/ukraine-support-after-4-years-of-war-europe-steps-up/"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2022 r. Zełenski odwiedził Waszyngton, ogłoszono przekazanie patriotów i duży pakiet dla Ukrainy. Jednocześnie Republikanie przejmowali Izbę, a część z nich zapowiadała ograniczanie pomocy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Kongres nie udostępnił istotnych nowych środków od kwietnia 2024 r.; od 2025 r. nowa pomoc jest mniejsza niż w latach 2022–2024, a na FY2026 i FY2027 zatwierdzono po 400 mln dolarów rocznie na USAI.",
+      "data": "2026-12-11",
+      "url": "https://www.everycrsreport.com/files/2026-12-11_IF12040_2f205736cd424ef71c8c65b43bb8f3b630b10877.html",
+      "title": "U.S. Security Assistance to Ukraine Since 2022"
+     },
+     {
+      "fakt": "Instytut w Kilonii wskazał pełne wycofanie się USA jako powód tego, że pomoc wojskowa dla Ukrainy w 2025 r. była o 13% niższa od średniej z lat 2022–2024.",
+      "data": "2026-02-11",
+      "url": "https://www.kielinstitut.de/publications/news/ukraine-support-after-4-years-of-war-europe-steps-up/",
+      "title": "Ukraine support after 4 years of war: Europe steps up"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał, że wybory połówkowe niczego nie zmieniły, a patrioty sygnalizują trwałe zaangażowanie; tymczasem od kwietnia 2024 r. nie było istotnych nowych środków, a po zmianie administracji pomoc spadła."
+    }
+   }
+  },
+  "aku-pomoc-usa-ukrainie-ponad-100-mld": {
+   "person": "andrzej-kohut",
+   "thesis": "Łączna pomoc USA dla Ukrainy po uchwaleniu nowego budżetu przekroczy 100 mld dolarów.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po przyjęciu ustawy budżetowej pod koniec grudnia 2022 r. łączne środki zatwierdzone przez Kongres w 2022 r. wyniosły 113,1 mld dolarów (kwoty zatwierdzone, niekoniecznie już wydane).",
+   "outcomeDate": "2022-12",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Congress Approved $113 Billion of Aid to Ukraine in 2022",
+     "url": "https://crfb.org/blogs/congress-approved-113-billion-aid-ukraine-2022"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "21 grudnia 2022 r. porozumienie o ustawie budżetowej z ok. 45 mld dolarów dla Ukrainy było już ogłoszone i miało być uchwalone w kilka dni.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Kongres zatwierdził w 2022 r. łącznie 113,1 mld dolarów pomocy związanej z Ukrainą, w tym 67,1 mld na cele obronne.",
+      "data": "2023-01-05",
+      "url": "https://crfb.org/blogs/congress-approved-113-billion-aid-ukraine-2022",
+      "title": "Congress Approved $113 Billion of Aid to Ukraine in 2022"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor zsumował ok. 60 mld z 2022 r. i ok. 45 mld z nowego budżetu i te środki rzeczywiście zatwierdzono."
+    }
+   }
+  },
+  "aku-patrioty-dla-ukrainy-slowne-protesty-rosji": {
+   "person": "andrzej-kohut",
+   "thesis": "Na przekazanie Ukrainie Patriotów Rosja zareaguje werbalnymi protestami i powtórzeniem swojej dotychczasowej retoryki o przekroczonej granicy, bez dramatycznej zmiany przebiegu konfliktu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po ogłoszeniu dostawy w grudniu 2022 r. rzecznik Kremla Pieskow mówił, że nie sprzyja ona pokojowi, i zarzucał USA wojnę zastępczą, a Putin bagatelizował Patrioty jako przestarzałe. Rosja ostrzegała, że staną się celem, ale reakcja pozostała w sferze słów.",
+   "outcomeDate": "2022-12-22",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "U.S. Patriot missiles won't help settle Ukraine war, Russia says",
+     "url": "https://globalnews.ca/news/9367011/u-s-patriot-missile-ukraine-russia"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2022 r. Rosja już przed ogłoszeniem ostrzegała przed konsekwencjami, a dotychczas po kolejnych dostawach broni kończyło się na słowach.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "22 grudnia 2022 r. Pieskow oświadczył, że dostawa Patriotów nie sprzyja szybkiemu rozwiązaniu i że USA prowadzą wojnę zastępczą; Putin nazwał Patriota dość starym systemem, a Rosja ostrzegała, że stanie się on celem.",
+      "data": "2022-12-22",
+      "url": "https://globalnews.ca/news/9367011/u-s-patriot-missile-ukraine-russia",
+      "title": "U.S. Patriot missiles won't help settle Ukraine war, Russia says"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał, że Patrioty zwiększają tylko potencjał obronny, więc Rosja nie ma powodu do symetrycznej odpowiedzi, i rzeczywiście poprzestała na protestach."
+    }
+   }
+  },
+  "aku-patrioty-bez-dramatycznej-zmiany-wojny": {
+   "person": "andrzej-kohut",
+   "thesis": "Przekazanie Ukrainie Patriotów nie spowoduje dramatycznej zmiany przebiegu wojny wskutek reakcji Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Patrioty dotarły na Ukrainę w kwietniu 2023 r. Rosja próbowała zniszczyć baterię w Kijowie w maju 2023 r., ale nie doszło do gwałtownej eskalacji, która zmieniłaby charakter wojny.",
+   "outcomeDate": "2023",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Raytheon’s Patriot missiles arrive in Ukraine",
+     "url": "https://www.defensenews.com/land/2023/04/19/raytheons-patriot-missiles-arrive-in-ukraine/"
+    },
+    {
+     "title": "Patriot missile system in Ukraine likely ‘damaged’: Report",
+     "url": "https://www.aljazeera.com/news/2023/5/17/patriot-missile-system-in-ukraine-likely-damaged-sources-says"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2022 r. Rosja ostrzegała przed dostawą Patriotów, ale wcześniejsze „czerwone linie” nie przynosiły przełomowych reakcji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "19 kwietnia 2023 r. Ukraina poinformowała o przybyciu systemów Patriot.",
+      "data": "2023-04-19",
+      "url": "https://www.defensenews.com/land/2023/04/19/raytheons-patriot-missiles-arrive-in-ukraine/",
+      "title": "Raytheon’s Patriot missiles arrive in Ukraine"
+     },
+     {
+      "fakt": "Odpowiedzią Rosji był atak na Kijów z użyciem pocisków Kindżał w maju 2023 r.; bateria Patriot została prawdopodobnie uszkodzona, ale nie zniszczona.",
+      "data": "2023-05-17",
+      "url": "https://www.aljazeera.com/news/2023/5/17/patriot-missile-system-in-ukraine-likely-damaged-sources-says",
+      "title": "Patriot missile system in Ukraine likely ‘damaged’: Report"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że to wzmocnienie obrony, na które Rosja nie ma czym symetrycznie odpowiedzieć poza retoryką, i tak się w zasadzie stało."
+    }
+   }
+  },
+  "aku-rosyjska-gospodarka-trwa-dzieki-paliwom": {
+   "person": "andrzej-kohut",
+   "thesis": "Dopóki Europa nie zrezygnuje z rosyjskich paliw, rosyjska gospodarka będzie trwać, choć osłabiona, dzięki dochodom z surowców.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Europa do 2026 r. nie zrezygnowała całkiem z rosyjskiego gazu (w 2025 r. ok. 13% importu UE), a rosyjska gospodarka przetrwała: w 2025 r. PKB urósł o 1%, a w II kwartale 2026 r. o 1,3% po spadku o 0,2% w I kwartale. Zapowiadana jako możliwość potężna recesja w tych latach nie przyszła.",
+   "outcomeDate": "2026-08-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian gas imports: Council gives final greenlight to a stepwise ban",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en"
+    },
+    {
+     "title": "Russian economy lost steam in 2025",
+     "url": "https://www.bofit.fi/en/monitoring/weekly/2026/vw202607_1/"
+    },
+    {
+     "title": "Russia's GDP grew 1.3% in the second quarter of 2026, beating Central Bank and government forecasts",
+     "url": "https://meduza.io/en/news/2026/08/12/russia-s-gdp-grew-1-3-in-the-second-quarter-of-2026-beating-central-bank-and-government-forecasts"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2022 r. prognozowano głęboki spadek PKB Rosji w tym roku, lecz mało kto spodziewał się całkowitego załamania gospodarki, dopóki płynęły dochody z ropy i gazu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. rosyjski gaz stanowił ok. 13% importu UE, wart ponad 15 mld euro rocznie; pełny zakaz importu wejdzie dopiero w 2027 r.",
+      "data": "2026-01-26",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en",
+      "title": "Russian gas imports: Council gives final greenlight to a stepwise ban"
+     },
+     {
+      "fakt": "Wg wstępnych danych Rosstatu PKB Rosji wzrósł w 2025 r. o 1%.",
+      "data": "2026",
+      "url": "https://www.bofit.fi/en/monitoring/weekly/2026/vw202607_1/",
+      "title": "Russian economy lost steam in 2025"
+     },
+     {
+      "fakt": "PKB Rosji w II kwartale 2026 r. wzrósł o 1,3% r/r po spadku o 0,2% w I kwartale.",
+      "data": "2026-08-12",
+      "url": "https://meduza.io/en/news/2026/08/12/russia-s-gdp-grew-1-3-in-the-second-quarter-of-2026-beating-central-bank-and-government-forecasts",
+      "title": "Russia's GDP grew 1.3% in the second quarter of 2026, beating Central Bank and government forecasts"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Sprzedaż surowców podtrzymała gospodarkę, ale zapowiadana jako perspektywa głęboka recesja nie nastąpiła."
+    }
+   }
+  },
+  "aku-rosja-nadal-wspolpracuje-z-chinami": {
+   "person": "andrzej-kohut",
+   "thesis": "Rosja będzie nadal współpracować gospodarczo z Chinami.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Współpraca nie tylko trwała, ale mocno się rozrosła: obroty handlowe Rosji z Chinami osiągnęły w 2024 r. rekordowe 244,8 mld dolarów, a w 2025 r., mimo spadku o 6,9%, wyniosły 228,1 mld.",
+   "outcomeDate": "2024",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "China Posts First Annual Decline in Trade With Russia Since 2020",
+     "url": "https://www.themoscowtimes.com/2026/01/14/china-posts-first-annual-decline-in-trade-with-russia-since-2020-a91675"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2022 r., dwa miesiące po deklaracji partnerstwa „bez granic”, mało kto spodziewał się, że Chiny zerwą handel z Rosją.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Obroty handlowe Chin z Rosją wyniosły 244,8 mld USD w 2024 r. i 228,1 mld USD w 2025 r.",
+      "data": "2026-01-14",
+      "url": "https://www.themoscowtimes.com/2026/01/14/china-posts-first-annual-decline-in-trade-with-russia-since-2020-a91675",
+      "title": "China Posts First Annual Decline in Trade With Russia Since 2020"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał, że nic nie zapowiada zmiany tej współpracy i że podtrzyma ona rosyjską gospodarkę; handel rzeczywiście utrzymał się na wysokim poziomie."
+    }
+   }
+  },
+  "aku-rosja-przetrwa-kilka-lat-agresywna": {
+   "person": "andrzej-kohut",
+   "thesis": "Dzięki sprzedaży surowców i współpracy z Chinami Rosja przetrwa jeszcze przynajmniej kilka lat i będzie zdolna do kontynuowania agresywnych działań.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po ponad czterech i pół roku od tej wypowiedzi Rosja nadal prowadzi wojnę i w grudniu 2026 r. dokonywała dużych uderzeń na Ukrainę. Nadal zarabia na surowcach, których największym odbiorcą są Chiny.",
+   "outcomeDate": "2026-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "November 2026 — Monthly analysis of Russian fossil fuel exports and sanctions",
+     "url": "https://energyandcleanair.org/november-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/"
+    },
+    {
+     "title": "Ukraine hits Russia with hundreds of drones",
+     "url": "https://tribune.net.ph/2026/12/03/ukraine-hits-russia-with-hundreds-of-drones"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2022 r. po nałożeniu sankcji spodziewano się głębokiej recesji w Rosji, ale rzadko zakładano upadek państwa lub utratę zdolności do prowadzenia wojny w ciągu kilku lat.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2026 r. Rosja zarabiała na eksporcie paliw kopalnych 689 mln euro dziennie, a Chiny były największym nabywcą (8,4 mld euro w miesiącu).",
+      "data": "2026-12-11",
+      "url": "https://energyandcleanair.org/november-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/",
+      "title": "November 2026 — Monthly analysis of Russian fossil fuel exports and sanctions"
+     },
+     {
+      "fakt": "Na początku grudnia 2026 r. rosyjskie uderzenia zabiły co najmniej 24 osoby, w tym 10 w Kijowie i 6 w Charkowie.",
+      "data": "2026-12-04",
+      "url": "https://tribune.net.ph/2026/12/03/ukraine-hits-russia-with-hundreds-of-drones",
+      "title": "Ukraine hits Russia with hundreds of drones"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał sprzedaż surowców i współpracę z Chinami; Chiny pozostają największym odbiorcą rosyjskich paliw."
+    }
+   }
+  },
+  "aku-koszty-sankcji-na-zachodzie-beda-rosly": {
+   "person": "andrzej-kohut",
+   "thesis": "Społeczne i gospodarcze koszty sankcji i wojny będą na Zachodzie rosły i będą coraz bardziej widoczne.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po wypowiedzi koszty na Zachodzie wyraźnie wzrosły: inflacja w strefie euro doszła w październiku 2022 r. do rekordowych 10,6%, a ceny energii były o 41,5% wyższe niż rok wcześniej.",
+   "outcomeDate": "2022-10",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Euro zone Oct y/y inflation revised marginally lower, still record high",
+     "url": "https://www.euronews.com/2022/11/18/eurozone-economy-inflation"
+    }
+   ],
+   "prior": 0.94,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2022 r. inflacja już szybko rosła, a ekonomiści powszechnie spodziewali się dalszego wzrostu cen energii.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W październiku 2022 r. inflacja w strefie euro wyniosła rekordowe 10,6% rok do roku, a energia zdrożała o 41,5%.",
+      "data": "2022-11-18",
+      "url": "https://www.euronews.com/2022/11/18/eurozone-economy-inflation",
+      "title": "Euro zone Oct y/y inflation revised marginally lower, still record high"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-dalsze-podwyzki-stop-w-usa": {
+   "person": "andrzej-kohut",
+   "thesis": "W Stanach Zjednoczonych nastąpią dalsze podwyżki stóp procentowych po pierwszej, minimalnej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po pierwszej podwyżce z marca 2022 r. Fed podnosił stopy dalej, aż w lipcu 2023 r. osiągnęły przedział 5,25–5,5%. Była to łącznie jedenasta podwyżka w tym cyklu.",
+   "outcomeDate": "2023-07-26",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Fed approves hike that takes interest rates to highest level in more than 22 years",
+     "url": "https://www.cnbc.com/2023/07/26/fed-meeting-july-2023-.html"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2022 r. Fed po pierwszej podwyżce sam zapowiadał następne, a inflacja była najwyższa od czterech dekad.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "26 lipca 2023 r. Fed po raz jedenasty od marca 2022 r. podniósł stopy, do przedziału 5,25–5,5%.",
+      "data": "2023-07-26",
+      "url": "https://www.cnbc.com/2023/07/26/fed-meeting-july-2023-.html",
+      "title": "Fed approves hike that takes interest rates to highest level in more than 22 years"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wiązał podwyżki z rekordowo wysoką inflacją, która w czerwcu 2022 r. sięgnęła 9,1%."
+    }
+   }
+  },
+  "aku-poglebienie-kryzysu-gospodarczego-w-usa": {
+   "person": "andrzej-kohut",
+   "thesis": "Wojna i sankcje pogłębią kryzys gospodarczy w USA, którego skutki będą odczuwalne przez kilka lat.",
+   "outcome": "chybiona",
+   "outcomeNote": "Inflacja rosła jeszcze przez kilka miesięcy, do 9,1% w czerwcu 2022 r., ale rok później wynosiła już 3%. Gospodarka urosła o 2,9% w 2023 r. i 2,8% w 2024 r., więc kryzys się nie pogłębiał.",
+   "outcomeDate": "2023",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Consumer prices up 9.1 percent over the year ended June 2022, largest increase in 40 years",
+     "url": "https://www.bls.gov/opub/ted/2022/consumer-prices-up-9-1-percent-over-the-year-ended-june-2022-largest-increase-in-40-years.htm"
+    },
+    {
+     "title": "Consumer prices up 3.0 percent over the year ended June 2023",
+     "url": "https://www.bls.gov/opub/ted/2023/consumer-prices-up-3-0-percent-over-the-year-ended-june-2023.htm"
+    },
+    {
+     "title": "Gross Domestic Product, 4th Quarter and Year 2024 (Advance Estimate)",
+     "url": "https://www.bea.gov/news/2025/gross-domestic-product-4th-quarter-and-year-2024-advance-estimate"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2022 r. inflacja w USA była najwyższa od około 40 lat, Fed zaczynał podnosić stopy i coraz częściej mówiono o ryzyku recesji, choć rynek pracy był bardzo mocny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Inflacja CPI w USA wyniosła 9,1% w ciągu 12 miesięcy do czerwca 2022 r.",
+      "data": "2022-07-18",
+      "url": "https://www.bls.gov/opub/ted/2022/consumer-prices-up-9-1-percent-over-the-year-ended-june-2022-largest-increase-in-40-years.htm",
+      "title": "Consumer prices up 9.1 percent over the year ended June 2022, largest increase in 40 years"
+     },
+     {
+      "fakt": "Inflacja CPI spadła do 3,0% w ciągu 12 miesięcy do czerwca 2023 r.",
+      "data": "2023-07-17",
+      "url": "https://www.bls.gov/opub/ted/2023/consumer-prices-up-3-0-percent-over-the-year-ended-june-2023.htm",
+      "title": "Consumer prices up 3.0 percent over the year ended June 2023"
+     },
+     {
+      "fakt": "Realny PKB USA wzrósł o 2,9% w 2023 r. i o 2,8% w 2024 r.",
+      "data": "2025",
+      "url": "https://www.bea.gov/news/2025/gross-domestic-product-4th-quarter-and-year-2024-advance-estimate",
+      "title": "Gross Domestic Product, 4th Quarter and Year 2024 (Advance Estimate)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał wojnę i sankcje jako dokładające się do wcześniejszych problemów; inflacja energii faktycznie skoczyła, ale nie przerodziło się to w pogłębiający się kryzys."
+    }
+   }
+  },
+  "aku-trudne-wybory-demokratow-w-2022": {
+   "person": "andrzej-kohut",
+   "thesis": "W wyborach do Kongresu w 2022 r. demokraci będą mieli pod górkę i trudno im o dobre wiadomości.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "8 listopada 2022 r. demokraci stracili Izbę Reprezentantów (republikanie 222, demokraci 213). Strata była jednak niewielka, bo 9 mandatów netto, a w Senacie zyskali jedno miejsce i zdobyli netto dwa stanowiska gubernatorów.",
+   "outcomeDate": "2022-11-08",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "2022 United States elections",
+     "url": "https://en.wikipedia.org/wiki/2022_United_States_elections"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2022 r. poparcie Bidena było niskie, inflacja wysoka, a partia prezydenta zwykle traci w wyborach połówkowych; powszechnie oczekiwano wyraźnych zysków republikanów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Republikanie przejęli Izbę (222–213, +9 netto), a demokraci utrzymali Senat (+1) i zyskali netto dwa stanowiska gubernatorów.",
+      "data": "2022-11-08",
+      "url": "https://en.wikipedia.org/wiki/2022_United_States_elections",
+      "title": "2022 United States elections"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał złą sytuację gospodarczą i czynniki strukturalne; Izbę demokraci stracili, lecz wynik w Senacie pokazuje, że nie przełożyło się to na wyraźną porażkę."
+    }
+   }
+  },
+  "aku-biden-wystartuje-w-2024-roku": {
+   "person": "andrzej-kohut",
+   "thesis": "Joe Biden prawdopodobnie będzie startował w wyborach prezydenckich w 2024 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Biden ogłosił start 25 kwietnia 2023 r. i prowadził kampanię, zdobywając w prawyborach zdecydowaną większość delegatów. 21 lipca 2024 r. wycofał się z wyścigu, więc na karcie w listopadzie nie było jego nazwiska.",
+   "outcomeDate": "2023-04-25",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Biden officially kicks off 2024 reelection bid",
+     "url": "https://www.pbs.org/newshour/politics/biden-officially-kicks-off-2024-reelection-bid"
+    },
+    {
+     "title": "Biden ends his 2024 reelection bid and endorses Harris as his replacement to lead the ticket",
+     "url": "https://www.pbs.org/newshour/politics/biden-ends-his-2024-reelection-bid-after-weeks-of-pressure-from-democrats-to-drop-out"
+    }
+   ],
+   "prior": 0.83,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2022 r. Biden i Biały Dom deklarowali zamiar ponownego startu, choć jego wiek i słabe notowania budziły wątpliwości.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Biden ogłosił 25 kwietnia 2023 r., że ubiega się o reelekcję.",
+      "data": "2023-04-25",
+      "url": "https://www.pbs.org/newshour/politics/biden-officially-kicks-off-2024-reelection-bid",
+      "title": "Biden officially kicks off 2024 reelection bid"
+     },
+     {
+      "fakt": "21 lipca 2024 r. Biden, mając zdecydowaną większość delegatów, zrezygnował i poparł Kamalę Harris.",
+      "data": "2024-07-21",
+      "url": "https://www.pbs.org/newshour/politics/biden-ends-his-2024-reelection-bid-after-weeks-of-pressure-from-democrats-to-drop-out",
+      "title": "Biden ends his 2024 reelection bid and endorses Harris as his replacement to lead the ticket"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-stale-wojska-usa-w-polsce": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli Rosja będzie dalej eskalować, Stany Zjednoczone na pewno zdecydują się na stałą obecność swoich wojsk w Polsce.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja prowadziła wojnę dalej, a 29 czerwca 2022 r. na szczycie w Madrycie USA ogłosiły utworzenie w Polsce stałego wysuniętego dowództwa V Korpusu, czyli pierwszą stałą obecność swoich wojsk w Polsce. Jednostki bojowe nadal jednak przebywają w kraju rotacyjnie.",
+   "outcomeDate": "2022-06-29",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "FACT SHEET: The 2022 NATO Summit in Madrid",
+     "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/06/29/fact-sheet-the-2022-nato-summit-in-madrid/"
+    },
+    {
+     "title": "Trump touts plan for new Poland base as Pentagon weighs Europe troop cuts",
+     "url": "https://www.stripes.com/theaters/europe/2026-09-18/trump-poland-base-europe-troop-cuts-22887147.html"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2022 r. liczba żołnierzy USA w Polsce wzrosła do ponad 10 tysięcy, ale rotacyjnie, a stałe stacjonowanie wciąż uchodziło za ograniczone ustaleniami NATO z Rosją z 1997 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA ogłosiły utworzenie w Polsce stałego wysuniętego stanowiska dowodzenia V Korpusu.",
+      "data": "2022-06-29",
+      "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/06/29/fact-sheet-the-2022-nato-summit-in-madrid/",
+      "title": "FACT SHEET: The 2022 NATO Summit in Madrid"
+     },
+     {
+      "fakt": "USA mają w Poznaniu niewielki stały garnizon; o nowej stałej bazie trwały jeszcze rozmowy.",
+      "data": "2026-09-18",
+      "url": "https://www.stripes.com/theaters/europe/2026-09-18/trump-poland-base-europe-troop-cuts-22887147.html",
+      "title": "Trump touts plan for new Poland base as Pentagon weighs Europe troop cuts"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wiązał taką decyzję z dalszą eskalacją Rosji i przełamaniem wcześniejszych ograniczeń w NATO; po kontynuacji wojny USA ogłosiły stałe dowództwo."
+    }
+   }
+  },
+  "aku-bez-porazki-rosji-brak-procesu-w-hadze": {
+   "person": "andrzej-kohut",
+   "thesis": "Bez porażki Rosji na ogromną skalę (lub wewnętrznej zmiany politycznej) żaden rosyjski polityk, z prezydentem włącznie, nie stanie przed trybunałem w Hadze.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Rosja nie poniosła porażki na taką skalę i żaden jej polityk nie stanął przed trybunałem, mimo nakazu aresztowania Putina. We wrześniu 2024 r. Mongolia, państwo uznające trybunał, przyjęła Putina i go nie zatrzymała, a w grudniu 2026 r. nadal rządził on Rosją.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Mongolia failed to cooperate in Putin arrest: ICC",
+     "url": "https://www.dawn.com/news/1867390"
+    },
+    {
+     "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+     "url": "https://www.stlpr.org/npr/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2022 r., po ujawnieniu zbrodni w Buczy, szeroko mówiono o rozliczeniu Rosji, ale powszechnie wskazywano, że bez zmiany władzy postawienie jej przywódców przed sądem jest mało realne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Trybunał stwierdził, że Mongolia nie wykonała nakazu i nie zatrzymała Putina podczas wizyty we wrześniu 2024 r.",
+      "data": "2024-10-24",
+      "url": "https://www.dawn.com/news/1867390",
+      "title": "Mongolia failed to cooperate in Putin arrest: ICC"
+     },
+     {
+      "fakt": "Putin nadal jest prezydentem Rosji, a wojna trwa w sytuacji bliskiej impasu, bez klęski Rosji.",
+      "data": "2026-12-10",
+      "url": "https://www.stlpr.org/npr/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
+      "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że potrzebna byłaby klęska lub zmiana władzy w Rosji; bez nich nawet państwo uznające trybunał nie zatrzymało Putina."
+    }
+   }
+  },
+  "aku-waltz-ostrozny-w-wysylaniu-wojsk": {
+   "person": "andrzej-kohut",
+   "thesis": "Michael Waltz jako doradca ds. bezpieczeństwa będzie bardzo ostrożny w wysyłaniu amerykańskich wojsk w odległe rejony świata.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Waltz był doradcą tylko do 1 maja 2025 r., po czym Trump przesunął go na ambasadora przy ONZ. W tym krótkim czasie USA bombardowały Hutich i przerzuciły bombowce w rejon Oceanu Indyjskiego, ale nie zapadła decyzja o dużym wysłaniu wojsk, po której dałoby się ocenić jego ostrożność.",
+   "outcomeDate": "2025-05-01",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "What led to Mike Waltz’s ouster as Trump’s national security adviser?",
+     "url": "https://www.aljazeera.com/news/2025/5/4/what-led-to-mike-waltzs-ouster-as-trumps-national-security-adviser"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W listopadzie 2024 r. Waltz był znany jako jastrząb wobec Chin i Iranu, choć Trump zapowiadał ograniczanie zaangażowania wojskowego.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Trump usunął Waltza ze stanowiska na początku maja 2025 r.; prasa pisała m.in. o jego zbyt jastrzębim podejściu do Iranu.",
+      "data": "2025-05",
+      "url": "https://www.aljazeera.com/news/2025/5/4/what-led-to-mike-waltzs-ouster-as-trumps-national-security-adviser",
+      "title": "What led to Mike Waltz’s ouster as Trump’s national security adviser?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-klin-usa-miedzy-rosje-i-chiny-zawiedzie": {
+   "person": "andrzej-kohut",
+   "thesis": "Ewentualna amerykańska próba wbicia klina między Rosję a Chiny się nie powiedzie.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. Rosja i Chiny się nie rozeszły. W maju 2026 r., kilka dni po wizycie Trumpa w Chinach, Putin i Xi spotkali się w Pekinie, uzgodnili przedłużenie traktatu o przyjaźni i nadzorowali podpisanie ponad 40 porozumień.",
+   "outcomeDate": "2026-05-20",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Putin and Xi hail their friendship and growing energy trade at their meeting in Beijing",
+     "url": "https://www.pbs.org/newshour/world/putin-and-xi-hail-their-friendship-and-growing-energy-trade-at-their-meeting-in-beijing"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2025 r. Waszyngton otwierał rozmowy z Moskwą, a większość ekspertów uważała oderwanie Rosji od Chin za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "20 maja 2026 r. Xi i Putin w Pekinie uzgodnili przedłużenie traktatu o przyjaźni z 2001 r. i nadzorowali podpisanie ponad 40 porozumień; handel dwustronny w 2025 r. wyniósł ok. 228 mld dolarów.",
+      "data": "2026-05-20",
+      "url": "https://www.pbs.org/newshour/world/putin-and-xi-hail-their-friendship-and-growing-energy-trade-at-their-meeting-in-beijing",
+      "title": "Putin and Xi hail their friendship and growing energy trade at their meeting in Beijing"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-pokoj-bez-ukrainy-i-europy-zawiedzie": {
+   "person": "andrzej-kohut",
+   "thesis": "Porozumienie pokojowe ustalane wyłącznie przez USA i Rosję, bez Ukrainy i Europy, nie powiedzie się.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Próby ułożenia pokoju głównie między Waszyngtonem a Moskwą nie dały porozumienia. Plan z listopada 2025 r., przygotowany przy ograniczonym udziale Ukrainy i z pominięciem Europy, po sprzeciwie Kijowa i UE przerobiono, a w grudniu 2026 r. wojna nadal trwała.",
+   "outcomeDate": "2025-11-26",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia-Ukraine ‘peace plan’: What’s the latest version after US-Kyiv talks?",
+     "url": "https://aljazeera.com/news/2025/11/26/russia-ukraine-peace-plan-whats-the-latest-version-after-us-kyiv-talks"
+    },
+    {
+     "title": "Kushner says ‘considerable’ work left to end Ukraine war",
+     "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2025 r. USA i Rosja rozpoczęły rozmowy w Rijadzie bez Ukrainy i Europy, co Kijów i stolice europejskie otwarcie odrzucały.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "28-punktowy plan, powstały przy ograniczonym udziale Ukrainy i z pominięciem Europejczyków, przerobiono po rozmowach w Genewie na 19-punktowy; Rosja go formalnie nie przyjęła.",
+      "data": "2025-11-26",
+      "url": "https://aljazeera.com/news/2025/11/26/russia-ukraine-peace-plan-whats-the-latest-version-after-us-kyiv-talks",
+      "title": "Russia-Ukraine ‘peace plan’: What’s the latest version after US-Kyiv talks?"
+     },
+     {
+      "fakt": "Do grudnia 2026 r. nie osiągnięto porozumienia kończącego wojnę.",
+      "data": "2026-12-11",
+      "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war",
+      "title": "Kushner says ‘considerable’ work left to end Ukraine war"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na pominięcie Ukrainy i Europy oraz brak skłonności Rosji do ustępstw; sprzeciw Kijowa i UE zmienił plan, a Rosja nie przyjęła nowej wersji."
+    }
+   }
+  },
+  "aku-usa-odkryja-brak-ustepstw-rosji": {
+   "person": "andrzej-kohut",
+   "thesis": "Stany Zjednoczone wkrótce przekonają się, że Rosja nie jest skłonna do ustępstw w negocjacjach.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "18 marca 2025 roku Putin nie zgodził się na proponowane przez USA 30-dniowe pełne zawieszenie broni. W październiku 2025 roku USA nałożyły sankcje na Rosnieft i Łukoil, tłumacząc to brakiem poważnego zaangażowania Rosji w proces pokojowy.",
+   "outcomeDate": "2025-03-18",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia Agrees to Halt Attacks on Energy Infrastructure, But Broader Ceasefire Talks Stall",
+     "url": "https://www.themoscowtimes.com/2025/03/18/russia-agrees-to-halt-attacks-on-energy-infrastructure-but-broader-ceasefire-talks-stall-a88406"
+    },
+    {
+     "title": "Trump hits Russia’s oil giants with sanctions, EU bans Russian LNG",
+     "url": "https://www.aljazeera.com/news/2025/10/23/trump-hits-russias-oil-giants-with-sanctions-eu-bans-Russian-lng"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2025 roku ruszyły rozmowy USA–Rosja w Rijadzie; administracja Trumpa liczyła na szybkie porozumienie, a wielu ekspertów ostrzegało, że Moskwa trzyma się maksymalistycznych żądań.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Putin nie zgodził się na amerykańską propozycję 30-dniowego zawieszenia broni na całym froncie, przystając jedynie na wstrzymanie ataków na infrastrukturę energetyczną.",
+      "data": "2025-03-18",
+      "url": "https://www.themoscowtimes.com/2025/03/18/russia-agrees-to-halt-attacks-on-energy-infrastructure-but-broader-ceasefire-talks-stall-a88406",
+      "title": "Russia Agrees to Halt Attacks on Energy Infrastructure, But Broader Ceasefire Talks Stall"
+     },
+     {
+      "fakt": "22 października 2025 roku USA objęły sankcjami Rosnieft i Łukoil, wskazując na odmowę Putina zakończenia wojny.",
+      "data": "2025-10-23",
+      "url": "https://www.aljazeera.com/news/2025/10/23/trump-hits-russias-oil-giants-with-sanctions-eu-bans-Russian-lng",
+      "title": "Trump hits Russia’s oil giants with sanctions, EU bans Russian LNG"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał, że Rosja nie jest nastrojona do ustępstw, i rzeczywiście odmawiała pełnego zawieszenia broni."
+    }
+   }
+  },
+  "aku-negocjacje-usa-rosja-ze-zwrotami": {
+   "person": "andrzej-kohut",
+   "thesis": "Negocjacje USA–Rosja o zakończeniu wojny nie będą przebiegać gładko i w najbliższych tygodniach i miesiącach napotkają zwroty.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rozmowy pełne były zwrotów: 28 lutego 2025 r. doszło do kłótni Trumpa z Zełenskim w Gabinecie Owalnym, w marcu i kwietniu Rosja obwarowała warunkami propozycję zawieszenia broni, a Trump groził jej sankcjami. Szczyt na Alasce w sierpniu nie przyniósł przełomu.",
+   "outcomeDate": "2025-05",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Trump's war mediation: 8 months of shifting between Ukraine, Russia",
+     "url": "https://kyivindependent.com/trumps-war-mediation-circle-8-months-of-shifting-between-ukraine-russia"
+    },
+    {
+     "title": "Trump's war mediation: 8 months of shifting between Ukraine, Russia",
+     "url": "https://kyivindependent.com/trumps-war-mediation-circle-8-months-of-shifting-between-ukraine-russia"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po spotkaniu w Rijadzie 18 lutego 2025 r. większość obserwatorów spodziewała się trudnych rozmów przy rozbieżnych żądaniach Rosji i Ukrainy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "28 lutego 2025 r. spotkanie Trumpa z Zełenskim w Białym Domu skończyło się kłótnią.",
+      "data": "2025-02-28",
+      "url": "https://kyivindependent.com/trumps-war-mediation-circle-8-months-of-shifting-between-ukraine-russia",
+      "title": "Trump's war mediation: 8 months of shifting between Ukraine, Russia"
+     },
+     {
+      "fakt": "Do 1 kwietnia 2025 r. Rosja oświadczyła, że nie może przyjąć propozycji USA w obecnym kształcie, a 30 marca Trump mówił, że jest wściekły na Putina, i groził cłami wtórnymi na rosyjską ropę.",
+      "data": "2025-04-01",
+      "url": "https://kyivindependent.com/trumps-war-mediation-circle-8-months-of-shifting-between-ukraine-russia",
+      "title": "Trump's war mediation: 8 months of shifting between Ukraine, Russia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na brak gotowości Rosji do ustępstw i pomijanie Ukrainy oraz Europy, co rzeczywiście wywoływało kolejne kryzysy."
+    }
+   }
+  },
+  "aku-pat-shutdownu-moze-sie-wkrotce-skonczyc": {
+   "person": "andrzej-kohut",
+   "thesis": "Koszty uporu w sprawie shutdownu będą dla obu stron szybko rosły, więc pat może się wkrótce skończyć.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Shutdown zakończył się 12 listopada 2025 r., dziewięć dni po prognozie: Trump podpisał ustawę po 43 dniach przerwy w finansowaniu rządu, bez rozstrzygnięcia sporu o dopłaty do ubezpieczeń.",
+   "outcomeDate": "2025-11-12",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump signs government funding bill, ending record 43-day shutdown",
+     "url": "https://www.pbs.org/newshour/politics/trump-signs-government-funding-bill-ending-record-43-day-shutdown"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "3 listopada 2025 r. shutdown trwał ponad miesiąc, zbliżał się do rekordu i powszechnie spodziewano się rozwiązania w listopadzie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "12 listopada 2025 r. Trump podpisał ustawę kończącą rekordowy 43-dniowy shutdown; Izba przyjęła ją 222–209.",
+      "data": "2025-11-13",
+      "url": "https://www.pbs.org/newshour/politics/trump-signs-government-funding-bill-ending-record-43-day-shutdown",
+      "title": "Trump signs government funding bill, ending record 43-day shutdown"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał rosnące koszty dla obu stron; shutdown zakończyło porozumienie bez dopłat, o które walczyli Demokraci."
+    }
+   }
+  },
+  "aku-zolnierze-bez-wyplat-przez-shutdown": {
+   "person": "andrzej-kohut",
+   "thesis": "Wkrótce, z powodu shutdownu, 1,3 mln żołnierzy i ponad 700 tys. gwardzistów w USA pozostanie bez wynagrodzenia.",
+   "outcome": "chybiona",
+   "outcomeNote": "Żołd wypłacono 15 i 31 października 2025 r. z przesuniętych funduszy. Shutdown zakończył się 12 listopada, przed kolejnym terminem wypłaty, więc zapowiadana utrata wynagrodzeń nie nastąpiła.",
+   "outcomeDate": "2025-11-12",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Troops have been paid again, but what comes next?",
+     "url": "https://www.militarytimes.com/pay-benefits/mil-money/2025/10/31/troops-have-been-paid-again-but-what-comes-next/"
+    },
+    {
+     "title": "Record Government Shutdown Ends, Pentagon Employees to Return",
+     "url": "https://www.airandspaceforces.com/house-record-government-shutdow-pentagon-employees-to-return/"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku listopada 2025 r. shutdown trwał ponad miesiąc, a sekretarz skarbu ostrzegał, że wypłaty 15 listopada może nie być; jednocześnie administracja dwa razy znalazła pieniądze i oczekiwano rychłego porozumienia w Senacie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "31 października 2025 r. żołnierze dostali wypłatę dzięki przesunięciu 5,3 mld dolarów z innych pozycji.",
+      "data": "2025-10-31",
+      "url": "https://www.militarytimes.com/pay-benefits/mil-money/2025/10/31/troops-have-been-paid-again-but-what-comes-next/",
+      "title": "Troops have been paid again, but what comes next?"
+     },
+     {
+      "fakt": "Trump podpisał 12 listopada 2025 r. ustawę kończącą shutdown; wcześniej Pentagon znajdował pieniądze na żołd, a ustawa gwarantuje wypłatę dla wojska przy wypłacie 14 listopada.",
+      "data": "2025-11-12",
+      "url": "https://www.airandspaceforces.com/house-record-government-shutdow-pentagon-employees-to-return/",
+      "title": "Record Government Shutdown Ends, Pentagon Employees to Return"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał przesunięcia funduszy za rozwiązanie zbyt krótkotrwałe, a wystarczyły one do końca shutdownu."
+    }
+   }
+  },
+  "aku-snap-z-opoznieniem-i-w-mniejszej-kwocie": {
+   "person": "andrzej-kohut",
+   "thesis": "Nawet jeśli administracja USA ulegnie sądom, listopadowe świadczenia SNAP dotrą do beneficjentów z opóźnieniem i w mniejszej kwocie.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Wypłaty się opóźniły: przed końcem paraliżu rządu 12 listopada 2025 r. około dwóch trzecich stanów wydało tylko część listopadowych świadczeń albo nic. Część stanów wypłaciła jednak pełne kwoty, a po zakończeniu paraliżu brakujące pieniądze zaczęto dopłacać.",
+   "outcomeDate": "2025-11",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "As shutdown ends, states scramble to send SNAP benefits to millions",
+     "url": "https://www.pbs.org/newshour/nation/as-shutdown-ends-states-scramble-to-send-snap-benefits-to-millions"
+    },
+    {
+     "title": "2025 United States federal government shutdown",
+     "url": "https://en.wikipedia.org/wiki/2025_United_States_federal_government_shutdown"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku listopada 2025 r. sądy nakazały użyć funduszu awaryjnego, który nie pokrywał pełnych miesięcznych kosztów, a paraliż rządu trwał bez widocznego końca.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Przed końcem paraliżu rządu około dwóch trzecich stanów wydało tylko częściowe listopadowe świadczenia lub żadnych; potem zaczęto wypłacać pełne.",
+      "data": "2025-11-13",
+      "url": "https://www.pbs.org/newshour/nation/as-shutdown-ends-states-scramble-to-send-snap-benefits-to-millions",
+      "title": "As shutdown ends, states scramble to send SNAP benefits to millions"
+     },
+     {
+      "fakt": "Co najmniej dziewięć stanów wypłaciło pełne listopadowe świadczenia; paraliż skończył się 12 listopada ustawą finansującą SNAP do września 2026 r.",
+      "data": "2025-11-12",
+      "url": "https://en.wikipedia.org/wiki/2025_United_States_federal_government_shutdown",
+      "title": "2025 United States federal government shutdown"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Fundusz awaryjny rzeczywiście nie wystarczał na pełne wypłaty, ale lukę zamknęło później zakończenie paraliżu rządu."
+    }
+   }
+  },
+  "aku-wstrzymanie-pomocy-zywnosciowej-uderzy-w-obie-partie": {
+   "person": "andrzej-kohut",
+   "thesis": "Wstrzymanie pomocy żywnościowej SNAP będzie bolesne dla wyborców obu partii.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W listopadzie 2025 roku wypłaty SNAP, z których korzysta prawie 42 mln osób, opóźniły się i były początkowo częściowe. Dotknęło to także stany republikańskie, np. Teksas, gdzie z programu korzysta około 3,5 mln osób, a część wypłat ruszyła dopiero 10 listopada i sięgała najwyżej 65 procent.",
+   "outcomeDate": "2025-11-10",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump administration says SNAP will be partially funded in November",
+     "url": "https://www.pbs.org/newshour/politics/trump-administration-says-snap-will-be-partially-funded-in-november"
+    },
+    {
+     "title": "Texans have started to receive partial SNAP payments",
+     "url": "https://www.texastribune.org/2025/11/10/texas-snap-food-stamp-payment-november-start"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku listopada 2025 roku trwał rekordowy shutdown, sądy nakazały sięgnąć po fundusz awaryjny, który nie wystarczał na pełne wypłaty; z SNAP korzystają ludzie w stanach obu partii.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wypłaty SNAP za listopad 2025 roku opóźniły się dla milionów osób; program obejmuje prawie 42 mln ludzi.",
+      "data": "2025-11-03",
+      "url": "https://www.pbs.org/newshour/politics/trump-administration-says-snap-will-be-partially-funded-in-november",
+      "title": "Trump administration says SNAP will be partially funded in November"
+     },
+     {
+      "fakt": "W Teksasie, gdzie z SNAP korzysta około 3,5 mln osób, listopadowe świadczenia były wstrzymane ponad tydzień, a częściowe wypłaty (do 65 procent) ruszyły 10 listopada.",
+      "data": "2025-11-10",
+      "url": "https://www.texastribune.org/2025/11/10/texas-snap-food-stamp-payment-november-start",
+      "title": "Texans have started to receive partial SNAP payments"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że fundusz awaryjny nie pokryje listopadowych wypłat, i wypłaty rzeczywiście były częściowe i spóźnione."
+    }
+   }
+  },
+  "aku-rozporzadzenia-trumpa-zaskarzone-lub-oprotestowane": {
+   "person": "andrzej-kohut",
+   "thesis": "Część rozporządzeń wykonawczych Trumpa z dnia inauguracji zostanie zakwestionowana przed sądami w USA lub spotka się z protestami innych państw.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Panama zaprotestowała w ONZ przeciw słowom Trumpa o kanale, a 3 lutego 2025 roku organizacje praw imigrantów zaskarżyły proklamację z 20 stycznia zamykającą dostęp do azylu na granicy.",
+   "outcomeDate": "2025-02-03",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Immigrants’ Rights Advocates Sue Trump Administration Over Efforts to Completely Shut Down Asylum at the Border",
+     "url": "https://www.aclu.org/press-releases/immigrants-rights-advocates-sue-trump-administration-over-efforts-to-completely-shut-down-asylum-at-the-border"
+    },
+    {
+     "title": "At UN, Panama reminds Trump he should not be threatening force",
+     "url": "https://www.yahoo.com/news/un-panama-reminds-trump-not-180040689.html"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "W dniu wypowiedzi ponad dwadzieścia stanów już zaskarżyło rozporządzenie o obywatelstwie z urodzenia, więc dalsze pozwy były niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "3 lutego 2025 roku organizacje praw imigrantów pozwały administrację Trumpa za zamknięcie dostępu do azylu na granicy.",
+      "data": "2025-02-03",
+      "url": "https://www.aclu.org/press-releases/immigrants-rights-advocates-sue-trump-administration-over-efforts-to-completely-shut-down-asylum-at-the-border",
+      "title": "Immigrants’ Rights Advocates Sue Trump Administration Over Efforts to Completely Shut Down Asylum at the Border"
+     },
+     {
+      "fakt": "Panama w liście do ONZ przypomniała Trumpowi, że nie powinien grozić użyciem siły w sprawie kanału.",
+      "data": "2025-01-21",
+      "url": "https://www.yahoo.com/news/un-panama-reminds-trump-not-180040689.html",
+      "title": "At UN, Panama reminds Trump he should not be threatening force"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na sprzeczność części decyzji z konstytucją i sprzeciw innych państw, co potwierdziły pozwy i protesty."
+    }
+   }
+  },
+  "aku-trump-poprowadzi-cla-bez-kongresu": {
+   "person": "andrzej-kohut",
+   "thesis": "Nawet bez upoważnienia i zatwierdzenia ceł przez Kongres Trump będzie mógł prowadzić własną politykę celną.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Trump nakładał cła bez nowej zgody Kongresu. Gdy w lutym 2026 r. Sąd Najwyższy zakwestionował cła oparte na ustawie o stanach nadzwyczajnych, tego samego dnia sięgnął po inny przepis (10% od 24 lutego), a od 24 lipca 2026 r. wprowadził cła z sekcji 301 wobec 60 partnerów.",
+   "outcomeDate": "2026-07-24",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "The Supreme Court Clipped Trump's Tariff Powers—and Opened New Trade Battles",
+     "url": "https://www.cfr.org/articles/the-supreme-court-clipped-trumps-tariff-powers-and-opened-new-trade-battle-fronts"
+    },
+    {
+     "title": "US Administration Rebuilds Global Tariff Program Under Section 301",
+     "url": "https://www.morganlewis.com/pubs/2026/07/us-administration-rebuilds-global-tariff-program-under-section-301"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2024 r. było powszechnie wiadomo, że ustawy z 1962 i 1974 r. dają prezydentowi szerokie uprawnienia celne, z których Trump korzystał w pierwszej kadencji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wyroku Sądu Najwyższego administracja 20 lutego 2026 r. nałożyła na podstawie sekcji 122 cło 10% od 24 lutego na 150 dni; cła z sekcji 232 i 301 pozostały w mocy.",
+      "data": "2026-02-20",
+      "url": "https://www.cfr.org/articles/the-supreme-court-clipped-trumps-tariff-powers-and-opened-new-trade-battle-fronts",
+      "title": "The Supreme Court Clipped Trump's Tariff Powers—and Opened New Trade Battles"
+     },
+     {
+      "fakt": "Od 24 lipca 2026 r. obowiązują cła z sekcji 301 na import z 60 partnerów handlowych, obejmujących ok. 99,4% importu USA (z wyjątkami).",
+      "data": "2026-07-24",
+      "url": "https://www.morganlewis.com/pubs/2026/07/us-administration-rebuilds-global-tariff-program-under-section-301",
+      "title": "US Administration Rebuilds Global Tariff Program Under Section 301"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że prezydent może sam nakładać cła na podstawie przepisów o bezpieczeństwie i ochronie przemysłu; Trump korzystał z takich delegacji."
+    }
+   }
+  },
+  "aku-wymiana-hegsetha-oznacza-bitwe-w-senacie": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli administracja Trumpa zechce wymienić sekretarza obrony Hegsetha, będzie to oznaczać kolejną bitwę w Senacie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczyła tego, co stałoby się przy wymianie Pete’a Hegsetha. Do wymiany nie doszło: w listopadzie 2026 r. nadal kierował Pentagonem.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Hegseth meets interim leaders after Maduro's ouster",
+     "url": "https://jamaica-gleaner.com/article/world-news/20261119/hegseth-meets-interim-leaders-after-maduros-ouster"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2026 r. Pete Hegseth nadal był sekretarzem obrony i spotkał się w Caracas z tymczasowymi władzami Wenezueli.",
+      "data": "2026-11-19",
+      "url": "https://jamaica-gleaner.com/article/world-news/20261119/hegseth-meets-interim-leaders-after-maduros-ouster",
+      "title": "Hegseth meets interim leaders after Maduro's ouster"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-ciecia-muska-nie-zmniejsza-mocno-deficytu": {
+   "person": "andrzej-kohut",
+   "thesis": "Cięcia wydatków prowadzone przez Muska nie wystarczą do drastycznego zmniejszenia deficytu budżetowego USA.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Deficyt w roku budżetowym 2025 wyniósł 1,775 bln dolarów wobec 1,817 bln rok wcześniej, a w roku 2026 wzrósł do około 2 bln dolarów. Do drastycznego zmniejszenia nie doszło.",
+   "outcomeDate": "2026-10-16",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "US budget deficit dips in fiscal 2025 on boost from tariffs, education spending cuts",
+     "url": "https://finance.yahoo.com/news/us-budget-deficit-dips-fiscal-223036198.html"
+    },
+    {
+     "title": "Treasury Confirms $2 Trillion Deficit for Fiscal Year 2026",
+     "url": "https://www.crfb.org/press-releases/treasury-confirms-2-trillion-deficit-fiscal-year-2026"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2025 r. było już widać, że oszczędności DOGE są małe wobec deficytu rzędu 2 bln dolarów, a większość wydatków to świadczenia, obrona i odsetki.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Deficyt w roku budżetowym 2025 wyniósł 1,775 bln USD wobec 1,817 bln USD w 2024.",
+      "data": "2025-10-16",
+      "url": "https://finance.yahoo.com/news/us-budget-deficit-dips-fiscal-223036198.html",
+      "title": "US budget deficit dips in fiscal 2025 on boost from tariffs, education spending cuts"
+     },
+     {
+      "fakt": "Deficyt w roku budżetowym 2026 wyniósł około 2 bln USD.",
+      "data": "2026-10-16",
+      "url": "https://www.crfb.org/press-releases/treasury-confirms-2-trillion-deficit-fiscal-year-2026",
+      "title": "Treasury Confirms $2 Trillion Deficit for Fiscal Year 2026"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał same cięcia za zbyt małe wobec skali deficytu, a deficyt mimo nich pozostał ogromny."
+    }
+   }
+  },
+  "aku-automatyzacja-w-przemysle-przyspieszy": {
+   "person": "andrzej-kohut",
+   "thesis": "Automatyzacja w przemyśle, zwłaszcza w dobie sztucznej inteligencji, będzie przyspieszać.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W 2025 r. fabryki na świecie zainstalowały ponad 600 tys. nowych robotów przemysłowych, o 11% więcej niż rok wcześniej, a udział firm przemysłowych korzystających z AI w produkcji w latach 2023–2025 ponad się podwoił, choć nadal jest niewielki. Trend idzie w przewidzianą stronę, ale nie ma terminu, po którym można by go ostatecznie rozliczyć.",
+   "outcomeDate": "2026-09-24",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Five Million Robots now Operate in Factories Globally",
+     "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally/27154"
+    },
+    {
+     "title": "AI adoption in business grows steadily but unevenly",
+     "url": "https://www.minneapolisfed.org/article/2026/ai-adoption-in-business-grows-steadily-but-unevenly"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2025 r. po boomie na generatywną AI i zapowiedziach reindustrializacji w USA powszechnie oczekiwano dalszej automatyzacji fabryk.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. zainstalowano na świecie ponad 600 tys. robotów przemysłowych, o 11% więcej niż rok wcześniej; liczba pracujących robotów wzrosła o 9% do 5 mln.",
+      "data": "2026-09-24",
+      "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally/27154",
+      "title": "Five Million Robots now Operate in Factories Globally"
+     },
+     {
+      "fakt": "Wykorzystanie AI do wytwarzania towarów i usług w przemyśle USA w latach 2023–2025 ponad się podwoiło; w kwietniu 2026 r. AI używało ok. 12% firm przemysłowych.",
+      "data": "2026-05-29",
+      "url": "https://www.minneapolisfed.org/article/2026/ai-adoption-in-business-grows-steadily-but-unevenly",
+      "title": "AI adoption in business grows steadily but unevenly"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-biden-nadal-pokazuje-trumpa-jako-zagrozenie": {
+   "person": "andrzej-kohut",
+   "thesis": "Kampania Bidena nie zrezygnuje z przedstawiania Trumpa jako zagrożenia dla Ameryki.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Już 16 lipca 2024 roku, trzy dni po zamachu na Trumpa, Biden w przemówieniu w Las Vegas wznowił ataki i ostrzegał przed jego drugą kadencją. Kilka dni później Biden wycofał się z wyścigu.",
+   "outcomeDate": "2024-07-16",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "In NAACP speech, Biden denounces violence but resumes attacks on Trump",
+     "url": "https://www.aljazeera.com/news/2024/7/16/in-naacp-speech-biden-denounces-violence-but-resumes-attacks-on-trump"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po zamachu z 13 lipca 2024 roku kampania Bidena chwilowo złagodziła ton, ale cała jej strategia opierała się na przedstawianiu Trumpa jako zagrożenia dla demokracji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W przemówieniu na konwencji NAACP 16 lipca 2024 roku Biden potępił przemoc, ale wznowił ataki na Trumpa.",
+      "data": "2024-07-16",
+      "url": "https://www.aljazeera.com/news/2024/7/16/in-naacp-speech-biden-denounces-violence-but-resumes-attacks-on-trump",
+      "title": "In NAACP speech, Biden denounces violence but resumes attacks on Trump"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że kreowanie Trumpa na zagrożenie jest główną osią kampanii, i kampania do niego wróciła."
+    }
+   }
+  },
+  "aku-trump-nie-uniknie-negatywnej-kampanii": {
+   "person": "andrzej-kohut",
+   "thesis": "Trump nie będzie unikał ostrej, negatywnej kampanii.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Kampania Trumpa była ostra i negatywna. Według danych AdImpact przytaczanych we wrześniu 2024 r. wszystkie telewizyjne spoty jego sztabu i sprzymierzonych komitetów z badanego tygodnia atakowały Harris, a pod koniec września Trump na wiecach nazywał ją „upośledzoną umysłowo”.",
+   "outcomeDate": "2024-09-30",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "US election: Donald Trump’s campaign unleashes barrage of attack ads in fight against Kamala Harris",
+     "url": "https://thenightly.com.au/politics/world/us-election-donald-trumps-campaign-unleashes-barrage-of-attack-ads-in-fight-against-kamala-harris-c-15956299"
+    },
+    {
+     "title": "Trump escalates personal attacks on rival, calls Harris ‘mentally impaired’",
+     "url": "https://www.aljazeera.com/news/2024/9/30/trump-escalates-personal-attacks-on-rival-calls-harris-mentally-impaired"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lipcu 2024 r., tuż po zamachu, część komentatorów mówiła o możliwym złagodzeniu tonu, ale dotychczasowy styl Trumpa czynił to mało prawdopodobnym.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według AdImpact w tygodniu przed wiecem w Johnstown wszystkie spoty telewizyjne sztabu Trumpa i sprzymierzonych super PAC-ów atakowały Harris.",
+      "data": "2024-09-06",
+      "url": "https://thenightly.com.au/politics/world/us-election-donald-trumps-campaign-unleashes-barrage-of-attack-ads-in-fight-against-kamala-harris-c-15956299",
+      "title": "US election: Donald Trump’s campaign unleashes barrage of attack ads in fight against Kamala Harris"
+     },
+     {
+      "fakt": "Na wiecu w Erie pod koniec września 2024 r. Trump powtórzył, że Harris jest „upośledzona umysłowo”, i mówił, że powinna zostać postawiona w stan oskarżenia.",
+      "data": "2024-09-29",
+      "url": "https://www.aljazeera.com/news/2024/9/30/trump-escalates-personal-attacks-on-rival-calls-harris-mentally-impaired",
+      "title": "Trump escalates personal attacks on rival, calls Harris ‘mentally impaired’"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że ostry język jest dla Trumpa naturalny, i przebieg kampanii to potwierdził."
+    }
+   }
+  },
+  "aku-krytycy-bidena-ostrozniejsi-po-zamachu": {
+   "person": "andrzej-kohut",
+   "thesis": "Po zamachu na Trumpa krytycy Bidena w Partii Demokratycznej będą przed konwencją ostrożniej wzywać go do rezygnacji.",
+   "outcome": "chybiona",
+   "outcomeNote": "Już 17 lipca 2024 r. do rezygnacji Bidena wezwał Adam Schiff, a do 19 lipca takich demokratycznych kongresmenów było 35. 21 lipca Biden wycofał się z wyścigu.",
+   "outcomeDate": "2024-07-19",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Rep. Adam Schiff calls for Biden to step aside from reelection bid",
+     "url": "https://www.pbs.org/newshour/politics/rep-adam-schiff-calls-for-biden-to-step-aside-from-reelection-bid"
+    },
+    {
+     "title": "More than 35 congressional Democrats have now called on Biden to end his reelection bid",
+     "url": "https://www.yahoo.com/news/more-than-a-dozen-congressional-democrats-have-now-called-on-biden-to-end-his-reelection-bid-210907506.html"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "srednia",
+   "priorContext": "Po zamachu z 13 lipca 2024 r. wielu komentatorów uważało, że presja na Bidena przycichnie, choć obawy demokratów o jego szanse pozostały.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 lipca 2024 r. Adam Schiff publicznie wezwał Bidena do rezygnacji; przed nim zrobiło to prawie 20 demokratycznych kongresmenów.",
+      "data": "2024-07-17",
+      "url": "https://www.pbs.org/newshour/politics/rep-adam-schiff-calls-for-biden-to-step-aside-from-reelection-bid",
+      "title": "Rep. Adam Schiff calls for Biden to step aside from reelection bid"
+     },
+     {
+      "fakt": "Do 19 lipca 2024 r. wezwanie do rezygnacji ogłosiło już 35 demokratycznych kongresmenów.",
+      "data": "2024-07-19",
+      "url": "https://www.yahoo.com/news/more-than-a-dozen-congressional-democrats-have-now-called-on-biden-to-end-his-reelection-bid-210907506.html",
+      "title": "More than 35 congressional Democrats have now called on Biden to end his reelection bid"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał, że napięcie po zamachu powstrzyma krytyków, tymczasem przerwa trwała tylko kilka dni."
+    }
+   }
+  },
+  "aku-media-liberalne-wroca-do-walki-z-trumpem": {
+   "person": "andrzej-kohut",
+   "thesis": "Po okresie łagodniejszego tonu amerykańskie media liberalne wrócą przed wyborami 2024 r. do aktywnej walki z kandydaturą Trumpa.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przed wyborami liberalne redakcje otwarcie występowały przeciw Trumpowi: 30 września 2024 r. „New York Times” uznał go za moralnie niezdolnego do urzędu i poparł Kamalę Harris, podobnie zrobiło „The Atlantic”. Nie dotyczyło to wszystkich: część dużych gazet nie poparła nikogo.",
+   "outcomeDate": "2024-09-30",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "The \"patriotic choice\": New York Times endorses Kamala Harris",
+     "url": "https://salon.com/2024/09/30/the-patriotic-choice-new-york-times-endorses-kamala-harris"
+    },
+    {
+     "title": "Study finds media coverage of the 2024 presidential race favored political spectacle over substantive policy debates",
+     "url": "https://psypost.org/study-finds-media-coverage-of-the-2024-presidential-race-favored-political-spectacle-over-substantive-policy-debates"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lipcu 2024 r., po zamachu w Butler, media na krótko złagodziły ton; mało kto wątpił, że liberalne redakcje nadal będą przeciwne Trumpowi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 września 2024 r. redakcja „New York Timesa” poparła Harris i nazwała Trumpa moralnie niezdolnym do sprawowania urzędu.",
+      "data": "2024-09-30",
+      "url": "https://salon.com/2024/09/30/the-patriotic-choice-new-york-times-endorses-kamala-harris",
+      "title": "The \"patriotic choice\": New York Times endorses Kamala Harris"
+     },
+     {
+      "fakt": "Badanie pięciu dużych gazet pokazało, że relacje o Trumpie pozostawały negatywne przez większość kampanii.",
+      "data": "2026",
+      "url": "https://psypost.org/study-finds-media-coverage-of-the-2024-presidential-race-favored-political-spectacle-over-substantive-policy-debates",
+      "title": "Study finds media coverage of the 2024 presidential race favored political spectacle over substantive policy debates"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uzasadniał to wagą wyborów dla dziennikarzy po stronie liberalnej; fakty pokazują ostry ton, ale nie pozwalają zbadać motywów redakcji."
+    }
+   }
+  },
+  "aku-biden-zostanie-kandydatem-dopoki-wierzy-w-siebie": {
+   "person": "andrzej-kohut",
+   "thesis": "Dopóki Joe Biden będzie przekonany, że tylko on może pokonać Trumpa, pozostanie kandydatem demokratów w wyborach 2024 r.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Biden zrezygnował z kandydowania w lipcu 2024 r., tłumacząc to potrzebą zjednoczenia partii, a w styczniu 2025 r. mówił, że jego zdaniem mógł pokonać Trumpa. Nie da się ustalić, czy w chwili rezygnacji nadal uważał, że tylko on może to zrobić, więc nie wiadomo, czy warunek był spełniony.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Address to the Nation on the President's Decision Not To Seek Reelection",
+     "url": "https://www.govinfo.gov/content/pkg/DCPD-202400640/html/DCPD-202400640.htm"
+    },
+    {
+     "title": "Biden casts doubt on if he'd have the fitness to serve another four years",
+     "url": "https://www.pbs.org/newshour/amp/politics/biden-casts-doubt-on-if-hed-have-the-fitness-to-serve-another-four-years"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "Dzień po debacie z 27 czerwca 2024 r. trwały wezwania do wymiany kandydata, a sztab Bidena zapewniał, że nie zrezygnuje.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 lipca 2024 r. Biden wyjaśnił w orędziu rezygnację ze startu m.in. potrzebą zjednoczenia partii i ratowania demokracji.",
+      "data": "2024-07-24",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202400640/html/DCPD-202400640.htm",
+      "title": "Address to the Nation on the President's Decision Not To Seek Reelection"
+     },
+     {
+      "fakt": "W wywiadzie opisanym 8 stycznia 2025 r. Biden powiedział, że jego zdaniem mógł wygrać z Trumpem, powołując się na sondaże.",
+      "data": "2025-01-08",
+      "url": "https://www.pbs.org/newshour/amp/politics/biden-casts-doubt-on-if-hed-have-the-fitness-to-serve-another-four-years",
+      "title": "Biden casts doubt on if he'd have the fitness to serve another four years"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-pensylwanie-rozstrzygnie-mniej-niz-100-tysiecy": {
+   "person": "andrzej-kohut",
+   "thesis": "W Pensylwanii o wyniku wyborów prezydenckich 2024 r. zdecyduje mniej niż 100 tys. głosów.",
+   "outcome": "chybiona",
+   "outcomeNote": "Według certyfikowanych wyników Trump dostał w Pensylwanii 3 543 308 głosów, a Harris 3 423 042. Różnica wyniosła 120 266 głosów, czyli o jedną piątą więcej niż zapowiadany pułap.",
+   "outcomeDate": "2024-11-05",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Governor Shapiro Certifies 2024 Presidential Election Results",
+     "url": "https://www.pa.gov/agencies/dos/newsroom/governor-shapiro-certifies-2024-presidential-election-results"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2024 r. sondaże w Pensylwanii pokazywały niemal remis, a w 2016 i 2020 r. różnica była mniejsza niż 100 tys. głosów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Certyfikowane wyniki: Trump 3 543 308, Harris 3 423 042 głosów (różnica 120 266).",
+      "data": "2024-12-10",
+      "url": "https://www.pa.gov/agencies/dos/newsroom/governor-shapiro-certifies-2024-presidential-election-results",
+      "title": "Governor Shapiro Certifies 2024 Presidential Election Results"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-polonia-bez-zdecydowanej-wiekszosci-dla-kandydata": {
+   "person": "andrzej-kohut",
+   "thesis": "W wyborach prezydenckich 2024 r. żaden kandydat nie zdobędzie zdecydowanej większości głosów amerykańskiej Polonii.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Nie znaleźliśmy sondażu powyborczego ani innych wiarygodnych danych o tym, jak w 2024 r. głosowali Amerykanie polskiego pochodzenia. Wyniki dzielnic, w których mieszka wielu Polaków, nie pokazują głosów samej Polonii.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W październiku 2024 r. powszechnie oceniano, że Polonia jest podzielona, a obie kampanie mocno o nią zabiegały.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "aku-polonia-wybory-2024-sprawy-amerykanskie": {
+   "person": "andrzej-kohut",
+   "thesis": "Dla większości Polonii w wyborach w 2024 r. decydujące będą gospodarka, migracja i aborcja, a nie sprawy polskie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Nie znaleziono badania z 2024 r., które pokazywałoby, jakie sprawy decydowały o głosach amerykańskiej Polonii. Dostępne są sondaże całego elektoratu, starsze badanie Polonii z 2020 r. i rozmowy z pojedynczymi wyborcami, a to nie wystarcza do rozstrzygnięcia.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2024 r. gospodarka, migracja i aborcja dominowały w sondażach całego elektoratu, a obie kampanie dodatkowo zabiegały o Polonię tematem Ukrainy i NATO.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "aku-pobor-w-usa-zle-przyjety": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli administracja wprowadzi w USA obowiązkową służbę wojskową, nie spotka się to z pozytywnym odbiorem.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza mówiła o reakcji na wprowadzenie przymusowej służby. Nie wprowadzono jej: w kwietniu 2026 r. zapowiadano jedynie automatyczną rejestrację w rejestrze poborowym, a pobór wymagałby osobnej zgody Kongresu.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "US draft 2026: Automatic military draft registration takes effect in December under Trump administration. Here's how it would work - ABC7 Los Angeles",
+     "url": "https://abc7.com/post/us-draft-2026-automatic-military-registration-takes-effect-december-trump-administration-heres-how-would-work/18863198/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Automatyczna rejestracja do Selective Service nie oznacza poboru: na pobór musiałby się zgodzić Kongres, a ostatni obowiązywał w lutym 1973 r.",
+      "data": "2026-04-10",
+      "url": "https://abc7.com/post/us-draft-2026-automatic-military-registration-takes-effect-december-trump-administration-heres-how-would-work/18863198/",
+      "title": "US draft 2026: Automatic military draft registration takes effect in December under Trump administration. Here's how it would work - ABC7 Los Angeles"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-milionow-imigrantow-nie-uda-sie-wydalic": {
+   "person": "andrzej-kohut",
+   "thesis": "Administracji Trumpa nie uda się wydalić z USA milionów nielegalnych imigrantów.",
+   "outcome": "otwarta",
+   "outcomeNote": "Instytut Migration Policy oszacował deportacje i odesłania od stycznia 2025 r. do lipca 2026 r. na około 980 tys., a Brookings na około 839 tys.; rząd mówi o większych liczbach, licząc też dobrowolne wyjazdy. Administracja rządzi do stycznia 2029 r., więc wynik nie jest jeszcze przesądzony.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "The deportation tracking problem",
+     "url": "https://www.brookings.edu/articles/the-deportation-tracking-problem/"
+    },
+    {
+     "title": "Nearly 1 million deported from US under Trump 2.0: analysis",
+     "url": "https://www.newsweek.com/nearly-1-million-deported-from-us-under-trump-2-0-analysis-12605634"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2025 r. Trump zapowiadał masowe deportacje, a większość ekspertów uważała milion rocznie za trudny do osiągnięcia ze względu na sądy, miejsca w aresztach i koszty.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Brookings: od inauguracji do 31 lipca 2026 r. ok. 839 tys. usunięć i odesłań, w tym ok. 533 tys. formalnych; szacunek MPI to ok. 980 tys.",
+      "data": "2026-12-16",
+      "url": "https://www.brookings.edu/articles/the-deportation-tracking-problem/",
+      "title": "The deportation tracking problem"
+     },
+     {
+      "fakt": "Rząd twierdzi, że od stycznia 2025 r. z USA wyjechało ponad 3 mln osób, w tym ok. 2,2 mln dobrowolnie.",
+      "data": "2026-10",
+      "url": "https://www.newsweek.com/nearly-1-million-deported-from-us-under-trump-2-0-analysis-12605634",
+      "title": "Nearly 1 million deported from US under Trump 2.0: analysis"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-przepisy-antyimigracyjne-przed-sadami": {
+   "person": "andrzej-kohut",
+   "thesis": "Nie wszystkie nowe rozwiązania antyimigracyjne administracji Trumpa utrzymają się przed sądami.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "30 czerwca 2026 r. Sąd Najwyższy USA stosunkiem 6 do 3 unieważnił rozporządzenie Trumpa ograniczające obywatelstwo z urodzenia.",
+   "outcomeDate": "2026-06-30",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "What is birthright citizenship, and what does the Supreme Court ruling say?",
+     "url": "https://www.aljazeera.com/news/2026/6/30/what-is-birthright-citizenship-and-what-does-the-supreme-court-ruling-say"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2025 r. sądy federalne wstrzymywały już wiele decyzji imigracyjnych administracji, m.in. rozporządzenie o obywatelstwie z urodzenia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sąd Najwyższy w sprawie Trump v. Barbara unieważnił (6–3) rozporządzenie z 2025 r. odbierające obywatelstwo z urodzenia części dzieci.",
+      "data": "2026-06-30",
+      "url": "https://www.aljazeera.com/news/2026/6/30/what-is-birthright-citizenship-and-what-does-the-supreme-court-ruling-say",
+      "title": "What is birthright citizenship, and what does the Supreme Court ruling say?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-branze-beda-naciskac-na-zlagodzenie": {
+   "person": "andrzej-kohut",
+   "thesis": "Branże korzystające z pracy nielegalnych imigrantów (m.in. budowlana i rolnicza) zaczną naciskać na administrację Trumpa, by złagodziła politykę imigracyjną.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W czerwcu 2025 r. rolnicy, hotelarze i restauratorzy skarżyli się, że naloty odbierają im pracowników, a 12 czerwca służby imigracyjne wstrzymały kontrole na farmach, w hotelach i restauracjach. Po kilku dniach wstrzymanie cofnięto, ale sam nacisk był wyraźny.",
+   "outcomeDate": "2025-06-14",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "ICE directed to pause immigration arrests at farms, hotels and restaurants, sources tell CBS News",
+     "url": "https://www.cbsnews.com/news/ice-directed-to-pause-immigration-arrests-at-farms-hotels-and-restaurants"
+    },
+    {
+     "title": "Trump curbs immigration enforcement at farms, meatpacking plants, hotels and restaurants",
+     "url": "https://fortune.com/2025/06/14/trump-immigration-enforcement-farms-meatpacking-plants-hotels-restaurants-ice-raids-deportation/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2025 r. organizacje rolne i budowlane już sygnalizowały obawy o brak rąk do pracy, więc ich lobbing był niemal pewny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "ICE dostało polecenie wstrzymania kontroli na farmach, w hotelach i restauracjach po obawach branż, że akcja odbiera im pracowników; 17 czerwca administracja wycofywała tę przerwę.",
+      "data": "2025-06-14",
+      "url": "https://www.cbsnews.com/news/ice-directed-to-pause-immigration-arrests-at-farms-hotels-and-restaurants",
+      "title": "ICE directed to pause immigration arrests at farms, hotels and restaurants, sources tell CBS News"
+     },
+     {
+      "fakt": "Trump napisał, że rolnicy oraz hotelarze skarżą się na odbieranie im wieloletnich pracowników, i zapowiedział zmiany.",
+      "data": "2025-06-14",
+      "url": "https://fortune.com/2025/06/14/trump-immigration-enforcement-farms-meatpacking-plants-hotels-restaurants-ice-raids-deportation/",
+      "title": "Trump curbs immigration enforcement at farms, meatpacking plants, hotels and restaurants"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał zależność branż od pracy imigrantów i to właśnie utrata pracowników wywołała protesty."
+    }
+   }
+  },
+  "aku-atmosfera-wokol-ice-bedzie-gestniec": {
+   "person": "andrzej-kohut",
+   "thesis": "Atmosfera wokół ICE będzie dalej gęstniała, a kontrowersyjnych działań agencji w najbliższych latach będzie jeszcze więcej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W styczniu 2026 r. w Minneapolis funkcjonariusz ICE zastrzelił Renee Good, a niecałe trzy tygodnie później agenci federalni zabili pielęgniarza Alexa Prettiego. Wywołało to protesty i ostry spór władz stanowych z federalnymi.",
+   "outcomeDate": "2026-01",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Minnesota leaders and protesters push for accountability after ICE shooting",
+     "url": "https://www.pbs.org/newshour/show/minnesota-leaders-and-protesters-push-for-accountability-after-ice-shooting"
+    },
+    {
+     "title": "ICU nurse fatally shot by federal agent remembered as 'kind-hearted soul'",
+     "url": "https://www.nbcnews.com/news/us-news/alex-pretti-fatally-shot-federal-officers-minneapolis-identified-paren-rcna255758"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "Jesienią 2025 r. ICE dostała rekordowe pieniądze i prowadziła coraz szersze naloty w miastach, więc dalsze spory były powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "7 stycznia 2026 r. agent ICE zastrzelił w Minneapolis Renee Good; doszło do protestów i starć, a władze stanowe zakwestionowały wersję federalną.",
+      "data": "2026-01-08",
+      "url": "https://www.pbs.org/newshour/show/minnesota-leaders-and-protesters-push-for-accountability-after-ice-shooting",
+      "title": "Minnesota leaders and protesters push for accountability after ICE shooting"
+     },
+     {
+      "fakt": "24 stycznia 2026 r. agenci federalni zastrzelili w Minneapolis Alexa Prettiego podczas konfrontacji z protestującymi przeciw akcjom imigracyjnym.",
+      "data": "2026-01-24",
+      "url": "https://www.nbcnews.com/news/us-news/alex-pretti-fatally-shot-federal-officers-minneapolis-identified-paren-rcna255758",
+      "title": "ICU nurse fatally shot by federal agent remembered as 'kind-hearted soul'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na rosnące finansowanie i liczbę funkcjonariuszy; po tym nastąpiły szerokie operacje i głośne zdarzenia."
+    }
+   }
+  },
+  "aku-masowe-deportacje-wymagaja-aresztowan-w-glebi": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli administracja Trumpa poważnie chce masowych deportacji, będzie musiała zacząć aresztowania w głębi kraju.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Aresztowania w głębi kraju trwały już w chwili wypowiedzi, o czym mówi sam autor. Później je kontynuowano: urząd imigracyjny ICE zatrzymał w grudniu 2025 r. prawie 40 tys. osób w skali kraju. Zdanie jest raczej wnioskiem o tym, czego wymaga taki cel, niż prognozą, którą dałoby się sprawdzić.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "ICE arrests drop nearly 12% following Minneapolis killings",
+     "url": "https://www.pbs.org/newshour/nation/ice-arrests-drop-nearly-12-following-minneapolis-killings"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2025 r. trwały już głośne obławy ICE w miastach USA, m.in. w Los Angeles i Chicago.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Aresztowania ICE osiągnęły w grudniu 2025 r. szczyt bliski 40 tys. w całym kraju.",
+      "data": "2026-04-25",
+      "url": "https://www.pbs.org/newshour/nation/ice-arrests-drop-nearly-12-following-minneapolis-killings",
+      "title": "ICE arrests drop nearly 12% following Minneapolis killings"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-bez-ulg-zdrowotnych-podwyzki-od-2026": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli ulgi w ubezpieczeniach zdrowotnych nie zostaną przedłużone, miliony Amerykanów (nawet 22 mln) czekają od stycznia 2026 r. bardzo znaczące podwyżki.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ulgi wygasły z końcem 2025 r. i Kongres ich nie przywrócił. Od stycznia 2026 r. ponad 20 mln subsydiowanych ubezpieczonych objęły podwyżki, według KFF średnio o 114%.",
+   "outcomeDate": "2026-01-01",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Health subsidies expire, launching millions of Americans into 2026 with steep insurance hikes",
+     "url": "https://www.pbs.org/newshour/health/health-subsidies-expire-launching-millions-of-americans-into-2026-with-steep-insurance-hikes"
+    },
+    {
+     "title": "Senate ACA funding talks fizzle as higher premiums for millions take effect for 2026",
+     "url": "https://www.nbcnews.com/politics/congress/senate-aca-funding-talks-fizzle-higher-premiums-take-effect-millions-rcna254227"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2025 r. KFF i Biuro Budżetowe Kongresu przewidywały gwałtowny wzrost kosztów po wygaśnięciu ulg.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wzmocnione ulgi ACA wygasły z początkiem 2026 r.; wg KFF składki subsydiowanych ubezpieczonych (ponad 20 mln osób) rosną średnio o 114%.",
+      "data": "2026-01-01",
+      "url": "https://www.pbs.org/newshour/health/health-subsidies-expire-launching-millions-of-americans-into-2026-with-steep-insurance-hikes",
+      "title": "Health subsidies expire, launching millions of Americans into 2026 with steep insurance hikes"
+     },
+     {
+      "fakt": "Rozmowy w Senacie o przywróceniu ulg utknęły w połowie stycznia 2026 r.",
+      "data": "2026-01-15",
+      "url": "https://www.nbcnews.com/politics/congress/senate-aca-funding-talks-fizzle-higher-premiums-take-effect-millions-rcna254227",
+      "title": "Senate ACA funding talks fizzle as higher premiums for millions take effect for 2026"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał wygaśnięcie rozszerzonych ulg podatkowych i to ono podniosło opłacane składki."
+    }
+   }
+  },
+  "aku-po-ustapieniu-demokratow-brak-negocjacji": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli demokraci ustąpią w sprawie shutdownu, republikanie nie będą mieli powodu wracać do negocjacji o ulgach zdrowotnych.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Część demokratów ustąpiła i paraliż skończył się 12 listopada 2025 r. bez przedłużenia ulg, które potem wygasły. Temat jednak wrócił: w styczniu 2026 r. Izba przyjęła trzyletnie przedłużenie (poparło je 17 republikanów, 196 było przeciw), a grupa republikańskich senatorów negocjowała z demokratami, bez skutku.",
+   "outcomeDate": "2026-01-15",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "2025 United States federal government shutdown",
+     "url": "https://en.wikipedia.org/wiki/2025_United_States_federal_government_shutdown"
+    },
+    {
+     "title": "Breaking the Gridlock Act (H.R. 1834), Roll Call 11, on Passage",
+     "url": "https://clerk.house.gov/Votes/202611"
+    },
+    {
+     "title": "Senate ACA funding talks fizzle as higher premiums for millions take effect for 2026",
+     "url": "https://www.nbcnews.com/politics/congress/senate-aca-funding-talks-fizzle-higher-premiums-take-effect-millions-rcna254227"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W połowie października 2025 r. trwał paraliż rządu, kierownictwo republikanów odmawiało rozmów o ulgach przed przyjęciem prowizorium, choć niektórzy republikanie sygnalizowali obawy przed wzrostem składek.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Porozumienie kończące paraliż nie przedłużyło ulg, a gwarantowało tylko grudniowe głosowanie w Senacie.",
+      "data": "2025-11-12",
+      "url": "https://en.wikipedia.org/wiki/2025_United_States_federal_government_shutdown",
+      "title": "2025 United States federal government shutdown"
+     },
+     {
+      "fakt": "8 stycznia 2026 r. Izba przyjęła H.R. 1834 stosunkiem 230 do 196; za było 17 republikanów, przeciw 196.",
+      "data": "2026-01-08",
+      "url": "https://clerk.house.gov/Votes/202611",
+      "title": "Breaking the Gridlock Act (H.R. 1834), Roll Call 11, on Passage"
+     },
+     {
+      "fakt": "Mała grupa republikańskich senatorów negocjowała z umiarkowanymi demokratami przywrócenie ulg, ale rozmowy utknęły; większość republikanów chciała pozostawić je wygasłe.",
+      "data": "2026-01-15",
+      "url": "https://www.nbcnews.com/politics/congress/senate-aca-funding-talks-fizzle-higher-premiums-take-effect-millions-rcna254227",
+      "title": "Senate ACA funding talks fizzle as higher premiums for millions take effect for 2026"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Po utracie dźwigni demokraci nie uzyskali przedłużenia, lecz część republikanów i tak miała powód rozmawiać."
+    }
+   }
+  },
+  "aku-zawieszenie-sankcji-nie-obnizy-cen-ropy": {
+   "person": "andrzej-kohut",
+   "thesis": "Zawieszenie amerykańskich sankcji na rosyjską ropę znajdującą się na tankowcach raczej nie obniży globalnych cen ropy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po zawieszeniu sankcji w marcu 2026 r. ropa nie staniała: 13 marca Brent kosztował ok. 99 dolarów, a w kwietniu średnio 117 dolarów za baryłkę, z maksimum 138 dolarów 7 kwietnia, w warunkach faktycznego zamknięcia cieśniny Ormuz.",
+   "outcomeDate": "2026-04",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Short-Term Energy Outlook, May 2026",
+     "url": "https://www.eia.gov/outlooks/steo/archives/may26.pdf"
+    },
+    {
+     "title": "Oil prices stay high despite US temporarily lifting sanctions on Russian oil stranded at sea",
+     "url": "https://www.yahoo.com/news/articles/trump-administration-temporarily-lifting-sanctions-044715954.html"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2026 r. wojna z Iranem i zakłócenia w cieśninie Ormuz wywindowały Brent w okolice 100 dolarów, a analitycy wątpili, by zwolnienie dla ropy już płynącej wiele zmieniło.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Średnia cena Brent w kwietniu 2026 r. wyniosła 117 dolarów, o 46 dolarów więcej niż w lutym; 7 kwietnia sięgnęła 138 dolarów.",
+      "data": "2026-05-12",
+      "url": "https://www.eia.gov/outlooks/steo/archives/may26.pdf",
+      "title": "Short-Term Energy Outlook, May 2026"
+     },
+     {
+      "fakt": "13 marca 2026 r., po zawieszeniu sankcji, Brent kosztował nieco ponad 99 dolarów po zamknięciu na 100,46 dolara dzień wcześniej; ceny pozostały wysokie.",
+      "data": "2026-03-13",
+      "url": "https://www.yahoo.com/news/articles/trump-administration-temporarily-lifting-sanctions-044715954.html",
+      "title": "Oil prices stay high despite US temporarily lifting sanctions on Russian oil stranded at sea"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uznał, że ta ropa jest już na rynku i podaż się nie zwiększy; ceny nie spadły, choć o ich wzroście przesądziła blokada Ormuzu, więc sam wpływ zawieszenia trudno wyodrębnić."
+    }
+   }
+  },
+  "aku-zawieszenie-sankcji-zmniejszy-dyskont-ropy": {
+   "person": "andrzej-kohut",
+   "thesis": "Czasowe zawieszenie amerykańskich sankcji na rosyjską ropę na tankowcach przełoży się na spadek dyskontu na rosyjski surowiec.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po zawieszeniu sankcji z marca 2026 r. dyskonto rosyjskiej ropy Urals wyraźnie zmalało. W Indiach surowiec sprzedawano w kwietniu i maju o 7–8 dolarów drożej niż Brent, a w rosyjskich portach zachodnich dyskonto na początku kwietnia było najmniejsze od połowy grudnia. Na ceny wpływały też jednak zakłócenia dostaw wywołane wojną z Iranem.",
+   "outcomeDate": "2026-04",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "The US waiver was meant to stabilize markets. Russia's oil income jumped $890 million in a week.",
+     "url": "https://euromaidanpress.com/2026/03/17/us-waiver-russia-oil-income-weekly-record/"
+    },
+    {
+     "title": "War in Iran Drives Russian Oil Prices to a 13-Year High",
+     "url": "https://gcaptain.com/war-in-iran-drives-russian-oil-prices-to-a-13-year-high"
+    },
+    {
+     "title": "Russian Urals Oil Returns to Discount as Asian Refiners Cut Purchases – Reuters",
+     "url": "https://www.themoscowtimes.com/2026/06/09/russian-urals-oil-returns-to-discount-as-asian-refiners-cut-purchases-reuters-a92965"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W połowie marca 2026 r. wojna z Iranem ograniczyła dostawy z Zatoki, a po pierwszym zwolnieniu dla Indii Urals już szybko drożał względem Brent, więc dalsze zawężanie dyskonta było powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W lutym 2026 r. indyjskie rafinerie płaciły za Urals o ok. 28 dolarów mniej niż cena światowa; 13 marca dyskonto wynosiło 4,80 dolara.",
+      "data": "2026-03-17",
+      "url": "https://euromaidanpress.com/2026/03/17/us-waiver-russia-oil-income-weekly-record/",
+      "title": "The US waiver was meant to stabilize markets. Russia's oil income jumped $890 million in a week."
+     },
+     {
+      "fakt": "Średnie dyskonto Urals z zachodnich portów Rosji do Dated Brent spadło poniżej 27,75 dolara, najniżej od połowy grudnia.",
+      "data": "2026-04-07",
+      "url": "https://gcaptain.com/war-in-iran-drives-russian-oil-prices-to-a-13-year-high",
+      "title": "War in Iran Drives Russian Oil Prices to a 13-Year High"
+     },
+     {
+      "fakt": "W kwietniu i maju ładunki Urals dostarczane do Indii i Chin miały premię 7–8 dolarów do Brent; w czerwcu wróciło dyskonto 2–3 dolary.",
+      "data": "2026-06-09",
+      "url": "https://www.themoscowtimes.com/2026/06/09/russian-urals-oil-returns-to-discount-as-asian-refiners-cut-purchases-reuters-a92965",
+      "title": "Russian Urals Oil Returns to Discount as Asian Refiners Cut Purchases – Reuters"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał niższe koszty pośredników po poluzowaniu sankcji; dyskonto spadło, ale mocno działał też niedobór ropy z Zatoki."
+    }
+   }
+  },
+  "aku-gospodarka-zdominuje-kampanie-2026": {
+   "person": "andrzej-kohut",
+   "thesis": "Kwestie gospodarcze zdominują kampanię przed wyborami do Kongresu USA w 2026 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W wyborach 3 listopada 2026 r. około 9 na 10 głosujących uznało koszty życia za kluczowy lub ważny czynnik swojego głosu (sondaż AP VoteCast), a Republikanów ukarano za politykę gospodarczą Trumpa.",
+   "outcomeDate": "2026-11-03",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Republicans were punished in the midterms for Trump's economic policies, The AP Voter Poll shows",
+     "url": "https://www.ksat.com/news/politics/2026/11/05/inflation-tariffs-and-a-voter-revolt-the-midterm-verdict-on-trumps-economy/"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2026 r. koszty życia prowadziły w sondażach wśród spraw ważnych dla wyborców, a po ataku na Iran drożały paliwa.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według AP VoteCast około 9 na 10 wyborców uznało koszty życia za „kluczowy” lub „ważny” czynnik głosowania do Kongresu.",
+      "data": "2026-11-04",
+      "url": "https://www.ksat.com/news/politics/2026/11/05/inflation-tariffs-and-a-voter-revolt-the-midterm-verdict-on-trumps-economy/",
+      "title": "Republicans were punished in the midterms for Trump's economic policies, The AP Voter Poll shows"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na drogie paliwa i koszty życia oraz złe oceny polityki gospodarczej prezydenta, i to koszty życia ciążyły Republikanom."
+    }
+   }
+  },
+  "aku-weto-rezolucji-o-wenezueli": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli Kongres przyjmie rezolucję nakazującą wycofanie sił USA z działań przeciwko Wenezueli, Trump ją zawetuje.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Weto miało nastąpić po przyjęciu rezolucji przez Kongres. Rezolucja nie przeszła: 22 stycznia 2026 r. Izba Reprezentantów odrzuciła ją przy równym podziale głosów.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "House Republicans barely defeat war powers resolution to check Trump's military actions in Venezuela",
+     "url": "https://www.pbs.org/newshour/politics/house-republicans-barely-defeat-war-powers-resolution-to-check-trumps-military-actions-in-venezuela"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Izba Reprezentantów odrzuciła rezolucję o uprawnieniach wojennych w sprawie Wenezueli; remis w głosowaniu nie dał wymaganej większości.",
+      "data": "2026-01-22",
+      "url": "https://www.pbs.org/newshour/politics/house-republicans-barely-defeat-war-powers-resolution-to-check-trumps-military-actions-in-venezuela",
+      "title": "House Republicans barely defeat war powers resolution to check Trump's military actions in Venezuela"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-interwencja-w-wenezueli-zaszkodzi-republikanom": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli sytuacja w Wenezueli się zdestabilizuje i USA zostaną uwikłane w poważniejszą interwencję, pogorszy to notowania Trumpa i Republikanów.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Skutek dla notowań miał nastąpić, gdyby USA ugrzęzły w większej interwencji. Do listopada 2026 r. tak się nie stało: po styczniowej operacji przeciwko Maduro władzę sprawuje tymczasowy rząd Delcy Rodríguez, który współpracuje z Waszyngtonem.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Hegseth meets interim leaders after Maduro's ouster",
+     "url": "https://jamaica-gleaner.com/article/world-news/20261119/hegseth-meets-interim-leaders-after-maduros-ouster"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2026 r. Hegseth spotkał się z tymczasowymi władzami Wenezueli; Delcy Rodríguez zapowiedziała, że porozumienia o współpracy pozwolą USA szkolić wenezuelskie wojsko.",
+      "data": "2026-11-19",
+      "url": "https://jamaica-gleaner.com/article/world-news/20261119/hegseth-meets-interim-leaders-after-maduros-ouster",
+      "title": "Hegseth meets interim leaders after Maduro's ouster"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-maduro-zostanie-skazany-w-usa": {
+   "person": "andrzej-kohut",
+   "thesis": "Nicolás Maduro prawdopodobnie zostanie skazany przez sąd w USA.",
+   "outcome": "otwarta",
+   "outcomeNote": "Wyroku jeszcze nie ma. 17 grudnia 2026 r. sąd w Nowym Jorku wysłuchał argumentów obrony o immunitecie i ma rozstrzygnąć je później, a proces wyznaczono na czerwiec 2027 r.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Ousted Venezuelan President Nicolas Maduro trial set for June 1",
+     "url": "https://www.upi.com/Top_News/US/2026/07/22/latam-us-ousted-venezuela-president-maduro-trial-date/7441784746585/"
+    },
+    {
+     "title": "Ex-Venezuelan president returns to Manhattan court to press sovereign immunity claims",
+     "url": "https://ny1.com/nyc/all-boroughs/criminal-justice/2026/12/17/ex-venezuelan-president-returning-to-manhattan-court-to-press-sovereign-immunity-claims"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2026 r., po pojmaniu Maduro, proces był na samym początku; amerykańskie oskarżenia federalne zwykle kończą się skazaniem, a precedens Noriegi przemawiał przeciw immunitetowi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sędzia federalny wyznaczył proces Maduro i jego żony na 1 czerwca 2027 r.; oskarżeni nie przyznają się do winy.",
+      "data": "2026-07-22",
+      "url": "https://www.upi.com/Top_News/US/2026/07/22/latam-us-ousted-venezuela-president-maduro-trial-date/7441784746585/",
+      "title": "Ousted Venezuelan President Nicolas Maduro trial set for June 1"
+     },
+     {
+      "fakt": "17 grudnia 2026 r. sędzia Analisa Torres sceptycznie odniosła się do immunitetu Maduro i zapowiedziała orzeczenie w późniejszym terminie.",
+      "data": "2026-12-17",
+      "url": "https://ny1.com/nyc/all-boroughs/criminal-justice/2026/12/17/ex-venezuelan-president-returning-to-manhattan-court-to-press-sovereign-immunity-claims",
+      "title": "Ex-Venezuelan president returns to Manhattan court to press sovereign immunity claims"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-immunitet-nie-pomoze-maduro": {
+   "person": "andrzej-kohut",
+   "thesis": "Powoływanie się na immunitet głowy państwa najprawdopodobniej nie pomoże Maduro w procesie w USA.",
+   "outcome": "otwarta",
+   "outcomeNote": "Obrona Maduro zawnioskowała o umorzenie sprawy z powołaniem na immunitet, a 17 grudnia 2026 r. sąd wysłuchał argumentów. Do 23 grudnia sędzia Analisa Torres nie wydała rozstrzygnięcia.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims",
+     "url": "https://abc7ny.com/story/nicols-maduro-ex-venezuelan-president-returns-court-ny/20173099/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2026 r. po pojmaniu Maduro przeważała opinia, że amerykańskie sądy nie przyznają immunitetu przywódcy, którego rząd USA nie uznaje, zwłaszcza po sprawie Noriegi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 grudnia 2026 r. sąd wysłuchał argumentów o immunitecie; sędzia Torres zapowiedziała orzeczenie w późniejszym terminie.",
+      "data": "2026-12-17",
+      "url": "https://abc7ny.com/story/nicols-maduro-ex-venezuelan-president-returns-court-ny/20173099/",
+      "title": "Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-podatki-i-imigracja-przez-rekoncyliacje": {
+   "person": "andrzej-kohut",
+   "thesis": "Zmiany w prawie podatkowym i imigracyjnym zostaną w USA uchwalone w trybie rekoncyliacji budżetowej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "4 lipca 2025 r. Trump podpisał ustawę „One Big Beautiful Bill”, przyjętą w trybie rekoncyliacji. Przedłużyła obniżki podatków z 2017 r. i dała dodatkowe pieniądze na egzekwowanie przepisów imigracyjnych.",
+   "outcomeDate": "2025-07-04",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "OBBB Signed Into Law",
+     "url": "https://www.washington.edu/federalrelations/2025/07/05/obbb-signed-into-law/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2025 r. republikanie otwarcie planowali użycie rekoncyliacji do przedłużenia obniżek podatków i finansowania granicy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "4 lipca 2025 r. podpisano pakiet rekoncyliacyjny przedłużający obniżki podatków z 2017 r. i finansujący egzekwowanie prawa imigracyjnego.",
+      "data": "2025-07-04",
+      "url": "https://www.washington.edu/federalrelations/2025/07/05/obbb-signed-into-law/",
+      "title": "OBBB Signed Into Law"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał brak 60 głosów w Senacie jako powód sięgnięcia po rekoncyliację i tak właśnie postąpili republikanie."
+    }
+   }
+  },
+  "aku-trump-bedzie-rzadzil-rozporzadzeniami": {
+   "person": "andrzej-kohut",
+   "thesis": "Trump w drugiej kadencji będzie często rządził za pomocą rozporządzeń wykonawczych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do 15 grudnia 2025 r. Trump wydał 221 rozporządzeń, więcej niż przez całą pierwszą kadencję, a do końca października 2026 r. 292.",
+   "outcomeDate": "2026-10-31",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump has signed more executive orders in 2025 than in his entire first term",
+     "url": "https://www.yahoo.com/news/articles/trump-signed-more-executive-orders-162810311.html"
+    },
+    {
+     "title": "Trump's October Actions Push Second-Term Totals to 292 Orders, 90 Memoranda, and 192 Proclamations",
+     "url": "https://news.ballotpedia.org/2026/11/05/trump-issued-four-executive-orders-two-memoranda-and-seven-proclamations-in-october/"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "Trump już w pierwszej kadencji chętnie sięgał po rozporządzenia i przed inauguracją zapowiadał ich serię na pierwszy dzień.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2025 r. liczba rozporządzeń drugiej kadencji sięgnęła 221 i przekroczyła liczbę z całej pierwszej kadencji.",
+      "data": "2025-12-17",
+      "url": "https://www.yahoo.com/news/articles/trump-signed-more-executive-orders-162810311.html",
+      "title": "Trump has signed more executive orders in 2025 than in his entire first term"
+     },
+     {
+      "fakt": "Do końca października 2026 r. Trump wydał w drugiej kadencji 292 rozporządzenia.",
+      "data": "2026-11-05",
+      "url": "https://news.ballotpedia.org/2026/11/05/trump-issued-four-executive-orders-two-memoranda-and-seven-proclamations-in-october/",
+      "title": "Trump's October Actions Push Second-Term Totals to 292 Orders, 90 Memoranda, and 192 Proclamations"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na brak 60 głosów w Senacie; republikanie rzeczywiście ich nie mieli, ale fakty nie rozstrzygają, czy to był główny powód."
+    }
+   }
+  },
+  "aku-haley-nie-pokona-trumpa": {
+   "person": "andrzej-kohut",
+   "thesis": "Nikki Haley nie pokona Donalda Trumpa w republikańskich prawyborach 2024 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Haley zawiesiła kampanię 6 marca 2024 r. po przegranej w Super Tuesday, a Trump został jedynym liczącym się kandydatem do nominacji.",
+   "outcomeDate": "2024-03-06",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Haley suspends presidential campaign, leaving Trump as last candidate",
+     "url": "https://globalnews.ca/news/10338654/nikki-haley-presidential-race-us-election-2024/"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec stycznia 2024 r. Trump wygrał już Iowa i New Hampshire i miał dużą przewagę w sondażach krajowych oraz w Karolinie Południowej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Haley zawiesiła kampanię po porażkach w Super Tuesday; Trump pozostał ostatnim liczącym się kandydatem.",
+      "data": "2024-03-06",
+      "url": "https://globalnews.ca/news/10338654/nikki-haley-presidential-race-us-election-2024/",
+      "title": "Haley suspends presidential campaign, leaving Trump as last candidate"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na dominację Trumpa w sondażach i we wszystkich grupach elektoratu, co potwierdziły dalsze prawybory."
+    }
+   }
+  },
+  "aku-wiecej-informacji-o-zamachowcu": {
+   "person": "andrzej-kohut",
+   "thesis": "W najbliższych dniach pojawi się więcej informacji o sprawcy próby zamachu na Trumpa.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Nowe informacje o sprawcy rzeczywiście się pojawiały, m.in. 5 maja 2026 r. ogłoszono akt oskarżenia z czterema zarzutami i szczegóły przygotowań. Taka zapowiedź jest jednak oczywista po każdym głośnym zamachu, więc nie da się jej uznać za prognozę.",
+   "outcomeDate": "2026-05-05",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Man accused of Trump assassination attempt indicted on federal charges",
+     "url": "https://komonews.com/news/nation-world/man-accused-of-trump-assassination-attempt-indicted-on-federal-charges"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "wysoka",
+   "priorContext": "Sprawca został zatrzymany trzy dni wcześniej, śledztwo trwało, a media intensywnie zbierały informacje.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wielka ława przysięgłych postawiła Cole'owi Allenowi cztery zarzuty; ujawniono, że od 6 kwietnia przygotowywał się do ataku.",
+      "data": "2026-05-05",
+      "url": "https://komonews.com/news/nation-world/man-accused-of-trump-assassination-attempt-indicted-on-federal-charges",
+      "title": "Man accused of Trump assassination attempt indicted on federal charges"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał śledztwo i pracę dziennikarzy, i z tych źródeł rzeczywiście napływały nowe informacje."
+    }
+   }
+  },
+  "aku-analiza-zabezpieczen-kolacji-korespondentow": {
+   "person": "andrzej-kohut",
+   "thesis": "Zabezpieczenie kolacji korespondentów, podczas której doszło do próby zamachu, zostanie drobiazgowo przeanalizowane.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Secret Service rozpoczęła wewnętrzny przegląd zabezpieczenia, Biały Dom zapowiedział analizę, a kierownictwo służby składało wyjaśnienia komisjom Kongresu. Sprawa trafiła też do raportu urzędu kontroli GAO z września 2026 r.",
+   "outcomeDate": "2026-04",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Secret Service security review underway to examine possible lapses following White House Correspondents' dinner",
+     "url": "https://www.goodmorningamerica.com/news/story/secret-service-security-review-underway-examine-lapses-white-132418290"
+    },
+    {
+     "title": "SECRET SERVICE: Protection Policies Should be Consistently Updated to Better Ensure Protectee Safety",
+     "url": "https://files.gao.gov/reports/GAO-26-108455/index.html"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po zamachu z 25 kwietnia 2026 r. już pierwszego dnia zapowiadano przegląd zabezpieczeń i pojawiały się pytania o ich luki.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Secret Service rozpoczęła przegląd po zdarzeniu obejmujący planowanie, rozmieszczenie ludzi i przebieg wtargnięcia przez punkt kontrolny.",
+      "data": "2026-04-27",
+      "url": "https://www.goodmorningamerica.com/news/story/secret-service-security-review-underway-examine-lapses-white-132418290",
+      "title": "Secret Service security review underway to examine possible lapses following White House Correspondents' dinner"
+     },
+     {
+      "fakt": "Raport GAO z 3 września 2026 r. o zasadach ochrony osób przez Secret Service przywołuje próbę zamachu na kolacji korespondentów.",
+      "data": "2026-09-03",
+      "url": "https://files.gao.gov/reports/GAO-26-108455/index.html",
+      "title": "SECRET SERVICE: Protection Policies Should be Consistently Updated to Better Ensure Protectee Safety"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "aku-proba-zamachu-wykorzystana-politycznie": {
+   "person": "andrzej-kohut",
+   "thesis": "Próba zamachu na Trumpa będzie wykorzystywana politycznie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po strzelaninie przy kolacji korespondentów w kwietniu 2026 r. Trump i republikanie użyli jej jako argumentu za budową sali balowej przy Białym Domu: Departament Sprawiedliwości wzywał do wycofania pozwu, a senator Graham zapowiedział ustawę o jej finansowaniu.",
+   "outcomeDate": "2026-04-27",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump uses the Correspondents' dinner shooting to renew his White House ballroom push",
+     "url": "https://www.nbcnewyork.com/news/national-international/trump-correspondents-dinner-shooting-white-house-ballroom/6494753/"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po zamachu pod koniec kwietnia 2026 r. prezydent od razu powiązał go z salą balową, więc dalsze polityczne wykorzystanie było niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Trump przekonywał, że atak dowodzi potrzeby sali balowej, Departament Sprawiedliwości wezwał National Trust do wycofania pozwu, a senator Lindsey Graham zapowiedział ustawę o finansowaniu budowy.",
+      "data": "2026-04-26",
+      "url": "https://www.nbcnewyork.com/news/national-international/trump-correspondents-dinner-shooting-white-house-ballroom/6494753/",
+      "title": "Trump uses the Correspondents' dinner shooting to renew his White House ballroom push"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że prezydent już próbuje powiązać atak z budową sali, i to rzeczywiście się rozwinęło."
+    }
+   }
+  },
+  "aku-limit-zadluzenia-trudny-dla-republikanow": {
+   "person": "andrzej-kohut",
+   "thesis": "W najbliższych miesiącach pojawi się konieczność podniesienia limitu zadłużenia USA i będzie to dla republikanów wizerunkowo trudne.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Limit zaczął znów obowiązywać 2 stycznia 2025 r., Skarb musiał sięgać po środki nadzwyczajne, a w lipcu 2025 r. Kongres podniósł go o 5 bln dolarów w ustawie One Big Beautiful Bill. Część republikanów otwarcie się temu sprzeciwiała, m.in. senator Rand Paul, który nazwał podwyżkę przeszkodą nie do przyjęcia.",
+   "outcomeDate": "2025-07-04",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "The Debt Limit",
+     "url": "https://www.everycrsreport.com/files/2025-12-05_IF10292_d868696a8c0ab1e5f1f80a18094d4f083d45a183.html"
+    },
+    {
+     "title": "Still a no: Rand Paul says $5T debt increase in 'Big, Beautiful Bill' a deal-breaker",
+     "url": "https://www.foxnews.com/politics/still-no-rand-paul-5-trillion-debt-increase-big-beautiful-bill-deal-breaker"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2024 r. wiadomo było, że zawieszenie limitu wygasa z początkiem 2025 r., a spór o prowizorium pokazał opór części republikanów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ustawą z lipca 2025 r. Kongres podniósł limit o 5 bln dolarów, do 41,1 bln; wcześniej Skarb przez kilka miesięcy stosował środki nadzwyczajne.",
+      "data": "2025-07-04",
+      "url": "https://www.everycrsreport.com/files/2025-12-05_IF10292_d868696a8c0ab1e5f1f80a18094d4f083d45a183.html",
+      "title": "The Debt Limit"
+     },
+     {
+      "fakt": "Republikański senator Rand Paul w czerwcu 2025 r. odmówił poparcia ustawy z powodu podwyższenia limitu o ok. 5 bln dolarów.",
+      "data": "2025-06-03",
+      "url": "https://www.foxnews.com/politics/still-no-rand-paul-5-trillion-debt-increase-big-beautiful-bill-deal-breaker",
+      "title": "Still a no: Rand Paul says $5T debt increase in 'Big, Beautiful Bill' a deal-breaker"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na sprzeczność między hasłami ograniczania wydatków a podnoszeniem limitu i to ona była powodem sprzeciwu części republikanów."
+    }
+   }
+  },
+  "aku-limit-zadluzenia-nie-za-bidena": {
+   "person": "andrzej-kohut",
+   "thesis": "Limit zadłużenia USA raczej nie zostanie podniesiony ani zawieszony jeszcze za administracji Bidena.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "21 grudnia 2024 r. Kongres przyjął prowizorium bez zmiany limitu, mimo żądań Trumpa. Limit zaczął znów obowiązywać 2 stycznia 2025 r., a podniesiono go dopiero w lipcu 2025 r. o 5 bln dolarów.",
+   "outcomeDate": "2025-01-20",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Rejecting Trump's demands, Congress averts government shutdown just after midnight",
+     "url": "https://www.pbs.org/newshour/politics/rejecting-trumps-demands-congress-averts-government-shutdown-just-after-midnight"
+    },
+    {
+     "title": "What is the federal debt ceiling?",
+     "url": "https://www.brookings.edu/articles/the-hutchins-center-explains-the-debt-limit/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "19 grudnia 2024 r. trwał spór o prowizorium, a żądanie Trumpa dotyczące limitu odrzucali Demokraci i część Republikanów. Zostawał miesiąc do zmiany władzy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Kongres przyjął ustawę finansującą rząd bez podniesienia limitu zadłużenia, którego domagał się Trump.",
+      "data": "2024-12-21",
+      "url": "https://www.pbs.org/newshour/politics/rejecting-trumps-demands-congress-averts-government-shutdown-just-after-midnight",
+      "title": "Rejecting Trump's demands, Congress averts government shutdown just after midnight"
+     },
+     {
+      "fakt": "Limit przywrócono na początku stycznia 2025 r., a ustawa z lipca 2025 r. podniosła go o 5 bln dolarów, do 41,1 bln.",
+      "data": "2025-07",
+      "url": "https://www.brookings.edu/articles/the-hutchins-center-explains-the-debt-limit/",
+      "title": "What is the federal debt ceiling?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał brak czasu i niechęć obu stron do ustępstw, a Kongres odrzucił żądanie Trumpa."
+    }
+   }
+  },
+  "aku-porozumienie-o-prowizorium-grudzien-2024": {
+   "person": "andrzej-kohut",
+   "thesis": "W sporze o prowizorium budżetowe w grudniu 2024 r. ostatecznie zostanie osiągnięte jakieś porozumienie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Izba Reprezentantów przyjęła nową wersję ustawy stosunkiem 366 do 34, Senat 85 do 11 tuż po północy, a 21 grudnia 2024 r. Biden ją podpisał. Finansowanie rządu przedłużono bez dłuższego zamknięcia.",
+   "outcomeDate": "2024-12-21",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Rejecting Trump's demands, Congress averts government shutdown just after midnight",
+     "url": "https://www.pbs.org/newshour/politics/rejecting-trumps-demands-congress-averts-government-shutdown-just-after-midnight"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "19 grudnia 2024 r. pierwsze porozumienie właśnie upadło, ale spory o prowizorium w USA niemal zawsze kończą się ustawą, choćby po krótkim zamknięciu rządu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Kongres przyjął prowizorium (Izba 366–34, Senat 85–11), a prezydent Biden podpisał je 21 grudnia 2024 r.",
+      "data": "2024-12-21",
+      "url": "https://www.pbs.org/newshour/politics/rejecting-trumps-demands-congress-averts-government-shutdown-just-after-midnight",
+      "title": "Rejecting Trump's demands, Congress averts government shutdown just after midnight"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

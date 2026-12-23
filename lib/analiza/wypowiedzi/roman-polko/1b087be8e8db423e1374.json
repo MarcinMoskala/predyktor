@@ -1,0 +1,97 @@
+{
+ "sourceId": "1b087be8e8db423e1374",
+ "kind": "article",
+ "person": "roman-polko",
+ "speakerShare": 0.4,
+ "notes": "Omówienie rozmowy z „Wprost”; cytaty Polki wśród streszczeń redakcji.",
+ "statements": [
+  {
+   "quote": "bo za kilka lat pewnie będzie inny prezydent, a poza tym jest Kongres",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Za kilka lat Stany Zjednoczone będą miały innego prezydenta.",
+   "topic": "usa-zmiana-prezydenta",
+   "type": "prognoza",
+   "horizon": "kilka lat",
+   "certainty": "srednia",
+   "certaintyWords": "„pewnie”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "prezydent USA"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "sprawdzalne po wyborach"
+    ],
+    "termin": [
+     false,
+     "„za kilka lat” jest nieostre"
+    ],
+    "kierunek": [
+     true,
+     "będzie inny"
+    ]
+   }
+  },
+  {
+   "quote": "Mówmy jednym głosem. Wtedy będziemy traktowani podmiotowo i mocno także przez Stany Zjednoczone, bo kiedy nie mówimy jednym głosem, jesteśmy lekceważeni",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli Europa będzie mówić jednym głosem, Stany Zjednoczone będą ją traktować podmiotowo.",
+   "topic": "europa-jednosc-usa",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„Wtedy będziemy traktowani”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Europa i USA"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "podmiotowe traktowanie trudne do zmierzenia"
+    ],
+    "termin": [
+     false,
+     "brak okna czasowego"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne"
+    ]
+   }
+  },
+  {
+   "quote": "Europa ma ten ogromny potencjał: technologiczny, ludnościowy, wykształconych ludzi i różnorodności, z której można czerpać siłę, a która, jeżeli będzie podzielona, będzie wyniszczała się od środka",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli Europa będzie podzielona, będzie się wyniszczać od środka.",
+   "topic": "europa-podzialy",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„będzie wyniszczała się”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Europa"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "wyniszczanie niemierzalne"
+    ],
+    "termin": [
+     false,
+     "brak okna czasowego"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne pod warunkiem"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

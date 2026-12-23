@@ -1,0 +1,97 @@
+{
+ "sourceId": "f6e33b10271cfda4d670",
+ "kind": "article",
+ "person": "roman-polko",
+ "speakerShare": 0.45,
+ "notes": "Depesza PAP z wypowiedziami.",
+ "statements": [
+  {
+   "quote": "powstaje obawa, że takie sytuacje mogą się wymknąć spod kontroli,",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Sytuacje, w których uzbrojeni po stronie białoruskiej mierzą z broni do Polaków na granicy, mogą wymknąć się spod kontroli.",
+   "topic": "granica-bialorus-eskalacja",
+   "type": "ostrzezenie",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "„powstaje obawa”, „mogą”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "granica polsko-białoruska"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "czy dojdzie do niekontrolowanej eskalacji"
+    ],
+    "termin": [
+     false,
+     "brak terminu"
+    ],
+    "kierunek": [
+     false,
+     "tylko możliwość"
+    ]
+   }
+  },
+  {
+   "quote": "Gdy Europa będzie zajęta migrantami to pewnie nastąpi tam kolejny przełom, jak miało to miejsce w Gruzji, Donbasie, czy na Krymie",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Gdy Europa będzie zajęta kryzysem migracyjnym, Putin prawdopodobnie przeprowadzi kolejną ofensywę na Ukrainie lub Bliskim Wschodzie, jak wcześniej w Gruzji, Donbasie czy na Krymie.",
+   "topic": "rosja-nowa-ofensywa",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„pewnie nastąpi”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Rosja, Ukraina lub Bliski Wschód"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "czy nastąpi nowa ofensywa"
+    ],
+    "termin": [
+     false,
+     "brak wyraźnego terminu"
+    ],
+    "kierunek": [
+     true,
+     "nastąpi, z umiarkowaną pewnością"
+    ]
+   }
+  },
+  {
+   "quote": "Dopiero jak powstanie zapora, będzie można luzować zwarte oddziały wojska, pozostawiając ten obszar pod kontrolną Straży Granicznej",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Po powstaniu zapory na granicy z Białorusią będzie można wycofywać zwarte oddziały wojska i pozostawić ten obszar pod kontrolą Straży Granicznej.",
+   "topic": "granica-zapora-wojsko",
+   "type": "warunkowa",
+   "horizon": "po budowie zapory",
+   "certainty": "srednia",
+   "certaintyWords": "„będzie można”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "wojsko na granicy"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "czy po zbudowaniu zapory wojsko zostanie zluzowane"
+    ],
+    "termin": [
+     true,
+     "po powstaniu zapory"
+    ],
+    "kierunek": [
+     true,
+     "będzie można luzować"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

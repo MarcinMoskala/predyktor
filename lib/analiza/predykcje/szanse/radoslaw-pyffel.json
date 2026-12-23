@@ -1108,5 +1108,1430 @@
     "priorContext": "W grudniu 2023 r. przed wyborami na Tajwanie napięcie było wysokie, ale po szczycie Biden–Xi oceniano, że inwazja w bliskim czasie jest mało prawdopodobna."
    }
   ]
+ },
+ "pyu-aiib-kilkukrotnie-zwiekszy-zatrudnienie": {
+  "thesis": "W ciągu kilku najbliższych lat AIIB kilkukrotnie zwiększy zatrudnienie, docelowo do kilkuset osób.",
+  "rundy": [
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2017 r. AIIB działał od roku, miał niespełna sto osób personelu i zapowiadał przyjęcie wielu nowych członków."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "AIIB rozpoczął działalność na początku 2016 roku i na początku 2017 zatrudniał kilkadziesiąt osób. Zapowiadano przyjęcie kolejnych członków i więcej projektów."
+   }
+  ]
+ },
+ "pyu-aiib-wkrotce-przyjmie-nowych-czlonkow": {
+  "thesis": "Wkrótce do AIIB przystąpią nowi członkowie, zapewne Węgry, Rumunia, Kanada oraz wiele państw Ameryki Łacińskiej i Afryki.",
+  "rundy": [
+   {
+    "prior": 0.55,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2017 roku Azjatycki Bank Inwestycji Infrastrukturalnych przygotowywał rozszerzenie członkostwa, a Kanada ogłosiła chęć przystąpienia. Zgłaszały się też inne państwa spoza Azji."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2017 roku Azjatycki Bank Inwestycji Infrastrukturalnych przygotowywał rozszerzenie członkostwa, a Kanada ogłosiła chęć przystąpienia. Zgłaszały się też inne państwa spoza Azji."
+   }
+  ]
+ },
+ "pyu-arktyka-wkrotce-w-centrum-uwagi": {
+  "thesis": "Arktyka i jej surowce staną się bardziej dostępne, a region może za chwilę znaleźć się w centrum uwagi i stać się jednym z głównych obszarów rywalizacji mocarstw.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2025 roku Trump otwarcie mówił o przejęciu Grenlandii, a państwa NATO wzmacniały obecność na Dalekiej Północy. Rosja i Chiny rozwijały współpracę arktyczną."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2025 roku Trump otwarcie mówił o przejęciu Grenlandii, a państwa NATO wzmacniały obecność na Dalekiej Północy. Rosja i Chiny rozwijały współpracę arktyczną."
+   }
+  ]
+ },
+ "pyu-bezposrednie-loty-chiny-polska-2012": {
+  "thesis": "W 2012 r. ruszą bezpośrednie połączenia lotnicze między Chinami a Polską.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2012 r. po grudniowej wizycie prezydenta w Chinach mówiono o zacieśnieniu współpracy, a LOT zapowiadał połączenie Warszawa–Pekin."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "Po wizycie premiera Chin i prezydenta w Pekinie mówiono o ożywieniu kontaktów. LOT szykował się do uruchomienia lotów do Chin."
+   }
+  ]
+ },
+ "pyu-biden-przywroci-usa-do-organizacji": {
+  "thesis": "Administracja Joe Bidena będzie przywracać udział USA w organizacjach międzynarodowych, z których wycofał je Trump.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Joe Biden wygrał wybory i publicznie zapowiadał powrót USA do WHO i porozumienia paryskiego oraz odbudowę multilateralizmu."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2020 r. prezydent elekt Biden zapowiadał powrót USA do WHO i porozumienia paryskiego w pierwszych dniach urzędowania."
+   }
+  ]
+ },
+ "pyu-bojkot-ceremonii-nobla-przez-inne-kraje": {
+  "thesis": "Inne państwa, m.in. Rosja, po raz pierwszy w historii zbojkotują w grudniu 2010 r. ceremonię wręczenia Pokojowej Nagrody Nobla.",
+  "rundy": [
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2010 r. nagrodę miał otrzymać uwięziony Liu Xiaobo, a Pekin wzywał państwa do nieuczestniczenia. Kilkanaście państw, w tym Rosja, zapowiadało nieobecność."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "W dniu ceremonii w grudniu 2010 r. było wiadomo, że kilkanaście państw, w tym Rosja, nie przyśle przedstawicieli po naciskach Chin. Laureat Liu Xiaobo przebywał w więzieniu."
+   }
+  ]
+ },
+ "pyu-brak-istotnych-dzialan-usa-chin": {
+  "thesis": "USA i Chiny nie podejmą istotnych działań przeciw Rosji w sprawie Ukrainy.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "W kwietniu 2014 r., po aneksji Krymu, USA i UE wprowadziły pierwsze sankcje wobec Rosji, a w Donbasie zaczynały się walki. Chiny wstrzymywały się od potępienia."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "USA i UE nałożyły pierwsze sankcje po aneksji Krymu i zapowiadały dalsze w razie eskalacji. Chiny wstrzymywały się od zajęcia strony."
+   }
+  ]
+ },
+ "pyu-brak-neojagiellonskiej-polityki-z-pekinem": {
+  "thesis": "W najbliższej dekadzie nie będzie aktywnej polityki neojagiellońskiej z centrum w Pekinie.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2012 r., po ogłoszeniu partnerstwa strategicznego Polski z Chinami, relacje miały głównie wymiar gospodarczy, a polska polityka opierała się na UE i NATO."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2012 roku Chiny zaczynały mocniej interesować się Europą Środkową, głównie gospodarczo. Nie prowadziły tam własnej gry geopolitycznej."
+   }
+  ]
+ },
+ "pyu-brak-oficjalnych-dzialan-chin-w-dniach": {
+  "thesis": "W najbliższych dniach po 18 marca 2022 r. Chiny, przynajmniej oficjalnie, nic nie zrobią w sprawie wojny w Ukrainie.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trzy tygodnie po inwazji Chiny nie potępiały Rosji ani otwarcie jej nie wspierały. USA ostrzegały Pekin przed pomocą dla Moskwy."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Od trzech tygodni trwała wojna, a Chiny nie potępiały Rosji ani otwarcie jej nie wspierały. 18 marca Biden miał rozmawiać z Xi i ostrzegać przed pomocą dla Moskwy."
+   }
+  ]
+ },
+ "pyu-brak-spektakularnego-pojednania-za-sprawa-chin": {
+  "thesis": "Chinom raczej nie uda się doprowadzić z własnej inicjatywy do spektakularnego pojednania Rosji z Ukrainą.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny niedawno pomogły pogodzić Arabię Saudyjską z Iranem i ogłosiły stanowisko w sprawie Ukrainy. Obie strony wojny były dalekie od rozmów."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny doprowadziły do wznowienia stosunków Arabii Saudyjskiej z Iranem i przedstawiły dokument o wojnie w Ukrainie. Rosja i Ukraina miały całkowicie sprzeczne warunki."
+   }
+  ]
+ },
+ "pyu-brak-wolnej-reki-wobec-tajwanu": {
+  "thesis": "Nie zrealizuje się scenariusz, w którym NATO angażuje się w wojnę w Ukrainie, a Chiny zyskują wolną rękę wobec Tajwanu.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W trzecim tygodniu wojny przywódcy NATO i USA konsekwentnie odrzucali strefę zakazu lotów i wysłanie wojsk, obawiając się wojny z Rosją."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W trzecim tygodniu wojny NATO odrzucało strefę zakazu lotów i udział wojsk, a USA zapewniały o wsparciu Tajwanu."
+   }
+  ]
+ },
+ "pyu-chinczycy-kupia-hute-stalowa-wola": {
+  "thesis": "Jeśli Chińczycy uznają, że przejęcie Huty Stalowa Wola im się opłaca, transakcja zostanie zawarta mimo klęski Covecu.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W połowie 2011 r. chiński Liu Gong negocjował zakup cywilnej części Huty Stalowa Wola. Równocześnie głośne było zerwanie przez Polskę kontraktu z Covec na budowę autostrady A2."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2011 roku LiuGong negocjował zakup części cywilnej Huty Stalowa Wola. Jednocześnie upadał kontrakt Covecu na budowę autostrady, co popsuło klimat wokół chińskich firm."
+   }
+  ]
+ },
+ "pyu-chinskie-inwestycje-100-mld-2015": {
+  "thesis": "W 2015 r. chińskie inwestycje zagraniczne dojdą do 100 mld dolarów rocznie.",
+  "rundy": [
+   {
+    "prior": 0.78,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2010 r. chińskie bezpośrednie inwestycje za granicą wyniosły około 60–70 mld dolarów i szybko rosły, a rząd je wspierał."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2010 r. chińskie bezpośrednie inwestycje za granicą wyniosły niemal 70 mld dolarów i szybko rosły. Władze zachęcały firmy do ekspansji."
+   }
+  ]
+ },
+ "pyu-chinskie-zainteresowanie-infrastruktura-i-energetyka": {
+  "thesis": "Chińczycy będą zainteresowani polską infrastrukturą i energetyką.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chińskie firmy coraz więcej inwestowały w Europie. W Polsce głośny był niedawny nieudany kontrakt na budowę odcinków autostrady."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chińskie firmy coraz więcej inwestowały w Europie. W Polsce głośny był niedawny nieudany kontrakt na budowę odcinków autostrady."
+   }
+  ]
+ },
+ "pyu-chiny-calosciowa-oferta-dla-wysp-pacyfiku": {
+  "thesis": "Chiny zaproponują państwom wysp Pacyfiku jedno całościowe porozumienie zamiast układania się z każdym z osobna.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec maja 2022 r. media ujawniły chiński projekt regionalnego porozumienia z państwami Pacyfiku, a szef chińskiej dyplomacji objeżdżał region przed spotkaniem 30 maja."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Media opisały chiński projekt wspólnego porozumienia z państwami wysp Pacyfiku. Wang Yi odbywał podróż po regionie i na 30 maja zaplanowano spotkanie ministrów."
+   }
+  ]
+ },
+ "pyu-chiny-doplaca-wykonawcy-polskich-autostrad": {
+  "thesis": "Jeśli na budowie polskich autostrad nie da się zarobić, państwo chińskie dopłaci chińskiemu wykonawcy.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2010 r. COVEC wygrał przetarg na odcinki A2 z bardzo niską ceną, co budziło wątpliwości konkurentów. Uważano, że chińskie państwowe spółki mogą liczyć na wsparcie."
+   },
+   {
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "Konsorcjum COVEC wygrało przetarg na odcinki A2 z ofertą znacznie tańszą od konkurencji, co budziło wątpliwości co do opłacalności."
+   }
+  ]
+ },
+ "pyu-chiny-dyskredytuja-nato-propagandowo": {
+  "thesis": "Chiny będą propagandowo próbowały dyskredytować NATO w związku z wojną w Ukrainie.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2022 r. chińskie MSZ i media państwowe wskazywały rozszerzanie NATO jako źródło konfliktu."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2022 r. chińscy dyplomaci i media państwowe wskazywali na NATO i USA jako źródło kryzysu."
+   }
+  ]
+ },
+ "pyu-chiny-korzystaja-na-prosbach-rosji": {
+  "thesis": "Chiny mogą dużo skorzystać na tym, że obłożona sankcjami Rosja musi prosić je o pomoc, i już stają się beneficjentem tej sytuacji.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja po sankcjach traciła zachodnie rynki i szukała wsparcia w Chinach. Pekin nie potępił inwazji."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "Zachód objął Rosję szerokimi sankcjami, a Chiny nie przyłączyły się do nich i utrzymywały handel z Moskwą."
+   }
+  ]
+ },
+ "pyu-chiny-nie-beda-alternatywa-dla-ue-rosji": {
+  "thesis": "Chiny przez co najmniej dekadę nie dadzą się wciągnąć w rolę alternatywy ani dla Unii Europejskiej, ani dla Rosji (jako partner Polski).",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "srednia",
+    "priorContext": "Na przełomie 2011 i 2012 r. Polska i Chiny ogłosiły partnerstwo strategiczne, a Pekin szykował format współpracy z Europą Środkową. Handel Chin z UE i więzi z Rosją były dla niego dużo ważniejsze."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "Chiny rozwijały handel z UE i partnerstwo z Rosją, unikając formalnych sojuszy; w Polsce dyskutowano o zwrocie ku Chinom."
+   }
+  ]
+ },
+ "pyu-chiny-nie-zerwa-calkowicie-z-rosja": {
+  "thesis": "Chiny nie zerwą całkowicie z Rosją, ponieważ jej potrzebują.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Tuż po wizycie Xi Jinpinga w Moskwie oba państwa deklarowały pogłębianie partnerstwa. Zachód naciskał na Pekin, by nie wspierał Rosji."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2023 r. Xi Jinping odwiedził Moskwę, a handel chińsko-rosyjski bił rekordy."
+   }
+  ]
+ },
+ "pyu-chiny-ostrozne-ekonomicznie-wobec-rosji": {
+  "thesis": "Można liczyć na ekonomiczną rozwagę Chin w sprawie Rosji: będą chciały zyskać na tej sytuacji jak najwięcej bez niepotrzebnych kosztów.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku lutego Chiny i Rosja ogłosiły partnerstwo bez granic, po czym Rosja napadła na Ukrainę. Zachód nałożył ostre sankcje, a chińskie firmy zachowywały ostrożność."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "wysoka",
+    "priorContext": "Od trzech tygodni trwała rosyjska inwazja na Ukrainę, a Zachód nałożył szerokie sankcje. Pekin nie potępił Rosji, a USA ostrzegały go przed udzielaniem jej pomocy."
+   }
+  ]
+ },
+ "pyu-chiny-przy-stole-rozmow-o-ukrainie": {
+  "thesis": "Gdy dojdzie do rozmów pokojowych w sprawie Ukrainy, Chiny będą siedzieć przy stole.",
+  "rundy": [
+   {
+    "prior": 0.32,
+    "priorConfidence": "srednia",
+    "priorContext": "W czerwcu 2024 r. Chiny nie pojechały na szczyt w Szwajcarii i promowały własną inicjatywę z Brazylią. Rozmów pokojowych Rosji z Ukrainą nie było."
+   },
+   {
+    "prior": 0.4,
+    "priorConfidence": "srednia",
+    "priorContext": "Chiny ogłosiły własne propozycje pokojowe i nie przyjechały na szczyt w Szwajcarii. W USA trwała kampania z Trumpem zapowiadającym szybkie porozumienie."
+   }
+  ]
+ },
+ "pyu-chiny-stopniowo-zwasalizuja-rosje": {
+  "thesis": "Chiny będą stopniowo wasalizować Rosję: przejmować aktywa, zawierać z nią coraz korzystniejsze dla siebie umowy i wciągać ją w swój system finansowo-bankowy.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Po inwazji Zachód odciął część rosyjskich banków od SWIFT i zamroził rezerwy. Chiny pozostawały najważniejszym dużym partnerem Rosji."
+   },
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 roku zachodnie sankcje odcięły Rosję od dużej części rynków finansowych. Chiny nie potępiły inwazji, ale działały ostrożnie."
+   }
+  ]
+ },
+ "pyu-chiny-stopniowo-zwieksza-import": {
+  "thesis": "Chiny będą stopniowo zwiększać import.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2011 roku chiński import szybko rósł, a plan pięcioletni zakładał zwiększenie konsumpcji wewnętrznej. Obawiano się spowolnienia w Europie."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny były drugim importerem świata, a plan pięcioletni stawiał na popyt wewnętrzny i większy import."
+   }
+  ]
+ },
+ "pyu-chiny-w-europie-srodkowej-mimo-polski": {
+  "thesis": "Chiny są i będą obecne w Europie Środkowej niezależnie od tego, co zrobi Polska.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "srednia",
+    "priorContext": "Chiny rozwijały format 16+1 z państwami Europy Środkowej i Wschodniej oraz inicjatywę Pasa i Szlaku, a handel z regionem rósł."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W kwietniu 2016 r. Chiny rozwijały współpracę z 16 państwami Europy Środkowo-Wschodniej i inicjatywę Pasa i Szlaku. Ich obecność w regionie rosła."
+   }
+  ]
+ },
+ "pyu-chiny-wysla-inwestycje-turystow-studentow-2020": {
+  "thesis": "W dekadzie 2011–2020 Chiny wyślą za granicę kilkaset miliardów dolarów inwestycji, setki milionów turystów i dziesiątki milionów studentów.",
+  "rundy": [
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2011 r. za granicę wyjeżdżało rocznie około 60–70 mln Chińczyków i kilkaset tysięcy studentów. Inwestycje zagraniczne szybko rosły."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "Chiny inwestowały za granicą kilkadziesiąt miliardów dolarów rocznie, około 60–70 mln Chińczyków wyjeżdżało rocznie, a studentów za granicą było kilkaset tysięcy rocznie."
+   }
+  ]
+ },
+ "pyu-czestsze-wykupy-polskich-firm-przez-chinczykow": {
+  "thesis": "Polskie firmy będą coraz częściej wykupywane przez chiński kapitał.",
+  "rundy": [
+   {
+    "prior": 0.22,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2012 roku chińskie inwestycje zagraniczne szybko rosły, a w Polsce głośne było przejęcie części Huty Stalowa Wola przez LiuGong. Takie transakcje w Polsce były jednak nieliczne."
+   },
+   {
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "Chińskie inwestycje zagraniczne szybko rosły, a w Polsce LiuGong właśnie kupił część Huty Stalowa Wola. Takich transakcji w Polsce było jednak niewiele."
+   }
+  ]
+ },
+ "pyu-demografia-chin-technologia-zamiast-imigrantow": {
+  "thesis": "Chiny nie będą rozwiązywać problemów demograficznych przez sprowadzanie imigrantów, lecz postawią na rozwiązania technologiczne.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2022 roku było jasne, że ludność Chin zaczyna się kurczyć. Władze inwestowały w robotyzację, a imigracja do Chin była znikoma i mocno ograniczona."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2022 r. było wiadomo, że ludność Chin przestaje rosnąć i szybko się starzeje. Kraj prowadził bardzo restrykcyjną politykę imigracyjną."
+   }
+  ]
+ },
+ "pyu-dwa-chinskie-banki-w-polsce-2012": {
+  "thesis": "W 2012 r. dwa chińskie banki otworzą placówki w Polsce.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2012 r. relacje polsko-chińskie się ożywiały po ogłoszeniu strategicznego partnerstwa, a duże chińskie banki rozwijały sieć w Europie i przygotowywały oddziały w Polsce."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2012 r., po wizycie prezydenta w Chinach, chińskie banki zapowiadały otwarcie placówek w Polsce."
+   }
+  ]
+ },
+ "pyu-dzialania-wokol-tajwanu-zwiekszaja-napiecia": {
+  "thesis": "Wszelkie międzynarodowe działania dotyczące Tajwanu będą powodować narastanie napięcia.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "Po sierpniowej wizycie Pelosi Chiny przeprowadziły wielkie manewry wokół Tajwanu. Xi na zjeździe partii nie wykluczył użycia siły."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "Po sierpniowej wizycie Pelosi Chiny przeprowadziły wielkie manewry wokół Tajwanu. Xi na zjeździe partii nie wykluczył użycia siły."
+   }
+  ]
+ },
+ "pyu-epidemia-nie-zagrozi-wladzy-w-chinach": {
+  "thesis": "Epidemia koronawirusa raczej nie przybierze rozmiarów, które zagroziłyby władzy w Chinach.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec stycznia 2020 r. Wuhan był odcięty, a liczba zakażeń szybko rosła. Część komentatorów pytała o skutki polityczne dla Pekinu."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec stycznia 2020 roku władze Chin odcięły Hubei i mobilizowały cały kraj. Krytyka dotyczyła głównie władz lokalnych."
+   }
+  ]
+ },
+ "pyu-europa-chiny-rozmowy-o-lancuchach-dostaw": {
+  "thesis": "Między Europą a Chinami będą się toczyć rozmowy o roli państw w kształtujących się na nowo łańcuchach dostaw.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "UE ogłosiła właśnie cła tymczasowe na chińskie auta elektryczne i mówiła o ograniczaniu ryzyka w łańcuchach dostaw, utrzymując kanały rozmów z Pekinem."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "Komisja Europejska zapowiedziała cła na chińskie auta elektryczne, a Chiny i UE zaczynały o tym rozmawiać. Mówiono o zmniejszaniu ryzyka w łańcuchach dostaw."
+   }
+  ]
+ },
+ "pyu-europa-zachodnia-bez-bramy-srodkowoeuropejskiej": {
+  "thesis": "Jest mało prawdopodobne, by Chiny i Europa Zachodnia potrzebowały w handlu pośrednictwa Europy Środkowej, w tym Polski jako „bramy”.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2017 roku w Polsce dużo mówiono o roli „bramy” w Nowym Jedwabnym Szlaku. Zdecydowana większość handlu Chin z Europą Zachodnią odbywała się jednak drogą morską i bez pośredników."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2017 r. w Polsce mówiono o roli „bramy do Europy” w ramach Nowego Jedwabnego Szlaku. Handel Chin z Europą Zachodnią odbywał się głównie drogą morską, a kolejowy dopiero rósł."
+   }
+  ]
+ },
+ "pyu-filia-chinskiej-telewizji-w-warszawie-2012": {
+  "thesis": "W 2012 roku w Warszawie powstanie filia chińskiej telewizji.",
+  "rundy": [
+   {
+    "prior": 0.35,
+    "priorConfidence": "niska",
+    "priorContext": "Na początku 2012 r. Chiny intensywnie rozbudowywały zagraniczne media, a po wizycie prezydenta w Pekinie zapowiadano nowe formy współpracy z Polską."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "niska",
+    "priorContext": "Po wizycie w Pekinie mówiono o ożywieniu współpracy, także medialnej. Chińskie media państwowe rozbudowywały obecność za granicą."
+   }
+  ]
+ },
+ "pyu-indie-zwrot-z-powrotem-ku-usa": {
+  "thesis": "Indie po okresie zbliżenia z Chinami wykonają zwrot z powrotem w stronę USA, w czasie prezydentury Trumpa lub po niej.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Po amerykańskich cłach Narendra Modi pojechał do Chin na szczyt SzOW. Indie od lat prowadziły politykę wielowektorową, a spór graniczny z Chinami pozostawał nierozwiązany."
+   },
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "W sierpniu 2025 roku USA nałożyły na Indie wysokie cła, a Modi pojechał na szczyt SzOW do Chin. Spory graniczne i współpraca obronna Indii z USA trwały."
+   }
+  ]
+ },
+ "pyu-japonia-wesprze-usa-przeciw-chinom": {
+  "thesis": "W przeciwstawianiu się Chinom Amerykanów na pewno wesprze Japonia.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trump objął właśnie urząd i wycofał USA z TPP, co zaniepokoiło Japonię. Sojusz pozostawał podstawą bezpieczeństwa Japonii, która spierała się z Chinami o wyspy Senkaku."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Japonia miała spór z Chinami o wyspy Senkaku i traktat sojuszniczy z USA, a rząd Abe zacieśniał współpracę obronną."
+   }
+  ]
+ },
+ "pyu-jedwabny-szlak-globalna-platforma-handlowa": {
+  "thesis": "Wraz z Jedwabnym Szlakiem powstanie coś w rodzaju globalnej platformy handlowej („globalne Allegro”), co w olbrzymim stopniu zwiększy rolę handlu elektronicznego.",
+  "rundy": [
+   {
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2015 r. chiński e-commerce rósł bardzo szybko, a wokół Pasa i Szlaku krążyły ambitne wizje cyfrowego handlu."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "Chiny promowały Jedwabny Szlak, a Alibaba mówiła o światowej platformie handlu. Konkretów było niewiele."
+   }
+  ]
+ },
+ "pyu-jedwabny-szlak-powstanie-bez-polski": {
+  "thesis": "Nowy Jedwabny Szlak, długoterminowy projekt globalny, powstanie niezależnie od tego, czy Polska będzie w nim uczestniczyć.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2015 roku Chiny intensywnie promowały Pas i Szlak, powstał AIIB i Fundusz Jedwabnego Szlaku. Wiele państw deklarowało udział."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2015 r. Pekin rozwijał Inicjatywę Pasa i Szlaku, powstał AIIB, a w Suzhou odbył się szczyt 16+1."
+   }
+  ]
+ },
+ "pyu-kolejna-wizyta-w-chinach-bez-przelomu": {
+  "thesis": "Bez długofalowej polityki wobec Chin za parę lat odbędzie się kolejna wizyta z tymi samymi oczekiwaniami, bez przełomu dla polskich firm.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2015 roku prezydent Andrzej Duda odwiedził Chiny, a w Polsce mówiono o wielkich szansach dla firm. Wcześniejsze wizyty nie zmieniły istotnie bilansu handlowego."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "Prezydent Duda był właśnie w Chinach, a z wizytą wiązano duże nadzieje dla polskich firm. Deficyt handlowy z Chinami był bardzo duży."
+   }
+  ]
+ },
+ "pyu-koniec-chin-jako-taniej-fabryki": {
+  "thesis": "Model Chin jako taniej „fabryki świata” stopniowo się kończy, bo Chiny stają się drogie, a najtańsza produkcja przenosi się do innych krajów.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2012 r. płace w Chinach rosły kilkanaście procent rocznie, a firmy odzieżowe przenosiły zamówienia do Wietnamu i Bangladeszu."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Płace w Chinach rosły o kilkanaście procent rocznie, a część taniej produkcji przenoszono do Wietnamu czy Bangladeszu."
+   }
+  ]
+ },
+ "pyu-koniec-dotacji-i-skurczenie-rynku-budowlanego": {
+  "thesis": "W Polsce wkrótce skończą się unijne dotacje, a rynek budowy infrastruktury znacznie się zmniejszy.",
+  "rundy": [
+   {
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2017 r. wydawanie funduszy z perspektywy 2014–2020 dopiero nabierało tempa, a przetargi drogowe i kolejowe były przed szczytem realizacji."
+   },
+   {
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2017 r. wydawanie funduszy z perspektywy 2014–2020 dopiero nabierało tempa, a przetargi drogowe i kolejowe były przed szczytem."
+   }
+  ]
+ },
+ "pyu-koniec-planow-partnerstwa-z-chinami": {
+  "thesis": "Polska nie ma co liczyć na długofalowe działania wobec Chin ani na strategiczne partnerstwo z nimi na wzór Nigerii, Argentyny czy Kanady.",
+  "rundy": [
+   {
+    "prior": 0.62,
+    "priorConfidence": "niska",
+    "priorContext": "Relacje polsko-chińskie były wtedy skromne, z dużym deficytem handlowym po stronie Polski. Pojawiały się pierwsze chińskie inwestycje i projekty."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "Polska i Chiny miały od 2004 roku „przyjacielskie stosunki partnerskie”, przy dużym deficycie handlowym po polskiej stronie. Zainteresowanie chińskimi inwestycjami rosło, ale spójnej strategii brakowało."
+   }
+  ]
+ },
+ "pyu-koniec-wzrostu-pkb-7-8-procent": {
+  "thesis": "PKB Chin nie będzie już rósł w tempie 7–8 proc. rocznie.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny miały cel wzrostu około 5 proc. na 2025 rok i zmagały się z kryzysem nieruchomości oraz starzeniem społeczeństwa."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2025 r. Chiny celowały we wzrost około 5%, zmagając się z kryzysem nieruchomości i deflacją."
+   }
+  ]
+ },
+ "pyu-liu-gong-przejmie-hute-stalowa-wola": {
+  "thesis": "Nowym właścicielem cywilnej części Huty Stalowa Wola zostanie chiński koncern Liu Gong (autor daje temu 90 procent).",
+  "rundy": [
+   {
+    "prior": 0.77,
+    "priorConfidence": "srednia",
+    "priorContext": "Huta Stalowa Wola chciała sprzedać część cywilną, a chiński LiuGong był wskazywany jako inwestor. Umowy kupna jeszcze nie było."
+   },
+   {
+    "prior": 0.87,
+    "priorConfidence": "srednia",
+    "priorContext": "Huta Stalowa Wola prywatyzowała część cywilną, produkującą maszyny budowlane. Z koncernem LiuGong uzgodniono memorandum i trwały prace nad finalną umową."
+   }
+  ]
+ },
+ "pyu-liu-xiaobo-nie-przekona-chinczykow": {
+  "thesis": "Liu Xiaobo, popierany przez USA, ma małe szanse, by Chińczycy uznali go za swego i by przekonał ich do demokracji i praw człowieka.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2010 r. uwięziony Liu Xiaobo otrzymał Pokojową Nagrodę Nobla pod jego nieobecność, a chińskie media blokowały informacje o nim."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "10 grudnia 2010 r. przyznano Pokojową Nagrodę Nobla uwięzionemu Liu Xiaobo, a Chiny ostro protestowały i cenzurowały informacje."
+   }
+  ]
+ },
+ "pyu-masowe-powroty-po-nowym-roku-2020": {
+  "thesis": "Na kilka dni przed 10 lutego 2020 r. w Chinach zaczną się powroty po Nowym Roku, w których będą podróżować nawet setki milionów ludzi.",
+  "rundy": [
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "Pod koniec stycznia 2020 roku Wuhan był odcięty, władze przedłużyły ferie noworoczne, a część prowincji odsunęła wznowienie pracy do 10 lutego. Ruch w okresie świątecznym zwykle liczono w miliardach przejazdów."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "Trwała epidemia koronawirusa, Wuhan był zamknięty, a władze przedłużyły świąteczną przerwę i odradzały podróże."
+   }
+  ]
+ },
+ "pyu-morze-poludniowochinskie-bez-starcia-2021": {
+  "thesis": "Na Morzu Południowochińskim w 2021 r. najbardziej prawdopodobna jest kontynuacja stanu z 2020 r.: presja i manewry USA i Chin bez bezpośredniego starcia.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2020 r. na Morzu Południowochińskim USA i Chiny prowadziły liczne manewry i operacje swobody żeglugi przy rosnącym napięciu, bez starć."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2020 roku USA i Chiny nasiliły manewry na Morzu Południowochińskim. Nie doszło do starcia zbrojnego, a zaczynała się nowa administracja w USA."
+   }
+  ]
+ },
+ "pyu-nacjonalistyczna-mlodziez-po-ogloszeniu-rzadu": {
+  "thesis": "Jeśli chiński rząd ogłosi, że Nobel dla Liu Xiaobo to mieszanie się w sprawy wewnętrzne Chin, do akcji ruszy nacjonalistyczna młodzież.",
+  "rundy": [
+   {
+    "prior": 0.05,
+    "priorConfidence": "srednia",
+    "priorContext": "Po przyznaniu Pokojowej Nagrody Nobla Liu Xiaobo Chiny ostro zaprotestowały i cenzurowały informacje. We wrześniu 2010 roku trwał też spór z Japonią, któremu towarzyszyły protesty."
+   },
+   {
+    "prior": 0.05,
+    "priorConfidence": "srednia",
+    "priorContext": "W październiku 2010 r. Chiny ostro potępiły przyznanie Nobla Liu Xiaobo i cenzurowały informacje o nagrodzie. Władze były ostrożne wobec wszelkich demonstracji."
+   }
+  ]
+ },
+ "pyu-napiecia-wzrosna-gdy-chiny-dogonia-usa": {
+  "thesis": "Gdy Chiny zbliżą się potencjałem do Stanów Zjednoczonych, napięcia wokół nich będą rosły.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2012 r. Chiny szybko rosły gospodarczo i wojskowo, a USA ogłosiły przesunięcie uwagi na Azję i Pacyfik. Dyskutowano o ryzyku rywalizacji mocarstw."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny szybko zbliżały się gospodarczo do USA, a Waszyngton ogłosił zwrot ku Azji i Pacyfikowi."
+   }
+  ]
+ },
+ "pyu-negocjacje-o-roli-polski-10-15-lat": {
+  "thesis": "Negocjacje z Chinami o roli Polski w Nowym Jedwabnym Szlaku potrwają jeszcze 10–15 lat i obejmą kolejnych prezydentów oraz premierów.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "Po wizytach Andrzeja Dudy w Chinach i Xi Jinpinga w Polsce mówiono o dużych perspektywach Nowego Jedwabnego Szlaku. Konkretne ustalenia były jednak skromne, a relacje zależne od szerszej polityki sojuszniczej."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2017 r. Polska deklarowała udział w Nowym Jedwabnym Szlaku po wizycie Xi w 2016 r. Konkretnych porozumień było niewiele."
+   }
+  ]
+ },
+ "pyu-niejasne-oswiadczenia-chin-bez-skutkow": {
+  "thesis": "Jeśli przez kolejny tydzień sytuacja na froncie w Ukrainie się nie zmieni, Chiny prawdopodobnie wydadzą kilka trudnych do zinterpretowania oświadczeń, z których nic nie wyniknie, albo będą powtarzać znaną taktykę.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "18 marca 2022 r. wojna trwała trzy tygodnie, a Chiny unikały zajęcia jasnego stanowiska. Tego dnia zaplanowana była rozmowa Bidena z Xi."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny nie potępiały Rosji, mówiły o dialogu i krytykowały sankcje. Tego dnia Xi Jinping rozmawiał z Bidenem, który ostrzegał przed wspieraniem Moskwy."
+   }
+  ]
+ },
+ "pyu-odpowiedz-chin-na-ladowanie-pelosi": {
+  "thesis": "Jeśli Pelosi wyląduje na Tajwanie, Chiny na pewno odpowiedzą działaniami dyplomatycznymi, a być może nie tylko dyplomatycznymi.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "2 sierpnia 2022 r. Chiny ostro ostrzegały przed wizytą Pelosi i koncentrowały siły w pobliżu cieśniny."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "2 sierpnia 2022 roku samolot Pelosi zmierzał na Tajwan, a chińskie MSZ i wojsko ostrzegały przed poważnymi konsekwencjami."
+   }
+  ]
+ },
+ "pyu-partnerstwo-z-polska-nie-zostanie-martwe": {
+  "thesis": "Jeśli Chiny utrzymają tempo rozwoju, strategiczne partnerstwo z Polską nie pozostanie martwym dokumentem.",
+  "rundy": [
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "Pod koniec 2011 r. Polska i Chiny ogłosiły partnerstwo strategiczne. Wymiana handlowa rosła, ale była bardzo niezrównoważona."
+   },
+   {
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "Niedawno Polska i Chiny podpisały deklarację o partnerstwie strategicznym. Chiny szybko się rozwijały i szukały partnerów w regionie."
+   }
+  ]
+ },
+ "pyu-pelne-wsparcie-chin-bez-oglaszania": {
+  "thesis": "Nawet jeśli Chiny udzielą Rosji pełnego wsparcia w wojnie, nie będą tego uroczyście ogłaszać.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "Xi Jinping był właśnie z wizytą w Moskwie, a USA ostrzegały Chiny przed dostarczaniem Rosji broni. Pekin przedstawiał się jako strona neutralna i proponował rozmowy pokojowe."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2023 roku Xi odwiedzał Moskwę, a USA ostrzegały Chiny przed dostawami broni. Pekin przedstawiał się jako strona neutralna i proponował pokój."
+   }
+  ]
+ },
+ "pyu-pieniadze-na-infrastrukture-arktyczna-przy-chinach": {
+  "thesis": "Jeśli Chińczycy będą chcieli rozwijać arktyczny szlak żeglugowy, to prawdopodobnie popłynie strumień pieniędzy na nową infrastrukturę.",
+  "rundy": [
+   {
+    "prior": 0.35,
+    "priorConfidence": "niska",
+    "priorContext": "Jesienią 2025 r. chiński kontenerowiec popłynął Północną Drogą Morską do Europy. Chińskie firmy były dotąd ostrożne z inwestycjami w rosyjską Arktykę z powodu sankcji."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "Jesienią 2025 r. chińscy armatorzy testowali kontenerowe rejsy Północną Drogą Morską. Infrastruktura na szlaku była skromna, a chińskie inwestycje w rosyjskiej Arktyce ostrożne."
+   }
+  ]
+ },
+ "pyu-pkb-chin-4-kwartal-i-rok-2020": {
+  "thesis": "PKB Chin w IV kwartale 2020 r. wzrośnie o około 8%, a w całym roku o około 2%.",
+  "rundy": [
+   {
+    "prior": 0.1,
+    "priorConfidence": "srednia",
+    "priorContext": "W III kwartale 2020 r. PKB Chin wzrósł o 4,9% rok do roku. Na IV kwartał prognozowano dalsze przyspieszenie do około 6%, a na cały rok około 2%."
+   },
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2020 r. chińska gospodarka odbijała po pandemii: PKB w III kwartale wzrósł o 4,9 procent, a prognozy na cały rok mówiły o około 2 procentach."
+   }
+  ]
+ },
+ "pyu-polska-bez-najlepszych-chinskich-studentow": {
+  "thesis": "Polska nie przyciągnie najlepszych chińskich studentów; wybiorą kraje anglojęzyczne, Niemcy, Francję lub Włochy.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2012 roku chińscy studenci masowo wyjeżdżali do USA, Wielkiej Brytanii i Australii. W Polsce było ich bardzo niewielu."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2012 r. chińskich studentów w Polsce było kilkuset, a większość wyjeżdżała do USA, Wielkiej Brytanii, Australii i innych krajów anglojęzycznych."
+   }
+  ]
+ },
+ "pyu-polska-dalej-w-pasie-i-szlaku": {
+  "thesis": "Polska pod nowym rządem będzie nadal angażować się w chińską inicjatywę Pasa i Szlaku.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "Prezydent Duda i minister spraw zagranicznych odwiedzili Chiny pod koniec 2015 r., a na czerwiec 2016 planowano wizytę Xi Jinpinga w Polsce."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "srednia",
+    "priorContext": "Prezydent Duda odwiedził Chiny w listopadzie 2015 r., a Polska należała do AIIB i formatu 16+1. Zapowiadano wizytę Xi w Polsce."
+   }
+  ]
+ },
+ "pyu-polska-dyplomacja-kupiecka-wobec-chin": {
+  "thesis": "Polska będzie prawdopodobnie prowadzić wobec Chin dyplomację kupiecką, nastawioną przede wszystkim na interesy gospodarcze.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2008 r. polski rząd szukał chińskich inwestycji i eksportu, a premier szykował wizytę w Chinach."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W październiku 2008 roku premier Tusk był w Pekinie na szczycie ASEM. Rząd akcentował współpracę gospodarczą, a Polska miała duży deficyt w handlu z Chinami."
+   }
+  ]
+ },
+ "pyu-polska-liderem-regionu-w-inwestycjach-chin": {
+  "thesis": "W najbliższych miesiącach po styczniu 2012 r. Polska stanie się liderem w regionie pod względem chińskich inwestycji i intensywności współpracy z Chinami.",
+  "rundy": [
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "Relacje zacieśniano po wizycie prezydenta Komorowskiego w Chinach pod koniec 2011 r., ale chińska firma Covec porzuciła budowę autostrady, a Węgry były liderem chińskich inwestycji w regionie."
+   },
+   {
+    "prior": 0.18,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2012 r. Polska zacieśniała relacje z Pekinem, ale inwestycje chińskie w Polsce były niewielkie, a większe trafiały na Węgry."
+   }
+  ]
+ },
+ "pyu-polska-wciaga-chiny-w-agende-polityczna": {
+  "thesis": "Polska podejmie kolejne próby wciągnięcia Chin w swoją agendę polityczną, w tym w sprawę Ukrainy.",
+  "rundy": [
+   {
+    "prior": 0.35,
+    "priorConfidence": "niska",
+    "priorContext": "W kwietniu 2016 r. polska dyplomacja rozwijała relacje z Chinami, a przed czerwcową wizytą Xi w Warszawie dominowały tematy gospodarcze."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "niska",
+    "priorContext": "W 2016 r. polskie władze zabiegały o relacje z Chinami, a jednocześnie mocno akcentowały zagrożenie ze strony Rosji."
+   }
+  ]
+ },
+ "pyu-polskie-firmy-w-przetargach-aiib": {
+  "thesis": "Od 2016 r. polskie firmy budowlane będą mogły startować w przetargach na infrastrukturę w Azji finansowanych przez AIIB.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2015 r. AIIB właśnie się tworzył z kapitałem 100 mld dolarów, a Polska podpisała umowę jako członek założyciel i czekała na ratyfikację. Bank zapowiadał otwarte przetargi."
+   },
+   {
+    "prior": 0.94,
+    "priorConfidence": "srednia",
+    "priorContext": "Polska przystąpiła do grona założycieli Azjatyckiego Banku Inwestycji Infrastrukturalnych, który miał ruszyć wkrótce."
+   }
+  ]
+ },
+ "pyu-potezne-chiny-bez-rozliczen-za-tiananmen": {
+  "thesis": "Jeśli KPCh odbuduje potęgę Chin, nikt nie będzie jej wypominał Tiananmen ani więzienia Liu Xiaobo.",
+  "rundy": [
+   {
+    "prior": 0.12,
+    "priorConfidence": "niska",
+    "priorContext": "W grudniu 2010 r. przyznano Pokojową Nagrodę Nobla uwięzionemu Liu Xiaobo. Chiny ostro protestowały, a ich gospodarka szybko rosła."
+   },
+   {
+    "prior": 0.1,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2010 r. wręczano Nobla dla uwięzionego Liu Xiaobo, a Chiny gwałtownie protestowały. Gospodarka Chin właśnie wyprzedziła japońską."
+   }
+  ]
+ },
+ "pyu-procedury-zablokuja-chinskie-tempo-budowy": {
+  "thesis": "Chińskie firmy budowlane nie muszą powtórzyć w Polsce swojego tempa budowy, bo będą je blokować polskie procedury.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2008 r. Polska przygotowywała się do Euro 2012 i szukała wykonawców dróg; mówiono o zainteresowaniu firm z Chin, znanych z szybkiego budowania. Polskie inwestycje często opóźniały się przez procedury."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2008 r. Polska przygotowywała inwestycje drogowe przed Euro 2012, które często opóźniały się z powodu procedur i protestów."
+   }
+  ]
+ },
+ "pyu-projekty-chin-na-bialorusi-3-4-lata": {
+  "thesis": "W ciągu 3–4 lat od 2010 r. Chiny zrealizują na Białorusi 89 projektów inwestycyjnych, w tym 30 w energetyce.",
+  "rundy": [
+   {
+    "prior": 0.05,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2010 r. Mińsk i Pekin ogłaszały duże plany inwestycyjne i linie kredytowe. Realizacja wcześniejszych porozumień szła powoli."
+   },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2010 r. Mińsk i Pekin ogłaszały rozbudowane listy projektów i linie kredytowe. Realizacja wcześniejszych zapowiedzi szła powoli."
+   }
+  ]
+ },
+ "pyu-przetrwaja-tylko-firmy-z-projektami-zagranicznymi": {
+  "thesis": "Za kilka lat popyt na polskim rynku infrastrukturalnym się skończy i przetrwają tylko firmy, które teraz zainwestują w projekty zagraniczne.",
+  "rundy": [
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2017 r. ruszały przetargi z unijnej perspektywy 2014–2020, a rząd zapowiadał duże programy drogowe i kolejowe."
+   },
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "Polska realizowała duże programy drogowe i kolejowe z funduszy UE na lata 2014–2020. Branża obawiała się spadku zamówień po tej perspektywie."
+   }
+  ]
+ },
+ "pyu-represje-w-hongkongu-potrwaja": {
+  "thesis": "Represje w Hongkongu wobec protestujących na podstawie prawa o bezpieczeństwie narodowym potrwają jeszcze jakiś czas.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2020 r. po wprowadzeniu w czerwcu prawa o bezpieczeństwie narodowym aresztowano działaczy i polityków opozycji, a Pekin nie wskazywał na ustępstwa."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2020 r. w Hongkongu trwały aresztowania i procesy działaczy opozycji na podstawie nowego prawa o bezpieczeństwie narodowym. Nic nie wskazywało na zmianę kursu."
+   }
+  ]
+ },
+ "pyu-rola-chin-bedzie-rosla": {
+  "thesis": "Rola i obecność Chin, dzięki Nowemu Jedwabnemu Szlakowi, będą się tylko zwiększać.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2015 r. Chiny rozwijały inicjatywę Pasa i Szlaku oraz uruchamiały Azjatycki Bank Inwestycji Infrastrukturalnych. Jednocześnie ich gospodarka zwalniała i przeszła letni krach giełdowy."
+   },
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2015 r. Chiny promowały Pas i Szlak, powstawał AIIB, a inwestycje zagraniczne rosły."
+   }
+  ]
+ },
+ "pyu-rosja-bez-samodzielnej-rywalizacji-supermocarstw": {
+  "thesis": "Rosja w dłuższej perspektywie nie będzie w stanie samodzielnie rywalizować z USA ani z Chinami i ma małe szanse wrócić do roli jednego z dwóch supermocarstw.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2014 r. gospodarka Rosji była kilkakrotnie mniejsza od chińskiej i amerykańskiej, a jej wzrost wyhamował."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2014 r. PKB Rosji był kilkakrotnie mniejszy od amerykańskiego i chińskiego, a gospodarka zależała od ropy i gazu."
+   }
+  ]
+ },
+ "pyu-rosja-zwroty-ku-zachodowi-xxi-wiek": {
+  "thesis": "Rosja w XXI wieku jeszcze nie raz zrobi zwrot w stronę Zachodu i może być sojusznikiem USA.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "W kwietniu 2014 r. po aneksji Krymu relacje Rosji z Zachodem były najgorsze od zimnej wojny, a Moskwa zbliżała się do Chin."
+   },
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "Po aneksji Krymu relacje Rosji z Zachodem były najgorsze od zimnej wojny. W przeszłości zdarzały się okresy zbliżenia, np. po 2001 roku i w czasie resetu."
+   }
+  ]
+ },
+ "pyu-rozliczenia-lokalnych-urzednikow-po-epidemii": {
+  "thesis": "Po epidemii w Chinach nastąpią rozliczenia: władza centralna rozliczy lokalnych urzędników.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec stycznia 2020 roku w Chinach narastało oburzenie na władze Wuhanu i Hubei za spóźnioną reakcję na epidemię. Burmistrz Wuhanu publicznie oferował dymisję."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec stycznia 2020 r. władze Wuhanu krytykowano za opóźnianie informacji o wirusie. Po SARS i innych kryzysach karano urzędników."
+   }
+  ]
+ },
+ "pyu-rozruchy-po-zwyciestwie-trumpa-mniej-prawdopodobne": {
+  "thesis": "Po zdecydowanym zwycięstwie Trumpa w 2024 r. rozruchy i problemy z uznaniem wyniku są mniej prawdopodobne.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trump wygrał wyraźnie, z przewagą także w głosowaniu powszechnym według wstępnych wyników. Wcześniej obawiano się sporów o wynik i przemocy, szczególnie przy wyrównanej walce."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "6 listopada 2024 r. było już jasne, że Trump wygrał wyraźnie. Przed wyborami obawiano się przede wszystkim sporów o wynik w razie jego porażki."
+   }
+  ]
+ },
+ "pyu-selektywna-blokada-tajwanu-nieprawdopodobna": {
+  "thesis": "Selektywna blokada Tajwanu przez Chiny, zamykająca wyspę tylko dla statków amerykańskich, jest w zasadzie nieprawdopodobna.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Jesienią 2022 roku po manewrach wokół Tajwanu rozważano różne scenariusze blokady. Selektywne zamknięcie wyspy tylko dla Amerykanów uchodziło za mało realne."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Jesienią 2022 r., po sierpniowych manewrach, analitycy rozważali różne warianty blokady Tajwanu."
+   }
+  ]
+ },
+ "pyu-swiateczne-dostawy-z-chin-niezagrozone-2022": {
+  "thesis": "Protesty i lockdowny w Chinach raczej nie zagrożą świątecznym dostawom towarów z Chin w sezonie 2022.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W Chinach trwały protesty przeciw polityce zero covid i lokalne lockdowny. Transport morski na święta odbywa się jednak zwykle z kilkumiesięcznym wyprzedzeniem."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec listopada 2022 roku w Chinach trwały protesty i lockdowny, a zakłócenia dotknęły m.in. produkcję iPhone'ów. Większość towarów świątecznych wysłano wcześniej, a stawki frachtu spadały."
+   }
+  ]
+ },
+ "pyu-szlak-arktyczny-nie-calorocznie-zeglowny": {
+  "thesis": "Nowy szlak arktyczny nie będzie żeglowny przez cały rok; będzie raczej funkcjonował jako alternatywa dla szlaków lądowych i morskich.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2025 r. chiński przewoźnik uruchomił kontenerowe połączenie do Europy przez Arktykę. Regularne rejsy odbywały się głównie w miesiącach letnio-jesiennych."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Żegluga przez Arktykę rosła, ale głównie latem i jesienią. Chiny i Rosja zapowiadały rozwój tego szlaku."
+   }
+  ]
+ },
+ "pyu-tajwanczycy-sklonniejsi-do-dialogu-z-pekinem": {
+  "thesis": "Jeśli hegemonia USA będzie słabnąć, Tajwańczycy staną się bardziej skłonni do dialogu z Chinami kontynentalnymi.",
+  "rundy": [
+   {
+    "prior": 0.25,
+    "priorConfidence": "niska",
+    "priorContext": "Na Tajwanie rządziła DPP niechętna Pekinowi, a sondaże pokazywały silną tożsamość tajwańską. Po cłach Trumpa rosły jednak wątpliwości wobec wiarygodności USA."
+   },
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "W 2025 roku na Tajwanie rządziła DPP, niechętna dialogowi na warunkach Pekinu. Cła i polityka Trumpa wzbudzały wątpliwości co do wiarygodności USA."
+   }
+  ]
+ },
+ "pyu-trump-bez-startu-o-trzecia-kadencje": {
+  "thesis": "Trump raczej nie będzie się ubiegał o trzecią kadencję; bardziej prawdopodobnym kandydatem ruchu MAGA jest J.D. Vance.",
+  "rundy": [
+   {
+    "prior": 0.91,
+    "priorConfidence": "wysoka",
+    "priorContext": "22. poprawka zakazywała trzeciego wyboru, choć Trump i jego otoczenie czasem o nim wspominali. J.D. Vance był powszechnie uważany za faworyta do nominacji w 2028 roku."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Jesienią 2025 roku Trump wielokrotnie żartował o trzeciej kadencji, której zakazuje 22. poprawka. J.D. Vance wyraźnie prowadził w sondażach republikanów."
+   }
+  ]
+ },
+ "pyu-trump-nie-zmusi-putina-do-konca-wojny": {
+  "thesis": "Trump raczej nie zdoła wywrzeć presji na Putina i nie ma atutów, by zakończyć wojnę w Ukrainie.",
+  "rundy": [
+   {
+    "prior": 0.83,
+    "priorConfidence": "srednia",
+    "priorContext": "Po sierpniowym szczycie na Alasce nie doszło do rozejmu ani spotkania Putina z Zełenskim. Trump groził sankcjami, ale ich nie wprowadzał."
+   },
+   {
+    "prior": 0.84,
+    "priorConfidence": "srednia",
+    "priorContext": "Miesiąc po szczycie Trump–Putin na Alasce nie było rozejmu ani spotkania Putina z Zełenskim. Trump groził sankcjami, ale uzależniał je od kroków sojuszników."
+   }
+  ]
+ },
+ "pyu-unia-bez-jednolitej-polityki-wobec-chin": {
+  "thesis": "Unia Europejska zapewne już nigdy nie będzie miała jednolitej polityki wobec Chin.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "niska",
+    "priorContext": "W czasie kryzysu zadłużenia państwa UE zabiegały o chińskie inwestycje osobno. Wspólna polityka wobec Chin była słaba."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "Państwa UE zabiegały o chińskie inwestycje osobno, a wspólna polityka wobec Chin była słaba."
+   }
+  ]
+ },
+ "pyu-unia-stawia-chinom-ostre-granice": {
+  "thesis": "Unia Europejska będzie w wielu obszarach stawiać ostre granice wobec działań Chin, m.in. sankcjami na chińskie firmy i przepisami chroniącymi rynek i infrastrukturę.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2023 roku Komisja Europejska promowała strategię „de-risking”, a UE miała nowe instrumenty antysubsydyjne i antyprzymusowe. Mówiono też o sankcjach na chińskie firmy pomagające Rosji."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wiosną 2023 r. Komisja Europejska mówiła o ograniczaniu ryzyka w relacjach z Chinami. Przygotowywano sankcje na chińskie firmy pomagające Rosji i przepisy chroniące rynek."
+   }
+  ]
+ },
+ "pyu-usa-bez-militarnego-zaangazowania-w-ukrainie": {
+  "thesis": "Stany Zjednoczone nie będą angażować się militarnie (bezpośrednio, własnymi siłami) w wojnę w Ukrainie.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Prezydent Biden zapowiadał, że żołnierze USA nie będą walczyć w Ukrainie, i odrzucał strefę zakazu lotów. USA dostarczały broń i wywiad."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W marcu 2022 roku USA dostarczały Ukrainie broń, ale odrzucały strefę zakazu lotów i wysłanie żołnierzy."
+   }
+  ]
+ },
+ "pyu-usa-i-chiny-nie-popsuja-relacji": {
+  "thesis": "Ani USA, ani Chiny nie będą chciały popsuć sobie relacji z Rosją.",
+  "rundy": [
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "W kwietniu 2014 roku po aneksji Krymu USA wprowadziły pierwsze sankcje wobec Rosjan i groziły kolejnymi. Chiny zachowywały wstrzemięźliwość."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "W kwietniu 2014 roku po aneksji Krymu USA wprowadziły pierwsze sankcje wobec Rosjan i groziły kolejnymi. Chiny zachowywały wstrzemięźliwość."
+   }
+  ]
+ },
+ "pyu-usa-nie-wycofaja-sie-z-azji": {
+  "thesis": "USA nie wycofają się całkowicie z Azji; pozostaną, ale będą wspierać tylko te działania, w których mają interes.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W połowie 2025 r. administracja Trumpa żądała od sojuszników większych wydatków i nakładała cła, a jednocześnie na forum Shangri-La deklarowała, że Indo-Pacyfik jest priorytetem."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Administracja Trumpa nakładała cła także na azjatyckich sojuszników, ale mówiła o priorytecie dla Indo-Pacyfiku."
+   }
+  ]
+ },
+ "pyu-usa-przeciwstawia-sie-potedze-chin": {
+  "thesis": "USA, w przeciwieństwie do UE, nie będą bezczynnie patrzeć na rosnącą potęgę Chin i przeciwstawią się jej.",
+  "rundy": [
+   {
+    "prior": 0.87,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2017 r. Trump właśnie objął urząd, zapowiadając twardy kurs handlowy wobec Chin i wycofanie z TPP. Za Obamy trwał już zwrot ku Azji i spór o Morze Południowochińskie."
+   },
+   {
+    "prior": 0.87,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2017 r. Trump objął urząd, zapowiadając twardy kurs handlowy wobec Chin i wycofanie z TPP. Za Obamy trwał już zwrot ku Azji."
+   }
+  ]
+ },
+ "pyu-usa-rywalem-chiny-rosja-potencjalnym-sojusznikiem": {
+  "thesis": "USA będą traktować jako strategicznych rywali raczej Chiny niż Rosję, a Rosję jako potencjalnego sojusznika.",
+  "rundy": [
+   {
+    "prior": 0.08,
+    "priorConfidence": "wysoka",
+    "priorContext": "W kwietniu 2014 roku relacje USA z Rosją były najgorsze od lat po aneksji Krymu. Waszyngton nakładał sankcje, a jednocześnie ogłaszał zwrot ku Azji."
+   },
+   {
+    "prior": 0.1,
+    "priorConfidence": "wysoka",
+    "priorContext": "W kwietniu 2014 roku USA i UE wprowadziły sankcje po aneksji Krymu, a w Donbasie narastał konflikt. Administracja Obamy głosiła zwrot ku Azji, ale relacje z Rosją gwałtownie się pogorszyły."
+   }
+  ]
+ },
+ "pyu-usa-zareaguja-na-chiny-na-polnocy": {
+  "thesis": "Stany Zjednoczone będą musiały zareagować na zaangażowanie Chin na Północy, a Arktyka może wkrótce stać się jednym z głównych obszarów rywalizacji mocarstw.",
+  "rundy": [
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "Administracja Trumpa mówiła o przejęciu Grenlandii i zamawiała lodołamacze, a Chiny i Rosja prowadziły w Arktyce wspólne działania."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "Jesienią 2025 r. administracja USA głośno mówiła o Grenlandii i zamawiała lodołamacze. Chiny zwiększały obecność w Arktyce, także razem z Rosją."
+   }
+  ]
+ },
+ "pyu-vance-kandydatem-maga-w-2028": {
+  "thesis": "Kandydatem ruchu MAGA na prezydenta w 2028 r. będzie prawdopodobnie J.D. Vance.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Jesienią 2025 roku J.D. Vance prowadził z dużą przewagą w sondażach republikańskich prawyborów na 2028 rok. Trump nie mógł ubiegać się o trzecią kadencję."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "We wrześniu 2025 r. wiceprezydent Vance wyraźnie prowadził w sondażach dotyczących nominacji republikańskiej na 2028 r. Trump sam wskazywał go jako możliwego następcę."
+   }
+  ]
+ },
+ "pyu-wiecej-chinskich-turystow-w-polsce": {
+  "thesis": "Do Polski zacznie przyjeżdżać więcej chińskich turystów.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Liczba chińskich turystów za granicą rosła z roku na rok. Zapowiadano też ułatwienia w kontaktach polsko-chińskich."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Liczba chińskich turystów za granicą rosła z roku na rok. Zapowiadano też ułatwienia w kontaktach polsko-chińskich."
+   }
+  ]
+ },
+ "pyu-wojna-handlowa-do-konca-kadencji-trumpa": {
+  "thesis": "Wojna handlowa USA z Chinami będzie trwała do końca kadencji Trumpa rozpoczętej w 2025 r.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Po wygranej w 2024 r. Trump zapowiadał nowe wysokie cła na Chiny. Cła z pierwszej kadencji utrzymał i rozszerzył Biden, a umowa z 2020 r. nie zakończyła sporu."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trump przed objęciem urzędu zapowiadał nowe wysokie cła na towary z Chin. Wcześniejsze cła utrzymała też administracja Bidena."
+   }
+  ]
+ },
+ "pyu-wyznaczone-firmy-moga-zatrudniac-chinczykow": {
+  "thesis": "Zostaną wyznaczone specjalne polskie firmy z prawem zatrudniania chińskich pracowników.",
+  "rundy": [
+   {
+    "prior": 0.04,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2008 r. po fali emigracji polskie budownictwo narzekało na brak pracowników i rozważano sprowadzanie ich z Azji. Zatrudnianie cudzoziemców regulowały ogólne przepisy o zezwoleniach na pracę."
+   },
+   {
+    "prior": 0.05,
+    "priorConfidence": "srednia",
+    "priorContext": "Przed Euro 2012 brakowało rąk do pracy i mówiono o sprowadzaniu robotników z Chin. Zasady zatrudniania cudzoziemców były stopniowo łagodzone."
+   }
+  ]
+ },
+ "pyu-xi-nie-wycofa-zero-covid": {
+  "thesis": "Xi Jinping nie ugnie się pod protestami i nie zacznie wycofywać się z polityki „zero covid”.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "Wybuchły protesty przeciw polityce zero covid. Liczba zakażeń była rekordowa, a w listopadzie władze ogłosiły pewne złagodzenia."
+   },
+   {
+    "prior": 0.35,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec listopada 2022 r. w wielu chińskich miastach protestowano przeciw lockdownom, liczba zakażeń była rekordowa, a wcześniej w listopadzie ogłoszono pewne złagodzenia."
+   }
+  ]
+ },
+ "pyu-zachod-marzeniem-ukraincow-pracujacych-w-unii": {
+  "thesis": "Dla Ukraińców pracujących w Unii Zachód jeszcze przez jakiś czas pozostanie modelem modernizacji i marzeniem.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wiosną 2014 roku po Majdanie Ukraina wybrała kurs na zbliżenie z UE. Wielu Ukraińców pracowało w państwach Unii."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W kwietniu 2014 roku, po Majdanie i aneksji Krymu, Ukraina deklarowała kurs europejski. Wielu Ukraińców pracowało w państwach Unii."
+   }
+  ]
+ },
+ "pyu-zadna-strona-nie-wycofa-sie-ze-sporu": {
+  "thesis": "Ani USA, ani Chiny nie będą już mogły wycofać się ze sporu o wizytę Pelosi na Tajwanie.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Nancy Pelosi była w trakcie podróży po Azji i spodziewano się jej lądowania na Tajwanie. Chiny ostro ostrzegały, a Waszyngton mówił, że ma ona prawo tam polecieć."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "niska",
+    "priorContext": "2 sierpnia 2022 r. spodziewano się przylotu Pelosi na Tajwan mimo ostrych ostrzeżeń Pekinu, który zapowiadał reakcję wojskową."
+   }
+  ]
+ },
+ "pyu-zamkniecie-ormuzu-korzysc-rosji-strata-chin": {
+  "thesis": "Gdyby Iran zamknął cieśninę Ormuz, cena ropy wzrosłaby, co byłoby korzystne dla Rosji, a Chiny mogłyby na tym bardzo dużo stracić.",
+  "rundy": [
+   {
+    "prior": 0.91,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po wymianie ciosów między Izraelem, Iranem i USA rozważano zamknięcie cieśniny Ormuz przez Iran. Analitycy przewidywali w takim przypadku skok cen ropy, a Chiny były głównym odbiorcą surowca z Zatoki."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po atakach Izraela i USA na Iran rozważano zamknięcie cieśniny Ormuz. Uważano, że taki krok gwałtownie podniósłby ceny ropy i uderzył w azjatyckich importerów."
+   }
+  ]
+ },
+ "pyu-zero-covid-zluznienie-po-zakonczeniu-protestow": {
+  "thesis": "Rozluźnienie restrykcji „zero covid” jest możliwe tylko wtedy, gdy protesty najpierw zostaną w jakiś sposób zakończone, a władze dopiero potem złagodzą zasady.",
+  "rundy": [
+   {
+    "prior": 0.65,
+    "priorConfidence": "niska",
+    "priorContext": "Pod koniec listopada 2022 roku w wielu chińskich miastach wybuchły protesty przeciw restrykcjom. Liczba zakażeń była rekordowa, a władze nie zapowiadały końca polityki zero covid."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "niska",
+    "priorContext": "W Chinach wybuchły rzadkie protesty przeciw polityce zero covid. Jednocześnie liczba zakażeń była rekordowa, a władze niedawno zapowiadały pewne korekty zasad."
+   }
+  ]
  }
 }
