@@ -724,6 +724,21 @@
    }
   ]
  },
+ "jb-czy-polska-bedzie-miala-spory-z-niemcami-o-wybor-system": {
+  "thesis": "Polska będzie miała spory z Niemcami o wybór systemu kontynentalnego.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "We wrześniu 2017 r. Warszawa i Berlin spierały się o Nord Stream 2, praworządność i kształt Unii, a jednocześnie były ściśle powiązane gospodarczo. Napięcia uznawano za trwałe."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "niska",
+    "priorContext": "We wrześniu 2017 roku rząd polski spierał się z Niemcami o Nord Stream 2, migrację i przyszłość UE."
+   }
+  ]
+ },
  "jb-czy-polska-i-niemcy-stana-sie-panstwami-na-granicy-blok": {
   "thesis": "W nowym systemie (USA-Chiny) Polska i Niemcy będą państwami na granicy bloków.",
   "rundy": [
@@ -1871,6 +1886,11 @@
     "prior": 0.65,
     "priorConfidence": "srednia",
     "priorContext": "Rosja ograniczała przesył gazu do Europy, a ceny hurtowe były wyjątkowo wysokie. Państwa UE zapełniały magazyny i uzgodniły oszczędzanie gazu, lecz wielkość zimowego zapotrzebowania pozostawała niepewna."
+   },
+   {
+    "prior": 0.5,
+    "priorConfidence": "srednia",
+    "priorContext": "We wrześniu 2022 r. Rosja wstrzymywała dostawy przez Nord Stream, a ceny gazu i prądu w Europie były rekordowe. Europa napełniała magazyny i deklarowała dalsze wsparcie, a Ukraina rozpoczynała kontrofensywę."
    }
   ]
  },
@@ -3371,6 +3391,21 @@
     "prior": 0.02,
     "priorConfidence": "wysoka",
     "priorContext": "W kwietniu 2025 r. trwała wojna na Ukrainie i spory transatlantyckie, a Polska szybko zwiększała wydatki obronne."
+   }
+  ]
+ },
+ "jbs-porozumienie-usa-rosja-po-podziale-europy": {
+  "thesis": "Jeśli USA pozbawią Europę sprawczości i zawrą układ z Rosją, stworzą warunki do wielkiej rozgrywki z Chinami, którą podejmą jeszcze za Trumpa.",
+  "rundy": [
+   {
+    "prior": 0.35,
+    "priorConfidence": "niska",
+    "priorContext": "Na początku 2025 roku nowa administracja USA szukała porozumienia z Rosją, spierała się z Europą i nakładała cła na Chiny. Komentatorzy dyskutowali, czy to próba odciągnięcia Moskwy od Pekinu, czy chaotyczna polityka transakcyjna."
+   },
+   {
+    "prior": 0.35,
+    "priorConfidence": "niska",
+    "priorContext": "W marcu 2025 r. USA zbliżały się w rozmowach do Rosji i nakładały cła na Chiny. Kształt ewentualnego układu i dalszy kurs wobec Pekinu były niejasne."
    }
   ]
  },

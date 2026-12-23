@@ -2054,6 +2054,21 @@
    }
   ]
  },
+ "pj-korzysci-rosji-z-dzialalnosci-grupy-wagnera": {
+  "thesis": "Działalność wagnerowców w Mali i Republice Środkowoafrykańskiej przyniesie Rosji realny zysk.",
+  "rundy": [
+   {
+    "prior": 0.72,
+    "priorConfidence": "niska",
+    "priorContext": "Po czerwcowym buncie Prigożyna i przy okazji szczytu Rosja–Afryka przyszłość Wagnera była niejasna, ale Moskwa deklarowała utrzymanie obecności w Mali i Republice Środkowoafrykańskiej."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2023 r., miesiąc po buncie Prigożyna i w czasie szczytu Rosja–Afryka, Wagner nadal działał w Mali i Republice Środkowoafrykańskiej. Miał tam kontrakty ochronne i powiązane interesy surowcowe."
+   }
+  ]
+ },
  "pj-koszt-przywrocenia-pelnych-doplat-do-paliw": {
   "thesis": "Po przywróceniu pełnych dopłat do paliw rosyjski rząd zapłaci producentom więcej niż przed ich obniżeniem, bo ceny paliw w międzyczasie wzrosły.",
   "rundy": [
@@ -2261,6 +2276,21 @@
     "prior": 0.9,
     "priorConfidence": "wysoka",
     "priorContext": "W lipcu 2023 r. chiński eksport spadł o ponad 14% rok do roku, a ceny konsumenckie zaczęły maleć. Deweloper Country Garden nie zapłacił odsetek od obligacji, a władze dotąd unikały wielkiego pakietu pobudzającego gospodarkę."
+   }
+  ]
+ },
+ "pj-malejace-znaczenie-ropy-i-wegla-dla-rosji": {
+  "thesis": "Gdy Europa zacznie wracać do handlu z Rosją, ropa i węgiel będą miały coraz mniejsze znaczenie jako źródło rosyjskiej siły.",
+  "rundy": [
+   {
+    "prior": 0.62,
+    "priorConfidence": "niska",
+    "priorContext": "W połowie 2023 roku UE miała już embargo na rosyjski węgiel i ropę z morza, a Rosja przekierowała sprzedaż do Azji. Prognozy energetyczne przewidywały spadek roli węgla i przybliżający się szczyt popytu na ropę, choć spierano się o jego termin."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "W 2023 r. UE objęła embargiem rosyjski węgiel i ropę, a plany klimatyczne zakładały spadek zużycia paliw kopalnych. Ropa nadal dawała Rosji duże dochody."
    }
   ]
  },
@@ -7619,6 +7649,21 @@
    }
   ]
  },
+ "pjs-argumenty-za-porozumieniem-z-rosja-nie-znikna": {
+  "thesis": "W debacie o wojnie nadal będą się pojawiać argumenty, że z Rosją trzeba się porozumieć.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W połowie 2024 roku trwała wojna na Ukrainie, a część polityków w Europie i USA otwarcie wzywała do negocjacji z Rosją."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W połowie 2024 r. trwała wojna na Ukrainie, a w debacie zachodniej regularnie padały wezwania do negocjacji z Rosją."
+   }
+  ]
+ },
  "pjs-ataki-shahedami-mimo-pozaru-fabryki": {
   "thesis": "Mimo pożaru w fabryce Rosja będzie na razie dalej atakować dronami typu Shahed.",
   "rundy": [
@@ -7751,6 +7796,21 @@
     "prior": 0.99,
     "priorConfidence": "wysoka",
     "priorContext": "W grudniu 2024 r. OPEC+ ograniczał wydobycie, by podtrzymać ceny, a relacje USA–Chiny były napięte."
+   }
+  ]
+ },
+ "pjs-brak-pozyczek-po-wpisie-na-liste": {
+  "thesis": "Po wpisaniu Rosji na listę państw o niewystarczającej kontroli prania pieniędzy Rosja nie dostanie pożyczek od dużych instytucji finansowych.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "srednia",
+    "priorContext": "W połowie 2025 roku Rosja od ponad trzech lat podlegała szerokim sankcjom finansowym, a zachodnie banki i instytucje międzynarodowe nie udzielały jej nowych pożyczek. Trwały rozmowy o zawieszeniu broni, ale bez przełomu."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W czerwcu 2025 r. UE dodała Rosję do listy państw wysokiego ryzyka AML. Rosja od 2022 r. nie mogła liczyć na finansowanie z zachodnich instytucji ani Banku Światowego."
    }
   ]
  },
@@ -8276,6 +8336,21 @@
     "prior": 0.95,
     "priorConfidence": "wysoka",
     "priorContext": "W czerwcu 2024 r., po zamachu w Crocus City Hall w marcu, doszło do ataków w Dagestanie. Trwała też wojna z Ukrainą z aktami sabotażu na terytorium Rosji."
+   }
+  ]
+ },
+ "pjs-komentatorzy-wezwa-do-negocjacji-o-donbas": {
+  "thesis": "Komentatorzy będą nawoływać do negocjacji, przekonując, że Rosja i tak wkrótce zdobędzie Donbas.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2025 roku, tuż po spotkaniu Trumpa z Putinem, szeroko omawiano żądanie oddania Rosji całego Donbasu. Część komentatorów już wtedy twierdziła, że Ukraina i tak go straci, więc lepiej negocjować."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2025 r., po szczycie na Alasce, dyskutowano o rosyjskich żądaniach dotyczących Donbasu i o negocjacjach."
    }
   ]
  },

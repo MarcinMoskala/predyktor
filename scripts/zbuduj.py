@@ -40,7 +40,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CORPUS = ROOT / "korpus"
 AN = ROOT / "lib" / "analiza"
 OUT = ROOT / "lib" / "dane" / "predyktor.json"
-SNAPSHOT = "2026-12-22"
+SNAPSHOT = "2026-12-23"
 
 # scope: jak wybrano materiały i na co uważać, bez liczb (te liczy pokrycie()); outside: czego nie oceniamy
 # (types) i skąd brak materiałów z danych lat (periods), według docs/standard-materialow.md.
@@ -131,6 +131,38 @@ def book_context(bid, ids, quote):
         return None
     tekst = "\n\n".join(ak[i][1] for i in ids)
     return {"before": "", "paragraph": tekst, "after": "", "index": ak[ids[0]][0], "exact": True} if norm(quote) in norm(tekst) else None
+
+
+# Z książki publikujemy tylko tyle, ile trzeba do sprawdzenia prognoz. Gdy pełne akapity przekroczyłyby tę część tekstu,
+# pokazujemy cytat z sąsiednimi zdaniami, a gdy i to za dużo – same zdania z cytatem. „pelneAkapity” w opisie książki wyłącza skracanie.
+LIMIT_CYTATU = 0.25
+
+
+def skroc_akapit(tekst, cytat, obok):
+    """Pełne zdania z cytatem i „obok” zdań przed i po, w granicach akapitu; „[…]” znaczy miejsca pominięte."""
+    m = re.search(r"\s+".join(map(re.escape, cytat.split())), tekst)
+    if not m:
+        return tekst
+    pocz, kon = tekst.rfind("\n\n", 0, m.start()) + 2 if "\n\n" in tekst[:m.start()] else 0, tekst.find("\n\n", m.end())
+    kon = len(tekst) if kon < 0 else kon
+    granice = [pocz, *(pocz + g.end() for g in re.finditer(r"[.!?…][”)]?\s+(?=[„(–]?\s?[A-ZĄĆĘŁŃÓŚŹŻ])", tekst[pocz:kon])), kon]
+    a = max((i for i, g in enumerate(granice) if g <= m.start()), default=0)
+    b = min((i for i, g in enumerate(granice) if g >= m.end()), default=len(granice) - 1)
+    od, do = granice[max(0, a - obok)], granice[min(len(granice) - 1, b + obok)]
+    return ("[…] " if od > 0 else "") + tekst[od:do].strip() + (" […]" if do < len(tekst) else "")
+
+
+def ogranicz_cytaty(m, wypowiedzi):
+    """Skraca akapity książki, jeśli wszystkie razem przekraczają LIMIT_CYTATU. Zwraca True, gdy skrócono."""
+    ctx = [(s, s["context"]) for s in wypowiedzi if s.get("context")]
+    pelne = [c["paragraph"] for _, c in ctx]
+    for obok in (None, 1, 0):
+        if obok is not None:
+            for (s, c), tekst in zip(ctx, pelne):
+                c["paragraph"] = skroc_akapit(tekst, s["quote"], obok)
+        if m.get("pelneAkapity") or sum(len(a.split()) for a in {c["paragraph"] for _, c in ctx}) <= LIMIT_CYTATU * m["slow"]:
+            break
+    return obok is not None
 
 
 # ---------- kontekst cytatu: wideo ----------
@@ -609,9 +641,10 @@ def build():
         if not bp:
             continue
         bs = {i: s for i, s in statements.items() if s["sourceId"] == f"ksiazka-{bid}"}
-        ksiazki.append({**{k: m.get(k) for k in ("id", "person", "title", "subtitle", "author", "publisher", "isbn", "date", "released", "url", "dateNote", "frame")},
+        skrocone = ogranicz_cytaty(m, bs.values())
+        ksiazki.append({**({"trimmed": True} if skrocone else {}), **{k: m.get(k) for k in ("id", "person", "title", "subtitle", "author", "publisher", "isbn", "date", "released", "url", "dateNote", "frame")},
                         "words": m["slow"], "paragraphs": m["akapitow"], "pending": m.get("czeka", 0),
-                        "metrics": metrics(m["person"], bp, bs, {k: s for k, s in sources.items() if s.get("bookId") == bid}, seed=bid)})
+                        "metrics": metrics(m["person"], bp, bs, {k: s for k, s in sources.items() if s.get("bookId") == bid}, seed=bid, wszystkie=statements)})
 
     materialy = rejestr.odswiez({"sources": sources, "statements": statements})
     w_rejestrze = {m["id"] for m in materialy}  # kilka artykułów z pierwszego etapu ma prognozy na stronie, ale nie ma pliku lektury
@@ -834,7 +867,9 @@ def materialy_z_losu(osoba):
     return (load_json(AN / "cykle" / f"standard-{osoba}.json") or {}).get("materialy", {})
 
 
-def metrics(person, predictions, statements, sources, seed=None):
+def metrics(person, predictions, statements, sources, seed=None, wszystkie=None):
+    """wszystkie: komplet wypowiedzi, gdy liczymy jedną książkę (przedrukowane w niej tezy mają cytat w innym materiale)."""
+    wsz = wszystkie or statements
     preds = [p for p in predictions if p["person"] == person]
     seed = seed or person
     count = {k: sum(1 for p in preds if p["outcome"] == k) for k in OUTCOMES}
@@ -855,7 +890,7 @@ def metrics(person, predictions, statements, sources, seed=None):
     reviewed = [p for p in preds if p["outcome"] != "otwarta" and not p.get("unreviewed")]
     # próbki losujemy tylko spośród sprawdzalnych prognoz, więc udział niesprawdzalnych liczymy z materiałów ocenionych w całości
     probki = {k: x for k, x in sources.items() if x["person"] == person and x.get("probka")}
-    calosc = [p for p in reviewed if any(statements[i]["sourceId"] not in probki for i in p["statementIds"])]
+    calosc = [p for p in reviewed if any(wsz[i]["sourceId"] not in probki for i in p["statementIds"])]
     niespr = sum(p["outcome"] == "nierozstrzygalna" for p in calosc)
     unverifiable = {"n": niespr, "of": len(calosc), "share": round(100 * niespr / len(calosc)) if calosc else None}
     # Brier: analityk (pewność → prawdopodobieństwo) vs. tło
@@ -881,7 +916,7 @@ def metrics(person, predictions, statements, sources, seed=None):
     # śmiałość: predykcje z pełnej lektury; teza warta tyle, na ile była nieoczywista (1 − szansa w dniu wypowiedzi)
     bold_sum, classes = 0.0, {"smiala": 0, "umiarkowana": 0, "oczywista": 0, "nieoceniona": 0, "niesprawdzalna": 0}
     for p in preds:
-        if statements[p["statementIds"][0]]["sourceId"] not in full_ids:
+        if not wszystkie and statements[p["statementIds"][0]]["sourceId"] not in full_ids:
             continue
         if p["outcome"] == "nierozstrzygalna":
             classes["niesprawdzalna"] += 1
@@ -906,7 +941,7 @@ def metrics(person, predictions, statements, sources, seed=None):
                       "statements": C, "analystWords": W_ocen, "sampled": sum(1 for src in full if src.get("probka")), "byKind": by_kind},
         "predictions": len(preds),
         "statements": sum(1 for s in statements.values() if s["person"] == person),
-        "profile": profile(seed, bez_powtorzen(preds), statements),
+        "profile": profile(seed, bez_powtorzen(preds), wsz),
     }
 
 

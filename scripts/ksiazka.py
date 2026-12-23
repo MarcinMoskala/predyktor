@@ -87,6 +87,11 @@ def prompt(n):
     return (PROMPTY / f"ksiazka-{n}.txt").read_text(encoding="utf-8")
 
 
+def o_ksiazce(k, t):
+    """Wstawia do polecenia to, co różni książki: kiedy powstała i jak czytać jej części."""
+    return t.replace("{CZAS}", k.meta.get("czas") or f"Książkę wydano {k.meta['date']}.").replace("{RAMA}", k.meta.get("ramaLektury") or "")
+
+
 # ---------- tekst ----------
 def krok_tekst(k):
     if not k.a.epub:
@@ -99,19 +104,36 @@ def krok_tekst(k):
         pliki[re.search(r'\bid="([^"]+)"', t)[1]] = re.search(r'\bhref="([^"]+)"', t)[1]
     baza = opf.rsplit("/", 1)[0] + "/" if "/" in opf else ""
     czysc = lambda t: " ".join(html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<br\s*/?>", " ", t))).replace("\xad", "").split())
-    out, wzor = [], k.meta.get("rozdzialy")
+    out, wzor, klasy = [], k.meta.get("rozdzialy"), k.meta.get("klasy")
+    roz = sek = pod = ""
     for nr_pliku, rid in enumerate(re.findall(r'<itemref\b[^>]*idref="([^"]+)"', o), 1):
         m = re.search(wzor, pliki[rid]) if wzor else None
         if wzor and not m:
             continue
-        nr, roz, sek, pod, n = m[1] if wzor else f"{nr_pliku:02d}", "", "", "", 0
+        nr, n = (m[1] if wzor and not klasy else f"{nr_pliku:02d}"), 0
+        if not klasy:
+            roz = sek = pod = ""
         t = zf.read(baza + urllib.parse.unquote(pliki[rid])).decode("utf-8").split("<body", 1)[-1]
-        t = re.sub(r'<a\b[^>]*_idEndnoteLink[^>]*>.*?</a>', "", t, flags=re.S)  # odsyłacze do przypisów
-        for tag, tresc in re.findall(r"<(h[1-6]|p|li)\b[^>]*>(.*?)</\1>", t, flags=re.S):
+        t = re.sub(r'<div\b[^>]*class="_idFootnote".*?</div>', "", t, flags=re.S)  # przypisy pod tekstem
+        t = re.sub(r'<a\b[^>]*(?:_idEndnoteLink|_id[Ff]ootnote[Ll]ink|_idfootnotelink)[^>]*>.*?</a>', "", t, flags=re.S)  # odsyłacze do przypisów
+        t = re.sub(r"<sup\b[^>]*>(?:(?!</sup>).)*<a\b.*?</sup>", "", t, flags=re.S)
+        for tag, atr, tresc in re.findall(r"<(h[1-6]|p|li)\b([^>]*)>(.*?)</\1>", t, flags=re.S):
             x = czysc(tresc)
             if not x:
                 continue
-            if tag == "h3" or (not wzor and tag[0] == "h" and not roz):  # bez wzorca rozdziałem jest pierwszy nagłówek pliku
+            if klasy:  # nagłówki są zwykłymi akapitami, rozróżnia je klasa stylu
+                kl = (re.search(r'class="([^"]*)"', atr) or ["", ""])[1]
+                rola = next((r for r, w in klasy.items() if re.search(w, kl)), "")
+                if rola == "rozdzial" or (rola == "sekcja" and not roz):  # wstęp bywa złożony stylem podrozdziału
+                    roz, sek, pod = x, "", ""
+                elif rola == "sekcja":
+                    sek, pod = x, ""
+                elif rola == "podsekcja" and ile_slow(x) <= 25:
+                    pod = x
+                elif rola != "pomin" and roz and not re.search(k.meta.get("pominRozdzialy", "(?!)"), roz):
+                    n += 1
+                    out.append({"id": f"r{nr}-{n:03d}", "rozdzial": roz, "sekcja": sek, "podsekcja": pod, "tekst": x})
+            elif tag == "h3" or (not wzor and tag[0] == "h" and not roz):  # bez wzorca rozdziałem jest pierwszy nagłówek pliku
                 roz = x
             elif tag == "h4":
                 sek, pod = x, ""
@@ -125,6 +147,11 @@ def krok_tekst(k):
 
 
 # ---------- wypowiedzi ----------
+def data_tekstu(k, p):
+    """Zbiór artykułów ma osobną datę dla każdego tekstu, zwykła książka jedną dla całości."""
+    return (k.meta.get("datyRozdzialow") or {}).get(p["rozdzial"], k.meta["date"])
+
+
 def bloki(ak, limit):
     """Kolejne podrozdziały sklejone do ~limit słów; długi podrozdział dzielimy na granicy akapitu."""
     cur, n, poprz = [], 0, None
@@ -170,7 +197,7 @@ def krok_wypowiedzi(k):
         przed = [p for p in ak[max(0, od - 2):od] if p["rozdzial"] == blok[0]["rozdzial"]]
         linie, glowa = [], None
         for p in przed + blok:
-            g = " / ".join(x for x in (p["rozdzial"], p["sekcja"], p["podsekcja"]) if x)
+            g = " / ".join(x for x in (p["rozdzial"], p["sekcja"], p["podsekcja"]) if x) + (f" | tekst z {data_tekstu(k, p)}" if k.meta.get("datyRozdzialow") else "")
             if g != glowa:
                 linie.append("## " + g)
                 glowa = g
@@ -183,7 +210,7 @@ def krok_wypowiedzi(k):
             for i, s in enumerate(r.get("statements") or []):
                 e += [f"#{i} („{str(s.get('claim'))[:50]}”): {x}" for x in bledy(s, dozw)]
             return e
-        r, zle = k.zadanie(prompt("wypowiedzi"), {"fragment.txt": "\n\n".join(linie), "instrukcja.md": instr}, "wynik.json", sprawdz)
+        r, zle = k.zadanie(o_ksiazce(k, prompt("wypowiedzi")), {"fragment.txt": "\n\n".join(linie), "instrukcja.md": instr}, "wynik.json", sprawdz)
         if not isinstance((r or {}).get("statements"), list):
             print(f"  blok {nr}: brak wyniku {zle[:2]}", flush=True)
             return
@@ -237,7 +264,7 @@ def krok_weryfikacja(k):
             return ([f"brak {i}" for i in ids if i not in r] + [f"{i}: {x}" for i in ids if isinstance(r.get(i), dict) for x in bledy(r[i])]
                     + [f"{i}: zachowany rekord {r[i]['zachowaj']} sam jest odrzucony" for i in ids if (r.get(i) or {}).get("werdykt") == "powtorzenie"
                        and (r.get(r[i].get("zachowaj")) or {}).get("werdykt") not in ("tak", "popraw")])
-        r, _ = k.zadanie(prompt("weryfikacja"), {"rekordy.txt": "\n".join(bl)}, "wynik.json", sprawdz)
+        r, _ = k.zadanie(o_ksiazce(k, prompt("weryfikacja")), {"rekordy.txt": "\n".join(bl)}, "wynik.json", sprawdz)
         with lock:
             stan.update({i: r[i] for i in ids if isinstance((r or {}).get(i), dict) and not bledy(r[i])})
             save(plik, dict(sorted(stan.items())))
@@ -262,9 +289,28 @@ def wypowiedzi(k):
         if not any(s["quote"] in ak[poz[p]]["tekst"] for p in s["paragraphs"]):
             s["quote"] = ak[poz[s["paragraphs"][0]]]["tekst"]  # po zmianie podstawy wyróżniamy cały akapit
         s["rozdzial"], s["sekcja"] = ak[poz[s["paragraphs"][0]]]["rozdzial"], ak[poz[s["paragraphs"][0]]]["sekcja"]
+        if k.meta.get("datyRozdzialow"):
+            s["date"] = data_tekstu(k, ak[poz[s["paragraphs"][0]]])
         out.append(s)
     out.sort(key=lambda s: (poz[s["paragraphs"][0]], s["rid"]))
     return {s["rid"]: s for s in out}
+
+
+def przedruki(k):
+    """Prognozy z akapitów, które autor ogłosił też osobno i które są już na stronie: {id w książce: id istniejącej predykcji}.
+    Nie oceniamy ich drugi raz, tylko dopisujemy książkę do istniejącej predykcji."""
+    if not hasattr(k, "korpus"):
+        return {}
+    osiem = lambda t: {tuple(w[i:i + 8]) for w in [re.findall(r"\w+", t.lower())] for i in range(len(w) - 7)}
+    dane, st, ak = load(ROOT / "lib/dane/predyktor.json"), wypowiedzi(k), {p["id"]: p for p in k.akapity()}
+    znane = {p["id"]: set().union(*(osiem(f"{(w.get('context') or {}).get('paragraph') or ''}\n{w['quote']}") for w in map(dane["statements"].get, p["statementIds"])))
+             for p in dane["predictions"] if p["person"] == k.osoba and k.id not in (p.get("bookIds") or [])}
+    out = {}
+    for g in load(k.d / "grupy.json")["predykcje"]:
+        cel = osiem(" \n ".join(st[s]["quote"] for s in g["statementIds"] if s in st))
+        if g.get("taSama") in znane and cel and len(cel & znane[g["taSama"]]) >= len(cel) / 2:
+            out[g["id"]] = g["taSama"]
+    return out
 
 
 # ---------- grupowanie ----------
@@ -368,9 +414,9 @@ def predykcje(k):
     st, ak = wypowiedzi(k), {p["id"]: p for p in k.akapity()}
     maska = re.compile("|".join(k.meta["maskuj"]), re.I)
     zatrzyj = lambda t: maska.sub("[autor]", czysty(t))
-    out = {}
+    out, stare = {}, przedruki(k)
     for g in load(k.d / "grupy.json")["predykcje"]:
-        if g["id"] in k.meta.get("pomin", []):
+        if g["id"] in k.meta.get("pomin", []) or g["id"] in stare:
             continue
         ws = [st[s] for s in g["statementIds"] if s in st]
         linie = [f"PYTANIE: {zatrzyj(g['title'])}", f"HORYZONT: {zatrzyj(g.get('horizon')) or 'brak'}"]
@@ -442,8 +488,8 @@ def krok_selekcja(k):
     maska = re.compile("|".join(k.meta["maskuj"]), re.I)
     zatrzyj = lambda t: maska.sub("[autor]", czysty(t))
     plik = k.d / "selekcja.json"
-    stan = load(plik, {})
-    do = [g for g in load(k.d / "grupy.json")["predykcje"] if g["id"] not in sil and g["id"] not in stan]
+    stan, stare = load(plik, {}), przedruki(k)
+    do = [g for g in load(k.d / "grupy.json")["predykcje"] if g["id"] not in sil and g["id"] not in stan and g["id"] not in stare]
 
     def jedna(cz):
         mapa = {f"P{n + 1:02d}": g for n, g in enumerate(cz)}
@@ -534,9 +580,11 @@ def krok_scal(k):
     nr = {rid: i for i, rid in enumerate(st)}
     sid = lambda rid: f"{k.sid}--{nr[rid]}"
     pid = lambda x: f"{k.meta['prefiks']}-{re.sub(r'[^a-z0-9]+', '-', x.lower()).strip('-')}"[:90]
-    preds, oceny, brak = [], {}, []
+    preds, oceny, brak, stare = [], {}, [], przedruki(k)
     for p in g["predykcje"]:
         i = p["id"]
+        if i in stare:
+            continue
         r = o.get(i)
         if not r:
             brak.append(i)
@@ -570,8 +618,9 @@ def krok_scal(k):
     save(AN / "wypowiedzi" / k.osoba / f"{k.sid}.json", {
         "sourceId": k.sid, "kind": "book", "person": k.osoba, "speakerShare": 1, "notes": k.meta.get("uwagi", ""), "model": ("codex" if k.a.silnik == "codex" else "claude") + ":" + (k.a.model or ""),
         "statements": [{**{x: s.get(x) for x in ("quote", "claim", "topic", "type", "horizon", "certainty", "certaintyWords", "clarity", "paragraphs")}, "time": None,
-                        "chapter": s["rozdzial"], "section": s["sekcja"]} if rid in gotowe else {"czeka": True} for rid, s in st.items()]})
-    save(AN / "predykcje/ksiazki" / f"{k.id}.json", {"person": k.osoba, "book": k.id, "predictions": preds, "scenariusze": sc})
+                        "chapter": s["rozdzial"], "section": s["sekcja"], **({"date": s["date"]} if s.get("date") else {})} if rid in gotowe else {"czeka": True} for rid, s in st.items()]})
+    save(AN / "predykcje/ksiazki" / f"{k.id}.json", {"person": k.osoba, "book": k.id, "predictions": preds, "scenariusze": sc,
+                                                          **({"przedruki": sorted(set(stare.values()))} if stare else {})})
     save(AN / "predykcje/slepe" / f"ksiazka-{k.id}.json", {"oceniajacy": "codex" if k.a.silnik == "codex" else "claude", "data": DZIS, "kontrola": load(k.d / "ocena.json")["kontrola"], "oceny": oceny})
     uz = {p for i in gotowe for p in st[i]["paragraphs"]}
     slow = sum(ile_slow(p["tekst"]) for p in ak.values())

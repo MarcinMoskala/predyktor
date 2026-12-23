@@ -103,6 +103,7 @@ export interface Analyst { id: string; name: string; bio: string; /** Jak wybran
 export interface Book {
   id: string; person: string; title: string; subtitle: string | null; author: string; publisher: string; isbn: string;
   date: string; released: string | null; url: string; dateNote: string | null; frame: string | null;
+  /** Strona pokazuje tylko zdania z cytatem, bo całe akapity byłyby zbyt dużą częścią książki. */ trimmed?: boolean;
   words: number; paragraphs: number; /** Predykcje jeszcze bez oceny – nie wchodzą do wyników. */ pending: number; metrics: Metrics;
 }
 /** Źródło w całości jednego autora (własny kanał, blog, książka), z którego mamy dość ocenionych prognoz (PROG_ZRODLA w zbuduj.py). Od najlepszego wyniku. */

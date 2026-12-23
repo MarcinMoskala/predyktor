@@ -107,6 +107,9 @@ def dopisz(k, preds, oceny, sc, kontrola, brak, czeka):
     pl = AN / "predykcje" / f"{k.osoba}.json"
     stare, znak = load(pl, {"person": k.osoba, "czeka": 0, "predictions": []}), k.meta["prefiks"] + "-"
     moje = lambda i: i.startswith(znak)
+    inne = [f.stem for f in (AN / "cykle").glob("*.json") if f.stem != k.id and (load(f) or {}).get("person") == k.osoba and (load(f) or {}).get("prefiks") == k.meta["prefiks"]]
+    if inne:
+        raise SystemExit(f"Przedrostek „{k.meta['prefiks']}” ma już cykl {', '.join(inne)}: scalenie usunęłoby jego tezy. Daj temu cyklowi inny.")
     lista = [x for x in stare["predictions"] if not moje(x["id"])]
     wg = {x["id"]: x for x in lista}
     gdzie = {x["id"]: x["statementIds"] for x in load(k.d / "grupy.json")["predykcje"]}

@@ -1,0 +1,1402 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "mbs4-rosja-bez-wojny-za-armenie",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "brt-polska-uzna-niepodleglosc-kosowa": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Polska prędzej czy później uzna niepodległość Kosowa.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rząd Donalda Tuska uznał niepodległość Kosowa 26 lutego 2008 r., cztery dni po tej wypowiedzi.",
+   "outcomeDate": "2008-02-26",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Kosovo–Poland relations",
+     "url": "https://en.wikipedia.org/wiki/Kosovo%E2%80%93Poland_relations"
+    },
+    {
+     "title": "Tusk: we wtorek rząd uzna niepodległość Kosowa",
+     "url": "https://www.wprost.pl/124194"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po ogłoszeniu niepodległości 17 lutego 2008 r. USA i większość dużych państw UE uznały Kosowo, a rząd Tuska zapowiadał to samo mimo zastrzeżeń prezydenta.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Polska uznała Kosowo 26 lutego 2008 r.",
+      "data": "2008-02-26",
+      "url": "https://en.wikipedia.org/wiki/Kosovo%E2%80%93Poland_relations",
+      "title": "Kosovo–Poland relations"
+     },
+     {
+      "fakt": "22 lutego 2008 r. zapowiadano, że rząd uzna niepodległość Kosowa we wtorek.",
+      "data": "2008-02-22",
+      "url": "https://www.wprost.pl/124194",
+      "title": "Tusk: we wtorek rząd uzna niepodległość Kosowa"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że rząd wyraża wolę uznania mimo nacisku prezydenta i opozycji, i rząd tak właśnie postąpił."
+    }
+   }
+  },
+  "brt-wiecej-zachodnich-wojsk-w-kosowie": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Po ogłoszeniu niepodległości do utrzymania porządku w Kosowie potrzeba będzie znacznie więcej oddziałów zachodnich.",
+   "outcome": "chybiona",
+   "outcomeNote": "Znacznego zwiększenia sił nie było: w 2009 r. KFOR liczył około 14 tys. żołnierzy, a w styczniu 2010 r. NATO redukowało go do 10 tys., wskazując na poprawę bezpieczeństwa.",
+   "outcomeDate": "2010-01-31",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "KFOR drawing down to 10,000 troops",
+     "url": "https://www.army.mil/article/32456/kfor_drawing_down_to_10000_troops"
+    },
+    {
+     "title": "NATO Defence Ministers announce gradual reduction of troops in Kosovo",
+     "url": "https://www.nato.int/en/news-and-events/articles/news/2009/06/11/nato-defence-ministers-announce-gradual-reduction-of-troops-in-kosovo"
+    }
+   ],
+   "prior": 0.15,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2008 r. obawiano się zamieszek na serbskiej północy, ale KFOR był już na miejscu, a NATO zapowiadało utrzymanie obecnych sił z ewentualnym niewielkim wsparciem rezerw, nie duży wzrost.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku stycznia 2010 r. armia USA podała, że KFOR przejdzie z ok. 14 tys. do 10 tys. żołnierzy do 31 stycznia 2010 r. z powodu poprawy bezpieczeństwa.",
+      "data": "2010-01-04",
+      "url": "https://www.army.mil/article/32456/kfor_drawing_down_to_10000_troops",
+      "title": "KFOR drawing down to 10,000 troops"
+     },
+     {
+      "fakt": "W czerwcu 2009 r. ministrowie obrony NATO ogłosili stopniowe zmniejszanie sił w Kosowie.",
+      "data": "2009-06-11",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2009/06/11/nato-defence-ministers-announce-gradual-reduction-of-troops-in-kosovo",
+      "title": "NATO Defence Ministers announce gradual reduction of troops in Kosovo"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że słabość nowego państwa wymusi znacznie większą obecność wojskową; tymczasem NATO uznało sytuację za na tyle spokojną, że redukowało siły."
+    }
+   }
+  },
+  "brt-kosowo-nadal-przeje-zachodnie-pieniadze": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Nie nastąpi poprawa w wykorzystaniu pieniędzy z Zachodu w Kosowie, które dotąd były w dużej mierze przejadane.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Spożycie w Kosowie spadło ze 105,1% PKB w 2008 r. do 94,5% w 2025 r., przy inwestycjach utrzymujących się w okolicach 30% PKB, więc gospodarka w mniejszym stopniu przejada to, co dostaje z zewnątrz. To miara pośrednia: unijni audytorzy w 2012 r. oceniali jeszcze pomoc dla praworządności jako niedostatecznie skuteczną.",
+   "outcomeDate": "2025",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Final consumption expenditure (% of GDP)",
+     "url": "https://api.worldbank.org/v2/country/XKX/indicator/NE.CON.TOTL.ZS?format=json&per_page=30&date=2008:2025"
+    },
+    {
+     "title": "Net ODA received (% of GNI)",
+     "url": "https://api.worldbank.org/v2/country/XKX/indicator/DT.ODA.ODAT.GN.ZS?format=json&per_page=30&date=2008:2025"
+    },
+    {
+     "title": "European Union Assistance to Kosovo related to the rule of law",
+     "url": "https://eca.europa.eu/Lists/ECADocuments/SR12_18/SR12_18_EN.PDF"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "niska",
+   "priorContext": "W lutym 2008 r. Kosowo było najbiedniejszym obszarem regionu, z bardzo wysokim bezrobociem, korupcją i silną zależnością od pomocy z zagranicy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wydatki na spożycie w Kosowie spadły ze 105,1% PKB w 2008 r. do 94,5% PKB w 2025 r.",
+      "data": "2025",
+      "url": "https://api.worldbank.org/v2/country/XKX/indicator/NE.CON.TOTL.ZS?format=json&per_page=30&date=2008:2025",
+      "title": "Final consumption expenditure (% of GDP)"
+     },
+     {
+      "fakt": "Pomoc rozwojowa netto wyniosła w 2023 r. 3,8% dochodu narodowego wobec 8,2% w 2013 r.",
+      "data": "2023",
+      "url": "https://api.worldbank.org/v2/country/XKX/indicator/DT.ODA.ODAT.GN.ZS?format=json&per_page=30&date=2008:2025",
+      "title": "Net ODA received (% of GNI)"
+     },
+     {
+      "fakt": "Europejski Trybunał Obrachunkowy uznał w 2012 r., że unijna pomoc dla Kosowa w dziedzinie praworządności nie była wystarczająco skuteczna.",
+      "data": "2012",
+      "url": "https://eca.europa.eu/Lists/ECADocuments/SR12_18/SR12_18_EN.PDF",
+      "title": "European Union Assistance to Kosovo related to the rule of law"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał korupcję i embargo Serbii; kłopoty ze skutecznością pomocy potwierdził audyt z 2012 r., ale nie zatrzymały one spadku udziału spożycia."
+    }
+   }
+  },
+  "brt-rosja-uzyje-precedensu-kosowa": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Na dłuższą metę Rosja będzie mogła wspierać rozpad niepokornych sąsiadów, takich jak Gruzja czy Mołdawia, powołując się na przypadek Kosowa.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "26 sierpnia 2008 r. Rosja uznała niepodległość Abchazji i Osetii Południowej, oderwanych od Gruzji. 18 marca 2014 r. Putin, przyłączając Krym, powołał się wprost na precedens Kosowa.",
+   "outcomeDate": "2014-03-18",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "International recognition of Abkhazia and South Ossetia",
+     "url": "https://en.wikipedia.org/wiki/International_recognition_of_Abkhazia_and_South_Ossetia"
+    },
+    {
+     "title": "Putin says Crimean referendum follows Kosovo precedent",
+     "url": "https://tass.com/russia/724180/amp"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2008 r., tuż po ogłoszeniu niepodległości Kosowa, Rosja ostrzegała przed precedensem, a wielu obserwatorów spodziewało się, że wykorzysta go wobec Abchazji i Osetii Południowej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja uznała Abchazję i Osetię Południową za niepodległe państwa.",
+      "data": "2008-08-26",
+      "url": "https://en.wikipedia.org/wiki/International_recognition_of_Abkhazia_and_South_Ossetia",
+      "title": "International recognition of Abkhazia and South Ossetia"
+     },
+     {
+      "fakt": "Putin uzasadnił oderwanie Krymu od Ukrainy precedensem Kosowa, który jego zdaniem stworzył sam Zachód.",
+      "data": "2014-03-18",
+      "url": "https://tass.com/russia/724180/amp",
+      "title": "Putin says Crimean referendum follows Kosovo precedent"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor przewidział, że Kosowo posłuży jako precedens, i tak Rosja je przywołała w sprawie Krymu."
+    }
+   }
+  },
+  "brt-coraz-wiecej-powolan-na-kosowo": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Coraz więcej podmiotów będzie traktować niepodległość Kosowa jako precedens.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W sierpniu 2008 r. Rosja uznała niepodległość Abchazji i Osetii Południowej, w oświadczeniu prezydenta Miedwiediewa nawiązując do Kosowa. W marcu 2014 r. Putin wprost powołał się na precedens Kosowa, uzasadniając oderwanie Krymu od Ukrainy.",
+   "outcomeDate": "2014-03-18",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Medvedev's Statement On Russia's Recognition Of South Ossetia, Abkhazia",
+     "url": "https://www.rferl.org/a/Medvedevs_Statement_On_Russias_Recognition_Of_South_Ossetia_Abkhazia/1193986.html"
+    },
+    {
+     "title": "Putin says Crimean referendum follows Kosovo precedent",
+     "url": "https://tass.com/russia/724180/amp"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2008 r. Rosja, Abchazja i Osetia Południowa już otwarcie zapowiadały, że potraktują Kosowo jako precedens, choć państwa Zachodu uznawały je za przypadek wyjątkowy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "26 sierpnia 2008 r. Rosja uznała niepodległość Osetii Południowej i Abchazji, a Miedwiediew w oświadczeniu odniósł się do jednostronnej deklaracji niepodległości Kosowa.",
+      "data": "2008-08-26",
+      "url": "https://www.rferl.org/a/Medvedevs_Statement_On_Russias_Recognition_Of_South_Ossetia_Abkhazia/1193986.html",
+      "title": "Medvedev's Statement On Russia's Recognition Of South Ossetia, Abkhazia"
+     },
+     {
+      "fakt": "18 marca 2014 r. Putin oświadczył, że władze Krymu poszły za precedensem Kosowa stworzonym przez państwa zachodnie.",
+      "data": "2014-03-18",
+      "url": "https://tass.com/russia/724180/amp",
+      "title": "Putin says Crimean referendum follows Kosovo precedent"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor przewidział, że Rosja wykorzysta casus Kosowa wobec niepokornych sąsiadów, i tak się stało wobec Gruzji i Ukrainy."
+    }
+   }
+  },
+  "brt-wybor-trumpa-bez-wojny-swiatowej": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Wybór Donalda Trumpa na prezydenta USA nie doprowadzi do trzeciej wojny światowej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Kadencja Trumpa rozpoczęta w 2017 r. zakończyła się 20 stycznia 2021 r. i nie doszło w niej do wojny światowej.",
+   "outcomeDate": "2021-01-20",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump vows ‘we will be back’ as he leaves presidency",
+     "url": "https://www.aljazeera.com/news/2021/1/20/us-president-donald-trump-has-left-the-building"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2016 r. w kampanii padały ostrzeżenia, że Trump jest groźny dla światowego bezpieczeństwa, ale wojnę światową w trakcie jednej kadencji uważano za skrajnie mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Kadencja Donalda Trumpa zakończyła się 20 stycznia 2021 r. w południe, bez wybuchu wojny światowej w jej trakcie.",
+      "data": "2021-01-20",
+      "url": "https://www.aljazeera.com/news/2021/1/20/us-president-donald-trump-has-left-the-building",
+      "title": "Trump vows ‘we will be back’ as he leaves presidency"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brt-krym-nie-zacznie-konca-putina": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Rosyjska agresja na Krym nie oznacza początku końca Putina.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po aneksji Krymu Władimir Putin utrzymał władzę, wygrał wybory w 2018 r. i w marcu 2024 r. (według komisji wyborczej 87,28% głosów; wybory krytykowano jako niewolne).",
+   "outcomeDate": "2024-03-21",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian Election Officials Declare Putin Winner of Presidential Race",
+     "url": "https://www.themoscowtimes.com/2024/03/21/russian-election-officials-declare-putin-winner-of-presidential-race-a84554"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2014 r. poparcie dla Putina rosło wraz z operacją krymską, a upadek jego władzy w najbliższych latach uchodził za bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Centralna Komisja Wyborcza Rosji ogłosiła Putina zwycięzcą wyborów prezydenckich z wynikiem 87,28%.",
+      "data": "2024-03-21",
+      "url": "https://www.themoscowtimes.com/2024/03/21/russian-election-officials-declare-putin-winner-of-presidential-race-a84554",
+      "title": "Russian Election Officials Declare Putin Winner of Presidential Race"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uznał Putina za wyrachowanego gracza, który już osiągnął cele na Krymie; Putin rzeczywiście utrzymał władzę, choć samego mechanizmu trudno sprawdzić."
+    }
+   }
+  },
+  "brt-bialorus-bedzie-dalej-uzywac-migrantow": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Względny sukces białoruskiej operacji z migrantami na granicy z Polską zachęci do kontynuowania takich działań.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Presja na granicy nie ustała: po 39 697 próbach nielegalnego przekroczenia w 2021 r. było ich 15 700 w 2022 r., około 30,4 tys. w 2024 r. i 29,6 tys. w 2025 r. (dwie ostatnie liczby liczone do 29 grudnia).",
+   "outcomeDate": "2025",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Wzrasta napięcie na granicy z Białorusią. Co o tym wiemy?",
+     "url": "https://demagog.org.pl/wypowiedzi/wzrasta-napiecie-na-granicy-z-bialorusia-co-o-tym-wiemy/"
+    },
+    {
+     "title": "Prawie 30 tys. prób nielegalnego przekroczenia granicy polsko-białoruskiej w 2025 r.",
+     "url": "https://xyz.pl/?p=153392"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2021 r. kryzys narastał, Polska wprowadziła stan wyjątkowy przy granicy i powszechnie spodziewano się dalszych prób ze strony Mińska.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Próby nielegalnego przekroczenia granicy polsko-białoruskiej: 39 697 w 2021 r., 15 700 w 2022 r., 11 703 od 1 stycznia do 6 czerwca 2023 r.",
+      "data": "2023-06-14",
+      "url": "https://demagog.org.pl/wypowiedzi/wzrasta-napiecie-na-granicy-z-bialorusia-co-o-tym-wiemy/",
+      "title": "Wzrasta napięcie na granicy z Białorusią. Co o tym wiemy?"
+     },
+     {
+      "fakt": "Od 1 stycznia do 29 grudnia 2025 r. było 29,6 tys. prób, a w tym samym okresie 2024 r. 30,4 tys.",
+      "data": "2025-12-31",
+      "url": "https://xyz.pl/?p=153392",
+      "title": "Prawie 30 tys. prób nielegalnego przekroczenia granicy polsko-białoruskiej w 2025 r."
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brt-posrednie-zagrozenia-rosji-dla-polski": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W bliskiej przyszłości (od 2021 r.) Rosja będzie stwarzać Polsce zagrożenia pośrednie, które nie uderzą w nią wprost, ale pogorszą jej położenie geostrategiczne.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od lutego 2022 r. Rosja prowadzi pełnoskalową wojnę przeciw sąsiadującej z Polską Ukrainie, a w 2023 r. uzgodniła z Białorusią i zaczęła rozmieszczanie tam taktycznej broni jądrowej. Oba kroki nie były uderzeniem w Polskę, lecz pogorszyły bezpieczeństwo w jej sąsiedztwie.",
+   "outcomeDate": "2022-02-24",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Russian nuclear weapons deployed in Belarus: the consequences",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2023-06-06/russian-nuclear-weapons-deployed-belarus-consequences"
+    },
+    {
+     "title": "Why tensions have been growing along NATO's eastern border with Belarus",
+     "url": "https://www.pbs.org/newshour/world/why-tensions-have-been-growing-along-natos-eastern-border-with-belarus"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W lipcu 2021 r. trwały już kryzys migracyjny na granicy z Białorusią, zbliżenie wojskowe Moskwy i Mińska oraz spór o Nord Stream 2, więc dalsze pośrednie zagrożenia ze strony Rosji były powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "25 maja 2023 r. ministrowie obrony Rosji i Białorusi podpisali porozumienie o rozmieszczeniu rosyjskiej taktycznej broni jądrowej na Białorusi; decyzja o jej użyciu pozostaje po stronie Moskwy.",
+      "data": "2023-05-25",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2023-06-06/russian-nuclear-weapons-deployed-belarus-consequences",
+      "title": "Russian nuclear weapons deployed in Belarus: the consequences"
+     },
+     {
+      "fakt": "Od 2021 r. Białoruś przepychała tysiące migrantów do Polski; w sierpniu 2023 r. Polska wysyłała tysiące żołnierzy na granicę z Białorusią, na którą Moskwa przeniosła część broni jądrowej.",
+      "data": "2023-08-15",
+      "url": "https://www.pbs.org/newshour/world/why-tensions-have-been-growing-along-natos-eastern-border-with-belarus",
+      "title": "Why tensions have been growing along NATO's eastern border with Belarus"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał słabnące mocarstwo skłonne do agresji zewnętrznej; Rosja rzeczywiście sięgnęła po agresję w sąsiedztwie Polski."
+    }
+   }
+  },
+  "brt-dalsze-reakcje-walutowe-po-dodruku": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Osłabianie się dolara i walutowe reakcje dostosowawcze wywołane pandemicznym dodrukiem pieniądza to dopiero początek.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Dolar słabł dalej przez resztę 2020 r.: indeks dolara wynosił 1 kwietnia w ciągu dnia około 100,35, a 31 grudnia około 89,56, najbliżej minimum od 2018 r. Euro podrożało w tym czasie z około 1,08 do ponad 1,23 dolara.",
+   "outcomeDate": "2020-12-31",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Dollar gains for second day, shrugs off record US jobless claims",
+     "url": "https://www.cnbc.com/2020/04/01/forex-markets-coronavirus-economic-contractions-in-focus.html"
+    },
+    {
+     "title": "Dollar in the Dumps as 2020 Ends, Another Bumper Bond Year",
+     "url": "https://www.voanews.com/a/usa_dollar-dumps-2020-ends-another-bumper-bond-year/6200178.html"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2020 r. dolar był mocny jako bezpieczna przystań, a opinie o jego dalszym kursie były podzielone mimo ogromnego luzowania Fed.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "1 kwietnia 2020 r. indeks dolara wynosił 100,35, a euro 1,0828 dolara.",
+      "data": "2020-04-01",
+      "url": "https://www.cnbc.com/2020/04/01/forex-markets-coronavirus-economic-contractions-in-focus.html",
+      "title": "Dollar gains for second day, shrugs off record US jobless claims"
+     },
+     {
+      "fakt": "31 grudnia 2020 r. indeks dolara wynosił około 89,56 (strata 7,2% w roku), euro przekroczyło 1,23 dolara.",
+      "data": "2020-12-31",
+      "url": "https://www.voanews.com/a/usa_dollar-dumps-2020-ends-another-bumper-bond-year/6200178.html",
+      "title": "Dollar in the Dumps as 2020 Ends, Another Bumper Bond Year"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał słabnięcie dolara z dodrukiem pieniądza; spadek w 2020 r. nastąpił, ale od 2021–2022 r. dolar ponownie się umocnił."
+    }
+   }
+  },
+  "brt-slaby-dolar-uderzy-w-eksporterow": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli dolar będzie się dalej osłabiał, ucierpią kraje żyjące z eksportu do USA, z Chinami na czele, a świat przejmie z Ameryki presję inflacyjną i destabilizację.",
+   "outcome": "chybiona",
+   "outcomeNote": "Dolar słabł od wiosny 2020 r. do 2021 r., ale Chiny na tym nie ucierpiały: amerykański import z Chin wzrósł z 432,5 mld dol. w 2020 r. do 504,2 mld w 2021 r. Inflacja mocno uderzyła w same USA (średnio 4,7% w 2021 r. wobec 3,5% na świecie).",
+   "outcomeDate": "2021",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Federal Reserve Board - Foreign Exchange Rates - H.10 - December 21, 2026",
+     "url": "https://www.federalreserve.gov/releases/h10/summary/jrxwtfb_nb.htm"
+    },
+    {
+     "title": "Trade in Goods with China",
+     "url": "https://www.census.gov/foreign-trade/balance/c5700.html"
+    },
+    {
+     "title": "2021–2023 inflation surge",
+     "url": "https://en.wikipedia.org/wiki/2021%E2%80%932023_inflation_surge"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2020 r., po ogromnym luzowaniu Fed i pakietach rządowych, spodziewano się słabszego dolara, ale przebieg handlu i inflacji w pandemii był bardzo niepewny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Szeroki indeks dolara Fed spadł z 122,3 (30 kwietnia 2020 r.) do 111,3 (31 grudnia 2020 r.) i wynosił 112,6 w końcu czerwca 2021 r.",
+      "data": "2021-06-30",
+      "url": "https://www.federalreserve.gov/releases/h10/summary/jrxwtfb_nb.htm",
+      "title": "Federal Reserve Board - Foreign Exchange Rates - H.10 - December 21, 2026"
+     },
+     {
+      "fakt": "Import towarów USA z Chin: 449,1 mld dol. w 2019 r., 432,5 mld w 2020 r., 504,2 mld w 2021 r.",
+      "data": "2021",
+      "url": "https://www.census.gov/foreign-trade/balance/c5700.html",
+      "title": "Trade in Goods with China"
+     },
+     {
+      "fakt": "Średnia inflacja w 2021 r. wyniosła 4,7% w USA i 3,5% na świecie; w czerwcu 2022 r. w USA sięgnęła 9,1%.",
+      "data": "2022",
+      "url": "https://en.wikipedia.org/wiki/2021%E2%80%932023_inflation_surge",
+      "title": "2021–2023 inflation surge"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor liczył, że tańszy dolar uderzy w eksporterów i przeniesie inflację na świat, tymczasem amerykański popyt na import wzrósł, a inflacja w USA była wysoka."
+    }
+   }
+  },
+  "brt-uznanie-republik-moze-nie-byc-porazka": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Uznanie separatystycznych republik i wysłanie tam wojsk bardzo możliwe, że w ostatecznym rachunku nie okaże się porażką Rosji.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Dwa dni później, 24 lutego 2022 r., Rosja rozpoczęła pełnoskalową inwazję, więc skutków samego uznania republik nie da się już oddzielić od skutków wojny. Wojna nadal trwała w listopadzie 2026 r., a „ostateczny rachunek” nie jest znany; autor dopuszczał tylko taką możliwość.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's land gains in Ukraine dwindle as its diesel reportedly goes unsold",
+     "url": "https://www.aljazeera.com/news/2026/11/6/in-ukraine-russias-territorial-gains-dwindle-as-its-diesel-goes-unsold"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "22 lutego 2022 r. Rosja właśnie uznała republiki, Zachód zapowiadał sankcje i powszechnie obawiano się szerszego ataku.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W pierwszych 10 miesiącach 2026 r. według ISW Rosja zdobyła 117 km² wobec 5304 km² w 2025 r.; wojna wciąż trwała.",
+      "data": "2026-11-06",
+      "url": "https://www.aljazeera.com/news/2026/11/6/in-ukraine-russias-territorial-gains-dwindle-as-its-diesel-goes-unsold",
+      "title": "Russia's land gains in Ukraine dwindle as its diesel reportedly goes unsold"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brt-wybory-2022-nie-zmienia-polityki-usa": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Wybory do Kongresu z listopada 2022 r. mogą nieco osłabić zwolenników zaangażowania USA na wszystkich głównych teatrach, ale raczej nie spowodują generalnej zmiany polityki.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Mimo przejęcia Izby Reprezentantów przez republikanów i wielomiesięcznego sporu o pomoc dla Ukrainy w kwietniu 2024 r. przyjęto pakiet 95 mld dolarów dla Ukrainy, Izraela i sojuszników w regionie Indo-Pacyfiku. USA do końca tej kadencji utrzymały zaangażowanie na wszystkich tych kierunkach.",
+   "outcomeDate": "2024-04-24",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Biden signs foreign aid bill into law, clearing the way for new weapons package for Ukraine",
+     "url": "https://www.cbsnews.com/amp/news/biden-foreign-aid-bill-ukraine-israel-taiwan-tiktok-ban"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Tuż po wyborach w listopadzie 2022 r. republikanie mieli niewielką większość w Izbie, a Biden zachował Biały Dom i Senat; spodziewano się sporów o skalę pomocy dla Ukrainy, ale nie zwrotu w całej polityce zagranicznej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 kwietnia 2024 r. Biden podpisał pakiet 95 mld dolarów: 60,8 mld dla Ukrainy, 26,4 mld dla Izraela (z pomocą humanitarną dla Gazy) i 8,1 mld dla sojuszników w regionie Indo-Pacyfiku; Izba Reprezentantów przyjęła go po zmianie stanowiska spikera Mike'a Johnsona.",
+      "data": "2024-04-24",
+      "url": "https://www.cbsnews.com/amp/news/biden-foreign-aid-bill-ukraine-israel-taiwan-tiktok-ban",
+      "title": "Biden signs foreign aid bill into law, clearing the way for new weapons package for Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na siłę ponadpartyjnego obozu zwolenników zaangażowania i większy sceptycyzm republikanów; pakiet przeszedł po długiej blokadzie w Izbie."
+    }
+   }
+  },
+  "brt-konsensus-ws-szwecji-w-wilnie": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Podczas szczytu NATO w Wilnie (lipiec 2023) prawdopodobnie nastąpi finalizacja budowania konsensusu wokół przyjęcia Szwecji do NATO.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W komunikacie z Wilna z 11 lipca 2023 r. sojusznicy przyjęli z zadowoleniem porozumienie z Turcją w sprawie Szwecji, ale sprawa nie została wtedy domknięta. Turcja zakończyła ratyfikację w styczniu 2024 r., Węgry w lutym, a Szwecja weszła do NATO 7 marca 2024 r.",
+   "outcomeDate": "2024-03-07",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Vilnius Summit Communiqué | NATO Official text",
+     "url": "https://www.nato.int/cps/en/natohq/official_texts_217320.htm"
+    },
+    {
+     "title": "Turkey formally ratifies Sweden's NATO membership, leaving Hungary as only ally yet to endorse it",
+     "url": "https://www.pbs.org/newshour/world/turkey-formally-ratifies-swedens-nato-membership-leaving-hungary-as-only-ally-yet-to-endorse-it"
+    },
+    {
+     "title": "WATCH: Sweden officially joins NATO",
+     "url": "https://www.pbs.org/newshour/world/sweden-officially-joins-nato"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "niska",
+   "priorContext": "Wypowiedź padła 12 lipca 2023 r., po ogłoszonej tuż przed szczytem zgodzie Turcji na przekazanie protokołu do parlamentu. Powszechnie oczekiwano, że Szwecja wkrótce wejdzie do NATO, choć ratyfikacje Turcji i Węgier były jeszcze przed nami.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Komunikat szczytu w Wilnie z 11 lipca 2023 r. przyjął z zadowoleniem porozumienie sekretarza generalnego NATO, prezydenta Turcji i premiera Szwecji oraz zapowiedział przyjęcie Szwecji jako pełnoprawnego członka.",
+      "data": "2023-07-11",
+      "url": "https://www.nato.int/cps/en/natohq/official_texts_217320.htm",
+      "title": "Vilnius Summit Communiqué | NATO Official text"
+     },
+     {
+      "fakt": "25 stycznia 2024 r. Turcja opublikowała ratyfikację; Węgry były wtedy jedynym państwem, które jeszcze nie zatwierdziło członkostwa Szwecji.",
+      "data": "2024-01-25",
+      "url": "https://www.pbs.org/newshour/world/turkey-formally-ratifies-swedens-nato-membership-leaving-hungary-as-only-ally-yet-to-endorse-it",
+      "title": "Turkey formally ratifies Sweden's NATO membership, leaving Hungary as only ally yet to endorse it"
+     },
+     {
+      "fakt": "7 marca 2024 r. Szwecja formalnie przystąpiła do NATO.",
+      "data": "2024-03-07",
+      "url": "https://www.pbs.org/newshour/world/sweden-officially-joins-nato",
+      "title": "WATCH: Sweden officially joins NATO"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brt-los-wojny-moze-rozstrzygnac-sie-wkrotce": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Los wojny rosyjsko-ukraińskiej rozstrzygnie się w najbliższych tygodniach (od 16 marca 2022 r.).",
+   "outcome": "chybiona",
+   "outcomeNote": "Wojna nie rozstrzygnęła się ani w kolejnych tygodniach, ani miesiącach. Rosja wycofała się wprawdzie spod Kijowa, ale walki trwały, a w grudniu 2026 r. konflikt zbliża się do piątej rocznicy pełnoskalowej inwazji.",
+   "outcomeDate": "2022",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Zelenskyy slams Russia's 'asinine evil' after strikes kill 10 ahead of Christmas truce",
+     "url": "https://euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "16 marca 2022 r. rosyjska ofensywa utknęła pod Kijowem i trwały rozmowy z doniesieniami o postępach, lecz wielu obserwatorów spodziewało się dłuższej wojny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "23 grudnia 2026 r. wojna nadal trwała, a od pełnoskalowej inwazji mijało prawie pięć lat.",
+      "data": "2026-12-23",
+      "url": "https://euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
+      "title": "Zelenskyy slams Russia's 'asinine evil' after strikes kill 10 ahead of Christmas truce"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brt-ukraina-poniesie-najgorsze-skutki-wojny": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Najbardziej drastyczne konsekwencje wojny dotkną Ukrainy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Ukraina poniosła ogromne straty: do końca 2025 r. bezpośrednie szkody przekroczyły 195 mld dolarów, a potrzeby odbudowy oszacowano na prawie 588 mld. Teza, że napadnięty kraj, na którego terenie toczy się wojna, ucierpi najbardziej, była jednak oczywistością, którą sam autor tak przedstawił, więc nie jest to prognoza do rozliczenia.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Updated Ukraine Recovery and Reconstruction Needs Assessment Released",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/02/23/updated-ukraine-recovery-and-reconstruction-needs-assessment-released"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku marca 2022 r. trwała pełnoskalowa inwazja i masowa ucieczka ludności z Ukrainy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Bezpośrednie szkody wojenne na Ukrainie przekroczyły 195 mld dolarów, a potrzeby odbudowy na dekadę sięgają prawie 588 mld dolarów.",
+      "data": "2026-02-23",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/02/23/updated-ukraine-recovery-and-reconstruction-needs-assessment-released",
+      "title": "Updated Ukraine Recovery and Reconstruction Needs Assessment Released"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brt-malo-prawdopodobne-zwyciestwo-i-integracja-ukrainy": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Zwycięstwo Ukrainy, a potem jej rychła integracja ze strukturami zachodnimi, jest bardzo mało prawdopodobne.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do grudnia 2026 r., prawie pięć lat po inwazji, wojna wciąż trwa i Ukraina jej nie wygrała. 18 grudnia 2026 r. otwarto ostatnie klastry negocjacji z UE, ale Ukraina nie jest jej członkiem.",
+   "outcomeDate": "2026-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    },
+    {
+     "title": "Enlargement: EU opens accession negotiations with Ukraine on the remaining two clusters",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/enlargement-eu-opens-accession-negotiations-ukraine-remaining-two-clusters_en"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku marca 2022 r. Rosja nacierała na kilku kierunkach, a szybkie zwycięstwo Ukrainy i jej przyjęcie do UE lub NATO uchodziły za bardzo odległe mimo entuzjazmu wobec obrońców.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. trwały walki i rosyjskie ataki; Rosja kontrolowała większość Donbasu.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+     },
+     {
+      "fakt": "UE otworzyła z Ukrainą negocjacje w dwóch ostatnich z sześciu klastrów; członkostwo wciąż nie nastąpiło.",
+      "data": "2026-12-18",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/enlargement-eu-opens-accession-negotiations-ukraine-remaining-two-clusters_en",
+      "title": "Enlargement: EU opens accession negotiations with Ukraine on the remaining two clusters"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Rosja mimo niepowodzeń i sankcji nie rezygnuje z ofensywy; wojna rzeczywiście trwa."
+    }
+   }
+  },
+  "brt-francja-nie-wysle-wojsk-na-ukraine": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Francja nie wyśle swoich wojsk do walki na Ukrainie, ani z innymi państwami, ani samodzielnie.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. wojna trwa, a Francja zadeklarowała jedynie rozmieszczenie kilku tysięcy żołnierzy dopiero po zawieszeniu broni, w ramach sił wielonarodowych. Ponieważ wojna się nie skończyła, tezy nie można jeszcze uznać za ostatecznie potwierdzoną.",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "US backs security guarantees for Ukraine, as France and UK pledge troops",
+     "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges"
+    },
+    {
+     "title": "Zelenskyy slams Russia's 'asinine evil' after strikes kill 10 ahead of Christmas truce",
+     "url": "https://euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po wypowiedzi Macrona z lutego 2024 r. o niewykluczaniu wojsk lądowych Niemcy, USA i inni sojusznicy szybko się od niej odcięli, a wysłanie wojsk do walki uchodziło za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "6 stycznia 2026 r. Francja i Wielka Brytania zadeklarowały wysłanie wojsk na Ukrainę pod warunkiem zawieszenia broni z Rosją; Macron mówił o kilku tysiącach Francuzów.",
+      "data": "2026-01-06",
+      "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges",
+      "title": "US backs security guarantees for Ukraine, as France and UK pledge troops"
+     },
+     {
+      "fakt": "23 grudnia 2026 r. wojna trwała: Rosja ostrzelała Kijów rakietami przed uzgodnionym krótkim rozejmem świątecznym.",
+      "data": "2026-12-23",
+      "url": "https://euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
+      "title": "Zelenskyy slams Russia's 'asinine evil' after strikes kill 10 ahead of Christmas truce"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uznał słowa Macrona za gest bez zmiany polityki; francuskie deklaracje o wojskach dopiero po rozejmie są z tym zgodne, a pozostałych argumentów fakty tu nie sprawdzają."
+    }
+   }
+  },
+  "brt-zachod-raczej-nie-zwielokrotni-dostaw": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Zachód raczej nie zwielokrotni wsparcia w sprzęcie wojskowym dla Ukrainy.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Zwielokrotnienia nie było. Według Kiel Institute łączna pomoc wojskowa w 2025 r. była o 13% niższa niż średnio w latach 2022–2024 (po uwzględnieniu inflacji), bo wycofały się USA, mimo że pomoc europejska wzrosła o 67%. W pierwszej połowie 2026 r. przyznana pomoc wojskowa prawie dorównała poziomowi z poprzedniego roku.",
+   "outcomeDate": "2026-08-13",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine support after 4 years of war: Europe steps up",
+     "url": "https://www.kielinstitut.de/publications/news/ukraine-support-after-4-years-of-war-europe-steps-up/"
+    },
+    {
+     "title": "Ukraine Support Tracker: Europe leads on aid—US weapons remain key",
+     "url": "https://nachrichten.idw-online.de/2026/08/13/ukraine-support-tracker-europe-leads-on-aid-us-weapons-remain-key"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2024 r. amerykański pakiet pomocy tkwił w Kongresie, Ukrainie brakowało amunicji, a w USA zbliżały się wybory z Trumpem jako kandydatem. Wielokrotnego zwiększenia dostaw mało kto się spodziewał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. łączna pomoc wojskowa dla Ukrainy była o 13% niższa od średniej rocznej z lat 2022–2024, a europejska o 67% wyższa.",
+      "data": "2026-02-11",
+      "url": "https://www.kielinstitut.de/publications/news/ukraine-support-after-4-years-of-war-europe-steps-up/",
+      "title": "Ukraine support after 4 years of war: Europe steps up"
+     },
+     {
+      "fakt": "Pomoc wojskowa przyznana w pierwszej połowie 2026 r. prawie osiągnęła zeszłoroczny poziom.",
+      "data": "2026-08-13",
+      "url": "https://nachrichten.idw-online.de/2026/08/13/ukraine-support-tracker-europe-leads-on-aid-us-weapons-remain-key",
+      "title": "Ukraine Support Tracker: Europe leads on aid—US weapons remain key"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na znaczenie wyborów w USA i słowa Trumpa o wycofaniu wsparcia; pomoc amerykańska rzeczywiście została wycofana, a Europa częściowo ją zastąpiła."
+    }
+   }
+  },
+  "brt-trump-faworytem-wyborow-2024": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Donald Trump jest faworytem wyborów prezydenckich w USA w 2024 r., a jego pozycja będzie się raczej umacniać.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Donald Trump wygrał wybory 5 listopada 2024 r., zdobywając 312 głosów elektorskich wobec 226 dla Kamali Harris. Po drodze Joe Bidena zastąpiła Harris, ale Trump ostatecznie wyraźnie zwyciężył.",
+   "outcomeDate": "2024-11-05",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Donald Trump's US presidential victory was sweeping",
+     "url": "https://www.voanews.com/a/donald-trump-s-us-presidential-victory-was-sweeping-/7858897.html"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2024 r. Trump miał już praktycznie nominację republikanów i lekko prowadził z Bidenem w sondażach, ale wyścig uważano za wyrównany, a nad Trumpem ciążyły procesy karne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Trump wygrał wybory prezydenckie w 2024 r. stosunkiem 312 do 226 głosów elektorskich.",
+      "data": "2024-11-10",
+      "url": "https://www.voanews.com/a/donald-trump-s-us-presidential-victory-was-sweeping-/7858897.html",
+      "title": "Donald Trump's US presidential victory was sweeping"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na bardzo słabe i spadające notowania Bidena; Biden wycofał się z wyścigu, a Trump pokonał jego następczynię."
+    }
+   }
+  },
+  "brt-usa-nie-wycofaja-sie-calkiem-z-europy": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Stany Zjednoczone nie wycofają się całkowicie z Europy do lat 2026–2027.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do końca 2026 r. USA nie wycofały się z Europy: 30 września 2026 r. do Dowództwa Europejskiego było przypisanych około 78 tys. żołnierzy wobec około 90 tys. na początku roku budżetowego 2025. Były cięcia (w maju 2026 r. ogłoszono redukcję o 5 tys.), ale nie całkowite wycofanie.",
+   "outcomeDate": "2026",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "US troop levels in Europe near congressional threshold as Pentagon considers more cuts",
+     "url": "https://www.stripes.com/theaters/europe/2026-11-15/us-troop-levels-europe-eucom-nato-23470991.html"
+    },
+    {
+     "title": "NATO's top officer doesn't expect more U.S. drawdowns beyond the 5,000 troops Trump announced",
+     "url": "https://www.pbs.org/newshour/politics/natos-top-officer-doesnt-expect-more-u-s-drawdowns-beyond-the-5000-troops-trump-announced"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2024 r. obawiano się polityki Trumpa wobec NATO, ale pełne wycofanie wojsk USA z Europy w ciągu dwóch–trzech lat uchodziło za skrajnie mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 września 2026 r. do Dowództwa Europejskiego USA było przypisanych około 78 tys. żołnierzy (około 90 tys. na początku roku budżetowego 2025); ustawa obronna ogranicza zejście poniżej 76 tys.",
+      "data": "2026-11-15",
+      "url": "https://www.stripes.com/theaters/europe/2026-11-15/us-troop-levels-europe-eucom-nato-23470991.html",
+      "title": "US troop levels in Europe near congressional threshold as Pentagon considers more cuts"
+     },
+     {
+      "fakt": "W maju 2026 r. ogłoszono redukcję o 5 tys. żołnierzy, głównie przez odwołanie rozmieszczeń w Polsce i Niemczech.",
+      "data": "2026-05-19",
+      "url": "https://www.pbs.org/newshour/politics/natos-top-officer-doesnt-expect-more-u-s-drawdowns-beyond-the-5000-troops-trump-announced",
+      "title": "NATO's top officer doesn't expect more U.S. drawdowns beyond the 5,000 troops Trump announced"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor spodziewał się rosnących oczekiwań USA wobec europejskiej obronności; redukcje wojsk rzeczywiście nastąpiły, ale tylko częściowe."
+    }
+   }
+  },
+  "brt-rosnace-oczekiwania-usa-wobec-europy": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Oczekiwania USA wobec europejskich zdolności obronnych będą rosły.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na szczycie w Hadze w czerwcu 2025 r. sojusznicy, pod presją USA, zobowiązali się wydawać do 2035 r. 5% PKB rocznie (w tym co najmniej 3,5% na rdzeń obronny), znacznie więcej niż wcześniejsze 2%.",
+   "outcomeDate": "2025-06-25",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "The Hague Summit Declaration",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2024 r. Trump był już faworytem do nominacji i krytykował sojuszników za niskie wydatki, a USA od lat naciskały na Europę niezależnie od partii.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Deklaracja haska NATO: 5% PKB rocznie do 2035 r., w tym co najmniej 3,5% na podstawowe wydatki obronne i do 1,5% na wydatki związane z bezpieczeństwem.",
+      "data": "2025-06-25",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration",
+      "title": "The Hague Summit Declaration"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brt-bez-poboru-nie-bedzie-armii-300-tysiecy": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Bez przywrócenia powszechnego poboru Polska nie stworzy 300-tysięcznej armii.",
+   "outcome": "otwarta",
+   "outcomeNote": "Poboru nie przywrócono, a armia nie osiągnęła 300 tys. żołnierzy, choć rośnie: z ok. 218 tys. w marcu 2024 r. do 263,6 tys. w 2026 r. (dane o różnym pochodzeniu, nie w pełni porównywalne). Tego, czy cel da się osiągnąć bez poboru, jeszcze nie wiadomo.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Siły Zbrojne Rzeczypospolitej Polskiej",
+     "url": "https://pl.wikipedia.org/wiki/Si%C5%82y_Zbrojne_Rzeczypospolitej_Polskiej"
+    },
+    {
+     "title": "Siły Zbrojne Rzeczypospolitej Polskiej",
+     "url": "https://pl.wikipedia.org/wiki/Si%C5%82y_Zbrojne_Rzeczypospolitej_Polskiej"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2024 r. armia liczyła nieco ponad 200 tys. żołnierzy, rząd deklarował cel 300 tys. w perspektywie dekady, a demografia budziła powszechne wątpliwości.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W marcu 2024 r. Siły Zbrojne RP liczyły 217 980 żołnierzy, a w 2026 r. według raportu NATO 263 600.",
+      "data": "2026",
+      "url": "https://pl.wikipedia.org/wiki/Si%C5%82y_Zbrojne_Rzeczypospolitej_Polskiej",
+      "title": "Siły Zbrojne Rzeczypospolitej Polskiej"
+     },
+     {
+      "fakt": "Przymusowy pobór wstrzymano w 2009 r.; służba zasadnicza jest dziś dobrowolna.",
+      "data": "2009",
+      "url": "https://pl.wikipedia.org/wiki/Si%C5%82y_Zbrojne_Rzeczypospolitej_Polskiej",
+      "title": "Siły Zbrojne Rzeczypospolitej Polskiej"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brt-neutralnosc-ue-nie-uratuje-klimatu": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Unijny program neutralności emisyjnej do 2050 r. nie uratuje planety przed efektem cieplarnianym, bo UE odpowiada za małą część światowych emisji.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Światowe emisje gazów cieplarnianych wyniosły w 2025 r. 54,1 mld ton, o 0,7% więcej niż rok wcześniej, a UE odpowiadała tylko za 5,8%. Na 2026 r. prognozuje się mały spadek emisji CO2 z paliw kopalnych, ale trwałego spadku jeszcze nie widać. Ostateczny bilans przyniesie dopiero 2050 r.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Which countries and industries emit the most greenhouse gases?",
+     "url": "https://www.aljazeera.com/news/2026/11/9/which-countries-and-industries-emit-the-most-greenhouse-gases"
+    },
+    {
+     "title": "Global CO2 emissions from fossil fuels are set to fall in 2026",
+     "url": "https://ourworldindata.org/data-insights/global-co2-emissions-from-fossil-fuels-are-set-to-fall-in-2026"
+    },
+    {
+     "title": "UN agency: CO2 levels hit record high last year, causing more extreme weather",
+     "url": "https://www.pbs.org/newshour/science/un-agency-co2-levels-hit-record-high-last-year-causing-more-extreme-weather"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec 2024 r. światowe emisje były rekordowe, a UE odpowiadała za kilka procent, więc było powszechnie jasne, że sama unijna neutralność nie zatrzyma ocieplenia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Światowe emisje gazów cieplarnianych w 2025 r.: 54,1 mld ton, +0,7% rok do roku; udział UE 5,8%, Chin 29,5%.",
+      "data": "2026-11-09",
+      "url": "https://www.aljazeera.com/news/2026/11/9/which-countries-and-industries-emit-the-most-greenhouse-gases",
+      "title": "Which countries and industries emit the most greenhouse gases?"
+     },
+     {
+      "fakt": "Emisje CO2 z paliw kopalnych w 2026 r. mają wynieść 38,2 mld ton (-0,4%), ale nie osiągnęły jeszcze szczytu ani nie zaczęły trwale spadać.",
+      "data": "2026",
+      "url": "https://ourworldindata.org/data-insights/global-co2-emissions-from-fossil-fuels-are-set-to-fall-in-2026",
+      "title": "Global CO2 emissions from fossil fuels are set to fall in 2026"
+     },
+     {
+      "fakt": "Stężenie CO2 wzrosło w latach 2023–2024 o rekordowe 3,5 ppm.",
+      "data": "2025-10-15",
+      "url": "https://www.pbs.org/newshour/science/un-agency-co2-levels-hit-record-high-last-year-causing-more-extreme-weather",
+      "title": "UN agency: CO2 levels hit record high last year, causing more extreme weather"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na mały udział UE i dużą rolę Chin; dane za 2025 r. to 5,8% dla UE i 29,5% dla Chin."
+    }
+   }
+  },
+  "brt-zielony-lad-nie-do-utrzymania": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Zielony Ład w obecnym kształcie jest nie do utrzymania i będzie musiał zostać głęboko zrewidowany.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W ciągu kolejnych dwóch lat UE wyraźnie poluzowała ważne części Zielonego Ładu: przesunęła start opłat za emisje z budynków i transportu (ETS 2) na 2028 r., przyjęła elastyczności w celu na 2040 r. i mocno zawęziła obowiązki sprawozdawcze oraz należytej staranności firm. Trwa też łagodzenie zakazu aut spalinowych od 2035 r., choć cel neutralności na 2050 r. pozostał.",
+   "outcomeDate": "2026",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "EU officially adopts the 2040 climate target, postpones ETS 2 by one year",
+     "url": "https://icapcarbonaction.com/en/news/eu-officially-adopts-2040-climate-target-postpones-ets-2-one-year"
+    },
+    {
+     "title": "Omnibus I - the European Union concludes CSDDD and CSRD reforms",
+     "url": "https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html"
+    },
+    {
+     "title": "EU Parliament: Environment Committee votes to relax CO2 rules",
+     "url": "https://www.electrive.com/2026/11/05/eu-parliament-environment-committee-votes-to-relax-co2-rules/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2024 r. nowa Komisja zapowiadała już upraszczanie przepisów, a Europejska Partia Ludowa i przemysł motoryzacyjny otwarcie żądały rewizji części Zielonego Ładu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "UE przyjęła 5 marca 2026 r. cel redukcji emisji o 90% do 2040 r. z możliwością zaliczenia do 5% kredytów międzynarodowych od 2036 r. i przesunęła start ETS 2 na 1 stycznia 2028 r.",
+      "data": "2026-03-05",
+      "url": "https://icapcarbonaction.com/en/news/eu-officially-adopts-2040-climate-target-postpones-ets-2-one-year",
+      "title": "EU officially adopts the 2040 climate target, postpones ETS 2 by one year"
+     },
+     {
+      "fakt": "Rada UE przyjęła 24 lutego 2026 r. pakiet Omnibus I: próg sprawozdawczości CSRD to ponad 1000 pracowników i 450 mln euro obrotu, a dyrektywy o należytej staranności ponad 5000 pracowników i 1,5 mld euro.",
+      "data": "2026-02-24",
+      "url": "https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html",
+      "title": "Omnibus I - the European Union concludes CSDDD and CSRD reforms"
+     },
+     {
+      "fakt": "Komisja Środowiska PE poparła 4 listopada 2026 r. obniżenie wymogu redukcji emisji CO2 nowych aut w 2035 r. ze 100% do 95% (z możliwym dalszym ulgowym zejściem do 87,5%).",
+      "data": "2026-11-04",
+      "url": "https://www.electrive.com/2026/11/05/eu-parliament-environment-committee-votes-to-relax-co2-rules/",
+      "title": "EU Parliament: Environment Committee votes to relax CO2 rules"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brt-wiecej-wojen-w-swiecie-wielobiegunowym": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W nowym układzie wielobiegunowym będzie więcej konfliktów zbrojnych i kryzysów niż w okresie jednobiegunowym i zimnej wojny.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Liczba konfliktów zbrojnych z udziałem państw wyniosła 61 w 2024 r. i 65 w 2025 r., za każdym razem najwięcej od 1946 r., a więc więcej niż w czasie zimnej wojny. To jednak dopiero początek nowego układu, a teza nie ma terminu.",
+   "outcomeDate": "2025",
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "Conflict Trends: A Global Overview, 1946–2024",
+     "url": "https://www.prio.org/publications/14453"
+    },
+    {
+     "title": "Conflict trends: A global overview, 1946–2025",
+     "url": "https://www.prio.org/publications/14802"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2024 r., po wojnie w Ukrainie i wybuchu wojny w Gazie, liczba konfliktów była już rekordowa i powszechnie oczekiwano dalszej niestabilności.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2024 r. trwało 61 konfliktów z udziałem państw, najwięcej od 1946 r.",
+      "data": "2025",
+      "url": "https://www.prio.org/publications/14453",
+      "title": "Conflict Trends: A Global Overview, 1946–2024"
+     },
+     {
+      "fakt": "W 2025 r. trwało 65 konfliktów z udziałem państw w 35 krajach, najwięcej od 1946 r.",
+      "data": "2026",
+      "url": "https://www.prio.org/publications/14802",
+      "title": "Conflict trends: A global overview, 1946–2025"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brt-odbudowa-rosji-w-2-3-lata": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Po zwycięskiej wojnie z Ukrainą Rosja w ciągu 2–3 lat odbuduje potencjał i będzie zdolna do kolejnej wojny na dużą skalę.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Do grudnia 2026 r. Rosja nie wygrała wojny z Ukrainą: walki trwają, nie ma zawieszenia broni, a rozmowy pokojowe nie przyniosły porozumienia. Warunek prognozy się nie spełnił, więc nie da się jej sprawdzić.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W lutym 2024 r. po nieudanej ukraińskiej kontrofensywie mnożyły się ostrzeżenia zachodnich służb i polityków, że Rosja może w kilka lat odbudować siły zdolne zagrozić państwom NATO.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. wojna trwała, a sekretarz stanu USA mówił, że trwający prawie pięć lat konflikt nie jest bliski rozstrzygnięcia.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brt-rosja-bedzie-dalej-testowac-nato": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Rosja najprawdopodobniej nadal będzie kierować się na zachód i testować NATO.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja dalej naruszała obszar państw NATO: 10 września 2025 r. nad Polską wykryto 21 dronów, w tym samym miesiącu trzy rosyjskie MiG-31 przez 12 minut leciały w przestrzeni Estonii, a 29 maja 2026 r. rosyjski dron uderzył w blok mieszkalny w rumuńskim Gałaczu.",
+   "outcomeDate": "2025-09-10",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "NATO Downs Russian Drones over Poland",
+     "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2024 r., w trzecim roku wojny, wywiady i rządy państw NATO powszechnie ostrzegały przed dalszymi rosyjskimi prowokacjami wobec sojuszu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 września 2025 r. nad Polską wykryto 21 dronów, co najmniej trzy zestrzelono; we wrześniu trzy MiG-31 naruszyły na 12 minut przestrzeń Estonii.",
+      "data": "2025-09-10",
+      "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland",
+      "title": "NATO Downs Russian Drones over Poland"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brt-kolejna-wielka-smuta-w-rosji": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "W perspektywie kilkunastu–kilkudziesięciu lat w Rosji prawdopodobnie nastąpi kolejna wielka smuta.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. w Rosji nie doszło do rozpadu władzy: Putin wygrał wybory w marcu 2024 r. i nadal rządzi. Horyzont kilkunastu–kilkudziesięciu lat dopiero się zaczął.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian Election Officials Declare Putin Winner of Presidential Race",
+     "url": "https://www.themoscowtimes.com/2024/03/21/russian-election-officials-declare-putin-winner-of-presidential-race-a84554"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "W lutym 2024 r. reżim Putina wyglądał na stabilny, choć wojna, demografia i niepewna sukcesja sprawiały, że głęboki kryzys w ciągu kilkudziesięciu lat uważano za realny, ale daleki od pewnego.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W marcu 2024 r. komisja wyborcza ogłosiła zwycięstwo Putina z wynikiem 87,28%.",
+      "data": "2024-03-21",
+      "url": "https://www.themoscowtimes.com/2024/03/21/russian-election-officials-declare-putin-winner-of-presidential-race-a84554",
+      "title": "Russian Election Officials Declare Putin Winner of Presidential Race"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brt-kurczenie-sie-ludnosci-chin": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Populacja Chin w nadchodzących latach i dekadach poważnie się zmniejszy, a skutki będą coraz bardziej widoczne w gospodarce.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Ludność Chin spadła w 2025 r. o 3,39 mln, do 1404,89 mln, czwarty rok z rzędu, a urodzeń było tylko 7,92 mln, o 17% mniej niż rok wcześniej. Na pełny wynik w skali dekad jest jeszcze za wcześnie.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "STATISTICAL COMMUNIQUÉ OF THE PEOPLE'S REPUBLIC OF CHINA ON THE 2025 NATIONAL ECONOMIC AND SOCIAL DEVELOPMENT",
+     "url": "https://www.stats.gov.cn/english/PressRelease//202602/t20260228_1962661.html"
+    },
+    {
+     "title": "China's population falls again as birth rate drops to lowest since 1949",
+     "url": "https://www.pbs.org/newshour/world/chinas-population-falls-again-as-birth-rate-drops-to-lowest-since-1949"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2024 r. było już po dwóch latach spadku ludności Chin, a prognozy ONZ zgodnie przewidywały duży ubytek w kolejnych dekadach.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na koniec 2025 r. ludność Chin liczyła 1404,89 mln, o 3,39 mln mniej niż rok wcześniej; grupa 16–59 lat to 851,36 mln (60,6%), a osoby 60+ to 23%.",
+      "data": "2026-02-28",
+      "url": "https://www.stats.gov.cn/english/PressRelease//202602/t20260228_1962661.html",
+      "title": "STATISTICAL COMMUNIQUÉ OF THE PEOPLE'S REPUBLIC OF CHINA ON THE 2025 NATIONAL ECONOMIC AND SOCIAL DEVELOPMENT"
+     },
+     {
+      "fakt": "W 2025 r. urodziło się 7,92 mln dzieci, o 17% mniej niż w 2024 r.; to czwarty kolejny rok spadku ludności.",
+      "data": "2026-01-19",
+      "url": "https://www.pbs.org/newshour/world/chinas-population-falls-again-as-birth-rate-drops-to-lowest-since-1949",
+      "title": "China's population falls again as birth rate drops to lowest since 1949"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na skutki polityki jednego dziecka i trudność jej odwrócenia; urodzenia nadal gwałtownie spadają mimo zachęt."
+    }
+   }
+  },
+  "brt-usa-bez-sily-wobec-grenlandii": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Stany Zjednoczone nie użyją siły militarnej w sprawie Grenlandii.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "21 stycznia 2026 r. w Davos Donald Trump oświadczył, że nie użyje siły, a 22 września 2026 r. USA, Dania i Grenlandia podpisały porozumienie rozszerzające amerykańską obecność wojskową przy zachowaniu duńskiej i grenlandzkiej suwerenności. Siły dotąd nie użyto; prognoza nie miała terminu.",
+   "outcomeDate": "2026-09-22",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump rules out using force to take over Greenland, calls for negotiations",
+     "url": "https://www.aljazeera.com/news/2026/1/21/trump-rules-out-using-force-to-take-over-greenland-calls-for-negotiations"
+    },
+    {
+     "title": "Trump signs 'tremendous' Arctic security deal with Denmark, Greenland",
+     "url": "https://www.aljazeera.com/news/2026/9/22/us-signs-tremendous-arctic-security-deal-with-denmark-greenland"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2026 r. Trump otwarcie mówił o przejęciu Grenlandii i nie wykluczał siły, co wywołało w Europie duży niepokój. Zbrojny atak na terytorium sojusznika z NATO uchodził jednak za bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "21 stycznia 2026 r. w Davos Trump powiedział, że nie użyje siły w sprawie Grenlandii, i wezwał do negocjacji.",
+      "data": "2026-01-21",
+      "url": "https://www.aljazeera.com/news/2026/1/21/trump-rules-out-using-force-to-take-over-greenland-calls-for-negotiations",
+      "title": "Trump rules out using force to take over Greenland, calls for negotiations"
+     },
+     {
+      "fakt": "22 września 2026 r. USA, Dania i Grenlandia podpisały bezterminowe porozumienie o bezpieczeństwie, rozszerzające obecność wojskową USA; suwerenność zachowały Dania i Grenlandia.",
+      "data": "2026-09-22",
+      "url": "https://www.aljazeera.com/news/2026/9/22/us-signs-tremendous-arctic-security-deal-with-denmark-greenland",
+      "title": "Trump signs 'tremendous' Arctic security deal with Denmark, Greenland"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brt-usa-kiedys-zdobeda-grenlandie": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Stany Zjednoczone prędzej czy później zdobędą Grenlandię.",
+   "outcome": "otwarta",
+   "outcomeNote": "We wrześniu 2026 r. USA, Dania i Grenlandia podpisały porozumienie rozszerzające amerykańską obecność wojskową, a w listopadzie zatwierdziły je parlamenty Grenlandii i Danii. Grenlandia pozostała jednak terytorium duńskim, więc USA jej nie zdobyły, choć teza nie ma terminu.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump signs 'tremendous' Arctic security deal with Denmark, Greenland",
+     "url": "https://aljazeera.com/news/2026/9/22/us-signs-tremendous-arctic-security-deal-with-denmark-greenland"
+    },
+    {
+     "title": "Denmark parliament approves security deal with Greenland and US",
+     "url": "https://www.aljazeera.com/news/2026/11/19/denmark-parliament-approves-security-deal-with-greenland-and-us"
+    }
+   ],
+   "prior": 0.08,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2026 r. Trump otwarcie żądał Grenlandii i groził, a Dania i Grenlandia stanowczo odmawiały; przejęcie wyspy uważano za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "22 września 2026 r. podpisano porozumienie o bezpieczeństwie; Dania i Grenlandia zachowują suwerenność nad wyspą.",
+      "data": "2026-09-22",
+      "url": "https://aljazeera.com/news/2026/9/22/us-signs-tremendous-arctic-security-deal-with-denmark-greenland",
+      "title": "Trump signs 'tremendous' Arctic security deal with Denmark, Greenland"
+     },
+     {
+      "fakt": "19 listopada 2026 r. parlament Danii zatwierdził porozumienie, które ma obowiązywać także po ewentualnej niepodległości Grenlandii.",
+      "data": "2026-11-19",
+      "url": "https://www.aljazeera.com/news/2026/11/19/denmark-parliament-approves-security-deal-with-greenland-and-us",
+      "title": "Denmark parliament approves security deal with Greenland and US"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uznał groźby za narzędzie opanowania wyspy i wykluczał użycie siły; presja przyniosła rozszerzone prawa wojskowe, ale nie przejęcie."
+    }
+   }
+  },
+  "brt-przetrwanie-ukrainy-chroni-polske-i-baltow": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli Ukraina przetrwa jako podmiotowe państwo, zdolne odpierać kolejne rosyjskie agresje, rosyjski atak na Polskę lub kraje bałtyckie nie będzie sensowny z punktu widzenia geografii wojskowej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależy od tego, jak skończy się wojna i czy Ukraina przetrwa po niej jako państwo zdolne się bronić. W grudniu 2026 roku wojna wciąż trwa, a porozumienia pokojowego nie ma.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. Ukraina, USA i Europa uzgadniały dopiero stanowiska przed kolejnymi rundami rozmów; wysłannik USA mówił o nadal istotnych przeszkodach, a sekretarz stanu USA, że wojna nie jest bliska zakończenia.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

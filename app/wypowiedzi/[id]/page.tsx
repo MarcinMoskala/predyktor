@@ -49,7 +49,7 @@ export default async function Page({ params }: Props) {
           <span>{dateLabel(s.date ?? src?.date ?? null, true)}</span>
           {a && <Link href={"/analitycy/" + a.id}>{a.name}</Link>}
         </div>
-        {s.claim ? <><h1 className="pk-quote-title">{s.claim}</h1><p className="pk-claim-note">Parafraza redakcji · {s.chapter ? "pełne akapity z książki poniżej" : "dosłowny cytat poniżej"}</p></> : <h1 className="pk-quote-title">„{shorten(s.quote, 180)}”</h1>}
+        {s.claim ? <><h1 className="pk-quote-title">{s.claim}</h1><p className="pk-claim-note">Parafraza redakcji · {s.chapter ? "fragment książki poniżej" : "dosłowny cytat poniżej"}</p></> : <h1 className="pk-quote-title">„{shorten(s.quote, 180)}”</h1>}
       </header>
 
       {src && (

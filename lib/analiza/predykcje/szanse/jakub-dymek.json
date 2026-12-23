@@ -2149,6 +2149,21 @@
    }
   ]
  },
+ "jds-ceta-pozwy-firm-z-usa": {
+  "thesis": "Uwzględnienie mechanizmu arbitrażu inwestor–państwo w umowie CETA umożliwi amerykańskim firmom pozywanie państw europejskich przez ich kanadyjskie filie.",
+  "rundy": [
+   {
+    "prior": 0.1,
+    "priorConfidence": "srednia",
+    "priorContext": "We wrześniu 2016 r. trwał spór o ratyfikację CETA i jej mechanizm ochrony inwestycji. Umowa zawierała wymóg prowadzenia istotnej działalności w kraju inwestora."
+   },
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "Jesienią 2016 r. trwał spór o podpisanie CETA, a mechanizm arbitrażowy zastąpiono propozycją sądu inwestycyjnego z dodatkowymi warunkami. Ratyfikacja w państwach członkowskich była niepewna."
+   }
+  ]
+ },
  "jds-chiny-mniej-ucierpia-na-kryzysie-naftowym": {
   "thesis": "Chiny, dzięki elektryfikacji i mniejszej zależności od ropy, ucierpią na kryzysie naftowym mniej niż inne gospodarki regionu.",
   "rundy": [
@@ -2416,6 +2431,21 @@
     "prior": 0.45,
     "priorConfidence": "niska",
     "priorContext": "Dzień wcześniej Le Pen została skazana z natychmiastowym zakazem kandydowania. W grudniu 2024 roku w Rumunii unieważniono wybory prezydenckie, a w Niemczech dyskutowano o delegalizacji AfD."
+   }
+  ]
+ },
+ "jds-europa-bez-schronienia-dla-wszystkich": {
+  "thesis": "Europa nie zaoferuje schronienia wszystkim ofiarom wojen w Syrii, Iraku i Kurdystanie.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2015 r. do Europy dotarła rekordowa liczba uchodźców, a kilka państw przywracało kontrole i zaostrzało przepisy. Wysiedlonych z Syrii i Iraku były miliony."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2015 r. po rekordowej fali migracji kolejne państwa przywracały kontrole graniczne, a UE negocjowała z Turcją ograniczenie napływu."
    }
   ]
  },
@@ -3046,6 +3076,21 @@
     "prior": 0.96,
     "priorConfidence": "wysoka",
     "priorContext": "Na początku maja 2022 r. wyciekł projekt opinii Sądu Najwyższego uchylającej Roe v. Wade. Kilkanaście stanów miało przepisy, które zakazałyby aborcji automatycznie po takim wyroku."
+   }
+  ]
+ },
+ "jds-slabe-zbiory-w-chinach-podniosa-ceny": {
+  "thesis": "Bardzo słabe zbiory w Chinach podniosą ceny zboża dla innych krajów, nawet jeśli Chiny zaspokoją własne potrzeby.",
+  "rundy": [
+   {
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2022 r. ceny zbóż gwałtownie rosły po inwazji na Ukrainę, a chiński minister rolnictwa ostrzegał, że stan ozimej pszenicy jest wyjątkowo słaby po jesiennych powodziach."
+   },
+   {
+    "prior": 0.62,
+    "priorConfidence": "niska",
+    "priorContext": "W marcu 2022 r. ceny zbóż skoczyły po inwazji na Ukrainę. Chiński minister rolnictwa ostrzegał przed słabymi zbiorami pszenicy ozimej."
    }
   ]
  },

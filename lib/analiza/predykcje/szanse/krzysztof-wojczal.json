@@ -1904,6 +1904,21 @@
    }
   ]
  },
+ "kw-polska-bezpieczenstwo-gra-mocarstw-5": {
+  "thesis": "Polska jest bezpieczna, a zwycięzca gry mocarstw weźmie ją do swojego koszyka.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "Na początku 2021 roku Polska była członkiem NATO i UE, a rywalizacja USA z Chinami i Rosją narastała."
+   },
+   {
+    "prior": 0.77,
+    "priorConfidence": "niska",
+    "priorContext": "Na początku 2021 roku Polska była członkiem NATO i UE z wojskami sojuszniczymi na swoim terytorium. Dyskutowano o rywalizacji USA z Chinami i o polityce Rosji wobec wschodniej Europy."
+   }
+  ]
+ },
  "kw-polska-borsuk-kontrakt-17": {
   "thesis": "Wkrótce zostanie podpisany kontrakt na Borsuka zastępującego BWP-1.",
   "rundy": [
@@ -2489,6 +2504,21 @@
    }
   ]
  },
+ "kw-rosja-rozpad-wewnetrzny-2": {
+  "thesis": "Państwo rosyjskie z czasem zacznie się kruszyć od środka.",
+  "rundy": [
+   {
+    "prior": 0.12,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 roku władza w Rosji była skonsolidowana, opozycję właśnie mocno stłumiono, a gospodarka rosła wolno. O długofalowej słabości państwa mówiono często, lecz bliskiego rozkładu większość obserwatorów nie oczekiwała."
+   },
+   {
+    "prior": 0.25,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. Rosja miała stagnującą gospodarkę, ale duże rezerwy i silną kontrolę władzy po stłumieniu protestów wokół Nawalnego. Rozpadu państwa w bliskim czasie nie oczekiwano."
+   }
+  ]
+ },
  "kw-rosja-rozstrzygniecie-2026": {
   "thesis": "Rosja zamierza rozstrzygnąć wojnę z Ukrainą do końca 2026 roku.",
   "rundy": [
@@ -2856,6 +2886,21 @@
     "prior": 0.97,
     "priorConfidence": "wysoka",
     "priorContext": "W marcu 2020 r. USA i Chiny, po umowie handlowej pierwszej fazy, spierały się o technologie i pochodzenie pandemii. Dominował pogląd, że rywalizacja będzie trwała."
+   }
+  ]
+ },
+ "kw-trudne-czasy-po-pandemii-3": {
+  "thesis": "W polityce, gospodarce i demografii prawdopodobnie będzie gorzej.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec marca 2020 r. wiele państw wprowadziło lockdowny, rynki runęły, a MFW zapowiadał głęboką recesję. Panowała duża niepewność co do długości kryzysu."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec marca 2020 r. świat wchodził w lockdowny, spodziewano się głębokiej recesji, a prognozy demograficzne były niekorzystne."
    }
   ]
  },
