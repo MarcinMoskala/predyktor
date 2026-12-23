@@ -125,12 +125,17 @@
   ]
  },
  "kw-td-bezpieczenstwo-priorytetem-panstw-skandynawskich": {
-  "thesis": "W latach 2021–2030, do przewidywanej kulminacji napięć między USA a Rosją, państwa skandynawskie będą traktować bezpieczeństwo jako priorytet polityki zagranicznej mimo problemów wewnętrznych.",
+  "thesis": "Do około 2025 r., czyli do kulminacji napięć między USA a Rosją, Skandynawia będzie skupiona na bezpieczeństwie, a narastające problemy wewnętrzne nie powinny wpływać na jej politykę międzynarodową.",
   "rundy": [
    {
-    "prior": 0.82,
-    "priorConfidence": "srednia",
-    "priorContext": "Od aneksji Krymu bezpieczeństwo Bałtyku i północnej Europy zajmowało coraz więcej miejsca w polityce państw regionu. Szwecja przyjęła wieloletni program wzmocnienia obrony, a Norwegia przywiązywała dużą wagę do bezpieczeństwa Arktyki."
+    "prior": 0.85,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. Szwecja i Finlandia zacieśniały współpracę z NATO, a w Szwecji narastały problemy z przestępczością gangów."
+   },
+   {
+    "prior": 0.8,
+    "priorConfidence": "niska",
+    "priorContext": "Szwecja i Finlandia zwiększały wydatki obronne i współpracę z NATO. W Szwecji narastały spory o migrację i przestępczość gangów."
    }
   ]
  },
@@ -185,17 +190,17 @@
   ]
  },
  "kw-td-biden-wobec-polityki-obamy": {
-  "thesis": "Administracja Joego Bidena będzie rozmawiać z Berlinem i Moskwą, ale do końca kadencji nie zgodzi się na reset stosunków z Rosją oparty na zaufaniu bez gwarancji.",
+  "thesis": "Administracja Joego Bidena raczej nie powtórzy błędu Baracka Obamy, który zawierzył Berlinowi i Moskwie i zgodził się na reset z Rosją bez gwarancji.",
   "rundy": [
    {
-    "prior": 0.86,
+    "prior": 0.88,
     "priorConfidence": "srednia",
-    "priorContext": "Biden spotkał się w czerwcu z Putinem w Genewie, a w lipcu przyjął Merkel w Waszyngtonie. Rozmowy o stabilności strategicznej toczyły się przy obowiązujących amerykańskich sankcjach, a przedłużony układ Nowy START przewidywał mechanizmy weryfikacji."
+    "priorContext": "W lipcu 2021 r. po szczycie w Genewie administracja Bidena szukała przewidywalnych relacji z Rosją i porozumiała się z Niemcami w sprawie Nord Stream 2. Nie ogłaszała jednak nowego resetu."
    },
    {
-    "prior": 0.91,
-    "priorConfidence": "wysoka",
-    "priorContext": "Do lipca 2021 r. Biden spotkał się już z Putinem w Genewie oraz z Merkel w Waszyngtonie. Rozmowy obejmowały konkretne spory i kontrolę zbrojeń, a amerykańskie sankcje wobec Rosji pozostawały w mocy."
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2021 r. po szczycie w Genewie i porozumieniu z Niemcami w sprawie Nord Stream 2 obawiano się ustępstw, ale administracja Bidena utrzymywała twardą retorykę."
    }
   ]
  },
@@ -400,17 +405,17 @@
   ]
  },
  "kw-td-brytyjskie-starania-o-przymierze-z-usa": {
-  "thesis": "W najbliższych miesiącach Wielka Brytania będzie zabiegać o korzystną umowę handlową z USA i o zacieśnienie współpracy wojskowej z Waszyngtonem.",
+  "thesis": "W najbliższym czasie Wielka Brytania będzie zabiegać o korzystną umowę handlową z USA i o zacieśnienie współpracy wojskowej z Waszyngtonem.",
   "rundy": [
-   {
-    "prior": 0.91,
-    "priorConfidence": "wysoka",
-    "priorContext": "Po brexicie Wielka Brytania samodzielnie negocjowała umowy handlowe, a z USA przeprowadziła już kilka rund rozmów. Czerwcowa Nowa Karta Atlantycka potwierdzała wolę współpracy obu rządów. Teza dotyczyła brytyjskich zabiegów w kolejnych miesiącach."
-   },
    {
     "prior": 0.9,
     "priorConfidence": "wysoka",
-    "priorContext": "Londyn odbył z administracją Trumpa kilka rund negocjacji handlowych. W czerwcu 2021 r. Johnson i Biden podpisali Nową Kartę Atlantycką, a w brytyjskiej grupie lotniskowcowej uczestniczyły amerykańskie jednostki."
+    "priorContext": "Wielka Brytania po brexicie deklarowała chęć zawarcia umowy handlowej z USA i bliską współpracę obronną. Administracja Bidena nie traktowała takiej umowy priorytetowo."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. Wielka Brytania po brexicie szukała nowych umów handlowych, w tym z USA. Administracja Bidena dawała do zrozumienia, że nie jest to jej priorytet."
    }
   ]
  },
@@ -440,12 +445,17 @@
   ]
  },
  "kw-td-centrum-finansowe-ue-w-amsterdamie": {
-  "thesis": "Do końca 2030 r. Unia Europejska podejmie działania, by po brexicie rozwinąć w Amsterdamie własne centrum finansowe.",
+  "thesis": "Unia Europejska będzie budowała własne centrum finansowe w Amsterdamie.",
   "rundy": [
    {
-    "prior": 0.47,
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po brexicie usługi finansowe rozproszyły się między kilka miast Unii. Nie istniał unijny program budowy jednego centrum finansowego w Amsterdamie."
+   },
+   {
+    "prior": 0.08,
     "priorConfidence": "srednia",
-    "priorContext": "Po zakończeniu okresu przejściowego Amsterdam wyrósł na ważne miejsce obrotu akcjami w UE. Był to efekt regulacji i decyzji firm. Ukierunkowanie kolejnych działań Unii właśnie na Amsterdam wymagałoby dodatkowego wyboru politycznego."
+    "priorContext": "W 2021 r. Amsterdam wyprzedził Londyn w obrocie akcjami, ale inne usługi finansowe po brexicie rozchodziły się po kilku miastach Unii. UE nie wskazała oficjalnego centrum."
    }
   ]
  },
@@ -470,12 +480,17 @@
   ]
  },
  "kw-td-chaos-spoleczny-a-stabilnosc-polski": {
-  "thesis": "Do końca 2030 r. chaos społeczny osłabi stabilność państwa polskiego, a po utracie władzy przez PiS podziały wśród jego następców uniemożliwią im sprawne rządzenie.",
+  "thesis": "Do końca 2030 r. w Polsce należy się spodziewać wewnętrznego chaosu społecznego, który przełoży się na scenę polityczną i stabilność państwa.",
   "rundy": [
    {
-    "prior": 0.24,
+    "prior": 0.15,
     "priorConfidence": "niska",
-    "priorContext": "Latem 2021 r. PiS rządziło, a spory o sądy i prawo aborcyjne dzieliły społeczeństwo. Od wyborów w 2019 r. różne ugrupowania opozycyjne utrzymywały wspólną większość w Senacie, choć uzgodnienie programu rządu wymagałoby dalej idącego porozumienia."
+    "priorContext": "W 2021 r. Polska była po dużych protestach w sprawie aborcji i w trakcie pandemii, z silną polaryzacją i sporem z UE. Instytucje państwa działały, a gospodarka szybko odbijała."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2021 r. Polska była po dużych protestach z 2020 r. i w trakcie ostrego sporu politycznego, przy solidnej gospodarce."
    }
   ]
  },
@@ -520,12 +535,17 @@
   ]
  },
  "kw-td-chinskie-gwarancje-ukladu-koreanskiego": {
-  "thesis": "Do końca 2030 r. USA spróbują nakłonić Pekin do zagwarantowania układu w sprawie Półwyspu Koreańskiego, argumentując, że po wcześniejszych rozmowach nie można już polegać na obietnicach Kim Dzong Una.",
+  "thesis": "W razie nowej eskalacji wokół Korei Północnej USA, przedstawiając Kim Dzong Una jako niewiarygodnego, będą chciały zmusić Chiny, by zostały gwarantem układu.",
   "rundy": [
    {
-    "prior": 0.3,
+    "prior": 0.15,
     "priorConfidence": "niska",
-    "priorContext": "Szczyt w Hanoi w 2019 r. zakończył się bez porozumienia, a administracja Bidena wiosną 2021 r. zapowiedziała stopniowe podejście dyplomatyczne. Rola Pekinu jako formalnego gwaranta i argument, którym Waszyngton miałby ją uzasadniać, pozostawały otwartymi kwestiami."
+    "priorContext": "Rozmowy z Koreą Północną stały w miejscu, a relacje USA z Chinami były bardzo napięte."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. rozmowy z Koreą Północną stały w miejscu, a administracja Bidena ogłosiła otwartość na dyplomację. Rywalizacja USA z Chinami ograniczała współpracę w tej sprawie."
    }
   ]
  },
@@ -715,12 +735,17 @@
   ]
  },
  "kw-td-czas-stacjonowania-wojsk-usa-w-europie": {
-  "thesis": "W perspektywie rozważanej do 2030 r. nie należy zakładać, że amerykańskie wojska lądowe będą stale stacjonowały w Europie.",
+  "thesis": "Amerykańskie wojska lądowe nie będą stacjonowały w Europie po wsze czasy.",
   "rundy": [
    {
-    "prior": 0.17,
+    "prior": 0.88,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. administracja Bidena wstrzymała redukcję wojsk w Niemczech, ale strategiczna uwaga USA przesuwała się na Chiny. Amerykańska obecność w Europie trwała od II wojny światowej."
+   },
+   {
+    "prior": 0.95,
     "priorConfidence": "srednia",
-    "priorContext": "Stawką było utrzymanie stałych garnizonów US Army gdziekolwiek w Europie do 2030 r. W kwietniu Waszyngton zapowiedział nawet zwiększenie liczby żołnierzy w Niemczech, choć w dłuższej perspektywie o zasoby rywalizował także Pacyfik."
+    "priorContext": "Wojska USA stacjonowały w Europie od II wojny światowej. Biden wstrzymał redukcję w Niemczech, ale w USA trwała dyskusja o priorytecie dla Azji."
    }
   ]
  },
@@ -910,12 +935,17 @@
   ]
  },
  "kw-td-decyzja-szkocji-o-niezaleznosci": {
-  "thesis": "Szkocja zdecyduje się na niepodległość od Wielkiej Brytanii w opisywanej dekadzie do 2030 r., a jej drugą połowę autor wskazuje jako możliwy czas decyzji.",
+  "thesis": "Szkocja zdecyduje się na niezależność od Londynu w dekadzie do 2030 r., być może już w jej drugiej połowie.",
   "rundy": [
    {
-    "prior": 0.29,
+    "prior": 0.07,
     "priorConfidence": "srednia",
-    "priorContext": "W 2014 r. około 55 proc. głosujących wybrało pozostanie w Zjednoczonym Królestwie, a dwa lata później Szkocja opowiedziała się za pozostaniem w UE. Rząd Nicoli Sturgeon zabiegał o nowe głosowanie, ale jego termin i podstawa prawna były przedmiotem sporu z Londynem."
+    "priorContext": "Partie popierające niepodległość miały większość w szkockim parlamencie. Rząd w Londynie odrzucał nowe referendum, a sondaże były wyrównane."
+   },
+   {
+    "prior": 0.06,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2021 r. SNP z Zielonymi zdobyły większość w szkockim parlamencie i chciały nowego referendum. Rząd w Londynie odmawiał, a sondaże niepodległościowe były bliskie remisu."
    }
   ]
  },
@@ -1020,12 +1050,17 @@
   ]
  },
  "kw-td-dominacja-marynarki-wojennej-usa": {
-  "thesis": "Marynarka wojenna USA jeszcze przez długi czas utrzyma przewagę nad innymi flotami na otwartych morzach i oceanach.",
+  "thesis": "Marynarka wojenna USA powinna jeszcze długo pozostać dominująca na otwartych morzach i oceanach.",
   "rundy": [
    {
-    "prior": 0.9,
+    "prior": 0.93,
     "priorConfidence": "wysoka",
-    "priorContext": "W 2021 r. Chiny dysponowały już bardzo liczną flotą. W perspektywie mniej więcej dekady za utrzymaniem amerykańskiej przewagi na otwartych oceanach przemawiał czas potrzebny do rozbudowy zaplecza logistycznego i wyszkolenia załóg do operacji na całym świecie."
+    "priorContext": "W 2021 r. marynarka USA pozostawała najsilniejsza na oceanach, a chińska flota szybko się rozbudowywała, głównie na zachodnim Pacyfiku."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. chińska marynarka przewyższała amerykańską liczbą okrętów, ale US Navy miała wyraźną przewagę tonażu i zdolności na otwartym oceanie."
    }
   ]
  },
@@ -1449,6 +1484,21 @@
    }
   ]
  },
+ "kw-td-interwencja-sluzb-a-kryzys-w-chinach": {
+  "thesis": "Gdyby protesty wywołane kryzysem w Chinach się zaostrzyły, władze najprawdopodobniej użyją przeciw nim służb mundurowych na szeroką skalę, choć mogłoby to pogorszyć sytuację w kraju.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2021 r. chiński aparat bezpieczeństwa był bardzo rozbudowany, a po Hongkongu i Sinciangu władze nie zdradzały skłonności do ustępstw."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. władze Chin miały rozbudowany aparat bezpieczeństwa i niedawno twardo stłumiły protesty w Hongkongu."
+   }
+  ]
+ },
  "kw-td-interwencje-izraela-a-kolejne-konflikty": {
   "thesis": "Izraelskie interwencje poza granicami kraju będą podsycać wrogość regionalnych przeciwników i wywoływać kolejne rundy walk i odwetu.",
   "rundy": [
@@ -1470,17 +1520,17 @@
   ]
  },
  "kw-td-iran-skupiony-na-bliskim-wschodzie": {
-  "thesis": "W ciągu kilku lat po lipcu 2021 r. sprawy Bliskiego Wschodu pochłoną Iran tak dalece, że Teheran nie podejmie znaczących starań o wpływy gospodarcze w Azji Środkowej.",
+  "thesis": "W najbliższych latach Iran będzie całkowicie pochłonięty Bliskim Wschodem i nie będzie miał dość siły gospodarczej, by zdobywać wpływy w Azji Środkowej.",
   "rundy": [
    {
-    "prior": 0.23,
+    "prior": 0.85,
     "priorConfidence": "srednia",
-    "priorContext": "Połączenie kolejowe przez Turkmenistan łączyło Iran z Kazachstanem. Teheran mógł zabiegać o tranzyt i handel na tym kierunku także przy znacznym zaangażowaniu wojskowym na Bliskim Wschodzie."
+    "priorContext": "W 2021 r. Iran był objęty sankcjami USA i miał słabą gospodarkę, a główne zaangażowanie kierował na Bliski Wschód."
    },
    {
-    "prior": 0.26,
-    "priorConfidence": "srednia",
-    "priorContext": "Przez Iran przebiegało już połączenie kolejowe Turkmenistanu i Kazachstanu z rynkami na południu. Dla Teheranu rozwój handlu z sąsiadami był jednym ze sposobów łagodzenia izolacji gospodarczej."
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "Iran był pod sankcjami i angażował się w Iraku, Syrii, Libanie i Jemenie. Starał się też o pełne członkostwo w Szanghajskiej Organizacji Współpracy."
    }
   ]
  },
@@ -1514,13 +1564,33 @@
    }
   ]
  },
- "kw-td-izolacja-ladowa-a-zadania-indyjskiej-floty": {
-  "thesis": "Wobec ryzyka odcięcia dróg lądowych Indie będą potrzebowały większej floty do ochrony szlaku do Europy i dostaw ropy z Zatoki Perskiej, a na wschodzie także do czuwania nad portami Bangladeszu i cieśniną Malakka.",
+ "kw-td-islamizacja-zycia-publicznego-w-europie-zachodniej": {
+  "thesis": "W Europie Zachodniej będzie powoli postępować islamizacja życia społecznego i kulturalnego, która obejmie też politykę, a następnie ustawodawstwo.",
   "rundy": [
    {
-    "prior": 0.78,
+    "prior": 0.15,
     "priorConfidence": "srednia",
-    "priorContext": "Dostawy ropy z Zatoki Perskiej i duża część handlu z Europą już docierały do Indii morzem. Indie utrzymywały siły na Andamanach i Nikobarach w pobliżu podejścia do cieśniny Malakka, a Chiny rozwijały współpracę portową m.in. z Bangladeszem."
+    "priorContext": "W 2021 r. muzułmanie stanowili kilka procent ludności Europy Zachodniej i ich udział rósł. Jednocześnie Francja i inne państwa zaostrzały przepisy wymierzone w islamizm."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "Udział muzułmanów w ludności państw Europy Zachodniej rósł. Jednocześnie przybywało przepisów ograniczających islamizm, np. we Francji."
+   }
+  ]
+ },
+ "kw-td-izolacja-ladowa-a-zadania-indyjskiej-floty": {
+  "thesis": "Indie będą potrzebowały floty zdolnej chronić szlak do Europy i dostawy ropy z Zatoki Perskiej, a zarazem pilnować portów Bangladeszu i cieśniny Malakka.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. Indie importowały większość zużywanej ropy, dużą część z Zatoki Perskiej, i rozwijały marynarkę w odpowiedzi na obecność Chin na Oceanie Indyjskim."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. Indie importowały większość zużywanej ropy, a chińska obecność na Oceanie Indyjskim rosła. New Delhi rozbudowywało marynarkę."
    }
   ]
  },
@@ -1535,12 +1605,17 @@
   ]
  },
  "kw-td-izolacjonizm-usa-po-rozstrzygnieciu-rywalizacji": {
-  "thesis": "Do końca 2030 r., po kulminacji i rozstrzygnięciu rywalizacji z Rosją i Chinami, Stany Zjednoczone wycofają się z aktywnej polityki światowej i wrócą do izolacjonizmu niezależnie od wyniku rywalizacji.",
+  "thesis": "Do końca 2030 r., po kulminacji i rozstrzygnięciu rywalizacji z Rosją i Chinami, Stany Zjednoczone wycofają się z aktywnej polityki światowej, niezależnie od wyniku tej rywalizacji.",
   "rundy": [
    {
-    "prior": 0.06,
+    "prior": 0.05,
     "priorConfidence": "wysoka",
-    "priorContext": "Administracja Bidena kończyła misję afgańską, a jednocześnie potwierdzała zobowiązania wobec NATO i zacieśniała współpracę z partnerami na Indo-Pacyfiku. Ograniczanie wojen ekspedycyjnych miało szersze poparcie niż wycofanie USA z polityki światowej."
+    "priorContext": "W 2021 r. USA wycofywały się z Afganistanu, a administracja Bidena zapowiadała powrót do przewodzenia sojuszom. Rywalizację z Chinami uznawano za zadanie na dekady."
+   },
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "USA kończyły wycofanie z Afganistanu, ale utrzymywały globalne sojusze i bazy. Rywalizacja z Chinami była priorytetem obu partii."
    }
   ]
  },
@@ -1665,12 +1740,17 @@
   ]
  },
  "kw-td-jedwabny-szlak-ominie-rosje": {
-  "thesis": "Do końca 2030 r. główny lądowy szlak przewozu towarów z Chin do Europy w ramach Nowego Jedwabnego Szlaku będzie najprawdopodobniej omijał Rosję.",
+  "thesis": "Wątpliwe, by do końca 2030 r. główna lądowa nitka Nowego Jedwabnego Szlaku z Chin do Europy prowadziła przez Rosję.",
   "rundy": [
    {
-    "prior": 0.18,
+    "prior": 0.08,
     "priorConfidence": "srednia",
-    "priorContext": "W 2021 r. główne kolejowe połączenia Chin z UE korzystały z rosyjskiej sieci i przejścia przez Białoruś do Polski. Żeby przejąć rolę głównej trasy do 2030 r., południowy korytarz musiałby znacznie zwiększyć przepustowość i zbliżyć się do północnego pod względem czasu i kosztów przewozu."
+    "priorContext": "W 2021 r. przewozy kolejowe Chiny–Europa biły rekordy i szły głównie przez Kazachstan, Rosję i Białoruś. Korytarz przez Morze Kaspijskie miał marginalne znaczenie."
+   },
+   {
+    "prior": 0.13,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. przewozy kolejowe między Chinami a Europą szybko rosły i biegły głównie przez Kazachstan, Rosję i Białoruś. Trasa transkaspijska miała niewielkie znaczenie."
    }
   ]
  },
@@ -1691,6 +1771,21 @@
     "prior": 0.87,
     "priorConfidence": "srednia",
     "priorContext": "Latem 2021 r. odbudowie zatrudnienia po pandemicznym załamaniu towarzyszył wzrost cen odczuwalny przez gospodarstwa domowe. Koszty życia, płace i skutki pomocy federalnej zajmowały istotne miejsce w amerykańskiej debacie politycznej."
+   }
+  ]
+ },
+ "kw-td-kolejne-katastrofy-naturalne-w-japonii": {
+  "thesis": "Do końca 2030 r. Japonię z dużym prawdopodobieństwem nawiedzą kolejne katastrofy naturalne, które przyniosą straty gospodarcze.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Japonia należy do krajów najbardziej narażonych na trzęsienia ziemi, tajfuny i powodzie, które regularnie powodują duże straty gospodarcze."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Japonia regularnie doświadcza trzęsień ziemi, tajfunów i powodzi powodujących duże straty. W ostatnich latach były to m.in. powodzie z 2018 r. i tajfun Hagibis."
    }
   ]
  },
@@ -1795,17 +1890,17 @@
   ]
  },
  "kw-td-kontynuacja-procedury-unijnej-wobec-wegier": {
-  "thesis": "Unia Europejska nie zatrzyma w najbliższych tygodniach postępowania wobec Węgier wszczętego na podstawie art. 7 Traktatu o Unii Europejskiej.",
+  "thesis": "Unia Europejska nie zatrzyma wkrótce procedury z art. 7 uruchomionej wobec Węgier.",
   "rundy": [
    {
-    "prior": 0.98,
+    "prior": 0.97,
     "priorConfidence": "wysoka",
-    "priorContext": "Rada UE właśnie wróciła do wysłuchań dotyczących praworządności na Węgrzech. Przy tak powolnej procedurze nawet dłuższa przerwa między posiedzeniami oznaczała dalsze trwanie sprawy."
+    "priorContext": "W lipcu 2021 r. UE ostro spierała się z Węgrami, m.in. o ustawę dotyczącą LGBT. Postępowanie z art. 7 utknęło w Radzie, ale pozostawało otwarte."
    },
    {
     "prior": 0.97,
     "priorConfidence": "wysoka",
-    "priorContext": "Spory o praworządność pozostawały otwarte, a w lipcu doszedł do nich ostry konflikt o węgierskie przepisy dotyczące osób LGBT. Trudności ze zgromadzeniem głosów na rzecz sankcji sprzyjały przewlekłości postępowania, nie wymagając jego formalnego zamknięcia."
+    "priorContext": "Procedurę z art. 7 wobec Węgier uruchomiono w 2018 r. i od tego czasu trwała bez rozstrzygnięcia. W lipcu 2021 r. spór Brukseli z Budapesztem był ostry."
    }
   ]
  },
@@ -1990,12 +2085,17 @@
   ]
  },
  "kw-td-madryt-zazada-wiekszych-wplat-od-wybrzeza": {
-  "thesis": "Do końca 2030 r. problemy gospodarcze Hiszpanii skłonią rząd w Madrycie do żądania coraz większych wpłat od regionów nadmorskich.",
+  "thesis": "Do końca 2030 r. nadmorskie regiony Hiszpanii będą odczuwały pokusę zerwania więzów z Madrytem, zwłaszcza gdy ten z powodu kłopotów gospodarczych zacznie domagać się od nich coraz większych wpłat.",
   "rundy": [
    {
-    "prior": 0.4,
-    "priorConfidence": "niska",
-    "priorContext": "Hiszpania wychodziła z głębokiego załamania związanego z pandemią. Wpłaty i transfery zależały od systemu finansowania wspólnot autonomicznych, a nadmorskie regiony różniły się dochodem i stopniem zależności od turystyki."
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "Separatyzm był silny w Katalonii i obecny w Kraju Basków, a w Andaluzji, Walencji, Murcji czy Asturii marginalny."
+   },
+   {
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. napięcia wokół Katalonii słabły, a skazanych liderów właśnie ułaskawiono. W pozostałych nadmorskich regionach dążenia niepodległościowe były marginalne, poza Krajem Basków."
    }
   ]
  },
@@ -2051,6 +2151,21 @@
     "prior": 0.58,
     "priorConfidence": "srednia",
     "priorContext": "Priorytetem indyjskiej floty pozostawał Ocean Indyjski, choć ćwiczenia z USA, Japonią i Australią poszerzały zasięg współpracy. Ewentualne ograniczenie obecności USA zwiększyłoby potrzebę samodzielnego działania, ale pozbawiłoby Indie części wsparcia."
+   }
+  ]
+ },
+ "kw-td-mozliwa-przegrana-ukrainy-i-usa": {
+  "thesis": "Ukraina i USA raczej nie przegrają rywalizacji z Rosją (przegrana jest możliwa, ale mało prawdopodobna).",
+  "rundy": [
+   {
+    "prior": 0.82,
+    "priorConfidence": "niska",
+    "priorContext": "Ukraina otrzymywała pomoc z USA, a Rosja wiosną 2021 r. zgromadziła wojska przy jej granicy. Potencjał gospodarczy Zachodu znacznie przewyższał rosyjski."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. Rosja wiosną skupiła duże siły przy Ukrainie. USA wspierały Kijów politycznie i sprzętowo, bez zobowiązań obronnych."
    }
   ]
  },
@@ -2205,12 +2320,17 @@
   ]
  },
  "kw-td-niedobor-pracownikow-w-japonii": {
-  "thesis": "W najbliższych miesiącach w Japonii zacznie brakować pracowników, ponieważ ludność kraju się starzeje.",
+  "thesis": "Niebawem w Japonii zacznie brakować pracowników, bo społeczeństwo jest już stare.",
   "rundy": [
    {
-    "prior": 0.74,
-    "priorConfidence": "srednia",
-    "priorContext": "W Japonii liczba ofert pracy przewyższała liczbę poszukujących zarejestrowanych w publicznych urzędach pracy, choć sytuacja zależała od zawodu. W perspektywie miesięcy chodziło przede wszystkim o to, czy istniejące braki staną się szerzej odczuwalne."
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Japonia od lat zmagała się ze starzeniem i spadkiem liczby ludności w wieku produkcyjnym. Już przed pandemią firmy skarżyły się na braki pracowników, a rząd otwierał się na cudzoziemców."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Japonia od lat ma jedno z najstarszych społeczeństw świata, a firmy w wielu branżach już zgłaszały trudności z zatrudnieniem."
    }
   ]
  },
@@ -2240,17 +2360,17 @@
   ]
  },
  "kw-td-niemcy-i-francja-bez-mysliwcow-stealth": {
-  "thesis": "W najbliższych miesiącach od lipca 2021 r. ani Niemcy, ani Francja nie będą dysponować myśliwcami stealth.",
+  "thesis": "W najbliższym czasie ani Niemcy, ani Francja nie będą miały myśliwców w technologii stealth.",
   "rundy": [
    {
-    "prior": 0.99,
+    "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "Francja eksploatowała m.in. Rafale, a Niemcy Eurofightery i Tornada. Wspólny projekt bojowego samolotu nowej generacji FCAS miał wieloletni horyzont rozwoju."
+    "priorContext": "Francja i Niemcy rozwijały program FCAS z perspektywą około 2040 r. Niemcy wybierały następcę Tornado i nie zamówiły F-35."
    },
    {
-    "prior": 0.99,
+    "prior": 0.96,
     "priorConfidence": "wysoka",
-    "priorContext": "Francja eksploatowała m.in. Rafale, a Niemcy Eurofightery i Tornada. Wspólny program przyszłego samolotu bojowego FCAS miał perspektywę wieloletnią."
+    "priorContext": "W 2021 r. Niemcy i Francja rozwijały wspólny program FCAS z myślą o około 2040 r. Niemcy nie zdecydowały się wtedy na F-35."
    }
   ]
  },
@@ -2270,17 +2390,17 @@
   ]
  },
  "kw-td-niemcy-za-przykladnym-ukaraniem-orbana": {
-  "thesis": "Do 2030 r. polityczna lojalność Budapesztu wobec Warszawy skłoni Berlin do zabiegania o przykładne ukaranie Viktora Orbána jako przestrogę dla innych państw UE.",
+  "thesis": "Budapeszt pozostanie politycznie lojalny wobec Warszawy, a to przekona Niemców, że trzeba przykładnie ukarać Orbána.",
   "rundy": [
    {
-    "prior": 0.2,
+    "prior": 0.25,
     "priorConfidence": "niska",
-    "priorContext": "Podczas niemieckiej prezydencji w Radzie UE w 2020 r. Berlin zabiegał o kompromis budżetowy z Polską i Węgrami. Istniały już instrumenty nacisku finansowego, ale ich zastosowanie nie musiałoby wynikać z chęci ukarania Orbána za współpracę z Warszawą."
+    "priorContext": "Węgry i Polska były w sporze z instytucjami unijnymi o praworządność. Fidesz opuścił Europejską Partię Ludową, a w Niemczech zbliżały się wybory."
    },
    {
-    "prior": 0.2,
+    "prior": 0.15,
     "priorConfidence": "niska",
-    "priorContext": "Polska i Węgry wspólnie sprzeciwiały się powiązaniu funduszy UE z praworządnością. Działania Komisji wobec Węgier dotyczyły jednak konkretnych decyzji władz krajowych, a stanowisko Berlina nie przesądzało o zastosowaniu unijnych sankcji."
+    "priorContext": "W 2021 r. Polska i Węgry wspólnie spierały się z instytucjami UE o praworządność, ale różniły się w stosunku do Rosji."
    }
   ]
  },
@@ -2315,17 +2435,17 @@
   ]
  },
  "kw-td-niemieckie-proby-godzenia-interesow-handlowych": {
-  "thesis": "Przez najbliższe lata od lipca 2021 r. Berlin będzie nadal próbował jednocześnie korzystać z handlu z USA, utrzymywać import rosyjskich surowców i ułatwiać niemieckim firmom ekspansję w Chinach.",
+  "thesis": "W najbliższych latach od lipca 2021 r. Berlin będzie nadal próbował jednocześnie korzystać z handlu z USA, importować rosyjskie surowce i wspierać ekspansję niemieckich firm w Chinach.",
   "rundy": [
    {
-    "prior": 0.78,
+    "prior": 0.8,
     "priorConfidence": "srednia",
-    "priorContext": "USA były ważnym rynkiem niemieckiego eksportu, a niemieckie koncerny samochodowe miały duże interesy w Chinach. Kilka dni przed wypowiedzią Berlin i Waszyngton ogłosiły porozumienie dotyczące Nord Stream 2, które pozwalało Niemcom kontynuować projekt mimo amerykańskich zastrzeżeń."
+    "priorContext": "W lipcu 2021 r. Niemcy porozumiały się z USA w sprawie Nord Stream 2, a Chiny były ich największym partnerem handlowym. Przed nimi były wybory i koniec rządów Angeli Merkel."
    },
    {
-    "prior": 0.76,
+    "prior": 0.84,
     "priorConfidence": "srednia",
-    "priorContext": "W lipcu 2021 r. Niemcy popierały dokończenie Nord Stream 2, niemieckie koncerny dużo inwestowały w Chinach, a USA pozostawały ważnym rynkiem eksportowym. Utrzymanie prób współpracy ze wszystkimi trzema partnerami wymagało mniej niż zapewnienie ich powodzenia."
+    "priorContext": "W lipcu 2021 r. Niemcy i USA porozumiały się w sprawie Nord Stream 2. Berlin utrzymywał bliskie więzi gospodarcze z USA, Rosją i Chinami, a we wrześniu czekały go wybory."
    }
   ]
  },
@@ -2565,17 +2685,17 @@
   ]
  },
  "kw-td-odpowiedz-nato-na-rosyjskie-zagrozenia": {
-  "thesis": "Do końca 2030 r. zagrożenie ze strony Rosji skłoni NATO do zwiększenia obecności wojskowej w państwach bałtyckich oraz do zajęcia się obroną Finlandii i wsparciem Norwegii.",
+  "thesis": "Do końca 2030 r., by zneutralizować zagrożenia ze strony Rosji, NATO będzie musiało zwiększyć obecność wojskową w państwach bałtyckich oraz pomyśleć o zabezpieczeniu Finlandii i wsparciu Norwegii.",
   "rundy": [
    {
-    "prior": 0.67,
-    "priorConfidence": "srednia",
-    "priorContext": "Po 2014 r. sojusznicy wzmacniali obronę wschodniej flanki. Norwegia była członkiem NATO, Finlandia zaś bliskim partnerem wojskowym bez traktatowej gwarancji obrony, więc w tych krajach wzmocnienie bezpieczeństwa mogło przybrać różne formy."
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "NATO utrzymywało od 2017 r. grupy bojowe w państwach bałtyckich i w Polsce. Finlandia i Szwecja ściśle współpracowały z Sojuszem."
    },
    {
-    "prior": 0.65,
-    "priorConfidence": "srednia",
-    "priorContext": "Po 2014 r. Sojusz wzmacniał odstraszanie na wschodniej flance. Norwegia należała do NATO, a Finlandia była bliskim partnerem uczestniczącym w ćwiczeniach. Te dwa statusy stwarzały różne możliwości wspólnego planowania obrony."
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. NATO utrzymywało batalionowe grupy bojowe w państwach bałtyckich i Polsce, a Finlandia i Szwecja zacieśniały współpracę z sojuszem, pozostając poza nim."
    }
   ]
  },
@@ -2670,17 +2790,17 @@
   ]
  },
  "kw-td-ograniczone-korzysci-z-polozenia-turcji": {
-  "thesis": "Turcja nie zdoła czerpać korzyści ze swojego położenia i poprze działania przeciw Iranowi, niewiele żądając w zamian.",
+  "thesis": "Turcja nie wykorzysta swojego położenia przy ewentualnej koalicji antyirańskiej i poprze wszelkie działania przeciw Iranowi, niewiele żądając w zamian.",
   "rundy": [
    {
-    "prior": 0.08,
-    "priorConfidence": "srednia",
-    "priorContext": "W 2021 r. Turcja utrzymywała z Iranem handel i format astański, a z USA miała spory o S-400 i syryjskich Kurdów."
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. Turcja utrzymywała z Iranem relacje gospodarcze i współpracę w procesie astańskim, a z USA miała liczne spory."
    },
    {
-    "prior": 0.07,
-    "priorConfidence": "srednia",
-    "priorContext": "W 2021 r. Turcja i Iran rywalizowały w Syrii i Iraku, ale handlowały ze sobą, a Ankara sprzeciwiała się sankcjom USA i prowadziła bardzo samodzielną, transakcyjną politykę."
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. Turcja prowadziła samodzielną politykę, w wielu sprawach spierała się z USA i utrzymywała z Iranem relacje gospodarcze."
    }
   ]
  },
@@ -2915,12 +3035,17 @@
   ]
  },
  "kw-td-plan-ue-a-rynek-ropy": {
-  "thesis": "Do końca 2030 r. odchodzenie UE od paliw kopalnych głęboko zmieni rynek ropy, w tym warunki sprzedaży rosyjskiej ropy w Europie.",
+  "thesis": "Unijny plan wycofania paliw kopalnych do 2050 r. szykuje rewolucję na rynku ropy, na którym Rosjanie zarabiają najwięcej.",
   "rundy": [
    {
-    "prior": 0.62,
-    "priorConfidence": "srednia",
-    "priorContext": "UE przyjęła cel obniżenia emisji netto o co najmniej 55% do 2030 r. względem 1990 r. Komisja właśnie przedstawiła pakiet Fit for 55, ale propozycja zaostrzenia norm dla nowych aut wymagała jeszcze uzgodnień, a istniejąca flota nadal potrzebowała paliwa."
+    "prior": 0.2,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2021 r. Komisja Europejska przedstawiła pakiet Fit for 55 z celem neutralności klimatycznej w 2050 r. Światowe zapotrzebowanie na ropę odbudowywało się po pandemii."
+   },
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "UE przyjęła cel neutralności klimatycznej do 2050 r. i przedstawiła pakiet Fit for 55. Europa była największym odbiorcą rosyjskiej ropy."
    }
   ]
  },
@@ -2945,17 +3070,17 @@
   ]
  },
  "kw-td-poczatkowe-dostawy-sila-syberii": {
-  "thesis": "Dostawy gazu do Chin Siłą Syberii będą stopniowo rosły do 2025 r., z około 10 mld m³ w 2021 r. i 15 mld m³ w 2022 r. do docelowych 38 mld m³ rocznie.",
+  "thesis": "Do 2025 r. sprzedaż gazu do Chin Siłą Syberii będzie znacznie niższa niż później: 10 mld m³ w 2021 r. i 15 mld m³ w 2022 r.",
   "rundy": [
    {
-    "prior": 0.74,
+    "prior": 0.93,
     "priorConfidence": "srednia",
-    "priorContext": "Siła Syberii dostarczała gaz do Chin od grudnia 2019 r., a w 2020 r. przesłano nią około 4 mld m³. Plan zakładał stopniowe zwiększanie odbioru do kontraktowych 38 mld m³ rocznie, z niższymi wolumenami w pierwszych latach."
+    "priorContext": "Siła Syberii ruszyła pod koniec 2019 r. Kontrakt przewidywał stopniowe zwiększanie dostaw do 38 mld m³ rocznie w połowie dekady."
    },
    {
-    "prior": 0.76,
+    "prior": 0.85,
     "priorConfidence": "srednia",
-    "priorContext": "Siłę Syberii uruchomiono w grudniu 2019 r., a w 2020 r. dostawy wyniosły około 4 mld m³. Umówiony docelowy wolumen 38 mld m³ rocznie wymagał kilkuletniego zwiększania wydobycia i odbioru gazu."
+    "priorContext": "Gazociąg Siła Syberii ruszył pod koniec 2019 r. Kontrakt przewidywał stopniowy wzrost dostaw do 38 mld m³ rocznie."
    }
   ]
  },
@@ -2979,18 +3104,33 @@
    }
   ]
  },
- "kw-td-podporzadkowanie-unii-europejskiej-stanom-zjednoczonym": {
-  "thesis": "W ciągu kilku lat od lipca 2021 r., być może już po kilku miesiącach, USA wymuszą na UE całkowite podporządkowanie jej polityki wobec Rosji i Chin.",
+ "kw-td-podporzadkowanie-potomkow-kolonistow-w-rpa": {
+  "thesis": "Do końca 2030 r. spory rasowe w RPA nie powinny długo ograniczać potencjału państwa, bo potomkowie kolonistów będą musieli podporządkować się dużo liczniejszej ludności rdzennej.",
   "rundy": [
    {
-    "prior": 0.07,
-    "priorConfidence": "wysoka",
-    "priorContext": "Administracja Bidena zabiegała o uzgodnienie stanowisk z Europą. Lipcowe porozumienie USA i Niemiec w sprawie Nord Stream 2 pokazywało, ile negocjacji wymagał kompromis nawet w jednej sprawie dotyczącej Rosji."
+    "prior": 0.2,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2021 r. RPA przeżyła gwałtowne zamieszki po uwięzieniu Jacoba Zumy. Kraj zmagał się z bezrobociem, nierównościami i napięciami na tle rasowym."
    },
    {
-    "prior": 0.07,
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2021 r. RPA przeżyła falę gwałtownych zamieszek po uwięzieniu byłego prezydenta Zumy. Trwał spór o reformę rolną i nierówności rasowe."
+   }
+  ]
+ },
+ "kw-td-podporzadkowanie-unii-europejskiej-stanom-zjednoczonym": {
+  "thesis": "Niemal pewne jest, że w ciągu kilku najbliższych lat, a może nawet miesięcy, USA podporządkują sobie Unię Europejską w rywalizacji z Rosją i Chinami.",
+  "rundy": [
+   {
+    "prior": 0.18,
     "priorConfidence": "srednia",
-    "priorContext": "Administracja Bidena zabiegała o wspólne stanowiska z Europą. Lipcowy kompromis w sprawie Nord Stream 2 pokazywał jednak, że Berlin potrafił utrzymać własną linię nawet w kwestii ważnej dla Waszyngtonu, a Francja opowiadała się za strategiczną autonomią Europy."
+    "priorContext": "W lipcu 2021 r. Waszyngton i Bruksela odbudowywały relacje po latach Trumpa. UE jednocześnie mówiła o autonomii strategicznej, a Niemcy broniły gazociągu z Rosją i handlu z Chinami."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. Biden odbudowywał relacje z Europą, ale Niemcy i Francja chciały zachować własną politykę wobec Chin i Rosji. Nie planowano powrotu do TTIP."
    }
   ]
  },
@@ -3080,17 +3220,17 @@
   ]
  },
  "kw-td-polska-i-rumunia-w-regionie": {
-  "thesis": "Do końca 2030 r. Ukraina będzie potrzebowała polskiego poparcia w staraniach o członkostwo w UE i NATO, państwa bałtyckie będą zabiegały o polską pomoc w sprawach bezpieczeństwa, a Rumunia będzie rozwijała szlaki łączące Bałtyk, Morze Czarne i Azję Mniejszą z pominięciem Węgier.",
+  "thesis": "Do końca 2030 r. Ukraina będzie potrzebowała Polski, by wejść do UE i NATO, państwa bałtyckie będą zabiegać o polską pomoc w sprawach bezpieczeństwa, a Rumunia będzie chciała budować niezależne od Węgier szlaki od Azji Mniejszej po Bałtyk.",
   "rundy": [
    {
-    "prior": 0.39,
+    "prior": 0.6,
     "priorConfidence": "niska",
-    "priorContext": "Polska popierała zachodnie aspiracje Kijowa i uczestniczyła w obronie wschodniej flanki NATO. Rumunia i Polska promowały lepsze połączenia między Bałtykiem a Morzem Czarnym, lecz o przebiegu tras decydowały także istniejąca sieć i finansowanie inwestycji."
+    "priorContext": "Polska wspierała ambicje Ukrainy i bezpieczeństwo państw bałtyckich. Rumunia uczestniczyła w Trójmorzu i projektach transportowych północ–południe."
    },
    {
-    "prior": 0.43,
+    "prior": 0.6,
     "priorConfidence": "niska",
-    "priorContext": "W lipcu 2021 r. znaczenie Polski dla Ukrainy i państw bałtyckich wynikało zarówno z geografii, jak i z członkostwa Polski w UE i NATO. Projekty transportowe Trójmorza miały różne przebiegi, a ominięcie Węgier nie było wspólnym założeniem tych inwestycji."
+    "priorContext": "W 2021 r. Ukraina zabiegała o członkostwo w UE i NATO bez wyraźnej perspektywy. Polska rozwijała Inicjatywę Trójmorza, w tym korytarze północ–południe."
    }
   ]
  },
@@ -3110,12 +3250,17 @@
   ]
  },
  "kw-td-poludnie-europy-poprosi-o-pomoc": {
-  "thesis": "Do końca 2030 r., gdy nadejdzie kryzys gospodarczy, państwa południa Europy poproszą o pomoc, a rządy na północy będą je zwodzić i próbować odwlec udzielenie większego wsparcia.",
+  "thesis": "Gdy nadejdzie kryzys gospodarczy (autor spodziewał się go najpóźniej około 2025 r.), południe Europy najprawdopodobniej będzie prosiło o pomoc, a północ będzie zwodzić i zwlekać.",
   "rundy": [
    {
-    "prior": 0.61,
-    "priorConfidence": "srednia",
-    "priorContext": "Zadłużenie Włoch i Grecji ograniczało ich możliwości samodzielnego finansowania kolejnego dużego wstrząsu. Spór o dotacje i pożyczki przy tworzeniu funduszu odbudowy był świeżym przykładem napięcia między płatnikami a odbiorcami. Ocena zakłada wystąpienie kryzysu."
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "Po pandemii Unia przyjęła fundusz odbudowy finansowany wspólnym długiem. Południe Europy miało wysokie zadłużenie, a w przeszłości spory z Północą o pomoc były ostre."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. UE uruchamiała fundusz odbudowy finansowany wspólnym długiem. Południe strefy euro miało wysokie zadłużenie, a państwa północy były sceptyczne wobec transferów."
    }
   ]
  },
@@ -3385,12 +3530,17 @@
   ]
  },
  "kw-td-proby-rozbicia-pakistanu-od-wewnatrz": {
-  "thesis": "Do końca 2030 r. zarówno USA, jak i Indie podejmą działania mające doprowadzić do rozbicia Pakistanu od wewnątrz.",
+  "thesis": "Do końca 2030 r. zarówno Amerykanie, jak i Hindusi będą starać się rozbić Pakistan od wewnątrz.",
   "rundy": [
    {
-    "prior": 0.06,
-    "priorConfidence": "srednia",
-    "priorContext": "Pakistan był bliskim partnerem Chin i mierzył się m.in. z separatyzmem w Beludżystanie. Waszyngton nadal potrzebował współpracy Islamabadu w sprawach afgańskich, a konflikt o Kaszmir dawał Indiom cele węższe od rozbicia sąsiada."
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. USA wycofywały się z Afganistanu i potrzebowały kontaktów z Pakistanem. Relacje Indii z Pakistanem były napięte."
+   },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "USA wycofywały się z Afganistanu i zależało im na stabilności regionu. Pakistan miał broń jądrową i zawieszenie broni z Indiami w Kaszmirze."
    }
   ]
  },
@@ -3476,6 +3626,21 @@
     "prior": 0.65,
     "priorConfidence": "niska",
     "priorContext": "W lipcu 2021 r. trwały spory instytucji UE z Polską i Węgrami o praworządność. Powiązanie funduszy z ochroną budżetu UE miało już podstawę prawną, ale polityczna gotowość Berlina i instytucji unijnych do wspólnej reakcji zależała od przedmiotu konfliktu."
+   }
+  ]
+ },
+ "kw-td-reakcje-na-neutralnosc-usa": {
+  "thesis": "Jeśli USA uznają, że są zbyt słabe, by pokonać Chiny, lub że zostaną bez sojuszników, ogłoszą neutralność, a wtedy w Pekinie będzie wielka feta, a w Moskwie i Brukseli przerażenie.",
+  "rundy": [
+   {
+    "prior": 0.04,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. w USA panował ponadpartyjny konsensus co do rywalizacji z Chinami, a Waszyngton budował koalicje w Azji."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. w USA panował ponadpartyjny konsensus o rywalizacji z Chinami, a sojusze w Azji były wzmacniane."
    }
   ]
  },
@@ -3649,6 +3814,21 @@
    }
   ]
  },
+ "kw-td-rozmowy-nastepcy-bidena-z-europejczykami": {
+  "thesis": "Joe Biden, a jeśli nie on, to jego następca, jeszcze raz podejdzie do rozmów z Europejczykami, z wyciągniętą ręką w jednej dłoni i groźbą w drugiej.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. Biden odbudowywał relacje z Europą, ale spory o Chiny, handel i wydatki obronne pozostały. Wcześniej Trump stosował wobec sojuszników cła i groźby."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2021 r. Biden odbudowywał relacje z Europą, zawieszając część sporów handlowych, a jednocześnie oczekiwał wspólnego kursu wobec Chin."
+   }
+  ]
+ },
  "kw-td-roznice-zdan-miedzy-francja-a-niemcami": {
   "thesis": "Francja i Niemcy będą nadal współpracować, ale do 2030 r. ujawnią istotne różnice zdań nawet w sprawach, w których deklarują wspólne cele, w tym w obronności, polityce klimatycznej i wobec Rosji.",
   "rundy": [
@@ -3700,12 +3880,17 @@
   ]
  },
  "kw-td-rozprzestrzenianie-sie-konfliktow-w-afryce-srodkowej": {
-  "thesis": "Do końca 2030 r. konflikty zbrojne w Afryce Środkowej i opisywanym przez autora sąsiedztwie Etiopii nasilą się i obejmą kolejne państwa, czemu będzie sprzyjać pogorszenie światowej sytuacji gospodarczej i politycznej.",
+  "thesis": "Do końca 2030 r., przy pogarszającej się światowej sytuacji gospodarczej i politycznej, konflikty w Afryce Środkowej będą narastać i rozprzestrzeniać się na kolejne państwa.",
   "rundy": [
    {
-    "prior": 0.44,
+    "prior": 0.65,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. trwały walki w Republice Środkowoafrykańskiej, wschodnim Kongu, Kamerunie i wokół jeziora Czad. W 2020 i 2021 r. doszło też do przewrotów w regionie i jego sąsiedztwie."
+   },
+   {
+    "prior": 0.6,
     "priorConfidence": "niska",
-    "priorContext": "W lipcu 2021 r. walki związane z wojną w Tigraju rozszerzały się na sąsiednie regiony Etiopii. We wschodniej części Demokratycznej Republiki Konga od lat działały ugrupowania zbrojne, a pandemia obciążała budżety państw regionu."
+    "priorContext": "W 2021 r. w Afryce Środkowej trwało kilka konfliktów zbrojnych, a pandemia pogorszyła sytuację gospodarczą regionu."
    }
   ]
  },
@@ -3845,12 +4030,17 @@
   ]
  },
  "kw-td-sasiedzi-izraela-jako-potencjalni-agresorzy": {
-  "thesis": "Izrael ze względu na doświadczenia historyczne będzie stale postrzegał sąsiednie państwa jako potencjalnych agresorów.",
+  "thesis": "Z uwagi na doświadczenia historyczne Izrael zawsze będzie postrzegał sąsiadów jako potencjalnych agresorów.",
   "rundy": [
    {
-    "prior": 0.56,
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. Izrael miał pokój z Egiptem i Jordanią oraz świeże porozumienia abrahamowe, ale pozostawał w konflikcie z Hamasem, Hezbollahem, Syrią i Iranem."
+   },
+   {
+    "prior": 0.7,
     "priorConfidence": "niska",
-    "priorContext": "W izraelskim planowaniu wojskowym doświadczenie wcześniejszych wojen miało duże znaczenie. Ocena zagrożenia już wtedy różniła się jednak zależnie od sąsiada. Słowo „zawsze” rozciągało prognozę również na okres daleko wykraczający poza znane uwarunkowania."
+    "priorContext": "Izrael zawarł w 2020 r. porozumienia z częścią państw arabskich i miał pokój z Egiptem oraz Jordanią. Iran, Syria i Hezbollah pozostawały wrogami."
    }
   ]
  },
@@ -3880,12 +4070,17 @@
   ]
  },
  "kw-td-silowe-rozstrzygniecia-na-bliskim-wschodzie": {
-  "thesis": "Do 2030 r. rywale na Bliskim Wschodzie będą szukać rozstrzygnięć siłowych, a w Syrii USA, Arabia Saudyjska i Turcja będą wspólnie dążyć do obalenia Asada, wspieranego przez Rosję i Iran.",
+  "thesis": "Do 2030 r. sprzecznych interesów na Bliskim Wschodzie nie pogodzi pokojowa umowa; strony będą dążyły do rozstrzygnięć siłowych.",
   "rundy": [
    {
-    "prior": 0.17,
-    "priorConfidence": "srednia",
-    "priorContext": "Asad kontrolował główne miasta dzięki wsparciu Rosji i Iranu. Dalsza przemoc w regionie miała liczne precedensy, ale wspólna kampania Waszyngtonu, Rijadu i Ankary na rzecz obalenia Asada wymagałaby pogodzenia rozbieżnych priorytetów."
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lipcu 2021 r. trwały wojny w Syrii i Jemenie, spór z Iranem i konflikt izraelsko-palestyński. Porozumienia Abrahamowe z 2020 r. objęły tylko część państw regionu."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lipcu 2021 r. trwały lub tliły się konflikty w Syrii, Jemenie i Libii, a w maju doszło do wojny w Gazie. Porozumienia Abrahama objęły tylko część sporów."
    }
   ]
  },
@@ -3935,12 +4130,17 @@
   ]
  },
  "kw-td-skutki-malej-liczebnosci-rosyjskich-rocznikow": {
-  "thesis": "Niebawem Rosja odczuje poważne skutki demograficzne niżu urodzeń po 1995 r., gdy te mniej liczne roczniki wejdą w wiek zakładania rodzin.",
+  "thesis": "Rosja niebawem zacznie się borykać z potężnym problemem demograficznym, bo po 1995 r. liczba urodzin mocno spadła.",
   "rundy": [
    {
-    "prior": 0.88,
+    "prior": 0.95,
     "priorConfidence": "wysoka",
-    "priorContext": "W Rosji roczniki urodzone w drugiej połowie lat dziewięćdziesiątych były znacznie mniej liczne niż te z lat osiemdziesiątych. Najstarsi z tej grupy mieli już około 25 lat, więc mechanizm był widoczny, choć trudno było wyodrębnić jego skutki w jednym roku."
+    "priorContext": "Liczba urodzeń w Rosji spadała od kilku lat, a pandemia mocno zwiększyła liczbę zgonów. Demografowie przewidywali dalszy ubytek ludności."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. ludność Rosji malała, a pandemia mocno podniosła liczbę zgonów. Demografowie od dawna wskazywali na skutki niżu urodzeń z lat 90."
    }
   ]
  },
@@ -3951,6 +4151,21 @@
     "prior": 0.78,
     "priorConfidence": "srednia",
     "priorContext": "Francja obniżyła stawkę w pierwszym opodatkowanym przedziale skali, zachowując wysoką górną stawkę. Na decyzję o powrocie z Belgii czy Szwajcarii wpływały także podatki od majątku i kapitału, a na konkurencyjność firm m.in. składki i koszty pracy."
+   }
+  ]
+ },
+ "kw-td-skutki-politycznej-niezaleznosci-szkocji": {
+  "thesis": "Szkocja zdecyduje się na polityczną niezależność od Londynu, być może już w drugiej połowie lat 2021–2030, co istotnie osłabi władze w Londynie i angielską gospodarkę.",
+  "rundy": [
+   {
+    "prior": 0.07,
+    "priorConfidence": "srednia",
+    "priorContext": "Po wyborach z maja 2021 r. partie popierające niepodległość miały większość w szkockim parlamencie. Rząd w Londynie odrzucał nowe referendum, a sondaże były wyrównane."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. partie proniepodległościowe miały większość w szkockim parlamencie, a sondaże pokazywały podział mniej więcej po połowie. Rząd w Londynie odrzucał nowe referendum."
    }
   ]
  },
@@ -4075,17 +4290,17 @@
   ]
  },
  "kw-td-spadek-pkb-i-dlug-portugalii": {
-  "thesis": "Po wstrząsie z 2020 r. PKB Portugalii znów drastycznie spadnie, a niemal niezmieniony nominalnie dług publiczny będzie coraz trudniej spłacać i obsługiwać.",
+  "thesis": "Załamanie gospodarcze z 2020 r. znów doprowadzi do drastycznego spadku PKB Portugalii, a przy niemal niezmienionym nominalnie długu będzie go coraz trudniej spłacać i obsługiwać.",
   "rundy": [
    {
-    "prior": 0.09,
-    "priorConfidence": "srednia",
-    "priorContext": "Po głębokim spadku w 2020 r. oczekiwano wzrostu portugalskiego PKB wraz ze znoszeniem ograniczeń i postępem szczepień. Ponowne silne załamanie w najbliższych latach wymagałoby nowego wstrząsu, a deficyt mógł zarazem zwiększać nominalną kwotę długu."
+    "prior": 0.06,
+    "priorConfidence": "wysoka",
+    "priorContext": "W połowie 2021 r. Portugalia po głębokim spadku PKB w 2020 r. odbudowywała gospodarkę. Prognozy zapowiadały wzrost, a EBC utrzymywał bardzo niskie koszty finansowania."
    },
    {
-    "prior": 0.12,
+    "prior": 0.07,
     "priorConfidence": "wysoka",
-    "priorContext": "Po głębokiej recesji w 2020 r. Komisja Europejska w lipcowej prognozie oczekiwała wzrostu portugalskiej gospodarki zarówno w 2021, jak i w 2022 r. Wariant Delta zagrażał sezonowi turystycznemu, ale EBC nadal skupował obligacje."
+    "priorContext": "W 2020 r. PKB Portugalii spadł o około 8 procent, a dług przekroczył 130 procent PKB. Na 2021 i 2022 r. prognozowano odbicie, a koszty obsługi długu były rekordowo niskie."
    }
   ]
  },
@@ -4100,12 +4315,17 @@
   ]
  },
  "kw-td-spor-o-gorski-karabach": {
-  "thesis": "Azerbejdżan będzie zabiegał o kontrolę nad Górskim Karabachem, a Ormian trudno będzie przekonać do pogodzenia się z utratą regionu, nawet przy poparciu władz w Erywaniu dla ugody.",
+  "thesis": "Władze w Baku nie odpuszczą Górskiego Karabachu, a Ormian trudno będzie przekonać do ugody, nawet jeśli poprą ją władze w Erywaniu.",
   "rundy": [
    {
-    "prior": 0.91,
-    "priorConfidence": "wysoka",
-    "priorContext": "Po wojnie z 2020 r. Azerbejdżan odzyskał część spornych terenów, lecz rozejm i obecność rosyjskich sił pokojowych nie rozstrzygały przyszłości całego regionu. W Armenii już samo przyjęcie warunków zawieszenia broni wywołało protesty."
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2021 r., po wojnie z 2020 r., Azerbejdżan odzyskał dużą część terenów, a reszty Karabachu strzegły rosyjskie siły pokojowe. Status regionu pozostawał nierozstrzygnięty."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "Po wojnie 2020 r. Azerbejdżan odzyskał znaczną część terenów, a reszta Karabachu pozostała pod ochroną rosyjskich sił pokojowych. Status regionu był nierozstrzygnięty."
    }
   ]
  },
@@ -4190,12 +4410,17 @@
   ]
  },
  "kw-td-starcie-stanow-zjednoczonych-z-chinami": {
-  "thesis": "Stany Zjednoczone i Chiny wejdą w bezpośrednie starcie, w którym Rosja będzie chciała zachować swobodę wspierania obu stron.",
+  "thesis": "W spodziewanym „starciu tytanów” między USA a Chinami Rosja będzie chciała być języczkiem u wagi i zarabiać na wspieraniu stron bez angażowania się w kosztowną rywalizację.",
   "rundy": [
    {
-    "prior": 0.12,
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2021 r. Rosja i Chiny przedłużyły traktat o przyjaźni i zacieśniały współpracę. Relacje Moskwy z Zachodem były napięte mimo czerwcowego szczytu Biden–Putin."
+   },
+   {
+    "prior": 0.3,
     "priorConfidence": "niska",
-    "priorContext": "USA i Chiny rywalizowały o wpływy w Azji, pozostając silnie powiązane gospodarczo. W perspektywie dekady rywalizacja mogła się zaostrzać przy zachowaniu kontaktów, podczas gdy Rosja już zacieśniała współpracę z Pekinem."
+    "priorContext": "W 2021 r. Rosja zacieśniała współpracę z Chinami, pozostając w ostrym sporze z Zachodem. W czerwcu Biden spotkał się z Putinem w Genewie."
    }
   ]
  },
@@ -4315,22 +4540,32 @@
   ]
  },
  "kw-td-szanse-jedwabnego-szlaku-w-azji-srodkowej": {
-  "thesis": "Nowy Jedwabny Szlak przez Azję Środkową raczej nie rozwinie się na tyle, by przynieść regionowi zapowiadane przez Pekin korzyści gospodarcze.",
+  "thesis": "Mało prawdopodobne, żeby Nowy Jedwabny Szlak przez Azję Środkową rzeczywiście się zmaterializował i przyniósł regionowi korzyści obiecywane przez Pekin.",
   "rundy": [
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. Chiny były już kluczowym partnerem i inwestorem w Azji Środkowej, a kolejowy ruch do Europy rósł. Jednocześnie krytykowano zadłużenie i nierówny rozkład korzyści z inicjatywy."
+   },
    {
     "prior": 0.6,
     "priorConfidence": "niska",
-    "priorContext": "Kazachstan obsługiwał już pociągi kontenerowe między Chinami a Europą. Perspektywy uzyskania szerszych korzyści zależały od połączeń lokalnych firm z korytarzem, sprawności odpraw i kosztów inwestycji. Zapowiedź nie określała miernika korzyści dla całego regionu."
+    "priorContext": "W 2021 r. chińskie inwestycje w Azji Środkowej budziły zarówno nadzieje, jak i obawy o zadłużenie, a pandemia spowolniła część projektów."
    }
   ]
  },
  "kw-td-taktyczne-porozumienie-chin-z-usa": {
-  "thesis": "Do końca 2030 r. Pekin prawdopodobnie zbliży się do USA kosztem współpracy z Moskwą, godząc się na tymczasowy układ na warunkach zadowalających Waszyngton, zwłaszcza jeśli Kreml pozostanie nieustępliwy.",
+  "thesis": "Do końca 2030 r. Chiny prawdopodobnie dadzą się odciągnąć od Rosji i zawrą z USA tymczasowy, taktyczny układ na warunkach zadowalających Waszyngton, zwłaszcza jeśli Kreml pozostanie nieustępliwy.",
   "rundy": [
    {
-    "prior": 0.19,
-    "priorConfidence": "srednia",
-    "priorContext": "Chiny i Rosja właśnie przedłużyły traktat o dobrym sąsiedztwie. Administracja Bidena podtrzymywała presję na Chiny w sprawach technologii i bezpieczeństwa w Azji, choć obie gospodarki nadal łączył intensywny handel."
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lipcu 2021 r. relacje USA–Chiny były bardzo napięte, a administracja Bidena utrzymywała cła. Chiny i Rosja właśnie przedłużyły traktat o przyjaźni."
+   },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lipcu 2021 r. relacje USA i Chin były bardzo napięte, a administracja Bidena utrzymała cła i sankcje. Chiny i Rosja przedłużyły właśnie traktat o przyjaźni."
    }
   ]
  },
@@ -4360,12 +4595,17 @@
   ]
  },
  "kw-td-termin-upadku-chinskiej-gospodarki": {
-  "thesis": "Chińska gospodarka niemal na pewno załamie się do końca 2030 r., a jeśli wcześniej upadnie dolar lub gospodarka USA, chiński krach nastąpi najpóźniej w tym samym czasie.",
+  "thesis": "Wydaje się niemal pewne, że chińska gospodarka upadnie najpóźniej wraz z upadkiem dolara lub gospodarki amerykańskiej.",
   "rundy": [
    {
-    "prior": 0.12,
-    "priorConfidence": "niska",
-    "priorContext": "W połowie 2021 r. Chiny odnotowywały wzrost po pandemicznym wstrząsie, a oficjalna polityka zmierzała do ograniczenia ryzyka zadłużenia. Spowolnienie lub kryzys w nieruchomościach były łatwiejsze do uzasadnienia niż załamanie całej gospodarki do 2030 r., tym bardziej zsynchronizowane z ewentualnym krachem w USA."
+    "prior": 0.04,
+    "priorConfidence": "srednia",
+    "priorContext": "Chiny były drugą gospodarką świata i szybko odbiły po pandemii, choć miały problemy z zadłużeniem i rynkiem nieruchomości. Dolar pozostawał główną walutą rezerwową."
+   },
+   {
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lipcu 2021 r. Chiny szybko odbiły po pandemii, choć narastały kłopoty dewelopera Evergrande. Większość ekonomistów nie spodziewała się załamania ani dolara, ani chińskiej gospodarki."
    }
   ]
  },
@@ -4700,17 +4940,17 @@
   ]
  },
  "kw-td-upadek-asada-w-syrii": {
-  "thesis": "Do końca 2030 r. Baszar al-Asad najprawdopodobniej utraci władzę w Syrii, gdy osłabnie wsparcie jego zagranicznych sojuszników.",
+  "thesis": "Do końca 2030 r. upadek Asada wydaje się raczej nieuchronny, choć trudno określić, kiedy nastąpi.",
   "rundy": [
    {
-    "prior": 0.57,
-    "priorConfidence": "niska",
-    "priorContext": "Utrzymanie władzy przez Asada opierało się w dużej mierze na rosyjskiej i irańskiej pomocy. Przy założonym osłabieniu tej pomocy przed 2030 r. wiele zależałoby od jego skali i od zdolności syryjskich struktur siłowych do samodzielnego działania."
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. Asad kontrolował większość Syrii dzięki pomocy Rosji i Iranu i rozpoczął kolejną kadencję. Część państw arabskich odnawiała z nim kontakty."
    },
    {
-    "prior": 0.44,
-    "priorConfidence": "niska",
-    "priorContext": "Latem 2021 r. linie frontu były stosunkowo stabilne, choć część kraju pozostawała poza kontrolą Damaszku. Przy założonym osłabieniu wsparcia znaczenie miałyby jego skala i spójność syryjskiego aparatu bezpieczeństwa."
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "W połowie 2021 r. Asad kontrolował większość kraju przy wsparciu Rosji i Iranu i rozpoczynał kolejną kadencję. Gospodarka Syrii była w głębokim kryzysie."
    }
   ]
  },
@@ -4969,6 +5209,21 @@
    }
   ]
  },
+ "kw-td-wspolna-presja-na-rosje-i-chiny": {
+  "thesis": "Należy się raczej spodziewać odtworzenia jednolitego bloku zachodniego (Ameryka Północna i Europa), który wspólnie może postawić pod ścianą Rosję i Chiny.",
+  "rundy": [
+   {
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. szczyty G7 i NATO pokazały zbliżenie USA i Europy, ale spory o Nord Stream 2 i chińską politykę pozostawały."
+   },
+   {
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "Po objęciu urzędu przez Bidena USA i Europa odnawiały współpracę na szczytach G7 i NATO. Spory o Nord Stream 2 i politykę wobec Chin nie zniknęły."
+   }
+  ]
+ },
  "kw-td-wspolne-dazenia-do-obalenia-asada": {
   "thesis": "Do końca 2030 r. USA, Arabia Saudyjska i Turcja będą wspólnie szukać sposobu na obalenie Asada, dopuszczając wznowienie walk w Syrii i ewentualny udział Izraela.",
   "rundy": [
@@ -4985,17 +5240,17 @@
   ]
  },
  "kw-td-wspolny-kierunek-polityki-francji-i-niemiec": {
-  "thesis": "Po ułożeniu wzajemnych relacji Francja i Niemcy będą do 2030 r. nadal uzgadniać wspólne stanowiska i próbować nadać według nich kierunek polityce całej UE, mimo różnic między oboma rządami.",
+  "thesis": "Po ułożeniu wzajemnych relacji Francja i Niemcy będą do 2030 r. nadal współpracować i próbować nadać wspólnie ustalony kierunek całej Europie, mimo różnic zdań.",
   "rundy": [
    {
-    "prior": 0.91,
+    "prior": 0.96,
     "priorConfidence": "wysoka",
-    "priorContext": "Regularne konsultacje obu rządów miały wieloletnią tradycję i podstawy traktatowe. Po uzgodnieniu stanowisk przedstawienie wspólnej propozycji pozostałym państwom było dla obu stolic dobrze znaną praktyką."
+    "priorContext": "W 2021 r. Francja i Niemcy, po wspólnej inicjatywie funduszu odbudowy, nadal współpracowały mimo różnic w polityce obronnej i energetycznej."
    },
    {
-    "prior": 0.93,
+    "prior": 0.95,
     "priorConfidence": "wysoka",
-    "priorContext": "Francusko-niemiecka propozycja funduszu odbudowy pokazała zdolność do wspólnej inicjatywy mimo różnic fiskalnych. Zbliżający się koniec kanclerstwa Angeli Merkel oznaczał potrzebę ułożenia relacji z nowym rządem w Berlinie."
+    "priorContext": "W 2021 r. Francja i Niemcy wspólnie stały za unijnym funduszem odbudowy. Różniły się w sprawach obrony i energii, a Niemcy czekały na zmianę kanclerza."
    }
   ]
  },
@@ -5055,12 +5310,17 @@
   ]
  },
  "kw-td-wydatki-zbrojeniowe-a-zalamanie-technologiczne-rosji": {
-  "thesis": "Do końca 2030 r. koncentracja rosyjskich wydatków na nowoczesnej broni i systemach walki informatycznej kosztem gospodarki cywilnej doprowadzi Rosję do załamania technologicznego.",
+  "thesis": "Kosztowne wydatki Rosji na nową broń i walkę informatyczną kosztem reszty gospodarki muszą w dłuższym okresie (do końca 2030 r.) doprowadzić ją do załamania technologicznego.",
   "rundy": [
    {
-    "prior": 0.2,
+    "prior": 0.1,
     "priorConfidence": "niska",
-    "priorContext": "Rosja finansowała modernizację uzbrojenia mimo słabego wzrostu gospodarczego. Sankcje wprowadzone od 2014 r. ograniczały dostęp do wybranych technologii, ale ich skutki oraz zależność od importu znacznie różniły się między branżami."
+    "priorContext": "Rosja wydawała dużo na zbrojenia, a jej gospodarka rosła powoli i zależała od surowców. Sankcje od 2014 r. ograniczały dostęp do części technologii."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. Rosja rozwijała nowe systemy uzbrojenia, mimo sankcji i niskiego wzrostu gospodarczego."
    }
   ]
  },
@@ -5115,12 +5375,17 @@
   ]
  },
  "kw-td-wyscig-kosmiczny-bez-przelomu": {
-  "thesis": "Do końca 2030 r. rywalizacja USA i Chin najprawdopodobniej nie przyniesie przełomu w eksploracji kosmosu na skalę pozwalającą ludziom trwale zasiedlać inne ciała niebieskie.",
+  "thesis": "Wątpliwe, by nowy wyścig kosmiczny USA i Chin przyniósł do 2030 r. przełom w odkryciach i podboju kosmosu.",
   "rundy": [
    {
-    "prior": 0.97,
-    "priorConfidence": "wysoka",
-    "priorContext": "W lipcu 2021 r. USA planowały powrót astronautów na Księżyc, a Chiny i Rosja przedstawiły koncepcję stacji badawczej. Doświadczenie z długotrwałymi pobytami ludzi dotyczyło stacji na orbicie Ziemi, regularnie zaopatrywanych z jej powierzchni. Trwałe osiedlenie do końca dekady wymagało znacznie większego postępu niż samo lądowanie."
+    "prior": 0.65,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2021 r. USA i Chiny prowadziły misje na Marsa i planowały powrót ludzi na Księżyc, a prywatne firmy rozwijały tanie rakiety. Terminy dużych programów kosmicznych były powszechnie uważane za optymistyczne."
+   },
+   {
+    "prior": 0.78,
+    "priorConfidence": "niska",
+    "priorContext": "USA planowały powrót na Księżyc w programie Artemis, a Chiny rozwijały stację i misje księżycowe oraz marsjańskie. Terminy załogowych lotów uchodziły za ambitne."
    }
   ]
  },
@@ -5195,27 +5460,32 @@
   ]
  },
  "kw-td-zaangazowanie-polski-w-polityke-wschodnia": {
-  "thesis": "Do 2030 r. zagrożenia na wschodzie skłonią kolejne polskie rządy, niezależnie od ich składu partyjnego, do angażowania się w politykę wschodnią dla bezpieczeństwa Polski.",
+  "thesis": "Przyszłość będzie wymagała od rządów w Warszawie, niezależnie od tego, kto będzie rządził, angażowania się w politykę na wschodzie dla bezpieczeństwa Polski.",
   "rundy": [
    {
-    "prior": 0.92,
+    "prior": 0.97,
     "priorConfidence": "wysoka",
-    "priorContext": "Po aneksji Krymu i kryzysie politycznym na Białorusi bezpieczeństwo wschodnich sąsiadów pozostawało konkretnym interesem Warszawy. Dotychczasowe zmiany rządów wpływały przede wszystkim na dobór partnerów i narzędzi polityki wschodniej."
+    "priorContext": "Kolejne polskie rządy angażowały się w sprawy Ukrainy i Białorusi. W 2021 r. napięcia na wschodzie były wysokie."
    },
    {
-    "prior": 0.93,
+    "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "Aneksja Krymu, walki w Donbasie i represje na Białorusi utrzymywały sprawy wschodnie w polskiej debacie o bezpieczeństwie. Kolejne ekipy różniły się doborem partnerów i środków, ale każda miała powody angażować się w regionie."
+    "priorContext": "W 2021 r. Polska zmagała się z presją Białorusi i Rosji oraz wspierała Ukrainę i białoruską opozycję. Polityka wschodnia była stałym elementem działań kolejnych rządów."
    }
   ]
  },
  "kw-td-zaangazowanie-rosji-a-stabilnosc-bliskiego-wschodu": {
-  "thesis": "Do końca 2030 r. Rosja ograniczy zaangażowanie na Bliskim Wschodzie z powodu obciążeń na innych kierunkach, co dodatkowo zdestabilizuje region, zwłaszcza Syrię.",
+  "thesis": "Walcząca o przetrwanie Rosja nie będzie mogła pozostać zaangażowana na wszystkich kierunkach tak jak dotąd, co dodatkowo zdestabilizuje Bliski Wschód.",
   "rundy": [
    {
-    "prior": 0.39,
+    "prior": 0.35,
     "priorConfidence": "niska",
-    "priorContext": "Rosja utrzymywała instalacje w Tartusie i Chmejmim oraz odgrywała istotną rolę w syryjskiej wojnie. W perspektywie dekady jej zaangażowanie mogło się zmienić, lecz prognoza wymagała zarówno ograniczenia obecności z określonej przyczyny, jak i destabilizujących skutków."
+    "priorContext": "Rosja była obecna wojskowo w Syrii i aktywna na wielu kierunkach. Jej władze były stabilne, choć gospodarka rosła wolno."
+   },
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. Rosja miała bazy w Syrii i działała w Libii, na Kaukazie i w Afryce. Jej gospodarka rosła słabo, ale władza była stabilna."
    }
   ]
  },
@@ -5235,12 +5505,17 @@
   ]
  },
  "kw-td-zachowawcza-polityka-zagraniczna-indii": {
-  "thesis": "Do końca 2030 r. Indie będą prowadzić dość zachowawczą politykę wobec Pakistanu i Chin, zachowując możliwość aktywniejszego działania na Oceanie Indyjskim.",
+  "thesis": "Do końca 2030 r. Indie będą prowadzić dość zachowawczą politykę wobec Pakistanu i Chin, ale zaangażują się na wschodzie i będą starały się wzmocnić pozycję na Oceanie Indyjskim.",
   "rundy": [
    {
-    "prior": 0.67,
+    "prior": 0.75,
     "priorConfidence": "srednia",
-    "priorContext": "Po krwawym starciu w dolinie Galwan Indie i Chiny rozmawiały o rozdzieleniu sił. W lutym 2021 r. Indie i Pakistan potwierdziły zawieszenie broni na linii kontroli w Kaszmirze, a równolegle Delhi rozwijało współpracę morską w ramach Quad."
+    "priorContext": "W 2021 r. Indie po starciach z Chinami w Ladakhu rozmawiały o wycofaniu wojsk, przywróciły rozejm z Pakistanem i działały w ramach Quad."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. trwało napięcie z Chinami po starciach w Ladakhu, a z Pakistanem obowiązywało odnowione zawieszenie broni. Indie zacieśniały współpracę w ramach Quad."
    }
   ]
  },
@@ -5295,12 +5570,17 @@
   ]
  },
  "kw-td-zaostrzenie-walki-politycznej-w-polsce": {
-  "thesis": "Do końca 2030 r. walka polityczna w Polsce się zaostrzy, a antagonizm między obozami utrzyma się także po zmianie władzy.",
+  "thesis": "Do końca 2030 r. walka polityczna w Polsce stanie się jeszcze bardziej zażarta i może być prowadzona jeszcze bardziej bezpardonowo.",
   "rundy": [
    {
-    "prior": 0.73,
+    "prior": 0.9,
     "priorConfidence": "srednia",
-    "priorContext": "Wybory prezydenckie z 2020 r. zakończyły się niewielką różnicą głosów, a spory o sądy i aborcję mobilizowały oba obozy. Łatwiej było przewidywać trwałość antagonizmu niż dalszy wzrost jego natężenia przez kolejną dekadę."
+    "priorContext": "W lipcu 2021 r. Donald Tusk wrócił do krajowej polityki, a spór między rządem i opozycją był bardzo ostry."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. polska polityka była ostro spolaryzowana wokół sądów, aborcji i mediów. Na scenę wracał Donald Tusk, co zapowiadało zaostrzenie rywalizacji."
    }
   ]
  },

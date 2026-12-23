@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { ExternalLink } from "lucide-react";
 import { analyst, book, boldness, dateLabel, outcomeInfo, pct, prediction, predictions, predictionUrl, signed, sources, statements, statementUrl, timeLabel } from "@/lib/dane";
 import Akapity from "@/components/Akapity";
+import SporOcena from "@/components/SporOcena";
+import { spor } from "@/lib/spory";
 import { Badge, Crumbs, KindIcon } from "@/components/Widok";
 import type { Prediction } from "@/lib/dane";
 import { decodeId, shorten } from "@/lib/tekst";
@@ -30,7 +32,7 @@ export default async function Page({ params }: Props) {
     .filter(x => x.s)
     .sort((x, y) => (x.s.date ?? "9999").localeCompare(y.s.date ?? "9999"));
   const same = predictions.filter(q => q.id === p.sameAs || q.sameAs === p.id);
-  const thesis = p.thesis ?? p.title, ocena = celPredykcji(p.id, thesis, a.id);
+  const thesis = p.thesis ?? p.title, ocena = celPredykcji(p.id, thesis, a.id), sporny = spor(p.id);
   return (
     <div className="pk-page" {...dk(ocena)}>
       <Crumbs items={[{ href: "/", label: "Ranking" }, { href: "/analitycy/" + a.id, label: a.name }, { label: "Predykcja" }]} />
@@ -124,6 +126,8 @@ export default async function Page({ params }: Props) {
           </dl>
         </section>
       </div>
+
+      {sporny && <SporOcena s={sporny} cel={{ ...ocena, label: `Spór o ocenę predykcji: „${shorten(thesis, 120)}”` }} />}
 
       {p.later && (
         <section className="pk-box pk-later" {...dk({ label: `Co analityk mówił później: „${shorten(thesis, 100)}”`, entity: { type: "prediction", key: p.id, parentKey: a.id }, kind: "dispute" })}>

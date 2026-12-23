@@ -225,17 +225,17 @@
   ]
  },
  "jw-brak-mozliwosci-likwidacji-przyczolkow-na-oskole": {
-  "thesis": "Ukraińcy nie mają na razie realnych możliwości zlikwidowania rosyjskich przyczółków na zachodnim brzegu Oskołu pod Kupiańskiem.",
+  "thesis": "Ukraińcy na razie nie zlikwidują rosyjskich przyczółków na zachodnim brzegu Oskołu pod Kupiańskiem.",
   "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Wiosną 2025 r. Rosjanie utrzymywali przyczółki za Oskołem na północ od Kupiańska i starali się je poszerzać. Ukraina miała niedobory piechoty, a wojska skupiały się na innych odcinkach."
+   },
    {
     "prior": 0.85,
     "priorConfidence": "srednia",
-    "priorContext": "W marcu 2025 r. Rosjanie utrzymywali i rozbudowywali przyczółki na zachodnim brzegu Oskołu na północ od Kupiańska."
-   },
-   {
-    "prior": 0.82,
-    "priorConfidence": "srednia",
-    "priorContext": "Pod koniec marca 2025 r. Rosjanie utrzymywali przyczółki na zachodnim brzegu Oskołu, a Ukraińcy prowadzili lokalne kontrataki pod Kupiańskiem."
+    "priorContext": "Rosjanie przeprawili się przez Oskoł na północ od Kupiańska i utrzymywali przyczółki. Ukraińcy bronili się z trudem na wielu odcinkach."
    }
   ]
  },
@@ -720,17 +720,17 @@
   ]
  },
  "jw-koniec-zapasow-posowieckiego-sprzetu-2023": {
-  "thesis": "Między czerwcem a październikiem 2023 r. zapasy posowieckiego sprzętu dla Ukrainy się wyczerpią i trzeba będzie przejść na sprzęt zachodni.",
+  "thesis": "Zapasy posowieckiego sprzętu dla Ukrainy wyczerpią się mniej więcej między czerwcem a październikiem 2023 r. i trzeba będzie przejść na sprzęt zachodni.",
   "rundy": [
    {
-    "prior": 0.65,
+    "prior": 0.5,
     "priorConfidence": "niska",
-    "priorContext": "W styczniu 2023 r. państwa wschodniej flanki oddały już dużą część posowieckiego sprzętu, a Zachód zaczął obiecywać własne wozy i czołgi."
+    "priorContext": "W styczniu 2023 r. sojusznicy rozstrzygali o czołgach dla Ukrainy. Zapasy poradzieckiego sprzętu i amunicji w państwach wschodniej flanki były już mocno uszczuplone."
    },
    {
-    "prior": 0.82,
-    "priorConfidence": "srednia",
-    "priorContext": "W styczniu 2023 r. państwa wschodniej flanki oddały dużą część sprzętu posowieckiego, a Zachód zaczął obiecywać wozy bojowe i czołgi własnej konstrukcji."
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "W styczniu 2023 r. państwa zachodnie ogłosiły dostawy bojowych wozów piechoty i dyskutowały o czołgach. Zapasy posowieckie u sojuszników mocno stopniały."
    }
   ]
  },
@@ -1185,17 +1185,17 @@
   ]
  },
  "jw-poradziecki-sprzet-wyjdzie-z-uzycia": {
-  "thesis": "Posowieckie MiG-29, Mi-24 oraz zestawy przeciwlotnicze Wega i Newa w ciągu około pięciu lat (do 2028 r.) wyjdą z użycia z braku części zamiennych.",
+  "thesis": "Polskie MiG-29, Mi-24 oraz zestawy przeciwlotnicze Wega i Newa i tak wypadłyby z użycia w ciągu około pięciu lat z braku części zamiennych.",
   "rundy": [
    {
-    "prior": 0.2,
-    "priorConfidence": "srednia",
-    "priorContext": "W styczniu 2023 r. Ukraina i państwa wschodniej flanki używały posowieckiego sprzętu, do którego rosyjskie części były odcięte. Zachód zaczynał przekazywać własne systemy."
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "W styczniu 2023 r. Polska przekazywała Ukrainie posowiecki sprzęt i zamawiała zachodnie oraz koreańskie następstwa. Dostawy części z Rosji ustały."
    },
    {
-    "prior": 0.12,
-    "priorConfidence": "srednia",
-    "priorContext": "W styczniu 2023 r. MiG-29, Mi-24 i posowieckie zestawy przeciwlotnicze nadal służyły w Ukrainie i wielu innych krajach, które szukały części poza Rosją."
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "Na początku 2023 r. Polska zamówiła FA-50 i nowe systemy przeciwlotnicze, a dostawy części z Rosji ustały. Trwała dyskusja o przekazywaniu poradzieckiego sprzętu Ukrainie."
    }
   ]
  },
@@ -3240,17 +3240,17 @@
   ]
  },
  "jws-rosja-nie-jest-w-stanie-wygrac-wojny": {
-  "thesis": "Rosja nie jest w stanie wygrać wojny z Ukrainą wspieraną przez Zachód i jedynie odwleka porażkę.",
+  "thesis": "Rosja nie jest materiałowo w stanie wygrać wojny z Ukrainą wspieraną przez cały Zachód.",
   "rundy": [
    {
-    "prior": 0.5,
-    "priorConfidence": "niska",
-    "priorContext": "Pod koniec maja 2022 r. Rosja po odwrocie spod Kijowa posuwała się powoli w Donbasie. Zachód zwiększał pomoc dla Ukrainy, a opinie o możliwym wyniku wojny były mocno podzielone."
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec maja 2022 r. Rosja po niepowodzeniu pod Kijowem posuwała się powoli w Donbasie, a Zachód zwiększał dostawy broni dla Ukrainy."
    },
    {
-    "prior": 0.6,
+    "prior": 0.7,
     "priorConfidence": "niska",
-    "priorContext": "Pod koniec maja 2022 r. Rosja wycofała się spod Kijowa, ale posuwała się w Donbasie. Zdania co do możliwego wyniku długiej wojny były podzielone."
+    "priorContext": "Pod koniec maja 2022 r. Rosja wycofała się spod Kijowa i powoli posuwała się w Donbasie. Zachód zwiększał dostawy broni i sankcje."
    }
   ]
  },
@@ -3420,17 +3420,17 @@
   ]
  },
  "jws-rosjanie-natra-z-hulajpola-na-orichow": {
-  "thesis": "Po zajęciu Hulajpola Rosjanie będą kontynuować natarcie wzdłuż drogi w kierunku Orichowa.",
+  "thesis": "Rosjanie chcą zająć Hulajpilske i prawdopodobnie będą dalej nacierać drogą z Hulajpola w kierunku Orichowa.",
   "rundy": [
    {
-    "prior": 0.55,
+    "prior": 0.78,
     "priorConfidence": "niska",
-    "priorContext": "W kwietniu 2026 r. po zajęciu Hulajpola Rosjanie działali dalej na zachód, a Ukraińcy kontratakowali na części odcinków zaporoskiego frontu."
+    "priorContext": "Pod koniec kwietnia 2026 r. front na Zaporożu był aktywny, a rejon Hulajpola należał do kierunków rosyjskiego nacisku w stronę Orichowa."
    },
    {
-    "prior": 0.6,
+    "prior": 0.65,
     "priorConfidence": "niska",
-    "priorContext": "Zimą 2025/26 Rosjanie zajęli Hulajpole. Wiosną Ukraińcy kontratakowali na tym kierunku, a natarcie zwolniło."
+    "priorContext": "W kwietniu 2026 r., po zajęciu Hulajpola przez Rosjan, walki toczyły się na zachód od miasta, w obwodzie zaporoskim."
    }
   ]
  },
@@ -3960,17 +3960,17 @@
   ]
  },
  "jws-walki-w-donbasie-do-czerwca-2022": {
-  "thesis": "Walki w Donbasie potrwają co najmniej do czerwca, może nawet do lipca 2022 r.",
+  "thesis": "Ciężkie walki w tym rejonie Donbasu potrwają do czerwca, może nawet do lipca 2022 r.",
   "rundy": [
    {
-    "prior": 0.96,
-    "priorConfidence": "wysoka",
-    "priorContext": "W połowie kwietnia 2022 r. zaczynała się bitwa o Donbas, gdzie Ukraina miała silne umocnienia budowane od lat."
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "W połowie kwietnia 2022 r. Rosja po wycofaniu spod Kijowa przerzucała siły do Donbasu i spodziewano się tam dużej ofensywy."
    },
    {
-    "prior": 0.97,
+    "prior": 0.95,
     "priorConfidence": "wysoka",
-    "priorContext": "W połowie kwietnia 2022 r. spodziewano się dużej rosyjskiej ofensywy w Donbasie. Niektóre doniesienia mówiły, że Kreml chce sukcesu do 9 maja."
+    "priorContext": "W połowie kwietnia 2022 r. Rosja po wycofaniu spod Kijowa przerzucała wojska do Donbasu i spodziewano się wielkiej bitwy."
    }
   ]
  },
@@ -4065,17 +4065,17 @@
   ]
  },
  "jws-wymiana-90-procent-obroncow-azowstalu": {
-  "thesis": "Przynajmniej 90 procent obrońców Azowstalu, którzy się poddali, zostanie w najbliższych tygodniach wymienionych na rosyjskich jeńców.",
+  "thesis": "Prawie pewne, że w następnych tygodniach co najmniej 90 procent obrońców Azowstalu, którzy się poddali, zostanie wymienionych na rosyjskich jeńców, chyba że Rosja nie wywiąże się ze zobowiązań.",
   "rundy": [
    {
-    "prior": 0.03,
+    "prior": 0.02,
     "priorConfidence": "wysoka",
-    "priorContext": "Pod koniec maja 2022 r. obrońcy Azowstalu trafili do niewoli. Ukraina liczyła na wymianę, a rosyjscy politycy i śledczy zapowiadali przesłuchania i sądy, zwłaszcza dla żołnierzy Azowa."
+    "priorContext": "Obrońcy Azowstalu właśnie trafili do rosyjskiej niewoli. Ukraina mówiła o wymianie, a rosyjscy politycy o sądzeniu części jeńców."
    },
    {
     "prior": 0.03,
     "priorConfidence": "wysoka",
-    "priorContext": "Obrońcy Azowstalu poddali się w drugiej połowie maja 2022 r. Ukraina mówiła o przyszłej wymianie, a w Rosji słychać było głosy przeciw i zapowiedzi procesów."
+    "priorContext": "W maju 2022 r. obrońcy Azowstalu poszli do rosyjskiej niewoli, a Ukraina mówiła o przyszłej wymianie. W Rosji jednocześnie zapowiadano śledztwa i procesy części jeńców."
    }
   ]
  },
@@ -4185,17 +4185,17 @@
   ]
  },
  "jws-zniszczona-energetyka-nie-zmusi-do-negocjacji": {
-  "thesis": "Zniszczenie systemu energetycznego nie zmusi Ukrainy ani Zełenskiego do pokoju i negocjacji na rosyjskich warunkach.",
+  "thesis": "Zniszczenie ukraińskiego systemu energetycznego nie zmusi Ukraińców do pokoju ani nie wymusi na Zełenskim negocjacji pokojowych.",
   "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "W lutym 2026 r. Rosja intensywnie atakowała ukraińską energetykę w czasie mrozów, a równolegle toczyły się rozmowy z udziałem USA."
+   },
    {
     "prior": 0.95,
     "priorConfidence": "wysoka",
-    "priorContext": "Na początku lutego 2026 r. rosyjskie uderzenia powodowały w Ukrainie poważne braki prądu i ciepła. Trwały rozmowy z udziałem USA, a Kijów odrzucał kluczowe żądania Rosji."
-   },
-   {
-    "prior": 0.97,
-    "priorConfidence": "wysoka",
-    "priorContext": "Zimą 2026 r. rosyjskie uderzenia spowodowały długie przerwy w prądzie i ogrzewaniu. Trwały rozmowy z udziałem USA, a Kijów odrzucał kluczowe rosyjskie żądania terytorialne."
+    "priorContext": "W lutym 2026 r. rosyjskie ataki pozbawiały Ukraińców prądu i ciepła w czasie silnych mrozów. Toczyły się rozmowy z udziałem USA, ale spór o terytorium pozostawał nierozwiązany."
    }
   ]
  }

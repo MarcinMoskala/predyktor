@@ -359,6 +359,21 @@
    }
   ]
  },
+ "jb-czy-ewentualna-wladza-muzulmanow-w-panstwach-europy-za": {
+  "thesis": "Gdyby za 20–30 lat muzułmanie przejęli władzę w państwach europejskich, realizowaliby raczej politykę narodową tych państw niż ponadnarodową.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "niska",
+    "priorContext": "W 2017 r. po kryzysie migracyjnym dyskutowano o rosnącej roli muzułmanów w Europie, choć stanowili oni kilka procent mieszkańców UE."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "niska",
+    "priorContext": "W 2017 r. muzułmanie byli w państwach Europy wyraźną mniejszością i nie mieli samodzielnej władzy w żadnym dużym państwie zachodnim."
+   }
+  ]
+ },
  "jb-czy-fizyczna-deglobalizacja-okaze-sie-trudna-z-powodu-p": {
   "thesis": "Fizyczna deglobalizacja będzie trudna, bo gospodarki są ściśle powiązane.",
   "rundy": [
@@ -465,17 +480,17 @@
   ]
  },
  "jb-czy-loty-w-poblizu-ziemi-ksiezyca-i-najblizszych-planet": {
-  "thesis": "Loty w pobliżu Ziemi, Księżyca i najbliższych planet jeszcze długo będą polegać na manewrach Hohmanna.",
+  "thesis": "Loty w pobliżu Ziemi, Księżyca i najbliższych planet jeszcze długo będą polegać na manewrach Hohmanna, chyba że powstanie przełomowa technologia napędowa.",
   "rundy": [
    {
-    "prior": 0.88,
-    "priorConfidence": "wysoka",
-    "priorContext": "W maju 2020 r. transfer Hohmanna był podstawowym modelem oszczędnego przejścia między zbliżonymi do kołowych orbitami wokół jednego ciała. Rzeczywiste misje księżycowe i planetarne korzystały także z pokrewnych łuków transferowych z poprawkami na geometrię spotkania i oddziaływanie innych ciał."
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Loty międzyplanetarne opierały się głównie na napędzie chemicznym i trajektoriach oszczędzających paliwo. Napęd jądrowy był na etapie koncepcji."
    },
    {
-    "prior": 0.94,
+    "prior": 0.93,
     "priorConfidence": "srednia",
-    "priorContext": "W 2020 r. misje międzyplanetarne opierały się głównie na napędzie chemicznym i trajektoriach zbliżonych do Hohmanna, czasem z asystami grawitacyjnymi."
+    "priorContext": "W 2020 r. misje międzyplanetarne korzystały głównie z napędu chemicznego. Napęd jądrowy był w fazie badań."
    }
   ]
  },
@@ -540,17 +555,17 @@
   ]
  },
  "jb-czy-niemcy-w-ciagu-roku-lub-dwoch-zmienia-stosunek-do-r": {
-  "thesis": "Jeśli w ciągu roku lub dwóch Niemcy zaostrzą politykę wobec Rosji, zrobią to pod wpływem własnej oceny układu sił, a nie dlatego, że przyznają rację Polsce.",
+  "thesis": "Jeśli w ciągu roku lub dwóch Niemcy zmienią zdanie i zwrócą się przeciw Rosji, to nie dlatego, że Polacy zawsze mieli rację, lecz z powodu układu sił i własnej oceny sytuacji.",
   "rundy": [
    {
-    "prior": 0.85,
-    "priorConfidence": "srednia",
-    "priorContext": "Niemcy popierały sankcje po aneksji Krymu, a zarazem broniły projektu Nord Stream 2 mimo sprzeciwu Warszawy. W kampanii przed wyborami do Bundestagu niemieckie partie różniły się w ocenie gazociągu i stosunków z Moskwą."
+    "prior": 0.88,
+    "priorConfidence": "niska",
+    "priorContext": "W połowie 2021 r. Niemcy kończyły z Rosją budowę Nord Stream 2 i stawiały na dialog mimo sporów o Nawalnego i koncentrację wojsk przy Ukrainie. Zwrot przeciw Rosji nie był powszechnie oczekiwany."
    },
    {
-    "prior": 0.93,
-    "priorConfidence": "srednia",
-    "priorContext": "W lipcu 2021 r. Niemcy broniły Nord Stream 2 i dialogu z Rosją, mimo krytyki Polski."
+    "prior": 0.88,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2021 r. Niemcy broniły Nord Stream 2 i dialogu z Rosją, a Polska od lat przed tym ostrzegała."
    }
   ]
  },
@@ -596,6 +611,21 @@
     "prior": 0.54,
     "priorConfidence": "niska",
     "priorContext": "W dniu wyborów trwały spory o rolę USA w NATO, zaangażowanie na Bliskim Wschodzie i politykę wobec Chin. Zaprzysiężenie przypadało dopiero w styczniu, a dla rozstrzygnięcia tych kwestii nie było jednego terminu."
+   }
+  ]
+ },
+ "jb-czy-o-zwyciestwie-ukraincow-powstanie-mnostwo-ksiazek": {
+  "thesis": "Myślę, że powstanie mnóstwo książek o tym, co zadecydowało o morale i oporze Ukraińców w tej wojnie.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W styczniu 2023 r., prawie rok po inwazji, opór Ukraińców był powszechnie komentowany i ukazywały się pierwsze książki o wojnie."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "Opór Ukraińców zaskoczył wielu obserwatorów i był szeroko komentowany. Pierwsze książki o wojnie już się ukazywały."
    }
   ]
  },
@@ -960,17 +990,17 @@
   ]
  },
  "jb-czy-smiglowce-szturmowe-i-manewr-ogniowy-pozostana-rdze": {
-  "thesis": "Śmigłowce szturmowe i manewr ogniowy pozostaną rdzeniem pola walki przez kilka dekad.",
+  "thesis": "Śmigłowce szturmowe jako ruchomy środek ognia i manewru, obok artylerii, to przyszłość pola walki na najbliższe kilka dekad.",
   "rundy": [
-   {
-    "prior": 0.43,
-    "priorConfidence": "niska",
-    "priorContext": "W 2017 r. śmigłowce dawały wojskom lądowym mobilne wsparcie ogniowe, a armie inwestowały w kolejne wersje tych maszyn. Długi okres służby uzbrojenia przemawiał za jego dalszą obecnością, ale znacznie trudniej było przewidzieć jego miejsce w doktrynie za kilka dekad."
-   },
    {
     "prior": 0.25,
     "priorConfidence": "srednia",
-    "priorContext": "W 2017 r. śmigłowce szturmowe były ważnym elementem armii wielu państw, ale rosła debata o ich przeżywalności wobec obrony przeciwlotniczej i o roli bezzałogowców."
+    "priorContext": "W 2017 r. wiele armii kupowało śmigłowce uderzeniowe, choć dyskutowano o ich podatności na nowoczesną obronę przeciwlotniczą i o rosnącej roli dronów."
+   },
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "W 2017 r. śmigłowce szturmowe były standardowym wyposażeniem dużych armii, a Polska planowała zakup nowych. Drony uzbrojone zyskiwały na znaczeniu."
    }
   ]
  },
@@ -1020,17 +1050,17 @@
   ]
  },
  "jb-czy-spoleczenstwa-francji-niemiec-i-polski-przestana-by": {
-  "thesis": "Społeczeństwa Francji, Niemiec i Polski w pewnym momencie nie zechcą dłużej płacić ceny wsparcia Ukrainy; polskie wytrzyma najdłużej.",
+  "thesis": "Obawiam się, że społeczeństwa Francji, Niemiec i Polski w pewnym momencie nie zechcą dłużej płacić ceny za wspieranie Ukrainy, choć polskie jeszcze wytrzyma.",
   "rundy": [
    {
-    "prior": 0.31,
-    "priorConfidence": "niska",
-    "priorContext": "Przed pierwszą zimą po rozpoczęciu pełnoskalowej inwazji ceny gazu w Europie były bardzo wysokie. Wiosenne badania opinii wskazywały na szerokie poparcie dla pomocy Ukrainie, przy wyraźnych różnicach między krajami i rodzajami wsparcia."
+    "prior": 0.38,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku września 2022 r. Europa szykowała się do trudnej zimy z drogą energią i wysoką inflacją, a w części krajów pojawiały się protesty. Poparcie społeczne dla Ukrainy nadal było wyraźne."
    },
    {
-    "prior": 0.45,
+    "prior": 0.6,
     "priorConfidence": "niska",
-    "priorContext": "We wrześniu 2022 r. Europa zmagała się z kryzysem energetycznym i wysoką inflacją. Poparcie dla Ukrainy pozostawało duże, szczególnie w Polsce, ale dyskutowano o ryzyku zmęczenia społeczeństw."
+    "priorContext": "We wrześniu 2022 r. Europa stała przed kryzysem gazowym i wysoką inflacją. Poparcie społeczne dla pomocy Ukrainie pozostawało znaczne, choć pojawiały się protesty."
    }
   ]
  },
@@ -1125,17 +1155,17 @@
   ]
  },
  "jb-czy-turcja-zawrze-sojusz-z-rosja": {
-  "thesis": "Turcja nie zawrze sojuszu z Rosją; utrzyma równy dystans.",
+  "thesis": "Turcja nie zawrze sojuszu z Rosją, tylko będzie trzymać równy dystans, żeby mieć wszystkie opcje.",
   "rundy": [
    {
-    "prior": 0.71,
-    "priorConfidence": "srednia",
-    "priorContext": "We wrześniu Ankara informowała o zakupie rosyjskiego systemu S-400, pozostając członkiem NATO. W perspektywie kilku lat wiarygodna była polityka wybiórczej współpracy z obiema stronami, choć jej proporcje mogły się zmieniać."
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Turcja zbliżyła się z Rosją, uzgodniła zakup systemu S-400 i rozmowy w sprawie Syrii. Pozostawała członkiem NATO."
    },
    {
     "prior": 0.95,
     "priorConfidence": "wysoka",
-    "priorContext": "We wrześniu 2017 r. Turcja kupowała rosyjskie S-400 i współpracowała z Rosją w sprawie Syrii, pozostając w NATO."
+    "priorContext": "We wrześniu 2017 r. Turcja finalizowała zakup rosyjskich S-400 i współpracowała z Rosją w Syrii, pozostając w NATO. Mówiono o jej oddalaniu się od Zachodu."
    }
   ]
  },
@@ -1335,17 +1365,17 @@
   ]
  },
  "jb-czy-usa-ogranicza-chinom-dostep-do-finansowania-w-dolar": {
-  "thesis": "USA lada moment ograniczą Chinom dostęp do dolarów.",
+  "thesis": "Wydaje się, że Amerykanie lada moment nie będą chcieli dostarczać Chinom dolarów.",
   "rundy": [
    {
-    "prior": 0.04,
+    "prior": 0.05,
     "priorConfidence": "wysoka",
-    "priorContext": "Waszyngton i Pekin negocjowały pierwszą fazę porozumienia handlowego. Najbliższe terminy publicznej dyskusji dotyczyły taryf celnych, podczas gdy restrykcje dolarowe wobec całej dużej gospodarki byłyby krokiem zupełnie innej skali."
+    "priorContext": "Trwała wojna handlowa, ale obie strony negocjowały umowę pierwszej fazy. Handel nadal był bardzo duży, a USA miały z Chinami wysoki deficyt."
    },
    {
-    "prior": 0.04,
+    "prior": 0.03,
     "priorConfidence": "wysoka",
-    "priorContext": "Spór USA z Chinami koncentrował się na cłach, technologiach i warunkach częściowego porozumienia handlowego. Sankcje przeciw pojedynczym podmiotom miały precedensy, lecz nie zapowiedziano powszechnych restrykcji w rozliczeniach dolarowych z Chinami."
+    "priorContext": "W grudniu 2019 r. USA i Chiny negocjowały porozumienie handlowe pierwszej fazy. Pojawiały się pogłoski o ograniczeniach przepływu kapitału, którym administracja zaprzeczała."
    }
   ]
  },
@@ -1390,17 +1420,17 @@
   ]
  },
  "jb-czy-usa-rozlokuja-sily-razace-w-pierwszym-lancuchu-wysp": {
-  "thesis": "USA rozlokują siły rażące w pierwszym łańcuchu wysp przeciwko Chinom.",
+  "thesis": "Wygląda na to, że Amerykanie rozlokują w pierwszym łańcuchu wysp siły rażące przeciwko Chinom.",
   "rundy": [
    {
-    "prior": 0.73,
+    "prior": 0.9,
     "priorConfidence": "srednia",
-    "priorContext": "USA miały już bazy w Japonii. W perspektywie kilku lat istotną zmianą miało być wyposażenie rozproszonych jednostek lądowych w broń zdolną razić okręty, ale publiczna koncepcja nie rozstrzygała jeszcze o miejscach rozmieszczenia."
+    "priorContext": "W 2020 r., po wygaśnięciu traktatu INF, USA mówiły o rozmieszczeniu nowych rakiet w Azji, a piechota morska szykowała się do walki z wysp. Część sojuszników była ostrożna."
    },
    {
-    "prior": 0.7,
+    "prior": 0.9,
     "priorConfidence": "srednia",
-    "priorContext": "USA miały już bazy w Japonii, a ogłoszony w marcu plan Force Design 2030 zakładał zmianę sposobu działania piechoty morskiej na zachodnim Pacyfiku. Publiczne plany wspierały prognozę o nowych zdolnościach uderzeniowych, lecz pozostawiały otwarte ich dokładne lokalizacje."
+    "priorContext": "W 2020 r. Korpus Piechoty Morskiej ogłosił reformę nastawioną na rozproszone jednostki z pociskami przeciwokrętowymi. Po wyjściu z traktatu INF Pentagon mówił o rakietach średniego zasięgu w Azji."
    }
   ]
  },
@@ -1450,17 +1480,17 @@
   ]
  },
  "jb-czy-w-2023-r-dojdzie-do-rozejmu-lub-porozumienia-koncza": {
-  "thesis": "W 2023 r., gdy jedna ze stron uzyska przewagę, Rosja i Ukraina zawrą rozejm, który da obu stronom czas na przegrupowanie i żadnej z nich nie zadowoli.",
+  "thesis": "Gdy któraś ze stron uzyska w 2023 r. przewagę, Rosja i Ukraina zawrą porozumienie lub rozejm, który nikogo nie zadowoli i da tylko odpoczynek, chyba że Ukraina zdecydowanie wygra.",
   "rundy": [
    {
-    "prior": 0.24,
-    "priorConfidence": "srednia",
-    "priorContext": "W styczniu 2023 r. Rosja korzystała z przeprowadzonej mobilizacji, a zachodni partnerzy Ukrainy ogłosili dostawy nowoczesnych czołgów. Nawet przy zmianie sytuacji na froncie stanowiska stron w sprawie zajętych terytoriów pozostawiały mało miejsca na porozumienie w tym samym roku."
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "W styczniu 2023 r. Zachód decydował o dostawach czołgów dla Ukrainy, a Rosja po mobilizacji nacierała pod Bachmutem. Rozmów pokojowych nie prowadzono."
    },
    {
-    "prior": 0.24,
-    "priorConfidence": "srednia",
-    "priorContext": "W styczniu 2023 r. Rosja rościła sobie prawa do czterech ukraińskich obwodów, a Kijów domagał się wycofania wojsk. Zapowiedzi zachodnich dostaw czołgów wzmacniały oczekiwanie dalszych działań wojennych, nawet jeśli zmiana sytuacji na froncie mogła otworzyć drogę do rozmów."
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "W styczniu 2023 r. Zachód zapowiadał dostawy czołgów dla Ukrainy, a obie strony szykowały ofensywy. Rozmowy pokojowe były zamrożone od wiosny 2022 r."
    }
   ]
  },
@@ -1490,17 +1520,17 @@
   ]
  },
  "jb-czy-w-drodze-do-nowego-ladu-narosna-napiecia-podobne-do": {
-  "thesis": "W trakcie rywalizacji o przyszły ład światowy dojdzie do kolejnych napięć podobnych do tych, które w 2017 r. było widać w Ukrainie.",
+  "thesis": "W drodze do rozstrzygnięcia konfrontacji o ład światowy będą kolejne napięcia, takie jak te, które już widać na Ukrainie.",
   "rundy": [
    {
-    "prior": 0.84,
-    "priorConfidence": "srednia",
-    "priorContext": "Wiosną 2017 r. w Donbasie utrzymywały się walki mimo porozumień mińskich. W Syrii mocarstwa wspierały różne strony, a na Morzu Południowochińskim trwały spory o kontrolę nad wyspami. Prognoza kolejnych napięć w perspektywie wieloletniej nie wymagała wskazania konkretnego miejsca."
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2017 r. trwał konflikt w Donbasie, rosły napięcia z Rosją i Chinami, a nowa administracja USA zapowiadała twardszą politykę handlową."
    },
    {
-    "prior": 0.96,
+    "prior": 0.97,
     "priorConfidence": "wysoka",
-    "priorContext": "W 2017 r. trwał konflikt w Donbasie, a napięcia wokół Korei Północnej i Morza Południowochińskiego były wysokie."
+    "priorContext": "W 2017 r. trwała wojna w Donbasie i sankcje wobec Rosji, a w Azji rosły napięcia wokół Korei Północnej i Morza Południowochińskiego."
    }
   ]
  },
@@ -1760,17 +1790,17 @@
   ]
  },
  "jb-czy-zachodniej-amunicji-zacznie-brakowac-jesli-wojna-na": {
-  "thesis": "Jeśli wojna na Ukrainie potrwa jeszcze 3-4 lata, zachodniej amunicji zacznie brakować.",
+  "thesis": "Zachodniej amunicji zaraz zacznie brakować, jeśli Rosjanie będą prowadzić wojnę jeszcze 3–4 lata, a na to wygląda.",
   "rundy": [
    {
-    "prior": 0.76,
+    "prior": 0.93,
     "priorConfidence": "srednia",
-    "priorContext": "W listopadzie 2022 r. dostawy dla Ukrainy obciążały już zapasy części zachodnich typów amunicji, szczególnie artyleryjskiej. Przy dalszych latach intensywnych walk utrzymanie dostaw wymagało zwiększenia produkcji na skalę wykraczającą poza pokojowe zamówienia."
+    "priorContext": "Zachodnie rządy i NATO otwarcie mówiły o kurczących się zapasach amunicji artyleryjskiej i zbyt małych mocach produkcyjnych."
    },
    {
-    "prior": 0.8,
+    "prior": 0.85,
     "priorConfidence": "srednia",
-    "priorContext": "Jesienią 2022 r. państwa wspierające Ukrainę publicznie omawiały kurczenie się zapasów i konieczność zwiększenia produkcji amunicji. Przy dalszej wojnie znaczenie miały zarówno tempo walk, jak i czas potrzebny na uruchomienie dodatkowych dostaw."
+    "priorContext": "Jesienią 2022 r. media i NATO alarmowały o kurczących się zapasach amunicji artyleryjskiej. Producenci dopiero zapowiadali rozbudowę mocy."
    }
   ]
  },
@@ -1860,17 +1890,17 @@
   ]
  },
  "jb-gaz-rosja-nacisk-2022": {
-  "thesis": "W 2022 r. Rosja użyje gazu jako środka nacisku na Europę i zarobi na wysokich cenach.",
+  "thesis": "W 2022 r. Europę czeka rozgrywka gazowa z Rosją.",
   "rundy": [
    {
-    "prior": 0.75,
-    "priorConfidence": "srednia",
-    "priorContext": "Pod koniec grudnia ceny gazu w Europie były wyjątkowo wysokie, a wielkość dodatkowych dostaw Gazpromu budziła spory. Certyfikacja Nord Stream 2 pozostawała zawieszona, co nadawało decyzjom eksportowym również wymiar polityczny."
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2021 r. ceny gazu w Europie biły rekordy, Gazprom ograniczał dodatkowe dostawy, a certyfikacja Nord Stream 2 stała w miejscu."
    },
    {
-    "prior": 0.74,
-    "priorConfidence": "srednia",
-    "priorContext": "Pod koniec grudnia 2021 r. Europa miała za sobą gwałtowny wzrost cen gazu. Trwał spór o wielkość dodatkowych dostaw Gazpromu i certyfikację Nord Stream 2, a zależność od rosyjskiego gazu trudno było szybko zmniejszyć."
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2021 r. Europa miała rekordowe ceny gazu i niskie zapasy, Gazprom nie zwiększał dostaw, a Rosja gromadziła wojska przy Ukrainie."
    }
   ]
  },
@@ -1890,17 +1920,17 @@
   ]
  },
  "jb-granica-bialorus-eskalacja": {
-  "thesis": "Napięcie na granicy polsko-białoruskiej będzie eskalować, być może do strzałów.",
+  "thesis": "Bez aktywnego odstraszania przeciwnika na jego własnym terenie kryzys na granicy z Białorusią będzie tylko eskalował; to dopiero początek.",
   "rundy": [
    {
-    "prior": 0.45,
-    "priorConfidence": "niska",
-    "priorContext": "Po szturmach na granicę w okolicach Kuźnicy w listopadzie 2021 r. liczba prób jej przekroczenia spadła, a Polska rozpoczęła budowę stalowej zapory. Zarazem na Białorusi trwały wielkie ćwiczenia z udziałem wojsk rosyjskich i obawiano się ataku na Ukrainę, więc nowe prowokacje na granicy uważano za możliwe, ale starcie zbrojne z Polską za mało prawdopodobne."
+    "prior": 0.28,
+    "priorConfidence": "srednia",
+    "priorContext": "W połowie listopada 2021 r. pod Kuźnicą dochodziło do starć, a tysiące migrantów koczowały przy granicy. UE szykowała sankcje i naciskała na przewoźników, a Angela Merkel rozmawiała z Łukaszenką."
    },
    {
-    "prior": 0.45,
-    "priorConfidence": "niska",
-    "priorContext": "Po szturmach na granicę w listopadzie 2021 roku, między innymi w Kuźnicy, liczba prób przekroczenia zimą wyraźnie spadła, a Polska zaczęła budować stalową zaporę. Kryzys nie był jednak zakończony, a na Białorusi trwały duże ćwiczenia z udziałem wojsk rosyjskich i Zachód ostrzegał przed atakiem na Ukrainę. Nie było jasne, czy na samej granicy polsko-białoruskiej napięcie znów wzrośnie."
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "W listopadzie 2021 r. przy przejściu w Kuźnicy koczowały tłumy migrantów i dochodziło do starć. UE naciskała na przewoźników, a Merkel rozmawiała telefonicznie z Łukaszenką."
    }
   ]
  },
@@ -1919,18 +1949,33 @@
    }
   ]
  },
- "jb-konflikt-mocarstw-narasta": {
-  "thesis": "Rośnie rywalizacja mocarstw i konflikt między nimi staje się coraz bardziej realny.",
+ "jb-kapitalizm-finansowy-napiecie": {
+  "thesis": "Zachodni kapitalizm finansowy doprowadzi do gigantycznych napięć i buntu peryferii świata.",
   "rundy": [
    {
-    "prior": 0.79,
-    "priorConfidence": "srednia",
-    "priorContext": "Trwał konflikt handlowy USA z Chinami, a Morze Południowochińskie pozostawało obszarem sporów. W Europie po aneksji Krymu wzrosło znaczenie odstraszania, a w sierpniu 2019 r. przestał obowiązywać układ INF."
+    "prior": 0.22,
+    "priorConfidence": "niska",
+    "priorContext": "W kwietniu 2023 r. wiele państw rozwijających się miało kłopoty z długiem po wzroście stóp, a część globalnego Południa nie przyłączyła się do sankcji na Rosję."
+   },
+   {
+    "prior": 0.25,
+    "priorConfidence": "niska",
+    "priorContext": "W 2023 r. wiele krajów rozwijających się miało kłopoty z długiem po wzroście stóp procentowych. Dyskutowano o rosnącej asertywności Globalnego Południa i rozszerzeniu BRICS."
+   }
+  ]
+ },
+ "jb-konflikt-mocarstw-narasta": {
+  "thesis": "Nadchodzą czasy siłowania się mocarstw, a konflikt między nimi staje się coraz bardziej realny.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trwała wojna handlowa USA z Chinami, a relacje z Rosją były złe. Powszechnie mówiono o powrocie rywalizacji mocarstw."
    },
    {
     "prior": 0.93,
     "priorConfidence": "wysoka",
-    "priorContext": "Jesienią 2019 r. trwała wojna handlowa USA z Chinami, wygasł traktat INF, a amerykańskie strategie mówiły otwarcie o rywalizacji wielkich mocarstw."
+    "priorContext": "W 2019 r. trwała wojna handlowa USA z Chinami, wygasł traktat INF, a strategia USA mówiła o powrocie rywalizacji mocarstw."
    }
   ]
  },
@@ -2010,32 +2055,32 @@
   ]
  },
  "jb-ksiezyc-baza-wypadowa": {
-  "thesis": "Księżyc i okolice (punkty libracyjne) posłużą jako baza wypadowa do dalszych lotów w Układzie Słonecznym.",
+  "thesis": "Z Księżyca i jego okolic, m.in. punktów libracyjnych, będzie się po części latać dalej w kosmos.",
   "rundy": [
    {
-    "prior": 0.37,
+    "prior": 0.5,
     "priorConfidence": "niska",
-    "priorContext": "Na horyzoncie kilku dekad istniał oficjalny program budowy infrastruktury okołoksiężycowej, wsparty porozumieniami z partnerami. Wybór miejsca rozpoczęcia dalszej wyprawy zależał od przyszłego finansowania i projektu samej misji."
+    "priorContext": "Program Artemis zakładał stację Gateway na orbicie wokół Księżyca i mówiono o niej jako etapie przed Marsem. Stałej bazy jeszcze nie było."
    },
    {
-    "prior": 0.3,
+    "prior": 0.5,
     "priorConfidence": "niska",
-    "priorContext": "W listopadzie 2020 r. NASA rozwijała program Artemis i stację przy Księżycu, a Chiny realizowały misje księżycowe."
+    "priorContext": "W 2020 r. NASA rozwijała program Artemis ze stacją Gateway na orbicie Księżyca, a Chiny prowadziły własne misje księżycowe."
    }
   ]
  },
  "jb-migracja-ze-wschodu-2022": {
-  "thesis": "W 2022 r. do Polski napłynie więcej obywateli Ukrainy i Białorusi niż rok wcześniej, co wesprze polską gospodarkę.",
+  "thesis": "W 2022 r. do Polski napłynie więcej obywateli Ukrainy i Białorusi, co wesprze polską gospodarkę.",
   "rundy": [
    {
-    "prior": 0.67,
+    "prior": 0.93,
     "priorConfidence": "srednia",
-    "priorContext": "Ukraińcy stanowili najliczniejszą grupę cudzoziemców na polskim rynku pracy, rosła też obecność pracowników z Białorusi. Popyt na pracę sprzyjał dalszemu napływowi i zatrudnieniu, choć skala oraz charakter migracji zależały od sytuacji po obu stronach granicy."
+    "priorContext": "Pod koniec 2021 r. wielu Ukraińców i Białorusinów pracowało w Polsce, gdzie brakowało rąk do pracy. Rosja gromadziła wojska przy Ukrainie, a na Białorusi trwały represje."
    },
    {
-    "prior": 0.69,
+    "prior": 0.96,
     "priorConfidence": "srednia",
-    "priorContext": "Pod koniec 2021 r. polscy pracodawcy sygnalizowali braki kadrowe, a obywatele Ukrainy stanowili największą grupę cudzoziemców pracujących w Polsce. Migracji sprzyjały istniejące sieci rodzinne i zawodowe, choć kierunek zmian rok do roku zależał też od możliwości przekraczania granicy."
+    "priorContext": "Pod koniec 2021 r. liczba pracujących w Polsce cudzoziemców rosła, a Rosja gromadziła wojska przy Ukrainie."
    }
   ]
  },
@@ -2055,32 +2100,32 @@
   ]
  },
  "jb-nawozy-zywnosc-kryzys-gazowy": {
-  "thesis": "Wysokie ceny gazu ograniczą produkcję nawozów w Europie i wywołają niedobory żywności w Europie.",
+  "thesis": "Wysokie ceny gazu spowodują problemy z produkcją nawozów, a w efekcie niedobory żywności w Europie.",
   "rundy": [
    {
-    "prior": 0.16,
-    "priorConfidence": "srednia",
-    "priorContext": "Europejski kryzys gazowy podnosił koszty rolnictwa jeszcze przed sezonem wiosennym. Ograniczenia produkcji nawozów były już widoczne, natomiast przełożenie ich na dostępność żywności zależało od długości kryzysu, zakupów rolników i możliwości importu."
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rekordowe ceny gazu skłoniły część europejskich producentów nawozów do ograniczeń. Unia była dużym producentem i eksporterem żywności."
    },
    {
-    "prior": 0.15,
-    "priorConfidence": "srednia",
-    "priorContext": "Na początku 2022 r. ceny gazu były rekordowe i część fabryk nawozów ograniczała produkcję, ale sklepy w UE były zaopatrzone."
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2022 r. drogi gaz skłonił część europejskich producentów do ograniczenia produkcji nawozów, a ceny żywności rosły. UE pozostawała samowystarczalna w większości podstawowych produktów."
    }
   ]
  },
  "jb-niemcy-kontynentalizm": {
-  "thesis": "Niemcy po Brexicie będą prowadzić coraz bardziej kontynentalną, własną politykę i zwiększą dominację w Europie.",
+  "thesis": "Po Brexicie Niemcy będą prowadzić coraz bardziej kontynentalną, własną politykę i szybciej zdominują Europę.",
   "rundy": [
    {
-    "prior": 0.64,
-    "priorConfidence": "srednia",
-    "priorContext": "David Cameron zapowiedział referendum w sprawie członkostwa po renegocjacji warunków, jeśli konserwatyści wygrają kolejne wybory. Niemcy już odgrywały centralną rolę w zarządzaniu kryzysem strefy euro, a ewentualne wyjście Brytyjczyków zmieniałoby układ sił w Unii."
+    "prior": 0.35,
+    "priorConfidence": "niska",
+    "priorContext": "W 2013 r. Cameron zapowiadał referendum o członkostwie w UE, a Niemcy były najsilniejszym państwem w kryzysie strefy euro."
    },
    {
-    "prior": 0.4,
+    "prior": 0.2,
     "priorConfidence": "niska",
-    "priorContext": "W 2013 r. w czasie kryzysu strefy euro Niemcy miały silną pozycję, a w Wielkiej Brytanii zapowiadano referendum o członkostwie."
+    "priorContext": "W listopadzie 2013 r. Niemcy były najsilniejszym państwem strefy euro, a Cameron zapowiedział referendum po 2015 r. Obawiano się, że wyjście Londynu zmieni równowagę w Unii."
    }
   ]
  },
@@ -2100,17 +2145,17 @@
   ]
  },
  "jb-nowy-lad-multipolarny": {
-  "thesis": "Świat wchodzi w okres chaosu i budowy wielobiegunowego ładu bez dominacji USA; wykuwanie nowego ładu potrwa ok. 20 lat.",
+  "thesis": "Nowy ład światowy będzie się wykuwał, co potrwa pewnie około 20 lat.",
   "rundy": [
-   {
-    "prior": 0.38,
-    "priorConfidence": "niska",
-    "priorContext": "Chiny były drugą gospodarką świata i zwiększały obecność na Morzu Południowochińskim. Rosja interweniowała w Syrii, lecz żadne z tych państw nie dysponowało porównywalną z amerykańską siecią sojuszy. Tempo takich zmian było szczególnie trudne do oszacowania w perspektywie dwóch dekad."
-   },
    {
     "prior": 0.75,
     "priorConfidence": "niska",
-    "priorContext": "W listopadzie 2016 r. rosły napięcia z Rosją i Chinami, a o końcu jednobiegunowego świata mówiono coraz częściej."
+    "priorContext": "Jesienią 2016 r. szeroko dyskutowano o słabnięciu porządku opartego na przewadze USA, rosnącej pozycji Chin i napięciach w Azji."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "niska",
+    "priorContext": "W 2016 r., po aneksji Krymu i brexicie, przy rosnącej sile Chin szeroko dyskutowano o kryzysie porządku liberalnego."
    }
   ]
  },
@@ -2175,17 +2220,17 @@
   ]
  },
  "jb-polska-porzuci-powsciagliwosc": {
-  "thesis": "Polska porzuci dotychczasową powściągliwość w polityce wschodniej i przyjmie postawę rewizjonistyczną, która zaskoczy zachodnie elity.",
+  "thesis": "Polska przyjmie rewizjonistyczną postawę w polityce wschodniej, porzucając powściągliwość z ostatnich 30 lat, co będzie szokiem dla zachodnich elit.",
   "rundy": [
    {
-    "prior": 0.19,
-    "priorConfidence": "niska",
-    "priorContext": "W sierpniu 2020 r. Warszawa wspierała białoruskie społeczeństwo obywatelskie i zabiegała o reakcję europejską na kryzys wyborczy. Polska wcześniej współtworzyła Partnerstwo Wschodnie i popierała Ukrainę, więc większa aktywność sama w sobie nie oznaczała zerwania z dotychczasową linią."
+    "prior": 0.04,
+    "priorConfidence": "srednia",
+    "priorContext": "Po wyborach na Białorusi Polska wspierała protestujących w ramach polityki unijnej. Żadna z głównych partii nie postulowała rewizji porządku na wschodzie."
    },
    {
-    "prior": 0.08,
-    "priorConfidence": "srednia",
-    "priorContext": "W sierpniu 2020 r. wobec protestów na Białorusi Polska wspierała opozycję, działając głównie przez UE i dyplomację."
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2020 r. po wyborach na Białorusi wybuchły masowe protesty, a Polska wspierała opozycję politycznie. Żadna główna siła nie postulowała zmiany granic ani użycia siły."
    }
   ]
  },
@@ -2205,32 +2250,47 @@
   ]
  },
  "jb-polska-spor-z-francja-niemcami-wschod": {
-  "thesis": "Brak jedności UE wobec Wschodu pchnie Polskę do konfrontacji z polityką Francji lub Niemiec.",
+  "thesis": "Jeśli Francja i Niemcy nie zechcą uwzględnić interesu państw leżących między nimi a Rosją albo będą chciały dogadać się z Rosją, brak jedności UE wobec Wschodu pchnie Polskę do konfrontacji z ich polityką.",
   "rundy": [
    {
-    "prior": 0.73,
-    "priorConfidence": "srednia",
-    "priorContext": "Polska od dawna krytykowała wspierany przez Berlin gazociąg Nord Stream 2 i sceptycznie traktowała francuskie próby zbliżenia z Moskwą. Protesty na Białorusi po sierpniowych wyborach stawiały przed UE kolejną decyzję o wspólnej reakcji."
+    "prior": 0.72,
+    "priorConfidence": "niska",
+    "priorContext": "W sierpniu 2020 r. trwały protesty na Białorusi, Francja szukała nowego otwarcia z Rosją, a Niemcy budowały Nord Stream 2. Polska krytykowała obie te linie."
    },
    {
-    "prior": 0.66,
-    "priorConfidence": "srednia",
-    "priorContext": "W sierpniu 2020 r. po wyborach na Białorusi trwały protesty i represje, a rządy UE dyskutowały nad odpowiedzią. W polityce wobec Rosji i wschodnich sąsiadów istniały precedensy zarówno otwartych sporów Warszawy z Berlinem, jak i wspólnych sankcji."
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "W 2020 r. Polska ostro sprzeciwiała się Nord Stream 2, a Francja proponowała nowe otwarcie w rozmowach z Rosją. Stosunki Warszawy z Berlinem były napięte."
+   }
+  ]
+ },
+ "jb-polska-szansa-po-zwyciestwie-ukrainy": {
+  "thesis": "Jeśli Ukraina wygra, a Rosja zostanie wypchnięta z Europy, Polska dostanie ogromne szanse rozwojowe.",
+  "rundy": [
+   {
+    "prior": 0.65,
+    "priorConfidence": "niska",
+    "priorContext": "W kwietniu 2022 r. Rosja wycofała się spod Kijowa i rozpoczynała ofensywę w Donbasie. Dyskutowano o możliwym zwycięstwie Ukrainy i jej odbudowie."
+   },
+   {
+    "prior": 0.65,
+    "priorConfidence": "niska",
+    "priorContext": "W kwietniu 2022 r. Rosja wycofała się spod Kijowa i przeniosła ciężar walk na Donbas. W Polsce dyskutowano o skutkach możliwej porażki Rosji i o odbudowie Ukrainy."
    }
   ]
  },
  "jb-polska-ukraina-sojusz": {
-  "thesis": "Polska i Ukraina prawdopodobnie zawrą sojusz obronny.",
+  "thesis": "Prawdopodobnie skończy się to sojuszem Polski z Ukrainą, bo oba państwa będą równoważyć Rosję.",
   "rundy": [
    {
-    "prior": 0.13,
+    "prior": 0.2,
     "priorConfidence": "srednia",
-    "priorContext": "Polska wspierała integralność terytorialną Ukrainy i jej aspiracje do NATO. Oba państwa miały już kanały współpracy wojskowej, a polskie gwarancje bezpieczeństwa opierały się na członkostwie w Sojuszu Północnoatlantyckim."
+    "priorContext": "Na początku 2020 r. relacje Warszawy i Kijowa poprawiały się po sporach historycznych, ale o formalnym sojuszu obronnym obu państw nie prowadzono rozmów."
    },
    {
-    "prior": 0.08,
-    "priorConfidence": "srednia",
-    "priorContext": "W styczniu 2020 r. Polska i Ukraina współpracowały wojskowo w ograniczonym zakresie, a w Donbasie trwał konflikt."
+    "prior": 0.2,
+    "priorConfidence": "niska",
+    "priorContext": "Na początku 2020 r. Ukraina walczyła w Donbasie i nie była w NATO. Polska wspierała ją politycznie, ale stosunki obciążały spory historyczne."
    }
   ]
  },
@@ -2246,6 +2306,36 @@
     "prior": 0.65,
     "priorConfidence": "niska",
     "priorContext": "W 2020 r. USA coraz mocniej skupiały się na Chinach, a jednocześnie utrzymywały i wzmacniały obecność wojskową w Polsce w ramach nowej umowy."
+   }
+  ]
+ },
+ "jb-proliferacja-po-rozpadzie-ladu": {
+  "thesis": "W razie dalszego rozpadu ładu z dominacją USA pojawi się w regionach świata pokusa rozprzestrzeniania broni jądrowej.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "Upadł traktat INF, Korea Północna miała broń jądrową, Iran odchodził od ograniczeń porozumienia, a w części państw dyskutowano o własnym odstraszaniu."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2019 r. upadł traktat INF, rozmowy z Koreą Północną utknęły, a Iran przekraczał limity porozumienia nuklearnego."
+   }
+  ]
+ },
+ "jb-rosja-nacisk-na-polske-po-ukrainie": {
+  "thesis": "Jeśli wojna zakończy się podporządkowaniem Ukrainy Rosji, Moskwa wykorzysta umocnioną pozycję do wywierania wojskowej i politycznej presji na Polskę.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2022 r. wojna trwała, a Ukraina rozpoczynała kontrofensywę. Rosja wcześniej żądała wycofania sił NATO z państw przyjętych po 1997 r. i wrogo odnosiła się do Polski."
+   },
+   {
+    "prior": 0.91,
+    "priorConfidence": "srednia",
+    "priorContext": "We wrześniu 2022 r. trwała wojna na Ukrainie, a relacje Rosji z Polską były skrajnie wrogie. Władze polskie ostrzegały, że porażka Ukrainy zagroziłaby regionowi."
    }
   ]
  },
@@ -2265,47 +2355,47 @@
   ]
  },
  "jb-rosja-slaba-relatywnie": {
-  "thesis": "Rosja nie osiągnie potencjału porównywalnego z Chinami w najbliższych dekadach.",
+  "thesis": "Rosja w najbliższych dekadach nie stanie się mocarstwem w Azji ani nie dorówna Chinom potencjałem.",
   "rundy": [
    {
-    "prior": 0.94,
+    "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "Chiny były drugą gospodarką świata według nominalnego PKB. Rosyjski eksport opierał się na surowcach, a spadek cen ropy i zachodnie sankcje pogarszały perspektywy inwestycyjne kraju."
+    "priorContext": "W 2014 r. chińska gospodarka była kilkakrotnie większa od rosyjskiej. Rosja odczuwała sankcje i spadek cen ropy."
    },
    {
-    "prior": 0.97,
+    "prior": 0.99,
     "priorConfidence": "wysoka",
-    "priorContext": "W listopadzie 2014 r. gospodarka Chin była kilka razy większa od rosyjskiej, która cierpiała z powodu sankcji i taniejącej ropy."
+    "priorContext": "W 2014 r. gospodarka Chin była kilkakrotnie większa od rosyjskiej, a Rosja po aneksji Krymu znalazła się pod sankcjami."
    }
   ]
  },
  "jb-rosja-test-nato-ponizej-art5": {
-  "thesis": "Rosja będzie sprawdzać reakcję NATO na wschodniej flance działaniami poniżej progu art. 5, a Chiny będą w podobny sposób testować amerykańskie gwarancje bezpieczeństwa w Azji.",
+  "thesis": "Jeśli rozpad dotychczasowego ładu światowego będzie postępować, siła USA będzie testowana, a Rosja tym bardziej będzie sięgać po wojny o ograniczonym zasięgu terytorialnym i ograniczonej eskalacji.",
   "rundy": [
    {
-    "prior": 0.79,
-    "priorConfidence": "srednia",
-    "priorContext": "NATO rozmieściło wielonarodowe grupy bojowe na wschodniej flance i publicznie omawiało zagrożenia hybrydowe. W Azji Chiny wykorzystywały straż przybrzeżną do wywierania presji w sporach morskich, także z państwami objętymi amerykańskimi gwarancjami."
+    "prior": 0.7,
+    "priorConfidence": "niska",
+    "priorContext": "Pod koniec 2019 r. Rosja miała za sobą wojnę z Gruzją, aneksję Krymu i interwencję w Syrii. Mówiono o słabnięciu ładu międzynarodowego i niepewności co do zaangażowania USA."
    },
    {
-    "prior": 0.83,
-    "priorConfidence": "srednia",
-    "priorContext": "Na wschodniej flance NATO dochodziło do incydentów lotniczych, a państwa bałtyckie informowały o presji informacyjnej. W Azji chińska straż przybrzeżna działała na spornych wodach, między innymi w sąsiedztwie wysp administrowanych przez Japonię."
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "Rosja miała za sobą interwencje w Gruzji, na Ukrainie i w Syrii. Dyskutowano o słabnięciu ładu pod przewodnictwem USA."
    }
   ]
  },
  "jb-rosja-ukraina-inwazja-2022": {
-  "thesis": "Rosja może dokonać pełnoskalowej inwazji na Ukrainę zimą 2021/2022, a rozstrzygnięcie ma nastąpić najpóźniej do wiosny.",
+  "thesis": "Rosjanie mogą próbować dokończyć to, co zaczęli w 2014 r., a sprawę zgromadzonych przy Ukrainie wojsk muszą rozstrzygnąć najpóźniej do wiosny 2022 r.",
   "rundy": [
    {
-    "prior": 0.21,
-    "priorConfidence": "srednia",
-    "priorContext": "Od 2014 r. trwały walki w Donbasie, lecz przez siedem lat Moskwa utrzymywała zaangażowanie poniżej progu jawnej wojny na pełną skalę. W listopadzie ruchy wojsk ponownie budziły alarm, a intencje Kremla i zimowy termin pozostawały niepewne."
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "W listopadzie 2021 r. Rosja po raz drugi w tym roku koncentrowała wojska przy Ukrainie. Zachód ostrzegał, a opinie o zamiarach Kremla były podzielone."
    },
    {
-    "prior": 0.55,
-    "priorConfidence": "srednia",
-    "priorContext": "W listopadzie 2021 r. amerykański wywiad alarmował o koncentracji rosyjskich wojsk, a wielu analityków traktowało ją jako element nacisku."
+    "prior": 0.7,
+    "priorConfidence": "niska",
+    "priorContext": "W listopadzie 2021 r. Rosja ponownie gromadziła wojska przy granicy z Ukrainą, a USA ostrzegały sojuszników przed możliwym atakiem. Wielu ekspertów uważało to za formę nacisku."
    }
   ]
  },
@@ -2355,32 +2445,32 @@
   ]
  },
  "jb-stale-sily-usa-polska": {
-  "thesis": "W ówczesnych warunkach USA nie zgodzą się na postulowane rozmieszczenie w Polsce dwóch ciężkich brygad, a Polsce grozi niepowodzenie na szczycie NATO w Warszawie.",
+  "thesis": "W ówczesnych warunkach (cięcia w Pentagonie, zwrot USA ku Pacyfikowi) sprowadzenie do Polski dwóch ciężkich brygad amerykańskich jest nierealne, bo Amerykanie nie będą chcieli tego zrobić.",
   "rundy": [
    {
-    "prior": 0.79,
-    "priorConfidence": "srednia",
-    "priorContext": "We wrześniu 2014 r. sojusz uzgodnił plan zwiększenia gotowości. Brak zgody USA na szybkie rozmieszczenie dwóch brygad był prawdopodobny, a ryzyko porażki politycznej na kolejnym szczycie zależało od tego, jakie rozwiązania Polska uzna za sukces."
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2014 r., po szczycie w Newport, NATO stawiało na rotacyjną obecność i siły szybkiego reagowania. Stałych dużych baz na wschodniej flance nie planowano."
    },
    {
-    "prior": 0.77,
+    "prior": 0.93,
     "priorConfidence": "srednia",
-    "priorContext": "Po aneksji Krymu sojusznicy przyjęli w Walii plan podniesienia gotowości NATO. Nie było amerykańskiej deklaracji rozmieszczenia w Polsce dwóch ciężkich brygad, a do warszawskiego szczytu pozostawał czas na negocjacje."
+    "priorContext": "We wrześniu 2014 r. po szczycie NATO w Newport Sojusz postawił na rotacyjną obecność i siły szybkiego reagowania. Polska zabiegała o trwałe bazy, a Pentagon mierzył się z cięciami."
    }
   ]
  },
  "jb-starship-tani-transport": {
-  "thesis": "Starship zapewni tani, wielorazowy transport na orbitę i zmieni gospodarkę/pole walki.",
+  "thesis": "Jeśli projekt Starship się uda, będzie rewolucją na miarę portugalskiej karaweli: tani transport na orbitę zmieni gospodarkę i pole walki.",
   "rundy": [
    {
-    "prior": 0.6,
+    "prior": 0.7,
     "priorConfidence": "niska",
-    "priorContext": "W grudniu 2020 r. prototyp Starship SN8 wykonał lot na kilkanaście kilometrów zakończony rozbiciem przy lądowaniu. Rakieta nie była jeszcze na orbicie."
+    "priorContext": "SpaceX testowało prototypy Starshipa, który miał być w pełni wielokrotnego użytku. Rakieta nie wykonała jeszcze lotu orbitalnego."
    },
    {
-    "prior": 0.45,
+    "prior": 0.8,
     "priorConfidence": "niska",
-    "priorContext": "Pod koniec 2020 roku prototyp Starshipa wykonał pierwszy lot na większą wysokość, zakończony rozbiciem przy lądowaniu. SpaceX rutynowo odzyskiwała już pierwsze stopnie Falcona 9, ale Starship był dopiero na wczesnym etapie."
+    "priorContext": "Pod koniec 2020 r. prototyp Starshipa wykonał pierwszy wysoki lot zakończony eksplozją przy lądowaniu. Falcon 9 już obniżył koszty dzięki odzyskiwaniu stopni."
    }
   ]
  },
@@ -2429,18 +2519,33 @@
    }
   ]
  },
- "jb-ukraina-odzyska-terytoria": {
-  "thesis": "Ukraina nie odzyska Krymu i Donbasu bez implozji Rosji.",
+ "jb-ukraina-dzialania-wobec-bialorusi": {
+  "thesis": "Jeśli Ukraina nie przegra wojny, będzie chciała wojskowo rozstrzygnąć sprawę Białorusi, posługując się m.in. pułkiem Kalinowskiego.",
   "rundy": [
    {
-    "prior": 0.83,
+    "prior": 0.05,
     "priorConfidence": "srednia",
-    "priorContext": "Przy założeniu utrzymania władzy centralnej w Rosji odzyskanie przez Ukrainę obu terytoriów w toku tej wojny wydawało się trudne. Pozostawały możliwe zarówno porażka wojskowa Rosji bez rozpadu państwa, jak i ustępstwa w negocjacjach."
+    "priorContext": "W grudniu 2022 r. Ukraina obawiała się ponownego uderzenia z terytorium Białorusi i umacniała północną granicę, unikając prowokowania Mińska."
    },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2022 r. Ukraina po udanych ofensywach pod Charkowem i Chersoniem obawiała się nowego uderzenia z Białorusi. Kijów nie zapowiadał działań zbrojnych przeciwko temu państwu."
+   }
+  ]
+ },
+ "jb-ukraina-odzyska-terytoria": {
+  "thesis": "Bez implozji Rosji Ukraińcy raczej nie odzyskają Krymu i Donbasu.",
+  "rundy": [
    {
     "prior": 0.93,
     "priorConfidence": "srednia",
-    "priorContext": "Na początku września 2022 r. Ukraina rozpoczynała kontrofensywę pod Chersoniem, a Rosja kontrolowała Krym i znaczną część Donbasu."
+    "priorContext": "Na początku września 2022 r. Ukraina rozpoczynała kontrofensywę pod Chersoniem. Krym i część Donbasu były pod kontrolą Rosji od 2014 r."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku września 2022 r. Ukraina rozpoczęła kontrofensywę pod Chersoniem. Rosja kontrolowała Krym i dużą część Donbasu od lat lub miesięcy, a odzyskanie ich uważano za bardzo trudne."
    }
   ]
  },
@@ -2474,6 +2579,21 @@
    }
   ]
  },
+ "jb-usa-blokuje-kontynentalizm-europy": {
+  "thesis": "USA będą hamowały wzrost potęgi Niemiec i użyją między innymi Trójmorza, by zablokować kontynentalne zbliżenie Europy z Eurazją.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "W 2019 r. USA groziły sankcjami za Nord Stream 2 i spierały się z Niemcami o handel oraz wydatki obronne. Waszyngton deklarował poparcie dla Inicjatywy Trójmorza."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "W sierpniu 2019 r. administracja Trumpa ostro krytykowała Niemcy i groziła sankcjami za Nord Stream 2. USA popierały Inicjatywę Trójmorza."
+   }
+  ]
+ },
  "jb-usa-chiny-hegemonia-azja": {
   "thesis": "Ani USA, ani Chiny nie podporządkują sobie całej Azji i Pacyfiku w ciągu kilku dekad.",
   "rundy": [
@@ -2490,17 +2610,17 @@
   ]
  },
  "jb-usa-chiny-konflikt-zbrojny": {
-  "thesis": "Dojdzie do konfliktu zbrojnego USA–Chiny (hegemonia, początek na Morzu Południowochińskim).",
+  "thesis": "Jeśli Chiny same się nie załamią, dojdzie do konfliktu USA–Chiny o hegemonię, który bardzo prawdopodobnie zacznie się na Morzu Południowochińskim.",
   "rundy": [
    {
-    "prior": 0.13,
+    "prior": 0.55,
     "priorConfidence": "niska",
-    "priorContext": "Przy horyzoncie około dwóch dekad należało brać pod uwagę ryzyko eskalacji. Kryzys wokół chińskiej platformy wiertniczej na wodach spornych z Wietnamem pokazał skalę napięć, ale dotychczasowe incydenty nie wymagały od USA przystąpienia do walki."
+    "priorContext": "Jesienią 2014 r. USA ogłaszały zwrot ku Azji, a Chiny umacniały roszczenia na Morzu Południowochińskim. Wielu ekspertów spodziewało się narastającej rywalizacji, choć współpraca gospodarcza obu państw pozostawała bardzo silna."
    },
    {
-    "prior": 0.07,
-    "priorConfidence": "srednia",
-    "priorContext": "W 2014 r. Chiny rozbudowywały flotę i spierały się z sąsiadami o akweny, a USA ogłosiły zwrot ku Azji. Otwartą wojnę mocarstw uważano za mało prawdopodobną, choć o niej dyskutowano."
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "W 2014 r. Chiny rozbudowywały pozycje na Morzu Południowochińskim, a USA ogłosiły zwrot ku Azji. Relacje gospodarcze obu państw pozostawały bardzo ścisłe."
    }
   ]
  },
@@ -2535,17 +2655,17 @@
   ]
  },
  "jb-usa-flota-podzial-2030": {
-  "thesis": "US Navy do 2030 r. zostanie podzielona na Siły Odstraszania i Siły Manewrowe.",
+  "thesis": "US Navy zostanie podzielona na Siły Odstraszania i Siły Manewrowe (w ramach planu floty do 2030 r.).",
   "rundy": [
    {
-    "prior": 0.21,
-    "priorConfidence": "srednia",
-    "priorContext": "W amerykańskiej debacie o przyszłości floty pojawił się projekt rozdzielenia sił odstraszania i sił manewrowych. Była to jedna z propozycji organizacyjnych, a przyjęcie dokładnie takiego podziału wymagało decyzji marynarki i dostosowania planów zakupów."
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2017 r. opublikowano kilka studiów o przyszłej strukturze floty USA, w tym z podziałem na siły odstraszania i manewrowe. US Navy nie ogłosiła takiej reorganizacji."
    },
    {
-    "prior": 0.02,
+    "prior": 0.04,
     "priorConfidence": "wysoka",
-    "priorContext": "W maju 2017 r. w amerykańskich think tankach, m.in. CSBA, proponowano podział na siły odstraszania i manewrowe, ale marynarka takiej reorganizacji nie zapowiadała."
+    "priorContext": "W 2017 r. opublikowano kilka studiów o przyszłej flocie USA, w tym propozycję CSBA podziału na siły odstraszania i manewrowe. US Navy nie przyjęła takiego planu."
    }
   ]
  },
@@ -2595,17 +2715,17 @@
   ]
  },
  "jb-usa-ograniczenie-zaangazowania-europa": {
-  "thesis": "USA ograniczą zaangażowanie w Europie i przestaną gwarantować bezpieczeństwo Polsce.",
+  "thesis": "Bardzo prawdopodobne, że Stany Zjednoczone już wkrótce nie będą mogły lub nie będą chciały gwarantować bezpieczeństwa Polski.",
   "rundy": [
    {
-    "prior": 0.04,
-    "priorConfidence": "wysoka",
-    "priorContext": "W październiku 2013 r. Polska była objęta artykułem 5 traktatu północnoatlantyckiego, a w kraju działał amerykański pododdział lotniczy obsługujący rotacje szkoleniowe. Redukcja liczby żołnierzy USA w Europie była realna, lecz Waszyngton nadal uczestniczył w planowaniu zbiorowej obrony."
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "USA ogłosiły zwrot ku Azji i ograniczały siły w Europie oraz budżet obronny. Gwarancje NATO formalnie pozostawały w mocy."
    },
    {
-    "prior": 0.04,
+    "prior": 0.06,
     "priorConfidence": "wysoka",
-    "priorContext": "W październiku 2013 r. USA ograniczały część sił w Europie, ale Polska pozostawała objęta art. 5 traktatu północnoatlantyckiego. Waszyngton utrzymywał też plany rozmieszczenia w Polsce elementów obrony przeciwrakietowej."
+    "priorContext": "W latach 2012–2013 USA przesuwały uwagę ku Azji i zmniejszały wojska w Europie, ale pozostawały w NATO i potwierdzały gwarancje dla sojuszników."
    }
   ]
  },
@@ -2655,17 +2775,17 @@
   ]
  },
  "jb-usa-utrata-hegemonii": {
-  "thesis": "USA pozostaną potężnym mocarstwem, ale przestaną być hegemonem; ich struktura sojuszy się załamie, a układ sił zmieni się na ich niekorzyść.",
+  "thesis": "Stany Zjednoczone pozostaną potężnym mocarstwem morskim, ale przestaną być światowym hegemonem i będą balansować Eurazję, tak jak Brytyjczycy balansowali Europę.",
   "rundy": [
    {
-    "prior": 0.23,
+    "prior": 0.3,
     "priorConfidence": "niska",
-    "priorContext": "W 2017 r. trwała dyskusja o względnym osłabieniu USA. NATO rozwijało jednak obecność na wschodniej flance, a amerykańskie bazy i traktaty w Azji pozostawały w mocy. Utrata części przewagi w ciągu dekady była łatwiejsza do wyobrażenia niż faktyczny rozpad całej sieci sojuszy."
+    "priorContext": "W 2017 r. prezydent Trump podważał koszty sojuszy, a Chiny szybko rosły. USA pozostawały zdecydowanie największą potęgą wojskową."
    },
    {
     "prior": 0.3,
     "priorConfidence": "niska",
-    "priorContext": "We wrześniu 2017 r. administracja Trumpa podważała dawne zobowiązania, a sojusznicy pytali o trwałość amerykańskich gwarancji."
+    "priorContext": "W 2017 r. prezydentura Trumpa rodziła pytania o trwałość amerykańskich sojuszy, a Chiny rosły w siłę. USA pozostawały zdecydowanie najsilniejszym militarnie państwem."
    }
   ]
  },
@@ -2700,17 +2820,17 @@
   ]
  },
  "jb-usa-wycofanie-eurazja": {
-  "thesis": "USA wycofają się z bezpośredniego zaangażowania w bezpieczeństwo Eurazji, zastępując własną obecność wojskową finansowaniem i dostawami broni.",
+  "thesis": "USA zastąpią swój bezpośredni udział w sprawach Eurazji pieniędzmi i dostawami broni, zachowując flotę i niewielkie, rotujące oddziały.",
   "rundy": [
    {
-    "prior": 0.17,
-    "priorConfidence": "srednia",
-    "priorContext": "W perspektywie kolejnej dekady można było oczekiwać sporów o podział kosztów obrony. Strategia obronna USA z 2018 r. nadawała jednak priorytet rywalizacji mocarstw, a Waszyngton podtrzymywał obecność wojskową m.in. w Polsce, Japonii i Korei Południowej."
+    "prior": 0.24,
+    "priorConfidence": "niska",
+    "priorContext": "W USA rosło poparcie dla ograniczania udziału w odległych konfliktach, a Trump wycofywał wojska z części Syrii. Jednocześnie Amerykanie utrzymywali duże stałe siły w Europie i Azji."
    },
    {
     "prior": 0.3,
     "priorConfidence": "niska",
-    "priorContext": "W październiku 2019 r. Trump wycofywał żołnierzy z północnej Syrii i żądał od sojuszników większych płatności."
+    "priorContext": "W październiku 2019 r. Trump ogłosił wycofanie wojsk z części Syrii i krytykował sojuszników za koszty. Jednocześnie USA utrzymywały dużą obecność w Europie i Azji, a w Polsce ją zwiększały."
    }
   ]
  },
@@ -2775,17 +2895,17 @@
   ]
  },
  "jb-zachodnia-europa-nowe-imperium": {
-  "thesis": "W Europie Zachodniej powstanie nowe kontynentalne imperium z własną armią.",
+  "thesis": "Jeśli kontynentalna Europa Zachodnia bez Wielkiej Brytanii będzie się konsolidować, będzie powstawało nowe imperium, które będzie miało też własną armię.",
   "rundy": [
    {
     "prior": 0.08,
     "priorConfidence": "srednia",
-    "priorContext": "W UE dyskutowano o stałej współpracy obronnej i wspólnym finansowaniu projektów. Przekształcenie Europy Zachodniej w jeden ośrodek władzy państwowej z własną armią wykraczało daleko poza te plany nawet w horyzoncie kilkunastu lat."
+    "priorContext": "We wrześniu 2017 r., po referendum brexitowym i wyborze Macrona, mówiono o nowym impulsie integracji i współpracy obronnej PESCO. Wspólna armia pozostawała odległym hasłem."
    },
    {
-    "prior": 0.03,
-    "priorConfidence": "wysoka",
-    "priorContext": "W 2017 r. po brexicie i wyborze Macrona mówiono o zacieśnieniu integracji i współpracy obronnej w UE. Projekt wspólnej armii nie miał jednak konkretnych podstaw."
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2017 r. po referendum brexitowym UE uruchamiała ściślejszą współpracę obronną, a Macron mówił o silniejszej Europie. Wspólnej armii nie planowano na bliską przyszłość."
    }
   ]
  },
@@ -2805,17 +2925,17 @@
   ]
  },
  "jb-zima-2022-energia-europa": {
-  "thesis": "Zimą 2022/23 kryzys energetyczny i żywnościowy wywoła ogromne napięcia w Europie/UE.",
+  "thesis": "Nadchodzący kryzys energetyczny i żywnościowy wywoła ogromne napięcia w Unii Europejskiej.",
   "rundy": [
-   {
-    "prior": 0.39,
-    "priorConfidence": "srednia",
-    "priorContext": "W kwietniu 2022 r. wojna zakłócała eksport zbóż przez Morze Czarne, a ceny gazu w Europie były wysokie już przed inwazją. Skala zimowej presji społecznej zależała od dalszych dostaw, pogody i tego, jaką część kosztów przejęłyby budżety państw."
-   },
    {
     "prior": 0.75,
     "priorConfidence": "srednia",
-    "priorContext": "W kwietniu 2022 r. inflacja w Europie szybko rosła, a UE szukała alternatyw dla rosyjskich surowców przed zimą."
+    "priorContext": "W kwietniu 2022 r. ceny energii i żywności gwałtownie rosły po inwazji na Ukrainę. W UE spierano się o embargo na rosyjskie surowce i obawiano się trudnej zimy."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "Po inwazji na Ukrainę ceny energii i zbóż mocno wzrosły, a państwa Unii spierały się o sankcje na rosyjskie surowce."
    }
   ]
  },
@@ -2865,17 +2985,17 @@
   ]
  },
  "jbs-amerykanskie-zaplecze-zostanie-w-regionie": {
-  "thesis": "Amerykańska obecność wojskowa w Europie Środkowo-Wschodniej nie zostanie całkiem wygaszona, zostanie jakieś zaplecze.",
+  "thesis": "Amerykanie nie będą chcieli w większej skali stacjonować w Europie Środkowo-Wschodniej; ich obecność nie zniknie całkiem, zostanie jakieś zaplecze.",
   "rundy": [
    {
-    "prior": 0.98,
-    "priorConfidence": "wysoka",
-    "priorContext": "Po aneksji Krymu USA zwiększały rotacyjną obecność wojskową w regionie, trwały operacja Atlantic Resolve i ćwiczenia."
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "Po aneksji Krymu USA zwiększyły rotacyjną obecność w regionie, ale nie zapowiadały dużych stałych baz. Sojusznicy ze wschodu zabiegali o więcej."
    },
    {
-    "prior": 0.98,
-    "priorConfidence": "wysoka",
-    "priorContext": "W 2015 r. po aneksji Krymu USA i NATO zwiększały obecność na wschodniej flance w ramach ćwiczeń i rotacji."
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "W marcu 2015 r. USA prowadziły rotacyjne ćwiczenia w Polsce i państwach bałtyckich po aneksji Krymu, ale unikały stałych baz."
    }
   ]
  },
@@ -4080,17 +4200,17 @@
   ]
  },
  "jbs3-rosja-pokona-ukraine-brutalna-sila": {
-  "thesis": "Rosjanie pokonają armię ukraińską, ale użyją do tego więcej brutalnej siły, zwłaszcza artylerii.",
+  "thesis": "Rosjanie będą próbowali pokonać armię ukraińską, używając więcej brutalnej siły, zwłaszcza artylerii.",
   "rundy": [
    {
-    "prior": 0.38,
-    "priorConfidence": "srednia",
-    "priorContext": "W pierwszym tygodniu inwazji Rosja posuwała się wolniej, niż się spodziewano, a Ukraina stawiała silny opór. Wielu ekspertów wciąż jednak uważało, że przewaga materiałowa Rosji w końcu przeważy."
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Tydzień po inwazji natarcie na Kijów utknęło, a Charków i inne miasta były coraz mocniej ostrzeliwane. Obserwatorzy spodziewali się eskalacji siły ognia."
    },
    {
-    "prior": 0.2,
-    "priorConfidence": "srednia",
-    "priorContext": "W drugim tygodniu inwazji Rosjanie utknęli pod Kijowem i zaczęli mocniej ostrzeliwać miasta. Wielu ekspertów nadal uważało, że przewaga Rosji przesądzi o wyniku starcia z armią ukraińską."
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku marca 2022 r. rosyjskie natarcie ugrzęzło pod Kijowem i w innych miejscach. Nasilały się ostrzały Charkowa i innych miast."
    }
   ]
  },

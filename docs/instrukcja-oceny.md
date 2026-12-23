@@ -51,3 +51,5 @@ Zasady:
 - `outcomeDate`: data rozstrzygnięcia (YYYY-MM-DD lub YYYY) albo null.
 
 Wyjście etapu B – obiekt JSON `{ "<id predykcji>": {"outcome": ..., "outcomeNote": ..., "evidence": [...], "outcomeDate": ...}, ... }`.
+
+Potem każda ocena przechodzi spór: [spor-o-ocene.md](spor-o-ocene.md).

@@ -47,6 +47,11 @@ export default function Page() {
           ))}
         </ul>
       </section>
+      <section id="spor" className="pk-section" {...dk({ label: "Spór o każdą ocenę", entity: { type: "method", key: "spor" }, kind: "question" })}>
+        <div className="pk-h-row"><h2 className="pk-h2">Spór o każdą ocenę</h2>
+          <Komentuj cel={{ label: "Spór o każdą ocenę", entity: { type: "method", key: "spor" }, kind: "question" }} ikona /></div>
+        <p className="pk-question">Przy każdym rozstrzygnięciu spisujemy argumenty za oceną, najmocniejszy zarzut przeciw niej i naszą odpowiedź. Znajdziesz je na stronie predykcji. Gdy zarzut okazuje się trafny, sprawdza go druga osoba i jeśli się z nim zgadza, ocena się zmienia, a na stronie zostaje ślad, jaka była wcześniej. Piszący nie wie, kto jest autorem prognozy.</p>
+      </section>
       <section id="materialy" className="pk-section" {...dk({ label: "Jakie materiały oceniamy", entity: { type: "method", key: "materialy" }, kind: "question" })}>
         <div className="pk-h-row"><h2 className="pk-h2">Jakie materiały oceniamy</h2>
           <Komentuj cel={{ label: "Jakie materiały oceniamy", entity: { type: "method", key: "materialy" }, kind: "question" }} ikona /></div>

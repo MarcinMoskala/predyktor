@@ -442,6 +442,13 @@
 .pk-fakty a svg { display: inline; margin-left: 3px; vertical-align: -1px; }
 .pk-fakty time { color: var(--muted); font-size: 12.5px; margin-right: 4px; }
 .pk-later { margin-top: 18px; }
+.pk-spor { margin-top: 18px; }
+.pk-spor-strony { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.pk-spor-strony > div { border-radius: 10px; padding: 4px 16px 14px; }
+.pk-spor-strony .pk-h4 { margin-top: 12px; }
+.pk-spor-za { background: #ecf6f0; }
+.pk-spor-przeciw { background: #fbefe1; }
+@media (max-width: 720px) { .pk-spor-strony { grid-template-columns: 1fr; } }
 
 /* Otwarty projekt */
 .pk-foot a { color: var(--teal); font-weight: 600; }

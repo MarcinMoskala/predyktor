@@ -180,17 +180,17 @@
   ]
  },
  "pj-brak-nabywcow-rosyjskiego-wegla-w-europie": {
-  "thesis": "Około 2033 r. w Europie nie będzie już nabywców rosyjskiego węgla, bo zabraknie elektrowni, które go spalają.",
+  "thesis": "Za około 10 lat nikt nie będzie chciał kupować rosyjskiego węgla, bo zabraknie elektrowni, które go spalają.",
   "rundy": [
    {
-    "prior": 0.62,
-    "priorConfidence": "srednia",
-    "priorContext": "Unijne embargo na rosyjski węgiel obowiązywało od sierpnia 2022 r., a eksport przesunął się do Azji i Turcji. Wiele krajów Europy zapowiadało zamknięcie elektrowni węglowych do 2030 r., choć Niemcy ustawowo dopuszczały je do 2038 r., a Polska jeszcze dłużej."
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2023 r. UE objęła już rosyjski węgiel embargiem, a eksport kierował się do Azji. Światowe zużycie węgla było rekordowe."
    },
    {
-    "prior": 0.57,
-    "priorConfidence": "srednia",
-    "priorContext": "Od sierpnia 2022 r. obowiązywało unijne embargo na rosyjski węgiel, a większość państw Unii wyznaczyła daty odejścia od tego paliwa. Turcja kupowała go jednak coraz więcej, a Polska i część Bałkanów planowały spalać węgiel także po 2033 r."
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2023 r. światowe zużycie węgla było rekordowe, a Rosja po unijnym embargu kierowała eksport do Azji. Chiny zatwierdzały wiele nowych elektrowni węglowych."
    }
   ]
  },
@@ -236,6 +236,21 @@
     "prior": 0.96,
     "priorConfidence": "wysoka",
     "priorContext": "Kilka dni przed atakiem Hamasu Arabia Saudyjska potwierdziła, że utrzyma do końca 2023 r. dobrowolne cięcie o milion baryłek dziennie. Izrael nie jest dużym producentem ropy, a rynek obawiał się głównie wciągnięcia Iranu."
+   }
+  ]
+ },
+ "pj-brak-porozumienia-saudyjsko-izraelskiego-przed-wyborami": {
+  "thesis": "Porozumienie o normalizacji stosunków Izraela z Arabią Saudyjską, negocjowane z udziałem USA, jest odsunięte w czasie i może nie dojść do skutku przed wyborami prezydenckimi w USA w 2024 r.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Hamas zaatakował Izrael w czasie, gdy USA pośredniczyły w rozmowach o normalizacji z Arabią Saudyjską. Umowa wymagała jeszcze wielu uzgodnień."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "7 października 2023 r. Hamas zaatakował Izrael, który ogłosił stan wojny. Jeszcze we wrześniu mówiono o szybkim zbliżaniu się do porozumienia z Arabią Saudyjską."
    }
   ]
  },
@@ -750,17 +765,17 @@
   ]
  },
  "pj-czas-na-wzrost-wydobycia-w-wenezueli": {
-  "thesis": "Nawet jeśli inwestycje w wydobycie ropy w Wenezueli zaczną się teraz (2023 r.), na znaczny wzrost produkcji trzeba będzie czekać około pięciu lat; wcześniej przyrosty będą małe.",
+  "thesis": "Nawet gdyby inwestycje w wenezuelskie wydobycie ropy zaczęły się teraz, za pięć lat przyrost produkcji byłby nadal niewielki, a pół miliona baryłek dziennie to byłoby szczęście.",
   "rundy": [
    {
     "prior": 0.83,
     "priorConfidence": "srednia",
-    "priorContext": "W 2023 r. Wenezuela wydobywała około 750–800 tys. baryłek dziennie, wielokrotnie mniej niż pod koniec lat 90. Chevron zwiększał tam produkcję na podstawie amerykańskiej licencji, ale eksperci uważali pełną odbudowę za wieloletnie zadanie."
+    "priorContext": "We wrześniu 2023 r. Wenezuela wydobywała około 0,8 mln baryłek dziennie, ułamek dawnego poziomu. USA utrzymywały sankcje z ograniczonym wyjątkiem dla Chevronu."
    },
    {
-    "prior": 0.86,
-    "priorConfidence": "wysoka",
-    "priorContext": "W 2023 r. Wenezuela wydobywała około 750–800 tys. baryłek ropy dziennie wobec około 3 mln na początku wieku. Chevron działał na podstawie ograniczonej licencji USA, a eksperci szacowali, że pełna odbudowa wymaga lat i dziesiątek miliardów dolarów."
+    "prior": 0.72,
+    "priorConfidence": "srednia",
+    "priorContext": "We wrześniu 2023 r. Wenezuela wydobywała około 0,8 mln baryłek dziennie, wielokrotnie mniej niż dawniej. Chevron działał na podstawie licencji USA, a sankcje nadal obowiązywały."
    }
   ]
  },
@@ -945,17 +960,17 @@
   ]
  },
  "pj-dalszy-spadek-kursu-rubla": {
-  "thesis": "Rubel będzie do końca 2023 r. dalej tracił wobec walut obcych, szczególnie jesienią, a ewentualne umocnienie będzie tylko przejściową korektą.",
+  "thesis": "W 2023 r. waluty obce będą coraz droższe, a rubel będzie tracił na wartości.",
   "rundy": [
    {
-    "prior": 0.52,
+    "prior": 0.68,
     "priorConfidence": "srednia",
-    "priorContext": "Na początku lipca 2023 r. dolar kosztował ponad 90 rubli, najwięcej od marca 2022 r. Analitycy byli podzieleni: część spodziewała się dalszego osłabienia, a część powrotu do 80–85 rubli dzięki droższej ropie."
+    "priorContext": "Na początku lipca 2023 r. za dolara płacono około 90 rubli wobec około 70 na początku roku. Niedawny bunt Wagnera zwiększył niepewność."
    },
    {
-    "prior": 0.5,
-    "priorConfidence": "srednia",
-    "priorContext": "Na początku lipca 2023 r. dolar kosztował ponad 90 rubli, najwięcej od marca 2022 r., wobec około 70 na początku roku. Część analityków spodziewała się korekty, inni wskazywali na kurczącą się nadwyżkę handlową i rosnący import."
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2023 r. dolar kosztował ponad 90 rubli wobec około 70 na początku roku. Przyczyn upatrywano w spadku wpływów z eksportu surowców i rosnącym imporcie."
    }
   ]
  },
@@ -1035,17 +1050,17 @@
   ]
  },
  "pj-dedolaryzacja-w-rosji": {
-  "thesis": "W 2023 r. w Rosji nastąpi dedolaryzacja: rola dolara zmaleje, a udział juana w gospodarce będzie rósł.",
+  "thesis": "Wydaje się, że w 2023 r. w Rosji nastąpi dedolaryzacja, a udział juana w rosyjskiej gospodarce będzie rósł.",
   "rundy": [
    {
-    "prior": 0.94,
+    "prior": 0.93,
     "priorConfidence": "wysoka",
-    "priorContext": "W pierwszej połowie 2023 r. udział juana w rosyjskim handlu i na giełdzie walutowej rósł z miesiąca na miesiąc. Sankcje na banki i zamrożenie rezerw zniechęcały firmy i państwo do trzymania dolarów."
+    "priorContext": "W 2023 r. juan szybko zyskiwał udział w rosyjskim handlu i obrocie walutowym, a rosyjskie banki oferowały lokaty w tej walucie. Dostęp do dolara i euro ograniczały sankcje."
    },
    {
-    "prior": 0.9,
+    "prior": 0.93,
     "priorConfidence": "wysoka",
-    "priorContext": "W 2023 r. juan stał się najczęściej wymienianą walutą obcą na moskiewskiej giełdzie, a przed wojną jego udział był znikomy. Banki zachęcały do lokat w juanach, natomiast za depozyty w dolarach często pobierały opłaty."
+    "priorContext": "W sierpniu 2023 r. udział juana w rosyjskim handlu i obrocie walutowym szybko rósł po sankcjach nałożonych w 2022 r."
    }
   ]
  },
@@ -1710,17 +1725,17 @@
   ]
  },
  "pj-intensywne-uzycie-dronow-zima": {
-  "thesis": "Jeśli nie będzie rozejmu, zimą 2023/2024 Rosja i Ukraina będą intensywnie walczyć dronami, atakując także infrastrukturę krytyczną.",
+  "thesis": "Jeśli nie będzie rozejmu, zimą 2023/2024 obie strony będą prowadzić silną walkę dronową.",
   "rundy": [
    {
-    "prior": 0.96,
+    "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "Jesienią 2023 r. Rosja niemal co noc wysyłała na Ukrainę drony Shahed i uruchamiała ich własną produkcję. Ukraina regularnie atakowała cele w Rosji i na Krymie, a Kijów szykował się na kolejną zimę uderzeń w energetykę."
+    "priorContext": "Jesienią 2023 r. Ukraina i Rosja intensywnie używały dronów na froncie i do ataków na zaplecze. Spodziewano się kolejnej kampanii przeciw energetyce."
    },
    {
-    "prior": 0.97,
+    "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "Zimą 2022/2023 Rosja masowo ostrzeliwała ukraińskie elektrownie i sieci, a w 2023 r. uruchamiała własną produkcję dronów Shahed. Ukraina coraz częściej atakowała dronami cele w głębi Rosji, więc na kolejną zimę spodziewano się następnych uderzeń."
+    "priorContext": "Na początku października 2023 r. drony były powszechnie używane przez obie strony, a rozmów o rozejmie nie prowadzono."
    }
   ]
  },
@@ -1785,17 +1800,32 @@
   ]
  },
  "pj-jesienne-oslabienie-kursu-juana": {
-  "thesis": "Raczej należy liczyć się z tym, że jesienią 2023 r. juan się osłabi, co może uderzyć w Rosję.",
+  "thesis": "Jesienią 2023 r. juan najprawdopodobniej się osłabi, co może uderzyć w Rosję.",
   "rundy": [
    {
-    "prior": 0.3,
+    "prior": 0.45,
     "priorConfidence": "srednia",
-    "priorContext": "Juan słabł od początku 2023 r. wobec dolara z powodu rozczarowującego ożywienia w Chinach i różnicy stóp, a bank centralny Chin coraz aktywniej bronił kursu."
+    "priorContext": "W sierpniu 2023 r. juan był blisko wielomiesięcznych minimów wobec dolara, a Chiny wpadały w deflację. Władze sygnalizowały, że będą stabilizować kurs."
    },
    {
-    "prior": 0.3,
+    "prior": 0.4,
     "priorConfidence": "srednia",
-    "priorContext": "W sierpniu 2023 r. juan był słaby wobec dolara z powodu kłopotów chińskiej gospodarki, a władze sygnalizowały obronę kursu."
+    "priorContext": "W sierpniu 2023 r. dolar kosztował ponad 7,2 juana, a Chiny zmagały się ze słabym ożywieniem i kryzysem nieruchomości. Bank centralny hamował osłabienie waluty."
+   }
+  ]
+ },
+ "pj-jesienne-oszacowanie-dochodow-rosji": {
+  "thesis": "W październiku–listopadzie 2023 r. rosyjski rząd, znając już mniej więcej dochody, prawdopodobnie znowu zmniejszy wydatki pozawojskowe.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2023 r. rosyjski budżet miał duży deficyt po pierwszym półroczu, ale dochody zaczynały się poprawiać. Na marzec 2024 r. planowano wybory prezydenckie."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "niska",
+    "priorContext": "Rosja miała deficyt po pierwszym półroczu, ale dochody z ropy zaczynały się poprawiać. Na 2024 r. zaplanowane były wybory prezydenckie."
    }
   ]
  },
@@ -2055,17 +2085,17 @@
   ]
  },
  "pj-kryzys-i-dokapitalizowanie-rosyjskich-bankow": {
-  "thesis": "Rosyjski system bankowy zmierza ku przepaści i za moment będzie trzeba go dokapitalizować.",
+  "thesis": "Rosyjski system bankowy idzie w kierunku przepaści i wkrótce, inaczej niż rynek paliw, będzie potrzebował silnego dokapitalizowania.",
   "rundy": [
    {
-    "prior": 0.06,
+    "prior": 0.05,
     "priorConfidence": "wysoka",
-    "priorContext": "We wrześniu 2023 r. rosyjski sektor bankowy wykazywał rekordowe zyski po słabym 2022 r., a kredyty hipoteczne i konsumenckie szybko rosły. Bank Rosji podniósł stopę do 13% i zaostrzał zasady udzielania kredytów, ostrzegając przed przegrzaniem."
+    "priorContext": "We wrześniu 2023 r. Bank Rosji ostro podnosił stopy po osłabieniu rubla. Sektor bankowy zapowiadał jednak rekordowe zyski."
    },
    {
-    "prior": 0.06,
+    "prior": 0.05,
     "priorConfidence": "wysoka",
-    "priorContext": "W pierwszej połowie 2023 r. rosyjskie banki zarobiły ponad 1,5 bln rubli, dużo więcej niż w kryzysowym 2022 r. Bank centralny ostrzegał przed zbyt szybkim wzrostem kredytów i podnosił stopy, a w poprzednim roku kapitał uzupełniały niektóre banki, w tym VTB."
+    "priorContext": "We wrześniu 2023 r. rosyjskie banki notowały rekordowe zyski, choć bank centralny ostro podniósł stopy i ostrzegał przed szybkim wzrostem kredytów."
    }
   ]
  },
@@ -2340,17 +2370,17 @@
   ]
  },
  "pj-mniejsze-dyskonto-wzgledem-wti-i-brent": {
-  "thesis": "Gdy cena rosyjskiej ropy przekroczy pułap 60 dolarów, zmniejszy się jej dyskonto wobec ropy Brent i WTI.",
+  "thesis": "Przebicie pułapu 60 dolarów pozwoli rosyjskiej ropie jeszcze bardziej zbliżyć się cenowo do ropy Brent i WTI, czyli zmniejszyć dyskonto.",
   "rundy": [
    {
-    "prior": 0.62,
+    "prior": 0.85,
     "priorConfidence": "srednia",
-    "priorContext": "W połowie lipca 2023 r. ropa Urals po raz pierwszy przekroczyła 60 dolarów, a jej rabat wobec Brent spadł z około 30 dolarów zimą do około 20 lub mniej. Pojawiały się obawy, że część zachodnich armatorów zrezygnuje z przewozów."
+    "priorContext": "W lipcu 2023 r. cena rosyjskiej ropy Urals przekroczyła ustalony przez G7 pułap 60 dolarów, a dyskonto wobec Brent malało od wiosny."
    },
    {
-    "prior": 0.56,
-    "priorConfidence": "niska",
-    "priorContext": "W połowie lipca 2023 r. ropa Urals po raz pierwszy przekroczyła pułap 60 dolarów, a jej dyskonto wobec Brent, zimą sięgające ponad 30 dolarów, zmalało do około 20. Część analityków uważała, że powyżej pułapu trudniej będzie o tankowce i ubezpieczenie, co mogło tę różnicę znów powiększyć."
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W połowie lipca 2023 r. Urals po raz pierwszy przekroczył pułap 60 dolarów, a dyskonto do Brent się zmniejszało. Arabia Saudyjska i Rosja ograniczały podaż."
    }
   ]
  },
@@ -2730,17 +2760,17 @@
   ]
  },
  "pj-odbudowa-ukrainskich-portow-i-eksport-zboza": {
-  "thesis": "Ukraina odbuduje zbombardowane porty i już za trzy tygodnie do miesiąca może odzyskać możliwość eksportu zboża drogą morską.",
+  "thesis": "Ukraina odbuduje zbombardowane porty i odzyska możliwość eksportu zboża morzem, być może już za trzy tygodnie do miesiąca.",
   "rundy": [
    {
-    "prior": 0.2,
+    "prior": 0.18,
     "priorConfidence": "srednia",
-    "priorContext": "17 lipca 2023 r. Rosja wycofała się z umowy zbożowej i zaczęła serię uderzeń na porty Odessy i nad Dunajem. Ogłosiła też, że statki płynące do ukraińskich portów będzie traktować jako potencjalnie przewożące ładunki wojskowe, a armatorzy i ubezpieczyciele wstrzymali rejsy."
+    "priorContext": "Po wyjściu Rosji z umowy zbożowej jej wojska bombardowały porty w rejonie Odessy i ostrzegały statki płynące na Ukrainę."
    },
    {
-    "prior": 0.17,
-    "priorConfidence": "srednia",
-    "priorContext": "W połowie lipca 2023 r. Rosja wyszła z umowy zbożowej, zagroziła statkom płynącym do ukraińskich portów i zaczęła regularnie ostrzeliwać Odessę oraz terminale nad Dunajem. Ruch w głównych portach czarnomorskich zamarł, a większość obserwatorów wiązała jego wznowienie z porozumieniem z Moskwą lub ochroną statków."
+    "prior": 0.07,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec lipca 2023 r. Rosja po wyjściu z umowy zbożowej bombardowała Odessę i porty nad Dunajem i ostrzegała, że statki płynące na Ukrainę będzie traktować jako podejrzane."
    }
   ]
  },
@@ -2970,17 +3000,17 @@
   ]
  },
  "pj-ograniczenie-rezerw-walutowych-rosyjskich-eksporterow": {
-  "thesis": "Obowiązkowa sprzedaż wpływów walutowych ograniczyłaby rosyjskim eksporterom możliwość gromadzenia rezerw w walutach obcych.",
+  "thesis": "Gdyby rosyjscy eksporterzy musieli sprzedawać większość wpływów w walutach obcych, nie mogliby gromadzić dużych rezerw walutowych.",
   "rundy": [
    {
-    "prior": 0.87,
-    "priorConfidence": "wysoka",
-    "priorContext": "W sierpniu 2023 r. dolar przejściowo przekroczył 100 rubli i w Rosji dyskutowano o powrocie obowiązkowej sprzedaży wpływów, stosowanej w 2022 r. Taki nakaz z założenia zmniejsza ilość walut w rękach eksporterów, choć znane były sposoby obchodzenia go."
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "Po osłabieniu rubla w Rosji dyskutowano o przywróceniu obowiązkowej sprzedaży dewiz przez eksporterów."
    },
    {
-    "prior": 0.88,
-    "priorConfidence": "wysoka",
-    "priorContext": "W sierpniu 2023 r., po spadku rubla do około 100 za dolara, rosyjski rząd rozważał powrót do obowiązkowej sprzedaży walut przez eksporterów. Takie przepisy obowiązywały w 2022 r., a bank centralny odnosił się do nich sceptycznie."
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "W sierpniu 2023 r. rubel przekroczył 100 za dolara i w Rosji dyskutowano o przywróceniu obowiązku sprzedaży walut przez eksporterów. Wymóg z 2022 r. wcześniej poluzowano."
    }
   ]
  },
@@ -3195,17 +3225,17 @@
   ]
  },
  "pj-osiedlanie-i-zatrudnianie-chinczykow-w-rosji": {
-  "thesis": "Najpóźniej w 2024 r. Rosja szerzej otworzy obywatelom Chin możliwość osiedlania się, a przede wszystkim pracy, dzięki czemu chińskie firmy będą tam zatrudniać wielu rodaków.",
+  "thesis": "Najpóźniej w 2024 r. Chińczycy dostaną w Rosji możliwość osiedlania się, a przede wszystkim pozwolenia na pracę, i będzie ich tam pracować dużo, jak w Afryce.",
   "rundy": [
    {
-    "prior": 0.17,
-    "priorConfidence": "srednia",
-    "priorContext": "W połowie 2023 r. bezrobocie w Rosji było rekordowo niskie, a firmy narzekały na brak rąk do pracy. Migranci zarobkowi pochodzili głównie z Azji Środkowej. Z Chinami wznawiano ruch bezwizowy grup turystycznych, ale nie zapowiadano masowego dopuszczenia chińskich pracowników."
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja zacieśniała więzi gospodarcze z Chinami i miała niedobory pracowników. Liczba Chińczyków pracujących w Rosji była niewielka i nie zapowiadano masowego otwarcia rynku."
    },
    {
-    "prior": 0.12,
-    "priorConfidence": "srednia",
-    "priorContext": "W połowie 2023 r. bezrobocie w Rosji było rekordowo niskie i firmy skarżyły się na brak pracowników. Pracę migrantów wykonywali głównie przybysze z Azji Środkowej, a Moskwa i Pekin rozmawiały przede wszystkim o ruchu bezwizowym dla grup turystycznych."
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2023 r. Rosja miała rosnące braki kadrowe i zacieśniała związki z Chinami. Liczba chińskich pracowników w Rosji była niewielka i nie zapowiadano otwarcia na osadnictwo."
    }
   ]
  },
@@ -3491,6 +3521,21 @@
     "prior": 0.24,
     "priorConfidence": "srednia",
     "priorContext": "W sierpniu 2023 r. słaby rubel podnosił ceny towarów z importu, chętnie kupowanych w dużych miastach. Moskwa i Petersburg pozostawały jednak najbogatsze w kraju, a w biedniejszych regionach mieszkańcy wydawali na żywność znacznie większą część dochodów."
+   }
+  ]
+ },
+ "pj-pol-miliona-wiecej-w-wenezueli": {
+  "thesis": "Wzrost wydobycia ropy w Wenezueli będzie mały: nawet pół miliona baryłek dziennie więcej byłoby szczęściem.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2023 r. Wenezuela wydobywała około 0,8 mln baryłek dziennie. Chevron dostał częściową licencję, a USA rozważały dalsze łagodzenie sankcji."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "Wenezuela wydobywała niespełna milion baryłek dziennie po latach zapaści. Rozmawiano o możliwym złagodzeniu sankcji USA."
    }
   ]
  },
@@ -3899,6 +3944,21 @@
    }
   ]
  },
+ "pj-problemy-grecji-po-kryzysie": {
+  "thesis": "Grecja przez jakiś czas będzie jeszcze miała problemy po kryzysie.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W sierpniu 2023 r. Grecja rosła szybciej niż strefa euro i zbliżała się do ratingu inwestycyjnego, ale dług i bezrobocie nadal należały do najwyższych w Unii."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2023 r. Grecja rosła szybciej niż strefa euro i odzyskiwała ocenę inwestycyjną. Dług i dochody mieszkańców wciąż jednak odbiegały od unijnej średniej."
+   }
+  ]
+ },
  "pj-produkcja-nie-wystarczy-do-odbudowy-uzbrojenia": {
   "thesis": "Rosja nie zdoła zwiększyć produkcji na tyle, by w ciągu 5–10 lat odbudować swoje uzbrojenie.",
   "rundy": [
@@ -4170,17 +4230,17 @@
   ]
  },
  "pj-pszenica-i-olej-za-ruble": {
-  "thesis": "Na rosyjskiej liście produktów rolnych objętych rozliczeniami w rublach znajdą się pszenica i olej słonecznikowy, a pewnie też inne zboża.",
+  "thesis": "Na liście produktów, za które kraje afrykańskie miałyby płacić Rosji w rublach, znajdą się na pewno pszenica i olej słonecznikowy, a pewnie też kilka innych, głównie zbożowych.",
   "rundy": [
    {
-    "prior": 0.78,
-    "priorConfidence": "srednia",
-    "priorContext": "W lipcu 2023 r. Rosja przygotowywała zasady rozliczania w rublach eksportu wybranych produktów rolnych przez specjalne rachunki. Pszenica, jęczmień, kukurydza i olej słonecznikowy były już objęte cłami liczonymi w rublach."
+    "prior": 0.25,
+    "priorConfidence": "niska",
+    "priorContext": "Po szczycie Rosja–Afryka w Petersburgu mówiono o rozliczeniach w walutach narodowych, w tym w rublach. Rosja była dużym dostawcą zboża na kontynent."
    },
    {
-    "prior": 0.87,
-    "priorConfidence": "srednia",
-    "priorContext": "Latem 2023 r. rosyjskie władze przygotowywały zasady rozliczania eksportu rolnego w rublach, wzorowane na mechanizmie dla gazu. Szczegółową listę towarów miał ustalić rząd, a Rosja była największym na świecie eksporterem pszenicy i czołowym oleju słonecznikowego."
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "Latem 2023 r., po szczycie Rosja–Afryka, Moskwa promowała rozliczenia w walutach narodowych. Kraje afrykańskie mają ograniczony dostęp do rubli."
    }
   ]
  },
@@ -4650,17 +4710,17 @@
   ]
  },
  "pj-rozbiezne-interesy-w-sporze-zbozowym": {
-  "thesis": "Polska, Węgry, Rumunia i Słowacja będą na różne sposoby ograniczać dostęp ukraińskiego zboża do swoich rynków, ponieważ ochrona własnych rolników wejdzie w konflikt z interesem ukraińskich eksporterów.",
+  "thesis": "Interesy Polski, Węgier, Rumunii i Słowacji w sprawie zboża będą w różnym stopniu różnić się od ukraińskich i nie można liczyć, że Polska bezwarunkowo je przyjmie.",
   "rundy": [
    {
-    "prior": 0.86,
+    "prior": 0.99,
     "priorConfidence": "wysoka",
-    "priorContext": "W lipcu 2023 r. obowiązywał unijny zakaz sprzedaży ukraińskiego zboża w pięciu krajach przygranicznych, ważny do 15 września. Ministrowie tych państw domagali się przedłużenia go do końca roku, a Polska zapowiadała, że w razie potrzeby zamknie rynek sama. W Polsce i na Słowacji zbliżały się wybory."
+    "priorContext": "Polska, Węgry, Rumunia, Słowacja i Bułgaria domagały się przedłużenia unijnych ograniczeń importu ukraińskiego zboża, czemu Kijów się sprzeciwiał."
    },
    {
-    "prior": 0.87,
+    "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "Od maja 2023 r. obowiązywał unijny zakaz sprzedaży ukraińskiego zboża w pięciu krajach sąsiednich, ważny do 15 września. W lipcu ministrowie tych państw poprosili o jego przedłużenie, a Polska zapowiadała, że w razie odmowy zamknie rynek sama."
+    "priorContext": "W lipcu 2023 r. Polska, Węgry, Słowacja i Rumunia domagały się przedłużenia zakazu sprzedaży ukraińskiego zboża na swoich rynkach. Kijów ostro się temu sprzeciwiał."
    }
   ]
  },
@@ -4740,17 +4800,17 @@
   ]
  },
  "pj-same-ataki-nie-zakoncza-wojny": {
-  "thesis": "Ukraińskie ataki na rosyjską infrastrukturę będą dotkliwe, ale same nie zakończą wojny.",
+  "thesis": "Jeśli ukraińskie ataki na rosyjską infrastrukturę się powiodą, Rosjanie mocno je odczują, ale wojna się przez to nie zakończy.",
   "rundy": [
    {
-    "prior": 0.93,
-    "priorConfidence": "wysoka",
-    "priorContext": "Jesienią 2023 r. Ukraina coraz częściej używała dronów dalekiego zasięgu przeciw celom w Rosji, a Zełenski zapowiadał odpowiedź na uderzenia w ukraińską energetykę. Żadna ze stron nie wykazywała gotowości do zakończenia wojny."
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Jesienią 2023 r. Ukraina rozwijała ataki dronowe na cele w Rosji, a przed zimą spodziewano się wzajemnych uderzeń w energetykę. Kontrofensywa nie przyniosła przełomu i wojna zapowiadała się na długą."
    },
    {
-    "prior": 0.97,
+    "prior": 0.95,
     "priorConfidence": "wysoka",
-    "priorContext": "Jesienią 2023 r. Ukraina zapowiadała, że odpowie na zimowe ostrzały sieci energetycznej atakami w głębi Rosji. Jej drony uderzały już w składy paliw i podstacje, ale zasięg i siła tych ataków były ograniczone."
+    "priorContext": "Obie strony szykowały się na zimę i ataki na infrastrukturę. Front był ustabilizowany, a rozmów pokojowych nie prowadzono."
    }
   ]
  },
@@ -4860,17 +4920,17 @@
   ]
  },
  "pj-silna-dekarbonizacja-rosyjskiej-gospodarki": {
-  "thesis": "Rosję czeka nieuchronna, bardzo silna dekarbonizacja – odejście od gospodarki opartej na ropie i gazie.",
+  "thesis": "Rosji nie ominie bardzo silna dekarbonizacja, ale nie uda jej się przestawić gospodarki opartej na ropie i gazie.",
   "rundy": [
    {
-    "prior": 0.15,
-    "priorConfidence": "srednia",
-    "priorContext": "We wrześniu 2023 r. ropa powyżej 90 dolarów znów zwiększała wpływy Rosji, a jej plany rozwoju opierały się na surowcach. Dochody z gazu mocno spadły, lecz wielkiego programu odchodzenia od paliw kopalnych nie było."
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "Europa odchodziła od rosyjskich surowców, a Rosja przekierowywała eksport do Azji. Dochody z ropy i gazu pozostawały filarem budżetu."
    },
    {
-    "prior": 0.1,
-    "priorConfidence": "wysoka",
-    "priorContext": "W 2023 r. ropa i gaz wciąż przynosiły rosyjskiemu budżetowi około jednej trzeciej dochodów, a eksport ropy przekierowano do Indii i Chin. Rosja deklarowała neutralność klimatyczną dopiero na 2060 r. i planowała nowe złoża oraz gazociągi do Chin."
+    "prior": 0.65,
+    "priorConfidence": "niska",
+    "priorContext": "W 2023 r. Rosja traciła europejski rynek i przekierowywała ropę do Azji. Prognozy światowego popytu na paliwa kopalne mocno się różniły, a próby uniezależnienia rosyjskiej gospodarki od surowców przez lata dawały niewiele."
    }
   ]
  },
@@ -4905,17 +4965,17 @@
   ]
  },
  "pj-skutki-blokady-zbozowej-dla-ukrainy": {
-  "thesis": "Blokada eksportu zboża spustoszy gospodarkę Ukrainy, a skutki będzie widać wraz ze żniwami w 2023 r.",
+  "thesis": "Blokada eksportu zboża spowoduje w gospodarce Ukrainy wielkie spustoszenie, które będzie widać po żniwach w 2023 r.",
   "rundy": [
    {
-    "prior": 0.22,
+    "prior": 0.25,
     "priorConfidence": "srednia",
-    "priorContext": "Po zakończeniu umowy zbożowej 17 lipca 2023 r. Rosja ostrzeliwała porty Odessy i nad Dunajem. Mimo to Narodowy Bank Ukrainy i Międzynarodowy Fundusz Walutowy przewidywały na 2023 r. niewielki wzrost PKB, a dużą część zboża wywożono już przez Dunaj."
+    "priorContext": "W lipcu 2023 r. Rosja wycofała się z umowy czarnomorskiej i zaczęła bombardować porty. Ukraina mogła wywozić część zboża Dunajem i lądem, a jej budżet wspierali zachodni partnerzy."
    },
    {
-    "prior": 0.22,
-    "priorConfidence": "srednia",
-    "priorContext": "Po zerwaniu umowy zbożowej w lipcu 2023 r. Ukraina straciła główną drogę wywozu plonów tuż przed szczytem żniw, a rolnicy obawiali się bardzo niskich cen. Znaczną część eksportu przejęły już jednak porty dunajskie i kolej, a po zapaści z 2022 r. ekonomiści spodziewali się lekkiego wzrostu gospodarki."
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2023 r. Rosja wycofała się z porozumienia czarnomorskiego i atakowała porty Odessy. Ukraina korzystała też z Dunaju i tras lądowych."
    }
   ]
  },
@@ -5129,6 +5189,21 @@
    }
   ]
  },
+ "pj-spadek-eksportu-ropy-o-dwa-miliony": {
+  "thesis": "Rosyjski wolumen ropy spadnie do końca 2023 r. o około milion baryłek dziennie lub nieco mniej, choć niektóre prognozy mówią nawet o dwóch milionach.",
+  "rundy": [
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2023 r. Rosja deklarowała ograniczenie wydobycia o 500 tys. baryłek dziennie i dodatkowe cięcie eksportu. Wcześniejsze prognozy głębokiego załamania produkcji się nie sprawdziły."
+   },
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2023 r. Rosja deklarowała ograniczenie wydobycia o 500 tys. baryłek dziennie i dodatkowe cięcia eksportu od sierpnia. Wcześniejsze prognozy załamania produkcji się nie sprawdzały."
+   }
+  ]
+ },
  "pj-spadek-handlu-rosji-z-europa": {
   "thesis": "W najbliższych miesiącach wartość handlu Rosji z Europą będzie malała, a z Chinami będzie rosła.",
   "rundy": [
@@ -5205,17 +5280,17 @@
   ]
  },
  "pj-spadek-przychodow-z-eksportu-produktow-naftowych": {
-  "thesis": "Rosyjskie przychody z eksportu paliw i innych produktów naftowych będą się zmniejszać.",
+  "thesis": "Rosyjskie zarobki na eksporcie produktów z ropy naftowej (paliw i petrochemii) będą spadać.",
   "rundy": [
    {
-    "prior": 0.52,
+    "prior": 0.6,
     "priorConfidence": "niska",
-    "priorContext": "Po unijnym embargu z lutego 2023 r. Rosja sprzedawała produkty naftowe taniej i do dalszych odbiorców, a wpływy były wyraźnie niższe niż rok wcześniej. W lipcu ceny ropy jednak rosły po cięciach OPEC+, a dyskonta na rosyjskie surowce malały."
+    "priorContext": "W lipcu 2023 r. przychody Rosji z eksportu ropy i paliw były wyraźnie niższe niż rok wcześniej po embargu i pułapach cenowych."
    },
    {
-    "prior": 0.45,
-    "priorConfidence": "srednia",
-    "priorContext": "Od lutego 2023 r. obowiązywało unijne embargo na rosyjskie produkty naftowe i pułapy ich cen. W połowie roku przychody Rosji z ich eksportu były wyraźnie niższe niż rok wcześniej, lecz sprzedaż przesuwała się do Turcji, Afryki i Ameryki Południowej, a ceny paliw odbijały."
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W połowie 2023 r. rosyjskie przychody z ropy i paliw były wyraźnie niższe niż rok wcześniej. UE zakazała importu rosyjskich produktów, a handel przenosił się do Azji, Afryki i Turcji."
    }
   ]
  },
@@ -5489,6 +5564,21 @@
    }
   ]
  },
+ "pj-susza-w-rosji-i-indiach": {
+  "thesis": "W 2023 r. susza będzie prawdopodobnie mniejszym problemem dla rolnictwa w Rosji niż w Indiach.",
+  "rundy": [
+   {
+    "prior": 0.65,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2023 r. Indie ograniczyły eksport ryżu z obawy o nierówny monsun i El Niño. W Rosji oczekiwano drugich z rzędu dużych zbiorów zbóż."
+   },
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2023 r. Indie ograniczyły eksport ryżu po nierównym monsunie, a Rosja spodziewała się dobrych, choć niższych od rekordu zbiorów."
+   }
+  ]
+ },
  "pj-swiadczenia-emerytalne-i-socjalne-w-azji": {
   "thesis": "W Azji nie będzie emerytur i świadczeń socjalnych takich jak w Europie; zapewnią je najwyżej niektóre firmy.",
   "rundy": [
@@ -5745,17 +5835,17 @@
   ]
  },
  "pj-trwalosc-chinskiego-modelu-wzrostu": {
-  "thesis": "Na początku września 2023 r. chiński wzrost oparty na nieruchomościach nie załamie się nagle.",
+  "thesis": "Od września 2023 r. chiński model wzrostu oparty na nieruchomościach nie przestanie nagle działać i nie nastąpi wielka zapaść.",
   "rundy": [
    {
-    "prior": 0.96,
+    "prior": 0.97,
     "priorConfidence": "wysoka",
-    "priorContext": "W sierpniu 2023 r. deweloper Country Garden spóźnił się z odsetkami, a Evergrande wystąpił w USA o ochronę przed wierzycielami. Pekin obniżał stopy i luzował zasady kredytów, a ekonomiści oczekiwali raczej powolnego hamowania niż nagłego krachu."
+    "priorContext": "W sierpniu 2023 r. chiński rynek nieruchomości przeżywał ostry kryzys z kłopotami wielkich deweloperów, a władze ogłaszały kolejne działania wspierające."
    },
    {
-    "prior": 0.96,
+    "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "W sierpniu 2023 r. deweloper Country Garden nie zapłacił odsetek od obligacji, a Evergrande wystąpił w USA o ochronę przed wierzycielami. Władze zapowiadały łagodzenie zasad kredytów mieszkaniowych, a większość ekonomistów spodziewała się przeciągającego się spadku, nie nagłej zapaści."
+    "priorContext": "W sierpniu 2023 r. Country Garden miał problemy z obsługą długu, a sprzedaż mieszkań spadała. Władze stopniowo łagodziły politykę."
    }
   ]
  },
@@ -5816,6 +5906,21 @@
     "prior": 0.55,
     "priorConfidence": "srednia",
     "priorContext": "W sierpniu 2023 r. rosyjska gospodarka rosła dzięki zamówieniom wojskowym, a inflacja przyspieszała z poziomu około 4%. W Turcji ceny rosły o kilkadziesiąt procent rocznie, lecz Bank Rosji, w odróżnieniu od tureckiego, podnosił stopy."
+   }
+  ]
+ },
+ "pj-tureckie-kontrole-statkow-ze-zbozem": {
+  "thesis": "Turcja mogłaby zablokować w cieśninach rosyjskie zboże z Morza Czarnego, ale raczej tego nie zrobi.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja właśnie wycofała się z umowy zbożowej. Turcja utrzymywała dobre relacje gospodarcze z Moskwą, a konwencja z Montreux gwarantuje przepływ statków handlowych w czasie pokoju."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lipcu 2023 r. po wyjściu Rosji z umowy zbożowej Turcja zabiegała o jej wznowienie. Utrzymywała ożywiony handel z Rosją i nie przyłączyła się do sankcji."
    }
   ]
  },
@@ -5925,17 +6030,17 @@
   ]
  },
  "pj-udzial-produktow-naftowych-w-eksporcie-rosji": {
-  "thesis": "Produkty naftowe, głównie paliwa, nadal będą stanowić dużą część rosyjskiego eksportu paliw kopalnych.",
+  "thesis": "Produkty naftowe, głównie paliwa, nadal będą stanowić dużą część rosyjskiego eksportu paliw kopalnych, choć ich udział będzie spadać.",
   "rundy": [
    {
-    "prior": 0.95,
+    "prior": 0.94,
     "priorConfidence": "wysoka",
-    "priorContext": "Mimo unijnego embarga z lutego 2023 r. Rosja wysyłała nadal duże ilości oleju napędowego i innych produktów, głównie do Turcji, Afryki, Ameryki Południowej i na Bliski Wschód. Produkty naftowe były drugim po ropie źródłem wpływów z surowców energetycznych."
+    "priorContext": "W połowie 2023 r. obowiązywało już unijne embargo na rosyjską ropę i produkty naftowe. Rosja przekierowywała dostawy do Azji, Turcji, Afryki i Ameryki Łacińskiej."
    },
    {
-    "prior": 0.96,
-    "priorConfidence": "wysoka",
-    "priorContext": "Po unijnym embargu z lutego 2023 r. Rosja przekierowała paliwa do Turcji, Afryki, Ameryki Południowej i na Bliski Wschód. Wysyłała ponad 2 mln baryłek produktów naftowych dziennie, co stanowiło dużą część jej dochodów z paliw kopalnych."
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2023 r. Rosja po embargu UE przekierowała eksport ropy i paliw do Azji i innych rynków, a eksport gazu rurociągami do Europy mocno spadł."
    }
   ]
  },
@@ -6135,17 +6240,17 @@
   ]
  },
  "pj-utrata-wplywow-z-cel-paliwowych": {
-  "thesis": "Wstrzymanie eksportu oleju napędowego i benzyny pozbawi rosyjski budżet wpływów z ceł od produktów ropopochodnych.",
+  "thesis": "Po wstrzymaniu eksportu benzyny i oleju napędowego rosyjski budżet straci dużą część wpływów z ceł od produktów naftowych, choć jakieś pozostaną.",
   "rundy": [
    {
-    "prior": 0.62,
+    "prior": 0.07,
     "priorConfidence": "srednia",
-    "priorContext": "Zakaz z 21 września 2023 r. objął benzynę i olej napędowy, którego Rosja wywoziła prawie milion baryłek dziennie. W ramach reformy podatkowej cła eksportowe na ropę i jej produkty stopniowo zmniejszano, zastępując je podatkiem od wydobycia."
+    "priorContext": "Pod koniec września 2023 r. Rosja wstrzymała eksport benzyny i oleju napędowego z powodu drożyzny i braków na rynku krajowym. Oczekiwano, że ograniczenie będzie przejściowe."
    },
    {
-    "prior": 0.8,
-    "priorConfidence": "srednia",
-    "priorContext": "21 września 2023 r. Rosja tymczasowo zakazała eksportu benzyny i oleju napędowego poza wybrane kraje dawnego ZSRR. W ramach wieloletniej zmiany podatkowej cła eksportowe były stopniowo wygaszane, a większość dochodów z ropy dawał podatek od wydobycia."
+    "prior": 0.2,
+    "priorConfidence": "niska",
+    "priorContext": "21 września 2023 r. Rosja bezterminowo zakazała eksportu benzyny i oleju napędowego, by opanować ceny na rynku wewnętrznym. Wielu analityków spodziewało się, że zakaz potrwa krótko."
    }
   ]
  },
@@ -6435,17 +6540,17 @@
   ]
  },
  "pj-wieloletni-wzrost-kursow-euro-i-dolara": {
-  "thesis": "Jeżeli Rosja będzie dalej prowadzić wojnę, euro wkrótce przekroczy 100 rubli, a kursy euro i dolara wobec rubla utrzymają się w wieloletnim trendzie wzrostowym.",
+  "thesis": "Dopóki Rosja prowadzi wojnę, wzrost kursów euro i dolara wobec rubla się nie odwróci i będzie częścią wieloletniego trendu.",
   "rundy": [
    {
-    "prior": 0.8,
+    "prior": 0.4,
     "priorConfidence": "srednia",
-    "priorContext": "Na przełomie czerwca i lipca 2023 r. rubel słabł po buncie Wagnera: dolar kosztował blisko 90 rubli, a euro ponad 95. Nadwyżka w handlu zagranicznym mocno zmalała w porównaniu z rekordowym 2022 r. Część ekspertów oczekiwała jednak ustabilizowania kursu."
+    "priorContext": "W połowie 2023 r. rubel wyraźnie słabł, a dolar kosztował około 90 rubli. Rok wcześniej rubel jednak mocno się umocnił mimo wojny."
    },
    {
-    "prior": 0.68,
+    "prior": 0.2,
     "priorConfidence": "srednia",
-    "priorContext": "Na początku lipca 2023 r., po buncie Wagnera, euro kosztowało około 97 rubli, a dolar blisko 90, najwięcej od wiosny 2022 r. Nadwyżka w handlu zagranicznym topniała, choć bank centralny i rząd miały narzędzia, by bronić waluty."
+    "priorContext": "Rubel wyraźnie słabł od końca 2022 r. po wcześniejszym silnym umocnieniu. Bank Rosji miał jeszcze możliwość podnoszenia stóp."
    }
   ]
  },
@@ -6510,17 +6615,17 @@
   ]
  },
  "pj-wplyw-chinskich-rezerw-na-cene-ropy": {
-  "thesis": "Dzięki ogromnym rezerwom ropy Chiny będą mogły wpływać na jej światową cenę i uwalniać zapasy, gdy uznają cenę za zbyt wysoką.",
+  "thesis": "Dzięki ogromnym rezerwom ropy Chiny będą mogły decydować o jej cenie i ją dyktować, uwalniając zapasy, gdy uznają cenę za zbyt wysoką.",
   "rundy": [
    {
-    "prior": 0.74,
-    "priorConfidence": "srednia",
-    "priorContext": "W połowie 2023 r. chińskie zapasy ropy szacowano na około miliarda baryłek i rosły dzięki tanim dostawom z Rosji i Iranu. Jako największy importer Chiny mogły zmniejszać zakupy, gdy ceny rosły."
+    "prior": 0.08,
+    "priorConfidence": "wysoka",
+    "priorContext": "W połowie 2023 r. Chiny kupowały dużo taniej ropy i powiększały zapasy, a OPEC+ ograniczał wydobycie, by podtrzymać ceny."
    },
    {
-    "prior": 0.6,
-    "priorConfidence": "srednia",
-    "priorContext": "W pierwszej połowie 2023 r. Chiny sprowadzały rekordowe ilości ropy i powiększały zapasy, korzystając z rabatów Rosji i Iranu. W 2021 r. Pekin po raz pierwszy otwarcie sprzedał część rezerw, by obniżyć ceny, choć wpływ był krótkotrwały; podaż ograniczały zaś Arabia Saudyjska i Rosja."
+    "prior": 0.06,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2023 r. Chiny zwiększały zapasy ropy, kupując także tańszy surowiec z Rosji. O cenie w dużej mierze decydowały cięcia OPEC+ i kondycja światowej gospodarki."
    }
   ]
  },
@@ -6750,17 +6855,17 @@
   ]
  },
  "pj-wysoka-wrzesniowa-doplata-do-paliw": {
-  "thesis": "Dopłata (damper) dla rosyjskich rafinerii za wrzesień 2023 r. też będzie bardzo wysoka.",
+  "thesis": "Wyliczona dopłata (damper) dla rosyjskich rafinerii za wrzesień 2023 r. też będzie bardzo wysoka, choć firmy mogą jej nie dostać, bo ceny były zbyt wysokie (na dieslu na pewno nie).",
   "rundy": [
    {
-    "prior": 0.6,
-    "priorConfidence": "niska",
-    "priorContext": "Latem 2023 r. dopłaty dla rosyjskich rafinerii były wysokie z powodu drogich paliw na świecie i słabego rubla, a rząd wprowadził zmniejszenie formuły od września, co budziło napięcia na rynku paliw."
+    "prior": 0.95,
+    "priorConfidence": "srednia",
+    "priorContext": "We wrześniu 2023 r. w Rosji drożały paliwa hurtowe, ceny eksportowe były wysokie, a rubel słaby. Mechanizm dopłat dla rafinerii został w tym miesiącu ograniczony o połowę."
    },
    {
-    "prior": 0.7,
-    "priorConfidence": "niska",
-    "priorContext": "We wrześniu 2023 r. Rosja miała kryzys paliwowy, a ceny eksportowe były wysokie. Rząd wcześniej zdecydował o obcięciu dampera o połowę od września, choć rozważano przywrócenie."
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "Ceny paliw w Rosji były rekordowe, a rubel słaby. Mechanizm dopłat dla rafinerii zależy od cen eksportowych i progów cen krajowych."
    }
   ]
  },
@@ -7080,17 +7185,17 @@
   ]
  },
  "pj-wzrost-swiatowych-cen-ropy": {
-  "thesis": "Ceny ropy Brent i WTI będą dalej rosły w drugiej połowie 2023 r.",
+  "thesis": "Wydaje się, że w drugiej połowie 2023 r. ropa Brent i WTI będzie drożeć.",
   "rundy": [
    {
-    "prior": 0.54,
+    "prior": 0.67,
     "priorConfidence": "srednia",
-    "priorContext": "W połowie lipca 2023 r. ropa Brent wróciła do około 80 dolarów po kilku miesiącach w przedziale 70–80. Główne agencje przewidywały umiarkowany wzrost cen dzięki cięciom OPEC+, ale rynek obawiał się spowolnienia gospodarczego."
+    "priorContext": "W połowie lipca 2023 r. Brent kosztował około 80 dolarów, po kilku miesiącach słabości. Arabia Saudyjska wprowadziła dodatkowe cięcie wydobycia."
    },
    {
-    "prior": 0.55,
+    "prior": 0.65,
     "priorConfidence": "srednia",
-    "priorContext": "W połowie lipca 2023 r. Brent wrócił w okolice 80 dolarów. Agencje i banki spodziewały się niedoboru w drugim półroczu z powodu cięć wydobycia, ale słaby popyt w Chinach i wysokie stopy studziły oczekiwania."
+    "priorContext": "W połowie lipca 2023 r. Brent kosztował około 80 dolarów po słabszym pierwszym półroczu. Arabia Saudyjska wprowadziła dodatkowe cięcie wydobycia, a Rosja zapowiedziała ograniczenie eksportu."
    }
   ]
  },
@@ -7364,6 +7469,21 @@
    }
   ]
  },
+ "pj-ziemia-i-praca-dla-chinczykow": {
+  "thesis": "Najpóźniej w 2024 r. Chińczycy będą mogli się w Rosji osiedlać i przede wszystkim dostaną pozwolenia na pracę, więc będzie ich tam pracować dużo.",
+  "rundy": [
+   {
+    "prior": 0.06,
+    "priorConfidence": "srednia",
+    "priorContext": "W połowie 2023 r. Rosja miała niedobory siły roboczej i mocno zwiększała handel z Chinami. Żadnego ogłoszonego otwarcia na osiedlanie Chińczyków nie było."
+   },
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2023 r. Rosja zmagała się z niedoborem pracowników po mobilizacji i emigracji oraz zbliżała się gospodarczo do Chin. Obawy przed chińskim osadnictwem na Dalekim Wschodzie były tam od lat żywe."
+   }
+  ]
+ },
  "pj-zloto-nie-pomoze-obronic-rubla": {
   "thesis": "W warunkach wojny i sankcji rezerwy złota nie pomogą rosyjskiemu bankowi centralnemu obronić rubla.",
   "rundy": [
@@ -7605,17 +7725,17 @@
   ]
  },
  "pjs-brak-rozmow-z-ue-po-smierci-nawalnego": {
-  "thesis": "Po śmierci Nawalnego władze Rosji nie będą miały w najbliższym czasie szans na rozmowy pokojowe z przywódcami UE.",
+  "thesis": "Po śmierci Nawalnego na pewno nie ma teraz szans na rozmowy pokojowe z Rosją.",
   "rundy": [
    {
-    "prior": 0.97,
+    "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "W lutym 2024 r. śmierć Nawalnego wywołała oburzenie w UE, a kontakty z Kremlem były już wcześniej szczątkowe."
+    "priorContext": "W lutym 2024 r. negocjacje pokojowe nie toczyły się od 2022 r. Rosja miała inicjatywę na froncie, a 16 lutego ogłoszono śmierć Nawalnego."
    },
    {
-    "prior": 0.97,
+    "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "W dniu ogłoszenia śmierci Nawalnego, w lutym 2024 r., przywódcy UE ostro oskarżali Kreml, a rozmów pokojowych nie prowadzono."
+    "priorContext": "Wojna trwała, rozmów pokojowych nie prowadzono, a śmierć Nawalnego w kolonii karnej wywołała oburzenie na Zachodzie."
    }
   ]
  },
@@ -7661,6 +7781,21 @@
     "prior": 0.95,
     "priorConfidence": "wysoka",
     "priorContext": "W grudniu 2024 r. Macron rozmawiał o możliwym kontyngencie po rozejmie. Otoczenie Trumpa wykluczało udział żołnierzy USA, a Kreml sprzeciwiał się obecności NATO."
+   }
+  ]
+ },
+ "pjs-brak-zniesienia-sankcji-w-porozumieniu": {
+  "thesis": "Raczej nie dojdzie do zdjęcia sankcji wobec Rosji i pełnego rozejmu.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2024 r. Trump prowadził w sondażach i zapowiadał szybkie zakończenie wojny. Rosja stawiała daleko idące warunki."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "Trump zapowiadał szybkie zakończenie wojny, ale stanowiska Rosji i Ukrainy były bardzo odległe. Biden właśnie zrezygnował ze startu."
    }
   ]
  },
@@ -7785,17 +7920,17 @@
   ]
  },
  "pjs-dlug-krajowy-na-finansowanie-budzetu": {
-  "thesis": "Rosja będzie nadal musiała pokrywać deficyt budżetu pożyczkami na rynku krajowym, także w 2026 r. przy niższych dochodach z ropy.",
+  "thesis": "Rosja i tak będzie musiała finansować deficyt budżetu pożyczkami na rynku krajowym.",
   "rundy": [
    {
     "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "W czerwcu 2025 r. Rosja miała wysoki deficyt, spadające dochody z ropy i finansowała go głównie obligacjami krajowymi."
+    "priorContext": "W czerwcu 2025 r. rosyjski deficyt budżetowy przekraczał plan, a głównym źródłem finansowania były obligacje sprzedawane na rynku krajowym."
    },
    {
-    "prior": 0.97,
+    "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "W czerwcu 2025 r. Rosja podniosła prognozę deficytu z powodu tańszej ropy. Zagraniczne rynki były dla niej zamknięte, a płynna część funduszu dobrobytu mocno się skurczyła."
+    "priorContext": "W czerwcu 2025 r. Rosja podniosła plan deficytu z powodu niższych dochodów z ropy. Głównym źródłem finansowania były już krajowe obligacje."
    }
   ]
  },
@@ -8144,6 +8279,21 @@
    }
   ]
  },
+ "pjs-krytyka-polskich-zakupow-uzbrojenia": {
+  "thesis": "Znajdą się krytycy, którzy będą mówić, że polskie zakupy uzbrojenia są za drogie lub niepotrzebne.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Polska zawierała bardzo duże kontrakty zbrojeniowe, a ich koszt i sens były już przedmiotem publicznej dyskusji."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2023 r. Polska zawierała bardzo duże kontrakty zbrojeniowe, a ich koszt i sens były już przedmiotem dyskusji."
+   }
+  ]
+ },
  "pjs-leasingodawcy-odzyskaja-czesc-pieniedzy": {
   "thesis": "Jeśli rosyjskie linie wykupią zatrzymane samoloty, leasingodawcy odzyskają przynajmniej część pieniędzy.",
   "rundy": [
@@ -8460,17 +8610,17 @@
   ]
  },
  "pjs-posrednik-wymieniajacy-rosyjskie-juany": {
-  "thesis": "Na rynku pojawi się pośrednik pozwalający rosyjskim firmom obejść problem „brudnych” juanów, których chińskie banki nie chcą przyjmować.",
+  "thesis": "Znajdzie się pośrednik, który będzie wymieniał Rosjanom „brudne” juany, niechciane przez chińskie banki, na „czyste”.",
   "rundy": [
    {
-    "prior": 0.97,
-    "priorConfidence": "wysoka",
-    "priorContext": "Latem 2024 r. chińskie banki masowo wstrzymywały płatności z Rosji, a firmy szukały agentów płatniczych i pośredników."
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W połowie 2024 r. po zaostrzeniu amerykańskich sankcji wtórnych chińskie banki często wstrzymywały płatności z Rosji. Rosyjskie firmy szukały pośredników."
    },
    {
     "prior": 0.92,
     "priorConfidence": "srednia",
-    "priorContext": "W lipcu 2024 r. po sankcjach na giełdę moskiewską chińskie banki utrudniały płatności z Rosji. Firmy korzystały już z agentów i państw trzecich."
+    "priorContext": "W 2024 r. chińskie banki po groźbie amerykańskich sankcji wtórnych coraz częściej odmawiały płatności z Rosji. Rosyjskie firmy szukały pośredników i okrężnych kanałów."
    }
   ]
  },
@@ -8535,17 +8685,17 @@
   ]
  },
  "pjs-przepisy-alkoholowe-po-bankowosci-islamskiej": {
-  "thesis": "Po wprowadzeniu bankowości islamskiej w południowych regionach Rosji wkrótce zaczną tam wprowadzać przepisy ograniczające sprzedaż i produkcję alkoholu.",
+  "thesis": "Po bankowości islamskiej w południowych regionach Rosji krok po kroku będą wprowadzane kolejne zasady islamu, na przykład przepisy o sprzedaży i produkcji alkoholu.",
   "rundy": [
    {
-    "prior": 0.08,
+    "prior": 0.05,
     "priorConfidence": "srednia",
-    "priorContext": "Od 1 września 2023 r. w Tatarstanie, Baszkirii, Czeczenii i Dagestanie ruszył dwuletni eksperyment z bankowością partnerską, zgodną z zasadami islamu. Dotyczył on wyłącznie usług finansowych."
+    "priorContext": "We wrześniu 2023 r. w Rosji ruszał eksperyment z bankowością islamską w kilku republikach. Prawo federalne pozostawało świeckie."
    },
    {
-    "prior": 0.1,
+    "prior": 0.07,
     "priorConfidence": "srednia",
-    "priorContext": "We wrześniu 2023 r. w Tatarstanie, Baszkirii, Czeczenii i Dagestanie ruszał dwuletni eksperyment z bankowością partnerską. Część regionów, zwłaszcza Czeczenia, już wcześniej mocno ograniczała sprzedaż alkoholu."
+    "priorContext": "We wrześniu 2023 r. w Rosji ruszył eksperyment z bankowością partnerską w Tatarstanie, Baszkirii, Czeczenii i Dagestanie. Miał przyciągnąć kapitał z państw muzułmańskich."
    }
   ]
  },
@@ -8789,6 +8939,21 @@
    }
   ]
  },
+ "pjs-rosja-nie-wyprzedzi-chin-w-statkach": {
+  "thesis": "Rosja raczej nie prześcignie Korei Południowej ani Chin w produkcji statków.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2024 r. Chiny, Korea Południowa i Japonia budowały ogromną większość światowego tonażu. Rosyjskie stocznie miały śladowy udział i były objęte sankcjami."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny, Korea Południowa i Japonia budowały zdecydowaną większość światowego tonażu. Udział Rosji był marginalny."
+   }
+  ]
+ },
  "pjs-rosja-nie-zdobedzie-charkowa": {
   "thesis": "Rosja w ówczesnych warunkach raczej nie zdobędzie Charkowa.",
   "rundy": [
@@ -9000,17 +9165,17 @@
   ]
  },
  "pjs-rubio-nie-pojedzie-do-moskwy": {
-  "thesis": "Marco Rubio nie pojedzie na nadchodzące rozmowy w Moskwie.",
+  "thesis": "Marco Rubio chyba nie pojedzie do Moskwy, przynajmniej na razie.",
   "rundy": [
    {
-    "prior": 0.97,
+    "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "30 listopada 2025 r. trwały rozmowy USA i Ukrainy na Florydzie, a wyjazd do Moskwy zapowiadano dla Steve’a Witkoffa."
+    "priorContext": "Trwały rozmowy o planie pokojowym dla Ukrainy. Do Moskwy wybierał się wysłannik Trumpa, a Rubio uczestniczył w rozmowach z Ukraińcami."
    },
    {
-    "prior": 0.99,
+    "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "Pod koniec listopada 2025 r. zapowiadano wyjazd Steve’a Witkoffa do Moskwy po rozmowach z Ukraińcami na Florydzie. Udziału Rubio nie ogłaszano."
+    "priorContext": "Pod koniec listopada 2025 r. po rozmowach nad planem pokojowym zapowiadano wizytę Steve'a Witkoffa w Moskwie. Rubio uczestniczył w rozmowach z Ukraińcami."
    }
   ]
  },
@@ -9420,17 +9585,17 @@
   ]
  },
  "pjs-wiecej-lotow-po-wykupie-samolotow": {
-  "thesis": "Wykup i przerejestrowanie przejętych samolotów umożliwią rosyjskim liniom zwiększenie liczby lotów międzynarodowych.",
+  "thesis": "Wykup i przerejestrowanie samolotów od zachodnich leasingodawców umożliwią rosyjskim liniom zwiększenie liczby lotów międzynarodowych.",
   "rundy": [
+   {
+    "prior": 0.65,
+    "priorConfidence": "srednia",
+    "priorContext": "We wrześniu 2023 r. Rosja finansowała z funduszy państwowych wykup samolotów od zachodnich leasingodawców. Ruch międzynarodowy odbudowywał się głównie w kierunku Turcji, Azji i Zatoki, ale flota borykała się z brakiem części."
+   },
    {
     "prior": 0.6,
     "priorConfidence": "niska",
-    "priorContext": "W 2023 r. rosyjscy przewoźnicy zaczęli rozliczać się z leasingodawcami z pomocą środków państwowych, co pozwalało legalizować część maszyn."
-   },
-   {
-    "prior": 0.68,
-    "priorConfidence": "niska",
-    "priorContext": "We wrześniu 2023 r. rosyjskie linie, przy pomocy państwowych pieniędzy, zaczęły rozliczać się z zachodnimi leasingodawcami za część samolotów. Ruch międzynarodowy odbudowywał się, głównie na kierunkach państw bez sankcji."
+    "priorContext": "We wrześniu 2023 r. rosyjskie linie przy wsparciu państwowych pieniędzy rozliczały się z zachodnimi leasingodawcami za część zatrzymanych samolotów."
    }
   ]
  },
@@ -9716,6 +9881,21 @@
     "prior": 0.93,
     "priorConfidence": "wysoka",
     "priorContext": "We wrześniu 2024 r. prognozy MAE i OPEC zgodnie wskazywały, że wzrost popytu na ropę pochodzi z krajów rozwijających się, a w OECD stagnuje lub spada."
+   }
+  ]
+ },
+ "pjs-zwolennicy-rosji-zakwestionuja-inspekcje": {
+  "thesis": "Zwolennicy Rosji będą twierdzić, że zajmowanie i kontrolowanie tankowców jest niezgodne z prawem.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2026 r. państwa zachodnie zaczęły zatrzymywać tankowce tzw. floty cieni, a Moskwa protestowała, powołując się na prawo morskie. Spór o legalność takich działań już trwał."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "USA i państwa europejskie zatrzymywały tankowce floty cieni, a Moskwa już protestowała, nazywając takie działania bezprawnymi."
    }
   ]
  }

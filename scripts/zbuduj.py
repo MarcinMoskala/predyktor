@@ -249,6 +249,20 @@ def jest_artykul(r):
     return bool(r.get("file")) and (CORPUS / r["file"]).exists()
 
 
+def zapisz_spory(predictions):
+    """Obrona, zarzut i odpowiedź do każdego rozstrzygnięcia; osobny plik, bo potrzebuje go tylko strona predykcji.
+    Spór dotyczy konkretnego brzmienia i oceny: gdy któreś się zmieni, znika, dopóki nie powstanie nowy."""
+    spory = {}
+    for f in sorted((AN / "predykcje" / "spory").glob("*.json")):
+        spory.update(load_json(f))
+    razem = {p["id"]: spory[p["id"]] for p in predictions
+             if p["id"] in spory and (spory[p["id"]]["teza"], spory[p["id"]]["ocena"]) == (p.get("thesis"), p["outcome"])}
+    (OUT.parent / "spory.json").write_text(json.dumps(
+        {i: {k: x[k] for k in ("obrona", "atak", "odpowiedz", "data", "zrodla", "przedtem") if x.get(k)} for i, x in razem.items()}, ensure_ascii=False), encoding="utf-8")
+    if razem:
+        print(f"Spory o rozstrzygnięcia: {len(razem)} z {len(predictions)} predykcji")
+
+
 def build():
     index = load_index()
     kon = Konteksty()
@@ -492,12 +506,15 @@ def build():
                 if b.get("blindOutcome") and b["blindOutcome"] != pr["outcome"]:
                     pr["blindOutcomeUnverified"] = b["blindOutcome"]
             wynik = (korekty.get(pr["id"]) or {}).get("outcome") or pr["outcome"]  # ocena po korekcie decyduje, czy szansa jest potrzebna
-            if wynik != "nierozstrzygalna" and b.get("prior") is not None:
-                pr["prior"] = b["prior"]
+            osobna = szanse.get(pr["id"], ("",))[0] == b["thesis"]
+            if wynik != "nierozstrzygalna" and wynik in OUTCOMES and b.get("prior") is None and not osobna and not pr.get("unreviewed"):
+                bez_szansy.append(pr["id"])  # po korekcie teza dostała wynik, a jej szansy nikt jeszcze nie szacował
+            elif wynik != "nierozstrzygalna" and (osobna or b.get("prior") is not None):
+                pr["prior"] = b.get("prior")
                 pr["priorConfidence"] = b.get("priorConfidence")
                 pr["priorContext"] = b.get("priorContext")
                 pr["priorReference"] = b.get("priorReference") or []
-                if szanse.get(pr["id"], ("",))[0] == b["thesis"]:  # szacowana osobno, bez znajomości wyniku
+                if osobna:  # szacowana osobno, bez znajomości wyniku
                     pr.update(szanse[pr["id"]][1], priorBlind=True)
                 else:
                     bez_szansy.append(pr["id"])
@@ -592,6 +609,7 @@ def build():
         kon.zapisz()
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    zapisz_spory(predictions)
     print(f"Zapisano {OUT.relative_to(ROOT)}: {len(predictions)} predykcji, {len(statements)} wypowiedzi, {len(sources)} źródeł")
     for a in analysts + [{"name": f"„{x['title']}”", **x} for x in ksiazki]:
         m = a["metrics"]
