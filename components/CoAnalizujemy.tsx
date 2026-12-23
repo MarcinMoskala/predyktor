@@ -7,12 +7,12 @@ import { odmiana } from "@/lib/tekst";
 const TYPY_DOMYSLNE = "żarty, recenzje, debaty wielu osób i tematy spoza głównej dziedziny"; // gdy profil nie podaje własnych
 const suma = (xs: number[]) => xs.reduce((a, b) => a + b, 0);
 
-function Komorka({ read, graded }: { read: number; graded: number }) {
-  return <td>{read ? <><b className="mono">{fmt(read)}</b><small>w wyniku {fmt(graded)}</small></> : <span className="pk-muted" aria-label="brak">–</span>}</td>;
+function Komorka({ read, withForecasts, graded }: Pick<CoverageRow, "read" | "withForecasts" | "graded">) {
+  return <td>{read ? <><b className="mono">{fmt(read)}</b><small><span>z prognozami </span>{fmt(withForecasts)}</small><small><span>ocenione </span>{fmt(graded)}</small></> : <span className="pk-muted" aria-label="brak">–</span>}</td>;
 }
 
 function Wiersz({ w }: { w: CoverageRow }) {
-  return <tr><th scope="row">{w.label}</th>{w.periods.map(([read, graded], i) => <Komorka key={i} read={read} graded={graded} />)}<Komorka read={w.read} graded={w.graded} /></tr>;
+  return <tr><th scope="row">{w.label}</th><td className="pk-zakres-podpisy" aria-hidden><b>przeczytane</b><small>z prognozami</small><small>ocenione</small></td>{w.periods.map(([read, withForecasts, graded], i) => <Komorka key={i} read={read} withForecasts={withForecasts} graded={graded} />)}<Komorka read={w.read} withForecasts={w.withForecasts} graded={w.graded} /></tr>;
 }
 
 function Nieprzeczytane({ s }: { s: KnownList }) {
@@ -26,8 +26,8 @@ function Nieprzeczytane({ s }: { s: KnownList }) {
 export default function CoAnalizujemy({ a }: { a: Analyst }) {
   const { rows, known, exceptions, places } = a.coverage;
   const razem: CoverageRow = {
-    label: "Razem", kind: "article", own: false, read: suma(rows.map(r => r.read)), graded: suma(rows.map(r => r.graded)), undated: suma(rows.map(r => r.undated)),
-    periods: periods.map((_, i) => [suma(rows.map(r => r.periods[i][0])), suma(rows.map(r => r.periods[i][1]))]),
+    label: "Razem", kind: "article", own: false, read: suma(rows.map(r => r.read)), withForecasts: suma(rows.map(r => r.withForecasts)), graded: suma(rows.map(r => r.graded)), undated: suma(rows.map(r => r.undated)),
+    periods: periods.map((_, i) => [suma(rows.map(r => r.periods[i][0])), suma(rows.map(r => r.periods[i][1])), suma(rows.map(r => r.periods[i][2]))]),
   };
   const puste = periods.filter((_, i) => !razem.periods[i][0]);
   const cel = { label: `Co analizujemy – ${a.name}`, entity: { type: "materials", key: a.id, parentKey: a.id }, path: "docs/standard-materialow.md", kind: "question" as const };
@@ -41,7 +41,7 @@ export default function CoAnalizujemy({ a }: { a: Analyst }) {
         {rows.length > 1 && <tfoot><Wiersz w={razem} /></tfoot>}
       </table>
       <p className="pk-fine">
-        Duża liczba to przeczytane materiały, a „w wyniku” mówi, z ilu z nich co najmniej jedna prognoza weszła do trafności. Pozostałe nie zawierały sprawdzalnej prognozy, nie zostały wylosowane albo ich prognozy nie są jeszcze rozstrzygnięte.
+        Duża liczba to przeczytane materiały. „Z prognozami” to te, w których autor coś zapowiada, a „ocenione” to te, z których co najmniej jedna prognoza liczy się do trafności. Nie oceniamy wszystkich, żeby każdego analityka mierzyć na podobnej próbie: o wyborze decyduje losowanie. Odpadają też prognozy zbyt ogólne, by je sprawdzić, i te, które jeszcze czekają na rozstrzygnięcie.
         {razem.undated > 0 && ` ${fmt(razem.undated)} ${odmiana(razem.undated, "materiał nie ma", "materiały nie mają", "materiałów nie ma")} ustalonej daty, więc ${odmiana(razem.undated, "jest", "są", "jest")} tylko w kolumnie „Razem”.`}
       </p>
       {places.length > 0 && <p className="pk-fine"><b>Najczęstsze redakcje i cudze kanały:</b> {places.map(m => `${m.name} (${fmt(m.read)})`).join(", ")}. W nawiasie jest liczba przeczytanych materiałów.</p>}

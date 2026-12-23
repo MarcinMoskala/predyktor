@@ -88,10 +88,10 @@ export interface Metrics {
   predictions: number; statements: number;
   profile?: Profile;
 }
-/** Jeden rodzaj materiałów analityka: ile przeczytano i z ilu prognozy weszły do wyniku, także w podziale na okresy (jak w `periods`). */
+/** Jeden rodzaj materiałów analityka: ile przeczytano, w ilu są prognozy i z ilu prognozy weszły do trafności, także w podziale na okresy (jak w `periods`). */
 export interface CoverageRow {
-  label: string; kind: SourceKind; own: boolean; outlet?: string; read: number; graded: number; /** bez ustalonej daty */ undated: number;
-  periods: [read: number, graded: number][];
+  label: string; kind: SourceKind; own: boolean; outlet?: string; read: number; withForecasts: number; graded: number; /** bez ustalonej daty */ undated: number;
+  periods: [read: number, withForecasts: number, graded: number][];
 }
 /** Spis znanych materiałów: ile ich jest, ile przeczytano, a ile (`partial`) znamy tylko z fragmentu. */
 export interface KnownList { what: "nagrania" | "teksty"; name: string; outlet: string | null; date: string; known: number; read: number; partial?: number; note?: string }

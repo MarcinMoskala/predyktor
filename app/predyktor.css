@@ -496,22 +496,26 @@
 .pk-zakres tbody th, .pk-zakres tfoot th { background: none; color: var(--ink); font-size: 14px; font-weight: 550; letter-spacing: 0; text-transform: none; }
 .pk-zakres thead th { white-space: nowrap; }
 .pk-zakres td b { font-size: 16px; font-weight: 500; }
+.pk-zakres .pk-zakres-podpisy { display: none; } /* tylko na wąskim ekranie: podpisy raz, a w kolumnach same liczby */
 .pk-zakres td small { display: block; color: var(--muted); font-size: 11.5px; font-weight: 400; white-space: nowrap; }
 .pk-zakres tfoot th, .pk-zakres tfoot td { background: #f6f8f8; border-top: 2px solid var(--line); border-bottom: 0; font-weight: 650; }
 .pk-poza { margin: 0; padding: 14px 18px 14px 34px; background: #fff; border: 1px solid var(--line); border-radius: 12px; line-height: 1.5; font-size: 14.5px; }
 .pk-poza li + li { margin-top: 6px; }
 @media (max-width: 860px) { .pk-zrodla { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 760px) {
-  /* nazwa rodzaju w osobnym wierszu, pod nią pięć liczb */
+  /* nazwa rodzaju w osobnym wierszu, pod nią podpisy i pięć kolumn liczb */
   .pk-zakres, .pk-zakres thead, .pk-zakres tbody, .pk-zakres tfoot { display: block; }
-  .pk-zakres tr { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.12fr); }
+  .pk-zakres tr { display: grid; grid-template-columns: 88px repeat(5, minmax(0, 1fr)); }
   .pk-zakres tr > th:first-child { grid-column: 1 / -1; border-bottom: 0; padding-bottom: 0; }
-  .pk-zakres thead tr > th:first-child { display: none; }
+  .pk-zakres thead tr > th:first-child { grid-column: auto; padding: 0; font-size: 0; }
   .pk-zakres tfoot td { border-top: 0; }
-  .pk-zakres thead th { font-size: 10.5px; letter-spacing: 0; text-transform: none; }
-  .pk-zakres th, .pk-zakres td { padding-inline: 4px; }
-  .pk-zakres td:last-child, .pk-zakres thead th:last-child { padding-right: 10px; }
-  .pk-zakres td small { font-size: 9.5px; white-space: normal; line-height: 1.25; }
+  .pk-zakres thead th { font-size: 11px; line-height: 1.25; letter-spacing: 0; text-transform: none; white-space: normal; }
+  .pk-zakres th, .pk-zakres td { padding-inline: 2px; }
+  .pk-zakres td:last-child, .pk-zakres thead th:last-child { padding-right: 8px; }
+  .pk-zakres td b, .pk-zakres td small { display: block; font-size: 13px; line-height: 20px; }
+  .pk-zakres td small span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .pk-zakres .pk-zakres-podpisy { display: block; padding-left: 10px; text-align: left; }
+  .pk-zakres .pk-zakres-podpisy b, .pk-zakres .pk-zakres-podpisy small { color: var(--muted); font-size: 11.5px; font-weight: 400; }
   .pk-zrodlo { gap: 12px; padding: 13px 14px; }
   .pk-zrodlo-dalej { display: none; }
 }

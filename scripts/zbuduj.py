@@ -27,6 +27,7 @@ import os
 import random
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -716,6 +717,7 @@ def pokrycie(osoba, predictions, statements, sources, materialy, znane):
     """Co przeczytano i co z tego weszło do wyniku: typ materiału × okres. Własne kanały i blogi mają osobne wiersze."""
     mapa, typy = mapa_zrodel(), load_json(AN / "standard" / "typy.json", {})
     ocenione = {statements[i]["sourceId"] for p in predictions if p["person"] == osoba and liczy_sie(p) for i in p["statementIds"]}
+    wycofane = Counter(i.rsplit("--", 1)[0] for f in ("nie-prognoza", "nie-ten-mowca") for i in load_json(AN / "predykcje" / f"{f}.json", {}))
     okresy = [n for n, _, _ in standard.OKRESY]
     wiersze, wyjatki, inne = {}, 0, {}
     for m in (m for m in materialy if m["osoba"] == osoba):
@@ -727,17 +729,19 @@ def pokrycie(osoba, predictions, statements, sources, materialy, znane):
             klucz, opis = (z["id"], {"label": z["wlasne"][osoba], "outlet": z["id"]}) if wlasne else (m["rodzaj"], {})
             if not wlasne:
                 inne[z["nazwa"]] = inne.get(z["nazwa"], 0) + 1
-        w = wiersze.setdefault(klucz, {"kind": m["rodzaj"], "own": bool(opis), **opis, "read": 0, "graded": 0, "undated": 0, "periods": [[0, 0] for _ in okresy]})
+        w = wiersze.setdefault(klucz, {"kind": m["rodzaj"], "own": bool(opis), **opis, "read": 0, "withForecasts": 0, "graded": 0, "undated": 0, "periods": [[0, 0, 0] for _ in okresy]})
         oceniony = m["id"] in ocenione
+        z_prognozami = oceniony or m.get("wypowiedzi", 0) > wycofane[m["id"]]
         w["read"] += 1
+        w["withForecasts"] += z_prognozami
         w["graded"] += oceniony
         wyjatki += oceniony and typy.get(m["id"], {}).get("pasuje") is False
         o = standard.okres(m["data"])
         if o is None:
             w["undated"] += 1
         else:
-            w["periods"][okresy.index(o)][0] += 1
-            w["periods"][okresy.index(o)][1] += oceniony
+            for i, x in enumerate((1, z_prognozami, oceniony)):
+                w["periods"][okresy.index(o)][i] += x
     ma_wlasne = {w["kind"] for w in wiersze.values() if w["own"]}
     for w in wiersze.values():
         if not w["own"]:
