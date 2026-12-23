@@ -18,7 +18,7 @@ const links = [
 ];
 
 function isActive(href: string, path: string) {
-  if (href === "/") return path === "/" || ["/analitycy", "/ksiazki", "/predykcje", "/wypowiedzi"].some(p => path.startsWith(p));
+  if (href === "/") return path === "/" || ["/analitycy", "/ksiazki", "/zrodla", "/predykcje", "/wypowiedzi"].some(p => path.startsWith(p));
   return path.startsWith(href);
 }
 
@@ -76,7 +76,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
       <dialog ref={dialog} className="searchDialog" onClick={e => { if (e.target === dialog.current) dialog.current?.close(); }}>
         <div className="dialogTitle">
           <Search size={19} />
-          <input autoFocus aria-label="Szukaj analityków i predykcji" placeholder="Szukaj analityków, książek i predykcji…" value={term} onChange={e => setTerm(e.target.value)} />
+          <input autoFocus aria-label="Szukaj analityków, źródeł i predykcji" placeholder="Szukaj analityków, źródeł i predykcji…" value={term} onChange={e => setTerm(e.target.value)} />
           <button onClick={() => dialog.current?.close()} aria-label="Zamknij wyszukiwanie"><X size={18} /></button>
         </div>
         <div className="results">

@@ -53,7 +53,7 @@ export function Meter({ value, max = 100, color }: { value: number | null; max?:
   );
 }
 
-/** Analityk albo książka – wszystko, co ma nazwę i miary. */
+/** Analityk, książka albo źródło – wszystko, co ma nazwę i miary. */
 type Rated = { name: string; pending?: number; metrics: Metrics };
 /** Znaczek przy analityku, którego tezy są jeszcze w trakcie oceny. */
 export const Czesciowy = ({ a }: { a: { pending: number } }) => a.pending > 0 ? <span className="pk-chip tone-neutral">wynik częściowy</span> : null;

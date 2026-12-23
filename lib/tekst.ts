@@ -30,4 +30,8 @@ export function findQuote(paragraph: string, quote: string): [number, number] | 
   return [start, last + lastLen];
 }
 
+/** Forma rzeczownika przy liczbie: 1 materiał, 2 materiały, 5 materiałów. */
+export const odmiana = (n: number, jeden: string, kilka: string, wiele: string) =>
+  n === 1 ? jeden : n % 10 >= 2 && n % 10 <= 4 && !(n % 100 >= 12 && n % 100 <= 14) ? kilka : wiele;
+
 export const shorten = (s: string, n = 220) => (s.length > n ? s.slice(0, n).replace(/\s+\S*$/, "") + "…" : s);

@@ -4,7 +4,7 @@ import { ExternalLink } from "lucide-react";
 import { analyst, book, books, bookSubject, dateLabel } from "@/lib/dane";
 import { Crumbs, fmt, MetricTile, metricKeys, SnapshotDate } from "@/components/Widok";
 import { Komentuj } from "@/components/Komentarze";
-import { Okladka } from "@/components/KartaKsiazki";
+import { Okladka } from "@/components/KartaZrodla";
 import PredykcjeZRozkladem from "@/components/PredykcjeZRozkladem";
 import ProfilPrognoz from "@/components/ProfilPrognoz";
 
@@ -20,7 +20,7 @@ export default async function Page({ params }: Props) {
   const b = book((await params).id) ?? notFound(), a = analyst(b.person), s = bookSubject(b);
   return (
     <div className="pk-page">
-      <Crumbs items={[{ href: "/", label: "Ranking" }, { label: b.title }]} />
+      <Crumbs items={[{ href: "/", label: "Ranking" }, { href: "/#zrodla", label: "Źródła" }, { label: b.title }]} />
       <header className="pk-profile">
         <Okladka b={b} size={72} />
         <div>

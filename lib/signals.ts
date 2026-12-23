@@ -40,6 +40,8 @@ export function widok(pathname: string): { key: string; entity?: Encja } {
   const [a, b, c] = seg;
   if (a === "analitycy" && b && c) return { key: "metryka", entity: { type: "metric", key: `${b}/${c}`, parentKey: b } };
   if (a === "analitycy" && b) return { key: "analityk", entity: { type: "analyst", key: b } };
+  if (a === "ksiazki" && b && !c) return { key: "ksiazka", entity: { type: "book", key: b } };
+  if (a === "zrodla" && b) return c ? { key: "metryka", entity: { type: "metric", key: `${b}/${c}` } } : { key: "zrodlo", entity: { type: "source", key: b } };
   if (a === "predykcje" && b) return { key: "predykcja", entity: { type: "prediction", key: b } };
   if (a === "wypowiedzi" && b) return { key: "wypowiedz", entity: { type: "statement", key: b } };
   if (a === "prognozy" && b) return { key: "prognoza", entity: { type: "forecast", key: b } };

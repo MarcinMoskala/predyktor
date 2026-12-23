@@ -2,10 +2,11 @@ import Link from "next/link";
 import { Komentuj } from "@/components/Komentarze";
 import { dk } from "@/lib/komentarz-cel";
 import {
-  analysts, analystSubject, boldness, books, bookSubject, criteria, dateLabel, metricInfo, palette, pct, signed, statementUrl, predictionUrl,
+  analysts, analystSubject, boldness, books, bookSubject, criteria, dateLabel, metricInfo, outlet, palette, pct, signed, statementUrl, predictionUrl,
   type MetricKey, type Outcome, type Prediction, type Subject,
 } from "@/lib/dane";
 import { Avatar, Badge, Crumbs, KindIcon, Meter, fmt, metricKeys, metricMissing, metricValue, SnapshotDate } from "@/components/Widok";
+import { ZnakZrodla } from "@/components/KartaZrodla";
 import { Explain } from "@/components/Wzory";
 import { shorten } from "@/lib/tekst";
 
@@ -74,7 +75,7 @@ function Quality({ a }: { a: Subject }) {
   const best = [...hardScored].filter(p => gain(p) > 0).sort((x, y) => gain(y) - gain(x)).slice(0, 8);
   const worst = [...hardScored].filter(p => gain(p) < 0).sort((x, y) => gain(x) - gain(y)).slice(0, 8);
   const [lo, hi] = q.ci;
-  const others = (a.type === "book" ? books.map(bookSubject) : analysts.map(analystSubject)).filter(o => o.id !== a.id);
+  const others = a.type === "source" ? [] : (a.type === "book" ? books.map(bookSubject) : analysts.map(analystSubject)).filter(o => o.id !== a.id);
   const overlaps = others.filter(o => {
     const [l1, h1] = q.ci, [l2, h2] = o.metrics.quality.ci;
     return l1 != null && l2 != null && h1! >= l2 && h2! >= l1;
@@ -243,16 +244,16 @@ function Frequency({ a }: { a: Subject }) {
   );
 }
 
-/** Szczegóły jednej miary: ta sama strona dla analityka i dla książki. */
+/** Szczegóły jednej miary: ta sama strona dla analityka, książki i źródła. */
 export default function StronaOceny({ a, k }: { a: Subject; k: MetricKey }) {
-  const info = metricInfo[k], v = metricValue(a, k), book = a.type === "book";
+  const info = metricInfo[k], v = metricValue(a, k), zrodlo = a.type === "source" ? outlet(a.id) : undefined;
   const cel = { label: `${info.label} – ${a.name}`, entity: { type: "metric", key: `${a.id}/${k}`, parentKey: a.person }, path: "scripts/zbuduj.py", kind: "dispute" as const };
   const metoda = { label: `Jak liczymy: ${info.label}`, entity: { type: "method", key: k }, path: "components/Wzory.tsx", kind: "question" as const };
   return (
     <div className="pk-page">
       <Crumbs items={[{ href: "/", label: "Ranking" }, { href: a.base, label: a.name }, { label: info.label }]} />
       <header className="pk-profile">
-        <Avatar id={a.person} size={52} />
+        {zrodlo ? <ZnakZrodla z={zrodlo} size={52} /> : <Avatar id={a.person} size={52} />}
         <div>
           <h1>{info.label}</h1>
           <p>{a.name} · {info.question}</p>
@@ -264,7 +265,7 @@ export default function StronaOceny({ a, k }: { a: Subject; k: MetricKey }) {
         {metricKeys.map(m => <Link key={m} href={`${a.base}/${m}`} aria-current={m === k ? "page" : undefined}>{metricInfo[m].short}</Link>)}
       </nav>
       <section className="pk-section" {...dk(cel)}>
-        <div className="pk-h-row"><h2 className="pk-h2">{book ? "Dlaczego taki wynik tej książki" : "Dlaczego taki wynik u tego analityka"}</h2><Komentuj cel={cel} ikona /></div>
+        <div className="pk-h-row"><h2 className="pk-h2">{a.type === "book" ? "Dlaczego taki wynik tej książki" : zrodlo ? "Dlaczego taki wynik tego źródła" : "Dlaczego taki wynik u tego analityka"}</h2><Komentuj cel={cel} ikona /></div>
         {a.pending > 0 && <p className="pk-fine pk-czesciowy"><b>Wynik jest częściowy.</b> Kolejne prognozy są jeszcze oceniane i nie wchodzą do wyniku.</p>}
         {v == null && k !== "czestotliwosc" ? <div className="pk-null"><strong>brak danych</strong><p>{metricMissing(a, k)}</p></div> : null}
         {k === "jakosc" && v != null && <Quality a={a} />}

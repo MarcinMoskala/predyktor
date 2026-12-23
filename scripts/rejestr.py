@@ -51,19 +51,19 @@ def odswiez(dane):
     """Spis materiałów z plików lektury; tytuły i adresy z danych strony, korpusu albo poprzedniego spisu (w CI korpusu nie ma)."""
     stare, opis = materialy(), {}
     for r in linie(KORPUS / "indeks.jsonl"):
-        opis[r["id"]] = (r.get("title"), r.get("url"), r.get("date"))
+        opis[r["id"]] = (r.get("title"), r.get("url"), r.get("date"), r.get("source"))
     for f in KORPUS.glob("youtube/*/index.json"):
         for r in load(f):
-            opis[r["id"]] = (r.get("title"), r.get("url"), r.get("date"))
+            opis[r["id"]] = (r.get("title"), r.get("url"), r.get("date"), r.get("channel"))
     na_stronie = Counter(s["sourceId"] for s in dane["statements"].values())
     zrodla = dane["sources"].values() if isinstance(dane["sources"], dict) else dane["sources"]
-    opis.update({s["id"]: (s["title"], s["url"], s["date"]) for s in zrodla})
+    opis.update({s["id"]: (s["title"], s["url"], s["date"], s["publisher"]) for s in zrodla})
     out = []
     for f in sorted((AN / "wypowiedzi").glob("*/*.json")):
         r = load(f)
         i, st = r["sourceId"], stare.get(r["sourceId"], {})
-        t, u, d = opis.get(i) or (st.get("tytul"), st.get("adres"), st.get("data"))
-        out.append({"id": i, "osoba": f.parent.name, "rodzaj": r.get("kind"), "tytul": t, "data": d, "adres": u,
+        t, u, d, w = opis.get(i) or (st.get("tytul"), st.get("adres"), st.get("data"), st.get("wydawca"))
+        out.append({"id": i, "osoba": f.parent.name, "rodzaj": r.get("kind"), "tytul": t, "data": d, "adres": u, "wydawca": (w or "").strip() or None,
                     "przeczytano": st.get("przeczytano") or datetime.date.today().isoformat(),
                     "czytal": (r.get("model") or "claude").split(":")[0], "wypowiedzi": len(r.get("statements", [])), "na_stronie": na_stronie[i]})
     zapisz(MATERIALY, "".join(json.dumps(m, ensure_ascii=False) + "\n" for m in out))

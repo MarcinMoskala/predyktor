@@ -12,6 +12,8 @@ export interface Source {
   speakerShare?: number | null; analysisNotes?: string | null; statementCount?: number;
   /** Książka analizowana w całości: ma własną stronę /ksiazki/<bookId>. */
   bookId?: string;
+  /** Główne źródło (kanał, blog, portal), z którego pochodzi materiał: ma stronę /zrodla/<outlet>. */
+  outlet?: string;
 }
 export interface Statement {
   id: string; person: string; sourceId: string; date: string | null; quote: string; claim: string | null;
@@ -86,18 +88,34 @@ export interface Metrics {
   predictions: number; statements: number;
   profile?: Profile;
 }
-export interface Analyst { id: string; name: string; bio: string; /** Zastrzeżenie, gdy oceniono tylko wycinek materiałów. */ scope?: string; /** Predykcje jeszcze bez oceny – nie wchodzą do wyników. */ pending: number; metrics: Metrics }
+/** Jeden rodzaj materiałów analityka: ile przeczytano i z ilu prognozy weszły do wyniku, także w podziale na okresy (jak w `periods`). */
+export interface CoverageRow {
+  label: string; kind: SourceKind; own: boolean; outlet?: string; read: number; graded: number; /** bez ustalonej daty */ undated: number;
+  periods: [read: number, graded: number][];
+}
+/** Spis znanych materiałów: ile ich jest, ile przeczytano, a ile (`partial`) znamy tylko z fragmentu. */
+export interface KnownList { what: "nagrania" | "teksty"; name: string; outlet: string | null; date: string; known: number; read: number; partial?: number; note?: string }
+export interface Coverage { rows: CoverageRow[]; known: KnownList[]; /** materiały pomijanego typu, które zostały w wyniku */ exceptions: number }
+export interface Analyst { id: string; name: string; bio: string; /** Jak wybrano materiały i na co uważać. */ scope?: string;
+  /** Czego nie oceniamy: typy materiałów i powód braków z danych lat. */ outside?: { types: string; periods?: string }; coverage: Coverage; /** Predykcje jeszcze bez oceny – nie wchodzą do wyników. */ pending: number; metrics: Metrics }
 export interface Book {
   id: string; person: string; title: string; subtitle: string | null; author: string; publisher: string; isbn: string;
   date: string; released: string | null; url: string; dateNote: string | null; frame: string | null;
   words: number; paragraphs: number; /** Predykcje jeszcze bez oceny – nie wchodzą do wyników. */ pending: number; metrics: Metrics;
 }
+/** Główne źródło: kanał, blog, portal albo książka, z której mamy dość ocenionych prognoz (PROG_ZRODLA w zbuduj.py). */
+export interface Outlet {
+  id: string; name: string; kind: string; media: SourceKind; url: string | null; bookId?: string; from: string | null; to: string | null;
+  /** przeczytane materiały */ read: number; pending: number; metrics: Metrics;
+  /** Czyje prognozy, od największej liczby ocenionych (n); score tylko, gdy ocenionych jest dość. */
+  people: { person: string; read: number; predictions: number; n: number; score: number | null; ci: [number | null, number | null] }[];
+}
 interface Dataset {
-  snapshot: string; analysts: Analyst[]; books: Book[]; sources: Record<string, Source>;
+  snapshot: string; periods: string[]; analysts: Analyst[]; books: Book[]; outlets: Outlet[]; sources: Record<string, Source>;
   statements: Record<string, Statement>; predictions: Prediction[];
 }
 const data = raw as unknown as Dataset;
-export const { snapshot, analysts, books, sources, statements, predictions } = data;
+export const { snapshot, periods, analysts, books, outlets, sources, statements, predictions } = data;
 
 export const REPO = "https://github.com/MarcinMoskala/predyktor";
 
@@ -141,12 +159,21 @@ export const analyst = (id: string) => analysts.find(a => a.id === id);
 export const predictionsOf = (person: string) => predictions.filter(p => p.person === person);
 export const prediction = (id: string) => predictions.find(p => p.id === id);
 export const book = (id: string) => books.find(b => b.id === id);
-export const booksOf = (person: string) => books.filter(b => b.person === person);
 export const predictionsOfBook = (id: string) => predictions.filter(p => p.bookIds?.includes(id));
 
-/** To, co oceniamy: analityk (cały dorobek) albo pojedyncza książka. Obie strony używają tych samych miar i komponentów. */
+export const outlet = (id: string) => outlets.find(z => z.id === id && !z.bookId);
+export const outletUrl = (z: Outlet) => (z.bookId ? "/ksiazki/" + z.bookId : "/zrodla/" + z.id);
+export const outletYears = (z: Outlet) => (z.from === z.to ? z.from : `${z.from}–${z.to}`) ?? "";
+/** Tyle ocenionych prognoz jednej osoby musi mieć źródło, żeby pokazać je na jej stronie (jak MIN_N w zbuduj.py). */
+const MIN_PROGNOZ_OSOBY = 8;
+export const outletsOf = (person: string) => {
+  const n = (z: Outlet) => z.people.find(p => p.person === person)?.n ?? 0;
+  return outlets.filter(z => n(z) >= MIN_PROGNOZ_OSOBY).sort((x, y) => n(y) - n(x));
+};
+
+/** To, co oceniamy: analityk (cały dorobek), pojedyncza książka albo źródło (kanał, blog, portal). Te strony używają tych samych miar i komponentów. */
 export interface Subject {
-  type: "analyst" | "book"; id: string; name: string; pending: number; metrics: Metrics; base: string; person: string;
+  type: "analyst" | "book" | "source"; id: string; name: string; pending: number; metrics: Metrics; base: string; person: string;
   predictions: Prediction[]; statements: Statement[]; sources: Source[];
 }
 export const analystSubject = (a: Analyst): Subject => ({
@@ -156,6 +183,12 @@ export const analystSubject = (a: Analyst): Subject => ({
 export const bookSubject = (b: Book): Subject => ({
   type: "book", id: b.id, name: `„${b.title}”`, pending: b.pending, metrics: b.metrics, base: "/ksiazki/" + b.id, person: b.person, predictions: predictionsOfBook(b.id),
   statements: Object.values(statements).filter(s => sources[s.sourceId]?.bookId === b.id), sources: Object.values(sources).filter(s => s.bookId === b.id),
+});
+/** Predykcja należy do źródła, w którym padła najpierw. Osoba jest pusta, gdy w źródle są prognozy kilku osób. */
+export const outletSubject = (z: Outlet): Subject => ({
+  type: "source", id: z.id, name: z.name, pending: z.pending, metrics: z.metrics, base: "/zrodla/" + z.id, person: z.people.length === 1 ? z.people[0].person : "",
+  predictions: predictions.filter(p => sources[statements[p.statementIds[0]].sourceId]?.outlet === z.id),
+  statements: Object.values(statements).filter(s => sources[s.sourceId]?.outlet === z.id), sources: Object.values(sources).filter(s => s.outlet === z.id),
 });
 export const predictionOfStatement = (sid: string) => predictions.find(p => p.statementIds.includes(sid));
 export const statementUrl = (sid: string) => "/wypowiedzi/" + encodeURIComponent(sid);

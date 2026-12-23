@@ -5,7 +5,7 @@ import ListaPredykcji, { type Item } from "@/components/ListaPredykcji";
 import { outcomeKeys } from "@/components/Widok";
 import { outcomeInfo, sources, statements, type Outcome, type Subject } from "@/lib/dane";
 
-/** Rozkład wyników i filtrowana lista predykcji – wspólne dla analityka i książki. */
+/** Rozkład wyników i filtrowana lista predykcji – wspólne dla analityka, książki i źródła. */
 export default function PredykcjeZRozkladem({ a }: { a: Subject }) {
   const book = a.type === "book";
   const counts = Object.fromEntries(outcomeKeys.map(o => [o, a.predictions.filter(p => p.outcome === o).length])) as Record<Outcome, number>;

@@ -1,8 +1,9 @@
 import { Komentuj } from "@/components/Komentarze";
 import { notFound } from "next/navigation";
-import { analyst, analysts, analystSubject, booksOf } from "@/lib/dane";
+import { analyst, analysts, analystSubject, outletsOf } from "@/lib/dane";
 import { Avatar, Crumbs, Czesciowy, MetricTile, metricKeys, SnapshotDate } from "@/components/Widok";
-import KartaKsiazki from "@/components/KartaKsiazki";
+import CoAnalizujemy from "@/components/CoAnalizujemy";
+import KartaZrodla from "@/components/KartaZrodla";
 import PredykcjeZRozkladem from "@/components/PredykcjeZRozkladem";
 import ProfilPrognoz from "@/components/ProfilPrognoz";
 
@@ -15,7 +16,7 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function Page({ params }: Props) {
   const a = analyst((await params).id) ?? notFound();
-  const own = booksOf(a.id);
+  const own = outletsOf(a.id);
   return (
     <div className="pk-page">
       <Crumbs items={[{ href: "/", label: "Ranking" }, { label: a.name }]} />
@@ -30,14 +31,15 @@ export default async function Page({ params }: Props) {
       </header>
       <h2 className="pk-h2">Oceny</h2>
       {a.pending > 0 && <p className="pk-fine pk-czesciowy"><b>Wynik jest częściowy.</b> Kolejne nagrania tego analityka są jeszcze oceniane, więc wynik może się wyraźnie zmienić.</p>}
-      {a.scope && <p className="pk-fine pk-czesciowy">{a.scope}</p>}
       <div className="pk-tiles">{metricKeys.map(k => <MetricTile key={k} a={a} k={k} />)}</div>
+
+      <CoAnalizujemy a={a} />
 
       {own.length > 0 && (
         <>
-          <h2 className="pk-h2">Książki</h2>
-          <p className="pk-fine">Książki czytamy w całości i oceniamy także osobno. Ich predykcje wchodzą do oceny analityka; teza postawiona wcześniej w innym materiale liczy się w niej raz.</p>
-          <ul className="pk-people">{own.map(b => <KartaKsiazki key={b.id} b={b} />)}</ul>
+          <h2 className="pk-h2">Najważniejsze źródła</h2>
+          <p className="pk-fine">Miejsca, z których pochodzi najwięcej ocenionych prognoz. Liczba po prawej to trafność ponad oczekiwania w prognozach tej osoby z danego źródła, a pod nią jest przedział niepewności.</p>
+          <ul className="pk-zrodla">{own.map(z => <KartaZrodla key={z.id} z={z} person={a.id} />)}</ul>
         </>
       )}
 

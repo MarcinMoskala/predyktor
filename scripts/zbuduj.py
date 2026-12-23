@@ -13,6 +13,8 @@
                                            w publicznym repozytorium, bo to cudze utwory
   lib/analiza/ksiazki/<id>.json          – metadane książek analizowanych w całości (scripts/ksiazka.py)
   lib/analiza/predykcje/ksiazki/<id>.json – ich predykcje; należą i do autora, i do książki (bookIds)
+  lib/analiza/zrodla-glowne.json         – kanały, blogi i redakcje: nazwa, rodzaj, adres i warianty nazwy wydawcy
+  lib/analiza/spis.json                  – ile materiałów znamy ze spisów, a ile z nich przeczytano (scripts/spis.py)
   lib/analiza/konteksty/<osoba>.json     – zapisany kontekst cytatów; z niego budujemy, gdy brak tekstu
 
 Uruchom: python3 scripts/zbuduj.py
@@ -28,6 +30,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import rejestr  # noqa: E402
+import spis  # noqa: E402
 import standard  # noqa: E402
 import szanse as szanse_osobno  # noqa: E402
 
@@ -37,22 +40,28 @@ AN = ROOT / "lib" / "analiza"
 OUT = ROOT / "lib" / "dane" / "predyktor.json"
 SNAPSHOT = "2026-12-22"
 
+# scope: jak wybrano materiały i na co uważać, bez liczb (te liczy pokrycie()); outside: czego nie oceniamy
+# (types) i skąd brak materiałów z danych lat (periods), według docs/standard-materialow.md.
 PEOPLE = [
     {"id": "krzysztof-wojczal", "name": "Krzysztof Wojczal", "key": "wojczal",
-     "bio": "Analityk geopolityczny, autor bloga krzysztofwojczal.pl i książek „Trzecia dekada”, „Polska pod rządami Trumpa” oraz „Polska do potęgi”."},
+     "bio": "Analityk geopolityczny, autor bloga krzysztofwojczal.pl i książek „Trzecia dekada”, „Polska pod rządami Trumpa” oraz „Polska do potęgi”.",
+     "outside": {"types": "sprawy krajowe, podatki i debaty wielu osób"}},
     {"id": "jacek-bartosiak", "name": "Jacek Bartosiak", "key": "bartosiak",
      "bio": "Analityk geopolityczny i strategiczny, założyciel Strategy&Future, autor m.in. „Rzeczpospolitej między lądem a morzem” i „Pacyfiku i Eurazji”.",
-     "scope": "Ocena obejmuje 133 materiały (artykuły, analizy, wykłady i wywiady): 18 do 2018 r., 50 z lat 2019–2021, 51 z lat 2022–2023 i 14 od 2024 r. Z części z nich rozliczono tylko pojedyncze prognozy. 26 nagrań ze stycznia–listopada 2022 r. dobrano celowo, żeby sprawdzić, co mówił tuż przed rosyjską inwazją i po niej. Z nagrań z pierwszych dwóch miesięcy wojny rozliczono wszystkie sprawdzalne prognozy, więc ten okres waży w wyniku więcej niż inne."},
+     "scope": "26 nagrań ze stycznia–listopada 2022 r. dobrano celowo, żeby sprawdzić, co padło tuż przed rosyjską inwazją i po niej. Z pierwszych dwóch miesięcy wojny rozliczono wszystkie sprawdzalne prognozy, więc ten okres waży w wyniku więcej niż inne. Z części pozostałych materiałów rozliczono tylko pojedyncze prognozy.",
+     "outside": {"types": "zapowiedzi, relacje z wydarzeń i panele wielu osób"}},
     {"id": "jakub-dymek", "name": "Jakub Dymek", "key": "dymek",
      "bio": "Publicysta i komentator polityczny, autor tekstów o polityce krajowej i międzynarodowej.",
-     "scope": "Ocena obejmuje 95 tekstów i rozmów: 29 do 2018 r., 22 z lat 2019–2021, 28 z lat 2022–2023 i 16 od 2024 r. Z części z nich rozliczono tylko pojedyncze prognozy."},
+     "scope": "Z części materiałów rozliczono tylko pojedyncze prognozy.",
+     "outside": {"types": "bieżąca polityka krajowa, kultura, media, recenzje i programy wielu osób"}},
     {"id": "pawel-jezowski", "name": "Paweł Jeżowski", "key": "jezowski",
      "bio": "Analityk gospodarki i polityki Rosji, twórca kanału KREMLINKA SHOW (cykle „Rosja – Dziki Wschód”, „Codzienny Ekonomiczny Przegląd”).",
-     "scope": "Ocena obejmuje 40 odcinków: 15 pierwszych z cyklu „Rosja – Dziki Wschód” i 25 wylosowanych, razem po 20 z 2023 r. i z lat 2024–2026. Dotyczą głównie gospodarki i polityki Rosji. Większość tych tez ocenił Claude, a starsze tezy Krzysztofa Wojczala, Jacka Bartosiaka i Jakuba Dymka głównie ChatGPT. Na 44 tezach ocenionych przez oba modele Claude wypadł nieco łagodniej, dlatego kilka punktów różnicy między analitykami niczego nie przesądza."},
+     "scope": "15 pierwszych odcinków cyklu „Rosja – Dziki Wschód” wzięto w całości, pozostałe wylosowano. Większość tych tez ocenił Claude, a starsze tezy Krzysztofa Wojczala, Jacka Bartosiaka i Jakuba Dymka głównie ChatGPT. Na 44 tezach ocenionych przez oba modele Claude wypadł nieco łagodniej, dlatego kilka punktów różnicy między analitykami niczego nie przesądza.",
+     "outside": {"types": "odcinki żartobliwe, przeglądy na luzie i debaty"}},
 ]
 for _f in sorted((AN / "osoby").glob("*.json")):  # analitycy dodani przez współtwórców
     _p = json.loads(_f.read_text(encoding="utf-8"))
-    PEOPLE.append({"id": _p["id"], "name": _p["name"], "key": _p["id"], "bio": _p["bio"], **({"scope": _p["scope"]} if _p.get("scope") else {})})
+    PEOPLE.append({"id": _p["id"], "name": _p["name"], "key": _p["id"], "bio": _p["bio"], **{k: _p[k] for k in ("scope", "outside") if _p.get(k)}})
 NAME_TO_ID = {p["name"]: p["id"] for p in PEOPLE}
 CRITERIA = ["podmiot", "rozstrzygalnosc", "termin", "kierunek"]
 OUTCOMES = ["sprawdzona", "chybiona", "kierunek-zgodny", "kierunek-niezgodny", "otwarta", "nierozstrzygalna"]
@@ -566,14 +575,23 @@ def build():
                         "words": m["slow"], "paragraphs": m["akapitow"], "pending": m.get("czeka", 0),
                         "metrics": metrics(m["person"], bp, bs, {k: s for k, s in sources.items() if s.get("bookId") == bid}, seed=bid)})
 
+    materialy = rejestr.odswiez({"sources": sources, "statements": statements})
+    w_rejestrze = {m["id"] for m in materialy}  # kilka artykułów z pierwszego etapu ma prognozy na stronie, ale nie ma pliku lektury
+    materialy += [{"id": s["id"], "osoba": s["person"], "rodzaj": s["kind"], "tytul": s["title"], "data": s["date"], "wydawca": s["publisher"]}
+                  for s in sources.values() if s["id"] not in w_rejestrze]
+    outlets = glowne_zrodla(predictions, statements, sources, materialy, analysts, ksiazki)
+    znane = spis.odswiez(sources)
+    for a in analysts:
+        a["coverage"] = pokrycie(a["id"], predictions, statements, sources, materialy, znane)
+
     for src in sources.values():
         src.pop("probka", None)  # potrzebne tylko do liczenia wskaźników
-    data = {"snapshot": SNAPSHOT, "analysts": analysts, "books": ksiazki, "sources": sources, "statements": statements, "predictions": predictions}
+    data = {"snapshot": SNAPSHOT, "periods": [n for n, _, _ in standard.OKRESY], "analysts": analysts, "books": ksiazki, "outlets": outlets,
+            "sources": sources, "statements": statements, "predictions": predictions}
     if not os.environ.get("PREDYKTOR_WSZYSTKIE"):
         kon.zapisz()
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
-    rejestr.odswiez(data)
     print(f"Zapisano {OUT.relative_to(ROOT)}: {len(predictions)} predykcji, {len(statements)} wypowiedzi, {len(sources)} źródeł")
     for a in analysts + [{"name": f"„{x['title']}”", **x} for x in ksiazki]:
         m = a["metrics"]
@@ -585,6 +603,112 @@ def build():
         print(f"Ostrzeżenia ({len(WARN)}):")
         for w in WARN[:40]:
             print("  -", w)
+
+
+# ---------- główne źródła (kanały, blogi, redakcje, książki) i pokrycie materiału ----------
+PROG_ZRODLA = 20  # tyle ocenionych prognoz musi mieć źródło, żeby dostać kartę na stronie głównej i własną stronę
+RODZAJ_DOMYSLNY = {"video": "kanał YouTube", "article": "portal"}  # wydawca spoza zrodla-glowne.json (np. u nowego analityka)
+
+
+def slug(s):
+    s = s.lower().translate(str.maketrans("ąćęłńóśźż", "acelnoszz"))
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def mapa_zrodel():
+    """(forma, wydawca) → opis źródła; warianty nazw tego samego wydawcy prowadzą do jednego wpisu."""
+    return {(z["forma"], w): z for z in load_json(AN / "zrodla-glowne.json", []) for w in z["wydawcy"]}
+
+
+def zrodlo_dla(mapa, forma, wydawca):
+    wydawca = (wydawca or "").strip()
+    return mapa.get((forma, wydawca)) or {"id": slug(f"{wydawca} {'yt' if forma == 'video' else ''}"), "nazwa": wydawca, "rodzaj": RODZAJ_DOMYSLNY[forma], "forma": forma}
+
+
+def liczy_sie(p):
+    """Predykcja wchodzi do trafności: ma rozstrzygnięcie (choćby kierunek) i szansę z dnia wypowiedzi."""
+    return p["outcome"] in OUTCOME_Y and p.get("prior") is not None
+
+
+def glowne_zrodla(predictions, statements, sources, materialy, analysts, ksiazki):
+    """Źródła z co najmniej PROG_ZRODLA ocenionymi prognozami. Predykcja należy do źródła, w którym padła najpierw, bo z tego
+    dnia pochodzi jej szansa. Wynik liczy ta sama funkcja co dla analityka i książki."""
+    mapa, grupy = mapa_zrodel(), {}
+    czeka = {a["id"]: a["pending"] for a in analysts}
+    for p in predictions:
+        s = sources[statements[p["statementIds"][0]]["sourceId"]]
+        if s["kind"] != "book":
+            z = zrodlo_dla(mapa, s["kind"], s["publisher"])
+            grupy.setdefault(z["id"], (z, []))[1].append(p)
+    czytane, out = {}, []
+    for m in materialy:
+        if m["rodzaj"] != "book":
+            czytane.setdefault(zrodlo_dla(mapa, m["rodzaj"], m["wydawca"])["id"], []).append(m)
+    for zid, (z, ps) in grupy.items():
+        if sum(map(liczy_sie, ps)) < PROG_ZRODLA:
+            continue
+        ss = {i: s for i, s in sources.items() if s["kind"] != "book" and zrodlo_dla(mapa, s["kind"], s["publisher"])["id"] == zid}
+        for s in ss.values():
+            s["outlet"] = zid
+        st = {i: s for i, s in statements.items() if s["sourceId"] in ss}
+        ps = [{**p, "statementIds": [i for i in p["statementIds"] if i in st]} for p in ps]  # powtórki z innych miejsc tu się nie liczą
+        osoby = sorted({p["person"] for p in ps}, key=lambda o: -sum(liczy_sie(p) for p in ps if p["person"] == o))
+        wg_osob = {o: metrics(o, ps, st, ss) for o in osoby}
+        if len(osoby) == 1:
+            m = wg_osob[osoby[0]]
+        else:  # kilka osób w jednym źródle: liczymy razem, jakby to był jeden autor
+            razem = lambda x: {**x, "person": zid}
+            m = metrics(zid, [razem(p) for p in ps], {i: razem(s) for i, s in st.items()}, {i: razem(s) for i, s in ss.items()})
+        if any(czeka[o] for o in osoby):  # jak u analityka: tych dwóch miar nie da się uczciwie policzyć z części tez
+            m["frequency"]["score"] = m["quality"]["unverifiable"]["share"] = None
+        lata = sorted(x["data"][:4] for x in czytane.get(zid, []) if x["data"])
+        out.append({"id": zid, "name": z["nazwa"], "kind": z["rodzaj"], "media": z["forma"], "url": z.get("url"),
+                    "from": lata[0] if lata else None, "to": lata[-1] if lata else None, "read": len({x["id"] for x in czytane.get(zid, [])}),
+                    "pending": sum(czeka[o] for o in osoby), "metrics": m,
+                    "people": [{"person": o, "read": sum(x["osoba"] == o for x in czytane.get(zid, [])), "predictions": wg_osob[o]["predictions"],
+                                **{k: wg_osob[o]["quality"][k] for k in ("n", "score", "ci")}} for o in osoby]})
+    for b in ksiazki:
+        q = b["metrics"]["quality"]
+        if q["n"] >= PROG_ZRODLA:
+            out.append({"id": b["id"], "name": b["title"], "kind": "książka", "media": "book", "url": b["url"], "bookId": b["id"], "from": b["date"][:4], "to": b["date"][:4],
+                        "read": 1, "pending": b["pending"], "metrics": b["metrics"],
+                        "people": [{"person": b["person"], "read": 1, "predictions": b["metrics"]["predictions"], **{k: q[k] for k in ("n", "score", "ci")}}]})
+    return sorted(out, key=lambda z: (-z["metrics"]["quality"]["n"], z["id"]))
+
+
+def pokrycie(osoba, predictions, statements, sources, materialy, znane):
+    """Co przeczytano i co z tego weszło do wyniku: typ materiału × okres. Własne kanały i blogi mają osobne wiersze."""
+    mapa, typy = mapa_zrodel(), load_json(AN / "standard" / "typy.json", {})
+    ocenione = {statements[i]["sourceId"] for p in predictions if p["person"] == osoba and liczy_sie(p) for i in p["statementIds"]}
+    okresy = [n for n, _, _ in standard.OKRESY]
+    wiersze, wyjatki = {}, 0
+    for m in (m for m in materialy if m["osoba"] == osoba):
+        if m["rodzaj"] == "book":
+            klucz, opis = m["id"], {"label": f"Książka „{m['tytul']}”"}
+        else:
+            z = zrodlo_dla(mapa, m["rodzaj"], m["wydawca"])
+            wlasne = osoba in z.get("wlasne", {})
+            klucz, opis = (z["id"], {"label": z["wlasne"][osoba], "outlet": z["id"]}) if wlasne else (m["rodzaj"], {})
+        w = wiersze.setdefault(klucz, {"kind": m["rodzaj"], "own": bool(opis), **opis, "read": 0, "graded": 0, "undated": 0, "periods": [[0, 0] for _ in okresy]})
+        oceniony = m["id"] in ocenione
+        w["read"] += 1
+        w["graded"] += oceniony
+        wyjatki += oceniony and typy.get(m["id"], {}).get("pasuje") is False
+        o = standard.okres(m["data"])
+        if o is None:
+            w["undated"] += 1
+        else:
+            w["periods"][okresy.index(o)][0] += 1
+            w["periods"][okresy.index(o)][1] += oceniony
+    ma_wlasne = {w["kind"] for w in wiersze.values() if w["own"]}
+    for w in wiersze.values():
+        if not w["own"]:
+            w["label"] = ("Wywiady i rozmowy na innych kanałach" if "video" in ma_wlasne else "Wywiady i komentarze na różnych kanałach") if w["kind"] == "video" \
+                else ("Teksty w innych serwisach i redakcjach" if "article" in ma_wlasne else "Teksty w różnych redakcjach")
+    return {"rows": sorted(wiersze.values(), key=lambda w: (w["kind"] == "book", not w["own"], -w["read"])), "exceptions": wyjatki,
+            "known": [{"what": s["co"], "name": s["nazwa"], "outlet": s.get("zrodlo"), "date": s["data"], "known": s["znane"], "read": s["przeczytane"],
+                       **({"partial": s["fragmenty"]} if s.get("fragmenty") else {}), **({"note": s["uwaga"]} if s.get("uwaga") else {})}
+                      for s in znane if s["osoba"] == osoba]}
 
 
 def statement_clarity(s):
