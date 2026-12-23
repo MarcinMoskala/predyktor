@@ -1,0 +1,155 @@
+{
+ "sourceId": "90e066ab8f7d2e27d2ac",
+ "kind": "article",
+ "person": "andrzej-kohut",
+ "speakerShare": 0.95,
+ "notes": "Artykuł autorski o drugim impeachmencie Trumpa.",
+ "statements": [
+  {
+   "quote": "Po kilku Republikanach już można się spodziewać takiego ruchu.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Kilku republikańskich senatorów zagłosuje za uznaniem Trumpa winnym w procesie impeachmentu.",
+   "topic": "impeachment-republikanie",
+   "type": "prognoza",
+   "horizon": "proces w Senacie 2021",
+   "certainty": "wysoka",
+   "certaintyWords": "„można się spodziewać”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "senatorowie GOP"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "wynik głosowania"
+    ],
+    "termin": [
+     true,
+     "proces 2021"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne"
+    ]
+   }
+  },
+  {
+   "quote": "Na pewno jego głos mógłby pociągnąć za sobą kolejne.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Gdyby Mitch McConnell zagłosował za skazaniem Trumpa, pociągnąłby za sobą głosy kolejnych senatorów.",
+   "topic": "impeachment-mcconnell",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„na pewno mógłby”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "McConnell"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "kontrfaktyczne"
+    ],
+    "termin": [
+     false,
+     "brak okna"
+    ],
+    "kierunek": [
+     false,
+     "„mógłby”"
+    ]
+   }
+  },
+  {
+   "quote": "Istnieje spora szansa, że do lipca opinia publiczna zdąży zapomnieć o Kapitolu, a zajmowanie się byłym prezydentem uzna za próbę odwrócenia uwagi od trudnej codzienności.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli proces w Senacie opóźni się o ok. 100 dni, do lipca 2021 r. opinia publiczna zapomni o Kapitolu i uzna zajmowanie się Trumpem za odwracanie uwagi.",
+   "topic": "impeachment-opoznienie",
+   "type": "warunkowa",
+   "horizon": "lipiec 2021",
+   "certainty": "srednia",
+   "certaintyWords": "„spora szansa”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "opinia publiczna USA"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "trudno mierzalne"
+    ],
+    "termin": [
+     true,
+     "do lipca"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne"
+    ]
+   }
+  },
+  {
+   "quote": "Jednak gdybym miał się zakładać, to nawet w przypadku natychmiastowego uruchomienia sprawy w Senacie (czyli od 19 stycznia, tuż przed inauguracją Bidena), obstawiałbym niepowodzenie tego procesu.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Proces impeachmentu Trumpa w Senacie zakończy się niepowodzeniem (nie zostanie on uznany za winnego).",
+   "topic": "impeachment-trump-2021",
+   "type": "prognoza",
+   "horizon": "proces w Senacie 2021",
+   "certainty": "srednia",
+   "certaintyWords": "„obstawiałbym niepowodzenie”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Trump, Senat"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "wynik głosowania"
+    ],
+    "termin": [
+     true,
+     "proces 2021"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne"
+    ]
+   }
+  },
+  {
+   "quote": "Trudno podejrzewać, że teraz wszyscy się od Trumpa odwrócą i poprą tych, którzy Trumpa „zdradzili”.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Nie wszyscy wyborcy Trumpa odwrócą się od niego i poprą Republikanów, którzy go „zdradzili”.",
+   "topic": "wyborcy-trumpa-lojalnosc",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "„trudno podejrzewać”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "wyborcy Republikanów"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "„nie wszyscy” bardzo słabe"
+    ],
+    "termin": [
+     false,
+     "brak okna"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

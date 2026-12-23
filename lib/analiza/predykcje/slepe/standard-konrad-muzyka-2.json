@@ -1,0 +1,324 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "jbs4-wzrost-cen-surowcow-to-poczatek",
+   "wzorzec": "sprawdzona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "kmt-rosjanie-utrzymaja-sie-za-dnieprem": {
+   "person": "konrad-muzyka",
+   "thesis": "Nawet po opuszczeniu Chersonia Rosjanie będą mogli spokojnie utrzymać się na południowym brzegu Dniepru.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosjanie wycofali się z Chersonia w dniach 9–11 listopada 2022 r. i utrzymali drugi brzeg Dniepru. Ukraiński przyczółek w Krynkach upadł w lipcu 2024 r., a w listopadzie 2026 r. Oleszki naprzeciw Chersonia nadal były pod rosyjską kontrolą.",
+   "outcomeDate": "2026-11-02",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Liberation of Kherson",
+     "url": "https://en.wikipedia.org/wiki/Liberation_of_Kherson"
+    },
+    {
+     "title": "Reports: Ukrainian Marines Retreat From Dnipro Bridgehead, Long-Held Defensive Bastion Lost",
+     "url": "https://www.kyivpost.com/post/35948"
+    },
+    {
+     "title": "Many more evacuated people left Oleshky for Ukraine than for Russia, prompting Putin's people to wonder why they were so unloved (Ukraine Battlefield update, day 1,712)",
+     "url": "https://euobserver.com/246297/many-more-evacuated-people-left-oleshky-for-ukraine-than-for-russia-prompting-putins-people-to-wonder-why-they-were-so-unloved-ukraine-battlefield-update-day-1712/"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2022 r. kontrofensywa chersońska dopiero się zapowiadała; Dniepr powszechnie uważano za poważną przeszkodę dla dalszego natarcia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosjanie wycofali się z Chersonia na lewy brzeg Dniepru 9–11 listopada 2022.",
+      "data": "2022-11-11",
+      "url": "https://en.wikipedia.org/wiki/Liberation_of_Kherson",
+      "title": "Liberation of Kherson"
+     },
+     {
+      "fakt": "Ukraińcy wycofali się z przyczółka w Krynkach po ok. siedmiu miesiącach (wg DeepState).",
+      "data": "2024-07-17",
+      "url": "https://www.kyivpost.com/post/35948",
+      "title": "Reports: Ukrainian Marines Retreat From Dnipro Bridgehead, Long-Held Defensive Bastion Lost"
+     },
+     {
+      "fakt": "W listopadzie 2026 r. Oleszki w obwodzie chersońskim pozostawały pod rosyjską kontrolą.",
+      "data": "2026-11-02",
+      "url": "https://euobserver.com/246297/many-more-evacuated-people-left-oleshky-for-ukraine-than-for-russia-prompting-putins-people-to-wonder-why-they-were-so-unloved-ukraine-battlefield-update-day-1712/",
+      "title": "Many more evacuated people left Oleshky for Ukraine than for Russia, prompting Putin's people to wonder why they were so unloved (Ukraine Battlefield update, day 1,712)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Rzeka stała się trudną do sforsowania linią obrony, a ukraiński przyczółek nie przełamał rosyjskich pozycji."
+    }
+   }
+  },
+  "kmt-z-bialorusi-tylko-sprzet-poradziecki": {
+   "person": "konrad-muzyka",
+   "thesis": "Jeśli Rosjanie będą uzupełniać zasoby z Białorusi, dostaną sprzęt poradziecki (starsze wersje T-72, być może T-64), a nie czołgi T-90 czy T-80.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Jesienią 2022 r. Rosja zaczęła brać czołgi z białoruskich składów i były to stare T-72A. Do 14 października monitorujący projekt Biełaruski Hajun naliczył co najmniej 67 czołgów T-72.",
+   "outcomeDate": "2022-10",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Białoruskie T-72A jadą do Rosji. Następny przystanek: Donbas?",
+     "url": "https://defence24.pl/polityka-obronna/bialoruskie-t-72a-jada-do-rosji-nastepny-przystanek-donbas"
+    },
+    {
+     "title": "Belarus provides over 60 tanks, dozens of vehicles to Russia",
+     "url": "https://kyivindependent.com/belarus-provides-over-60-tanks-dozens-of-vehicles-to-russia/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2022 r. wiadomo było, że białoruskie zapasy to głównie poradzieckie T-72, a nowoczesnych T-90 Białoruś nie miała.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Z białoruskiej bazy rezerw czołgów w Użreczczu wysłano do Rosji stare T-72A; puste platformy przyjechały 1 października 2022, a pierwsza grupa dotarła 9 października na stację Uspienska w obwodzie rostowskim.",
+      "data": "2022-10-11",
+      "url": "https://defence24.pl/polityka-obronna/bialoruskie-t-72a-jada-do-rosji-nastepny-przystanek-donbas",
+      "title": "Białoruskie T-72A jadą do Rosji. Następny przystanek: Donbas?"
+     },
+     {
+      "fakt": "Białoruś przekazała Rosji co najmniej 67 czołgów T-72 (wg Biełaruskiego Hajuna).",
+      "data": "2022-10-14",
+      "url": "https://kyivindependent.com/belarus-provides-over-60-tanks-dozens-of-vehicles-to-russia/",
+      "title": "Belarus provides over 60 tanks, dozens of vehicles to Russia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na zawartość białoruskich magazynów, gdzie stoją starsze czołgi; transporty to potwierdziły."
+    }
+   }
+  },
+  "kmt-sprzet-z-bialorusi-w-dwa-dni": {
+   "person": "konrad-muzyka",
+   "thesis": "Jeśli sprzęt z białoruskich magazynów jest w gotowości bojowej, jego załadunek, transport i wyładunek pod Charkowem lub w Donbasie potrwa maksymalnie dwa dni.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Czołgi, które Białoruś wysłała Rosji jesienią 2022 r., wyjęto z baz rezerw, nie był to więc sprzęt w gotowości bojowej. Znane daty (puste platformy 1 października, pierwsza grupa w obwodzie rostowskim 9 października) nie pokazują, ile trwał sam załadunek i przejazd pod front.",
+   "outcomeDate": "2022-10",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Białoruskie T-72A jadą do Rosji. Następny przystanek: Donbas?",
+     "url": "https://defence24.pl/polityka-obronna/bialoruskie-t-72a-jada-do-rosji-nastepny-przystanek-donbas"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W maju 2022 r. nie było jasne, czy Białoruś w ogóle przekaże ciężki sprzęt; przerzut kolejowy na ok. 2000 km zwykle zajmuje kilka dni.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Z białoruskiej bazy rezerw czołgów w Użreczczu wysłano do Rosji stare T-72A; puste platformy przyjechały 1 października 2022, a pierwsza grupa dotarła 9 października na stację Uspienska w obwodzie rostowskim.",
+      "data": "2022-10-11",
+      "url": "https://defence24.pl/polityka-obronna/bialoruskie-t-72a-jada-do-rosji-nastepny-przystanek-donbas",
+      "title": "Białoruskie T-72A jadą do Rosji. Następny przystanek: Donbas?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kmt-brak-ponownego-uderzenia-na-kijow": {
+   "person": "konrad-muzyka",
+   "thesis": "Nie dojdzie do ponownego rosyjskiego uderzenia na Kijów.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Rosyjskie wojska opuściły obwód kijowski na przełomie marca i kwietnia 2022 r. i do grudnia 2026 r. nie ruszyły ponownie lądem na Kijów, choć miasto jest nadal atakowane z powietrza. Wojna trwa, a w maju 2026 r. Ukraina ostrzegała przed możliwym natarciem na kierunku czernihowsko-kijowskim, więc sprawa nie jest ostatecznie zamknięta.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine ‘retakes whole Kyiv region’ as Russia looks east",
+     "url": "https://www.aljazeera.com/news/2022/4/3/ukraine-retakes-whole-kyiv-region-as-russian-troops-pull-back"
+    },
+    {
+     "title": "Ukrainian border guards reporting no unusual incidents or provocations from Belarus – SBGS spox",
+     "url": "https://www.ukrinform.net/rubric-ato/4189274-ukrainian-border-guards-reporting-no-unusual-incidents-or-provocations-from-belarus-sbgs-spox.html"
+    },
+    {
+     "title": "Lukashenka offers to meet Zelenskyy as Ukraine warns of Russia's new offensive through Belarus",
+     "url": "https://www.euronews.com/my-europe/2026/05/22/lukashenka-offers-to-meet-zelenskyy-as-ukraine-warns-of-russias-new-offensive-through-bela"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2022 r. Rosja świeżo wycofała się spod Kijowa i skupiała siły na Donbasie; ponowne natarcie na stolicę uważano za bardzo mało prawdopodobne w przewidywalnym czasie, choć w dłuższym okresie całkiem go nie wykluczano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "2 kwietnia 2022 r. Ukraina ogłosiła wyzwolenie całego obwodu kijowskiego po wycofaniu się wojsk rosyjskich.",
+      "data": "2022-04-03",
+      "url": "https://www.aljazeera.com/news/2022/4/3/ukraine-retakes-whole-kyiv-region-as-russian-troops-pull-back",
+      "title": "Ukraine ‘retakes whole Kyiv region’ as Russia looks east"
+     },
+     {
+      "fakt": "27 listopada 2026 r. rzecznik ukraińskiej straży granicznej mówił, że na Białorusi nie ma nagromadzenia sił i sprzętu mogącego utworzyć grupę uderzeniową.",
+      "data": "2026-11-27",
+      "url": "https://www.ukrinform.net/rubric-ato/4189274-ukrainian-border-guards-reporting-no-unusual-incidents-or-provocations-from-belarus-sbgs-spox.html",
+      "title": "Ukrainian border guards reporting no unusual incidents or provocations from Belarus – SBGS spox"
+     },
+     {
+      "fakt": "W maju 2026 r. Zełenski informował o wzmacnianiu północy i przygotowywaniu odpowiedzi na możliwe rosyjskie działania w kierunku Czernihowa i Kijowa.",
+      "data": "2026-05-22",
+      "url": "https://www.euronews.com/my-europe/2026/05/22/lukashenka-offers-to-meet-zelenskyy-as-ukraine-warns-of-russias-new-offensive-through-bela",
+      "title": "Lukashenka offers to meet Zelenskyy as Ukraine warns of Russia's new offensive through Belarus"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na brak przesłanek na północy i większe prawdopodobieństwo przerzutu sił do Donbasu; Rosja po wycofaniu spod Kijowa skupiła się na wschodzie i nowego zgrupowania uderzeniowego przy Kijowie nie użyła."
+    }
+   }
+  },
+  "kmt-bialorus-nie-wejdzie-sama-na-ukraine": {
+   "person": "konrad-muzyka",
+   "thesis": "Armia białoruska nie wejdzie samodzielnie na Ukrainę.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do grudnia 2026 r. wojska białoruskie nie weszły na Ukrainę, a w maju 2026 r. Łukaszenka ponownie zapewniał, że nie da się wciągnąć w wojnę. W listopadzie 2026 r. ukraińska straż graniczna nie widziała na Białorusi sił zdolnych do uderzenia; wojna jednak trwa.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Lukashenka offers to meet Zelenskyy as Ukraine warns of Russia's new offensive through Belarus",
+     "url": "https://www.euronews.com/my-europe/2026/05/22/lukashenka-offers-to-meet-zelenskyy-as-ukraine-warns-of-russias-new-offensive-through-bela"
+    },
+    {
+     "title": "Ukrainian border guards reporting no unusual incidents or provocations from Belarus – SBGS spox",
+     "url": "https://www.ukrinform.net/rubric-ato/4189274-ukrainian-border-guards-reporting-no-unusual-incidents-or-provocations-from-belarus-sbgs-spox.html"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2022 r. Białoruś udostępniała Rosji terytorium, ale sama nie walczyła; większość obserwatorów uważała jej samodzielne wejście do wojny za skrajnie mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "22 maja 2026 r. Łukaszenka zaprzeczył, by zamierzał przystąpić do wojny, i powiedział, że Białoruś nie da się w nią wciągnąć.",
+      "data": "2026-05-22",
+      "url": "https://www.euronews.com/my-europe/2026/05/22/lukashenka-offers-to-meet-zelenskyy-as-ukraine-warns-of-russias-new-offensive-through-bela",
+      "title": "Lukashenka offers to meet Zelenskyy as Ukraine warns of Russia's new offensive through Belarus"
+     },
+     {
+      "fakt": "27 listopada 2026 r. ukraińska straż graniczna nie odnotowała prowokacji ani sił mogących utworzyć grupę uderzeniową przy granicy z Białorusią.",
+      "data": "2026-11-27",
+      "url": "https://www.ukrinform.net/rubric-ato/4189274-ukrainian-border-guards-reporting-no-unusual-incidents-or-provocations-from-belarus-sbgs-spox.html",
+      "title": "Ukrainian border guards reporting no unusual incidents or provocations from Belarus – SBGS spox"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kmt-minimalne-ryzyko-uderzenia-z-bialorusi": {
+   "person": "konrad-muzyka",
+   "thesis": "Na obecnym etapie ryzyko rosyjskiego uderzenia na Ukrainę z terytorium Białorusi jest minimalne, bliskie zeru.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do 23 grudnia 2026 r. nie doszło do uderzenia lądowego z Białorusi. W maju Kijów ostrzegał przed taką możliwością, ale w listopadzie straż graniczna nadal nie widziała po białoruskiej stronie ruchów wojsk.",
+   "outcomeDate": "2026-11-10",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Lukashenka offers to meet Zelenskyy as Ukraine warns of Russia's new offensive through Belarus",
+     "url": "https://www.euronews.com/my-europe/2026/05/22/lukashenka-offers-to-meet-zelenskyy-as-ukraine-warns-of-russias-new-offensive-through-bela"
+    },
+    {
+     "title": "No enemy activity observed in Chernihiv region or along border with Belarus – Demchenko",
+     "url": "https://www.ukrinform.net/rubric-ato/4183287-no-enemy-activity-observed-in-chernihiv-region-or-along-border-with-belarus-demchenko.html"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2026 r. nie obserwowano przy granicy z Białorusią zgrupowania uderzeniowego, choć władze Ukrainy brały pod uwagę zagrożenie z północy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Kijów ostrzegał przed możliwą nową ofensywą przez Białoruś, a Łukaszenka zaprzeczał, by zamierzał przystąpić do wojny.",
+      "data": "2026-05-22",
+      "url": "https://www.euronews.com/my-europe/2026/05/22/lukashenka-offers-to-meet-zelenskyy-as-ukraine-warns-of-russias-new-offensive-through-bela",
+      "title": "Lukashenka offers to meet Zelenskyy as Ukraine warns of Russia's new offensive through Belarus"
+     },
+     {
+      "fakt": "Rzecznik ukraińskiej straży granicznej informował, że po białoruskiej stronie granicy nie widać aktywnych ruchów ani działań przeciwnika.",
+      "data": "2026-11-10",
+      "url": "https://www.ukrinform.net/rubric-ato/4183287-no-enemy-activity-observed-in-chernihiv-region-or-along-border-with-belarus-demchenko.html",
+      "title": "No enemy activity observed in Chernihiv region or along border with Belarus – Demchenko"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że rola Białorusi ogranicza się do udostępniania terytorium i przestrzeni powietrznej, i tak pozostało."
+    }
+   }
+  },
+  "kmt-nato-nie-zaatakuje-bialorusi-i-rosji": {
+   "person": "konrad-muzyka",
+   "thesis": "NATO nie zaatakuje Białorusi i Rosji.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. NATO nie zaatakowało ani Rosji, ani Białorusi. Na szczycie w Ankarze 8 lipca 2026 r. sekretarz generalny Mark Rutte zapewniał, że sojusz jest obronny. Teza nie ma terminu.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Press conference by NATO Secretary General Mark Rutte following the meeting of Heads of State and Government at the 2026 NATO Summit in Ankara",
+     "url": "https://nato.int/en/news-and-events/events/transcripts/2026/07/08/press-conference-by-nato-secretary-general-mark-rutte-following-the-meeting-of-heads-of-state-and-government-at-the-2026-nato-summit-in-ankara"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2026 r. nic nie wskazywało, by NATO rozważało atak na Rosję lub Białoruś; obawy o to wyrażały głównie Moskwa i Mińsk.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Mark Rutte oświadczył po szczycie w Ankarze, że NATO jest sojuszem obronnym i nigdy nie zaatakuje innego kraju.",
+      "data": "2026-07-08",
+      "url": "https://nato.int/en/news-and-events/events/transcripts/2026/07/08/press-conference-by-nato-secretary-general-mark-rutte-following-the-meeting-of-heads-of-state-and-government-at-the-2026-nato-summit-in-ankara",
+      "title": "Press conference by NATO Secretary General Mark Rutte following the meeting of Heads of State and Government at the 2026 NATO Summit in Ankara"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

@@ -1,0 +1,328 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "kw-td-inwazja-ladowa-na-indie-z-birmy",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "akt-wygrana-republikanow-wiecej-dyskusji-o-pomocy": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli Republikanie wygrają wybory 8 listopada 2022 r., będzie więcej dyskusji o rozmiarach pomocy dla Ukrainy i sposobie jej wydatkowania.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Republikanie zdobyli Izbę Reprezentantów. Już 28 lutego 2023 r. komisja sił zbrojnych badała, gdzie trafia pomoc i jak jest kontrolowana, a nowe 61 mld dolarów przeszło dopiero w kwietniu 2024 r. po długim sporze.",
+   "outcomeDate": "2023-02-28",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Oversight of U.S. Military Support to Ukraine (H.A.S.C. No. 118-6)",
+     "url": "https://www.congress.gov/118/chrg/CHRG-118hhrg51964/generated/CHRG-118hhrg51964.htm"
+    },
+    {
+     "title": "Roll Call 151 | Bill Number: H. R. 8035",
+     "url": "https://clerk.house.gov/Votes/2024151?Date=04%2F20%2F2024"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2022 r. Kevin McCarthy zapowiadał, że nie będzie „czeku in blanco” dla Ukrainy, a sondaże dawały Republikanom większość w Izbie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Komisja Sił Zbrojnych Izby przeprowadziła wysłuchanie o nadzorze nad pomocą wojskową dla Ukrainy, w tym o ochronie przed jej wyciekiem.",
+      "data": "2023-02-28",
+      "url": "https://www.congress.gov/118/chrg/CHRG-118hhrg51964/generated/CHRG-118hhrg51964.htm",
+      "title": "Oversight of U.S. Military Support to Ukraine (H.A.S.C. No. 118-6)"
+     },
+     {
+      "fakt": "Przy przyjęciu pomocy 20 kwietnia 2024 r. 112 Republikanów głosowało przeciw, a 101 za.",
+      "data": "2024-04-20",
+      "url": "https://clerk.house.gov/Votes/2024151?Date=04%2F20%2F2024",
+      "title": "Roll Call 151 | Bill Number: H. R. 8035"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał republikańskie żądania kontroli wielomiliardowych sum i te żądania rzeczywiście prowadziły do wysłuchań i sporów."
+    }
+   }
+  },
+  "akt-usa-nie-przestana-pomagac-ukrainie": {
+   "person": "andrzej-kohut",
+   "thesis": "Zaangażowanie USA w pomoc dla Ukrainy nie ustanie, choć będzie dyskusja o wydatkach i nawet po przejęciu władzy w Izbie przez Republikanów pomoc nie zostanie po prostu zablokowana.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Spory o pieniądze były ostre i opóźniły nowe środki, ale w kwietniu 2024 r. Kongres z republikańską Izbą dał Ukrainie 61 mld dolarów. W marcu 2025 r. administracja Trumpa wstrzymała pomoc i wywiad na około tydzień, po czym je przywróciła, a w grudniu 2025 r. Kongres uchwalił w ustawie obronnej 400 mln dolarów dla Ukrainy.",
+   "outcomeDate": "2024-04-24",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Biden signs bill to provide new $61bn aid for Ukraine",
+     "url": "https://www.rte.ie/news/us/2024/0424/1445311-us-ukraine-israel-taiwan-package"
+    },
+    {
+     "title": "US agrees to resume military aid, intel sharing with Ukraine",
+     "url": "https://www.defensenews.com/global/europe/2025/03/11/us-agrees-to-resume-military-aid-intel-sharing-with"
+    },
+    {
+     "title": "What’s in the new US defense bill for Ukraine?",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/whats-in-the-new-us-defense-bill-for-ukraine/"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2022 r. McCarthy zapowiadał koniec czeków in blanco, ale większość Republikanów w Senacie i część w Izbie popierała pomoc, więc powszechnie spodziewano się sporów, a nie jej całkowitego końca.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 kwietnia 2024 r. Biden podpisał ustawę z 61 mld dolarów pomocy dla Ukrainy.",
+      "data": "2024-04-24",
+      "url": "https://www.rte.ie/news/us/2024/0424/1445311-us-ukraine-israel-taiwan-package",
+      "title": "Biden signs bill to provide new $61bn aid for Ukraine"
+     },
+     {
+      "fakt": "11 marca 2025 r. USA wznowiły pomoc wojskową i przekazywanie wywiadu, wstrzymane tydzień wcześniej.",
+      "data": "2025-03-11",
+      "url": "https://www.defensenews.com/global/europe/2025/03/11/us-agrees-to-resume-military-aid-intel-sharing-with",
+      "title": "US agrees to resume military aid, intel sharing with Ukraine"
+     },
+     {
+      "fakt": "17 grudnia 2025 r. Senat przyjął ustawę obronną z 400 mln dolarów w ramach Ukraine Security Assistance Initiative na lata 2026 i 2027.",
+      "data": "2025-12-17",
+      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/whats-in-the-new-us-defense-bill-for-ukraine/",
+      "title": "What’s in the new US defense bill for Ukraine?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor widział w zapowiedziach Republikanów głównie większą dyscyplinę wydatków, tymczasem spór zablokował nowe pieniądze na wiele miesięcy, choć ostatecznie je uchwalono."
+    }
+   }
+  },
+  "akt-uzycie-broni-jadrowej-przez-rosje-malo-prawdopodobne": {
+   "person": "andrzej-kohut",
+   "thesis": "Rosja raczej nie użyje broni jądrowej w tej wojnie (prawdopodobieństwo tego nie jest wysokie).",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Przez ponad cztery lata od wypowiedzi Rosja nie użyła broni jądrowej, także po uderzeniach rakietami ATACMS w jej terytorium w listopadzie 2024 r., choć wtedy obniżyła próg użycia w doktrynie. W grudniu 2026 r. wojna trwa, a Rosja nadal grozi, więc sprawa nie jest zamknięta.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia warns Ukraine’s ATACMS attacks mark ‘new phase’ of war",
+     "url": "https://www.aljazeera.com/news/2024/11/19/russia-warns-ukraines-atacms-attacks-mark-new-phase-of-war"
+    },
+    {
+     "title": "Russian Nuclear Threats: Old Tactics, New Targets",
+     "url": "https://icds.ee/en/russian-nuclear-threats-old-tactics-new-targets/"
+    },
+    {
+     "title": "Ukraine holds peace talks with US, Europe as conflict escalates | Russia-Ukraine war News | Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/11/17/ukraine-holds-peace-talks-with-us-europe-as-conflict-escalates"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Jesienią 2022 r., po aneksjach i groźbach Putina, obawy były największe od dekad i USA otwarcie ostrzegały Rosję, ale większość analityków nadal uważała użycie broni jądrowej za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "19 listopada 2024 r. Putin zatwierdził doktrynę obniżającą próg użycia broni jądrowej, w dniu sporu o ukraińskie uderzenia ATACMS.",
+      "data": "2024-11-19",
+      "url": "https://www.aljazeera.com/news/2024/11/19/russia-warns-ukraines-atacms-attacks-mark-new-phase-of-war",
+      "title": "Russia warns Ukraine’s ATACMS attacks mark ‘new phase’ of war"
+     },
+     {
+      "fakt": "Według analizy z 15 grudnia 2026 r. Rosja od września 2026 r. ponownie grozi użyciem broni jądrowej; są to groźby i sygnały, nie jej użycie.",
+      "data": "2026-12-15",
+      "url": "https://icds.ee/en/russian-nuclear-threats-old-tactics-new-targets/",
+      "title": "Russian Nuclear Threats: Old Tactics, New Targets"
+     },
+     {
+      "fakt": "W listopadzie 2026 r. wojna nadal trwała: rozmowom pokojowym towarzyszyły nasilone ataki na infrastrukturę.",
+      "data": "2026-11-17",
+      "url": "https://aljazeera.com/news/2026/11/17/ukraine-holds-peace-talks-with-us-europe-as-conflict-escalates",
+      "title": "Ukraine holds peace talks with US, Europe as conflict escalates | Russia-Ukraine war News | Al Jazeera"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "akt-pomoc-usa-w-najblizszym-czasie-bez-zmian": {
+   "person": "andrzej-kohut",
+   "thesis": "W najbliższym czasie amerykańska pomoc dla Ukrainy nie ulegnie zmianie (ograniczać mogą ją Republikanie dopiero w dłuższej perspektywie).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W grudniu 2022 r. Kongres przyznał około 45 mld dolarów dla Ukrainy i sojuszników, więcej niż prosił Biden, a dostawy z amerykańskich zapasów trwały przez cały 2023 r. Pieniądze zaczęły się wyczerpywać dopiero pod koniec 2023 r., ponad rok po wypowiedzi.",
+   "outcomeDate": "2023",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "US Congress greenlights $1.7 trillion spending bill with $45 billion in Ukraine aid",
+     "url": "https://www.timesofisrael.com/us-congress-greenlights-1-7-trillion-spending-bill-with-45-billion-in-ukraine-aid/"
+    },
+    {
+     "title": "U.S. announces new weapons package for Ukraine as funds dwindle and Congress stalls on bill",
+     "url": "https://www.pbs.org/newshour/politics/u-s-announces-new-weapons-package-for-ukraine-as-funds-dwindle-and-congress-stalls-on-bill"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po wyborach w listopadzie 2022 r. stary Kongres mógł jeszcze przed końcem roku uchwalić kolejny duży pakiet, a administracja Bidena deklarowała wsparcie tak długo, jak będzie trzeba.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2022 r. Kongres przyjął budżet z około 45 mld dolarów dla Ukrainy i sojuszników z NATO, więcej niż wnioskował Biden.",
+      "data": "2022-12-24",
+      "url": "https://www.timesofisrael.com/us-congress-greenlights-1-7-trillion-spending-bill-with-45-billion-in-ukraine-aid/",
+      "title": "US Congress greenlights $1.7 trillion spending bill with $45 billion in Ukraine aid"
+     },
+     {
+      "fakt": "27 grudnia 2023 r. USA ogłosiły pakiet broni do 250 mln dolarów; skończyły się środki na uzupełnianie zapasów i na nowe kontrakty, a Kongres nie uchwalił kolejnych.",
+      "data": "2023-12-27",
+      "url": "https://www.pbs.org/newshour/politics/u-s-announces-new-weapons-package-for-ukraine-as-funds-dwindle-and-congress-stalls-on-bill",
+      "title": "U.S. announces new weapons package for Ukraine as funds dwindle and Congress stalls on bill"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na poparcie części Republikanów i możliwe naciski na ograniczenie pomocy w dłuższym okresie, co potwierdził spór z drugiej połowy 2023 r."
+    }
+   }
+  },
+  "akt-republikanie-moga-naciskac-na-mniejsza-pomoc": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli wojna się przeciągnie, a problemy gospodarcze się pogłębią, do wyborów 2024 Republikanie będą naciskać na mniejszą skalę pomocy dla Ukrainy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wojna trwała, a w Izbie z republikańską większością wniosek Bidena z października 2023 r. o nowe środki czekał pół roku. Gdy 20 kwietnia 2024 r. przyjęto 61 mld dolarów, większość głosujących Republikanów (112 przeciw, 101 za) była przeciw.",
+   "outcomeDate": "2024-04-20",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Roll Call 151 | Bill Number: H. R. 8035",
+     "url": "https://clerk.house.gov/Votes/2024151?Date=04%2F20%2F2024"
+    },
+    {
+     "title": "House passes billions in aid for Ukraine and Israel, breaking long congressional stalemate",
+     "url": "https://www.pbs.org/newshour/politics/house-passes-new-61-billion-aid-package-for-ukraine-after-long-congressional-stalemate"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2022 r. część Republikanów i lider Kevin McCarthy sygnalizowali, że nie będzie „czeku in blanco” dla Ukrainy, choć liderzy w Senacie nadal mocno popierali pomoc.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W głosowaniu nad H.R. 8035 (pomoc dla Ukrainy) Republikanie głosowali: 101 za, 112 przeciw, 1 obecny.",
+      "data": "2024-04-20",
+      "url": "https://clerk.house.gov/Votes/2024151?Date=04%2F20%2F2024",
+      "title": "Roll Call 151 | Bill Number: H. R. 8035"
+     },
+     {
+      "fakt": "Biden poprosił o środki w październiku 2023 r., a Izba zwlekała miesiącami; pakiet z 61 mld dolarów dla Ukrainy przeszedł 20 kwietnia 2024 r.",
+      "data": "2024-04-20",
+      "url": "https://www.pbs.org/newshour/politics/house-passes-new-61-billion-aid-package-for-ukraine-after-long-congressional-stalemate",
+      "title": "House passes billions in aid for Ukraine and Israel, breaking long congressional stalemate"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał nacisk z przeciągającą się wojną i kłopotami gospodarczymi; wojna trwała, ale sporna pomoc była w Izbie łączona głównie z żądaniami dotyczącymi granicy z Meksykiem."
+    }
+   }
+  },
+  "akt-republikanska-izba-zatrzyma-reformy-bidena": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli Republikanie przejmą Izbę Reprezentantów, wiele reform Bidena może zostać zatrzymanych i pojawią się próby cofnięcia niektórych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Republikanie przejęli Izbę i 26 kwietnia 2023 r. przegłosowali (217 do 215) ustawę Limit, Save, Grow, która cofała m.in. znaczną część ulg klimatycznych z ustawy Inflation Reduction Act. W czerwcu 2023 r. porozumienie o limicie długu ograniczyło wydatki, odebrało część pieniędzy urzędowi skarbowemu i zakończyło zawieszenie spłat kredytów studenckich.",
+   "outcomeDate": "2023-04-26",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Limit, Save, Grow Act (Roll Call 199)",
+     "url": "https://clerk.house.gov/Votes/2023199?BillNum=HR2811"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "9 listopada 2022 r. trwało liczenie głosów, a Republikanie byli faworytami do większości w Izbie; powszechnie spodziewano się, że wtedy zablokują dalszy program Bidena i spróbują cofać jego elementy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Izba Reprezentantów przyjęła H.R. 2811 (Limit, Save, Grow Act) stosunkiem 217 do 215.",
+      "data": "2023-04-26",
+      "url": "https://clerk.house.gov/Votes/2023199?BillNum=HR2811",
+      "title": "Limit, Save, Grow Act (Roll Call 199)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Izba decyduje o budżecie i wydatkach, i właśnie przez budżet oraz limit długu Republikanie uderzyli w reformy."
+    }
+   }
+  },
+  "akt-opozycyjny-senat-utrudni-zatwierdzanie-nominacji": {
+   "person": "andrzej-kohut",
+   "thesis": "Jeśli w Senacie większość zdobędzie opozycja wobec Bidena, zatwierdzanie nominacji prezydenckich, np. sędziów Sądu Najwyższego, będzie w drugiej połowie kadencji o wiele trudniejsze.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależała od przejęcia Senatu przez Republikanów, a to nie nastąpiło: po dogrywce w Georgii 6 grudnia 2022 r. Demokraci zachowali w nim większość 51 do 49.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Warnock wins Senate reelection, giving Dems another seat",
+     "url": "https://www.pbs.org/newshour/politics/warnock-wins-senate-reelection-in-georgia-runoff"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wygranej Raphaela Warnocka w dogrywce w Georgii Demokraci uzyskali w Senacie większość 51 do 49.",
+      "data": "2022-12-06",
+      "url": "https://www.pbs.org/newshour/politics/warnock-wins-senate-reelection-in-georgia-runoff",
+      "title": "Warnock wins Senate reelection, giving Dems another seat"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

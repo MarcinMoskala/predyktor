@@ -1,0 +1,68 @@
+{
+ "sourceId": "81c9bd9db3aa69ad7f0d",
+ "kind": "article",
+ "person": "andrzej-kohut",
+ "speakerShare": 1.0,
+ "notes": "Sylwetka autorska Susie Wiles.",
+ "statements": [
+  {
+   "quote": "Jednak o wiele większy problem może mieć z tymi, których zwolnić nie będzie mogła. Rodziny Trumpa albo takich postaci jak Elon Musk.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Szefowa personelu Białego Domu Susie Wiles może mieć duże problemy z osobami, których nie może zwolnić, jak rodzina Trumpa czy Elon Musk.",
+   "topic": "wiles-problemy",
+   "type": "scenariusz",
+   "horizon": "druga kadencja",
+   "certainty": "niska",
+   "certaintyWords": "„może mieć”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Susie Wiles, Musk, rodzina"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "„problem” nieostry"
+    ],
+    "termin": [
+     true,
+     "kadencja"
+    ],
+    "kierunek": [
+     false,
+     "tylko możliwość"
+    ]
+   }
+  },
+  {
+   "quote": "Czy kiedy nadejdą nieuchronne komplikacje i przeszkody w realizacji kluczowych przedsięwzięć tej administracji",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Administracja Trumpa nieuchronnie napotka komplikacje i przeszkody w realizacji kluczowych przedsięwzięć.",
+   "topic": "trump-przeszkody",
+   "type": "prognoza",
+   "horizon": "druga kadencja",
+   "certainty": "wysoka",
+   "certaintyWords": "„nieuchronne”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "administracja Trumpa"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "przeszkody pojawiają się w każdym rządzie"
+    ],
+    "termin": [
+     false,
+     "brak terminu"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

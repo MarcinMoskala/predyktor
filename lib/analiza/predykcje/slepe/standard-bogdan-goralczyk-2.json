@@ -1,0 +1,105 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [],
+ "oceny": {
+  "bgt-chiny-dalej-promuja-16-plus-1": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Chiny będą nadal gorliwie promować format 16+1 oraz inicjatywę Pasa i Szlaku.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chiny nie porzuciły żadnej z inicjatyw. W 2025 r. zaangażowanie w ramach Pasa i Szlaku było rekordowe (213,5 mld dolarów), a w maju 2025 r. na targach w Ningbo Pekin deklarował dalsze pogłębianie współpracy z państwami Europy Środkowo-Wschodniej, choć sam format osłabł po odejściu państw bałtyckich.",
+   "outcomeDate": "2025",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China Belt and Road Initiative (BRI) Investment Report 2025",
+     "url": "https://greenfdc.org/china-belt-and-road-initiative-bri-investment-report-2025/"
+    },
+    {
+     "title": "Senior official says China will deepen cooperation with CEECs",
+     "url": "https://english.www.gov.cn/news/202505/23/content_WS682fac3ac6d0868f4e8f2c27.html"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2017 r. Pekin gościł pierwsze forum Pasa i Szlaku, sztandarowego projektu Xi Jinpinga; porzucenia tych inicjatyw prawie nikt się nie spodziewał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. zaangażowanie w Pas i Szlak osiągnęło 213,5 mld USD (kontrakty budowlane 128,4 mld, inwestycje 85,2 mld)",
+      "data": "2026-01-18",
+      "url": "https://greenfdc.org/china-belt-and-road-initiative-bri-investment-report-2025/",
+      "title": "China Belt and Road Initiative (BRI) Investment Report 2025"
+     },
+     {
+      "fakt": "Na targach Chiny–kraje Europy Środkowo-Wschodniej w Ningbo wysoki przedstawiciel władz ChRL zapowiedział dalsze pogłębianie współpracy",
+      "data": "2025-05-22",
+      "url": "https://english.www.gov.cn/news/202505/23/content_WS682fac3ac6d0868f4e8f2c27.html",
+      "title": "Senior official says China will deepen cooperation with CEECs"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bgt-brak-wspolnej-strategii-ue-wobec-chin": {
+   "person": "bogdan-goralczyk",
+   "thesis": "W dającym się przewidzieć czasie nie widać szans na wspólne podejście ani strategię UE i państw Europy Środkowo-Wschodniej wobec chińskich inicjatyw.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "W marcu 2019 r. Komisja Europejska i szefowa unijnej dyplomacji przedstawiły wspólny dokument o strategii wobec Chin z 10 działaniami dla przywódców państw UE, co było krokiem ku wspólnemu podejściu. Jedność pozostała jednak niepełna: w 2021 r. Węgry blokowały unijne oświadczenia o Hongkongu, a państwa regionu poszły różnymi drogami.",
+   "outcomeDate": "2019-03",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "EU-China Strategic Outlook: Commission and HR/VP contribution to the European Council (21-22 March 2019)",
+     "url": "https://commission.europa.eu/publications/eu-china-strategic-outlook-commission-and-hrvp-contribution-european-council-21-22-march-2019_en"
+    },
+    {
+     "title": "German official rebukes Hungary for blocking EU criticism of China",
+     "url": "https://www.euronews.com/2021/06/04/us-eu-china-germany-hungary"
+    },
+    {
+     "title": "Following Lithuania's example, Latvia and Estonia quit China's 16+1 platform",
+     "url": "https://www.lrt.lt/en/news-in-english/19/1758798/following-lithuania-s-example-latvia-and-estonia-quit-china-s-16plus1-platform"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2017 r. UE miała już ogólny dokument o Chinach z 2016 r., ale państwa regionu uczestniczyły w formacie 16+1 osobno, a Bruksela patrzyła na ten format nieufnie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Komisja Europejska i wysoka przedstawiciel przedstawiły dokument „EU-China – A strategic outlook” z 10 działaniami na szczyt UE w marcu 2019 r.",
+      "data": "2019-03-12",
+      "url": "https://commission.europa.eu/publications/eu-china-strategic-outlook-commission-and-hrvp-contribution-european-council-21-22-march-2019_en",
+      "title": "EU-China Strategic Outlook: Commission and HR/VP contribution to the European Council (21-22 March 2019)"
+     },
+     {
+      "fakt": "Węgry zablokowały unijne oświadczenie krytykujące politykę Chin wobec Hongkongu, po wcześniejszej blokadzie w kwietniu 2021 r.",
+      "data": "2021-06-04",
+      "url": "https://www.euronews.com/2021/06/04/us-eu-china-germany-hungary",
+      "title": "German official rebukes Hungary for blocking EU criticism of China"
+     },
+     {
+      "fakt": "Łotwa i Estonia, śladem Litwy, opuściły chiński format 16+1",
+      "data": "2022-08-11",
+      "url": "https://www.lrt.lt/en/news-in-english/19/1758798/following-lithuania-s-example-latvia-and-estonia-quit-china-s-16plus1-platform",
+      "title": "Following Lithuania's example, Latvia and Estonia quit China's 16+1 platform"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na brak wspólnoty politycznej w regionie i podziały opinii; podziały faktycznie trwały, ale nie zatrzymały wypracowania stanowiska na poziomie UE."
+    }
+   }
+  }
+ }
+}

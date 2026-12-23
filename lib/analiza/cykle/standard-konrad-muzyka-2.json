@@ -1,0 +1,28 @@
+{
+ "title": "Materiały według standardu",
+ "person": "konrad-muzyka",
+ "prefiks": "kmt",
+ "dopisz": true,
+ "uwagi": "Materiały wybrane według docs/standard-materialow.md.",
+ "maskuj": [
+  "Konrad\\w* Muzyk\\w*",
+  "Muzyk(?:a|i|ę|ą|o)\\b",
+  "Rochan\\w*(?: Consulting)?",
+  "(?<=[Pp]anie )(Konradzie)"
+ ],
+ "materialy": {
+  "a0b60c0c2fbd22d86c77": [
+   "a0b60c0c2fbd22d86c77--0"
+  ],
+  "09110065a2e7a9dd4396": [
+   "09110065a2e7a9dd4396--1",
+   "09110065a2e7a9dd4396--2",
+   "09110065a2e7a9dd4396--3",
+   "09110065a2e7a9dd4396--4"
+  ],
+  "051490d4d6e1344b8573": [
+   "051490d4d6e1344b8573--0",
+   "051490d4d6e1344b8573--1"
+  ]
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "sourceId": "5c26352ee300c1d75939",
+ "kind": "article",
+ "person": "konrad-muzyka",
+ "speakerShare": 1.0,
+ "notes": "Wpis blogowy jednego autora.",
+ "statements": [
+  {
+   "quote": "Russia seeks to create (army) groupings at selected axes, which will ultimately be able to conduct high-tempo operations against Ukraine.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Rosja stworzy w wybranych kierunkach zgrupowania, które docelowo będą zdolne do prowadzenia operacji o wysokim tempie przeciwko Ukrainie.",
+   "topic": "rosja-ukraina-zgrupowania",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„will ultimately be able”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Rosyjskie zgrupowania przy Ukrainie"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "można ocenić zdolność do operacji"
+    ],
+    "termin": [
+     false,
+     "tylko „docelowo”"
+    ],
+    "kierunek": [
+     true,
+     "twierdzące"
+    ]
+   }
+  },
+  {
+   "quote": "Over the last weeks, the Russian presence near Ukraine has increased and there are no indications the prepositioning of forces will cease;",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Rozmieszczanie rosyjskich sił w pobliżu Ukrainy nie ustanie w najbliższym czasie.",
+   "topic": "rosja-ukraina-koncentracja",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„no indications ... will cease”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "rosyjskie siły przy Ukrainie"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "da się obserwować"
+    ],
+    "termin": [
+     false,
+     "brak okna"
+    ],
+    "kierunek": [
+     true,
+     "koncentracja będzie trwać"
+    ]
+   }
+  },
+  {
+   "quote": "The current trajectory of events is very bad. It does not seem it will improve much in the very short term.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Sytuacja wokół rosyjskiej koncentracji sił przy Ukrainie nie poprawi się znacząco w bardzo bliskiej przyszłości.",
+   "topic": "rosja-ukraina-napiecie",
+   "type": "prognoza",
+   "horizon": "bardzo krótki termin",
+   "certainty": "srednia",
+   "certaintyWords": "„It does not seem”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "napięcie wokół Ukrainy"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "„poprawa” mało mierzalna"
+    ],
+    "termin": [
+     true,
+     "bardzo krótki termin"
+    ],
+    "kierunek": [
+     true,
+     "brak poprawy"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

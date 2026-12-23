@@ -1,0 +1,3350 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "kw-rosja-ukraina-tranzyt-gazu-7",
+   "wzorzec": "sprawdzona",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "brs-europa-nie-zostanie-supermocarstwem",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "brs-brak-trzeciej-wojny-swiatowej",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-niemcy-i-francja-bez-wspolrzadzacych",
+   "wzorzec": "kierunek-niezgodny",
+   "ocena": "kierunek-niezgodny",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "pys-chiny-nie-popra-rzadu-ukrainy": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny nie poprą nowego rządu na Ukrainie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W marcu 2014 r. Chiny wstrzymały się od głosu zarówno w Radzie Bezpieczeństwa, jak i w Zgromadzeniu Ogólnym ONZ w sprawie Krymu. Nie stanęły po stronie nowych władz w Kijowie ani otwarcie po stronie Rosji.",
+   "outcomeDate": "2014-03",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Explaining China's Position on the Crimea Referendum",
+     "url": "https://carnegieendowment.org/middle-east/research/2015/03/explaining-chinas-position-on-the-crimea-referendum"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku marca 2014 r., tuż po obaleniu Janukowycza i zajęciu Krymu, oczekiwano, że Chiny będą lawirować, trzymając się zasady nieingerencji i nie zrażając Rosji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W marcu 2014 r. Chiny wstrzymały się od głosu nad rezolucją Rady Bezpieczeństwa uznającą referendum na Krymie za nieważne i nad rezolucją Zgromadzenia Ogólnego o statusie Krymu.",
+      "data": "2014-03",
+      "url": "https://carnegieendowment.org/middle-east/research/2015/03/explaining-chinas-position-on-the-crimea-referendum",
+      "title": "Explaining China's Position on the Crimea Referendum"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor mówił, że Chiny kierują się własnym interesem i nie zwiążą się z żadną stroną; ich wstrzymywanie się od głosu jest z tym zgodne."
+    }
+   }
+  },
+  "pys-aiib-raczej-nie-zainwestuje-w-polsce": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Azjatycki Bank Inwestycji Infrastrukturalnych (AIIB) raczej nie będzie inwestował w Polsce, bo nie jest ona krajem regionalnym.",
+   "outcome": "chybiona",
+   "outcomeNote": "W 2024 r. AIIB przystąpił z kwotą 75 mln euro do zielonej pożyczki dla francuskiej grupy ENGIE na farmy słoneczne i wiatrowe w Polsce i RPA. W 2025 r. ogłosił też inwestycję w obligacje austriackiego banku Kommunalkredit, która ma wspierać zielone projekty m.in. w Polsce. Bank jednak zainwestował w polskie przedsięwzięcia.",
+   "outcomeDate": "2024-10-29",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "AIIB Commits EUR75 Million to Support ENGIE's Global Renewable Energy Expansion, Decarbonization",
+     "url": "https://www.aiib.org/en/news-events/news/2024/aiib-commits-eur75-million-to-support-engies-global-renewable-energy-expansion-decarbonization.html"
+    },
+    {
+     "title": "Multicountry: ENGIE Sustainability Linked Green Loan (AIIB-000863)",
+     "url": "https://ewsdata.rightsindevelopment.org/projects/AIIB-000863/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2017 r. AIIB dopiero rozpoczynał działalność, skupiał się na Azji, a projekty poza regionem miały stanowić niewielką część portfela; Polska żadnego nie miała.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "AIIB ogłosił 75 mln euro w ramach zielonej pożyczki dla ENGIE na aktywa czystej energii w Polsce i RPA.",
+      "data": "2024-10-29",
+      "url": "https://www.aiib.org/en/news-events/news/2024/aiib-commits-eur75-million-to-support-engies-global-renewable-energy-expansion-decarbonization.html",
+      "title": "AIIB Commits EUR75 Million to Support ENGIE's Global Renewable Energy Expansion, Decarbonization"
+     },
+     {
+      "fakt": "Projekt zatwierdzony 31 maja 2024 r. obejmuje w Polsce do 213 MW mocy słonecznych i wiatrowych w pięciu projektach.",
+      "data": "2024-05-31",
+      "url": "https://ewsdata.rightsindevelopment.org/projects/AIIB-000863/",
+      "title": "Multicountry: ENGIE Sustainability Linked Green Loan (AIIB-000863)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazał status kraju spoza regionu, a bank mimo to sfinansował aktywa w Polsce."
+    }
+   }
+  },
+  "pys-koniec-boomu-budowlanego-w-polsce": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Trwający od 25 lat boom budowlany w Polsce dobiega końca.",
+   "outcome": "chybiona",
+   "outcomeNote": "Po 2017 r. budownictwo w Polsce nie weszło w trwały zastój. W 2018 r. produkcja budowlano-montażowa wzrosła o 14,3% i po raz pierwszy przekroczyła 200 mld zł, a w 2022 r. powstało 238,6 tys. mieszkań, najwięcej od 1979 r.",
+   "outcomeDate": "2018",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Produkcja budowlano-montażowa 2018 r. - komentarz do danych GUS",
+     "url": "https://www.gov.pl/web/rozwoj-technologia/produkcja-budowlano-montazowa-2018-r---komentarz-do-danych-gus"
+    },
+    {
+     "title": "\"Pobiliśmy rekord\". Burza po wpisie ministra Budy",
+     "url": "https://www.money.pl/gospodarka/pobilismy-rekord-burza-po-wpisie-ministra-budy-6858941972318816a.html"
+    }
+   ],
+   "prior": 0.15,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2017 r. budownictwo było po słabym 2016 r. (przerwa między unijnymi budżetami), ale powszechnie oczekiwano odbicia dzięki funduszom UE na lata 2014–2020 i mocnemu rynkowi mieszkaniowemu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Produkcja budowlano-montażowa w 2018 r. wzrosła o 14,3% r/r w cenach stałych, do 229,9 mld zł wobec 197,4 mld zł w 2017 r.",
+      "data": "2018",
+      "url": "https://www.gov.pl/web/rozwoj-technologia/produkcja-budowlano-montazowa-2018-r---komentarz-do-danych-gus",
+      "title": "Produkcja budowlano-montażowa 2018 r. - komentarz do danych GUS"
+     },
+     {
+      "fakt": "W 2022 r. wybudowano w Polsce 238,6 tys. mieszkań, najwięcej od 1979 r.",
+      "data": "2023-01-24",
+      "url": "https://www.money.pl/gospodarka/pobilismy-rekord-burza-po-wpisie-ministra-budy-6858941972318816a.html",
+      "title": "\"Pobiliśmy rekord\". Burza po wpisie ministra Budy"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-aiib-przyniesie-dochody-z-polskiego-wkladu": {
+   "person": "radoslaw-pyffel",
+   "thesis": "AIIB będzie przynosił dochody, więc polski wkład nie zostanie zmarnowany.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "AIIB jest zyskowny: zysk operacyjny wyniósł 1,15 mld dolarów w 2024 r. i 923 mln dolarów w 2025 r., a zyski zatrzymane na koniec 2025 r. sięgnęły 4,17 mld dolarów.",
+   "outcomeDate": "2025-12-31",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "A Decade of Financial Strength: Reflections from the Controller",
+     "url": "https://www.aiib.org/en/news-events/media-center/blog/2026/a-decade-financial-strength-reflections-from-controller.html"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2017 r. AIIB miał za sobą pierwszy rok działalności, najwyższe ratingi były oczekiwane, a banki rozwoju z dużym kapitałem zwykle wykazują dodatni wynik.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zysk operacyjny AIIB: 923 mln USD w 2025 r. po 1,15 mld USD w 2024 r.; zyski zatrzymane 4,17 mld USD na koniec 2025 r.",
+      "data": "2026-04-17",
+      "url": "https://www.aiib.org/en/news-events/media-center/blog/2026/a-decade-financial-strength-reflections-from-controller.html",
+      "title": "A Decade of Financial Strength: Reflections from the Controller"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-aiib-zwiekszy-zatrudnienie": {
+   "person": "radoslaw-pyffel",
+   "thesis": "AIIB będzie zwiększał zatrudnienie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na koniec 2016 r. AIIB miał 79 pracowników merytorycznych, a w listopadzie 2025 r. zatrudnił siedemsetnego.",
+   "outcomeDate": "2025-11-28",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Annual Report 2016",
+     "url": "https://www.aiib.org/en/news-events/annual-report/2016/home/pdf/Annual_Report_2016.pdf"
+    },
+    {
+     "title": "AIIB Reaches 700 Staff as It Approaches 10 Years",
+     "url": "https://www.aiib.org/en/news-events/media-center/blog/2025/aiib-reaches-700-staff-as-it-approaches-10-years.html"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2017 r. bank działał od roku z niewielkim zespołem i otwarcie prowadził rekrutację.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na koniec 2016 r. AIIB miał 79 pracowników merytorycznych.",
+      "data": "2016",
+      "url": "https://www.aiib.org/en/news-events/annual-report/2016/home/pdf/Annual_Report_2016.pdf",
+      "title": "Annual Report 2016"
+     },
+     {
+      "fakt": "AIIB zatrudnił siedemsetnego pracownika merytorycznego.",
+      "data": "2025-11-28",
+      "url": "https://www.aiib.org/en/news-events/media-center/blog/2025/aiib-reaches-700-staff-as-it-approaches-10-years.html",
+      "title": "AIIB Reaches 700 Staff as It Approaches 10 Years"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-program-mlodych-profesjonalistow-aiib-2017": {
+   "person": "radoslaw-pyffel",
+   "thesis": "W 2017 r. powinien ruszyć program AIIB Young Professionals dla młodych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "AIIB uruchomił Young Professionals Program w 2017 r. i rozpoczął nabór pierwszej grupy.",
+   "outcomeDate": "2017",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "THE YOUNG PROFESSIONALS PROGRAM OF THE ASIAN INFRASTRUCTURE INVESTMENT BANK",
+     "url": "https://cutn.ac.in/wp-content/uploads/AIIB_notice.pdf"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2017 r. młody bank AIIB rozbudowywał kadry, a programy dla młodych specjalistów są standardem w bankach rozwoju.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ogłoszenie o programie: uruchomiono go w 2017 r., a pierwsza grupa miała pracować w działach inwestycji, strategii i finansów AIIB.",
+      "data": "2017",
+      "url": "https://cutn.ac.in/wp-content/uploads/AIIB_notice.pdf",
+      "title": "THE YOUNG PROFESSIONALS PROGRAM OF THE ASIAN INFRASTRUCTURE INVESTMENT BANK"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-azja-zachowa-wiekszosc-w-aiib": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Po rozszerzeniu AIIB kraje azjatyckie (regionalne) zachowają w nim większość.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Bank urósł do ponad 100 zatwierdzonych członków, a we wrześniu 2026 r. 52 członków regionalnych miało 76,3% udziałów i 72,7% głosów.",
+   "outcomeDate": "2026",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "INVESTING WITH IMPACT – AIIB’s Sustainable Development Bonds",
+     "url": "https://www.aiib.org/en/treasury/_common/_download/AIIB-Investor-Presentation.pdf"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2017 r. statut AIIB zakładał co najmniej 75% kapitału dla członków regionalnych, a zmiana tego wymagałaby szerokiej zgody.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "52 członków regionalnych AIIB ma 76,3% udziałów i 72,7% głosów.",
+      "data": "2026",
+      "url": "https://www.aiib.org/en/treasury/_common/_download/AIIB-Investor-Presentation.pdf",
+      "title": "INVESTING WITH IMPACT – AIIB’s Sustainable Development Bonds"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że bank od początku umówiono jako instytucję dla Azji, i regionalni członkowie zachowali wyraźną przewagę."
+    }
+   }
+  },
+  "pys-aiib-nie-bedzie-glownym-promotorem-juana": {
+   "person": "radoslaw-pyffel",
+   "thesis": "AIIB nie będzie głównym promotorem juana jako waluty międzynarodowej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Bank prowadzi niemal wszystkie pożyczki w dolarach, a w jego własnym finansowaniu juan to około 3 z 41 mld dolarów (wrzesień 2025 r.). Nie stał się narzędziem promowania chińskiej waluty.",
+   "outcomeDate": "2025-09-30",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China-based Multilateral Development Banks and Their Role in Global Development Finance",
+     "url": "https://research.nus.edu.sg/eai/wp-content/uploads/2025/09/EAIBB-No.-1831-China-based-MDBs-2.pdf"
+    },
+    {
+     "title": "Condensed Financial Statements (Unaudited) for the Nine Months Ended Sep. 30, 2025",
+     "url": "https://aiib.org/en/about-aiib/financial-statements/.content/index/pdf/AIIB-Financial-Statements_final.pdf"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2017 r. AIIB zapowiadał i udzielał pożyczek w dolarach, więc rola głównego promotora juana była mało prawdopodobna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Opracowanie z 2025 r. stwierdza, że AIIB prowadzi niemal całą działalność pożyczkową w dolarach.",
+      "data": "2025",
+      "url": "https://research.nus.edu.sg/eai/wp-content/uploads/2025/09/EAIBB-No.-1831-China-based-MDBs-2.pdf",
+      "title": "China-based Multilateral Development Banks and Their Role in Global Development Finance"
+     },
+     {
+      "fakt": "Na 30 września 2025 r. z 41,3 mld USD pożyczonych przez AIIB na rynku 23,6 mld było w dolarach, a 2,96 mld w juanach (ok. 7%).",
+      "data": "2025-09-30",
+      "url": "https://aiib.org/en/about-aiib/financial-statements/.content/index/pdf/AIIB-Financial-Statements_final.pdf",
+      "title": "Condensed Financial Statements (Unaudited) for the Nine Months Ended Sep. 30, 2025"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-otwarcie-birmy-przyniesie-rozwoj": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Otwarcie się Birmy na świat przyniesie w przyszłości rozwój tego kraju.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po reformach i zniesieniu sankcji gospodarka Birmy rosła w latach 2011–2019 średnio o 6% rocznie, a ubóstwo wyraźnie spadło. Zamach stanu z lutego 2021 r. przerwał ten rozwój: gospodarka się skurczyła, a ubóstwo w 2024 r. szacowano na 31% wobec 24,8% w 2017 r.",
+   "outcomeDate": "2019",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Myanmar | World Bank Group",
+     "url": "https://www.worldbank.org/en/country/myanmar/overview"
+    },
+    {
+     "title": "Myanmar | World Bank Group",
+     "url": "https://www.worldbank.org/en/country/myanmar/overview"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2012 r. Birma przeprowadzała reformy, Zachód zaczynał znosić sankcje i powszechnie oczekiwano szybkiego wzrostu z niskiego poziomu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W latach 2011–2019 gospodarka Birmy rosła średnio o 6% rocznie przy znacznym spadku ubóstwa.",
+      "data": "2019",
+      "url": "https://www.worldbank.org/en/country/myanmar/overview",
+      "title": "Myanmar | World Bank Group"
+     },
+     {
+      "fakt": "Po zamachu stanu z 2021 r. gospodarka się skurczyła, a ubóstwo w 2024 r. wynosiło ok. 31% wobec 24,8% w 2017 r.",
+      "data": "2024",
+      "url": "https://www.worldbank.org/en/country/myanmar/overview",
+      "title": "Myanmar | World Bank Group"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Otwarcie i zniesienie sankcji rzeczywiście przyniosły wzrost, lecz autor nie przewidział powrotu wojska do władzy."
+    }
+   }
+  },
+  "pys-zmiana-wladzy-w-chinach-konfrontacja-z-zachodem": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Jeśli kiedyś dojdzie w Chinach do zmiany władzy, najprawdopodobniej przejmą ją nie grupy prodemokratyczne, lecz ludzie nastawieni na konfrontację z Zachodem.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy sytuacji po zmianie władzy w Chinach, a do niej nie doszło: w październiku 2026 r. krajem nadal rządziła Komunistyczna Partia Chin z Xi Jinpingiem na czele.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Key takeaways from this week's political meeting in Beijing",
+     "url": "https://www.kuow.org/npr-news/2026-10-31/key-takeaways-from-this-weeks-political-meeting-in-beijing"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Komunistyczna Partia Chin z Xi Jinpingiem jako przywódcą obradowała na plenum w październiku 2026 r.; Xi ma według oczekiwań ubiegać się o czwartą kadencję.",
+      "data": "2026-10-31",
+      "url": "https://www.kuow.org/npr-news/2026-10-31/key-takeaways-from-this-weeks-political-meeting-in-beijing",
+      "title": "Key takeaways from this week's political meeting in Beijing"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-chiny-beda-lawirowac-w-konflikcie-o-ukraine": {
+   "person": "radoslaw-pyffel",
+   "thesis": "W konflikcie o Ukrainę Chiny będą dalej lawirować i nie staną zdecydowanie po żadnej ze stron.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W marcu 2014 r. Chiny wstrzymały się od głosu nad krymskim referendum w Radzie Bezpieczeństwa i nad rezolucją Zgromadzenia Ogólnego, wzywając do rozwiązania politycznego. Nie stanęły wtedy otwarcie ani po stronie Rosji, ani Zachodu.",
+   "outcomeDate": "2014-03-27",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Explaining China's Position on the Crimea Referendum",
+     "url": "https://carnegieendowment.org/research/2015/03/explaining-chinas-position-on-the-crimea-referendum"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku marca 2014 r. Chiny wydawały wieloznaczne oświadczenia o Krymie, a mało kto oczekiwał, że otwarcie poprą którąkolwiek stronę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chiny wstrzymały się od głosu w Radzie Bezpieczeństwa i w Zgromadzeniu Ogólnym ONZ w sprawie Krymu w marcu 2014 r. i nie opowiedziały się ani za Rosją, ani za Zachodem.",
+      "data": "2015-04-01",
+      "url": "https://carnegieendowment.org/research/2015/03/explaining-chinas-position-on-the-crimea-referendum",
+      "title": "Explaining China's Position on the Crimea Referendum"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał napięcie między zasadą integralności terytorialnej a niechęcią do Zachodu; chińskie uzasadnienia głosów odwołują się do nieingerencji i zachodnich podwójnych standardów."
+    }
+   }
+  },
+  "pys-chiny-na-razie-nie-przeszkadzaja-putinowi": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny na razie nie będą przeszkadzać Putinowi w jego działaniach wobec Ukrainy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "15 marca 2014 r. Chiny wstrzymały się od głosu nad rezolucją Rady Bezpieczeństwa w sprawie Krymu, którą zawetowała Rosja. 21 maja 2014 r. podpisały z Rosją 30-letni kontrakt gazowy. Nie podjęły działań przeciw Moskwie.",
+   "outcomeDate": "2014-05-21",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Russia vetoes UN resolution on Crimea; China abstains",
+     "url": "https://dawn.com/news/1093494"
+    },
+    {
+     "title": "China signs $400bn deal for Russian natural gas",
+     "url": "https://dawn.com/news/1107796"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku marca 2014 r. Chiny wydawały wymijające oświadczenia i miały bliskie relacje z Rosją, więc czynnego sprzeciwu Pekinu mało kto się spodziewał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "15 marca 2014 r. Chiny wstrzymały się od głosu nad rezolucją RB ONZ w sprawie referendum na Krymie, zawetowaną przez Rosję.",
+      "data": "2014-03-15",
+      "url": "https://dawn.com/news/1093494",
+      "title": "Russia vetoes UN resolution on Crimea; China abstains"
+     },
+     {
+      "fakt": "21 maja 2014 r. Gazprom i CNPC podpisały w Szanghaju w obecności Putina i Xi 30-letni kontrakt na dostawy gazu.",
+      "data": "2014-05-21",
+      "url": "https://dawn.com/news/1107796",
+      "title": "China signs $400bn deal for Russian natural gas"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-chiny-beda-sie-coraz-bardziej-bogacic": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny będą się coraz bardziej bogacić.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "PKB na mieszkańca w Chinach wyniósł 49 351 juanów w 2015 r. i 99 665 juanów w 2025 r. (w cenach bieżących), czyli nominalnie ponad dwa razy więcej. Zapowiedź nie ma terminu, ale dotychczasowe dane idą wyraźnie w tę stronę.",
+   "outcomeDate": "2025",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Statistical Communiqué of the People's Republic of China on the 2015 National Economic and Social Development",
+     "url": "https://www.stats.gov.cn/english/PressRelease/201602/t20160229_1324019.html"
+    },
+    {
+     "title": "STATISTICAL COMMUNIQUÉ OF THE PEOPLE'S REPUBLIC OF CHINA ON THE 2025 NATIONAL ECONOMIC AND SOCIAL DEVELOPMENT",
+     "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2015 r. chińska gospodarka zwalniała i była po krachu giełdowym, ale nadal rosła w tempie blisko 7% rocznie; powszechnie oczekiwano dalszego wzrostu dochodów, tylko wolniejszego.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKB na mieszkańca Chin w 2015 r.: 49 351 juanów",
+      "data": "2016-02-29",
+      "url": "https://www.stats.gov.cn/english/PressRelease/201602/t20160229_1324019.html",
+      "title": "Statistical Communiqué of the People's Republic of China on the 2015 National Economic and Social Development"
+     },
+     {
+      "fakt": "PKB na mieszkańca Chin w 2025 r.: 99 665 juanów, o 5,1% więcej niż rok wcześniej",
+      "data": "2026-02-28",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202602/t20260228_1962661.html",
+      "title": "STATISTICAL COMMUNIQUÉ OF THE PEOPLE'S REPUBLIC OF CHINA ON THE 2025 NATIONAL ECONOMIC AND SOCIAL DEVELOPMENT"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-aiib-inwestycje-w-sasiedztwie-polski": {
+   "person": "radoslaw-pyffel",
+   "thesis": "AIIB będzie uczestniczył w inwestycjach w Europie Środkowo-Wschodniej w sąsiedztwie Polski, a być może także w Polsce.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "AIIB zaczął finansować projekty w regionie: w lipcu 2023 r. zatwierdził 100 mln euro na zielone budownictwo w Rumunii (obligacje Banca Transilvania), a w styczniu 2024 r. 100 mln euro na zieloną energię w Rumunii, Polsce, na Węgrzech i w Turcji.",
+   "outcomeDate": "2024-01-31",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "AIIB Works with Banca Transilvania and IFC to Support Green Housing in Romania with Bond Investment Project",
+     "url": "https://www.aiib.org/en/news-events/news/2023/AIIB-Works-with-Banca-Transilvania-and-IFC-to-Support-Green-Housing-in-Romania-with-Bond-Investment-Project.html"
+    },
+    {
+     "title": "Multicountry: Green Energy Capacity Expansion",
+     "url": "https://www.aiib.org/en/projects/details/2024/approved/multicountry-green-energy-capacity-expansion.html"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2017 r. AIIB działał od ponad roku i finansował głównie projekty w Azji; Europa była na marginesie, choć zasady banku dopuszczały projekty poza regionem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "AIIB zatwierdził 100 mln euro na obligacje Banca Transilvania na zielone budownictwo w Rumunii",
+      "data": "2023-07-17",
+      "url": "https://www.aiib.org/en/news-events/news/2023/AIIB-Works-with-Banca-Transilvania-and-IFC-to-Support-Green-Housing-in-Romania-with-Bond-Investment-Project.html",
+      "title": "AIIB Works with Banca Transilvania and IFC to Support Green Housing in Romania with Bond Investment Project"
+     },
+     {
+      "fakt": "AIIB zatwierdził 100 mln euro na rozbudowę zielonej energii w Rumunii, Polsce, na Węgrzech i w Turcji",
+      "data": "2024-01-31",
+      "url": "https://www.aiib.org/en/projects/details/2024/approved/multicountry-green-energy-capacity-expansion.html",
+      "title": "Multicountry: Green Energy Capacity Expansion"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-chinskie-inwestycje-coraz-mocniej-w-polsce": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Fala chińskich inwestycji zagranicznych będzie coraz mocniej docierać także do Polski.",
+   "outcome": "otwarta",
+   "outcomeNote": "Obraz jest niejednoznaczny. Na koniec 2018 r. chińskie inwestycje bezpośrednie w Polsce (według NBP, liczone po inwestorze ostatecznym) wynosiły ok. 942 mln dolarów, niespełna pół procent całości. Później ogłoszono duży projekt bateryjny w Koninie o wartości ok. 1 mld euro, ale opracowanie z 2025 r. nadal określa skalę chińskich inwestycji w Polsce jako stosunkowo małą.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Rekord chińskich inwestycji w Polsce",
+     "url": "https://www.bankier.pl/wiadomosc/Chinskie-inwestycje-w-Polsce-rekordowe-7796493.html"
+    },
+    {
+     "title": "„Czerwona lampka” czy zielone światło? Chińskie inwestycje w Polsce",
+     "url": "https://mapinfluence.eu/wp-content/uploads/2025/06/Chinese-FDI_paper_PL_03-2.pdf"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "W 2017 r. chińskie inwestycje zagraniczne były po rekordowym 2016 r., a Polska uczestniczyła w inicjatywie Pasa i Szlaku; liczono na większy napływ, choć dotychczasowe kwoty były skromne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na koniec 2018 r. chińskie bezpośrednie inwestycje w Polsce wyniosły ok. 942 mln dolarów (o 94 mln więcej niż rok wcześniej), choć w złotych nie przekroczyły poziomu z 2015 r.",
+      "data": "2019-12-30",
+      "url": "https://www.bankier.pl/wiadomosc/Chinskie-inwestycje-w-Polsce-rekordowe-7796493.html",
+      "title": "Rekord chińskich inwestycji w Polsce"
+     },
+     {
+      "fakt": "Opracowanie z marca 2025 r. podaje, że chińskie inwestycje w Polsce w latach 2000–2019 wyniosły 1,4 mld euro, są nadal stosunkowo małe, a później doszły projekty w elektromobilności, m.in. w Koninie o wartości ok. 1 mld euro (według danych PAIH).",
+      "data": "2025",
+      "url": "https://mapinfluence.eu/wp-content/uploads/2025/06/Chinese-FDI_paper_PL_03-2.pdf",
+      "title": "„Czerwona lampka” czy zielone światło? Chińskie inwestycje w Polsce"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-klopoty-chin-zatrzymaja-jedwabny-szlak": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Jeśli w Chinach nastąpią kłopoty wewnętrzne przepowiadane od dawna przez zachodnich ekspertów, Jedwabny Szlak zostanie powstrzymany w samych Chinach.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem były poważne kłopoty wewnętrzne w Chinach, a załamania, które zatrzymałoby projekt, nie było: w 2025 r. zaangażowanie Chin w ramach Pasa i Szlaku było rekordowe. Autor sam nazwał ten wariant spekulacją.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China's Belt and Road engagement hits record levels in 2025",
+     "url": "https://news.griffith.edu.au/2026/01/20/chinas-belt-and-road-engagement-hits-record-levels-in-2025/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zaangażowanie Chin w krajach Pasa i Szlaku sięgnęło w 2025 r. rekordowych 213,5 mld dolarów.",
+      "data": "2026-01-20",
+      "url": "https://news.griffith.edu.au/2026/01/20/chinas-belt-and-road-engagement-hits-record-levels-in-2025/",
+      "title": "China's Belt and Road engagement hits record levels in 2025"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-ciecia-budzetu-najmniej-dotkna-dalekiego-wschodu": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Redukcja amerykańskiego budżetu obronnego najmniej osłabi siły USA na Dalekim Wschodzie.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po zapowiedzi Waszyngton utrzymał zwrot ku Azji: w październiku 2014 r. zastępca sekretarza obrony potwierdził, że mimo ograniczeń budżetowych trafi tam 60% sił morskich i powietrznych, a cięcia armii z 2015 r. ominęły wojska w Korei Południowej. Te same cięcia oszczędziły jednak także Europę i dotknęły Hawajów oraz Alaski.",
+   "outcomeDate": "2015-07-10",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "60% of US navy, air force deployed in Asia Pacific by 2020",
+     "url": "https://philstar.com/headlines/2014/10/09/1378229/60-us-navy-air-force-deployed-asia-pacific-2020"
+    },
+    {
+     "title": "Units in Europe, South Korea spared in Army cuts",
+     "url": "https://www.stripes.com/news/pacific/units-in-europe-south-korea-spared-in-army-cuts-1.357288"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2014 r. administracja Obamy oficjalnie realizowała zwrot ku Azji i zapowiadała, że cięcia budżetowe nie odbędą się jej kosztem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pentagon zapowiedział, że mimo presji budżetowej 60% sił morskich i powietrznych znajdzie się w rejonie Azji i Pacyfiku.",
+      "data": "2014-10-09",
+      "url": "https://philstar.com/headlines/2014/10/09/1378229/60-us-navy-air-force-deployed-asia-pacific-2020",
+      "title": "60% of US navy, air force deployed in Asia Pacific by 2020"
+     },
+     {
+      "fakt": "Redukcja armii o 40 tys. żołnierzy nie objęła jednostek w Korei Południowej (ok. 28 500) ani w Europie; Hawaje i Alaska traciły 3800.",
+      "data": "2015-07-10",
+      "url": "https://www.stripes.com/news/pacific/units-in-europe-south-korea-spared-in-army-cuts-1.357288",
+      "title": "Units in Europe, South Korea spared in Army cuts"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-chiny-po-problemach-beda-rywalizowac-z-usa": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Jeśli Chiny uporają się z problemami wewnętrznymi, będą rywalizować z USA.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chiny utrzymały stabilność i dalej rosły w siłę, a rywalizacja z USA stała się otwarta: w grudniu 2017 r. amerykańska strategia bezpieczeństwa nazwała je rywalem, potem przyszła wojna handlowa i spory o Tajwan, trwające także w 2026 r.",
+   "outcomeDate": "2017-12-18",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "In new security plan, Trump hits out at Russia, China",
+     "url": "https://www.aljazeera.com/amp/news/2017/12/18/in-new-security-plan-trump-hits-out-at-russia-china"
+    },
+    {
+     "title": "Trump and Xi move towards business-first relationship after Beijing summit",
+     "url": "https://www.aljazeera.com/amp/news/2026/5/15/trump-and-xi-move-towards-business-first-relationship-after-beijing-summit"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2014 r. trwał amerykański zwrot ku Azji, narastały spory na morzach wokół Chin, a większość obserwatorów spodziewała się zaostrzania rywalizacji obu mocarstw.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Strategia bezpieczeństwa narodowego USA z grudnia 2017 r. nazwała Chiny i Rosję rywalami rzucającymi wyzwanie potędze, wpływom i interesom USA.",
+      "data": "2017-12-18",
+      "url": "https://www.aljazeera.com/amp/news/2017/12/18/in-new-security-plan-trump-hits-out-at-russia-china",
+      "title": "In new security plan, Trump hits out at Russia, China"
+     },
+     {
+      "fakt": "Po szczycie w Pekinie w maju 2026 r. przywódcy nie rozwiązali sporu o Tajwan; spotkanie nastąpiło około pół roku po uzgodnieniu rocznej pauzy w wojnie handlowej.",
+      "data": "2026-05-15",
+      "url": "https://www.aljazeera.com/amp/news/2026/5/15/trump-and-xi-move-towards-business-first-relationship-after-beijing-summit",
+      "title": "Trump and Xi move towards business-first relationship after Beijing summit"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał potencjał Chin jako źródło rywalizacji i to właśnie rosnącą siłę Chin USA podały jako powód uznania ich za rywala."
+    }
+   }
+  },
+  "pys-chiny-mimo-msz-realizuja-plan-dla-regionu": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny nie zrażą się pomijaniem ich przez polskie MSZ i będą dalej konsekwentnie realizować swój plan wobec Europy Środkowo-Wschodniej, z istotną rolą Polski.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "26 kwietnia 2012 r. w Warszawie premier Chin Wen Jiabao ogłosił pakiet współpracy z regionem, m.in. linię kredytową 10 mld USD, co dało początek formatowi 16+1. Kolejne szczyty odbywały się co roku do 2019 r.",
+   "outcomeDate": "2012-04-26",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Work Together for a Promising Future_Ministry of Foreign Affairs of the People's Republic of China",
+     "url": "https://www.mfa.gov.cn/eng/xw/zyjh/202405/t20240530_11340448.html"
+    },
+    {
+     "title": "Cooperation between China and Central and Eastern European Countries",
+     "url": "https://en.wikipedia.org/wiki/Cooperation_between_China_and_Central_and_Eastern_European_Countries"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2012 r. wizyta premiera Chin w Polsce i spotkanie z państwami regionu były już zapowiedziane na kilka dni później.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wen Jiabao ogłosił w Warszawie plan współpracy z Europą Środkowo-Wschodnią, m.in. linię kredytową 10 mld USD i sekretariat współpracy.",
+      "data": "2012-04-26",
+      "url": "https://www.mfa.gov.cn/eng/xw/zyjh/202405/t20240530_11340448.html",
+      "title": "Work Together for a Promising Future_Ministry of Foreign Affairs of the People's Republic of China"
+     },
+     {
+      "fakt": "Po szczycie w Warszawie (2012) odbyły się m.in. szczyty w Bukareszcie (2013), Belgradzie (2014), Suzhou (2015), Rydze (2016), Budapeszcie (2017), Sofii (2018) i Dubrowniku (2019).",
+      "data": "2019",
+      "url": "https://en.wikipedia.org/wiki/Cooperation_between_China_and_Central_and_Eastern_European_Countries",
+      "title": "Cooperation between China and Central and Eastern European Countries"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na długofalowe planowanie Chin i ich przygotowania w regionie, a Pekin rzeczywiście nie zrezygnował z programu."
+    }
+   }
+  },
+  "pys-icbc-kupi-obligacje-i-przyciagnie-biznes": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Oddział chińskiego banku ICBC w Polsce będzie kupował polskie obligacje i prawdopodobnie przyciągnie chiński drobny biznes.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Sprawozdanie oddziału pokazuje, że miał w portfelu niewielką ilość papierów Skarbu Państwa (32,8 mln zł na koniec 2024 r., 62,7 mln zł rok wcześniej). Nie ma jednak danych o tym, czy bank przyciągnął do Polski chiński drobny biznes.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Additional information for the period from January 1 2024 to December 31, 2024",
+     "url": "https://v.icbc.com.cn/userfiles/resources/icbc/haiwai/warsaw/download/12.additional_information_sf_icbc_2024_en.pdf"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2012 r. ICBC dopiero otwierał oddział w Warszawie, tuż przed szczytem Chiny – Europa Środkowa, i oczekiwania były ogólne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na 31 grudnia 2024 r. oddział ICBC miał papiery Skarbu Państwa za 32,8 mln zł (rok wcześniej 62,7 mln zł); jego podstawowa działalność to kredyty i depozyty.",
+      "data": "2024-12-31",
+      "url": "https://v.icbc.com.cn/userfiles/resources/icbc/haiwai/warsaw/download/12.additional_information_sf_icbc_2024_en.pdf",
+      "title": "Additional information for the period from January 1 2024 to December 31, 2024"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-chiny-postawia-na-jakosc-i-obostrzenia": {
+   "person": "radoslaw-pyffel",
+   "thesis": "W najbliższych 10 latach Chiny będą budować jakość, wprowadzając i egzekwując nowe obostrzenia, m.in. środowiskowe.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od 2013 r. Chiny prowadziły kampanię przeciw zanieczyszczeniu powietrza: średnie stężenie pyłów PM2,5 spadło z 72 µg/m³ w 2013 r. do 36 µg/m³ w 2019 r. i 29 µg/m³ w 2022 r., a udział węgla w energetyce zmalał z 67,4% do 57,7% w 2019 r.",
+   "outcomeDate": "2022",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China's Battle Against Air Pollution: An Update",
+     "url": "https://www.cfr.org/articles/chinas-battle-against-air-pollution-update"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2013 r., po rekordowym smogu w Pekinie, nowe kierownictwo zapowiadało ostrzejszą ochronę środowiska i przejście od ilości do jakości wzrostu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po kampanii antysmogowej z 2013 r. średnie PM2,5 spadło z 72 µg/m³ (2013) do 36 µg/m³ (2019), a w 339 miastach do 29 µg/m³ (2022).",
+      "data": "2024-04-24",
+      "url": "https://www.cfr.org/articles/chinas-battle-against-air-pollution-update",
+      "title": "China's Battle Against Air Pollution: An Update"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że skala zanieczyszczenia zmusi władze do regulacji, i rzeczywiście w 2013 r. ruszyła kampania antysmogowa."
+    }
+   }
+  },
+  "pys-polska-strategia-wobec-chin-powstanie-samoistnie": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Polska strategia wobec Chin nie powstanie w wyniku dyskusji ekspertów, lecz będzie się tworzyć samoistnie w reakcji polityków na chińskie propozycje.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Polityka wobec Chin szła za chińskimi inicjatywami: w 2016 r. podczas wizyty Xi Jinpinga Polska zgodziła się na wszechstronne partnerstwo strategiczne, współpracę w ramach Pasa i Szlaku oraz banku AIIB. We wrześniu 2026 r. nadal nie było publicznego dokumentu o Chinach, choć wiceszef MSZ mówił o strategii niejawnej.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Xi Jinping Holds Talks with President Andrzej Duda of Poland Both Heads of State Agree to Establish China-Poland Comprehensive Strategic Partnership",
+     "url": "https://www.mfa.gov.cn/eng/zy/jj/2016zt/xjpdsrwyblwzbkstjxgsfwbcxshzzcygyslshdschy/202406/t20240606_11380836.html"
+    },
+    {
+     "title": "Wiceszef MSZ: Mocno stawiamy na Azję. Dzięki niej awansujemy wśród największych gospodarek (WYWIAD)",
+     "url": "https://xyz.pl/wiceszef-msz-mocno-stawiamy-na-azje-dzieki-niej-awansujemy-wsrod-najwiekszych-gospodarek-wywiad/"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2012 r. Polska nie miała oficjalnej strategii wobec Chin, a po partnerstwie strategicznym z 2011 r. i szczycie z premierem Wenem w Warszawie inicjatywa leżała głównie po stronie chińskiej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "20 czerwca 2016 r. w Warszawie Polska i Chiny ustanowiły wszechstronne partnerstwo strategiczne, wskazując m.in. Pas i Szlak oraz AIIB jako platformy współpracy.",
+      "data": "2016-06-20",
+      "url": "https://www.mfa.gov.cn/eng/zy/jj/2016zt/xjpdsrwyblwzbkstjxgsfwbcxshzzcygyslshdschy/202406/t20240606_11380836.html",
+      "title": "Xi Jinping Holds Talks with President Andrzej Duda of Poland Both Heads of State Agree to Establish China-Poland Comprehensive Strategic Partnership"
+     },
+     {
+      "fakt": "We wrześniu 2026 r. wiceszef MSZ mówił, że Polska ma wewnętrzną strategię wobec Chin, której nie opublikuje; publicznego dokumentu nie ma.",
+      "data": "2026-09-18",
+      "url": "https://xyz.pl/wiceszef-msz-mocno-stawiamy-na-azje-dzieki-niej-awansujemy-wsrod-najwiekszych-gospodarek-wywiad/",
+      "title": "Wiceszef MSZ: Mocno stawiamy na Azję. Dzięki niej awansujemy wśród największych gospodarek (WYWIAD)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor przewidywał, że o polityce zdecydują reakcje na chińskie propozycje; widać to w 2016 r., ale nie wiadomo, jak powstała niejawna strategia."
+    }
+   }
+  },
+  "pys-zachodniopomorskie-bez-sukcesu-w-guangdongu": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Delegacja województwa zachodniopomorskiego raczej nie zwróci na siebie uwagi w Guangdongu i nie odniesie tam sukcesu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Nie udało się znaleźć relacji o przebiegu i efektach tej wizyty z września 2012 r. „Zwrócenie uwagi” i „sukces” nie mają też miary, którą dałoby się sprawdzić, np. zapowiedzianych kontraktów.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "Dwudniowa wizyta regionalnej delegacji w dużej chińskiej prowincji zwykle nie przynosi mierzalnych efektów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "pys-aiib-urosnie-do-90-udzialowcow": {
+   "person": "radoslaw-pyffel",
+   "thesis": "W 2017 r. AIIB powiększy liczbę udziałowców z niespełna 60 do 90.",
+   "outcome": "chybiona",
+   "outcomeNote": "Na koniec 2017 r. bank miał 84 zatwierdzonych członków, o sześciu mniej niż zapowiadano. Liczbę 93 osiągnął dopiero w grudniu 2018 r.",
+   "outcomeDate": "2017-12-19",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "AIIB Approves Membership of Cook Islands, Vanuatu, Belarus and Ecuador",
+     "url": "https://www.aiib.org/en/news-events/news/2017/AIIB-Approves-Membership-of-Cook-Islands-Vanuatu-Belarus-and-Ecuador.html"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2017 r. AIIB miał 57 członków, a kierownictwo banku zapowiadało 85–90 do końca roku przy dużej liczbie oczekujących wniosków.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "19 grudnia 2017 r. AIIB przyjął kolejne państwa, osiągając łącznie 84 zatwierdzonych członków.",
+      "data": "2017-12-19",
+      "url": "https://www.aiib.org/en/news-events/news/2017/AIIB-Approves-Membership-of-Cook-Islands-Vanuatu-Belarus-and-Ecuador.html",
+      "title": "AIIB Approves Membership of Cook Islands, Vanuatu, Belarus and Ecuador"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-litwa-rumunia-wegry-dolacza-do-aiib": {
+   "person": "radoslaw-pyffel",
+   "thesis": "W 2017 r. do AIIB dołączą z Europy Litwa, Rumunia i Węgry.",
+   "outcome": "chybiona",
+   "outcomeNote": "Węgry przystąpiły do AIIB 16 czerwca 2017 r., ale Rumunia została w 2017 r. jedynie zatwierdzona jako kandydat i członkiem stała się 28 grudnia 2018 r. Litwy nie ma na liście stron umowy o AIIB.",
+   "outcomeDate": "2017-12-31",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Articles of Agreement of the Asian Infrastructure Investment Bank",
+     "url": "https://treatydatabase.overheid.nl/en/Treaty/Details/013207_p"
+    },
+    {
+     "title": "AIIB Further Expands Its Membership",
+     "url": "https://www.aiib.org/en/news-events/news/2017/AIIB-Further-Expands-Its-Membership.html"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "niska",
+   "priorContext": "W lutym 2017 r. AIIB zapowiadał duże poszerzenie członkostwa; wcześniejsze przystąpienia pokazywały, że od zatwierdzenia do wpłaty kapitału mija często wiele miesięcy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Węgry przystąpiły do umowy o AIIB 16 czerwca 2017 r., Rumunia 28 grudnia 2018 r.; Litwy na liście stron nie ma.",
+      "data": "2018-12-28",
+      "url": "https://treatydatabase.overheid.nl/en/Treaty/Details/013207_p",
+      "title": "Articles of Agreement of the Asian Infrastructure Investment Bank"
+     },
+     {
+      "fakt": "13 maja 2017 r. AIIB zatwierdził Rumunię dopiero jako przyszłego członka spoza regionu.",
+      "data": "2017-05-13",
+      "url": "https://www.aiib.org/en/news-events/news/2017/AIIB-Further-Expands-Its-Membership.html",
+      "title": "AIIB Further Expands Its Membership"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-kraje-szlaku-beda-rywalizowac-o-chiny": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Kraje na Jedwabnym Szlaku, w tym Polska, będą raczej rywalizować o chińskie zainteresowanie, niż stawiać Chinom warunki.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W kolejnych latach format 16+1 był miejscem rywalizacji państw regionu o chińskie inwestycje; tak było na szczycie w Budapeszcie w listopadzie 2017 r. i na wcześniejszych. Do tego szczytu wszystkie 16 państw podpisały z Chinami porozumienia o Pasie i Szlaku.",
+   "outcomeDate": "2017-11-27",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "The 16+1 Initiative and Challenges for Cooperation between China and Central and Eastern European Countries",
+     "url": "https://pism.pl/upload/images/artykuly/legacy/files/23848.pdf"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2016 r., przy wizycie Xi Jinpinga w Warszawie, państwa regionu w ramach 16+1 osobno zabiegały o chińskie inwestycje i rolę bramy do Europy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Szczyt 16+1 w Budapeszcie 27 listopada 2017 r., jak poprzednie, zdominowała rywalizacja państw „16” o chińskie inwestycje i fundusze.",
+      "data": "2017-12-05",
+      "url": "https://pism.pl/upload/images/artykuly/legacy/files/23848.pdf",
+      "title": "The 16+1 Initiative and Challenges for Cooperation between China and Central and Eastern European Countries"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na mglistość projektu jako powód rywalizacji; państwa rzeczywiście rywalizowały, choć analiza PISM tłumaczy to różnicami potencjałów i interesów."
+    }
+   }
+  },
+  "pys-rywalizacja-usa-chiny-glowna-osia-xxi-wieku": {
+   "person": "radoslaw-pyffel",
+   "thesis": "W XXI wieku główną osią światowej polityki będzie zaostrzający się spór i rywalizacja amerykańsko-chińska.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Rywalizacja wyraźnie się zaostrzyła: strategia USA z 2022 r. nazwała Chiny jedynym konkurentem zdolnym i chętnym do przekształcenia ładu światowego, a w kwietniu 2025 r. cła sięgnęły 145% i 125%. Wiek XXI jednak trwa, więc ostatecznie rozliczyć tego nie można.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "FACT SHEET: The Biden-Harris Administration's National Security Strategy",
+     "url": "https://www.presidency.ucsb.edu/documents/fact-sheet-the-biden-harris-administrations-national-security-strategy"
+    },
+    {
+     "title": "As Xi meets Trump, who's winning their trade war?",
+     "url": "https://aljazeera.com/features/2026/9/23/as-xi-meets-trump-whos-winning-their-trade-war"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2016 r. USA ogłosiły zwrot ku Azji, trwały spory o Morze Południowochińskie i rywalizację USA–Chiny powszechnie uważano za kluczowy temat stulecia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Strategia bezpieczeństwa USA z 12 października 2022 r. nazwała Chiny jedynym konkurentem mającym zamiar i coraz większą zdolność przekształcenia porządku międzynarodowego.",
+      "data": "2022-10-12",
+      "url": "https://www.presidency.ucsb.edu/documents/fact-sheet-the-biden-harris-administrations-national-security-strategy",
+      "title": "FACT SHEET: The Biden-Harris Administration's National Security Strategy"
+     },
+     {
+      "fakt": "W wojnie handlowej w 2025 r. cła USA na towary z Chin sięgnęły 145%, a chińskie na amerykańskie 125%; handel dwustronny spadł z 584 mld dolarów w 2024 r. do 415 mld w 2025 r.",
+      "data": "2026-09-23",
+      "url": "https://aljazeera.com/features/2026/9/23/as-xi-meets-trump-whos-winning-their-trade-war",
+      "title": "As Xi meets Trump, who's winning their trade war?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że Chiny i USA są mocarstwami globalnymi, a Rosja i Niemcy regionalnymi; rosnący spór USA–Chiny to potwierdza, choć wojna Rosji z Ukrainą pokazała też duży wpływ Rosji."
+    }
+   }
+  },
+  "pys-europa-srodkowa-sklania-sie-ku-chinom": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Kraje Europy Środkowej będą skłaniać się ku potężniejszym i bogatszym Chinom, nie oglądając się na Polskę.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Po 2016 r. część państw, przede wszystkim Węgry, zacieśniała relacje z Chinami, ale w regionie przeważył dystans: Litwa opuściła format współpracy z Chinami w maju 2021 r., a Łotwa i Estonia w sierpniu 2022 r. Format istnieje nadal, już w mniejszym składzie.",
+   "outcomeDate": "2022-08-11",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Following Lithuania's example, Latvia and Estonia quit China's 16+1 platform",
+     "url": "https://www.lrt.lt/en/news-in-english/19/1758798/following-lithuania-s-example-latvia-and-estonia-quit-china-s-16plus1-platform"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2016 r., w czasie wizyt Xi Jinpinga w Czechach, Serbii i Polsce, format 16+1 rozwijał się, a państwa regionu zabiegały o chińskie inwestycje.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Łotwa i Estonia ogłosiły 11 sierpnia 2022 r. wyjście z formatu 16+1; Litwa opuściła go w maju 2021 r.",
+      "data": "2022-08-11",
+      "url": "https://www.lrt.lt/en/news-in-english/19/1758798/following-lithuania-s-example-latvia-and-estonia-quit-china-s-16plus1-platform",
+      "title": "Following Lithuania's example, Latvia and Estonia quit China's 16+1 platform"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał, że zasoby Chin przyciągną region; same zasoby nie wystarczyły, by utrzymać wszystkie państwa przy Pekinie."
+    }
+   }
+  },
+  "pys-region-sprobuje-odebrac-polsce-korzysci": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Wkrótce inne kraje regionu spróbują odebrać Polsce korzyści ze współpracy z Chinami, tak jak Polska zrobiła to Łotwie ze szczytem think tanków.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Kraje formatu 16+1 ogólnie konkurowały o chińskie inwestycje i względy, a np. Węgry starały się o rolę głównego partnera Chin. Nie udało się jednak znaleźć ani przypadku przejęcia od Polski konkretnej inicjatywy, ani danych pozwalających stwierdzić, że takiej próby nie było.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W 2016 r. kraje 16+1 rywalizowały o gospodarzenie spotkań i sekretariatów, a Polska uchodziła za największego partnera Chin w regionie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "pys-polska-liderem-wyscigu-o-chiny": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Polska prawdopodobnie wygra rywalizację w regionie i będzie liderem w wyścigu o uznanie Chin oraz chińskie inwestycje.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Liderem chińskich inwestycji zostały Węgry: w 2023 r. trafiło tam 44% chińskich inwestycji bezpośrednich w Europie, w 2024 r. 31%, a w 2025 r. 3,9 mld euro (23%), za każdym razem najwięcej. Raport za 2024 r. stwierdza, że Polska przyciągnęła niewiele chińskiego kapitału.",
+   "outcomeDate": "2026-05-20",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Chinese investment rebounds despite growing frictions - Chinese FDI in Europe: 2024 Update",
+     "url": "https://merics.org/en/report/chinese-investment-rebounds-despite-growing-frictions-chinese-fdi-europe-2024-update"
+    },
+    {
+     "title": "Chinese investment rises to 7-year high - Chinese FDI in Europe: 2025 Update",
+     "url": "https://merics.org/en/report/chinese-investment-rises-7-year-high-chinese-fdi-europe-2025-update"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "niska",
+   "priorContext": "W połowie 2016 r., w czasie wizyty Xi Jinpinga w Warszawie, Polska uchodziła za ważnego partnera Chin w regionie, ale o tę pozycję zabiegały też m.in. Węgry, Czechy i Serbia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2024 r. Węgry przyciągnęły 31% chińskich inwestycji bezpośrednich w Europie, najwięcej; Polska nie przyciągnęła ich wiele.",
+      "data": "2025-05-21",
+      "url": "https://merics.org/en/report/chinese-investment-rebounds-despite-growing-frictions-chinese-fdi-europe-2024-update",
+      "title": "Chinese investment rebounds despite growing frictions - Chinese FDI in Europe: 2024 Update"
+     },
+     {
+      "fakt": "Chińskie inwestycje na Węgrzech wzrosły z 3,2 mld euro w 2024 r. do 3,9 mld euro w 2025 r. (23% całości w Europie).",
+      "data": "2026-05-20",
+      "url": "https://merics.org/en/report/chinese-investment-rises-7-year-high-chinese-fdi-europe-2025-update",
+      "title": "Chinese investment rises to 7-year high - Chinese FDI in Europe: 2025 Update"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor liczył na wielkość rynku i położenie Polski, a chiński kapitał popłynął głównie na Węgry."
+    }
+   }
+  },
+  "pys-biura-przedstawicielskie-chin-i-tajwanu": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny i Tajwan otworzą biura przedstawicielskie pełniące de facto funkcję konsulatów dla swoich obywateli.",
+   "outcome": "chybiona",
+   "outcomeNote": "Biura uzgodniono wstępnie w 2014 r., ale ich nie otwarto. W marcu 2016 r., pod koniec kadencji prezydent Ma Ying-jeou wciąż apelował do następców o ich utworzenie.",
+   "outcomeDate": "2016-03-09",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "President Ma and Vice President Wu attend forum to mark 25th anniversary of Straits Exchange Foundation",
+     "url": "https://english.president.gov.tw/NEWS/4847"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2014 r. ministrowie obu stron spotkali się po raz pierwszy w Nankinie, a biura były jednym z głównych punktów agendy; spory o status i prawo do odwiedzin zatrzymanych pozostawały.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "9 marca 2016 r. prezydent Ma Ying-jeou wezwał nową administrację, by jak najszybciej utworzyła biura przedstawicielskie po obu stronach Cieśniny, czyli dwa lata po spotkaniu w Nankinie biur nadal nie było.",
+      "data": "2016-03-09",
+      "url": "https://english.president.gov.tw/NEWS/4847",
+      "title": "President Ma and Vice President Wu attend forum to mark 25th anniversary of Straits Exchange Foundation"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał otwarcie biur za przesądzone po spotkaniu w Nankinie, ale rozmów nie sfinalizowano."
+    }
+   }
+  },
+  "pys-brak-chinskiego-okraglego-stolu": {
+   "person": "radoslaw-pyffel",
+   "thesis": "W najbliższej przyszłości w Chinach nie dojdzie do negocjowanej demokratyzacji w rodzaju okrągłego stołu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W kolejnych latach nie było w Chinach żadnych negocjacji władzy z opozycją o demokratyzacji. Przeciwnie, w marcu 2018 r. parlament zniósł limit kadencji przywódcy państwa.",
+   "outcomeDate": "2018-03-11",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China parliament scraps presidential term limits",
+     "url": "https://www.aljazeera.com/amp/news/2018/3/11/china-parliament-scraps-presidential-term-limits"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2013 r. Xi Jinping dopiero objął władzę; choć dyskutowano o reformach, praktycznie nikt nie spodziewał się rychłego okrągłego stołu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 marca 2018 r. Ogólnochińskie Zgromadzenie Przedstawicieli Ludowych zniosło limit kadencji prezydenta stosunkiem 2958 do 2 głosów.",
+      "data": "2018-03-11",
+      "url": "https://www.aljazeera.com/amp/news/2018/3/11/china-parliament-scraps-presidential-term-limits",
+      "title": "China parliament scraps presidential term limits"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że opozycja jest tępiona i nie ma z kim rozmawiać, a władza w następnych latach jeszcze się skupiła."
+    }
+   }
+  },
+  "pys-chiny-sprobuja-drogi-singapuru": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny raczej będą próbowały iść drogą Singapuru: stworzyć system paternalistyczny z cenzurą, dekoracyjną rolą parlamentu i opozycji, merytokratyczną administracją i surowym zwalczaniem korupcji.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Chiny utrzymały dekoracyjny parlament i cenzurę oraz prowadziły wielką kampanię antykorupcyjną (w 2025 r. ukarano 983 tys. osób). Nie stworzyły jednak nawet dekoracyjnej opozycji, a w 2018 r. zniosły limit kadencji przywódcy państwa, idąc ku silniejszej władzy jednostki niż w modelu singapurskim.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China parliament scraps presidential term limits",
+     "url": "https://www.aljazeera.com/amp/news/2018/3/11/china-parliament-scraps-presidential-term-limits"
+    },
+    {
+     "title": "China's anti-graft efforts deepen in 2025, with 115 senior officials probed",
+     "url": "https://asianews.network/chinas-anti-graft-efforts-deepen-in-2025-with-115-senior-officials-probed/"
+    }
+   ],
+   "prior": 0.5,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2013 r. Xi Jinping dopiero objął władzę, zapowiadał walkę z korupcją, a wielu obserwatorów zastanawiało się, czy wybierze reformy, czy twardszy kurs.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 marca 2018 r. parlament Chin zniósł limit kadencji prezydenta stosunkiem 2958 głosów do 2, przy 3 wstrzymujących się.",
+      "data": "2018-03-11",
+      "url": "https://www.aljazeera.com/amp/news/2018/3/11/china-parliament-scraps-presidential-term-limits",
+      "title": "China parliament scraps presidential term limits"
+     },
+     {
+      "fakt": "W 2025 r. kary dyscyplinarne otrzymało 983 tys. osób (889 tys. w 2024 r.), a 115 urzędników szczebla prowincji i ministerstw objęto dochodzeniem.",
+      "data": "2026-01-19",
+      "url": "https://asianews.network/chinas-anti-graft-efforts-deepen-in-2025-with-115-senior-officials-probed/",
+      "title": "China's anti-graft efforts deepen in 2025, with 115 senior officials probed"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor oparł się na słowach chińskich przywódców i tępieniu opozycji; tłumienie opozycji trwało, lecz władza skupiła się w rękach jednego lidera, czego nie przewidział."
+    }
+   }
+  },
+  "pys-koronawirus-zniknie-dopiero-po-leku-lub-szczepionce": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Z koronawirusem pożegnamy się na dobre zapewne dopiero po wynalezieniu leku lub szczepionki.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Pandemia nie wygasła sama przed powstaniem szczepionek i leków; stan zagrożenia WHO zakończyła dopiero 5 maja 2023 r., powołując się m.in. na odporność po szczepieniach. Sam wirus jednak nie zniknął i nadal krąży.",
+   "outcomeDate": "2023-05-05",
+   "domain": "inne",
+   "evidence": [
+    {
+     "title": "WHO ends global health emergency declaration for COVID-19",
+     "url": "https://www.npr.org/sections/goatsandsoda/2023/05/05/1174269442/who-ends-global-health-emergency-declaration-for-covid-19"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2020 r. nie było szczepionki ani skutecznego leku, a eksperci ostrzegali, że wirus może stać się endemiczny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "WHO ogłosiła koniec globalnego stanu zagrożenia związanego z COVID-19, wskazując na odporność populacyjną i szczepienia; zaznaczyła, że wirus nadal powoduje zgony.",
+      "data": "2023-05-05",
+      "url": "https://www.npr.org/sections/goatsandsoda/2023/05/05/1174269442/who-ends-global-health-emergency-declaration-for-covid-19",
+      "title": "WHO ends global health emergency declaration for COVID-19"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uznał lek lub szczepionkę za warunek końca; szczepienia rzeczywiście pomogły zakończyć stan zagrożenia, lecz wirusa nie wyeliminowały."
+    }
+   }
+  },
+  "pys-chiny-najwiekszym-platnikiem-who": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny najprawdopodobniej zastąpią USA jako największy płatnik WHO.",
+   "outcome": "chybiona",
+   "outcomeNote": "Po wyjściu USA z WHO Chiny są największym płatnikiem składek obowiązkowych, ale w całym finansowaniu organizacji zajmują dopiero 10. miejsce, m.in. za Niemcami, Wielką Brytanią i Arabią Saudyjską. Ich wpłaty dobrowolne w 2025 r. to tylko 3 mln dolarów.",
+   "outcomeDate": "2026",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Can China fill funding and leadership gaps after America quit the WHO?",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/06/06/can-china-fill-funding-and-leadership-gaps-after-america-quit-the-who"
+    }
+   ],
+   "prior": 0.12,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2020 r. Trump zapowiadał zerwanie z WHO, a Chiny obiecały dodatkowe pieniądze, lecz ich udział w finansowaniu był niewielki wobec USA, Niemiec, Wielkiej Brytanii i Fundacji Gatesów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W czerwcu 2026 r. Chiny były największym płatnikiem składek obowiązkowych (ok. 138 mln dolarów rocznie), ale w łącznym finansowaniu WHO zajmowały 10. miejsce; wpłaty dobrowolne w 2025 r. wyniosły 3 mln dolarów.",
+      "data": "2026-06-06",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/06/06/can-china-fill-funding-and-leadership-gaps-after-america-quit-the-who",
+      "title": "Can China fill funding and leadership gaps after America quit the WHO?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał zmianę z wycofaniem się USA; Amerykanie rzeczywiście wyszli, ale Chiny nie zastąpiły ich dobrowolnymi wpłatami."
+    }
+   }
+  },
+  "pys-konflikt-usa-chiny-nie-zostanie-zalagodzony": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Konflikt i rywalizacja USA z Chinami nie zostaną w przewidywalnym czasie załagodzone, nie będzie resetu i żadna strona nie uzna przewagi drugiej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po 2020 r. rywalizacja trwała i chwilami się zaostrzała: w kwietniu 2025 r. amerykańskie cła na chińskie towary sięgnęły 145%, a chińskie na amerykańskie 125%. W 2026 r. były rozejm handlowy i cztery spotkania przywódców, ale w grudniu 2026 r. spory o chipy, cła i Tajwan pozostawały nierozwiązane, a rozejm miał wygasnąć 10 stycznia.",
+   "outcomeDate": "2026-12",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China responds to new Trump tariffs, will raise rate on American goods to 125 percent",
+     "url": "https://www.pbs.org/newshour/politics/china-responds-to-new-trump-tariffs-will-raise-rate-on-american-goods-to-125-percent"
+    },
+    {
+     "title": "A year of Trump-Xi diplomacy draws to a close. Will the calm hold?",
+     "url": "https://asianews.network/a-year-of-trump-xi-diplomacy-draws-to-a-close-will-the-calm-hold/"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W połowie 2020 r. trwały wojna handlowa, spór o pandemię i Hongkong; powszechnie oczekiwano, że rywalizacja będzie długotrwała niezależnie od wyniku wyborów w USA.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W kwietniu 2025 r. cła USA na towary z Chin wyniosły łącznie 145%, a Chiny podniosły cła na towary z USA do 125%",
+      "data": "2025-04-11",
+      "url": "https://www.pbs.org/newshour/politics/china-responds-to-new-trump-tariffs-will-raise-rate-on-american-goods-to-125-percent",
+      "title": "China responds to new Trump tariffs, will raise rate on American goods to 125 percent"
+     },
+     {
+      "fakt": "Po czterech spotkaniach Trumpa i Xi w 2026 r. rozejm handlowy miał wygasnąć 10 stycznia bez ogłoszonego przedłużenia; nierozwiązane pozostały spory o chipy, cła i Tajwan",
+      "data": "2026-12-17",
+      "url": "https://asianews.network/a-year-of-trump-xi-diplomacy-draws-to-a-close-will-the-calm-hold/",
+      "title": "A year of Trump-Xi diplomacy draws to a close. Will the calm hold?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na sprzeczne interesy, przekonanie obu stron o własnej sile i spór o Tajwan; te osie sporu pozostały otwarte."
+    }
+   }
+  },
+  "pys-pandemia-najmocniej-uderzy-w-unie": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Kryzys wywołany pandemią najmocniej uderzy w kraje Unii Europejskiej.",
+   "outcome": "chybiona",
+   "outcomeNote": "W 2020 r. PKB Unii Europejskiej spadł o ok. 5,5%, mocniej niż w USA (ok. 2,1%), a Chiny urosły o ok. 2,3%. Jeszcze głębszy spadek zanotowała jednak Ameryka Łacińska i Karaiby (ok. 6,9%), więc to nie Unia ucierpiała najbardziej.",
+   "outcomeDate": "2020",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "GDP growth (annual %)",
+     "url": "https://api.worldbank.org/v2/country/EUU;LCN;NAC;SAS;CHN;WLD/indicator/NY.GDP.MKTP.KD.ZG?date=2020&format=json"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2020 r. Europa była po ostrych lockdownach i prognozowano dla niej bardzo głęboką recesję, ale podobnie ciężkie prognozy dotyczyły Ameryki Łacińskiej, gdzie epidemia wtedy przyspieszała.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zmiana PKB w 2020 r. według Banku Światowego: Unia Europejska -5,5%, Ameryka Łacińska i Karaiby -6,9%, Azja Południowa -5,0%, Ameryka Północna -2,3%, Chiny +2,3%, świat -2,9%.",
+      "data": "2020",
+      "url": "https://api.worldbank.org/v2/country/EUU;LCN;NAC;SAS;CHN;WLD/indicator/NY.GDP.MKTP.KD.ZG?date=2020&format=json",
+      "title": "GDP growth (annual %)"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-tajwan-kluczowy-dla-usa-bez-uznania": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Waszyngton raczej nie uzna Tajwanu za państwo, choć w rywalizacji z Chinami wyspa może stać się dla USA absolutnie kluczowa.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Przez ponad sześć lat USA nie uznały Tajwanu. W maju 2026 r. sekretarz stanu mówił, że polityka wobec wyspy się nie zmieniła, a Trump, że nie chce, by ktokolwiek ogłaszał niepodległość. Teza nie ma terminu, więc nie jest ostatecznie rozstrzygnięta.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Xi tells Trump U.S. and China could clash over Taiwan",
+     "url": "https://www.pbs.org/newshour/world/xi-tells-trump-u-s-and-china-could-clash-over-taiwan"
+    },
+    {
+     "title": "Trump warns against Taiwan independence after China visit",
+     "url": "https://www.koreatimes.co.kr/world/20260516/trump-warns-taiwan-against-independence-moves-after-xi-summit"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2020 r. mimo ostrego konfliktu z Chinami żadna poważna siła w administracji USA nie zapowiadała formalnego uznania Tajwanu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "14 maja 2026 r. sekretarz stanu Marco Rubio oświadczył, że polityka USA wobec Tajwanu pozostaje niezmieniona.",
+      "data": "2026-05-14",
+      "url": "https://www.pbs.org/newshour/world/xi-tells-trump-u-s-and-china-could-clash-over-taiwan",
+      "title": "Xi tells Trump U.S. and China could clash over Taiwan"
+     },
+     {
+      "fakt": "Po wizycie w Chinach Trump powiedział, że nie chce, by ktoś ogłaszał niepodległość.",
+      "data": "2026-05-16",
+      "url": "https://www.koreatimes.co.kr/world/20260516/trump-warns-taiwan-against-independence-moves-after-xi-summit",
+      "title": "Trump warns against Taiwan independence after China visit"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał, że uznanie byłoby rewolucją wobec relacji z Pekinem, i faktycznie USA trzymają się dotychczasowej polityki."
+    }
+   }
+  },
+  "pys-dyplomacja-wilczych-wojownikow-nie-zniknie": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chińska dyplomacja „wilczych wojowników” nie jest chwilową modą i nie zniknie po krótkim czasie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ostry styl chińskich dyplomatów nie skończył się po jednym sezonie: kilka dni po tej wypowiedzi rzecznik MSZ opublikował spreparowany obraz australijskiego żołnierza, a w listopadzie 2025 r. konsul generalny w Osace groził w sieci premier Japonii.",
+   "outcomeDate": "2025-11",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Australia demands China apology over 'repugnant' Twitter post",
+     "url": "https://www.aljazeera.com/news/2020/11/30/australia-demands-china-apology-over-repugnant-twitter-post"
+    },
+    {
+     "title": "Japan protests at Chinese diplomat threat over PM's Taiwan comments",
+     "url": "https://www.koreatimes.co.kr/amp/world/20251110/japan-protests-at-chinese-diplomat-threat-over-pms-taiwan-comments"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2020 r., w szczycie sporów o pandemię, styl „wilczych wojowników” był mocno widoczny i powszechnie spodziewano się, że potrwa.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 listopada 2020 r. rzecznik MSZ Chin Zhao Lijian opublikował spreparowany obraz australijskiego żołnierza grożącego nożem afgańskiemu dziecku; Australia zażądała przeprosin.",
+      "data": "2020-11-30",
+      "url": "https://www.aljazeera.com/news/2020/11/30/australia-demands-china-apology-over-repugnant-twitter-post",
+      "title": "Australia demands China apology over 'repugnant' Twitter post"
+     },
+     {
+      "fakt": "W listopadzie 2025 r. konsul generalny Chin w Osace Xue Jian zamieścił wpis grożący premier Japonii Sanae Takaichi; Japonia złożyła protest.",
+      "data": "2025-11-10",
+      "url": "https://www.koreatimes.co.kr/amp/world/20251110/japan-protests-at-chinese-diplomat-threat-over-pms-taiwan-comments",
+      "title": "Japan protests at Chinese diplomat threat over PM's Taiwan comments"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-chiny-przeciw-sankcjom-bez-poparcia-dla-rosji": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny będą prawdopodobnie podkreślać sprzeciw wobec polityki sankcji i nadal odcinać się od twierdzeń, że wspierają Rosję przeciw Ukrainie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chiny konsekwentnie protestowały przeciw sankcjom, np. w kwietniu 2026 r. wobec 20. pakietu UE obejmującego chińskie firmy. Zaprzeczały też wspieraniu Rosji bronią, m.in. 18 czerwca 2026 r. rzecznik MSZ oświadczył, że Chiny nie dostarczyły śmiercionośnej broni żadnej ze stron.",
+   "outcomeDate": "2026",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China firmly opposes EU's Russia-related sanctions targeting Chinese firms",
+     "url": "https://en.people.cn/n3/2026/0427/c90000-20450644.html"
+    },
+    {
+     "title": "China denies NATO claims of supporting Russia in war against Ukraine",
+     "url": "https://newsukraine.rbc.ua/news/china-denies-nato-claims-of-supporting-russia-1781788344.html"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2023 r. Pekin od ponad roku krytykował jednostronne sankcje i przedstawiał się jako strona neutralna, a UE dopiero rozważała pierwsze sankcje na chińskie firmy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chińskie ministerstwo handlu sprzeciwiło się objęciu chińskich firm 20. pakietem unijnych sankcji wobec Rosji i jednostronnym sankcjom bez mandatu ONZ.",
+      "data": "2026-04-25",
+      "url": "https://en.people.cn/n3/2026/0427/c90000-20450644.html",
+      "title": "China firmly opposes EU's Russia-related sanctions targeting Chinese firms"
+     },
+     {
+      "fakt": "Rzecznik chińskiego MSZ odrzucił zarzuty NATO o pomoc Rosji i powiedział, że Chiny nie dostarczyły śmiercionośnej broni żadnej ze stron konfliktu.",
+      "data": "2026-06-18",
+      "url": "https://newsukraine.rbc.ua/news/china-denies-nato-claims-of-supporting-russia-1781788344.html",
+      "title": "China denies NATO claims of supporting Russia in war against Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-pekin-bez-wzajemnych-sankcji-z-ue": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Pekin nie będzie chciał wzajemnych sankcji z Unią Europejską.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Chiny odpowiadały na unijne sankcje własnymi środkami. W sierpniu 2025 r. objęły restrykcjami dwa litewskie banki w odwecie za sankcje na chińskie banki, a 24 lipca 2026 r. wpisały 14 unijnych podmiotów na listę kontroli eksportu, dzień po 21. pakiecie sankcji UE.",
+   "outcomeDate": "2026-07-24",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China sanctions two Lithuanian banks in retaliation for EU measures",
+     "url": "https://www.lrt.lt/en/news-in-english/19/2642371/china-sanctions-two-lithuanian-banks-in-retaliation-for-eu-measures"
+    },
+    {
+     "title": "China hits Europe's defence industry in response to the EU's 21st sanctions package against Russia",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-07-27/china-hits-europes-defence-industry-response-to-eus-21st-sanctions"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "W maju 2023 r. UE rozważała w 11. pakiecie objęcie sankcjami chińskich firm, a Pekin zapowiadał obronę swoich interesów, choć zarazem zabiegał o poprawę relacji z Europą.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "13 sierpnia 2025 r. Chiny nałożyły sankcje na litewskie Urbo Bankas i Mano Bankas w odpowiedzi na 18. pakiet sankcji UE.",
+      "data": "2025-08-13",
+      "url": "https://www.lrt.lt/en/news-in-english/19/2642371/china-sanctions-two-lithuanian-banks-in-retaliation-for-eu-measures",
+      "title": "China sanctions two Lithuanian banks in retaliation for EU measures"
+     },
+     {
+      "fakt": "24 lipca 2026 r. Chiny wpisały 14 podmiotów z UE na listę kontroli eksportu w odpowiedzi na 21. pakiet sankcji UE; OSW uznał szybkość i skalę reakcji za bezprecedensowe.",
+      "data": "2026-07-24",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-07-27/china-hits-europes-defence-industry-response-to-eus-21st-sanctions",
+      "title": "China hits Europe's defence industry in response to the EU's 21st sanctions package against Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-chiny-zerwa-lancuchy-dostaw-z-europa": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny same przyczynią się do zerwania łańcuchów dostaw z Europą i odcięcia jej od chińskiej produkcji.",
+   "outcome": "chybiona",
+   "outcomeNote": "Chiny nie odcięły Europy od swojej produkcji. W styczniu 2023 r. zakończyły lockdownową izolację i otworzyły granice, a import towarów z Chin do UE wzrósł z ok. 472 mld euro w 2021 r. do 559,4 mld euro w 2025 r.",
+   "outcomeDate": "2025",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Excitement as China opens borders to quarantine-free travel",
+     "url": "https://www.aljazeera.com/news/2023/1/8/china-reopens-borders-to-quarantine-free-travel"
+    },
+    {
+     "title": "Soaring imports deepen EU's China trade deficit - Eurostat",
+     "url": "https://investing.com/news/economic-indicators/soaring-imports-deepen-eus-china-trade-deficit--eurostat-2796382"
+    },
+    {
+     "title": "EU trade in goods surplus down to €128 billion in 2025",
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260326-4"
+    }
+   ],
+   "prior": 0.04,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2022 r., w czasie lockdownu Szanghaju, mówiono o zakłóceniach dostaw i dywersyfikacji, ale świadomego odcięcia Europy przez Chiny, żyjące z eksportu, prawie nikt nie oczekiwał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chiny otworzyły granice i zniosły kwarantannę dla przyjezdnych.",
+      "data": "2023-01-08",
+      "url": "https://www.aljazeera.com/news/2023/1/8/china-reopens-borders-to-quarantine-free-travel",
+      "title": "Excitement as China opens borders to quarantine-free travel"
+     },
+     {
+      "fakt": "W 2021 r. UE sprowadziła z Chin towary za ok. 472 mld euro.",
+      "data": "2022-04-01",
+      "url": "https://investing.com/news/economic-indicators/soaring-imports-deepen-eus-china-trade-deficit--eurostat-2796382",
+      "title": "Soaring imports deepen EU's China trade deficit - Eurostat"
+     },
+     {
+      "fakt": "W 2025 r. import UE z Chin wyniósł 559,4 mld euro (+6,4%), 22,3% całego importu.",
+      "data": "2026-03-26",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260326-4",
+      "title": "EU trade in goods surplus down to €128 billion in 2025"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że Pekin chce izolacji i nie dba o wzrost, tymczasem Chiny otworzyły się ponownie i zwiększyły eksport do Europy."
+    }
+   }
+  },
+  "pys-indie-wazniejsze-jako-dostawca-zywnosci": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Gdy kryzys żywnościowy dotknie kraje globalnego Południa, rola Indii jako dostawcy żywności na pewno wzrośnie.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W 2022 r. Indie sprzedały za granicę rekordowe ilości ryżu (ok. 22,2 mln ton, o 3,5% więcej niż rok wcześniej), a eksport rolny od kwietnia do grudnia wzrósł o 7,9%. Wzrost ich roli był jednak ograniczony: 13 maja 2022 r. zakazały eksportu pszenicy, a w 2023 r. po kolejnych restrykcjach eksport ryżu spadł o 20%.",
+   "outcomeDate": "2022",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Export curbs fail to arrest India's booming rice shipments -sources",
+     "url": "https://www.kitco.com/news/off-the-wire/2023-01-31/export-curbs-fail-arrest-indiaaposs-booming-rice-shipments-sources"
+    },
+    {
+     "title": "India’s Farm Exports",
+     "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-farm-exports"
+    },
+    {
+     "title": "India bans wheat exports, adding to global supply crunch",
+     "url": "https://www.hellenicshippingnews.com/india-bans-wheat-exports-adding-to-global-supply-crunch/"
+    },
+    {
+     "title": "Why India's easing of export curbs is important to global rice trade",
+     "url": "https://ddnews.gov.in/en/why-indias-easing-of-export-curbs-is-important-to-global-rice-trade/"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2022 r., po inwazji Rosji na Ukrainę, obawiano się głodu w krajach importujących zboże, a Indie zapowiadały rekordowy eksport pszenicy, po czym 13 maja nagle go zakazały.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Eksport ryżu z Indii w 2022 r. wzrósł o 3,5% do rekordowych 22,26 mln ton.",
+      "data": "2023-01-31",
+      "url": "https://www.kitco.com/news/off-the-wire/2023-01-31/export-curbs-fail-arrest-indiaaposs-booming-rice-shipments-sources",
+      "title": "Export curbs fail to arrest India's booming rice shipments -sources"
+     },
+     {
+      "fakt": "Eksport rolny Indii w kwietniu–grudniu 2022 r. wyniósł 39 mld USD wobec 36,2 mld USD rok wcześniej (+7,9%).",
+      "data": "2023",
+      "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-farm-exports",
+      "title": "India’s Farm Exports"
+     },
+     {
+      "fakt": "13 maja 2022 r. Indie zakazały eksportu pszenicy, dzień po zapowiedzi celu 10 mln ton eksportu w roku 2022/23.",
+      "data": "2022-05-13",
+      "url": "https://www.hellenicshippingnews.com/india-bans-wheat-exports-adding-to-global-supply-crunch/",
+      "title": "India bans wheat exports, adding to global supply crunch"
+     },
+     {
+      "fakt": "Indie w 2022 r. odpowiadały za ponad 40% światowego eksportu ryżu; w 2023 r. restrykcje obniżyły ich eksport o 20% do 17,8 mln ton.",
+      "data": "2024",
+      "url": "https://ddnews.gov.in/en/why-indias-easing-of-export-curbs-is-important-to-global-rice-trade/",
+      "title": "Why India's easing of export curbs is important to global rice trade"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że Indie jako wielki producent mogą zastąpić część dostaw z Ukrainy; ryżu sprzedały rekordowo dużo, ale eksport pszenicy zablokowały."
+    }
+   }
+  },
+  "pys-jesien-2022-ujawni-zapasy-zywnosci": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Jesienią 2022 r. okaże się, które państwa zgromadziły zapasy żywności i są przygotowane na kryzys, w tym ile zboża skupiły Chiny.",
+   "outcome": "chybiona",
+   "outcomeNote": "Jesienią 2022 r. wielkość chińskich zapasów nadal nie została ujawniona: amerykański resort rolnictwa w listopadzie podawał tylko szacunek (ponad połowa światowych zapasów pszenicy) i zaznaczał, że zapasy te są w dużej mierze niedostępne dla rynku.",
+   "outcomeDate": "2022",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Global Wheat Ending Stocks Tightest Since 2016/17, But Some See Global Food Price Declines for Next Year",
+     "url": "https://farmpolicynews.illinois.edu/2022/11/global-wheat-ending-stocks-tightest-since-2016-17-but-some-see-global-food-price-declines-for-next-year/"
+    }
+   ],
+   "prior": 0.15,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2022 r. po inwazji na Ukrainę mówiono o nadchodzącym kryzysie żywnościowym, a Chiny od lat nie publikowały wiarygodnych danych o rezerwach, więc ich ujawnienie było mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2022 r. prognoza USDA przypisywała Chinom ponad połowę światowych zapasów końcowych pszenicy 2022/23 i opisywała je jako w dużej mierze niedostępne publicznie.",
+      "data": "2022-11-16",
+      "url": "https://farmpolicynews.illinois.edu/2022/11/global-wheat-ending-stocks-tightest-since-2016-17-but-some-see-global-food-price-declines-for-next-year/",
+      "title": "Global Wheat Ending Stocks Tightest Since 2016/17, But Some See Global Food Price Declines for Next Year"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że nadchodzący kryzys sam ujawni, kto ile zgromadził; chińskie zapasy pozostały nieujawnione."
+    }
+   }
+  },
+  "pys-rywalizacja-z-usa-priorytetem-chin": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Rywalizacja ze Stanami Zjednoczonymi będzie dla Chin absolutnie najważniejszą sprawą przez co najmniej najbliższą dekadę.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W marcu 2023 r. Xi Jinping oskarżył USA o kampanię powstrzymywania i tłumienia Chin, a w kwietniu 2025 r. doszło do wojny celnej z cłami 145% i 125%. Dekada kończy się jednak dopiero około 2032 r.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Xi accuses U.S. of attempting to block China's development",
+     "url": "https://www.pbs.org/newshour/world/xi-accuses-u-s-of-attempting-to-block-chinas-development"
+    },
+    {
+     "title": "China responds to new Trump tariffs, will raise rate on American goods to 125 percent",
+     "url": "https://www.pbs.org/newshour/politics/china-responds-to-new-trump-tariffs-will-raise-rate-on-american-goods-to-125-percent"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2022 r., po amerykańskich restrykcjach na chipy i kryzysie wokół Tajwanu, rywalizację z USA powszechnie uznawano za główne wyzwanie Chin na lata.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Xi powiedział, że prowadzona przez USA kampania powstrzymywania i tłumienia Chin przyniosła bezprecedensowo poważne wyzwania.",
+      "data": "2023-03-08",
+      "url": "https://www.pbs.org/newshour/world/xi-accuses-u-s-of-attempting-to-block-chinas-development",
+      "title": "Xi accuses U.S. of attempting to block China's development"
+     },
+     {
+      "fakt": "Chiny podniosły cła na towary z USA do 125% w odpowiedzi na amerykańskie cła sięgające 145%.",
+      "data": "2025-04-11",
+      "url": "https://www.pbs.org/newshour/politics/china-responds-to-new-trump-tariffs-will-raise-rate-on-american-goods-to-125-percent",
+      "title": "China responds to new Trump tariffs, will raise rate on American goods to 125 percent"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-chiny-raczej-bez-inwazji-na-tajwan": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny raczej nie dokonają inwazji zbrojnej na Tajwan; bardziej prawdopodobna jest blokada lub nacisk ekonomiczny.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do 23 grudnia 2026 r. Chiny nie zaatakowały Tajwanu. Nasiliły za to nacisk bez inwazji: w grudniu 2025 r. manewry ćwiczyły odcięcie portów Keelung i Kaohsiung, a w czerwcu i lipcu 2026 r. chińska straż przybrzeżna prowadziła operacje na wschód od wyspy. Pełnej blokady nie było, a zapowiedź nie ma terminu.",
+   "outcomeDate": "2026-07-29",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "How are China’s new war games around Taiwan different from earlier drills?",
+     "url": "https://aljazeera.com/news/2025/12/30/how-are-chinas-new-war-games-around-taiwan-different-from-earlier-drills"
+    },
+    {
+     "title": "China puts the ‘squeeze’ on Taiwan with new maritime patrols",
+     "url": "https://www.aljazeera.com/news/2026/7/29/china-puts-squeeze-on-taiwan-with-new-maritime-patrols"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2022 r., po manewrach wokół Tajwanu, większość obserwatorów uważała inwazję w najbliższych latach za mało prawdopodobną, a nacisk i blokadę za realniejsze.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Manewry „Justice Mission 2025” symulowały blokadę głównych portów Tajwanu, Keelung i Kaohsiung.",
+      "data": "2025-12-30",
+      "url": "https://aljazeera.com/news/2025/12/30/how-are-chinas-new-war-games-around-taiwan-different-from-earlier-drills",
+      "title": "How are China’s new war games around Taiwan different from earlier drills?"
+     },
+     {
+      "fakt": "W czerwcu i lipcu 2026 r. chińska straż przybrzeżna prowadziła patrole na wschód od Tajwanu; w czerwcu odnotowano 55 przypadków aktywności chińskich jednostek wobec 30 w maju.",
+      "data": "2026-07-29",
+      "url": "https://www.aljazeera.com/news/2026/7/29/china-puts-squeeze-on-taiwan-with-new-maritime-patrols",
+      "title": "China puts the ‘squeeze’ on Taiwan with new maritime patrols"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-europa-nie-zerwie-gospodarczo-z-chinami": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Relacje gospodarcze głównych państw i firm europejskich z Chinami zostaną zachowane, nie dojdzie do ich zerwania.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do zerwania nie doszło: w 2025 r. import towarów z Chin do UE wzrósł o 6,4% do 559,4 mld euro. W 2026 r. spór handlowy się zaostrzył, ale strony nadal negocjowały, a w październiku uzgodniły kwoty na chińskie auta hybrydowe. Zapowiedź nie ma terminu.",
+   "outcomeDate": "2026",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "EU trade in goods surplus down to €128 billion in 2025",
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260326-4"
+    },
+    {
+     "title": "Europe got tough on China in 2026. But is it ready to pay the price?",
+     "url": "https://euronews.com/2026/12/21/europe-got-tough-on-china-in-2026-but-is-it-ready-to-pay-the-price"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2023 r. UE oficjalnie mówiła o ograniczaniu ryzyka, nie o zerwaniu, a Chiny były jednym z największych partnerów handlowych Unii.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. Chiny były największym źródłem importu do UE: 559,4 mld euro (+6,4%), 22,3% całości.",
+      "data": "2026-03-26",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260326-4",
+      "title": "EU trade in goods surplus down to €128 billion in 2025"
+     },
+     {
+      "fakt": "W 2026 r. UE i Chiny były blisko wojny handlowej, ale negocjowały; w październiku Chiny przyjęły kwoty na eksport aut hybrydowych do UE.",
+      "data": "2026-12-21",
+      "url": "https://euronews.com/2026/12/21/europe-got-tough-on-china-in-2026-but-is-it-ready-to-pay-the-price",
+      "title": "Europe got tough on China in 2026. But is it ready to pay the price?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-ue-odejdzie-od-jednomyslnosci": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Zbliża się odejście od jednomyślności w polityce zagranicznej UE, które wpłynie na stosunki międzynarodowe.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. polityka zagraniczna UE nadal wymagała jednomyślności. 1 września 2026 r. 11 państw, w tym Niemcy i Francja, zaproponowało przejście w części spraw na większość kwalifikowaną, ale samo to przejście też wymaga zgody wszystkich.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "11 EU countries demand end to 'obstructive' vetoes on foreign policy",
+     "url": "https://www.euronews.com/my-europe/2026/09/01/11-eu-countries-demand-end-to-obstructive-vetoes-on-foreign-policy"
+    }
+   ],
+   "prior": 0.1,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2023 r. toczyła się dyskusja o zmianach traktatów i rozszerzeniu, a zniesienie jednomyślności popierały m.in. Niemcy, lecz wiele państw się sprzeciwiało.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 państw UE wezwało w liście do Kai Kallas do ograniczenia wet i zbadania przejścia na większość kwalifikowaną; polityka zagraniczna nadal podlega jednomyślności.",
+      "data": "2026-09-01",
+      "url": "https://www.euronews.com/my-europe/2026/09/01/11-eu-countries-demand-end-to-obstructive-vetoes-on-foreign-policy",
+      "title": "11 EU countries demand end to 'obstructive' vetoes on foreign policy"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-chinski-sprzet-dla-rosji-globalny-konflikt": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Jeśli Chiny dostarczą Rosji sprzęt wojskowy, np. drony, wojna na Ukrainie przerodzi się w globalny konflikt amerykańsko-chiński.",
+   "outcome": "chybiona",
+   "outcomeNote": "W październiku 2024 r. USA nałożyły sankcje na chińskie firmy za udział w produkcji rosyjskich dronów dalekiego zasięgu Garpiya w Chinach. Konflikt zbrojny USA z Chinami nie wybuchł, a w maju 2026 r. przywódcy obu państw spotkali się w Pekinie.",
+   "outcomeDate": "2024-10-17",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "US sanctions Chinese companies accused of making Russian drone parts",
+     "url": "https://www.aljazeera.com/news/2024/10/17/us-sanctions-chinese-companies-accused-of-making-russian-drone-parts"
+    },
+    {
+     "title": "Trump and Xi move towards business-first relationship after Beijing summit",
+     "url": "https://www.aljazeera.com/amp/news/2026/5/15/trump-and-xi-move-towards-business-first-relationship-after-beijing-summit"
+    }
+   ],
+   "prior": 0.07,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r. USA ostrzegały Chiny przed pomocą wojskową dla Rosji i groziły konsekwencjami, głównie gospodarczymi; wojny amerykańsko-chińskiej niemal nikt nie oczekiwał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 października 2024 r. USA objęły sankcjami chińskich producentów silników i części do rosyjskich dronów Garpiya, wytwarzanych w fabrykach w Chinach i wysyłanych do Rosji.",
+      "data": "2024-10-17",
+      "url": "https://www.aljazeera.com/news/2024/10/17/us-sanctions-chinese-companies-accused-of-making-russian-drone-parts",
+      "title": "US sanctions Chinese companies accused of making Russian drone parts"
+     },
+     {
+      "fakt": "Po szczycie w Pekinie w maju 2026 r. przywódcy nie rozwiązali sporu o Tajwan; spotkanie nastąpiło około pół roku po uzgodnieniu rocznej pauzy w wojnie handlowej.",
+      "data": "2026-05-15",
+      "url": "https://www.aljazeera.com/amp/news/2026/5/15/trump-and-xi-move-towards-business-first-relationship-after-beijing-summit",
+      "title": "Trump and Xi move towards business-first relationship after Beijing summit"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że chińskie dostawy wciągną USA w bezpośrednie starcie z Chinami, a skończyło się na sankcjach."
+    }
+   }
+  },
+  "pys-pekin-2022-najsurowszy-rezim-sanitarny": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Zimowe igrzyska w Pekinie w 2022 r. będą pierwszymi w historii objętymi tak surowym reżimem sanitarnym.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Igrzyska w lutym 2022 r. odbyły się w szczelnej „zamkniętej pętli” z codziennymi testami i strażą na granicach bańki. W wcześniejszej bańce w Tokio uczestnicy mogli po dwóch tygodniach wychodzić na zewnątrz, w Pekinie nie było to możliwe.",
+   "outcomeDate": "2022-02-20",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Enter the 'closed loop': What life is like for Olympians in Beijing amid Covid concern",
+     "url": "https://www.nbcnews.com/news/world/bejing-winter-olympics-organizers-set-closed-loop-keep-covid-rcna14944"
+    },
+    {
+     "title": "What the World Can Learn from China's COVID-19 Rules at the Winter Olympics",
+     "url": "https://time.com/6149800/beijing-2022-covid-19-olympics"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec stycznia 2022 r. zasady zamkniętej pętli były już ogłoszone i wdrażane, a Chiny trzymały się strategii „zero covid”.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W Tokio odwiedzający mogli po dwóch tygodniach opuszczać bańkę, a w Pekinie nie; obowiązywały codzienne testy, ogrodzenia i straże.",
+      "data": "2022-02-06",
+      "url": "https://www.nbcnews.com/news/world/bejing-winter-olympics-organizers-set-closed-loop-keep-covid-rcna14944",
+      "title": "Enter the 'closed loop': What life is like for Olympians in Beijing amid Covid concern"
+     },
+     {
+      "fakt": "Podczas igrzysk w Pekinie wykonano ponad 1,8 mln testów, co najmniej jeden dziennie na uczestnika, w zamkniętej pętli obowiązującej od 23 stycznia.",
+      "data": "2022-02-21",
+      "url": "https://time.com/6149800/beijing-2022-covid-19-olympics",
+      "title": "What the World Can Learn from China's COVID-19 Rules at the Winter Olympics"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał pandemię i szczególnie ostre chińskie podejście, co potwierdziła zamknięta pętla w Pekinie."
+    }
+   }
+  },
+  "pys-codzienne-testy-sportowcow-w-pekinie": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Sportowcy w wiosce olimpijskiej w Pekinie będą codziennie testowani na koronawirusa.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Podczas igrzysk w lutym 2022 r. uczestników w zamkniętej pętli, w tym sportowców, testowano codziennie.",
+   "outcomeDate": "2022-02",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "What Happens if an Athlete Tests Positive at the Beijing Olympics",
+     "url": "https://time.com/6143718/athlete-tests-covid-19-positive-2022-beijing-olympics"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2022 r. oficjalne zasady organizatorów (playbook) przewidywały codzienne testy wszystkich w zamkniętej pętli.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "1 lutego 2022 r. „Time” opisywał, że testy sportowców w Pekinie odbywają się codziennie i że testowani będą wszyscy.",
+      "data": "2022-02-01",
+      "url": "https://time.com/6143718/athlete-tests-covid-19-positive-2022-beijing-olympics",
+      "title": "What Happens if an Athlete Tests Positive at the Beijing Olympics"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor powołał się na zapowiedzi i rygorystyczną politykę „zero covid”, które rzeczywiście przełożyły się na codzienne testy."
+    }
+   }
+  },
+  "pys-chiny-pozostana-bardzo-zamkniete": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny pozostaną krajem bardzo zamkniętym i będą bardzo restrykcyjnie ograniczać przyjazdy z zagranicy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przez cały 2022 r. Chiny utrzymywały zamknięte granice i obowiązkową kwarantannę dla przyjezdnych. Zniosły ją dopiero 8 stycznia 2023 r., po prawie trzech latach izolacji.",
+   "outcomeDate": "2022",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Excitement as China opens borders to quarantine-free travel",
+     "url": "https://www.aljazeera.com/news/2023/1/8/china-reopens-borders-to-quarantine-free-travel"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2022 r., przed igrzyskami w Pekinie i przy Omikronie, Chiny trzymały się „zero covid”; nie spodziewano się szybkiego otwarcia przed zjazdem partii jesienią.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "8 stycznia 2023 r. Chiny otworzyły granice bez kwarantanny, kończąc prawie trzy lata samoizolacji.",
+      "data": "2023-01-08",
+      "url": "https://www.aljazeera.com/news/2023/1/8/china-reopens-borders-to-quarantine-free-travel",
+      "title": "Excitement as China opens borders to quarantine-free travel"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał zamknięcie z polityką „zero covid”; dopóki trwała, granice były zamknięte, a otwarto je po odejściu od niej."
+    }
+   }
+  },
+  "pys-chiny-utrzymaja-zero-covid": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny będą nadal prowadzić politykę zerowej tolerancji dla covid-19.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chiny utrzymywały politykę zero-covid przez prawie cały 2022 r.; zaczęły ją demontować w grudniu 2022 r. po protestach, a kwarantannę dla przyjezdnych zniosły 8 stycznia 2023 r.",
+   "outcomeDate": "2022-12",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Excitement as China opens borders to quarantine-free travel",
+     "url": "https://www.aljazeera.com/news/2023/1/8/china-reopens-borders-to-quarantine-free-travel"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2022 r., tuż przed igrzyskami w Pekinie i jesiennym zjazdem partii, władze jednoznacznie trzymały się strategii dynamicznego zero-covid.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "8 stycznia 2023 r. Chiny zniosły kwarantannę dla przyjezdnych po prawie trzech latach izolacji; rezygnacja z zero-covid ruszyła po protestach w grudniu 2022 r.",
+      "data": "2023-01-08",
+      "url": "https://www.aljazeera.com/news/2023/1/8/china-reopens-borders-to-quarantine-free-travel",
+      "title": "Excitement as China opens borders to quarantine-free travel"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał chęć niedopuszczenia do rozprzestrzeniania ognisk; tym właśnie władze uzasadniały lockdowny i zamknięte granice aż do końca 2022 r."
+    }
+   }
+  },
+  "pys-towary-z-jedwabnego-szlaku-przez-polske": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Duża część towarów przewożonych lądem z Azji do Europy Zachodniej nowym Jedwabnym Szlakiem będzie przechodzić przez Polskę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po 2022 r. kolejowy szlak z Chin do Europy nadal biegł głównie przez Polskę: trasa chińsko-polska odpowiadała w 2024 r. za 88,6%, a w 2025 r. za 94% kolejowych przewozów z Chin do Europy, choć sam ich wolumen spadł.",
+   "outcomeDate": "2025",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "China-EU rail freight volumes fell again in 2025",
+     "url": "https://market-insights.upply.com/en/china-eu-rail-freight-volumes-fell-again-in-2025"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2022 r. większość pociągów Chiny–Europa szła przez Białoruś i Małaszewicze, lecz napięcie wokół Ukrainy i Białorusi stwarzało ryzyko dla tej trasy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Trasa Chiny–Polska obsłużyła w 2025 r. 94% kolejowych przepływów z Chin do Europy, wobec 88,6% w 2024 r.",
+      "data": "2026-01-30",
+      "url": "https://market-insights.upply.com/en/china-eu-rail-freight-volumes-fell-again-in-2025",
+      "title": "China-EU rail freight volumes fell again in 2025"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał położenie Polski jako pierwszego kraju UE na lądowej trasie, co zgadza się z dominującym udziałem trasy przez Polskę."
+    }
+   }
+  },
+  "pys-chiny-przyspiesza-transformacje-energetyczna": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny zapewne przyspieszą transformację energetyczną, żeby nie uzależniać się zbytnio od Rosji.",
+   "outcome": "otwarta",
+   "outcomeNote": "Sygnały po marcu 2026 r. są mieszane: udział aut nowej energii w sprzedaży nowych samochodów przekroczył w lipcu 2026 r. 60%, ale przyrost mocy słonecznych od stycznia do października był o 51% mniejszy niż rok wcześniej. Minęło dopiero kilka miesięcy.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China's NEV sales share tops 60 pct in July",
+     "url": "https://english.henan.gov.cn/2026/08-13/3398491.html"
+    },
+    {
+     "title": "China Adds 124 GW of Solar Capacity in January-October 2026, Down 51% YoY",
+     "url": "https://mercomindia.com/china-adds-124-gw-of-solar-capacity-in-january-october-2026-down-51-yoy"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2026 r., przy zakłóceniach w cieśninie Ormuz, Chiny od lat szybko rozbudowywały OZE i elektromobilność, choć po skoku instalacji w 2025 r. branża spodziewała się spowolnienia w fotowoltaice.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W lipcu 2026 r. auta nowej energii po raz pierwszy stanowiły ponad 60% miesięcznej sprzedaży nowych samochodów w Chinach.",
+      "data": "2026-08-13",
+      "url": "https://english.henan.gov.cn/2026/08-13/3398491.html",
+      "title": "China's NEV sales share tops 60 pct in July"
+     },
+     {
+      "fakt": "Od stycznia do października 2026 r. Chiny przyłączyły 123,69 GW mocy słonecznych, o 51,1% mniej niż rok wcześniej.",
+      "data": "2026-11-26",
+      "url": "https://mercomindia.com/china-adds-124-gw-of-solar-capacity-in-january-october-2026-down-51-yoy",
+      "title": "China Adds 124 GW of Solar Capacity in January-October 2026, Down 51% YoY"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-chiny-nie-obronia-iranu-militarnie": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny nie zaangażują się militarnie w obronę Iranu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wojna USA i Izraela z Iranem rozpoczęła się 28 lutego 2026 r. Chiny wspierały Iran dyplomatycznie i gospodarczo, ale nie włączyły się do walk. W czerwcu 2026 r. USA i Iran uzgodniły wstępne porozumienie kończące wojnę.",
+   "outcomeDate": "2026-06",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "How China is gaining from Iran war by showing it is different from US",
+     "url": "https://www.aljazeera.com/news/2026/4/22/how-china-is-gaining-from-iran-war-by-showing-it-is-different-from-us"
+    },
+    {
+     "title": "China reacts after Trump announces deal to end Iran war",
+     "url": "https://www.newsweek.com/china-responds-to-us-iran-war-deal-12072591"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "18 marca 2026 r., trzy tygodnie po wybuchu wojny, Pekin potępiał uderzenia i wzywał do rozejmu, a zbrojnego udziału Chin prawie nikt nie oczekiwał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W kwietniu 2026 r. wsparcie Chin dla Iranu było głównie gospodarcze i dyplomatyczne; nie było potwierdzonej bezpośredniej interwencji wojskowej.",
+      "data": "2026-04-22",
+      "url": "https://www.aljazeera.com/news/2026/4/22/how-china-is-gaining-from-iran-war-by-showing-it-is-different-from-us",
+      "title": "How China is gaining from Iran war by showing it is different from US"
+     },
+     {
+      "fakt": "W czerwcu 2026 r. USA i Iran uzgodniły tekst wstępnego porozumienia kończącego wojnę; Chiny przez cały konflikt w dużej mierze unikały bezpośredniego udziału.",
+      "data": "2026-06",
+      "url": "https://www.newsweek.com/china-responds-to-us-iran-war-deal-12072591",
+      "title": "China reacts after Trump announces deal to end Iran war"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uważał sygnały wsparcia za element gry dyplomatycznej, a nie sojuszu wojskowego; Chiny rzeczywiście ograniczyły się do dyplomacji i gospodarki."
+    }
+   }
+  },
+  "pys-ameryka-lacinska-tematem-trump-xi": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Ameryka Łacińska będzie jednym z kluczowych tematów rozmów Trumpa z Xi.",
+   "outcome": "chybiona",
+   "outcomeNote": "Na szczycie w Pekinie 14–15 maja 2026 r. rozmawiano o handlu, Iranie i cieśninie Ormuz, Tajwanie, a także o fentanylu, Ukrainie i Korei. Ameryka Łacińska nie pojawia się w relacjach jako temat rozmów.",
+   "outcomeDate": "2026-05-15",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Day One Of Trump-Xi Talks Covers Iran, Trade, And Taiwan",
+     "url": "https://www.rferl.org/amp/trump-xi-summit-trade-iran-taiwan-minerals-nvidia-china/33756553.html"
+    },
+    {
+     "title": "In China summit, Trump touts 'fantastic trade deals' with Xi as nations try to stabilize relationship",
+     "url": "https://www.cbsnews.com/news/trump-wraps-up-visit-with-xi-in-china/"
+    }
+   ],
+   "prior": 0.15,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2026 r. wizytę zapowiadano głównie wokół handlu i ceł, a świeża wojna z Iranem i Tajwan były oczywistymi tematami; Ameryka Łacińska była w tle po operacji w Wenezueli.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pierwszy dzień rozmów dotyczył Iranu i żeglugi, handlu, Tajwanu, fentanylu, technologii, Ukrainy i Korei; Ameryki Łacińskiej wśród tematów nie ma.",
+      "data": "2026-05-14",
+      "url": "https://www.rferl.org/amp/trump-xi-summit-trade-iran-taiwan-minerals-nvidia-china/33756553.html",
+      "title": "Day One Of Trump-Xi Talks Covers Iran, Trade, And Taiwan"
+     },
+     {
+      "fakt": "Podsumowanie szczytu wymienia handel, Iran, Tajwan i prawa człowieka, bez Ameryki Łacińskiej.",
+      "data": "2026-05-15",
+      "url": "https://www.cbsnews.com/news/trump-wraps-up-visit-with-xi-in-china/",
+      "title": "In China summit, Trump touts 'fantastic trade deals' with Xi as nations try to stabilize relationship"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor oczekiwał, że rywalizacja o półkulę zachodnią trafi na szczyt, tymczasem agendę zdominowały handel, wojna z Iranem i Tajwan."
+    }
+   }
+  },
+  "pys-dlugie-napiecia-o-ameryke-lacinska": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Napięcia między USA a Chinami o wpływy w Ameryce Łacińskiej potrwają miesiącami, a nawet latami.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Spór trwa od miesięcy: w kwietniu 2026 r. USA i Chiny starły się o porty w Panamie, a w grudniu o amerykańskie sankcje wobec Kuby i zakazy wizowe za powiązania z Komunistyczną Partią Chin.",
+   "outcomeDate": "2026-12-22",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China calls US hypocritical for expressing concern over Panama's sovereignty",
+     "url": "https://www.clickorlando.com/business/2026/04/29/china-calls-us-hypocritical-for-expressing-concern-over-panamas-sovereignty/"
+    },
+    {
+     "title": "China warns the US over threats to Cuba. What can it do?",
+     "url": "https://aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2026 r., po amerykańskiej operacji w Wenezueli i przy sporze o Kanał Panamski, dalsza rywalizacja w regionie była niemal pewna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W kwietniu 2026 r. Waszyngton oskarżył Chiny o naruszanie suwerenności Panamy w sporze o porty, a Pekin zarzucił USA hipokryzję.",
+      "data": "2026-04-29",
+      "url": "https://www.clickorlando.com/business/2026/04/29/china-calls-us-hypocritical-for-expressing-concern-over-panamas-sovereignty/",
+      "title": "China calls US hypocritical for expressing concern over Panama's sovereignty"
+     },
+     {
+      "fakt": "W grudniu 2026 r. Chiny zaprotestowały przeciw nowym sankcjom USA wobec Kuby, obejmującym dwie firmy solarne powiązane z Chinami.",
+      "data": "2026-12-22",
+      "url": "https://aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do",
+      "title": "China warns the US over threats to Cuba. What can it do?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na amerykańskie działania ograniczające wpływy Pekinu i chińską niechęć do wycofania się, co potwierdziły spory o Panamę i Kubę."
+    }
+   }
+  },
+  "pys-usa-zdecyduja-sie-zaatakowac-iran": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Stany Zjednoczone raczej zdecydują się zaatakować Iran (szansa powyżej 50%).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W nocy z 21 na 22 czerwca 2025 r., kilka dni po tej wypowiedzi, USA zbombardowały irańskie obiekty jądrowe w Fordow, Natanz i Isfahanie.",
+   "outcomeDate": "2025-06-22",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "WATCH: Trump addresses the nation after U.S. bombs 3 Iranian nuclear sites",
+     "url": "https://www.pbs.org/newshour/world/trump-says-u-s-has-struck-3-iranian-nuclear-sites-joining-israeli-military-campaign"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "18 czerwca 2025 r., w trakcie wojny Izraela z Iranem, Trump publicznie rozważał przyłączenie się do ataków, a wynik tej decyzji był szeroko uznawany za otwarty.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA uderzyły na trzy obiekty jądrowe w Iranie: Fordow, Natanz i Isfahan.",
+      "data": "2025-06-22",
+      "url": "https://www.pbs.org/newshour/world/trump-says-u-s-has-struck-3-iranian-nuclear-sites-joining-israeli-military-campaign",
+      "title": "WATCH: Trump addresses the nation after U.S. bombs 3 Iranian nuclear sites"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Izrael dąży do likwidacji programu jądrowego i kto silniejszy, realizuje swój plan; USA dołączyły do tej kampanii, uderzając w obiekty jądrowe."
+    }
+   }
+  },
+  "pys-izrael-zlikwiduje-program-nuklearny-iranu": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Izrael wkrótce ostatecznie rozwiąże kwestię irańską i zlikwiduje program nuklearny Iranu.",
+   "outcome": "chybiona",
+   "outcomeNote": "Kampania z czerwca 2025 r. i kolejna wojna w 2026 r. uszkodziły irańskie obiekty, ale programu nie zlikwidowały. Jeszcze we wrześniu 2026 r. MAEA nie miała dostępu do zbombardowanych miejsc, a los zapasu wzbogaconego uranu pozostawał nieznany.",
+   "outcomeDate": "2026",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "IAEA calls for access to Iran nuclear sites over proliferation concerns",
+     "url": "https://www.aljazeera.com/news/2026/9/2/urgent-need-for-access-to-iranian-sites-cautions-un-nuclear-watchdog"
+    }
+   ],
+   "prior": 0.15,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2025 r. Izrael bombardował Iran, ale powszechnie wskazywano, że bez USA nie zniszczy głęboko ukrytych obiektów, a ostateczna likwidacja programu samymi nalotami uchodziła za mało realną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2026 r. MAEA informowała, że nie ma dostępu do zbombardowanych obiektów, a irański zapas wzbogaconego uranu pozostaje nierozliczony.",
+      "data": "2026-09-01",
+      "url": "https://www.aljazeera.com/news/2026/9/2/urgent-need-for-access-to-iranian-sites-cautions-un-nuclear-watchdog",
+      "title": "IAEA calls for access to Iran nuclear sites over proliferation concerns"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-destabilizacja-iranu-fala-uchodzcow": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Jeśli Iran zostanie zdestabilizowany, miliony ludzi staną się uchodźcami, a fala dotknie najpierw Turcję, potem Europę i Polskę.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zakładała destabilizację, po której Iran stałby się państwem upadłym. Mimo wojny w 2026 r. ustrój Islamskiej Republiki i jego struktury władzy przetrwały (stan z czerwca 2026 r.).",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Iran's Post-Conflict Political Structure",
+     "url": "https://jamestown.org/irans-post-conflict-political-structure/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wojnie formalny układ władzy Islamskiej Republiki zasadniczo się nie zmienił, a decyzje skupiły się w instytucjach bezpieczeństwa, głównie Korpusie Strażników Rewolucji.",
+      "data": "2026-06-12",
+      "url": "https://jamestown.org/irans-post-conflict-political-structure/",
+      "title": "Iran's Post-Conflict Political Structure"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-iran-upadlym-panstwem-po-destabilizacji": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Jeśli Iran zostanie zdestabilizowany, prawdopodobnie stanie się upadłym, partyzanckim państwem.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Skutek był zapowiedziany na wypadek destabilizacji Iranu rozumianej jako rozkład państwa. Do tego nie doszło: mimo wojny w 2026 r. formalny układ władzy się utrzymał.",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Iran's Post-Conflict Political Structure",
+     "url": "https://jamestown.org/irans-post-conflict-political-structure/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wojnie formalny układ władzy Islamskiej Republiki zasadniczo się nie zmienił, a decyzje skupiły się w instytucjach bezpieczeństwa, głównie Korpusie Strażników Rewolucji.",
+      "data": "2026-06-12",
+      "url": "https://jamestown.org/irans-post-conflict-political-structure/",
+      "title": "Iran's Post-Conflict Political Structure"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-konflikt-z-iranem-dlugi-i-chaotyczny": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Konflikt z Iranem (z udziałem USA) nie będzie krótki, lecz długi i chaotyczny.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Pierwsza odsłona z czerwca 2025 r. skończyła się po 12 dniach rozejmem. Konflikt jednak powrócił w 2026 r. wojną USA i Izraela z Iranem, która w grudniu 2026 r. nadal trwała, z blokadą morską i atakami na tankowce.",
+   "outcomeDate": "2026-12-16",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Israel and Iran agree ceasefire amid waves of missiles",
+     "url": "https://www.aljazeera.com/news/2025/6/24/israel-and-iran-agree-ceasefire-amid-waves-of-missiles"
+    },
+    {
+     "title": "Iran's supreme leader, Ayatollah Ali Khamenei, has been killed",
+     "url": "https://www.npr.org/2026/02/28/nx-s1-5730158/israel-iran-strikes-trump"
+    },
+    {
+     "title": "Iran war updates: Tanker hit, sinks off Djibouti; Saudi power plant struck",
+     "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "niska",
+   "priorContext": "18 czerwca 2025 r. trwały izraelskie naloty i rozważano wejście USA; obawiano się długiej wojny, ale możliwe było też szybkie zakończenie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 czerwca 2025 r., po 12 dniach nalotów, Iran i Izrael zgodziły się na rozejm.",
+      "data": "2025-06-24",
+      "url": "https://www.aljazeera.com/news/2025/6/24/israel-and-iran-agree-ceasefire-amid-waves-of-missiles",
+      "title": "Israel and Iran agree ceasefire amid waves of missiles"
+     },
+     {
+      "fakt": "28 lutego 2026 r. USA i Izrael rozpoczęły duży atak na Iran, w którym zginął Ali Chamenei.",
+      "data": "2026-02-28",
+      "url": "https://www.npr.org/2026/02/28/nx-s1-5730158/israel-iran-strikes-trump",
+      "title": "Iran's supreme leader, Ayatollah Ali Khamenei, has been killed"
+     },
+     {
+      "fakt": "16 grudnia 2026 r. wojna nadal trwała: atakowano tankowce, a USA utrzymywały blokadę morską Iranu.",
+      "data": "2026-12-16",
+      "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
+      "title": "Iran war updates: Tanker hit, sinks off Djibouti; Saudi power plant struck"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor zakładał, że Irańczycy nawet po obaleniu władz będą się bronić w górach; konflikt trwa, ale władze nie upadły w taki sposób."
+    }
+   }
+  },
+  "pys-zapowiadaja-sie-rozmowy-o-ukrainie": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Czekają nas zapewne rozmowy dotyczące Ukrainy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2025 r. odbyły się bezpośrednie rozmowy rosyjsko-ukraińskie w Stambule, a 23 stycznia 2026 r. w Abu Zabi ruszyły rozmowy z udziałem USA, Rosji i Ukrainy.",
+   "outcomeDate": "2026-01-23",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine-Russia-US hold talks in Abu Dhabi with territory as key issue",
+     "url": "https://www.aljazeera.com/news/2026/1/23/ukraine-russia-us-talks-open-in-abu-dhabi-with-territory-as-key-issue"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2024 r. Trump zapowiadał szybkie zakończenie wojny, a wielu obserwatorów spodziewało się, że w którymś momencie dojdzie do negocjacji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "23 stycznia 2026 r. w Abu Zabi rozpoczęły się rozmowy USA, Ukrainy i Rosji; wcześniej, latem 2025 r., bezpośrednie rozmowy w Stambule przyniosły tylko wymiany jeńców.",
+      "data": "2026-01-23",
+      "url": "https://www.aljazeera.com/news/2026/1/23/ukraine-russia-us-talks-open-in-abu-dhabi-with-territory-as-key-issue",
+      "title": "Ukraine-Russia-US hold talks in Abu Dhabi with territory as key issue"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor łączył rozmowy z możliwą zmianą polityki USA po wyborach; rozmowy przyspieszyły po objęciu urzędu przez Trumpa."
+    }
+   }
+  },
+  "pys-ukraina-przetrwa-lecz-straci-terytoria": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Ukraina raczej zachowa istnienie, ale straci wiele terytoriów.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Ukraina nadal istnieje jako państwo, a Rosja na początku 2026 r. zajmowała około 19,25% jej terytorium i w 2025 r. zdobyła kolejne 4336 km². Do 16 grudnia 2026 r. nie było trwałego porozumienia pokojowego, więc ostateczny bilans strat nie jest przesądzony.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia occupied more than 4,000 sq km of Ukrainian territory in 2025 – military analysts",
+     "url": "https://www.pravda.com.ua/eng/news/2026/01/01/8014292/"
+    },
+    {
+     "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+     "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2024 r. pakiet pomocy USA był zablokowany, Rosja kontrolowała blisko jedną piątą Ukrainy, a odzyskanie terytoriów po nieudanej kontrofensywie z 2023 r. uchodziło za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według DeepState Rosja okupowała 116 165 km², czyli 19,25% Ukrainy; w 2025 r. zajęła 4336 km².",
+      "data": "2026-01-01",
+      "url": "https://www.pravda.com.ua/eng/news/2026/01/01/8014292/",
+      "title": "Russia occupied more than 4,000 sq km of Ukrainian territory in 2025 – military analysts"
+     },
+     {
+      "fakt": "Nie ma trwałego porozumienia; terytorium pozostaje główną kwestią sporną, a znaczna część kraju jest okupowana.",
+      "data": "2026-12-16",
+      "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war",
+      "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-chiny-nieobecne-na-szczycie-w-szwajcarii": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny nie wezmą udziału w czerwcowych rozmowach pokojowych w Szwajcarii.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "31 maja 2024 r. chińskie MSZ potwierdziło, że Chiny nie przyjadą na konferencję 15–16 czerwca, m.in. dlatego, że nie zaproszono na nią Rosji.",
+   "outcomeDate": "2024-05-31",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China says it won't join Swiss peace conference on Ukraine",
+     "url": "https://www.nbcnews.com/news/world/china-says-wont-join-swiss-peace-conference-ukraine-rcna154835"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku maja 2024 r. Chiny nie przesądzały udziału, a Ukraina i Szwajcaria zabiegały o ich obecność; Rosji nie zapraszano, co zmniejszało szanse na przyjazd.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "31 maja 2024 r. chińskie MSZ ogłosiło, że Pekin nie weźmie udziału w szwajcarskiej konferencji, bo nie spełnia jego warunków, w tym udziału obu stron wojny.",
+      "data": "2024-05-31",
+      "url": "https://www.nbcnews.com/news/world/china-says-wont-join-swiss-peace-conference-ukraine-rcna154835",
+      "title": "China says it won't join Swiss peace conference on Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-chiny-zacheca-europe-do-autonomii": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny będą zachęcać Europejczyków do strategicznej autonomii i usamodzielnienia się od USA.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chiny otwarcie popierały europejską autonomię strategiczną. Po rozmowach Xi Jinpinga z Emmanuelem Macronem w maju 2024 r. mowa była o niezależności i sprzeciwie wobec bloków, a w lipcu 2025 r. w Berlinie Wang Yi powiedział wprost, że Chiny popierają strategiczną autonomię Europy.",
+   "outcomeDate": "2025-07-03",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Wang Yi on Important Inspirations from 50 Years of China-EU Diplomatic Relations",
+     "url": "https://www.mfa.gov.cn/eng/wjbzhd/202507/t20250704_11665341.html"
+    },
+    {
+     "title": "Xi, Macron hold talks, calling for upholding independence",
+     "url": "https://en.people.cn/n3/2024/0507/c90000-20165438.html"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2024 r., w czasie europejskiej podróży Xi, popieranie strategicznej autonomii Europy było stałym elementem chińskiej dyplomacji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "3 lipca 2025 r. w Berlinie Wang Yi oświadczył, że Chiny popierają strategiczną autonomię Europy i to, by była ważnym biegunem wielobiegunowego świata.",
+      "data": "2025-07-03",
+      "url": "https://www.mfa.gov.cn/eng/wjbzhd/202507/t20250704_11665341.html",
+      "title": "Wang Yi on Important Inspirations from 50 Years of China-EU Diplomatic Relations"
+     },
+     {
+      "fakt": "6 maja 2024 r. w Paryżu Xi mówił, że Chiny i Francja powinny bronić niezależności i przeciwstawiać się konfrontacji bloków.",
+      "data": "2024-05-06",
+      "url": "https://en.people.cn/n3/2024/0507/c90000-20165438.html",
+      "title": "Xi, Macron hold talks, calling for upholding independence"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-zblizenie-chin-z-bialorusia": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny mogą zintensyfikować relacje z Białorusią w odpowiedzi na zbliżenie Rosji z Koreą Północną, co Łukaszenka wykorzystałby do pokazania niezależności od Moskwy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor jedynie dopuścił, że Chiny mogą w ten sposób odpowiedzieć, i nie zapowiedział, że tak się stanie. Zachowanie Łukaszenki zależało od tej niepewnej odpowiedzi.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "pys-usa-nadal-beda-zbroic-tajwan": {
+   "person": "radoslaw-pyffel",
+   "thesis": "USA nie zrezygnują łatwo ze zbrojenia Tajwanu i nadal będą mu sprzedawać broń.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. USA nie zrezygnowały ze zbrojenia Tajwanu i w październiku dostarczyły pierwsze zamówione wcześniej F-16V, ale po majowym szczycie w Pekinie Trump wstrzymał pakiet o wartości 14 mld dolarów i nie ogłoszono nowej sprzedaży. Za wcześnie, by rozstrzygnąć.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Trump says Taiwan barely discussed with Xi as Taipei eyes progress on arms sales",
+     "url": "https://www.rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/"
+    },
+    {
+     "title": "Trump says Taiwan barely discussed with Xi as Taipei eyes progress on arms sales",
+     "url": "https://www.rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2026 r., przed szczytem Trump–Xi, obawiano się ustępstw, ale całkowite zerwanie ze sprzedażą broni, wymaganą przez amerykańskie prawo, uchodziło za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po spotkaniu z Xi w maju 2026 r. Trump powiedział, że tymczasowo wstrzymał pakiet broni wart 14 mld dolarów i traktuje go jako kartę przetargową; do 17 grudnia pakiet nie został zatwierdzony.",
+      "data": "2026-12-17",
+      "url": "https://www.rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/",
+      "title": "Trump says Taiwan barely discussed with Xi as Taipei eyes progress on arms sales"
+     },
+     {
+      "fakt": "2 października 2026 r. Tajwan otrzymał pierwsze dwa zamówione wcześniej samoloty F-16V Block 70.",
+      "data": "2026-10-02",
+      "url": "https://www.rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/",
+      "title": "Trump says Taiwan barely discussed with Xi as Taipei eyes progress on arms sales"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-chiny-zaczna-rozmowy-od-tajwanu": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny rozpoczną rozmowy z USA od Tajwanu i od ustępstw w tej sprawie uzależnią ewentualną pomoc Amerykanom, np. na Bliskim Wschodzie.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Na szczycie 14 maja 2026 r. Xi Jinping nazwał Tajwan najważniejszą sprawą w relacjach i ostrzegł przed konfliktem. Jednocześnie, według Trumpa, zaoferował pomoc w sprawie Ormuzu, a otwartego warunku w postaci ustępstw na Tajwanie nie ujawniono.",
+   "outcomeDate": "2026-05-14",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Xi tells Trump U.S. and China could clash over Taiwan",
+     "url": "https://www.pbs.org/newshour/world/xi-tells-trump-u-s-and-china-could-clash-over-taiwan"
+    },
+    {
+     "title": "Xi tells Trump U.S. and China could clash over Taiwan",
+     "url": "https://www.pbs.org/newshour/world/xi-tells-trump-u-s-and-china-could-clash-over-taiwan"
+    }
+   ],
+   "prior": 0.5,
+   "priorConfidence": "niska",
+   "priorContext": "Przed wizytą powszechnie oczekiwano, że Pekin mocno postawi sprawę Tajwanu, a Waszyngton będzie zabiegał o chińską pomoc wobec Iranu; jawne powiązanie obu spraw było mniej pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "14 maja 2026 r. w rozmowie za zamkniętymi drzwiami Xi powiedział, że Tajwan to najważniejsza kwestia w relacjach chińsko-amerykańskich i że błędy w tej sprawie grożą konfliktem.",
+      "data": "2026-05-14",
+      "url": "https://www.pbs.org/newshour/world/xi-tells-trump-u-s-and-china-could-clash-over-taiwan",
+      "title": "Xi tells Trump U.S. and China could clash over Taiwan"
+     },
+     {
+      "fakt": "Trump mówił, że Xi chce pomóc w otwarciu cieśniny Ormuz; Rubio oświadczył, że polityka USA wobec Tajwanu się nie zmieniła.",
+      "data": "2026-05-14",
+      "url": "https://www.pbs.org/newshour/world/xi-tells-trump-u-s-and-china-could-clash-over-taiwan",
+      "title": "Xi tells Trump U.S. and China could clash over Taiwan"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że Tajwan jest dla Pekinu absolutnym priorytetem, co szczyt potwierdził; wymiany pomocy za ustępstwa nie potwierdzono."
+    }
+   }
+  },
+  "pys-brak-transakcji-ormuz-za-tajwan": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Na szczycie nie dojdzie do wielkiej transakcji, w której Chiny wpłyną na Iran w sprawie Ormuzu w zamian za uznanie Tajwanu za wewnętrzną sprawę Chin.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Szczyt 14–15 maja 2026 r. nie przyniósł takiej wymiany. USA podtrzymały dotychczasową politykę wobec Tajwanu, a w sprawie Iranu padły jedynie ogólne deklaracje o otwartej cieśninie Ormuz.",
+   "outcomeDate": "2026-05-15",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Xi tells Trump U.S. and China could clash over Taiwan",
+     "url": "https://www.pbs.org/newshour/world/xi-tells-trump-u-s-and-china-could-clash-over-taiwan"
+    },
+    {
+     "title": "How Xi-Trump summit failed to yield Iran war breakthrough",
+     "url": "https://aljazeera.com/news/2026/5/15/how-xi-trump-summit-failed-to-yield-iran-war-breakthrough"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "Przed szczytem spekulowano o ustępstwach w sprawie Tajwanu, ale formalne uznanie go za wewnętrzną sprawę Chin uchodziło za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rubio oświadczył, że polityka USA wobec Tajwanu pozostaje bez zmian; obie strony zgodziły się jedynie, że Ormuz musi być otwarty.",
+      "data": "2026-05-14",
+      "url": "https://www.pbs.org/newshour/world/xi-tells-trump-u-s-and-china-could-clash-over-taiwan",
+      "title": "Xi tells Trump U.S. and China could clash over Taiwan"
+     },
+     {
+      "fakt": "Szczyt nie przyniósł przełomu w sprawie wojny z Iranem.",
+      "data": "2026-05-15",
+      "url": "https://aljazeera.com/news/2026/5/15/how-xi-trump-summit-failed-to-yield-iran-war-breakthrough",
+      "title": "How Xi-Trump summit failed to yield Iran war breakthrough"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor spodziewał się utrzymania równowagi i rozmów o handlu i technologii, i tak przebiegł szczyt."
+    }
+   }
+  },
+  "pys-szczyt-utrzyma-rownowage-usa-chiny": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Szczyt przyniesie utrzymanie równowagi, a zdominują go rozmowy o handlu, technologiach, geopolityce, fentanylu i przestępczości.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Szczyt 14–15 maja 2026 r. zakończył się deklaracją o „konstruktywnej relacji strategicznej stabilności”, bez przełomu. Rozmowy dotyczyły głównie handlu i geopolityki (Tajwan, Iran, Korea Północna).",
+   "outcomeDate": "2026-05-17",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Fact Sheet: President Donald J. Trump Secures Historic Deals with China, Delivering for American Workers, Farmers, and Industry",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/05/fact-sheet-president-donald-j-trump-secures-historic-deals-with-china-delivering-for-american-workers-farmers-and-industry/"
+    },
+    {
+     "title": "Xi tells Trump U.S. and China could clash over Taiwan",
+     "url": "https://www.pbs.org/newshour/world/xi-tells-trump-u-s-and-china-could-clash-over-taiwan"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "Przed wizytą spodziewano się przede wszystkim rozmów handlowych i ostrożnego utrzymania rozejmu celnego.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Biały Dom podał, że przywódcy zgodzili się budować konstruktywną relację strategicznej stabilności, powołali rady handlu i inwestycji oraz omówili Iran i Koreę Północną.",
+      "data": "2026-05-17",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/05/fact-sheet-president-donald-j-trump-secures-historic-deals-with-china-delivering-for-american-workers-farmers-and-industry/",
+      "title": "Fact Sheet: President Donald J. Trump Secures Historic Deals with China, Delivering for American Workers, Farmers, and Industry"
+     },
+     {
+      "fakt": "Xi ostrzegł, że złe potraktowanie sprawy Tajwanu grozi konfliktem; Rubio mówił, że polityka USA się nie zmieniła.",
+      "data": "2026-05-14",
+      "url": "https://www.pbs.org/newshour/world/xi-tells-trump-u-s-and-china-could-clash-over-taiwan",
+      "title": "Xi tells Trump U.S. and China could clash over Taiwan"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że zespoły obu stron stale rozmawiają i znają swoje granice; szczyt przebiegł bez zerwania."
+    }
+   }
+  },
+  "pys-ukraina-nie-bedzie-glownym-tematem-szczytu": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Wojna w Ukrainie raczej nie wysunie się na pierwszy plan spotkania Trumpa z Xi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Szczyt w Pekinie w maju 2026 r. zdominowały handel, Iran i Tajwan. Ukraina nie pojawiła się wśród głównych tematów w relacjach CBS News ani The Star.",
+   "outcomeDate": "2026-05-15",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "In China summit, Trump touts \"fantastic trade deals\" with Xi as nations try to stabilize relationship",
+     "url": "https://www.cbsnews.com/news/trump-wraps-up-visit-with-xi-in-china/"
+    },
+    {
+     "title": "Five takeaways from Trump and Xi's superpower summit",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/05/16/five-takeaways-from-trump-and-xi039s-superpower-summit"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Przed szczytem w maju 2026 r. zapowiadano jako główne tematy handel, Tajwan i wojnę z Iranem; Ukraina była wymieniana najwyżej pobocznie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Relacja ze szczytu wymienia handel, Iran, Tajwan i prawa człowieka; o Ukrainie nie wspomina.",
+      "data": "2026-05-15",
+      "url": "https://www.cbsnews.com/news/trump-wraps-up-visit-with-xi-in-china/",
+      "title": "In China summit, Trump touts \"fantastic trade deals\" with Xi as nations try to stabilize relationship"
+     },
+     {
+      "fakt": "Pięć głównych wniosków ze szczytu dotyczyło handlu, Iranu, Tajwanu, tonu dyplomatycznego i praw człowieka, bez Ukrainy.",
+      "data": "2026-05-16",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/05/16/five-takeaways-from-trump-and-xi039s-superpower-summit",
+      "title": "Five takeaways from Trump and Xi's superpower summit"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-trump-o-ukrainie-raczej-z-putinem": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Trump nie będzie raczej rozgrywał sprawy Ukrainy z Pekinem, lecz będzie o niej rozmawiał bezpośrednio z Putinem.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Główny tor rozmów biegł bezpośrednio między USA a Rosją: we wrześniu 2026 r. wysłannicy Trumpa byli u Putina, a 8 września obaj przywódcy rozmawiali godzinę przez telefon. Trump podnosił jednak sprawę także z Xi: w maju w Pekinie i 19 listopada w Shenzhen, a według źródeł South China Morning Post prosił go o pomoc w sprowadzeniu Putina do rozmów. Chiny nie stały się głównym kanałem, ale nie były też z tematu wyłączone.",
+   "outcomeDate": "2026-11-19",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Trump, Putin hold ‘frank’ phone call as US revives Ukraine peace efforts",
+     "url": "https://www.aljazeera.com/news/2026/9/8/trump-putin-hold-frank-phone-call-as-us-restarts-ukraine-deal-efforts"
+    },
+    {
+     "title": "Trump personally urged Xi Jinping to help end war in Ukraine",
+     "url": "https://www.pravda.com.ua/eng/news/2026/06/02/8037359/"
+    },
+    {
+     "title": "Trump, Xi and Putin sit down for a rare 3-way meeting in China, but appear to achieve little",
+     "url": "https://www.cbsnews.com/news/trump-xi-putin-china-apec-summit/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2026 r., tuż przed wizytą Trumpa w Pekinie, rozmowy o Ukrainie szły głównie przez wysłanników USA do Moskwy i Kijowa, a Chiny trzymały się na uboczu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Trump i Putin rozmawiali około godziny przez telefon; kilka dni wcześniej wysłannicy USA spotkali się z Putinem i osobno z Zełenskim.",
+      "data": "2026-09-08",
+      "url": "https://www.aljazeera.com/news/2026/9/8/trump-putin-hold-frank-phone-call-as-us-restarts-ukraine-deal-efforts",
+      "title": "Trump, Putin hold ‘frank’ phone call as US revives Ukraine peace efforts"
+     },
+     {
+      "fakt": "Według źródeł South China Morning Post Trump prosił Xi, by pomógł sprowadzić Putina z powrotem do stołu rozmów.",
+      "data": "2026-06-02",
+      "url": "https://www.pravda.com.ua/eng/news/2026/06/02/8037359/",
+      "title": "Trump personally urged Xi Jinping to help end war in Ukraine"
+     },
+     {
+      "fakt": "W Shenzhen Trump spotkał się z Putinem w cztery oczy, a potem w trójkę z Xi, gdzie mówiono o wojnie w Ukrainie, bez wyraźnych rezultatów.",
+      "data": "2026-11-19",
+      "url": "https://www.cbsnews.com/news/trump-xi-putin-china-apec-summit/",
+      "title": "Trump, Xi and Putin sit down for a rare 3-way meeting in China, but appear to achieve little"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że Chiny nie chcą być stroną konfliktu; Pekin nie stał się głównym pośrednikiem, ale Trump mimo to próbował go włączyć."
+    }
+   }
+  },
+  "pys-decyzja-o-wojskach-po-kampanii": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Decyzje o ewentualnym wysłaniu polskich żołnierzy na Ukrainę w ramach gwarancji bezpieczeństwa prawdopodobnie zapadną po kampanii prezydenckiej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Konkretne zobowiązania w sprawie gwarancji ustalano po wyborach prezydenckich z czerwca 2025 r.: we wrześniu 2025 r. i 6 stycznia 2026 r. w Paryżu Donald Tusk potwierdził, że Polska nie wyśle wojsk na Ukrainę i zajmie się logistyką. Odmowę rząd sygnalizował już przed kampanią, ale ustalenia w ramach gwarancji zapadły po niej.",
+   "outcomeDate": "2026-01-06",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland rules out sending troops to Ukraine, PM Tusk says after Paris talks",
+     "url": "https://www.polskieradio.pl/395/9766/Artykul/3575003,poland-rules-out-sending-troops-to-ukraine-pm-tusk-says-after-paris-talks"
+    },
+    {
+     "title": "Only a United West Can Push Russia Toward Peace",
+     "url": "https://www.gov.pl/web/primeminister/only-a-united-west-can-push-russia-toward-peace"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2025 r. trwała kampania prezydencka, rząd publicznie mówił, że nie planuje wysyłać wojsk, a o rozejmie dopiero zaczynano rozmawiać.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po spotkaniu koalicji chętnych Tusk powiedział, że Polska nie przewiduje wysłania żołnierzy na Ukrainę, także po wojnie, i będzie zapleczem logistycznym.",
+      "data": "2025-09-04",
+      "url": "https://www.polskieradio.pl/395/9766/Artykul/3575003,poland-rules-out-sending-troops-to-ukraine-pm-tusk-says-after-paris-talks",
+      "title": "Poland rules out sending troops to Ukraine, PM Tusk says after Paris talks"
+     },
+     {
+      "fakt": "Na szczycie w Paryżu Tusk ponownie wykluczył obecność polskich żołnierzy na Ukrainie i podał, że partnerzy tego nie oczekują.",
+      "data": "2026-01-06",
+      "url": "https://www.gov.pl/web/primeminister/only-a-united-west-can-push-russia-toward-peace",
+      "title": "Only a United West Can Push Russia Toward Peace"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że wiele zależy od rozmów Rosja–USA; kształt gwarancji rzeczywiście wyłaniał się w toku negocjacji pod przewodnictwem USA."
+    }
+   }
+  },
+  "pys-dlugi-kryzys-ormuz-wzmocni-rosje": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Jeśli Cieśnina Ormuz będzie długo zdestabilizowana, Chiny dużo stracą, pozycja Rosji mocno wzrośnie, a Chiny będą musiały prosić ją o większe dostawy ropy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ruch przez Ormuz pozostał mocno ograniczony przez wiele miesięcy (na początku grudnia 2026 r. o ok. 80% poniżej przedwojennego). Chiński import ropy spadł od lutego do maja o prawie 40%, przychody Rosji z eksportu ropy i paliw prawie się podwoiły w marcu, a w okresie styczeń–listopad Chiny kupiły z Rosji o 17,5% więcej ropy. Nie ma doniesień o formalnej prośbie Pekinu, ale chińskie rafinerie mocno zwiększyły zakupy rosyjskiej ropy; część wstrząsu Chiny złagodziły zapasami i mniejszym przerobem.",
+   "outcomeDate": "2026",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China's crude oil imports have declined by 40% from February to May 2026",
+     "url": "https://www.api.org/energy-insights/charts-analysis/china-crude-imports-have-declined"
+    },
+    {
+     "title": "Russia's Oil Export Revenue Surged in March, IEA Says",
+     "url": "https://www.themoscowtimes.com/2026/04/14/russias-oil-export-revenue-surged-in-march-iea-says-a92494"
+    },
+    {
+     "title": "Russian oil supplies to China rise by 17.5% in January-November",
+     "url": "https://tass.com/economy/2238435"
+    },
+    {
+     "title": "Strait of Hormuz shipping traffic down 80% from pre-war levels: UK maritime agency",
+     "url": "https://www.anews.com.tr/middle-east/2026/12/11/strait-of-hormuz-shipping-traffic-down-80-from-pre-war-levels-uk-maritime-agency"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2026 r., tuż po zamknięciu cieśniny, powszechnie oczekiwano, że długa blokada uderzy w Chiny i podniesie dochody Rosji; niepewne było, jak mocno Chiny osłonią się zapasami.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chiński import ropy spadł o prawie 40% między lutym a majem 2026 r.",
+      "data": "2026",
+      "url": "https://www.api.org/energy-insights/charts-analysis/china-crude-imports-have-declined",
+      "title": "China's crude oil imports have declined by 40% from February to May 2026"
+     },
+     {
+      "fakt": "Przychody Rosji z eksportu ropy i paliw wyniosły w marcu 2026 r. ok. 19 mld USD wobec 9,75 mld w lutym (dane MAE).",
+      "data": "2026-04-14",
+      "url": "https://www.themoscowtimes.com/2026/04/14/russias-oil-export-revenue-surged-in-march-iea-says-a92494",
+      "title": "Russia's Oil Export Revenue Surged in March, IEA Says"
+     },
+     {
+      "fakt": "Import rosyjskiej ropy do Chin w styczniu–listopadzie 2026 r. wzrósł o 17,5% do 107,37 mln ton.",
+      "data": "2026-12-20",
+      "url": "https://tass.com/economy/2238435",
+      "title": "Russian oil supplies to China rise by 17.5% in January-November"
+     },
+     {
+      "fakt": "Między 3 a 9 grudnia 2026 r. ruch przez Cieśninę Ormuz był o ok. 80% niższy niż przed wojną.",
+      "data": "2026-12-11",
+      "url": "https://www.anews.com.tr/middle-east/2026/12/11/strait-of-hormuz-shipping-traffic-down-80-from-pre-war-levels-uk-maritime-agency",
+      "title": "Strait of Hormuz shipping traffic down 80% from pre-war levels: UK maritime agency"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał zależność Chin od dostaw przez Ormuz, wyższe ceny ropy i rolę Rosji jako dostawcy, co potwierdziły dane o imporcie i przychodach."
+    }
+   }
+  },
+  "pys-chiny-wezwa-do-dialogu-po-wojskach-kimowskich": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Jeśli wojska Korei Północnej pojawią się na wojnie z Ukrainą, Chiny pewnie zareagują tradycyjną retoryką pokojową i nawoływaniem do dialogu oraz dyplomatycznego rozwiązania.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Gdy jesienią 2024 r. pojawiły się informacje o żołnierzach Korei Północnej w Rosji, Pekin mówił, że nie zna szczegółów, i powtarzał swoje stanowisko o potrzebie łagodzenia napięć. Po oficjalnym potwierdzeniu udziału tych wojsk w kwietniu 2025 r. rzecznik MSZ Chin znów mówił o działaniach na rzecz zawieszenia broni i rozmów pokojowych.",
+   "outcomeDate": "2025-04-28",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Foreign Ministry Spokesperson Lin Jian's Regular Press Conference on November 1, 2024",
+     "url": "https://www.mfa.gov.cn/eng/xw/fyrbt/202411/t20241101_11519937.html"
+    },
+    {
+     "title": "China tight-lipped on North Korea's Russia troop deployment confirmation",
+     "url": "https://rfa.org/english/china/2025/04/29/china-north-korea-russia-troop-confirmation/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2024 r. Seul i USA informowały o wysyłaniu żołnierzy KRLD do Rosji, a Chiny od 2022 r. niezmiennie odpowiadały na pytania o wojnę formułami o dialogu i politycznym rozwiązaniu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "1 listopada 2024 r. rzecznik MSZ Chin Lin Jian, pytany o wojska KRLD w Rosji, powiedział, że relacje Rosji i KRLD to ich sprawa, i powtórzył stanowisko Chin o potrzebie łagodzenia sytuacji wokół Ukrainy.",
+      "data": "2024-11-01",
+      "url": "https://www.mfa.gov.cn/eng/xw/fyrbt/202411/t20241101_11519937.html",
+      "title": "Foreign Ministry Spokesperson Lin Jian's Regular Press Conference on November 1, 2024"
+     },
+     {
+      "fakt": "Po potwierdzeniu przez Pjongjang wysłania wojsk rzecznik MSZ Chin Guo Jiakun 28 kwietnia 2025 r. nie skomentował tego wprost i stwierdził, że Chiny aktywnie działają na rzecz zawieszenia broni i rozmów pokojowych.",
+      "data": "2025-04-28",
+      "url": "https://rfa.org/english/china/2025/04/29/china-north-korea-russia-troop-confirmation/",
+      "title": "China tight-lipped on North Korea's Russia troop deployment confirmation"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pys-koreanczycy-z-obu-korei-na-ukrainie": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Korea Południowa może dołączyć do konfliktu na Ukrainie, tak że za wschodnią granicą Polski żołnierze z Północy i Południa będą się szachować lub walczyć.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Korea Południowa nie dołączyła do wojny. W lipcu 2026 r. obiecała Ukrainie 100 mln dolarów pomocy, wykluczając broń śmiercionośną, a w sierpniu potwierdziła, że nie dostarczy też systemów obrony powietrznej. Autor mówił o możliwym scenariuszu, który dotąd się nie urzeczywistnił.",
+   "outcomeDate": "2026-08-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Korea Pledges $100 Million Aid to Ukraine, Rules Out Lethal Weapons",
+     "url": "https://en.sedaily.com/politics/2026/07/08/korea-pledges-100-million-aid-to-ukraine-rules-out-lethal"
+    },
+    {
+     "title": "South Korea rules out supplying Ukraine with weapons and air defence systems",
+     "url": "https://www.pravda.com.ua/eng/news/2026/08/11/8048174/"
+    }
+   ],
+   "prior": 0.03,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2024 r., po doniesieniach o wojskach Korei Północnej w Rosji, Seul rozważał dostawy broni, ale wysłanie żołnierzy bojowych uchodziło za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Korea Południowa zadeklarowała 100 mln USD pomocy dla Ukrainy i potwierdziła, że nie przekazuje broni śmiercionośnej.",
+      "data": "2026-07-08",
+      "url": "https://en.sedaily.com/politics/2026/07/08/korea-pledges-100-million-aid-to-ukraine-rules-out-lethal",
+      "title": "Korea Pledges $100 Million Aid to Ukraine, Rules Out Lethal Weapons"
+     },
+     {
+      "fakt": "MSZ Korei Płd. zapowiedziało, że będzie udzielać Ukrainie tylko pomocy humanitarnej i nie planuje dostaw broni ani obrony powietrznej.",
+      "data": "2026-08-11",
+      "url": "https://www.pravda.com.ua/eng/news/2026/08/11/8048174/",
+      "title": "South Korea rules out supplying Ukraine with weapons and air defence systems"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazał formalny stan wojny między Koreami, co nie skłoniło Południa do wejścia w konflikt."
+    }
+   }
+  },
+  "pys-granica-z-bialorusia-tematem-rozmow-msz": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Zamknięcie granic Polski z Białorusią będzie tematem poniedziałkowych rozmów szefów MSZ Chin i Polski.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "15 września 2025 r. Radosław Sikorski rozmawiał z Wang Yi, a w komunikacie znalazła się nadzieja obu stron na normalizację sytuacji na granicy polsko-białoruskiej oraz zapisy o korytarzach transportowych.",
+   "outcomeDate": "2025-09-15",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Foreign Minister Radosław Sikorski meets head of Chinese diplomacy Wang Yi",
+     "url": "https://www.gov.pl/web/diplomacy/foreign-minister-radoslaw-sikorski-meets-head-of-chinese-diplomacy-wang-yi"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "12 września Polska zamknęła przejścia z Białorusią, także kolejowe, tuż przed wizytą Wang Yi, więc poruszenie tematu było niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po spotkaniu 15 września 2025 r. polskie MSZ podało, że obie strony wyraziły nadzieję na normalizację sytuacji na granicy polsko-białoruskiej; wspólne wnioski dotyczyły m.in. euroazjatyckich korytarzy transportowych.",
+      "data": "2025-09-15",
+      "url": "https://www.gov.pl/web/diplomacy/foreign-minister-radoslaw-sikorski-meets-head-of-chinese-diplomacy-wang-yi",
+      "title": "Foreign Minister Radosław Sikorski meets head of Chinese diplomacy Wang Yi"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że przez Polskę biegnie ważny szlak handlowy Chin, więc Pekinowi zależy na jego drożności."
+    }
+   }
+  },
+  "pys-brak-pompatycznej-konferencji-po-spotkaniu": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Po spotkaniu szefów MSZ Polski i Chin nie będzie konferencji prasowej w amerykańskim stylu z pompatycznymi deklaracjami.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po rozmowach 15 września 2025 r. nie było wspólnej konferencji ani oświadczeń dla prasy ministrów. Przebieg rozmów przedstawił rzecznik MSZ, który mówił, że o brak oświadczeń poprosiła strona chińska.",
+   "outcomeDate": "2025-09-15",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Radosław Sikorski rozmawiał z MSZ Chin. \"Konkretne, szczere, przyjazne\" spotkanie",
+     "url": "https://www.onet.pl/informacje/onetwiadomosci/radoslaw-sikorski-rozmawial-z-msz-chin-konkretne-szczere-przyjazne-spotkanie/0t43l3w,79cfc278"
+    },
+    {
+     "title": "Rzecznik MSZ po wizycie Wang Yi: Najpierw bezpieczeństwo, później koszty",
+     "url": "https://defence24.pl/geopolityka/rzecznik-msz-po-wizycie-wang-yi-najpierw-bezpieczenstwo-pozniej-koszty"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Chińska dyplomacja rzadko urządza głośne konferencje z pytaniami, a wizyta przypadała w napiętym momencie po wtargnięciu dronów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rzecznik MSZ Paweł Wroński przekazał, że nie planowano oświadczeń prasowych ministrów; o rozmowę bez nich poprosiła strona chińska.",
+      "data": "2025-09-15",
+      "url": "https://www.onet.pl/informacje/onetwiadomosci/radoslaw-sikorski-rozmawial-z-msz-chin-konkretne-szczere-przyjazne-spotkanie/0t43l3w,79cfc278",
+      "title": "Radosław Sikorski rozmawiał z MSZ Chin. \"Konkretne, szczere, przyjazne\" spotkanie"
+     },
+     {
+      "fakt": "Konkluzje spotkania przedstawił na konferencji sam rzecznik MSZ.",
+      "data": "2025-09-15",
+      "url": "https://defence24.pl/geopolityka/rzecznik-msz-po-wizycie-wang-yi-najpierw-bezpieczenstwo-pozniej-koszty",
+      "title": "Rzecznik MSZ po wizycie Wang Yi: Najpierw bezpieczeństwo, później koszty"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na chiński styl działania zakulisowego, a to strona chińska poprosiła o brak oświadczeń."
+    }
+   }
+  },
+  "pys-chiny-bez-publicznej-krytyki-rosji-bialorusi": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Chiny przy okazji wizyty szefa dyplomacji w Polsce we wrześniu 2025 r. nie skrytykują publicznie Rosji ani Białorusi, mogą działać tylko zakulisowo.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "15 września 2025 r. Wang Yi rozmawiał z Radosławem Sikorskim. Chiński komunikat nie krytykował ani Rosji, ani Białorusi; Wang mówił ogólnie o politycznym rozwiązaniu konfliktu. O tym, że Pekin ma porozmawiać z Łukaszenką, pisano jedynie na podstawie źródeł dyplomatycznych.",
+   "outcomeDate": "2025-09-15",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Wang Yi Holds Talks with Polish Deputy Prime Minister and Foreign Minister Radosław Sikorski",
+     "url": "https://www.fmprc.gov.cn/eng/wjbzhd/202509/t20250916_11709490.html"
+    },
+    {
+     "title": "Spotkanie szefów dyplomacji Polski Radosława Sikorskiego i Chin Wang Yi",
+     "url": "https://www.gov.pl/web/dyplomacja/spotkanie-szefow-dyplomacji-polski-radoslawa-sikorskiego-i-chin-wang-yi"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "We wrześniu 2025 r., tuż po wtargnięciu dronów i przy zamkniętej granicy z Białorusią, Chiny od lat unikały publicznej krytyki Rosji i Białorusi, więc nikt poważnie jej nie oczekiwał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chiński komunikat z rozmów Wang Yi z Sikorskim 15 września 2025 r. nie zawiera krytyki Rosji ani Białorusi.",
+      "data": "2025-09-15",
+      "url": "https://www.fmprc.gov.cn/eng/wjbzhd/202509/t20250916_11709490.html",
+      "title": "Wang Yi Holds Talks with Polish Deputy Prime Minister and Foreign Minister Radosław Sikorski"
+     },
+     {
+      "fakt": "Według polskiego MSZ Wang Yi w odpowiedzi na zarzuty wobec Rosji stwierdził, że eskalacja konfliktu nie leży w interesie żadnej ze stron.",
+      "data": "2025-09-15",
+      "url": "https://www.gov.pl/web/dyplomacja/spotkanie-szefow-dyplomacji-polski-radoslawa-sikorskiego-i-chin-wang-yi",
+      "title": "Spotkanie szefów dyplomacji Polski Radosława Sikorskiego i Chin Wang Yi"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał chiński styl działania za kulisami; publicznie krytyka nie padła, a o nieformalnych zapowiedziach nacisku na Mińsk pisały media."
+    }
+   }
+  },
+  "pys-kroki-chin-widoczne-dopiero-po-czasie": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Jeśli Chiny podejmą jakieś kroki w sprawie Polski, stanie się to widoczne raczej dopiero po pewnym czasie, przez zmianę sytuacji na granicy, a nie w dniu wizyty.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Po wizycie szefa chińskiego MSZ w połowie września 2025 r. Polska 25 września otworzyła granicę z Białorusią, zamkniętą 12 września. Nie potwierdzono jednak, czy Chiny w ogóle podjęły jakieś kroki, więc nie da się ocenić, jak miałyby się ujawnić.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland Reopens Belarus Border As China Moves To Protect Trade Routes",
+     "url": "https://www.rferl.org/a/poland-belarus-border-reopening-china-trade-routes/33540943.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Polska zamknęła granicę z Białorusią 12 września 2025 r. i otworzyła ją 25 września; rola Chin opierała się na ocenach analityków, bez potwierdzonego konkretnego działania.",
+      "data": "2025-09-25",
+      "url": "https://www.rferl.org/a/poland-belarus-border-reopening-china-trade-routes/33540943.html",
+      "title": "Poland Reopens Belarus Border As China Moves To Protect Trade Routes"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

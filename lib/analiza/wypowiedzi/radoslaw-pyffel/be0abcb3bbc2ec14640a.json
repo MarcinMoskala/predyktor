@@ -1,0 +1,68 @@
+{
+ "sourceId": "be0abcb3bbc2ec14640a",
+ "kind": "article",
+ "person": "radoslaw-pyffel",
+ "speakerShare": 0.4,
+ "notes": "Omówienie audycji Polskiego Radia 24; duża część to tło redakcyjne.",
+ "statements": [
+  {
+   "quote": "Gdyby została zdestabilizowana Cieśnina Ormuz na długi czas, to Chińczycy bardzo tracą [...]. I wtedy bardzo wzrasta pozycja Federacji Rosyjskiej, która dostarcza 20 procent dostaw do Chin. Chiny muszą wtedy poprosić Rosję o zwiększenie tych dostaw.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli Cieśnina Ormuz będzie długo zdestabilizowana, Chiny dużo stracą, pozycja Rosji mocno wzrośnie, a Chiny będą musiały prosić ją o większe dostawy ropy.",
+   "topic": "ormuz-chiny-rosja",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "„bardzo tracą”, „muszą”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Chiny, Rosja, Ormuz"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "można sprawdzić"
+    ],
+    "termin": [
+     false,
+     "brak okna czasowego"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne"
+    ]
+   }
+  },
+  {
+   "quote": "Podejrzewam, że nadwyżkę ze sprzedaży będzie inwestować raczej w pola bitewne Ukrainy",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Dodatkowe dochody z droższej ropy Rosja przeznaczy raczej na wojnę z Ukrainą.",
+   "topic": "rosja-zyski-ropa-wojna",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„podejrzewam”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Rosja, dochody z ropy"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "trudne do zmierzenia"
+    ],
+    "termin": [
+     false,
+     "brak okna czasowego"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

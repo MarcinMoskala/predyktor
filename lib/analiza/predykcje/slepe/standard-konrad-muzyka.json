@@ -1,0 +1,3812 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "kw-td-dalszy-przyrost-ludnosci-indii",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "wjt-rosjanie-na-bialorusi-skok-wydatkow-polski",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-obawy-indii-przed-wojna",
+   "wzorzec": "chybiona",
+   "ocena": "kierunek-niezgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jb-czy-spoleczenstwa-francji-niemiec-i-polski-przestana-by",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-miedzynarodowe-osamotnienie-turcji-w-nadchodzacej-dekadzie",
+   "wzorzec": "chybiona",
+   "ocena": "kierunek-niezgodny",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "kms-nowa-dywizja-kaliningrad-numer-18": {
+   "person": "konrad-muzyka",
+   "thesis": "Nowa dywizja zmechanizowana w obwodzie kaliningradzkim będzie nosić numer 18.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Dywizja utworzona w obwodzie kaliningradzkim na bazie 79 Brygady nosi nazwę 18 Gwardyjskiej Dywizji Zmechanizowanej. Pisały o tym rosyjskie media w maju 2021 r.",
+   "outcomeDate": "2021-05-13",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "На то и дивизия: в Калининграде завершают создание нового соединения",
+     "url": "https://iz.ru/1163060/aleksei-ramm-anna-cherepanova/na-i-diviziia-v-kaliningrade-zavershaiut-sozdanie-novogo-soedineniia"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2021 r. wiadomo było, że 79 Brygada przechowuje tradycje 18 Dywizji, więc przejęcie numeru było bardzo prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjski dziennik „Izwiestia” informował o kończeniu formowania w obwodzie kaliningradzkim 18 Gwardyjskiej Dywizji Zmechanizowanej.",
+      "data": "2021-05-13",
+      "url": "https://iz.ru/1163060/aleksei-ramm-anna-cherepanova/na-i-diviziia-v-kaliningrade-zavershaiut-sozdanie-novogo-soedineniia",
+      "title": "На то и дивизия: в Калининграде завершают создание нового соединения"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor oparł się na tym, że 79 Brygada dziedziczyła tradycje 18 Dywizji, i tak też nazwano nową dywizję."
+    }
+   }
+  },
+  "kms-zapad-2021-wojska-ladowe-w-rosji": {
+   "person": "konrad-muzyka",
+   "thesis": "Oprócz sił na Białorusi w Zapad-2021 weźmie udział w samej Rosji co najmniej 15 000 żołnierzy wojsk lądowych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ćwiczenia w Rosji były znacznie większe: na samym poligonie Mulino 13 września 2021 r. ćwiczyło 20 tys. żołnierzy, a w Rosji działało co najmniej 15 poligonów.",
+   "outcomeDate": "2021-09",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Exercise Zapad 2017 versus Zapad 2021",
+     "url": "https://raport.valisluureamet.ee/2022/assets/zapad-2017-vs-zapad-2021.pdf"
+    },
+    {
+     "title": "Zapad 2021: What We Learned From Russia's Massive Military Drills",
+     "url": "https://www.themoscowtimes.com/2021/09/23/zapad-2021-what-we-learned-from-russias-massive-military-drills-a75127"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2021 r. Rosja i Białoruś zapowiadały duże ćwiczenia strategiczne, a poprzednie edycje angażowały po stronie rosyjskiej dziesiątki tysięcy ludzi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Estoński wywiad: Zapad-2017 to ok. 100 tys. żołnierzy, Zapad-2021 ok. 200 tys.; na samym poligonie Mulino w Rosji 13 września 2021 r. ćwiczyło 20 tys. żołnierzy.",
+      "data": "2022",
+      "url": "https://raport.valisluureamet.ee/2022/assets/zapad-2017-vs-zapad-2021.pdf",
+      "title": "Exercise Zapad 2017 versus Zapad 2021"
+     },
+     {
+      "fakt": "Ćwiczenia objęły co najmniej 15 poligonów w Rosji i 6 na Białorusi.",
+      "data": "2021-09-23",
+      "url": "https://www.themoscowtimes.com/2021/09/23/zapad-2021-what-we-learned-from-russias-massive-military-drills-a75127",
+      "title": "Zapad 2021: What We Learned From Russia's Massive Military Drills"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że limit 12,8 tys. dla Białorusi nie obejmuje sił ćwiczących w Rosji; tam rzeczywiście ćwiczyły duże zgrupowania."
+    }
+   }
+  },
+  "kms-rosja-dosle-jednostki-przed-faza-aktywna": {
+   "person": "konrad-muzyka",
+   "thesis": "Przed rozpoczęciem aktywnej fazy ćwiczeń 10 września 2021 r. Rosja przerzuci na Białoruś dodatkowe jednostki lądowe i lotnicze.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "28 sierpnia 2021 r. do Grodna dotarł transport z rosyjskimi wyrzutniami S-400, radarami i załogami, a 8 września w Baranowiczach wylądowały myśliwce Su-30SM. Nowe siły przybyły więc przed 10 września.",
+   "outcomeDate": "2021-09-08",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Amidst Zapad 2021 Exercise, Russia and Belarus Establish Joint Air-Defense and Air Force Training and Combat Center",
+     "url": "https://jamestown.org/program/amidst-zapad-2021-exercise-russia-and-belarus-establish-joint-air-defense-and-air-force-training-and-combat-center/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku sierpnia 2021 r. rosyjskie transporty na ćwiczenia Zapad już przyjeżdżały na Białoruś i spodziewano się kolejnych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "28 sierpnia 2021 r. do Grodna dotarł pierwszy transport z rosyjskimi radarami, wozami dowodzenia i co najmniej dwiema wyrzutniami S-400 z załogami; 8 września na lotnisku w Baranowiczach wylądowały co najmniej cztery Su-30SM.",
+      "data": "2021-09-08",
+      "url": "https://jamestown.org/program/amidst-zapad-2021-exercise-russia-and-belarus-establish-joint-air-defense-and-air-force-training-and-combat-center/",
+      "title": "Amidst Zapad 2021 Exercise, Russia and Belarus Establish Joint Air-Defense and Air Force Training and Combat Center"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-rosyjskie-wojska-powietrznodesantowe-na-bialorusi": {
+   "person": "konrad-muzyka",
+   "thesis": "Na Białoruś na ćwiczenia Zapad-2021 przybędą rosyjskie wojska powietrznodesantowe.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "We wrześniu 2021 r. rosyjscy spadochroniarze, w tym batalion z Pskowa, desantowali się na poligonie brzeskim na Białorusi.",
+   "outcomeDate": "2021-09",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Airborne operations during ´Zapad-2021´ joint strategic exercise",
+     "url": "https://afterburner.com.pl/?p=8679"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2021 r. zapowiadano wspólne ćwiczenia na Białorusi, a udział rosyjskich spadochroniarzy w Zapad był zwyczajowy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Podczas Zapad-2021 na poligonie brzeskim na Białorusi desantowało się ponad 400 rosyjskich i białoruskich spadochroniarzy, najpierw gwardyjski batalion jednostki powietrznodesantowej z Pskowa.",
+      "data": "2021-10-04",
+      "url": "https://afterburner.com.pl/?p=8679",
+      "title": "Airborne operations during ´Zapad-2021´ joint strategic exercise"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-ponad-2500-rosjan-na-bialorusi": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosja wyśle na Białoruś na ćwiczenia Zapad-2021 więcej niż 2500 żołnierzy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Oficjalnie w ćwiczeniach na Białorusi uczestniczyło około 2500 Rosjan i tę liczbę podano także po ich zakończeniu. Od 21 lipca do 20 sierpnia przyjechało 29 rosyjskich eszelonów (1285 wagonów), ale liczba żołnierzy w nich nie jest znana. Nie ma niezależnego policzenia, które potwierdzałoby lub wykluczało wyższy stan.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Last train with troops, weapons leaves Belarus for Russia after Zapad-2021 exercise",
+     "url": "https://tass.com/defense/1343821"
+    },
+    {
+     "title": "Zapad-2021 Joint Strategic Exercises of the Russian and Belarusian Armed Forces",
+     "url": "https://belzhd.info/en/military-transportation/joint-strategic-exercises-of-the-armed-forces-of-the-russian-federation-and-the-republic-of-belarus-zapad-2021/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W sierpniu 2021 r. Mińsk zapowiadał 2500 rosyjskich żołnierzy, a analitycy zwykle uważali oficjalne liczby przy rosyjskich manewrach za zaniżone.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po ćwiczeniach TASS podał, że w manewrach na Białorusi uczestniczyło około 2500 rosyjskich żołnierzy z około 12 800.",
+      "data": "2021-09-29",
+      "url": "https://tass.com/defense/1343821",
+      "title": "Last train with troops, weapons leaves Belarus for Russia after Zapad-2021 exercise"
+     },
+     {
+      "fakt": "Między 21 lipca a 20 sierpnia 2021 r. na Białoruś przybyło 29 rosyjskich eszelonów wojskowych z 1285 wagonami; liczby osób nie podano.",
+      "data": "2021-08-20",
+      "url": "https://belzhd.info/en/military-transportation/joint-strategic-exercises-of-the-armed-forces-of-the-russian-federation-and-the-republic-of-belarus-zapad-2021/",
+      "title": "Zapad-2021 Joint Strategic Exercises of the Russian and Belarusian Armed Forces"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-zapad-2021-wiekszy-niz-2013-2017": {
+   "person": "konrad-muzyka",
+   "thesis": "Zapad-2021 będzie większy niż Zapad-2013 i Zapad-2017.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Zapad-2021 miał według Rosji i estońskiego wywiadu ok. 200 tys. uczestników, wobec ok. 100 tys. w 2017 r. i ponad 90 tys. rosyjskich żołnierzy w 2013 r.",
+   "outcomeDate": "2021-09",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Exercise Zapad 2017 versus Zapad 2021",
+     "url": "https://raport.valisluureamet.ee/2022/assets/zapad-2017-vs-zapad-2021.pdf"
+    },
+    {
+     "title": "The NATO-Russia Exercise Gap… Then, Now, & 2017",
+     "url": "https://www.atlanticcouncil.org/?p=99897"
+    },
+    {
+     "title": "Is Zapad 2021 Any Different from Zapad 2017?",
+     "url": "https://icds.ee/en/is-zapad-2021-any-different-from-zapad-2017/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2021 r., po wiosennej koncentracji wojsk przy Ukrainie, spodziewano się, że Zapad-2021 będzie wyjątkowo duży.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Estoński wywiad: Zapad-2017 to ok. 100 tys. żołnierzy, Zapad-2021 ok. 200 tys.; na samym poligonie Mulino w Rosji 13 września 2021 r. ćwiczyło 20 tys. żołnierzy.",
+      "data": "2022",
+      "url": "https://raport.valisluureamet.ee/2022/assets/zapad-2017-vs-zapad-2021.pdf",
+      "title": "Exercise Zapad 2017 versus Zapad 2021"
+     },
+     {
+      "fakt": "W ćwiczeniach Zapad-2013 uczestniczyło ponad 90 tys. rosyjskich żołnierzy.",
+      "data": "2016-10-25",
+      "url": "https://www.atlanticcouncil.org/?p=99897",
+      "title": "The NATO-Russia Exercise Gap… Then, Now, & 2017"
+     },
+     {
+      "fakt": "W 2021 r. rosyjskie ministerstwo obrony podawało ok. 200 tys. uczestników Zapad-2021; w 2017 r. oficjalnie 12,7 tys., a zachodni eksperci szacowali 65–70 tys.",
+      "data": "2021-09-14",
+      "url": "https://icds.ee/en/is-zapad-2021-any-different-from-zapad-2017/",
+      "title": "Is Zapad 2021 Any Different from Zapad 2017?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-konflikt-z-nato-inne-okregi-rosji": {
+   "person": "konrad-muzyka",
+   "thesis": "W razie konfliktu z NATO Rosja zaangażowałaby jednostki z innych okręgów wojskowych, aby zapewnić sobie przewagę, zwłaszcza liczebną.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy wojny Rosji z NATO, a do takiej wojny nie doszło (stan na wrzesień 2026).",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "No imminent threat to NATO territory from Russia, Rutte says",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/no-imminent-threat-to-nato-territory-from-russia-rutte-says"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sekretarz generalny NATO mówił, że nie ma bezpośredniego zagrożenia dla terytorium NATO ze strony Rosji, a ewentualny ruch przeciw państwu Sojuszu poprzedziłyby widoczne przygotowania; wojny NATO–Rosja nie ma.",
+      "data": "2026-09-30",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/no-imminent-threat-to-nato-territory-from-russia-rutte-says",
+      "title": "No imminent threat to NATO territory from Russia, Rutte says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-rosja-przerzut-wojsk-koleja": {
+   "person": "konrad-muzyka",
+   "thesis": "Przy przerzucie wojsk zmechanizowanych i pancernych Rosja będzie polegać na transporcie kolejowym (według roboczego streszczenia, bez potwierdzenia w przytoczonym fragmencie).",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Przytoczony fragment źródła to sama strona tytułowa analizy o ćwiczeniach Zapad-2021 i nie zawiera żadnej zapowiedzi o transporcie kolejowym, więc nie wiadomo, co i w jakich okolicznościach przewidywano. Dla porównania: w styczniu 2022 r. Rosja przewoziła czołgi i wozy bojowe na Białoruś głównie koleją.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian equipment flows into Belarus - DFRLab",
+     "url": "https://dfrlab.org/2022/01/27/russian-equipment-flows-into-belarus/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W styczniu 2022 r. rosyjskie czołgi i wozy bojowe docierały na Białoruś głównie koleją.",
+      "data": "2022-01-27",
+      "url": "https://dfrlab.org/2022/01/27/russian-equipment-flows-into-belarus/",
+      "title": "Russian equipment flows into Belarus - DFRLab"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-bialoruskie-wojska-tylko-pod-rosja": {
+   "person": "konrad-muzyka",
+   "thesis": "Białoruskie wojska lądowe (poza ewentualnie częścią sił specjalnych) nie będą prowadzić samodzielnych operacji i w konflikcie będą walczyć tylko jako część większego zgrupowania dowodzonego przez Rosję.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Teza mówi o tym, jak białoruskie wojska walczyłyby w konflikcie z NATO. Do takiego konfliktu nie doszło, a Białoruś nie wysłała swoich żołnierzy do walki w Ukrainie, więc nie ma czego sprawdzić.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Lukashenko says Belarus will not be dragged into Ukraine war, but will defend itself with Russia",
+     "url": "https://www.thestar.com.my/news/world/2026/05/22/lukashenko-says-belarus-will-not-be-dragged-into-ukraine-war-but-will-defend-itself-with-russia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2021 r. białoruska armia była ściśle zintegrowana z rosyjską i nie uchodziła za zdolną do samodzielnych operacji przeciw NATO.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Łukaszenka w maju 2026 r. zapewniał, że Białoruś nie da się wciągnąć w wojnę w Ukrainie, a będzie bronić się wspólnie z Rosją w razie ataku.",
+      "data": "2026-05",
+      "url": "https://www.thestar.com.my/news/world/2026/05/22/lukashenko-says-belarus-will-not-be-dragged-into-ukraine-war-but-will-defend-itself-with-russia",
+      "title": "Lukashenko says Belarus will not be dragged into Ukraine war, but will defend itself with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-bialoruskie-jednostki-pod-rosyjskim-dowodztwem": {
+   "person": "konrad-muzyka",
+   "thesis": "W czasie konfliktu wszystkie białoruskie jednostki będą podporządkowane rosyjskiemu Zachodniemu Połączonemu Dowództwu Strategicznemu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest udział Białorusi w wojnie. Do maja 2026 jej wojska nie weszły do walk i nie widać było przygotowań do lądowej inwazji na Ukrainę.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "ISW: a Belarus ground invasion is very unlikely, but Russia may use Belarusian airspace to hit western Ukraine",
+     "url": "https://euromaidanpress.com/2026/05/27/isw-a-belarus-ground-invasion-is-very-unlikely-but-russia-may-use-belarusian-airspace-to-hit-western-ukraine/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "ISW oceniał, że Białoruś bardzo mało prawdopodobnie przeprowadzi lądową inwazję na Ukrainę i że nie widać koncentracji wojsk potrzebnej do takiej operacji.",
+      "data": "2026-05-27",
+      "url": "https://euromaidanpress.com/2026/05/27/isw-a-belarus-ground-invasion-is-very-unlikely-but-russia-may-use-belarusian-airspace-to-hit-western-ukraine/",
+      "title": "ISW: a Belarus ground invasion is very unlikely, but Russia may use Belarusian airspace to hit western Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-integracja-wojskowa-rosji-bialorusi-przyspieszy": {
+   "person": "konrad-muzyka",
+   "thesis": "Integracja wojskowa Rosji i Białorusi, już bardzo zaawansowana, przyspieszy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2022 r. oba państwa ogłosiły wspólne regionalne zgrupowanie wojsk i na Białoruś przybyli Rosjanie, w 2023 r. Rosja przeniosła tam część taktycznej broni jądrowej, a 6 grudnia 2024 r. podpisano traktat o gwarancjach bezpieczeństwa.",
+   "outcomeDate": "2024-12-06",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Lukashenko announces deployment of 'regional grouping' combining Russian and Belarusian forces",
+     "url": "https://meduza.io/en/news/2022/10/10/lukashenko-announces-deployment-of-regional-grouping-combining-russian-and-belarusian-forces"
+    },
+    {
+     "title": "Russian Weapons Transfer Said Complete",
+     "url": "https://www.armscontrol.org/act/2024-01/news-briefs/russian-weapons-transfer-said-complete"
+    },
+    {
+     "title": "Putin signs security treaty with Belarus including possible use of nuclear weapons",
+     "url": "https://www.euronews.com/2024/12/07/putin-signs-security-treaty-with-belarus-including-possible-use-of-nuclear-weapons"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2021 r., po kryzysie białoruskim z 2020 r. i ćwiczeniach Zapad-2021, Mińsk był mocno uzależniony od Moskwy i powszechnie spodziewano się dalszego zbliżenia wojskowego.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "10 października 2022 r. Łukaszenka ogłosił utworzenie wspólnego regionalnego zgrupowania wojsk Rosji i Białorusi.",
+      "data": "2022-10-10",
+      "url": "https://meduza.io/en/news/2022/10/10/lukashenko-announces-deployment-of-regional-grouping-combining-russian-and-belarusian-forces",
+      "title": "Lukashenko announces deployment of 'regional grouping' combining Russian and Belarusian forces"
+     },
+     {
+      "fakt": "Łukaszenka poinformował, że w październiku 2023 r. Rosja zakończyła przenoszenie części taktycznej broni jądrowej na Białoruś.",
+      "data": "2023-12-25",
+      "url": "https://www.armscontrol.org/act/2024-01/news-briefs/russian-weapons-transfer-said-complete",
+      "title": "Russian Weapons Transfer Said Complete"
+     },
+     {
+      "fakt": "6 grudnia 2024 r. w Mińsku podpisano traktat o gwarancjach bezpieczeństwa obejmujący możliwe użycie rosyjskiej broni jądrowej.",
+      "data": "2024-12-06",
+      "url": "https://www.euronews.com/2024/12/07/putin-signs-security-treaty-with-belarus-including-possible-use-of-nuclear-weapons",
+      "title": "Putin signs security treaty with Belarus including possible use of nuclear weapons"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-rosja-dostep-do-terytorium-bialorusi": {
+   "person": "konrad-muzyka",
+   "thesis": "W czasie kryzysu lub wojny Rosja i tak miałaby dostęp do terytorium Białorusi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "24 lutego 2022 r., dwa miesiące po prognozie, rosyjskie wojska zaatakowały Ukrainę m.in. z terytorium Białorusi.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin shatters peace in Europe as Russia invades Ukraine",
+     "url": "https://www.aljazeera.com/news/2022/2/24/russia-putin-shatters-peace-europe-ukraine-invasion"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2021 r. Rosja koncentrowała wojska wokół Ukrainy, a Łukaszenka po 2020 r. był silnie zależny od Moskwy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjskie wojska zaatakowały Ukrainę z kilku kierunków, w tym z Białorusi.",
+      "data": "2022-02-24",
+      "url": "https://www.aljazeera.com/news/2022/2/24/russia-putin-shatters-peace-europe-ukraine-invasion",
+      "title": "Putin shatters peace in Europe as Russia invades Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał pogłębiającą się integrację wojskową obu państw, a inwazja z Białorusi to potwierdziła."
+    }
+   }
+  },
+  "kms-slabe-szanse-normalizacji-rosja-nato": {
+   "person": "konrad-muzyka",
+   "thesis": "Stosunki Rosji z NATO mają w krótkim terminie niewielkie szanse na normalizację.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po inwazji Rosji na Ukrainę w lutym 2022 r. stosunki się załamały: 29 czerwca 2022 r. NATO w nowej koncepcji strategicznej uznało Rosję za najpoważniejsze i bezpośrednie zagrożenie.",
+   "outcomeDate": "2022-06-29",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "NATO leaders approve new Strategic Concept",
+     "url": "https://www.nato.int/en/news-and-events/articles/news/2022/06/29/nato-leaders-approve-new-strategic-concept"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2021 r. Rosja przedstawiała NATO żądania gwarancji bezpieczeństwa przy koncentracji wojsk wokół Ukrainy; szybka normalizacja wydawała się bardzo mało realna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Nowa koncepcja strategiczna NATO określiła Rosję jako najpoważniejsze i bezpośrednie zagrożenie dla bezpieczeństwa sojuszników.",
+      "data": "2022-06-29",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2022/06/29/nato-leaders-approve-new-strategic-concept",
+      "title": "NATO leaders approve new Strategic Concept"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-rosja-bedzie-bronic-interesow-na-bialorusi": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosja będzie bronić swoich interesów polityczno-wojskowych na Białorusi, w razie potrzeby także wysyłając tam wojska.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od stycznia 2022 roku Rosja przerzuciła na Białoruś wojska na manewry, z których w lutym ruszyła inwazja na Ukrainę, a później rozmieściła tam kolejne siły i uzbrojenie; w grudniu 2025 roku na dyżur weszły tam rakiety Oriesznik.",
+   "outcomeDate": "2022-01-19",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "‘Allied Resolve’ begins: Troops spotted near the border with Ukraine as Russian forces arrive in Belarus for joint military drills",
+     "url": "https://meduza.io/en/feature/2022/01/19/allied-resolve-begins"
+    },
+    {
+     "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions",
+     "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2021 roku Rosja po kryzysie 2020 roku mocno wspierała Łukaszenkę, a wspólne manewry i integracja wojskowa postępowały; obrona jej interesów na Białorusi uchodziła za niemal pewną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjskie wojska zaczęły przybywać na Białoruś na manewry „Związkowa stanowczość 2022”, wraz z myśliwcami Su-35 i systemami S-400.",
+      "data": "2022-01-19",
+      "url": "https://meduza.io/en/feature/2022/01/19/allied-resolve-begins",
+      "title": "‘Allied Resolve’ begins: Troops spotted near the border with Ukraine as Russian forces arrive in Belarus for joint military drills"
+     },
+     {
+      "fakt": "Rosja pokazała systemy rakietowe Oriesznik rozmieszczone na Białorusi i pełniące dyżur bojowy.",
+      "data": "2025-12-31",
+      "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions",
+      "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-nato-przewaga-powietrzna-w-wojnie": {
+   "person": "konrad-muzyka",
+   "thesis": "W wojnie z Rosją NATO miałoby przewagę w powietrzu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy przebiegu wojny NATO z Rosją, a taka wojna nie wybuchła (stan na wrzesień 2026).",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "No imminent threat to NATO territory from Russia, Rutte says",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/no-imminent-threat-to-nato-territory-from-russia-rutte-says"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sekretarz generalny NATO mówił, że nie ma bezpośredniego zagrożenia dla terytorium NATO ze strony Rosji, a ewentualny ruch przeciw państwu Sojuszu poprzedziłyby widoczne przygotowania; wojny NATO–Rosja nie ma.",
+      "data": "2026-09-30",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/no-imminent-threat-to-nato-territory-from-russia-rutte-says",
+      "title": "No imminent threat to NATO territory from Russia, Rutte says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-bialoruskie-wsparcie-logistyczne-dla-rosji": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosyjskie siły przeznaczone do działań na zachodnim kierunku będą mogły liczyć na pełne wsparcie logistyczne z Białorusi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od lutego 2022 Białoruś udostępniła Rosji lotniska, koleje i szpitale, a obwód homelski służył za zaplecze inwazji na Ukrainę.",
+   "outcomeDate": "2022",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarusian involvement in the Russo-Ukrainian war (2022–present)",
+     "url": "https://en.wikipedia.org/wiki/Belarusian_involvement_in_the_Russian_invasion_of_Ukraine"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2021, po ćwiczeniach Zapad i kryzysie granicznym, Mińsk był silnie uzależniony od Moskwy i powszechnie uznawany za jej zaplecze wojskowe.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Białoruś przewoziła koleją rosyjskie transporty wojskowe, leczyła rannych w szpitalach obwodu homelskiego i udostępniła Rosji lotniska wojskowe.",
+      "data": "2022",
+      "url": "https://en.wikipedia.org/wiki/Belarusian_involvement_in_the_Russian_invasion_of_Ukraine",
+      "title": "Belarusian involvement in the Russo-Ukrainian war (2022–present)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na głęboką integrację wojskową obu państw, co potwierdziła rola Białorusi w 2022 roku."
+    }
+   }
+  },
+  "kms-zapad-2021-znacznie-wiekszy-niz-2017": {
+   "person": "konrad-muzyka",
+   "thesis": "Ćwiczenia Zapad-2021 będą znacznie większe niż Zapad-2017.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Zapad-2021 (10–16 września 2021 r.) był wyraźnie większy: estoński wywiad ocenił go na około 200 tys. żołnierzy wobec około 100 tys. w 2017 r. Rosja podawała dla 2021 r. około 200 tys. żołnierzy.",
+   "outcomeDate": "2021-09",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Exercise Zapad 2017 versus Zapad 2021",
+     "url": "https://raport.valisluureamet.ee/2022/en/russian-armed-forces/zapad-2017-vs-zapad-2021/"
+    },
+    {
+     "title": "Is Zapad 2021 Any Different from Zapad 2017?",
+     "url": "https://icds.ee/en/is-zapad-2021-any-different-from-zapad-2017/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W lipcu 2021 r., po wiosennej koncentracji wojsk i przy zaostrzonych stosunkach Białorusi z Zachodem, powszechnie spodziewano się dużych ćwiczeń, większych niż cztery lata wcześniej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Estoński wywiad: Zapad-2017 objął około 100 tys. żołnierzy, a Zapad-2021 około 200 tys.",
+      "data": "2022-02-15",
+      "url": "https://raport.valisluureamet.ee/2022/en/russian-armed-forces/zapad-2017-vs-zapad-2021/",
+      "title": "Exercise Zapad 2017 versus Zapad 2021"
+     },
+     {
+      "fakt": "Oficjalnie dla Zapad-2017 podawano do 12,7 tys. żołnierzy, a dla Zapad-2021 około 200 tys.; zachodni eksperci szacowali 2017 r. na 65–70 tys.",
+      "data": "2021-09-14",
+      "url": "https://icds.ee/en/is-zapad-2021-any-different-from-zapad-2017/",
+      "title": "Is Zapad 2021 Any Different from Zapad 2017?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na jednostki zgromadzone na Pogonowie i już przerzucone na Białoruś; skala okazała się większa, ale o niej decydowały też działania na innych poligonach."
+    }
+   }
+  },
+  "kms-kolejne-pododdzialy-15-pulku-na-bialorusi": {
+   "person": "konrad-muzyka",
+   "thesis": "W ciągu najbliższego półtora miesiąca na Białoruś przybędą kolejne pojazdy i pododdziały rosyjskiego 15. pułku zmechanizowanego i 4. Dywizji Pancernej.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Pod koniec lipca 2021 r. z 4. Dywizji Pancernej widziano tylko batalion logistyczny, a zestawienie sił przed ćwiczeniami Zapad-2021 wymienia na Białorusi także elementy jej pułku artylerii i co najmniej jedną batalionową grupę bojową. Dla 15. pułku w tym samym zestawieniu widnieją nadal siły wielkości kompanii, czyli tyle, ile na początku, więc ta część zapowiedzi nie ma potwierdzenia.",
+   "outcomeDate": "2021-09",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Zapad-2021 Strategic-Operational exercise – part 3 (First deployments into Belarus) - Rochan Consulting : Rochan Consulting",
+     "url": "https://rochan-consulting.com/zapad-2021-strategic-operational-exercise-part-3/"
+    },
+    {
+     "title": "Zapad-2021 Strategic-Operational exercise – ORBAT - Rochan Consulting : Rochan Consulting",
+     "url": "https://rochan-consulting.com/zapad-2021-strategic-operational-exercise-orbat/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec lipca 2021 r. na Białoruś dopiero zaczynały docierać rosyjskie pododdziały, a do ćwiczeń zostało 50 dni, więc kolejne transporty były niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pod koniec lipca 2021 r. na Białoruś dotarły pierwsze siły 15. pułku (około kompanii pojazdów) i batalion logistyczny przypisywany 4. Dywizji Pancernej.",
+      "data": "2021",
+      "url": "https://rochan-consulting.com/zapad-2021-strategic-operational-exercise-part-3/",
+      "title": "Zapad-2021 Strategic-Operational exercise – part 3 (First deployments into Belarus) - Rochan Consulting : Rochan Consulting"
+     },
+     {
+      "fakt": "Zestawienie sił na Zapad-2021 wymienia w Baranowiczach batalion logistyczny, elementy 275. pułku artylerii i co najmniej jedną batalionową grupę taktyczną 4. Dywizji Pancernej, a z 15. pułku element wielkości kompanii w Brześciu.",
+      "data": "2021",
+      "url": "https://rochan-consulting.com/zapad-2021-strategic-operational-exercise-orbat/",
+      "title": "Zapad-2021 Strategic-Operational exercise – ORBAT - Rochan Consulting : Rochan Consulting"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-pogonowo-zapad-dwa-okregi-wojskowe": {
+   "person": "konrad-muzyka",
+   "thesis": "Jeśli poligon Pogonowo jest wzmacniany siłami z Południowego Okręgu Wojskowego, Zapad-2021 będzie ćwiczeniami dwóch okręgów wojskowych.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zależała od przypuszczenia, że na poligon Pogonowo trafiają siły z Południowego Okręgu Wojskowego, a tego nie udało się potwierdzić. Według analizy OSW Południowy Okręg prowadził ćwiczenia równoległe i nie był wymieniany jako bezpośredni uczestnik Zapadu-2021, w którym brały udział też siły Centralnego Okręgu i Floty Północnej.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "The Zapad-2021 exercises. Russian strategy in practice",
+     "url": "https://osw.waw.pl/en/publikacje/osw-commentary/2021-09-03/zapad-2021-exercises-russian-strategy-practice"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Głównym organizatorem był Zachodni Okręg, uczestniczyły też siły Centralnego Okręgu i Floty Północnej; Południowy Okręg prowadził ćwiczenia równoległe od 9 sierpnia.",
+      "data": "2021-09-03",
+      "url": "https://osw.waw.pl/en/publikacje/osw-commentary/2021-09-03/zapad-2021-exercises-russian-strategy-practice",
+      "title": "The Zapad-2021 exercises. Russian strategy in practice"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-wiecej-btg-na-kierunku-orlowsko-woroneskim": {
+   "person": "konrad-muzyka",
+   "thesis": "W ciągu kilku dni liczba rosyjskich batalionowych grup taktycznych na kierunku orłowsko-woroneskim (w związku z nowym sprzętem w Wałujkach) na pewno wzrośnie.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W grudniu 2021 r. rosyjskie siły w rejonie Wałujek rosły: 9 grudnia widać było obóz z namiotami i pojazdami w miejscu w październiku w większości pustym, 20 grudnia nową jednostkę, a 24 grudnia więcej pojazdów niż 5 grudnia. Otwarte źródła nie pozwalają jednak policzyć grup batalionowych w kilka dni po 26 listopada.",
+   "outcomeDate": "2021-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia continues to expand military presence near Ukraine border",
+     "url": "https://dfrlab.org/2021/12/17/russia-continues-to-expand-military-presence-near-ukraine-border/"
+    },
+    {
+     "title": "Satellite images track new Russian military deployments near Ukraine",
+     "url": "https://www.defensenews.com/flashpoints/2021/12/27/satellite-images-track-new-russian-military-deployments-near-ukraine/"
+    },
+    {
+     "title": "Russian Troop Concentration Near Ukraine: End-of-Year Update",
+     "url": "https://citeam.org/ru-military-build-up-near-ukraine.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec listopada 2021 r. Rosja wyraźnie gromadziła wojska przy granicy z Ukrainą i oczekiwano dalszych transportów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zdjęcie radarowe z 9 grudnia 2021 r. pokazało w obozie pod Wałujkami umiarkowaną liczbę namiotów i pojazdów; 9 października teren był w większości pusty.",
+      "data": "2021-12-17",
+      "url": "https://dfrlab.org/2021/12/17/russia-continues-to-expand-military-presence-near-ukraine-border/",
+      "title": "Russia continues to expand military presence near Ukraine border"
+     },
+     {
+      "fakt": "Zdjęcie satelitarne z 20 grudnia 2021 r. pokazało w pobliżu Wałujek nową jednostkę, prawdopodobnie o sile grupy batalionowej.",
+      "data": "2021-12-20",
+      "url": "https://www.defensenews.com/flashpoints/2021/12/27/satellite-images-track-new-russian-military-deployments-near-ukraine/",
+      "title": "Satellite images track new Russian military deployments near Ukraine"
+     },
+     {
+      "fakt": "Na placu postojowym na północ od Wałujek 24 grudnia 2021 r. było więcej pojazdów niż 5 grudnia.",
+      "data": "2021-12-24",
+      "url": "https://citeam.org/ru-military-build-up-near-ukraine.html",
+      "title": "Russian Troop Concentration Near Ukraine: End-of-Year Update"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na nowy sprzęt przerzucany do Wałujek, a zdjęcia satelitarne pokazały tam w grudniu przyrost sprzętu i nową jednostkę."
+    }
+   }
+  },
+  "kms-rosyjskie-zgrupowania-do-szybkich-operacji": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosja stworzy w wybranych kierunkach zgrupowania, które docelowo będą zdolne do prowadzenia operacji o wysokim tempie przeciwko Ukrainie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W połowie lutego 2022 r. Rosja miała przy granicach Ukrainy i na Białorusi ponad 100 tys. żołnierzy, otaczających ją z trzech stron, a 24 lutego 2022 r. ruszyła z inwazją na frontach północnym, wschodnim i południowym.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia-Ukraine standoff: What you need to know now",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-standoff-what-you-need-to-know-now"
+    },
+    {
+     "title": "Russo-Ukrainian war (2022–present)",
+     "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2021 r. amerykański wywiad i media informowały już o koncentracji rosyjskich wojsk przy Ukrainie; spierano się głównie o to, czy Rosja rzeczywiście zaatakuje, czy tylko wywiera presję.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja zgromadziła przy granicach Ukrainy i na Białorusi znacznie ponad 100 tys. żołnierzy, rozmieszczonych z północy, wschodu i południa.",
+      "data": "2022-02-14",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-standoff-what-you-need-to-know-now",
+      "title": "Russia-Ukraine standoff: What you need to know now"
+     },
+     {
+      "fakt": "24 lutego 2022 r. Rosja rozpoczęła inwazję, atakując z północy (Kijów, Czernihów, Sumy), wschodu (Charków, Donbas) i południa (Chersoń, Mariupol).",
+      "data": "2022-02-24",
+      "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine",
+      "title": "Russo-Ukrainian war (2022–present)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor oparł wniosek na rosnącej obecności wojsk przy Ukrainie bez oznak wstrzymania przerzutu; przerzut rzeczywiście trwał aż do inwazji."
+    }
+   }
+  },
+  "kms-rozmieszczanie-sil-przy-ukrainie-nie-ustanie": {
+   "person": "konrad-muzyka",
+   "thesis": "Rozmieszczanie rosyjskich sił w pobliżu Ukrainy nie ustanie w najbliższym czasie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Koncentracja trwała przez kolejne tygodnie: w styczniu 2022 r. Rosja przerzucała wojska m.in. na Białoruś, a na początku lutego miała 83 batalionowe grupy taktyczne i 14 w drodze. 24 lutego zaczęła inwazję.",
+   "outcomeDate": "2022-02",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian Military Buildup Along the Ukrainian Border",
+     "url": "https://www.everycrsreport.com/reports/IN11806.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec listopada 2021 r. USA ostrzegały przed możliwą inwazją, a transporty rosyjskich wojsk ku Ukrainie trwały; dalsza koncentracja była powszechnie oczekiwana.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja kontynuowała rozbudowę sił od końca grudnia 2021 r., w styczniu 2022 r. przerzucała wojska na Białoruś, a 5 lutego miała 83 batalionowe grupy taktyczne i 14 w drodze.",
+      "data": "2022-02-07",
+      "url": "https://www.everycrsreport.com/reports/IN11806.html",
+      "title": "Russian Military Buildup Along the Ukrainian Border"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał codzienne transporty i cel budowy zgrupowań uderzeniowych; koncentracja trwała i skończyła się inwazją."
+    }
+   }
+  },
+  "kms-rosja-nie-wejdzie-teraz-na-bialorus": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosja w czasie obecnego kryzysu (sierpień 2020) nie wkroczy swoimi siłami zbrojnymi na Białoruś.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja nie wprowadziła wojsk, by interweniować w białoruskim kryzysie. 27 sierpnia 2020 r. Putin ogłosił utworzenie rezerwy funkcjonariuszy na potrzeby Białorusi, ale nie została ona użyta i po spotkaniu z Łukaszenką 14 września ją wycofano. Tego samego dnia na Białoruś przybyli rosyjscy żołnierze, lecz na zaplanowane 10-dniowe ćwiczenia.",
+   "outcomeDate": "2020-09-15",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia Withdraws Security 'Reserve' From Belarus Border",
+     "url": "https://www.themoscowtimes.com/2020/09/15/russia-withdraws-security-reserve-from-belarus-border-a71442/pdf"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2020 r. po sfałszowanych wyborach trwały masowe protesty, pojawiały się doniesienia o ruchach Rosgwardii. Większość ekspertów uważała otwartą interwencję wojskową Rosji za mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja wycofała utworzoną 27 sierpnia rezerwę funkcjonariuszy, która miała być gotowa do wejścia na Białoruś; na Białoruś przybyli rosyjscy żołnierze na 10-dniowe ćwiczenia „Słowiańskie Braterstwo 2020”.",
+      "data": "2020-09-15",
+      "url": "https://www.themoscowtimes.com/2020/09/15/russia-withdraws-security-reserve-from-belarus-border-a71442/pdf",
+      "title": "Russia Withdraws Security 'Reserve' From Belarus Border"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na koszty interwencji i sprawność białoruskich służb; reżim opanował protesty własnymi siłami i rosyjska rezerwa nie była potrzebna."
+    }
+   }
+  },
+  "kms-koszty-wyslania-rosyjskich-wojsk-na-bialorus": {
+   "person": "konrad-muzyka",
+   "thesis": "Wysłanie rosyjskich wojsk bojowych na Białoruś w czasie kryzysu politycznego zraziłoby dużą część społeczeństwa, przyniosło nowe sankcje i zmusiło Rosję do utrzymywania białoruskiej gospodarki.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem była rosyjska interwencja zbrojna w białoruskim kryzysie z 2020 roku. Rosja przygotowała odwód, ale we wrześniu 2020 go wycofała i do interwencji nie doszło.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Russia Withdraws Security \"Reserve\" From Belarus Border",
+     "url": "https://www.themoscowtimes.com/2020/09/15/russia-withdraws-security-reserve-from-belarus-border-a71442/pdf"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja wycofała odwód sił porządkowych, który miał być gotów interweniować na Białorusi po wyborach z 2020 roku; do interwencji nie doszło.",
+      "data": "2020-09-15",
+      "url": "https://www.themoscowtimes.com/2020/09/15/russia-withdraws-security-reserve-from-belarus-border-a71442/pdf",
+      "title": "Russia Withdraws Security \"Reserve\" From Belarus Border"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-scenariusz-krymski-sie-nie-powtorzy": {
+   "person": "konrad-muzyka",
+   "thesis": "Scenariusz krymski nie powtórzy się ani na Białorusi, ani w państwach bałtyckich, ani nigdzie indziej.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Na Białorusi Rosja nie przeprowadziła operacji jak na Krymie: utworzony w sierpniu 2020 r. odwód policyjny wycofano we wrześniu. Państw bałtyckich do czerwca 2026 r. nie zaatakowała; pełnoskalowa wojna z Ukrainą od 2022 r. miała inny przebieg niż zajęcie Krymu. Teza nie ma jednak terminu.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia Withdraws Security 'Reserve' From Belarus Border",
+     "url": "https://www.themoscowtimes.com/2020/09/15/russia-withdraws-security-reserve-from-belarus-border-a71442"
+    },
+    {
+     "title": "Baltic states fear Ukraine war spillover after drone incursions",
+     "url": "https://www.aljazeera.com/news/longform/2026/6/10/baltic-states-fear-russia-ukraine-war-spillover-after-drone-incursions"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2020 r., w czasie protestów na Białorusi, część analityków obawiała się rosyjskiej interwencji, ale powtórkę scenariusza krymskiego uważano za mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "14–15 września 2020 r. Rosja wycofała odwód sił porządkowych utworzony na wypadek eskalacji na Białorusi.",
+      "data": "2020-09-15",
+      "url": "https://www.themoscowtimes.com/2020/09/15/russia-withdraws-security-reserve-from-belarus-border-a71442",
+      "title": "Russia Withdraws Security 'Reserve' From Belarus Border"
+     },
+     {
+      "fakt": "W czerwcu 2026 r. w państwach bałtyckich notowano naruszenia przestrzeni powietrznej i incydenty z dronami, ale nie atak ani zajęcie terytorium.",
+      "data": "2026-06-10",
+      "url": "https://www.aljazeera.com/news/longform/2026/6/10/baltic-states-fear-russia-ukraine-war-spillover-after-drone-incursions",
+      "title": "Baltic states fear Ukraine war spillover after drone incursions"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał brak przygotowań i koszty operacji na Białorusi, co potwierdził brak interwencji, choć koszty nie powstrzymały Rosji przed inwazją na Ukrainę w 2022 r."
+    }
+   }
+  },
+  "kms-interwencja-na-bialorusi-tylko-w-ostatecznosci": {
+   "person": "konrad-muzyka",
+   "thesis": "Dopóki Rosja może politycznie wpływać na sytuację na Białorusi, nie dokona tam zbrojnej interwencji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja w 2020 r. utworzyła na prośbę Łukaszenki rezerwę siłową, ale jej nie użyła i 14 września ogłosiła jej wycofanie. Zbrojnej interwencji na Białorusi nie było, a Moskwa utrzymała wpływ polityczny na Mińsk.",
+   "outcomeDate": "2020-09-15",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Russia Withdraws Security 'Reserve' From Belarus Border",
+     "url": "https://www.themoscowtimes.com/2020/09/15/russia-withdraws-security-reserve-from-belarus-border-a71442/pdf"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2020 r. trwały masowe protesty; otwartą rosyjską interwencję większość analityków uważała za mało prawdopodobną, choć jej nie wykluczano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja wycofała rezerwę siłową przygotowaną na wypadek eskalacji na Białorusi, po uzgodnieniu Putina i Łukaszenki.",
+      "data": "2020-09-15",
+      "url": "https://www.themoscowtimes.com/2020/09/15/russia-withdraws-security-reserve-from-belarus-border-a71442/pdf",
+      "title": "Russia Withdraws Security 'Reserve' From Belarus Border"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał koszty interwencji i dostępne środki polityczne; Rosja faktycznie poprzestała na wsparciu i gotowości rezerwy."
+    }
+   }
+  },
+  "kms-bialorusini-nie-powitaja-rosyjskich-wojsk": {
+   "person": "konrad-muzyka",
+   "thesis": "W razie rosyjskiej interwencji w białoruskim kryzysie Białorusini raczej nie powitają rosyjskich wojsk kwiatami.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem była rosyjska interwencja zbrojna w kryzysie z 2020 roku. Odwód przygotowany przez Rosję wycofano we wrześniu 2020 i interwencji nie było.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Russia Withdraws Security \"Reserve\" From Belarus Border",
+     "url": "https://www.themoscowtimes.com/2020/09/15/russia-withdraws-security-reserve-from-belarus-border-a71442/pdf"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja wycofała odwód sił porządkowych, który miał być gotów interweniować na Białorusi po wyborach z 2020 roku; do interwencji nie doszło.",
+      "data": "2020-09-15",
+      "url": "https://www.themoscowtimes.com/2020/09/15/russia-withdraws-security-reserve-from-belarus-border-a71442/pdf",
+      "title": "Russia Withdraws Security \"Reserve\" From Belarus Border"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-jesienia-2021-inwazja-malo-prawdopodobna": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosyjska inwazja na Ukrainę jest obecnie (jesienią 2021) mało prawdopodobna, a bieżące ruchy wojsk nie są związane z Ukrainą.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Jesienią 2021 inwazji nie było, ale nastąpiła 24 lutego 2022, niecałe cztery miesiące później. Sprzęt zgromadzony pod Jelnią, głównie 41. Armii, w lutym 2022 przesunięto na południe, bliżej Ukrainy.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia accelerates movement of military hardware toward Ukraine, satellite images show",
+     "url": "https://whdh.com/news/russia-accelerates-movement-of-military-hardware-toward-ukraine-satellite-images-show/"
+    },
+    {
+     "title": "Prelude to the 2022 Russian invasion of Ukraine",
+     "url": "https://en.wikipedia.org/wiki/Prelude_to_the_Russian_invasion_of_Ukraine"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec października 2021 media donosiły o nowej koncentracji wojsk rosyjskich, lecz większość obserwatorów nie spodziewała się inwazji w najbliższych tygodniach.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sprzęt zgromadzony pod Jelnią pod koniec 2021 roku, w dużej części 41. Armii, w większości opuścił bazę do 6 lutego 2022 i był widziany w obwodzie briańskim, bliżej Ukrainy.",
+      "data": "2022-02-07",
+      "url": "https://whdh.com/news/russia-accelerates-movement-of-military-hardware-toward-ukraine-satellite-images-show/",
+      "title": "Russia accelerates movement of military hardware toward Ukraine, satellite images show"
+     },
+     {
+      "fakt": "Rosja rozpoczęła pełnoskalową inwazję na Ukrainę 24 lutego 2022.",
+      "data": "2022-02-24",
+      "url": "https://en.wikipedia.org/wiki/Prelude_to_the_Russian_invasion_of_Ukraine",
+      "title": "Prelude to the 2022 Russian invasion of Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał ruchy wojsk za niezwiązane z Ukrainą, a część tych sił przesunięto potem w jej stronę przed inwazją."
+    }
+   }
+  },
+  "kms-zapad-2021-w-sierpniu-lub-wrzesniu": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosja i Białoruś przeprowadzą w sierpniu lub wrześniu 2021 r. wspólne ćwiczenia strategiczno-operacyjne Zapad-21.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ćwiczenia Zapad-2021 odbyły się we wrześniu 2021 r., oficjalnie od 10 do 16 września.",
+   "outcomeDate": "2021-09-16",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Amidst Zapad 2021 Exercise, Russia and Belarus Establish Joint Air-Defense and Air Force Training and Combat Center",
+     "url": "https://jamestown.org/amidst-zapad-2021-exercise-russia-and-belarus-establish-joint-air-defense-and-air-force-training-and-combat-center/"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "Zapad to ćwiczenia organizowane co cztery lata według ustalonego harmonogramu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ćwiczenia Zapad-2021 trwały oficjalnie od 10 do 16 września 2021 r.",
+      "data": "2021-09-20",
+      "url": "https://jamestown.org/amidst-zapad-2021-exercise-russia-and-belarus-establish-joint-air-defense-and-air-force-training-and-combat-center/",
+      "title": "Amidst Zapad 2021 Exercise, Russia and Belarus Establish Joint Air-Defense and Air Force Training and Combat Center"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał czteroletni cykl ćwiczeń, który się potwierdził."
+    }
+   }
+  },
+  "kms-zapad-2021-udzial-innych-okregow": {
+   "person": "konrad-muzyka",
+   "thesis": "W ćwiczeniach Zapad-21 będą uczestniczyć także inne rosyjskie okręgi wojskowe.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W Zapad-2021 oprócz Zachodniego Okręgu Wojskowego uczestniczyły siły Centralnego Okręgu (41. Armia) oraz Floty Północnej, która ma status okręgu wojskowego.",
+   "outcomeDate": "2021-09",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "The Zapad-2021 exercises. Russian strategy in practice",
+     "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2021-09-03/zapad-2021-exercises-russian-strategy-practice"
+    },
+    {
+     "title": "Морские пехотинцы отработали высадку десанта на учении \"Запад-2021\"",
+     "url": "https://www.interfax.ru/russia/789814"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2020 r. było powszechnie wiadomo, że w dużych ćwiczeniach strategicznych Rosji biorą udział także siły spoza okręgu gospodarza.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Przed Zapad-2021 OSW wymieniał wśród uczestników jednostki 41. Armii Centralnego Okręgu Wojskowego i pisał o udziale Floty Północnej.",
+      "data": "2021-09-03",
+      "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2021-09-03/zapad-2021-exercises-russian-strategy-practice",
+      "title": "The Zapad-2021 exercises. Russian strategy in practice"
+     },
+     {
+      "fakt": "12 września 2021 r. piechota morska Floty Północnej ćwiczyła desant w obwodzie kaliningradzkim w ramach Zapad-2021.",
+      "data": "2021-09-12",
+      "url": "https://www.interfax.ru/russia/789814",
+      "title": "Морские пехотинцы отработали высадку десанта на учении \"Запад-2021\""
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-flota-polnocna-w-zapad-2021": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosyjska Flota Północna będzie uczestniczyć w Zapad-21, choć ćwiczenia na Dalekiej Północy będą oficjalnie przedstawiane jako niezwiązane z Zapad.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "We wrześniu 2021 r. piechota morska Floty Północnej ćwiczyła desant w Kaliningradzie w ramach Zapad-2021. Równolegle flota prowadziła w Arktyce manewry opisywane jako osobne ćwiczenie arktyczne.",
+   "outcomeDate": "2021-09-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Морские пехотинцы отработали высадку десанта на учении \"Запад-2021\"",
+     "url": "https://www.interfax.ru/russia/789814"
+    },
+    {
+     "title": "Northern Fleet exercises in parallel with Zapad-2021",
+     "url": "https://thebarentsobserver.com/en/security/2021/09/franz-josef-land-kola-northern-fleet-fights-simulated-enemy-parallel-zapad-2021"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2020 r. Flota Północna regularnie brała udział w dużych ćwiczeniach strategicznych, więc jej włączenie w Zapad-21 było spodziewane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "12 września 2021 r. piechota morska Floty Północnej ćwiczyła desant w obwodzie kaliningradzkim w ramach Zapad-2021.",
+      "data": "2021-09-12",
+      "url": "https://www.interfax.ru/russia/789814",
+      "title": "Морские пехотинцы отработали высадку десанта на учении \"Запад-2021\""
+     },
+     {
+      "fakt": "Manewry Floty Północnej w Arktyce (od 8 września) toczyły się równolegle z Zapad-2021, a komunikaty floty nie przedstawiały ich jako części Zapadu.",
+      "data": "2021-09-15",
+      "url": "https://thebarentsobserver.com/en/security/2021/09/franz-josef-land-kola-northern-fleet-fights-simulated-enemy-parallel-zapad-2021",
+      "title": "Northern Fleet exercises in parallel with Zapad-2021"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-zapad-2021-na-wielu-poligonach": {
+   "person": "konrad-muzyka",
+   "thesis": "Ćwiczenia Zapad-2021 nie ograniczą się do Białorusi, lecz obejmą wiele poligonów na Białorusi, w obwodzie kaliningradzkim i w Rosji właściwej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "We wrześniu 2021 r. Zapad-2021 odbywał się na dziewięciu poligonach w Rosji i pięciu na Białorusi, w tym w obwodzie kaliningradzkim, obok m.in. poligonu Mulino w głębi Rosji.",
+   "outcomeDate": "2021-09-10",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia, Belarus Launch Massive Military Drills as NATO Watches — The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2021/09/10/russia-belarus-launch-massive-zapad-2021-military-drills-as-nato-watches-a75020"
+    },
+    {
+     "title": "Zapad 2021",
+     "url": "https://en.wikipedia.org/wiki/Zapad_2021"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Ćwiczenia z cyklu Zapad w 2009, 2013 i 2017 r. obejmowały Rosję, Kaliningrad i Białoruś, więc w 2020 r. spodziewano się tego samego.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ćwiczenia 10–16 września 2021 r. rozłożono na dziewięć poligonów i baz w Rosji oraz pięć na Białorusi.",
+      "data": "2021-09-10",
+      "url": "https://www.themoscowtimes.com/2021/09/10/russia-belarus-launch-massive-zapad-2021-military-drills-as-nato-watches-a75020",
+      "title": "Russia, Belarus Launch Massive Military Drills as NATO Watches — The Moscow Times"
+     },
+     {
+      "fakt": "Lista poligonów obejmuje m.in. Mulino i Pogonowo w Rosji oraz Chmielowkę i Prawdinsk; część zajęć odbyła się na poligonach obwodu kaliningradzkiego.",
+      "data": "2021",
+      "url": "https://en.wikipedia.org/wiki/Zapad_2021",
+      "title": "Zapad 2021"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-zapad-2021-niezapowiedziane-sprawdziany-gotowosci": {
+   "person": "konrad-muzyka",
+   "thesis": "W ramach przygotowań do ćwiczeń Zapad-2021 zostaną przeprowadzone niezapowiedziane sprawdziany gotowości bojowej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przed wrześniowymi ćwiczeniami Zapad-2021 odbyło się kilka niezapowiedzianych sprawdzianów: białoruska armia rozpoczęła taki 25 stycznia 2021 r., w kwietniu Rosja ogłosiła sprawdzian Zachodniego i Południowego Okręgu Wojskowego, a latem rosyjskie oddziały prowadziły doraźne ćwiczenia sprawdzające przed wyjazdem na manewry.",
+   "outcomeDate": "2021",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "В белорусской армии началась внезапная проверка боеготовности",
+     "url": "https://ria.ru/20210125/proverka-1594466223.html"
+    },
+    {
+     "title": "Шойгу: «проверка боеготовности» у западных границ РФ завершится через две недели",
+     "url": "https://novayagazeta.ru/articles/2021/04/13/shoigu-proverka-boegotovnosti-u-zapadnykh-granits-rf-zavershitsia-cherez-dve-nedeli"
+    },
+    {
+     "title": "#ZAPADWatch: First Russian military equipment appears in Belarus for ZAPAD21 exercise",
+     "url": "https://dfrlab.org/2021/08/04/zapadwatch-first-russian-military-equipment-appears-in-belarus-for-zapad21-exercise"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2021 r. rosyjskie ministerstwo obrony przedstawiło plany Zapad-2021, a niezapowiedziane sprawdziany były stałym elementem przygotowań do dorocznych ćwiczeń strategicznych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "25 stycznia 2021 r. w białoruskiej armii rozpoczęła się niezapowiedziana kompleksowa kontrola gotowości bojowej.",
+      "data": "2021-01-25",
+      "url": "https://ria.ru/20210125/proverka-1594466223.html",
+      "title": "В белорусской армии началась внезапная проверка боеготовности"
+     },
+     {
+      "fakt": "W kwietniu 2021 r. Szojgu poinformował o niezapowiedzianym sprawdzianie gotowości Zachodniego i Południowego Okręgu Wojskowego z przerzutem dwóch armii i trzech formacji powietrznodesantowych na zachód.",
+      "data": "2021-04-13",
+      "url": "https://novayagazeta.ru/articles/2021/04/13/shoigu-proverka-boegotovnosti-u-zapadnykh-granits-rf-zavershitsia-cherez-dve-nedeli",
+      "title": "Шойгу: «проверка боеготовности» у западных границ РФ завершится через две недели"
+     },
+     {
+      "fakt": "Przed ćwiczeniami Zapad-2021 rosyjskie jednostki prowadziły niezapowiedziane ćwiczenia sprawdzające gotowość na miejscu stacjonowania (nagranie z 27 lipca 2021 r.).",
+      "data": "2021-08-04",
+      "url": "https://dfrlab.org/2021/08/04/zapadwatch-first-russian-military-equipment-appears-in-belarus-for-zapad21-exercise",
+      "title": "#ZAPADWatch: First Russian military equipment appears in Belarus for ZAPAD21 exercise"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał, że to standardowa procedura przed ćwiczeniami strategicznymi, i sprawdziany rzeczywiście się odbyły."
+    }
+   }
+  },
+  "kms-zapad-2021-pelne-spektrum-dzialan": {
+   "person": "konrad-muzyka",
+   "thesis": "Podczas Zapad-2021 Rosja i Białoruś przećwiczą pełne spektrum działań bojowych: od operacji pokojowych, przez intensywne operacje konwencjonalne, po użycie broni jądrowej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapad-2021 odbył się we wrześniu 2021 r. i obejmował duże działania konwencjonalne. Użycia broni jądrowej publicznie nie pokazano: analiza ICDS z grudnia 2021 r. oceniła, że elementu jądrowego najpewniej nie było, a biuletyn PISM wnioskował o nim z udziału bombowców strategicznych. Bez ujawnionych scenariuszy nie da się tego rozstrzygnąć.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia, Belarus Launch Massive Military Drills as NATO Watches — The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2021/09/10/russia-belarus-launch-massive-zapad-2021-military-drills-as-nato-watches-a75020"
+    },
+    {
+     "title": "Defending the Union. Zapad-2021",
+     "url": "https://icds.ee/wp-content/uploads/2021/12/ICDS_Analysis_Defending_the_Union_Konrad_Muzyka_December_2021.pdf"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2021 r. po ćwiczeniach Zapad i innych manewrach strategicznych spodziewano się elementów jądrowych, choć zwykle nieogłaszanych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ćwiczenia prowadzono 10–16 września 2021 r. na dziewięciu poligonach w Rosji i pięciu na Białorusi.",
+      "data": "2021-09-10",
+      "url": "https://www.themoscowtimes.com/2021/09/10/russia-belarus-launch-massive-zapad-2021-military-drills-as-nato-watches-a75020",
+      "title": "Russia, Belarus Launch Massive Military Drills as NATO Watches — The Moscow Times"
+     },
+     {
+      "fakt": "Analiza ICDS stwierdza, że ćwiczenie w 2021 r. nie wydawało się obejmować elementu jądrowego; były natomiast odpalenia pocisków balistycznych krótkiego zasięgu.",
+      "data": "2021-12",
+      "url": "https://icds.ee/wp-content/uploads/2021/12/ICDS_Analysis_Defending_the_Union_Konrad_Muzyka_December_2021.pdf",
+      "title": "Defending the Union. Zapad-2021"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-zapad-2021-nato-glownym-przeciwnikiem": {
+   "person": "konrad-muzyka",
+   "thesis": "Scenariusz ćwiczeń Zapad-2021 postawi NATO w roli głównego przeciwnika.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na ćwiczeniach we wrześniu 2021 r. przeciwnikiem były fikcyjne państwa zachodnie: Nyaris, Pomoria i Republika Polarna, odczytywane jako Litwa, Polska i państwo skandynawskie. Rosja oficjalnie nie nazwała NATO wrogiem, ale estoński wywiad stwierdził konkretne oznaki, że to Sojusz pozostał głównym przeciwnikiem.",
+   "outcomeDate": "2021-09",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Zapad-2021: What to Expect From Russia’s Strategic Military Exercise",
+     "url": "https://warontherocks.com/zapad-2021-what-to-expect-from-russias-strategic-military-exercise/"
+    },
+    {
+     "title": "EXERCISE ZAPAD 2017 VERSUS ZAPAD 2021",
+     "url": "https://raport.valisluureamet.ee/2022/assets/zapad-2017-vs-zapad-2021.pdf"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku 2021 r. było powszechnie oczekiwane, że Zapad-2021, jak poprzednie edycje, będzie ćwiczył konflikt z państwami NATO pod przykrywką fikcyjnych nazw.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W scenariuszu Zapad-2021 przeciwnikiem były fikcyjne państwa Nyaris, Pomoria i Republika Polarna, odpowiadające Litwie, Polsce i Norwegii lub innemu państwu skandynawskiemu.",
+      "data": "2021-09-08",
+      "url": "https://warontherocks.com/zapad-2021-what-to-expect-from-russias-strategic-military-exercise/",
+      "title": "Zapad-2021: What to Expect From Russia’s Strategic Military Exercise"
+     },
+     {
+      "fakt": "Estoński wywiad ocenił, że są konkretne oznaki, iż głównym przeciwnikiem w Zapad-2021 nadal było NATO.",
+      "data": "2022",
+      "url": "https://raport.valisluureamet.ee/2022/assets/zapad-2017-vs-zapad-2021.pdf",
+      "title": "EXERCISE ZAPAD 2017 VERSUS ZAPAD 2021"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że wszystkie ćwiczenia Zapad są prowadzone z myślą o NATO, i tak było także tym razem."
+    }
+   }
+  },
+  "kms-test-nowego-planu-zgrupowania-regionalnego": {
+   "person": "konrad-muzyka",
+   "thesis": "Zrewidowany plan użycia Regionalnego Zgrupowania Wojsk Rosji i Białorusi zostanie prawdopodobnie przetestowany we wrześniu 2021 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "We wrześniu 2021 r. odbyły się ćwiczenia Zapad-2021 (zakończone 16 września), które były sprawdzianem Regionalnego Zgrupowania Wojsk Rosji i Białorusi.",
+   "outcomeDate": "2021-09-16",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Zapad 2021: Comprehensive Drills Aimed at NATO Countries",
+     "url": "https://pism.pl/webroot/upload/files/PISM%20Bulletin%20no%20166%20(1862)%2022%20September%202021.pdf"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "Ćwiczenia Zapad-2021 były z góry zaplanowane na wrzesień, a białoruski resort obrony zapowiadał w 2020 r. ćwiczenie na nich użycia zgrupowania regionalnego.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Manewry Zapad-2021, zakończone 16 września 2021 r., były sprawdzianem Regionalnego Zgrupowania Wojsk Państwa Związkowego.",
+      "data": "2021-09-22",
+      "url": "https://pism.pl/webroot/upload/files/PISM%20Bulletin%20no%20166%20(1862)%2022%20September%202021.pdf",
+      "title": "Zapad 2021: Comprehensive Drills Aimed at NATO Countries"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-zapad-2021-ponad-12800-zolnierzy": {
+   "person": "konrad-muzyka",
+   "thesis": "Łączna liczba żołnierzy w ćwiczeniach Zapad-2021 na Białorusi i w Rosji z łatwością przekroczy 12 800.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja podała, że w Zapadzie-2021 uczestniczyło około 200 tys. żołnierzy. Tylko 13 września na poligonie Mulino ćwiczyło około 20 tys.",
+   "outcomeDate": "2021-09-13",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Exercise Zapad 2017 versus Zapad 2021",
+     "url": "https://raport.valisluureamet.ee/2022/en/russian-armed-forces/zapad-2017-vs-zapad-2021/"
+    },
+    {
+     "title": "The Zapad-2021 exercises. Russian strategy in practice",
+     "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2021-09-03/zapad-2021-exercises-russian-strategy-practice"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "Przed 23 sierpnia 2021 r. rosyjskie ministerstwo obrony zapowiadało do 200 tys. uczestników, a Białoruś 12 800 u siebie. Przekroczenie tej liczby w sumie było niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według danych rosyjskich w Zapadzie-2021 uczestniczyło około 200 tys. żołnierzy, a 13 września na poligonie Mulino około 20 tys.",
+      "data": "2022-02-15",
+      "url": "https://raport.valisluureamet.ee/2022/en/russian-armed-forces/zapad-2017-vs-zapad-2021/",
+      "title": "Exercise Zapad 2017 versus Zapad 2021"
+     },
+     {
+      "fakt": "Zapowiedziano do 200 tys. uczestników łącznie, z czego 12 800 na Białorusi.",
+      "data": "2021-09-03",
+      "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2021-09-03/zapad-2021-exercises-russian-strategy-practice",
+      "title": "The Zapad-2021 exercises. Russian strategy in practice"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor słusznie zauważył, że liczba 12 800 dotyczyła tylko Białorusi, a ćwiczenia toczyły się także w Rosji."
+    }
+   }
+  },
+  "kms-zapad-2021-ponad-13000-na-bialorusi": {
+   "person": "konrad-muzyka",
+   "thesis": "W ćwiczeniach Zapad-2021 na terytorium Białorusi weźmie udział ponad 13 000 żołnierzy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Oficjalnie na Białorusi miało ćwiczyć 12 800 żołnierzy, czyli tuż poniżej progu 13 000, a niezależnego, potwierdzonego liczenia dla samej Białorusi nie znaleziono. Globalna liczba 200 000 podana przez Rosję obejmuje oba kraje i wiele poligonów.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Russia, Belarus Launch Massive Military Drills as NATO Watches",
+     "url": "https://www.themoscowtimes.com/2021/09/10/russia-belarus-launch-massive-zapad-2021-military-drills-as-nato-watches-a75020/pdf"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Białoruś zapowiadała udział 12 800 żołnierzy, w tym 2500 rosyjskich.",
+      "data": "2021-09-10",
+      "url": "https://www.themoscowtimes.com/2021/09/10/russia-belarus-launch-massive-zapad-2021-military-drills-as-nato-watches-a75020/pdf",
+      "title": "Russia, Belarus Launch Massive Military Drills as NATO Watches"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-zapad-2021-nie-wszystkie-jednostki-okregow": {
+   "person": "konrad-muzyka",
+   "thesis": "W ćwiczeniach Zapad-2021 nie wezmą udziału wszystkie jednostki lądowe Zachodniego i Południowego Okręgu Wojskowego ani wszyscy ich żołnierze.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To stwierdzenie jest z góry oczywiste: w żadnych ćwiczeniach nie uczestniczą wszystkie jednostki i wszyscy żołnierze dwóch okręgów wojskowych. Nie ma tu przewidywania, które dałoby się sensownie sprawdzić.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "kms-zapad-2021-wojska-ladowe-ponad-18-23-tys": {
+   "person": "konrad-muzyka",
+   "thesis": "Liczebność wojsk lądowych w Zapad-2021 prawdopodobnie przekroczy 18–23 tys. żołnierzy rozmieszczonych na poligonach w marcu i kwietniu 2021 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W Zapad-2021 (wrzesień 2021) według Rosji uczestniczyło około 200 tys. osób, a tylko na poligonie Mulino 13 września było 20 tys. żołnierzy; ćwiczono jednocześnie na 14 poligonach w Rosji i na Białorusi. Osobnej liczby wojsk lądowych nie opublikowano, a rosyjska suma obejmuje różne rodzaje wojsk, ale próg 23 tys. został wyraźnie przekroczony.",
+   "outcomeDate": "2021-09",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Exercise Zapad 2017 versus Zapad 2021 – Estonian Foreign Intelligence Service",
+     "url": "https://raport.valisluureamet.ee/2022/en/russian-armed-forces/zapad-2017-vs-zapad-2021/"
+    },
+    {
+     "title": "Zapad-2021 Strategic-Operational exercise – part 4 (Belarusian CDS presser) - Rochan Consulting : Rochan Consulting",
+     "url": "https://rochan-consulting.com/zapad-2021-strategic-operational-exercise-part-4/"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2021 r. Rosja zapowiadała do 200 tys. uczestników, a Zapad to największe coroczne ćwiczenia na zachodnim kierunku, więc przekroczenie około 23 tys. żołnierzy wojsk lądowych uchodziło za bardzo prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja podała około 200 tys. uczestników Zapad-2021; na samym poligonie Mulino 13 września było 20 tys. żołnierzy.",
+      "data": "2021-09-13",
+      "url": "https://raport.valisluureamet.ee/2022/en/russian-armed-forces/zapad-2017-vs-zapad-2021/",
+      "title": "Exercise Zapad 2017 versus Zapad 2021 – Estonian Foreign Intelligence Service"
+     },
+     {
+      "fakt": "Na terytorium Białorusi zapowiedziano dodatkowo 12 800 uczestników, w tym 2500 Rosjan.",
+      "data": "2021",
+      "url": "https://rochan-consulting.com/zapad-2021-strategic-operational-exercise-part-4/",
+      "title": "Zapad-2021 Strategic-Operational exercise – part 4 (Belarusian CDS presser) - Rochan Consulting : Rochan Consulting"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-rosja-stala-obecnosc-wojskowa-na-bialorusi": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosja ustanowi stałą obecność wojskową na Białorusi; pytaniem jest raczej kiedy, a nie czy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Traktat o gwarancjach bezpieczeństwa z 6 grudnia 2024 r., ratyfikowany na początku 2025 r., przewiduje rosyjskie bazy i stacjonowanie wojsk na Białorusi. 30 grudnia 2025 r. Rosja ogłosiła, że jej system rakietowy Oresznik objął tam dyżur bojowy.",
+   "outcomeDate": "2025-12-30",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Belarus Weekly: Belarus, Russia ratify security pact, expanding nuclear umbrella, military integration",
+     "url": "https://kyivindependent.com/belarus-weekly-belarus-russia-ratify-security-pact-expanding-nuclear-umbrella-military-integration"
+    },
+    {
+     "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions",
+     "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2021 r. Łukaszenka po sfałszowanych wyborach i sankcjach zależał od Moskwy, ale od lat opierał się stałej rosyjskiej bazie lotniczej. Pogłębianie integracji wojskowej uważano za prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Traktat ratyfikowany w 2025 r. w art. 5 przewiduje rosyjskie bazy wojskowe i stacjonowanie wojsk Rosji na Białorusi (wdrożenie wymaga osobnego porozumienia).",
+      "data": "2025-03-07",
+      "url": "https://kyivindependent.com/belarus-weekly-belarus-russia-ratify-security-pact-expanding-nuclear-umbrella-military-integration",
+      "title": "Belarus Weekly: Belarus, Russia ratify security pact, expanding nuclear umbrella, military integration"
+     },
+     {
+      "fakt": "30 grudnia 2025 r. Rosja pokazała systemy Oresznik na Białorusi i ogłosiła, że objęły dyżur bojowy.",
+      "data": "2025-12-31",
+      "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions",
+      "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na uzależnienie Łukaszenki od Rosji po wyborach 2020 r. i integrację wojskową, a ta rzeczywiście się pogłębiła."
+    }
+   }
+  },
+  "kms-bialorus-poglebi-integracje-wojskowa-z-rosja": {
+   "person": "konrad-muzyka",
+   "thesis": "Białoruś będzie nadal pogłębiać integrację z Rosją w ramach Państwa Związkowego, w tym wojskową.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "6 grudnia 2024 r. Putin i Łukaszenka podpisali traktat o gwarancjach bezpieczeństwa, dopuszczający użycie rosyjskiej broni jądrowej rozmieszczonej na Białorusi, a w grudniu 2025 r. na Białorusi wszedł na dyżur bojowy rosyjski system rakietowy Oresznik.",
+   "outcomeDate": "2024-12-06",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Putin signs agreement offering Russia's security guarantees to ally Belarus",
+     "url": "https://www.news4jax.com/news/world/2024/12/06/putin-signs-agreement-offering-russias-security-guarantees-to-ally-belarus/"
+    },
+    {
+     "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions",
+     "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2021 r., po sfałszowanych wyborach i sankcjach, Mińsk był silnie uzależniony od Moskwy i dalsza integracja była powszechnie oczekiwana.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "6 grudnia 2024 r. w Mińsku podpisano traktat o gwarancjach bezpieczeństwa Rosji dla Białorusi w ramach Państwa Związkowego, obejmujący możliwość użycia taktycznej broni jądrowej.",
+      "data": "2024-12-06",
+      "url": "https://www.news4jax.com/news/world/2024/12/06/putin-signs-agreement-offering-russias-security-guarantees-to-ally-belarus/",
+      "title": "Putin signs agreement offering Russia's security guarantees to ally Belarus"
+     },
+     {
+      "fakt": "Pod koniec grudnia 2025 r. Rosja pokazała system Oresznik rozmieszczony na Białorusi; według ambasadora Rosji wszedł na dyżur bojowy.",
+      "data": "2025-12-31",
+      "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions",
+      "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał izolację Łukaszenki po wyborach 2020 r. i potrzebę wsparcia Rosji; dalsze zacieśnianie więzi nastąpiło."
+    }
+   }
+  },
+  "kms-wzrost-rosyjskiego-lotnictwa-na-bialorusi": {
+   "person": "konrad-muzyka",
+   "thesis": "Obecność rosyjskich sił powietrznych na Białorusi będzie rosła i może przybrać formę stałego lub rotacyjnego rozmieszczenia jednostek lotniczych i obrony powietrznej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Już 8 września 2021 r. w Baranowiczach wylądowały co najmniej cztery rosyjskie Su-30SM, by pełnić dyżury bojowe w ramach wspólnego ośrodka szkolenia, najpewniej rotacyjnie. Od lutego do kwietnia 2022 r. w Baranowiczach stacjonowały też rosyjskie Su-35S używane w inwazji na Ukrainę.",
+   "outcomeDate": "2021-09-08",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Amidst Zapad 2021 Exercise, Russia and Belarus Establish Joint Air-Defense and Air Force Training and Combat Center",
+     "url": "https://jamestown.org/amidst-zapad-2021-exercise-russia-and-belarus-establish-joint-air-defense-and-air-force-training-and-combat-center/"
+    },
+    {
+     "title": "Baranovichi (air base)",
+     "url": "https://en.wikipedia.org/wiki/Baranovichi_(air_base)"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2021 r. po kryzysie z 2020 r. Mińsk był silnie zależny od Moskwy; ogłoszono już plan wspólnych ośrodków szkolenia i dyżurów bojowych, więc wzrost rosyjskiej obecności lotniczej był szeroko oczekiwany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "8 września 2021 r. w Baranowiczach wylądowały co najmniej cztery rosyjskie Su-30SM do wspólnego szkolenia i dyżurów bojowych, według autora analizy najpewniej w trybie rotacyjnym.",
+      "data": "2021-09-20",
+      "url": "https://jamestown.org/amidst-zapad-2021-exercise-russia-and-belarus-establish-joint-air-defense-and-air-force-training-and-combat-center/",
+      "title": "Amidst Zapad 2021 Exercise, Russia and Belarus Establish Joint Air-Defense and Air Force Training and Combat Center"
+     },
+     {
+      "fakt": "Od lutego do kwietnia 2022 r. w Baranowiczach stacjonowały rosyjskie Su-35S 23. Pułku Lotnictwa Myśliwskiego.",
+      "data": "2022",
+      "url": "https://en.wikipedia.org/wiki/Baranovichi_(air_base)",
+      "title": "Baranovichi (air base)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wiązał to z pogłębiającą się integracją wojskową i ogłoszonymi wspólnymi dyżurami, co rzeczywiście przełożyło się na rozmieszczenie rosyjskich jednostek."
+    }
+   }
+  },
+  "kms-bombowce-strategiczne-na-bialorusi-tylko-wizyta": {
+   "person": "konrad-muzyka",
+   "thesis": "Jeśli Rosja rozmieści na Białorusi bombowce strategiczne, będzie to prawdopodobnie tylko krótka wizyta o charakterze propagandowym.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest rozmieszczenie rosyjskich bombowców strategicznych na Białorusi. W listopadzie 2021 roku tylko latały nad Białorusią i wracały do Rosji; o ich rozmieszczeniu nie znaleziono doniesień.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Russia sends nuclear-capable bombers on patrol over Belarus",
+     "url": "https://wjla.com/news/nation-world/russia-sends-nuclear-capable-bombers-on-patrol-over-belarus"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjskie bombowce wykonały loty patrolowe i ćwiczebne nad Białorusią, po czym wróciły na lotnisko w Rosji; nie zostały tam rozmieszczone.",
+      "data": "2021-11-11",
+      "url": "https://wjla.com/news/nation-world/russia-sends-nuclear-capable-bombers-on-patrol-over-belarus",
+      "title": "Russia sends nuclear-capable bombers on patrol over Belarus"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-modernizacja-bialoruskiej-obrony-przeciwlotniczej": {
+   "person": "konrad-muzyka",
+   "thesis": "Białoruska obrona przeciwrakietowa i przeciwlotnicza, zwłaszcza wokół Mińska, zostanie prawdopodobnie zmodernizowana w średnim okresie w miarę zacieśniania współpracy z Rosją.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Białoruś dostała od Rosji kolejne zestawy przeciwlotnicze. W styczniu 2023 r. 15. brygada rakietowa w Fanipolu pod Mińskiem miała już Tor-M2K, a prasa państwowa pisała, że S-400 pełnią dyżur bojowy. W listopadzie 2024 r. przybyła następna bateria Tor-M2E przeznaczona do osłony Mińska.",
+   "outcomeDate": "2024-11-21",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Belarus strengthens air defense with upgraded Tor-M2E missile systems from Russia",
+     "url": "https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2024/belarus-strengthens-air-defense-with-upgraded-tor-m2e-missile-systems-from-russia"
+    },
+    {
+     "title": "«Огонь», батарея!",
+     "url": "https://www.sb.by/articles/ogon-batareya-tor-m2k.html"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2021 r., rok po kryzysie powyborczym, Mińsk mocno zbliżył się do Moskwy, a dostawy rosyjskiego sprzętu przeciwlotniczego były już zapowiadane. Spór o cenę S-400 ciągnął się jednak od lat.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Białoruskie ministerstwo obrony ogłosiło dostawę z Rosji nowej baterii Tor-M2E, która ma osłaniać Mińsk.",
+      "data": "2024-11-21",
+      "url": "https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2024/belarus-strengthens-air-defense-with-upgraded-tor-m2e-missile-systems-from-russia",
+      "title": "Belarus strengthens air defense with upgraded Tor-M2E missile systems from Russia"
+     },
+     {
+      "fakt": "Zestaw Tor-M2K wszedł do uzbrojenia 15. brygady rakietowej obrony przeciwlotniczej w Fanipolu; artykuł podaje, że S-400 są już na dyżurze bojowym.",
+      "data": "2023-01-21",
+      "url": "https://www.sb.by/articles/ogon-batareya-tor-m2k.html",
+      "title": "«Огонь», батарея!"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wiązał modernizację z zacieśnianiem współpracy z Rosją i to właśnie Rosja dostarczyła nowe zestawy."
+    }
+   }
+  },
+  "kms-wymiana-poradzieckiego-sprzetu-potrwa-dziesieciolecia": {
+   "person": "konrad-muzyka",
+   "thesis": "Przy ówczesnym tempie zakupów pełne zastąpienie poradzieckiego sprzętu białoruskiej armii zajmie dziesięciolecia.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po programie zbrojeniowym na lata 2021–2025 udział nowoczesnego uzbrojenia w białoruskiej armii wynosił według danych ogłoszonych w maju 2026 r. około 45%, a rocznie modernizowano około 2% sprzętu. Pełna wymiana wciąż jest więc odległa, choć na ostateczne rozstrzygnięcie trzeba poczekać.",
+   "outcomeDate": "2026-05-11",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "State-of-the-art weapons account for 45 percent of Belarus army arsenal – Łukašenka",
+     "url": "https://pozirk.online/en/wp-json/wp/v2/articles/187025"
+    },
+    {
+     "title": "Seven Strike Directions: Minsk Reveals Army Re-equipment Plan Until 2030",
+     "url": "https://www1.ru/en/news/2026/05/11/sem-udarnykh-napravlenii-minsk-raskryl-plan-perevooruzheniia-armii-do-2030-goda.amp.html"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2021 r. Białoruś kupowała nowy sprzęt w małych partiach (kilka zestawów Tor-M2, pierwsze cztery z 12 Su-30SM), a trzon armii stanowił sprzęt poradziecki; budżet obronny był skromny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Program zbrojeniowy 2021–2025 podniósł udział nowoczesnego uzbrojenia w białoruskiej armii do około 45%; roczna modernizacja sięgnęła około 2%.",
+      "data": "2026-05-11",
+      "url": "https://pozirk.online/en/wp-json/wp/v2/articles/187025",
+      "title": "State-of-the-art weapons account for 45 percent of Belarus army arsenal – Łukašenka"
+     },
+     {
+      "fakt": "Mińsk przedstawił priorytety nowego programu przezbrojenia na lata 2026–2030; poprzedni doprowadził udział nowoczesnego sprzętu do 45%.",
+      "data": "2026-05-11",
+      "url": "https://www1.ru/en/news/2026/05/11/sem-udarnykh-napravlenii-minsk-raskryl-plan-perevooruzheniia-armii-do-2030-goda.amp.html",
+      "title": "Seven Strike Directions: Minsk Reveals Army Re-equipment Plan Until 2030"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-brak-dalszej-mobilizacji-wysunietych-jednostek-bialorusi": {
+   "person": "konrad-muzyka",
+   "thesis": "Dalsza mobilizacja i rozbudowa wysuniętych jednostek białoruskiej armii w najbliższych dniach po ćwiczeniach z sierpnia 2020 r. raczej nie nastąpi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Zapowiedziane ćwiczenia pod Grodnem odbyły się 28–31 sierpnia 2020 r. i nie przyniosły dużej nowej mobilizacji; 7 września w ramach kontroli gotowości postawiono na nogi trzy bazy sprzętu z powołaniem rezerwistów, ale skala mobilizacji pozostała niewielka. Około 13 września minister obrony informował o powrocie wojsk do stałych miejsc stacjonowania.",
+   "outcomeDate": "2020-09-13",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarus kicks off large-scale drills on western borders -  Military & Defense - TASS",
+     "url": "https://tass.com/defense/1194767"
+    },
+    {
+     "title": "„Zgrupowanie Grodno”. Białoruskie manewry przy granicy z Polską i Litwą [ANALIZA]",
+     "url": "https://defence24.pl/sily-zbrojne/zgrupowanie-grodno-bialoruskie-manewry-przy-granicy-z-polska-i-litwa-analiza"
+    },
+    {
+     "title": "В Белоруссии привели в боевую готовность резерв танков и артиллерию | Новости мира | Известия | 07.09.2020",
+     "url": "https://iz.ru/1057825/2020-09-07/v-belorussii-priveli-v-boevuiu-gotovnost-rezerv-tankov-i-artilleriiu"
+    },
+    {
+     "title": "Беларуских военных вернули в места постоянной дислокации после учений",
+     "url": "https://forbes.kz/news/newsid_233274"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "niska",
+   "priorContext": "Pod koniec sierpnia 2020 r., w czasie protestów po wyborach, Łukaszenka demonstracyjnie wzmacniał zachodnią granicę, ale pełniejszej mobilizacji raczej się nie spodziewano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "28 sierpnia 2020 r. pod Grodnem ruszyły ćwiczenia zaplanowane do 31 sierpnia; wzmocnienie zgrupowania minister obrony nakazał już 19 sierpnia.",
+      "data": "2020-08-28",
+      "url": "https://tass.com/defense/1194767",
+      "title": "Belarus kicks off large-scale drills on western borders -  Military & Defense - TASS"
+     },
+     {
+      "fakt": "Ćwiczenia trwały także po oficjalnym terminie, lecz mobilizacja była niewielka: w sierpniu zmobilizowano prawdopodobnie jeden batalion czołgów oraz kilka jednostek logistycznych.",
+      "data": "2020-09-26",
+      "url": "https://defence24.pl/sily-zbrojne/zgrupowanie-grodno-bialoruskie-manewry-przy-granicy-z-polska-i-litwa-analiza",
+      "title": "„Zgrupowanie Grodno”. Białoruskie manewry przy granicy z Polską i Litwą [ANALIZA]"
+     },
+     {
+      "fakt": "7 września 2020 r. trzy bazy sprzętu i uzbrojenia postawiono w najwyższą gotowość w ramach kontroli obejmującej powołanie rezerwistów.",
+      "data": "2020-09-07",
+      "url": "https://iz.ru/1057825/2020-09-07/v-belorussii-priveli-v-boevuiu-gotovnost-rezerv-tankov-i-artilleriiu",
+      "title": "В Белоруссии привели в боевую готовность резерв танков и артиллерию | Новости мира | Известия | 07.09.2020"
+     },
+     {
+      "fakt": "Około 13 września 2020 r. minister obrony Chrenin poinformował, że po ćwiczeniach na kierunku grodzieńskim wojska wróciły do miejsc stałej dyslokacji.",
+      "data": "2020-09-13",
+      "url": "https://forbes.kz/news/newsid_233274",
+      "title": "Беларуских военных вернули в места постоянной дислокации после учений"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-cwiczenia-pod-grodnem-skoncza-sie-wkrotce": {
+   "person": "konrad-muzyka",
+   "thesis": "Trwające białoruskie ćwiczenia w rejonie Grodna powinny wejść w ostatnią fazę i zakończyć się w ciągu kilku dni.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ćwiczenia taktyczne pod Grodnem odbyły się zgodnie z planem 28–31 sierpnia 2020 r. Same wojska wróciły jednak do stałych baz dopiero około 12 września, gdy minister obrony ogłosił zwinięcie działań na kierunku grodzieńskim.",
+   "outcomeDate": "2020-08-31",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarus army to hold large-scale drills on August 28-31",
+     "url": "https://tass.com/world/1192211/amp"
+    },
+    {
+     "title": "Белорусских военных вернули в места постоянной дислокации после учений",
+     "url": "https://ria.ru/20200912/belorussiya-1577148074.html"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "niska",
+   "priorContext": "W sierpniu 2020 r., podczas protestów po wyborach, Łukaszenka ogłaszał sprawdziany gotowości i ćwiczenia przy zachodniej granicy; zapowiedziano też ćwiczenia pod Grodnem na 28–31 sierpnia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ministerstwo obrony zapowiedziało ćwiczenia zgrupowania pod Grodnem na 28–31 sierpnia 2020 r.",
+      "data": "2020-08-21",
+      "url": "https://tass.com/world/1192211/amp",
+      "title": "Belarus army to hold large-scale drills on August 28-31"
+     },
+     {
+      "fakt": "Ćwiczenia taktyczne przeprowadzono 28–31 sierpnia; 12 września minister Chrenin ogłosił, że działania na kierunku grodzieńskim zwinięto i wojska wróciły do baz.",
+      "data": "2020-09-12",
+      "url": "https://ria.ru/20200912/belorussiya-1577148074.html",
+      "title": "Белорусских военных вернули в места постоянной дислокации после учений"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-bialorus-wysle-wiecej-wojsk-na-zapad": {
+   "person": "konrad-muzyka",
+   "thesis": "Białoruś wyśle do Rosji i Kazachstanu nawet około 1400 żołnierzy i co najmniej 275 sztuk sprzętu, znacznie więcej, niż zapowiedziała.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Białoruskie władze zapowiadały, że w Rosji będzie ćwiczyć prawie 400 żołnierzy i ponad 30 sztuk sprzętu. Nie znaleziono niezależnych danych o tym, ilu żołnierzy i ile sprzętu faktycznie wysłano, a liczby w prognozie to szacunek z pojemności wagonów.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Zapad-2021 strategic drills in Belarus to involve 12,800 troops — top brass",
+     "url": "https://tass.com/defense/1322961/amp"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W sierpniu 2021 r. Mińsk zapowiadał ok. 400 żołnierzy w Rosji, a analitycy uważali oficjalne liczby za zaniżane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zapowiedziano udział prawie 400 białoruskich żołnierzy i ponad 30 sztuk sprzętu w ćwiczeniach na terytorium Rosji.",
+      "data": "2021-08-05",
+      "url": "https://tass.com/defense/1322961/amp",
+      "title": "Zapad-2021 strategic drills in Belarus to involve 12,800 troops — top brass"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-49-armia-wesprze-8-armie-w-donbasie": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosyjska 49 Armia prawdopodobnie będzie wspierać 8 Armię w rejonie Donbasu.",
+   "outcome": "chybiona",
+   "outcomeNote": "Po inwazji z lutego 2022 r. 49 Armia działała na południu Ukrainy, na kierunku chersońskim, a nie w Donbasie. W lipcu 2022 r. była głównym rosyjskim zgrupowaniem w obwodzie chersońskim.",
+   "outcomeDate": "2022",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "49th Army",
+     "url": "https://en.wikipedia.org/wiki/49th_Army"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "W listopadzie 2021 r. Rosja gromadziła wojska wokół Ukrainy, a przydział poszczególnych armii do kierunków nie był publicznie znany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według stanu na lipiec 2022 r. 49 Armia była głównymi siłami rosyjskimi w obwodzie chersońskim (do 10 tys. żołnierzy).",
+      "data": "2022-07",
+      "url": "https://en.wikipedia.org/wiki/49th_Army",
+      "title": "49th Army"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wnioskował z ruchu elementów 34 Brygady w obwodzie rostowskim, a armia trafiła na inny kierunek."
+    }
+   }
+  },
+  "kms-rosja-bedzie-uzasadniac-operacje-ochrona-obywateli": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosja prawdopodobnie znów będzie uzasadniać wysłanie wojsk do kraju regionu ochroną interesów Rosji i jej obywateli.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rozpoczynając 24 lutego 2022 r. inwazję na Ukrainę, Putin mówił o ochronie ludzi w Donbasie i ściganiu zbrodni wobec cywilów, w tym obywateli Rosji. W maju 2026 r. podpisał też ustawę pozwalającą używać wojska za granicą do ochrony obywateli Rosji.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "‘No other option’: Excerpts of Putin’s speech declaring war",
+     "url": "https://www.aljazeera.com/news/2022/2/24/putins-speech-declaring-war-on-ukraine-translated-excerpts"
+    },
+    {
+     "title": "Putin gives himself authority to deploy the army to protect Russian citizens abroad",
+     "url": "https://meduza.io/en/news/2026/05/25/putin-gives-himself-authority-to-deploy-the-army-to-protect-russian-citizens-abroad"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2020 r. ochrona obywateli i rodaków była zapisana w rosyjskiej doktrynie wojennej i użyta w Gruzji w 2008 r. oraz na Krymie w 2014 r. Trwało też rozdawanie paszportów mieszkańcom Donbasu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 lutego 2022 r. Putin uzasadnił operację ochroną ludzi prześladowanych przez władze w Kijowie i zapowiedział ściganie sprawców zbrodni wobec cywilów, w tym obywateli Rosji.",
+      "data": "2022-02-24",
+      "url": "https://www.aljazeera.com/news/2022/2/24/putins-speech-declaring-war-on-ukraine-translated-excerpts",
+      "title": "‘No other option’: Excerpts of Putin’s speech declaring war"
+     },
+     {
+      "fakt": "W maju 2026 r. Putin podpisał ustawę pozwalającą wysyłać wojsko za granicę w celu ochrony obywateli Rosji.",
+      "data": "2026-05-25",
+      "url": "https://meduza.io/en/news/2026/05/25/putin-gives-himself-authority-to-deploy-the-army-to-protect-russian-citizens-abroad",
+      "title": "Putin gives himself authority to deploy the army to protect Russian citizens abroad"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że doktryna i praktyka z Gruzji i Ukrainy utrwaliły tę narrację, co potwierdziły wydarzenia z 2022 i 2026 r."
+    }
+   }
+  },
+  "kms-brak-rosyjskiej-operacji-przeciw-panstwom-baltyckim": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosyjskie operacje wojskowe przeciw państwom bałtyckim są w obecnym środowisku bezpieczeństwa bardzo mało prawdopodobne (nie nastąpią).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od stycznia 2020 r. do grudnia 2026 r. Rosja nie przeprowadziła operacji zbrojnej przeciw Litwie, Łotwie ani Estonii, mimo wojny z Ukrainą od 2022 r. Pod koniec listopada 2026 r. relacje opisywały ostre napięcia, lecz żadnego rosyjskiego ataku.",
+   "outcomeDate": "2026-12-23",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Border closures, air raid sirens and warnings of war",
+     "url": "https://novayagazeta.eu/amp/en/articles/2026/11/25/border-closures-air-raid-sirens-and-warnings-of-war-en-news"
+    },
+    {
+     "title": "Estonia rebuffs Ukraine's warnings of Russian attack on Baltic states",
+     "url": "https://kyivindependent.com/estonia-says-no-imminent-threat-from-russia/"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2020 r. państwa bałtyckie były w NATO, z wielonarodowymi batalionami na miejscu od 2017 r. Atak Rosji uważano za bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Przegląd napięć z 20–25 listopada 2026 r. (zamykanie przejść granicznych, alarmy, incydenty powietrzne) nie notuje żadnej rosyjskiej operacji wojskowej przeciw państwom bałtyckim.",
+      "data": "2026-11-25",
+      "url": "https://novayagazeta.eu/amp/en/articles/2026/11/25/border-closures-air-raid-sirens-and-warnings-of-war-en-news",
+      "title": "Border closures, air raid sirens and warnings of war"
+     },
+     {
+      "fakt": "20 kwietnia 2026 r. szef MSZ Estonii mówił, że nie ma bezpośredniego zagrożenia dla państw bałtyckich.",
+      "data": "2026-04-21",
+      "url": "https://kyivindependent.com/estonia-says-no-imminent-threat-from-russia/",
+      "title": "Estonia rebuffs Ukraine's warnings of Russian attack on Baltic states"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na odstraszanie wynikające z członkostwa państw bałtyckich w NATO; Rosja nie zaatakowała żadnego z nich."
+    }
+   }
+  },
+  "kms-rosyjskie-aktywne-srodki-wobec-baltow": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosja będzie próbować środkami aktywnymi przenikać i wpływać na procesy decyzyjne w państwach bałtyckich.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Estońskie i łotewskie służby opisują trwające operacje wpływu i działalność wywiadowczą Rosji. We wrześniu 2025 r. skazano w Estonii Lobina za działalność wywiadowczą; pod jego kierownictwem przedstawiciele organizacji związanych z rosyjską polityką podziałów startowali wcześniej w wyborach w Narwie.",
+   "outcomeDate": "2025",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "annual-review-2025-2026",
+     "url": "https://kapo.ee/sites/default/files/content_page_attachments/annual-review-2025-2026.pdf"
+    },
+    {
+     "title": "Estonia says it thwarted record 16 Russian agents and collaborators last year",
+     "url": "https://polskieradio.pl/395/7785/Artykul/3673701,estonia-says-it-thwarted-record-16-russian-agents-and-collaborators-last-year"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2020 r. służby państw bałtyckich od lat corocznie opisywały rosyjskie operacje wpływu i szpiegostwo.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2025 r. Lobin został w Estonii skazany na 5 lat za działalność wywiadowczą przeciw państwu; z jego otoczenia startowano w wyborach lokalnych w Narwie w 2017 i 2021 r.",
+      "data": "2025-09",
+      "url": "https://kapo.ee/sites/default/files/content_page_attachments/annual-review-2025-2026.pdf",
+      "title": "annual-review-2025-2026"
+     },
+     {
+      "fakt": "W 2025 r. Estonia zatrzymała lub ujawniła rekordową liczbę 16 osób powiązanych z rosyjskimi służbami.",
+      "data": "2025",
+      "url": "https://polskieradio.pl/395/7785/Artykul/3673701,estonia-says-it-thwarted-record-16-russian-agents-and-collaborators-last-year",
+      "title": "Estonia says it thwarted record 16 Russian agents and collaborators last year"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał rosyjskojęzyczną diasporę i dążenie Rosji do wpływu w sąsiedztwie; służby potwierdzają działania skierowane m.in. do rosyjskojęzycznych."
+    }
+   }
+  },
+  "kms-brak-scenariusza-krymskiego-w-baltyce": {
+   "person": "konrad-muzyka",
+   "thesis": "W razie konfliktu z państwami bałtyckimi nie powtórzy się scenariusz krymski, czyli poddanie terytorium bez wystrzału.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest rosyjski atak na państwa bałtyckie, do którego nie doszło (stan na wrzesień 2026).",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "No imminent threat to NATO territory from Russia, Rutte says",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/no-imminent-threat-to-nato-territory-from-russia-rutte-says"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sekretarz generalny NATO mówił, że nie ma bezpośredniego zagrożenia dla terytorium NATO ze strony Rosji, a ewentualny ruch przeciw państwu Sojuszu poprzedziłyby widoczne przygotowania; wojny NATO–Rosja nie ma.",
+      "data": "2026-09-30",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/no-imminent-threat-to-nato-territory-from-russia-rutte-says",
+      "title": "No imminent threat to NATO territory from Russia, Rutte says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-desanty-powietrzne-dopiero-po-zniszczeniu-obrony": {
+   "person": "konrad-muzyka",
+   "thesis": "Bez zniszczenia obrony przeciwlotniczej w państwach bałtyckich Rosja raczej nie spróbuje dużych desantów powietrznych.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy rosyjskiego ataku na państwa bałtyckie, do którego nie doszło (stan na wrzesień 2026).",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "No imminent threat to NATO territory from Russia, Rutte says",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/no-imminent-threat-to-nato-territory-from-russia-rutte-says"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sekretarz generalny NATO mówił, że nie ma bezpośredniego zagrożenia dla terytorium NATO ze strony Rosji, a ewentualny ruch przeciw państwu Sojuszu poprzedziłyby widoczne przygotowania; wojny NATO–Rosja nie ma.",
+      "data": "2026-09-30",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/no-imminent-threat-to-nato-territory-from-russia-rutte-says",
+      "title": "No imminent threat to NATO territory from Russia, Rutte says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-bgt-nie-beda-glowna-forma-walki": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosja raczej nie powtórzy użycia batalionowych grup taktycznych jako głównej formy walki, zwłaszcza w konflikcie z porównywalnym przeciwnikiem, takim jak NATO.",
+   "outcome": "chybiona",
+   "outcomeNote": "W lutym 2022 roku Rosja rozpoczęła pełnoskalową inwazję na Ukrainę, angażując ponad 120 batalionowych grup taktycznych, około 65% swoich wojsk lądowych. Porzuciła tę formę dopiero później, po ciężkich stratach.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "UK intelligence: More than quarter of Russia's battalion groups initially deployed in Ukraine now likely combat ineffective",
+     "url": "https://kyivindependent.com/uk-intelligence-more-than-quarter-of-russias-battalion-groups-initially-deployed-in-ukraine-now-likely-combat-ineffective"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "niska",
+   "priorContext": "W styczniu 2020 roku batalionowe grupy taktyczne były w rosyjskiej armii rozwijaną i nagłaśnianą formą gotowości bojowej, choć część analityków sądziła, że w dużej wojnie Rosja użyje całych brygad i dywizji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku inwazji Rosja zaangażowała ponad 120 batalionowych grup taktycznych, ok. 65% całej swojej lądowej siły bojowej.",
+      "data": "2022-05-02",
+      "url": "https://kyivindependent.com/uk-intelligence-more-than-quarter-of-russias-battalion-groups-initially-deployed-in-ukraine-now-likely-combat-ineffective",
+      "title": "UK intelligence: More than quarter of Russia's battalion groups initially deployed in Ukraine now likely combat ineffective"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał, że przeciw silnemu przeciwnikowi Rosja użyje pełnych brygad i pułków, a w 2022 roku mimo to wysłała głównie grupy batalionowe."
+    }
+   }
+  },
+  "kms-desanty-morskie-ograniczone-do-litwy-lotwy": {
+   "person": "konrad-muzyka",
+   "thesis": "W razie wojny na Bałtyku rosyjskie desanty morskie byłyby ograniczone do Litwy lub Łotwy i wymagałyby panowania w powietrzu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest wojna Rosji z NATO w regionie Bałtyku, do której nie doszło (stan na wrzesień 2026).",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "No imminent threat to NATO territory from Russia, Rutte says",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/no-imminent-threat-to-nato-territory-from-russia-rutte-says"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sekretarz generalny NATO mówił, że nie ma bezpośredniego zagrożenia dla terytorium NATO ze strony Rosji, a ewentualny ruch przeciw państwu Sojuszu poprzedziłyby widoczne przygotowania; wojny NATO–Rosja nie ma.",
+      "data": "2026-09-30",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/no-imminent-threat-to-nato-territory-from-russia-rutte-says",
+      "title": "No imminent threat to NATO territory from Russia, Rutte says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-intensywna-walka-radioelektroniczna-na-poczatku-wojny": {
+   "person": "konrad-muzyka",
+   "thesis": "W wojnie z NATO na kierunku bałtyckim Rosja będzie intensywnie używać walki radioelektronicznej w czasie koncentracji sił i w początkowej fazie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza opisuje wojnę Rosji z NATO, która nie wybuchła (stan na wrzesień 2026).",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "No imminent threat to NATO territory from Russia, Rutte says",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/no-imminent-threat-to-nato-territory-from-russia-rutte-says"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sekretarz generalny NATO mówił, że nie ma bezpośredniego zagrożenia dla terytorium NATO ze strony Rosji, a ewentualny ruch przeciw państwu Sojuszu poprzedziłyby widoczne przygotowania; wojny NATO–Rosja nie ma.",
+      "data": "2026-09-30",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/no-imminent-threat-to-nato-territory-from-russia-rutte-says",
+      "title": "No imminent threat to NATO territory from Russia, Rutte says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-flota-polnocna-nie-przetnie-szlakow-atlantyckich": {
+   "person": "konrad-muzyka",
+   "thesis": "W razie wojny z NATO rosyjska Flota Północna raczej nie będzie przecinać szlaków morskich na północnym Atlantyku.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest wojna Rosji z NATO, która nie wybuchła (stan na wrzesień 2026).",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "No imminent threat to NATO territory from Russia, Rutte says",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/no-imminent-threat-to-nato-territory-from-russia-rutte-says"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sekretarz generalny NATO mówił, że nie ma bezpośredniego zagrożenia dla terytorium NATO ze strony Rosji, a ewentualny ruch przeciw państwu Sojuszu poprzedziłyby widoczne przygotowania; wojny NATO–Rosja nie ma.",
+      "data": "2026-09-30",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/no-imminent-threat-to-nato-territory-from-russia-rutte-says",
+      "title": "No imminent threat to NATO territory from Russia, Rutte says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-zachodni-okreg-dowodzilby-teatrem-baltyckim": {
+   "person": "konrad-muzyka",
+   "thesis": "W razie wojny działaniami w teatrze bałtyckim kierowałoby prawdopodobnie Zachodnie Połączone Dowództwo Strategiczne, raportujące bezpośrednio do naczelnego dowództwa.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest wojna Rosji z NATO w regionie Bałtyku, do której nie doszło (stan na wrzesień 2026).",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "No imminent threat to NATO territory from Russia, Rutte says",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/no-imminent-threat-to-nato-territory-from-russia-rutte-says"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sekretarz generalny NATO mówił, że nie ma bezpośredniego zagrożenia dla terytorium NATO ze strony Rosji, a ewentualny ruch przeciw państwu Sojuszu poprzedziłyby widoczne przygotowania; wojny NATO–Rosja nie ma.",
+      "data": "2026-09-30",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/30/no-imminent-threat-to-nato-territory-from-russia-rutte-says",
+      "title": "No imminent threat to NATO territory from Russia, Rutte says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-9-tysiecy-rosjan-na-bialorusi-bez-wplywu": {
+   "person": "konrad-muzyka",
+   "thesis": "Około 9 tysięcy rosyjskich żołnierzy na Białorusi nie wpłynie na przebieg wojny, bo to za mało, by uderzyć z Białorusi na Ukrainę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Z Białorusi nie ruszyła nowa ofensywa lądowa. Na początku lipca 2023 r. rosyjscy żołnierze z tego kontyngentu niemal całkowicie wyjechali, a we wrześniu 2026 r. nadal nie było dowodów na tworzenie na Białorusi zgrupowania uderzeniowego.",
+   "outcomeDate": "2023-07",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia Withdraws Military Contingent From Allied Belarus",
+     "url": "https://www.themoscowtimes.com/2023/09/08/russia-withdraws-military-contingent-from-allied-belarus-a82405"
+    },
+    {
+     "title": "Kyiv warns of new Russian northern offensive — could it happen?",
+     "url": "https://kyivindependent.com/could-russia-invade-ukraine-again-from-the-north/"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "Jesienią 2022 r. Rosja i Białoruś ogłosiły wspólne zgrupowanie, co budziło obawy o nowy atak z północy, ale większość analityków uważała go za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku lipca 2023 r. rosyjski personel całkowicie wyjechał z Białorusi (według monitoringu Hajun), a ukraińska straż graniczna mówiła o rotacji niemal wszystkich sił.",
+      "data": "2023-09-08",
+      "url": "https://www.themoscowtimes.com/2023/09/08/russia-withdraws-military-contingent-from-allied-belarus-a82405",
+      "title": "Russia Withdraws Military Contingent From Allied Belarus"
+     },
+     {
+      "fakt": "We wrześniu 2026 r. nie było dowodów, że Rosja tworzy na Białorusi zgrupowanie uderzeniowe.",
+      "data": "2026-09-03",
+      "url": "https://kyivindependent.com/could-russia-invade-ukraine-again-from-the-north/",
+      "title": "Kyiv warns of new Russian northern offensive — could it happen?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał siły za zbyt małe do uderzenia i rzeczywiście żadnego uderzenia lądowego z Białorusi nie było."
+    }
+   }
+  },
+  "kms-ofensywa-z-bialorusi-nie-zagrozi-ukrainie": {
+   "person": "konrad-muzyka",
+   "thesis": "Jeśli Białoruś dołączy do wojny lub Rosja wznowi ofensywę z jej terytorium, nie będzie to istotne zagrożenie ani przełom dla Ukrainy z powodu bardzo trudnego terenu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest nowa ofensywa z terytorium Białorusi. Nie doszło do niej; w maju 2026 roku ISW uznawał lądową inwazję z Białorusi za bardzo mało prawdopodobną.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "ISW: a Belarus ground invasion is very unlikely, but Russia may use Belarusian airspace to hit western Ukraine",
+     "url": "https://euromaidanpress.com/2026/05/27/isw-a-belarus-ground-invasion-is-very-unlikely-but-russia-may-use-belarusian-airspace-to-hit-western-ukraine/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "ISW oceniał, że Białoruś bardzo mało prawdopodobnie przeprowadzi lądową inwazję na Ukrainę i że nie widać koncentracji wojsk potrzebnej do takiej operacji.",
+      "data": "2026-05-27",
+      "url": "https://euromaidanpress.com/2026/05/27/isw-a-belarus-ground-invasion-is-very-unlikely-but-russia-may-use-belarusian-airspace-to-hit-western-ukraine/",
+      "title": "ISW: a Belarus ground invasion is very unlikely, but Russia may use Belarusian airspace to hit western Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-ukraina-porazi-ofensywe-z-bialorusi-artyleria": {
+   "person": "konrad-muzyka",
+   "thesis": "W razie ofensywy z Białorusi Ukraińcy dość łatwo skierują wojska rosyjskie i białoruskie na nieliczne drogi i porażą je artylerią.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest nowa ofensywa z terytorium Białorusi. Nie doszło do niej; w maju 2026 roku ISW uznawał lądową inwazję z Białorusi za bardzo mało prawdopodobną.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "ISW: a Belarus ground invasion is very unlikely, but Russia may use Belarusian airspace to hit western Ukraine",
+     "url": "https://euromaidanpress.com/2026/05/27/isw-a-belarus-ground-invasion-is-very-unlikely-but-russia-may-use-belarusian-airspace-to-hit-western-ukraine/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "ISW oceniał, że Białoruś bardzo mało prawdopodobnie przeprowadzi lądową inwazję na Ukrainę i że nie widać koncentracji wojsk potrzebnej do takiej operacji.",
+      "data": "2026-05-27",
+      "url": "https://euromaidanpress.com/2026/05/27/isw-a-belarus-ground-invasion-is-very-unlikely-but-russia-may-use-belarusian-airspace-to-hit-western-ukraine/",
+      "title": "ISW: a Belarus ground invasion is very unlikely, but Russia may use Belarusian airspace to hit western Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-cywilne-protesty-nie-obala-lukaszenki": {
+   "person": "konrad-muzyka",
+   "thesis": "Zwykli cywile protestujący na ulicach nie obalą Łukaszenki.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Łukaszenka nie został obalony przez ulicę. W styczniu 2025 r. ogłoszono jego zwycięstwo w wyborach z wynikiem około 87%, 25 marca 2025 r. został zaprzysiężony na siódmą kadencję, a 17 grudnia 2026 r. wciąż występował jako prezydent. Teza nie ma terminu, więc nie jest jeszcze ostatecznie rozstrzygnięta.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'",
+     "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future"
+    },
+    {
+     "title": "Лукашенко: Беларусь будет прилагать усилия для мирного диалога и с соседями, и с остальным миром",
+     "url": "https://www.sb.by/articles/lukashenko-belarus-budet-prilagat-usiliya-dlya-mirnogo-dialoga-i-s-sosedyami-i-s-ostalnym-mirom.html"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Jesienią 2022 r. po brutalnym stłumieniu protestów z 2020 r. opozycja była w więzieniach lub na emigracji i nikt poważnie nie spodziewał się rychłego obalenia Łukaszenki przez ulicę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "25 marca 2025 r. Łukaszenka został zaprzysiężony na kolejną kadencję po wyborach, w których według komisji dostał blisko 87% głosów.",
+      "data": "2025-03-25",
+      "url": "https://www.euronews.com/2025/03/25/lukashenko-sworn-in-again-as-belarus-president-tells-critics-you-have-no-future",
+      "title": "Lukashenko sworn in again as Belarus' president, tells critics 'You have no future'"
+     },
+     {
+      "fakt": "17 grudnia 2026 r. Łukaszenka jako prezydent wygłosił orędzie na Ogólnobiałoruskim Zgromadzeniu Ludowym.",
+      "data": "2026-12-17",
+      "url": "https://www.sb.by/articles/lukashenko-belarus-budet-prilagat-usiliya-dlya-mirnogo-dialoga-i-s-sosedyami-i-s-ostalnym-mirom.html",
+      "title": "Лукашенко: Беларусь будет прилагать усилия для мирного диалога и с соседями, и с остальным миром"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na przebieg protestów z 2020 r., które władze stłumiły; od tego czasu masowe protesty nie wróciły do poziomu zagrażającego władzy."
+    }
+   }
+  },
+  "kms-bialorus-nadal-udostepni-terytorium-rosji": {
+   "person": "konrad-muzyka",
+   "thesis": "W najbliższej przyszłości Białoruś nadal będzie udostępniać Rosji terytorium do ataków na Ukrainę i zapewniać jej wsparcie logistyczne.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2023 r. rosyjskie MiG-31K, zdolne przenosić pociski Kindżał, nadal startowały z białoruskiego lotniska Maczuliszcze, a Białoruś przekazywała Rosji amunicję i zapewniała zaplecze.",
+   "outcomeDate": "2023-03-09",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Air-raid warning issued all over Ukraine due to take-off of MiG fighter in Belarus",
+     "url": "https://www.pravda.com.ua/eng/news/2023/03/09/7392662/"
+    },
+    {
+     "title": "Investigation: Belarus sent over 130,000 tons of munitions to Russia in first year of full-scale war",
+     "url": "https://kyivindependent.com/investigation-belarus-sent-over-130-000-tons-of-munitions-to-russia-in-first-year-of-full-scale-war/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2022 r. Białoruś była głęboko zależna od Rosji i od początku inwazji służyła jej za zaplecze, więc zmiana była mało prawdopodobna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "9 marca 2023 r. rosyjski MiG-31K wystartował z Maczuliszcz na Białorusi, co wywołało alarm w całej Ukrainie.",
+      "data": "2023-03-09",
+      "url": "https://www.pravda.com.ua/eng/news/2023/03/09/7392662/",
+      "title": "Air-raid warning issued all over Ukraine due to take-off of MiG fighter in Belarus"
+     },
+     {
+      "fakt": "Od stycznia 2022 do lutego 2023 r. Białoruś przekazała Rosji 131 582 tony amunicji.",
+      "data": "2023-06-10",
+      "url": "https://kyivindependent.com/investigation-belarus-sent-over-130-000-tons-of-munitions-to-russia-in-first-year-of-full-scale-war/",
+      "title": "Investigation: Belarus sent over 130,000 tons of munitions to Russia in first year of full-scale war"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-bialorus-nadal-dostarczy-bron-rosji": {
+   "person": "konrad-muzyka",
+   "thesis": "Białoruś nadal będzie dostarczać broń i amunicję rosyjskim siłom walczącym m.in. w Donbasie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Białoruś dalej zaopatrywała Rosję w kolejnych latach. Według zestawienia serwisu Militarnyi w 2024 r. dostarczyła 192 wagony amunicji, a od września 2023 r. miała co miesiąc dostarczać komponenty do rakiet 122 mm.",
+   "outcomeDate": "2024",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Role of Defense Industry of Belarus in Russian Aggression Against Ukraine",
+     "url": "https://militarnyi.com/en/articles/role-of-defense-industry-of-belarus-in-russian-aggression-against-ukraine/"
+    },
+    {
+     "title": "Investigation: Belarus sent over 130,000 tons of munitions to Russia in first year of full-scale war",
+     "url": "https://kyivindependent.com/investigation-belarus-sent-over-130-000-tons-of-munitions-to-russia-in-first-year-of-full-scale-war/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2022 r. Białoruś od miesięcy przekazywała Rosji sprzęt i amunicję ze swoich zapasów, więc kontynuacja była powszechnie oczekiwana.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od września 2023 r. Białoruś zobowiązała się dostarczać Rosji części do rakiet 122 mm, a w 2024 r. dostawy amunicji wyniosły 192 wagony (ok. 4,5–5 tys. ton).",
+      "data": "2024",
+      "url": "https://militarnyi.com/en/articles/role-of-defense-industry-of-belarus-in-russian-aggression-against-ukraine/",
+      "title": "Role of Defense Industry of Belarus in Russian Aggression Against Ukraine"
+     },
+     {
+      "fakt": "Od stycznia 2022 do lutego 2023 r. Białoruś przekazała Rosji 131 582 tony amunicji (dane kolejarzy).",
+      "data": "2023-06-10",
+      "url": "https://kyivindependent.com/investigation-belarus-sent-over-130-000-tons-of-munitions-to-russia-in-first-year-of-full-scale-war/",
+      "title": "Investigation: Belarus sent over 130,000 tons of munitions to Russia in first year of full-scale war"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-rosja-utrzyma-intensywnosc-wojny-2-3-lata": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosja może utrzymać obecną intensywność działań wojennych przez kolejne dwa–trzy lata.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja utrzymała wysoką intensywność walk przez 2024 i 2025 r.: w 2025 r. sztab Ukrainy odnotował 61 605 starć, a Rosja zajęła 4336 km². Walki trwały z dużym natężeniem także w 2026 r., choć tempo rosyjskich postępów spadło.",
+   "outcomeDate": "2025",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "61,605 combat engagements and nearly 2 million shellings: front-line overview for 2025",
+     "url": "https://mod.gov.ua/en/news/61-605-combat-engagements-and-nearly-2-million-shellings-front-line-overview-for-2025"
+    },
+    {
+     "title": "Russia occupied 0.72% of Ukraine's territory in 2025, DeepState reports",
+     "url": "https://euromaidanpress.com/2026/01/02/russia-seized-4336-km%c2%b2-of-ukraine-in-2025-nearly-double-2023-2024-combined-losses"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2023 r., po nieudanej ukraińskiej kontrofensywie, rosyjska produkcja zbrojeniowa rosła, a wiele ocen dawało Rosji zdolność prowadzenia wojny co najmniej do 2025 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. Sztab Generalny Ukrainy odnotował 61 605 starć bojowych; intensywność walk pozostawała wysoka przez cały rok.",
+      "data": "2026-01-05",
+      "url": "https://mod.gov.ua/en/news/61-605-combat-engagements-and-nearly-2-million-shellings-front-line-overview-for-2025",
+      "title": "61,605 combat engagements and nearly 2 million shellings: front-line overview for 2025"
+     },
+     {
+      "fakt": "Według DeepState Rosja zajęła w 2025 r. 4336 km² ukraińskiego terytorium.",
+      "data": "2026-01-02",
+      "url": "https://euromaidanpress.com/2026/01/02/russia-seized-4336-km%c2%b2-of-ukraine-in-2025-nearly-double-2023-2024-combined-losses",
+      "title": "Russia occupied 0.72% of Ukraine's territory in 2025, DeepState reports"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał produkcję i remonty sprzętu, amunicję i drony; wysiłek wojenny utrzymał się, choć sama statystyka walk nie rozstrzyga o każdym z tych czynników."
+    }
+   }
+  },
+  "kms-szczyt-rosyjskiej-produkcji-zbrojeniowej-2024": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosyjski przemysł zbrojeniowy osiągnie szczyt możliwości produkcyjnych w 2024 r.",
+   "outcome": "chybiona",
+   "outcomeNote": "Rok 2024 nie był szczytem. Według estońskiego wywiadu Rosja wyprodukowała w 2024 r. około 4,5 mln pocisków artyleryjskich, moździerzowych i rakietowych, a w 2025 r. już około 7 mln.",
+   "outcomeDate": "2025",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian shell production reaches 7 million annually, 17 times pre-invasion levels – Estonian intelligence",
+     "url": "https://euromaidanpress.com/2026/02/11/russian-shell-production-reaches-7-million-annually-17-times-pre-invasion-levels-estonian-intelligence/"
+    },
+    {
+     "title": "Russia expands large-calibre ammunition production and stockpiles for potential future conflicts",
+     "url": "https://raport.valisluureamet.ee/2026/en/5-russian-armed-forces/5-2-russia-expands-large-calibre-ammunition-production-and-stockpiles-for-potential-future-conflicts/"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "W grudniu 2023 r. Rosja gwałtownie zwiększała wydatki wojskowe na 2024 r. i rozbudowywała zakłady, a zdania, czy i kiedy trafi na sufit, były podzielone.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Produkcja pocisków artyleryjskich, moździerzowych i rakietowych w Rosji wzrosła z ok. 4,5 mln w 2024 r. do ok. 7 mln w 2025 r. (dane estońskiego wywiadu).",
+      "data": "2026-02-11",
+      "url": "https://euromaidanpress.com/2026/02/11/russian-shell-production-reaches-7-million-annually-17-times-pre-invasion-levels-estonian-intelligence/",
+      "title": "Russian shell production reaches 7 million annually, 17 times pre-invasion levels – Estonian intelligence"
+     },
+     {
+      "fakt": "Estoński wywiad podał w raporcie na 2026 r., że w 2025 r. rosyjski przemysł wyprodukował ok. 7 mln sztuk amunicji dużego kalibru.",
+      "data": "2026",
+      "url": "https://raport.valisluureamet.ee/2026/en/5-russian-armed-forces/5-2-russia-expands-large-calibre-ammunition-production-and-stockpiles-for-potential-future-conflicts/",
+      "title": "Russia expands large-calibre ammunition production and stockpiles for potential future conflicts"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-wydatki-rosji-na-bezpieczenstwo-nie-do-utrzymania": {
+   "person": "konrad-muzyka",
+   "thesis": "Wydatków na sektor bezpieczeństwa rzędu 40% budżetu federalnego Rosja prawdopodobnie nie zdoła utrzymać przez 5–10 lat.",
+   "outcome": "otwarta",
+   "outcomeNote": "Okres 5–10 lat jeszcze nie minął. Na razie Rosja utrzymuje bardzo wysoki poziom: w budżecie na 2026 r. na wojsko i bezpieczeństwo przypada 38% wydatków federalnych, a w planach na 2027 r. 43,9%. Po trzech latach nie da się stwierdzić, czy wytrzyma to przez dekadę.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Nearly 40% of Russian budget earmarked for military and police from next year",
+     "url": "https://novayagazeta.eu/en/articles/2025/09/30/nearly-40-of-russian-budget-earmarked-for-military-and-police-from-next-year-en-news"
+    },
+    {
+     "title": "Russia Plans Record 17.1 Trillion-Ruble Defense Budget as War Costs Deepen Fiscal Strain",
+     "url": "https://www.kyivpost.com/post/85620"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "niska",
+   "priorContext": "Pod koniec 2023 r. rosyjski budżet na 2024 r. gwałtownie zwiększał wydatki wojskowe; wielu ekonomistów uważało, że takie tempo da się utrzymać kilka lat, ale nie dekadę, zwłaszcza że po ewentualnym końcu wojny wydatki mogłyby spaść.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Budżet na 2026 r. przeznacza na obronę i organy siłowe 38% wydatków federalnych.",
+      "data": "2025-09-30",
+      "url": "https://novayagazeta.eu/en/articles/2025/09/30/nearly-40-of-russian-budget-earmarked-for-military-and-police-from-next-year-en-news",
+      "title": "Nearly 40% of Russian budget earmarked for military and police from next year"
+     },
+     {
+      "fakt": "Plan na 2027 r. zakłada 17,1 bln rubli na obronę i łącznie z bezpieczeństwem 21,4 bln rubli, czyli 43,9% wydatków.",
+      "data": "2026-09-29",
+      "url": "https://www.kyivpost.com/post/85620",
+      "title": "Russia Plans Record 17.1 Trillion-Ruble Defense Budget as War Costs Deepen Fiscal Strain"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-usa-nie-wystarczy-wozow-na-nowe-brygady": {
+   "person": "konrad-muzyka",
+   "thesis": "W 2024 r. USA nie przekażą Ukrainie tylu wozów i transporterów opancerzonych, by mogła utworzyć nowe brygady lub doposażyć stare.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Pod koniec listopada 2024 r. Zełenski mówił, że partnerzy wyposażyli tylko dwie i pół z dziesięciu nowych brygad. Według Reutersa do początku grudnia dotarło ok. 30% obiecanych przez USA wozów opancerzonych.",
+   "outcomeDate": "2024-12",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Equipment problems in the Ukrainian army. Day 1014 of the war",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2024-12-03/equipment-problems-ukrainian-army-day-1014-war"
+    },
+    {
+     "title": "Under Biden, internal debate, stockpile concerns delayed weapons to Ukraine",
+     "url": "https://www.khaleejtimes.com/world/americas/under-biden-internal-debate-stockpile-concerns-delayed-weapons-to-ukraine"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2023 r. pakiet pomocy dla Ukrainy utknął w Kongresie, a zapasy sprzętu do przekazania były ograniczone.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zełenski: partnerzy wyposażyli tylko dwie i pół z dziesięciu nowo formowanych brygad, o które prosił Kijów.",
+      "data": "2024-11-30",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2024-12-03/equipment-problems-ukrainian-army-day-1014-war",
+      "title": "Equipment problems in the Ukrainian army. Day 1014 of the war"
+     },
+     {
+      "fakt": "Do początku grudnia 2024 r. dotarło tylko ok. 30% obiecanych przez USA wozów opancerzonych.",
+      "data": "2025-02-03",
+      "url": "https://www.khaleejtimes.com/world/americas/under-biden-internal-debate-stockpile-concerns-delayed-weapons-to-ukraine",
+      "title": "Under Biden, internal debate, stockpile concerns delayed weapons to Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał brak sprzętu i ograniczone dostawy; dostawy faktycznie się opóźniały, choć przyczyną były też wstrzymanie finansowania w Kongresie i wolna realizacja."
+    }
+   }
+  },
+  "kms-rosja-bedzie-atakowac-zima-i-przeprowadzi-operacje": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosyjskie ataki będą trwały zimą i prawdopodobnie w ciągu dwóch–trzech miesięcy Rosja przeprowadzi jakąś większą operację.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja atakowała przez całą zimę. W lutym 2024 r., po około czterech miesiącach szturmu, zajęła Awdijiwkę, co było jej największym zyskiem od zdobycia Bachmutu, a zaraz potem nacierała też pod Robotynem na Zaporożu.",
+   "outcomeDate": "2024-02-17",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia claims control of Avdiivka after outnumbered Ukrainian defenders withdrew",
+     "url": "https://www.pbs.org/newshour/world/russia-claims-control-of-avdiivka-after-outnumbered-ukrainian-defenders-withdrew"
+    },
+    {
+     "title": "Ukraine Says Russia Attacking With 'Heavy Fire' in South",
+     "url": "https://www.themoscowtimes.com/2024/02/19/ukraine-says-russia-attacking-with-heavy-fire-in-south-a84151"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2023 r. Rosja miała już inicjatywę po nieudanej ukraińskiej kontrofensywie i szturmowała Awdijiwkę; dalszych ataków powszechnie się spodziewano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 lutego 2024 r. Rosja ogłosiła zajęcie Awdijiwki, a ukraińskie dowództwo wycofało wojska; szturmujących szacowano na około 15 tys.",
+      "data": "2024-02-17",
+      "url": "https://www.pbs.org/newshour/world/russia-claims-control-of-avdiivka-after-outnumbered-ukrainian-defenders-withdrew",
+      "title": "Russia claims control of Avdiivka after outnumbered Ukrainian defenders withdrew"
+     },
+     {
+      "fakt": "19 lutego 2024 r. ukraińskie wojsko informowało o wielu rosyjskich atakach pod Robotynem na Zaporożu.",
+      "data": "2024-02-19",
+      "url": "https://www.themoscowtimes.com/2024/02/19/ukraine-says-russia-attacking-with-heavy-fire-in-south-a84151",
+      "title": "Ukraine Says Russia Attacking With 'Heavy Fire' in South"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Rosjanie dobrze radzą sobie zimą i często wykorzystują ją do ofensywy, a tej zimy rzeczywiście atakowali."
+    }
+   }
+  },
+  "kms-rosja-zdolna-do-duzej-operacji-zaczepnej": {
+   "person": "konrad-muzyka",
+   "thesis": "Dzięki rosnącej produkcji zbrojeniowej i liczbie żołnierzy Rosja będzie w stanie przeprowadzić w ciągu roku dużą operację zaczepną.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2024 roku Rosja prowadziła szeroką ofensywę: zajęła około 4168 km² (według ISW, wliczając odzyskane tereny w obwodzie kurskim), w tym Awdijiwkę, Sełydowe, Wuhłedar i Kurachowe.",
+   "outcomeDate": "2024",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia gained 4,000sq km of Ukraine in 2024. How many soldiers did it lose?",
+     "url": "https://www.aljazeera.com/news/2025/1/8/russia-gained-4000sq-km-of-ukraine-in-2024-how-many-soldiers-did-it-lose"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2023 po nieudanej kontrofensywie Ukrainy Rosja przejmowała inicjatywę, a jej produkcja wojenna rosła.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2024 roku siły rosyjskie zdobyły 4168 km² (według ISW) i zajęły Awdijiwkę, Sełydowe, Wuhłedar oraz Kurachowe.",
+      "data": "2025-01-08",
+      "url": "https://www.aljazeera.com/news/2025/1/8/russia-gained-4000sq-km-of-ukraine-in-2024-how-many-soldiers-did-it-lose",
+      "title": "Russia gained 4,000sq km of Ukraine in 2024. How many soldiers did it lose?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na produkcję i liczebność; Rosja utrzymała ofensywę przy dużych stratach, choć same dane o zdobyczach nie dowodzą przyczyn."
+    }
+   }
+  },
+  "kms-ataki-jak-pod-awdijiwka-bez-wylomu": {
+   "person": "konrad-muzyka",
+   "thesis": "Jeśli Rosjanie będą atakować tak jak pod Awdijiwką, prawdopodobieństwo, że w ciągu roku uzyskają większy wyłom w ukraińskiej obronie, jest bardzo małe.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2024 r. Rosjanie nacierali i posuwali się naprzód, zajmując 4168 km² (w tym część w obwodzie kurskim), głównie pola i małe miejscowości. Zdobyli cztery średniej wielkości miasta (największe miało przed wojną ok. 31 tys. mieszkańców), ale nie przełamali frontu w większej skali.",
+   "outcomeDate": "2024-12-31",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russians occupied 4,168 sq km of Ukrainian territory in 2024, losing 420,000 soldiers – ISW",
+     "url": "https://www.pravda.com.ua/eng/news/2025/01/01/7491569/"
+    },
+    {
+     "title": "3 Key Developments in the Russia-Ukraine War in 2024",
+     "url": "https://www.themoscowtimes.com/2024/12/27/3-key-developments-in-the-russia-ukraine-war-in-2024-2-a87402"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2023 r., po nieudanej ukraińskiej kontrofensywie, Rosjanie ponosili pod Awdijiwką duże straty przy niewielkich postępach; obawiano się spadku zachodniej pomocy, ale większego przełamania frontu raczej nie oczekiwano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2024 r. Rosja zajęła 4168 km², głównie pola i małe miejscowości, oraz cztery średniej wielkości miasta: Awdijiwkę, Sełydowe, Wuhłedar i Kurachowe.",
+      "data": "2025-01-01",
+      "url": "https://www.pravda.com.ua/eng/news/2025/01/01/7491569/",
+      "title": "Russians occupied 4,168 sq km of Ukrainian territory in 2024, losing 420,000 soldiers – ISW"
+     },
+     {
+      "fakt": "W grudniu 2024 r. siły rosyjskie były kilka kilometrów od Pokrowska, którego mimo wielomiesięcznego naporu nie zajęły.",
+      "data": "2024-12-27",
+      "url": "https://www.themoscowtimes.com/2024/12/27/3-key-developments-in-the-russia-ukraine-war-in-2024-2-a87402",
+      "title": "3 Key Developments in the Russia-Ukraine War in 2024"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-dobrowolny-zaciag-nie-zaspokoi-potrzeb-ukrainy": {
+   "person": "konrad-muzyka",
+   "thesis": "Wzmożony dobrowolny zaciąg nie zaspokoi potrzeb kadrowych ukraińskiej armii.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W kwietniu 2024 r. Ukraina obniżyła wiek mobilizacji z 27 do 25 lat i zaostrzyła przepisy, by uzupełnić braki. W styczniu 2026 r. minister obrony mówił o 200 tys. żołnierzy samowolnie nieobecnych i 2 mln osób poszukiwanych za uchylanie się od mobilizacji.",
+   "outcomeDate": "2024-04-02",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine drops its conscription age to 25 to replenish huge troop shortfall",
+     "url": "https://www.pbs.org/newshour/world/ukraine-drops-its-conscription-age-to-25-to-replenish-huge-troop-shortfall"
+    },
+    {
+     "title": "2 million Ukrainians evading mobilization, another 200,000 soldiers AWOL, new defense minister says",
+     "url": "https://kyivindependent.com/ukraine-soldiers-awol-mobilization/"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2023 r. ukraińskie dowództwo mówiło o potrzebie setek tysięcy nowych żołnierzy, a napływ ochotników wyraźnie osłabł.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ukraina obniżyła wiek mobilizacji z 27 do 25 lat, by uzupełnić braki w armii.",
+      "data": "2024-04-03",
+      "url": "https://www.pbs.org/newshour/world/ukraine-drops-its-conscription-age-to-25-to-replenish-huge-troop-shortfall",
+      "title": "Ukraine drops its conscription age to 25 to replenish huge troop shortfall"
+     },
+     {
+      "fakt": "Minister obrony Fedorow podał, że 2 mln Ukraińców jest poszukiwanych za uchylanie się od mobilizacji, a ok. 200 tys. żołnierzy jest samowolnie nieobecnych.",
+      "data": "2026-01-14",
+      "url": "https://kyivindependent.com/ukraine-soldiers-awol-mobilization/",
+      "title": "2 million Ukrainians evading mobilization, another 200,000 soldiers AWOL, new defense minister says"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że bez mobilizacji ochotnicy nie pokryją strat i potrzeb, co potwierdziły późniejsze decyzje i braki."
+    }
+   }
+  },
+  "kms-wiecej-bradleyow-i-zapowiedz-zachodnich-czolgow": {
+   "person": "konrad-muzyka",
+   "thesis": "Dostawy wozów Bradley dla Ukrainy się zwiększą, a najpóźniej w ciągu kilku miesięcy pojawi się informacja o przekazaniu Kijowowi zachodnich czołgów.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "19 stycznia 2023 r. USA ogłosiły dodatkowe 59 wozów Bradley (wcześniej obiecały 50). 25 stycznia 2023 r. Niemcy ogłosiły przekazanie 14 czołgów Leopard 2, a USA czołgów Abrams.",
+   "outcomeDate": "2023-01-25",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Strykers, more Bradleys part of Pentagon's new $2.5B military aid package for Ukraine",
+     "url": "https://stripes.com/theaters/us/2023-01-19/ukraine-russia-military-aid-pentagon-8822705.html"
+    },
+    {
+     "title": "US will send dozens of Abrams tanks to Ukraine, Biden announces",
+     "url": "https://www.aljazeera.com/news/2023/1/25/us-will-send-dozens-of-abrams-tanks-to-ukraine-biden-announces"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "W połowie stycznia 2023 r. Polska głośno naciskała na Leopardy, Wielka Brytania szykowała się do przekazania Challengerów, a kolejne pakiety USA były regułą.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Nowy pakiet USA z 19 stycznia 2023 r. objął 59 dodatkowych wozów Bradley, ponad 50 obiecanych na początku miesiąca.",
+      "data": "2023-01-20",
+      "url": "https://stripes.com/theaters/us/2023-01-19/ukraine-russia-military-aid-pentagon-8822705.html",
+      "title": "Strykers, more Bradleys part of Pentagon's new $2.5B military aid package for Ukraine"
+     },
+     {
+      "fakt": "25 stycznia 2023 r. Biden ogłosił wysłanie czołgów Abrams; Niemcy zgodziły się przekazać 14 czołgów Leopard 2.",
+      "data": "2023-01-25",
+      "url": "https://www.aljazeera.com/news/2023/1/25/us-will-send-dozens-of-abrams-tanks-to-ukraine-biden-announces",
+      "title": "US will send dozens of Abrams tanks to Ukraine, Biden announces"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał pierwsze dostawy ciężkiego sprzętu za przełom otwierający drogę kolejnym i rzeczywiście kolejne pakiety przyszły niemal od razu."
+    }
+   }
+  },
+  "kms-uzupelnienie-polskiego-sprzetu-zajmie-3-4-lata": {
+   "person": "konrad-muzyka",
+   "thesis": "Uzupełnienie polskiego sprzętu przekazanego Ukrainie zajmie trzy–cztery lata, a w razie przekazania Leopardów jeszcze dłużej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Według raportu KPRM Polska przekazała 318 czołgów (w tym Leopardy 2A4) i 586 innych pojazdów pancernych. Liczbę czołgów nadrobiono z nawiązką: do grudnia 2026 r. dotarło m.in. 366 Abramsów, ale następców BWP-1 było mało (36 Borsuków w wojsku). Nie ma oficjalnej miary pokazującej, kiedy uzupełniono cały przekazany sprzęt, a obraz różni się zależnie od jego rodzaju.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Czwarta rocznica rosyjskiej inwazji. Tyle sprzętu wojskowego Polska przekazała Ukrainie",
+     "url": "https://www.rmf24.pl/wojna-w-ukrainie/news-czwarta-rocznica-rosyjskiej-inwazji-tyle-sprzetu-wojskowego-,nId,8067793"
+    },
+    {
+     "title": "Poland Completes Delivery of 250 Abrams M1A2 SEPv3 Tanks From US",
+     "url": "https://thedefensepost.com/2026/12/01/poland-completes-abrams-delivery/"
+    },
+    {
+     "title": "Poland Received 18 More New Borsuk IFVs Ahead of Schedule: The Number of Vehicles in the Army Will Double",
+     "url": "https://militarnyi.com/en/news/poland-18-more-new-borsuk-ifvs-army-double/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W styczniu 2023 r. Polska miała już kontrakty na Abramsy, K2, K9 i Borsuki z dostawami rozłożonymi na kilka i więcej lat, a skala donacji nie była w pełni jawna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Polska przekazała Ukrainie 318 czołgów, 586 pojazdów pancernych, 137 systemów artyleryjskich i 20 statków powietrznych (raport KPRM z października 2025 r.).",
+      "data": "2025",
+      "url": "https://www.rmf24.pl/wojna-w-ukrainie/news-czwarta-rocznica-rosyjskiej-inwazji-tyle-sprzetu-wojskowego-,nId,8067793",
+      "title": "Czwarta rocznica rosyjskiej inwazji. Tyle sprzętu wojskowego Polska przekazała Ukrainie"
+     },
+     {
+      "fakt": "Do 1 grudnia 2026 r. Polska odebrała wszystkie 250 Abramsów M1A2 SEPv3; razem ze 116 M1A1 ma 366 Abramsów.",
+      "data": "2026-12-01",
+      "url": "https://thedefensepost.com/2026/12/01/poland-completes-abrams-delivery/",
+      "title": "Poland Completes Delivery of 250 Abrams M1A2 SEPv3 Tanks From US"
+     },
+     {
+      "fakt": "Po grudniowej dostawie 18 sztuk wojsko ma 36 seryjnych Borsuków, następców BWP-1.",
+      "data": "2026-12",
+      "url": "https://militarnyi.com/en/news/poland-18-more-new-borsuk-ifvs-army-double/",
+      "title": "Poland Received 18 More New Borsuk IFVs Ahead of Schedule: The Number of Vehicles in the Army Will Double"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-obie-strony-zechca-ofensywy-w-kwietniu-2023": {
+   "person": "konrad-muzyka",
+   "thesis": "W okolicach kwietnia 2023 r. obie strony będą chciały przejść do ofensywy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W kwietniu 2023 r. Rosjanie nadal atakowali pod Bachmutem, Awdijiwką i Marjinką, a Ukraina szykowała kontrofensywę, która ruszyła na początku czerwca.",
+   "outcomeDate": "2023-04",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Situation update of General Staff of UAF regarding russian invasion as of 6 p.m., April 24, 2023",
+     "url": "https://www.kmu.gov.ua/en/news/operatyvna-informatsiia-heneralnoho-shtabu-zbroinykh-syl-ukrainy-stanom-na-1800-24042023-shchodo-rosiiskoho-vtorhnennia"
+    },
+    {
+     "title": "Ukrainian counter-offensive in the south of the country. Day 470 of the war",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2023-06-09/ukrainian-counter-offensive-south-country-day-470-war"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2023 r. powszechnie oczekiwano wiosennych działań ofensywnych obu stron: Rosji po mobilizacji, a Ukrainy po dostawach zachodnich czołgów i wozów bojowych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 kwietnia 2023 r. sztab Ukrainy informował o rosyjskich działaniach ofensywnych na kierunkach Bachmutu, Awdijiwki i Marjinki.",
+      "data": "2023-04-24",
+      "url": "https://www.kmu.gov.ua/en/news/operatyvna-informatsiia-heneralnoho-shtabu-zbroinykh-syl-ukrainy-stanom-na-1800-24042023-shchodo-rosiiskoho-vtorhnennia",
+      "title": "Situation update of General Staff of UAF regarding russian invasion as of 6 p.m., April 24, 2023"
+     },
+     {
+      "fakt": "Ukraińska kontrofensywa na południu ruszyła 4 czerwca 2023 r.",
+      "data": "2023-06-09",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2023-06-09/ukrainian-counter-offensive-south-country-day-470-war",
+      "title": "Ukrainian counter-offensive in the south of the country. Day 470 of the war"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał to z czasem na szkolenie i przekazanie sprzętu oraz z mobilizacją w Rosji; ukraińskie natarcie ruszyło po dostawach, druga fala mobilizacji nie nastąpiła."
+    }
+   }
+  },
+  "kms-negocjacje-o-ukrainie-potrwaja-miesiacami": {
+   "person": "konrad-muzyka",
+   "thesis": "Proces negocjacyjny w sprawie wojny na Ukrainie, jeśli się rozpocznie z udziałem Ukrainy, potrwa zapewne miesiącami.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Trójstronne rozmowy USA, Ukrainy i Rosji odbyły się w Abu Zabi w styczniu 2026 r. i nie przyniosły porozumienia. Kolejna runda w listopadzie 2026 r. nadal nie dała przełomu w sprawie rozejmu i terytoriów.",
+   "outcomeDate": "2026-11-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "US-brokered Russia-Ukraine talks close with no breakthrough",
+     "url": "https://www.aljazeera.com/news/2026/1/24/us-brokered-talks-on-ukraine-close-with-no-breakthrough"
+    },
+    {
+     "title": "Where the Russia-Ukraine peace talks stand after Abu Dhabi",
+     "url": "https://www.atlanticcouncil.org/?p=959899"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2025 r., przed szczytem na Alasce, stanowiska Rosji i Ukrainy były bardzo odległe i mało kto oczekiwał szybkiego porozumienia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Drugi dzień rozmów w Abu Zabi z udziałem Ukrainy, Rosji i USA zakończył się bez porozumienia.",
+      "data": "2026-01-24",
+      "url": "https://www.aljazeera.com/news/2026/1/24/us-brokered-talks-on-ukraine-close-with-no-breakthrough",
+      "title": "US-brokered Russia-Ukraine talks close with no breakthrough"
+     },
+     {
+      "fakt": "Po dwóch dniach rozmów w Abu Zabi w listopadzie 2026 r. nie było przełomu w sprawie rozejmu ani terytoriów.",
+      "data": "2026-11-11",
+      "url": "https://www.atlanticcouncil.org/?p=959899",
+      "title": "Where the Russia-Ukraine peace talks stand after Abu Dhabi"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał maksymalistyczne cele Rosji i jej przewagę, a spór o terytoria wciąż blokował porozumienie."
+    }
+   }
+  },
+  "kms-rosja-utrzyma-tempo-tworzenia-jednostek": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosja utrzyma tempo tworzenia nowych i odbudowy istniejących jednostek mimo bardzo dużych strat.",
+   "outcome": "otwarta",
+   "outcomeNote": "Obraz jest mieszany: rekrutacja długo trzymała się na wysokim poziomie, ale w 2026 r. dane z budżetów regionów pokazały mniej kontraktów niż rok wcześniej (ok. 234 tys. wobec 260 tys. od stycznia do sierpnia), choć dane federalne za I półrocze były zbliżone. Według ukraińskiego serwisu do października 2026 r. powstała jedna nowa dywizja wobec trzech w 2025 r.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian recruitment roundup, September 2026",
+     "url": "https://janiskluge.substack.com/p/russian-recruitment-roundup-september"
+    },
+    {
+     "title": "russia Forms New Division for First Time in Year and Sends It Into Battle for Kostiantynivka: What Does It Mean?",
+     "url": "https://en.defence-ua.com/analysis/russia_forms_new_division_for_the_first_time_in_a_year_and_sends_it_into_the_battle_for_kostiantynivka_what_does_this_show-19987.html"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2025 r. Rosja rekrutowała około tysiąca ludzi dziennie i eksperci spodziewali się utrzymania tego tempa co najmniej do końca roku.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od stycznia do sierpnia 2026 r. według danych regionalnych podpisano ok. 234 tys. kontraktów wobec 260 tys. rok wcześniej; dane federalne za I półrocze to 131,3 tys. wobec 127,5 tys.",
+      "data": "2026-09-10",
+      "url": "https://janiskluge.substack.com/p/russian-recruitment-roundup-september",
+      "title": "Russian recruitment roundup, September 2026"
+     },
+     {
+      "fakt": "W 2026 r. (do początku października) powstała jedna nowa dywizja, 84. zmechanizowana, wobec trzech w 2025 r.",
+      "data": "2026-10-04",
+      "url": "https://en.defence-ua.com/analysis/russia_forms_new_division_for_the_first_time_in_a_year_and_sends_it_into_the_battle_for_kostiantynivka_what_does_this_show-19987.html",
+      "title": "russia Forms New Division for First Time in Year and Sends It Into Battle for Kostiantynivka: What Does It Mean?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-dezercje-w-ukrainskiej-armii-nie-znikna-szybko": {
+   "person": "konrad-muzyka",
+   "thesis": "Problem dezercji, samowolnych oddaleń i niedoboru żołnierzy po stronie ukraińskiej wkrótce nie zostanie rozwiązany.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W styczniu 2026 r. minister obrony podał, że samowolnie nieobecnych jest ok. 200 tys. żołnierzy. 7 grudnia 2026 r. naczelny dowódca mówił o niewielkim spadku oddaleń i że za wcześnie na ogłaszanie dużej poprawy.",
+   "outcomeDate": "2026-12-07",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "2 million Ukrainians evading mobilization, another 200,000 soldiers AWOL, new defense minister says",
+     "url": "https://kyivindependent.com/ukraine-soldiers-awol-mobilization/"
+    },
+    {
+     "title": "Drapatiy wants to distinguish between self-defense and desertion and change the penalties",
+     "url": "https://news.liga.net/en/war/news/drapatiy-wants-to-distinguish-between-self-defense-and-desertion-and-change-the-penalties"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2025 r. liczba spraw o samowolne oddalenie rosła do rekordów i mało kto spodziewał się szybkiego rozwiązania.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ok. 200 tys. ukraińskich żołnierzy było samowolnie nieobecnych.",
+      "data": "2026-01-14",
+      "url": "https://kyivindependent.com/ukraine-soldiers-awol-mobilization/",
+      "title": "2 million Ukrainians evading mobilization, another 200,000 soldiers AWOL, new defense minister says"
+     },
+     {
+      "fakt": "Drapatyj poinformował o niewielkim spadku samowolnych oddaleń i że jest za wcześnie, by mówić o znaczącej poprawie.",
+      "data": "2026-12-07",
+      "url": "https://news.liga.net/en/war/news/drapatiy-wants-to-distinguish-between-self-defense-and-desertion-and-change-the-penalties",
+      "title": "Drapatiy wants to distinguish between self-defense and desertion and change the penalties"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał problemy strukturalne, jakość dowodzenia i morale; problem faktycznie trwa, choć wpływu poszczególnych przyczyn nie da się tu rozstrzygnąć."
+    }
+   }
+  },
+  "kms-rosja-rozbudowa-sil-pancernych": {
+   "person": "konrad-muzyka",
+   "thesis": "Mimo zagrożenia ze strony dronów Rosja będzie nadal rozbudowywać swoje siły pancerne.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Rosja nadal produkuje i dostarcza armii czołgi: we wrześniu 2026 r. Urałwagonzawod przekazał kolejne T-90M i T-72B3M i mówił o rosnącej produkcji. Skali rozbudowy nie da się jednak dokładnie zmierzyć, a w grudniu 2026 r. minister obrony przyznał, że ograniczono zakupy części pojazdów opancerzonych.",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia Delivers More T-90M and T-72B3M Tanks as It Rebuilds Combat Power in Ukraine",
+     "url": "https://www.armyrecognition.com/news/army-news/2026/russia-delivers-more-t-90m-and-t-72b3m-tanks-as-it-rebuilds-combat-power-in-ukraine"
+    },
+    {
+     "title": "Russia's Armour Reserve Is Shrinking and Refilling at Once, and No Count Shows What Is Usable",
+     "url": "https://www.defenceukraine.com/en/insights/russian-armour-reserve-imagery-2026/"
+    },
+    {
+     "title": "Russia Cuts Tank and Weapons Spending by $18 Billion as Soviet Armor Reserves Dwindle",
+     "url": "https://united24media.com/war-in-ukraine/russia-cuts-tank-and-weapons-spending-by-18-billion-as-soviet-armor-reserves-dwindle-25386"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2025 r. rosyjska gospodarka wojenna utrzymywała produkcję i remonty czołgów, a powszechnie oczekiwano, że Rosja będzie odbudowywać siły lądowe także po wojnie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "12 września 2026 r. Urałwagonzawod przekazał armii rosyjskiej kolejne czołgi T-90M i T-72B3M i informował o rosnącej produkcji (bez podania liczby).",
+      "data": "2026-09-12",
+      "url": "https://www.armyrecognition.com/news/army-news/2026/russia-delivers-more-t-90m-and-t-72b3m-tanks-as-it-rebuilds-combat-power-in-ukraine",
+      "title": "Russia Delivers More T-90M and T-72B3M Tanks as It Rebuilds Combat Power in Ukraine"
+     },
+     {
+      "fakt": "Liczba czołgów w rosyjskich składach wynosiła 2088 według badania z czerwca 2026 r. i około 2100 w połowie października; w październiku widać było napływ pojazdów, oceniany przez ISW jako najwyżej częściowa i bardzo skromna odbudowa.",
+      "data": "2026-11-12",
+      "url": "https://www.defenceukraine.com/en/insights/russian-armour-reserve-imagery-2026/",
+      "title": "Russia's Armour Reserve Is Shrinking and Refilling at Once, and No Count Shows What Is Usable"
+     },
+     {
+      "fakt": "W grudniu 2026 r. minister obrony Biełousow poinformował, że w 2026 r. ograniczono zakupy części typów pojazdów opancerzonych, artylerii i amunicji.",
+      "data": "2026-12-19",
+      "url": "https://united24media.com/war-in-ukraine/russia-cuts-tank-and-weapons-spending-by-18-billion-as-soviet-armor-reserves-dwindle-25386",
+      "title": "Russia Cuts Tank and Weapons Spending by $18 Billion as Soviet Armor Reserves Dwindle"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał produkcję 250–300 czołgów T-90M rocznie z tendencją wzrostową; szacunki potwierdzają taki rząd wielkości, ale dalszy wzrost nie jest potwierdzony."
+    }
+   }
+  },
+  "kms-rosja-produkcja-t90m-rosnie": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosyjska produkcja czołgów T-90M prawdopodobnie będzie z roku na rok rosnąć.",
+   "outcome": "otwarta",
+   "outcomeNote": "Oficjalnych danych o produkcji nie ma. Według analizy wycieków z października 2025 r. w 2024 r. powstało ok. 240 T-90M (łącznie z remontowanymi), a na 2025 r. spodziewano się podobnej liczby; plany zakładają wzrost do 428 w 2028 r.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Exclusive: Inside Russia's 2026–2036 Tank Fleet Modernization and Buildup Plans",
+     "url": "https://frontelligence.substack.com/p/exclusive-inside-russias-20262036"
+    }
+   ],
+   "prior": 0.5,
+   "priorConfidence": "niska",
+   "priorContext": "W 2025 r. produkcję T-90M szacowano na 200–300 rocznie; po silnym wzroście od 2022 r. nie było pewne, czy moce da się dalej zwiększać.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Szacunek: ok. 240 T-90M w 2024 r. (z remontowanymi i modernizowanymi), w 2025 r. podobnie; plan na 2028 r. to 428 czołgów T-90M i T-90M2.",
+      "data": "2025-10-11",
+      "url": "https://frontelligence.substack.com/p/exclusive-inside-russias-20262036",
+      "title": "Exclusive: Inside Russia's 2026–2036 Tank Fleet Modernization and Buildup Plans"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-ukraina-bez-subwencji-bez-zachodniego-sprzetu": {
+   "person": "konrad-muzyka",
+   "thesis": "Jeśli Ukraina nie dostanie znaczących subwencji na zakup sprzętu zachodniego, nie będzie go kupować, także z fabryk powstających na Ukrainie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunek się nie spełnił: Ukraina dostała duże finansowanie, m.in. z unijnej pożyczki 90 mld euro, z której w lipcu 2026 roku wypłacono 3,47 mld euro na drony, rakiety, obronę powietrzną i myśliwce Gripen. Nie da się więc sprawdzić, co zrobiłaby bez tych pieniędzy.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Commission disburses another €3.47 billion to Ukraine for drones, missiles, air defence and fighter jets",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/commission-disburses-another-eur347-billion-ukraine-drones-missiles-air-defence-and-fighter-jets_en"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2025 roku ukraiński przemysł i budżet były niedofinansowane, a zakupy zachodniej broni opierały się głównie na pomocy partnerów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Komisja Europejska wypłaciła Ukrainie 3,47 mld euro z części obronnej pożyczki 90 mld euro na drony, rakiety, obronę powietrzną i myśliwce Gripen.",
+      "data": "2026-07-31",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/commission-disburses-another-eur347-billion-ukraine-drones-missiles-air-defence-and-fighter-jets_en",
+      "title": "Commission disburses another €3.47 billion to Ukraine for drones, missiles, air defence and fighter jets"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-ukraina-bez-szans-na-przelom": {
+   "person": "konrad-muzyka",
+   "thesis": "Ukraina w najbliższym czasie nie ma szans na operację strategiczną odwracającą negatywny trend na froncie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przez następne pół roku Ukraina nie przeprowadziła operacji, która odwróciłaby bieg walk: Rosja nadal zdobywała teren (około 630 km² w listopadzie 2025 r., 245 km² w styczniu 2026 r.). W lutym 2026 r. Ukraińcy kontratakowali pod Hulajpolem i Ołeksandriwką, ale były to działania o ograniczonej skali.",
+   "outcomeDate": "2026-02",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia occupied more than 4,000 sq km of Ukrainian territory in 2025 – military analysts",
+     "url": "https://www.pravda.com.ua/eng/news/2026/01/01/8014292/"
+    },
+    {
+     "title": "126 km² in February, 245 in January, some 630 last November",
+     "url": "https://euromaidanpress.com/2026/03/02/126-km%c2%b2-in-february-245-in-january-some-630-last-november-russias-gains-drop-while-its-attacks-hold-steady-deep-state-says/"
+    },
+    {
+     "title": "Syrskyi: Ukrainian Defense Forces Launch Counteroffensive Operations Near Huliaipole",
+     "url": "https://militarnyi.com/en/news/syrskyi-ukrainian-defense-forces-launch-counteroffensive-operationsnear-huliaipole/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2025 r. Rosja nacierała m.in. pod Pokrowskiem, Ukraina miała poważne braki kadrowe i nikt nie spodziewał się dużej ukraińskiej kontrofensywy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. Rosja zajęła 4336 km² Ukrainy (DeepState).",
+      "data": "2026-01-01",
+      "url": "https://www.pravda.com.ua/eng/news/2026/01/01/8014292/",
+      "title": "Russia occupied more than 4,000 sq km of Ukrainian territory in 2025 – military analysts"
+     },
+     {
+      "fakt": "Przyrost rosyjskich zdobyczy: około 630 km² w listopadzie 2025 r., 245 km² w styczniu i 126 km² w lutym 2026 r.",
+      "data": "2026-03-02",
+      "url": "https://euromaidanpress.com/2026/03/02/126-km%c2%b2-in-february-245-in-january-some-630-last-november-russias-gains-drop-while-its-attacks-hold-steady-deep-state-says/",
+      "title": "126 km² in February, 245 in January, some 630 last November"
+     },
+     {
+      "fakt": "17 lutego 2026 r. Syrski ogłosił kontrataki pod Hulajpolem i na kierunku ołeksandriwskim; mapy z 9–16 lutego pokazywały zdobycze lokalne.",
+      "data": "2026-02-17",
+      "url": "https://militarnyi.com/en/news/syrskyi-ukrainian-defense-forces-launch-counteroffensive-operationsnear-huliaipole/",
+      "title": "Syrskyi: Ukrainian Defense Forces Launch Counteroffensive Operations Near Huliaipole"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na brak żołnierzy i przewidział ograniczone działania zaczepne, które rzeczywiście nastąpiły; samego wpływu braków kadrowych podane dane nie mierzą."
+    }
+   }
+  },
+  "kms-rosja-szykuje-kolejna-faze-wojny": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosja prawdopodobnie wykorzysta czas na przygotowanie kolejnej fazy wojny, której celem będzie zajęcie reszty Donbasu lub nawet dojście do Dniepru.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2026 r. Rosja prowadziła dalszą ofensywę w Donbasie, w październiku opisywaną jako decydujące natarcie na aglomerację Kramatorsk–Słowiańsk. Celu w pełni nie osiągnęła: 18 grudnia 2026 r. kontrolowała według DeepState 73,5% obwodu donieckiego.",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "The outcome of the battle for Donbas — and the war itself — hinges on whether Ukraine can hold Kramatorsk and Sloviansk. How are two former Azov commanders leading the defense?",
+     "url": "https://meduza.io/en/feature/2026/10/22/the-outcome-of-the-battle-for-donbas-and-the-war-itself-hinges-on-whether-ukraine-can-hold-kramatorsk-and-sloviansk-how-are-two-former-azov-commanders-leading-the-defense"
+    },
+    {
+     "title": "Dobropillia in Donetsk Oblast cleared of Russian troops despite being outnumbered 4 to 1, Ukrainian military says",
+     "url": "https://kyivindependent.com/dobropillia-in-donetsk-oblast-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukrainian-military-says/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2025 r. trwały rozmowy pokojowe, ale Rosja otwarcie żądała całego Donbasu i nacierała; dalsze operacje w tym celu były powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W październiku 2026 r. wojska rosyjskie nacierały na Kramatorsk i Słowiańsk, m.in. od strony Dobropilla.",
+      "data": "2026-10-22",
+      "url": "https://meduza.io/en/feature/2026/10/22/the-outcome-of-the-battle-for-donbas-and-the-war-itself-hinges-on-whether-ukraine-can-hold-kramatorsk-and-sloviansk-how-are-two-former-azov-commanders-leading-the-defense",
+      "title": "The outcome of the battle for Donbas — and the war itself — hinges on whether Ukraine can hold Kramatorsk and Sloviansk. How are two former Azov commanders leading the defense?"
+     },
+     {
+      "fakt": "18 grudnia 2026 r. Rosja kontrolowała 73,5% obwodu donieckiego (DeepState).",
+      "data": "2026-12-18",
+      "url": "https://kyivindependent.com/dobropillia-in-donetsk-oblast-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukrainian-military-says/",
+      "title": "Dobropillia in Donetsk Oblast cleared of Russian troops despite being outnumbered 4 to 1, Ukrainian military says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-atak-na-nato-tylko-przy-rozpadzie-jednosci": {
+   "person": "konrad-muzyka",
+   "thesis": "Atak Rosji na państwa NATO stanie się realnym zagrożeniem tylko w razie załamania jedności NATO lub wycofania się USA i najważniejszych sojuszników, takich jak Francja.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To warunkowa ocena zagrożenia: do grudnia 2026 roku NATO się nie rozpadło, a USA, choć ogłosiły redukcje części wojsk w Europie, nie wycofały się z Sojuszu. Nie ma faktu, który mógłby potwierdzić lub obalić, że zagrożenie bez tego warunku nie jest realne.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W grudniu 2025 roku trwał spór o zaangażowanie USA w Europie, a część europejskich służb ostrzegała przed możliwym testem NATO przez Rosję w kolejnych latach.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "kms-rosja-zimowa-kampania-na-energetyke": {
+   "person": "konrad-muzyka",
+   "thesis": "O ile Moskwa nagle nie zmieni decyzji ani obrona Ukrainy skokowo się nie poprawi, Rosja przez całą zimę 2025–26 będzie prowadzić ciągłą kampanię uderzeń w energetykę, utrzymując Ukrainę na krawędzi załamania, bez jednego ogólnokrajowego blackoutu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja atakowała energetykę przez całą zimę i jeszcze wiosną 2026 roku, niszcząc lub uszkadzając około 9 GW mocy, ponad połowę dostępnej przed zimą. Były rozległe awarie, m.in. 31 stycznia, a w Kijowie tysiące bloków traciły ogrzewanie, ale system nie przestał działać w całym kraju.",
+   "outcomeDate": "2026-04-07",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Racing against the next winter: Ukraine's energy sector after the heating season",
+     "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-04-07/racing-against-next-winter-ukraines-energy-sector-after"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec stycznia 2026 roku Rosja od miesięcy intensywnie atakowała energetykę, w Kijowie trwał kryzys ciepłowniczy, a większość obserwatorów spodziewała się dalszych uderzeń przy zachowaniu częściowo działającej sieci.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Do końca sezonu grzewczego uszkodzono lub zniszczono ok. 9 GW mocy (ponad połowę), ataki trwały, a Rosji nie udało się sparaliżować systemu energetycznego, choć go mocno osłabiła.",
+      "data": "2026-04-07",
+      "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-04-07/racing-against-next-winter-ukraines-energy-sector-after",
+      "title": "Racing against the next winter: Ukraine's energy sector after the heating season"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że Rosja może świadomie nie dobijać sieci; fakty potwierdzają przebieg, lecz nie intencje Moskwy."
+    }
+   }
+  },
+  "kms-hybryda-wschodnia-flanka-drobne-incydenty": {
+   "person": "konrad-muzyka",
+   "thesis": "Na Litwie, w Estonii i w Polsce działania hybrydowe będą raczej narastać jako suma drobnych incydentów o niskiej intensywności niż przyjmą postać nagłego kryzysu.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Jesienią 2026 r. doszło do serii ograniczonych incydentów: próby podpalenia obiektu firmy SpaceX w Wilnie (18 października), próby wysadzenia i podpalenia firmy dronowej w Tallinie (14 listopada) oraz udaremnionego planu podpalenia magazynu w Gdańsku (zatrzymania 19 listopada). Od wypowiedzi minęło dopiero około 10 miesięcy.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Suspects in attempted arson at SpaceX-linked facility in Vilnius remain at large",
+     "url": "https://lrt.lt/en/news-in-english/19/3087142/suspects-in-attempted-arson-at-spacex-linked-facility-in-vilnius-remain-at-large"
+    },
+    {
+     "title": "Estonian drone company targeted in alleged Russian sabotage attempt",
+     "url": "https://breakingdefense.com/2026/11/estonian-drone-company-targeted-in-sabotage-attempt-as-part-of-russias-hybrid-war-against-europe-prime-minister-michal/"
+    },
+    {
+     "title": "ABW udaremniła rosyjski sabotaż w Gdańsku. Próba podpalenia magazynu",
+     "url": "https://www.money.pl/gospodarka/abw-udaremnila-rosyjski-sabotaz-w-gdansku-proba-podpalenia-magazynu-7363942111693280a.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2026 r. region miał za sobą serię sabotaży, balonów i naruszeń przestrzeni powietrznej. Dalsze narastanie drobnych incydentów było powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W nocy na 18 października 2026 r. próbowano podpalić w Wilnie obiekt używany przez SpaceX.",
+      "data": "2026-10-19",
+      "url": "https://lrt.lt/en/news-in-english/19/3087142/suspects-in-attempted-arson-at-spacex-linked-facility-in-vilnius-remain-at-large",
+      "title": "Suspects in attempted arson at SpaceX-linked facility in Vilnius remain at large"
+     },
+     {
+      "fakt": "14 listopada 2026 r. próbowano wysadzić i podpalić siedzibę estońskiej firmy dronowej Threod Systems; produkcja nie ucierpiała.",
+      "data": "2026-11-16",
+      "url": "https://breakingdefense.com/2026/11/estonian-drone-company-targeted-in-sabotage-attempt-as-part-of-russias-hybrid-war-against-europe-prime-minister-michal/",
+      "title": "Estonian drone company targeted in alleged Russian sabotage attempt"
+     },
+     {
+      "fakt": "ABW udaremniła zleconą przez GRU próbę podpalenia magazynu w Gdańsku; czterech Polaków zatrzymano 19 listopada 2026 r.",
+      "data": "2026-12-21",
+      "url": "https://www.money.pl/gospodarka/abw-udaremnila-rosyjski-sabotaz-w-gdansku-proba-podpalenia-magazynu-7363942111693280a.html",
+      "title": "ABW udaremniła rosyjski sabotaż w Gdańsku. Próba podpalenia magazynu"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na presję utrzymywaną poniżej progu nadzwyczajnej reakcji; incydenty były ograniczone, choć Estonia odpowiedziała zamknięciem przejść granicznych z Rosją."
+    }
+   }
+  },
+  "kms-uliczne-operacje-psychologiczne-trwaja": {
+   "person": "konrad-muzyka",
+   "thesis": "W 2026 r. proste, uliczne operacje psychologiczne nagłaśniane potem w internecie będą prawdopodobnie trwać nadal.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W listopadzie 2026 r. polskie służby ujawniły serię napisów „Sława UPA” na pomnikach w kilku miastach, zleconych według policji na rzecz Rosji za pieniądze oferowane przez Telegram, by skłócać Polaków i Ukraińców.",
+   "outcomeDate": "2026-11",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Poland detains six in relation to Warsaw monument graffiti on behalf of Russia",
+     "url": "https://notesfrompoland.com/2026/11/30/poland-detains-six-in-relation-to-warsaw-monument-graffiti-on-behalf-of-russia/"
+    },
+    {
+     "title": "Two Ukrainians charged with vandalising Polish monuments on behalf of Russia",
+     "url": "https://notesfrompoland.com/2026/11/20/two-ukrainians-charged-with-vandalising-polish-monuments-on-behalf-of-russia/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2026 r. Rosja i Białoruś prowadziły na wschodniej flance liczne tanie działania hybrydowe i nic nie zapowiadało ich przerwania.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 listopada 2026 r. informowano o zatrzymaniu sześciu osób w sprawie graffiti na pomnikach w Warszawie i innych miastach; według policji działały na rzecz Rosji.",
+      "data": "2026-11-30",
+      "url": "https://notesfrompoland.com/2026/11/30/poland-detains-six-in-relation-to-warsaw-monument-graffiti-on-behalf-of-russia/",
+      "title": "Poland detains six in relation to Warsaw monument graffiti on behalf of Russia"
+     },
+     {
+      "fakt": "20 listopada 2026 r. dwóm Ukraińcom postawiono zarzuty niszczenia polskich pomników na rzecz Rosji; malowanie haseł oferowano w ogłoszeniu na Telegramie.",
+      "data": "2026-11-20",
+      "url": "https://notesfrompoland.com/2026/11/20/two-ukrainians-charged-with-vandalising-polish-monuments-on-behalf-of-russia/",
+      "title": "Two Ukrainians charged with vandalising Polish monuments on behalf of Russia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał niski koszt i ograniczone ryzyko takich działań; ujawnione sprawy to tanie zlecenia dla przypadkowych wykonawców."
+    }
+   }
+  },
+  "kms-bialorus-presja-migracja-wywiad-dezinformacja": {
+   "person": "konrad-muzyka",
+   "thesis": "W 2026 r. głównymi narzędziami presji Białorusi prawdopodobnie pozostaną instrumentalizacja nielegalnej migracji, wywiad wymierzony w siły NATO i dezinformacja o ochronie granicy i ćwiczeniach.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2026 r. Białoruś nadal używała migracji: Łotwa do 21 lipca odnotowała 8413 prób nielegalnego przekroczenia granicy (w całym 2025 r. 12 046), choć presja na Polskę i Litwę spadła. W lutym w Polsce zatrzymano Białorusina oskarżonego o rozpoznawanie dla białoruskiego wywiadu wojskowego obiektów ważnych dla obrony Polski i NATO, a białoruskie media nagłaśniały problemy Łotwy z ochroną granicy.",
+   "outcomeDate": "2026",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarus applies increased migration pressure on Latvia",
+     "url": "https://pism.pl/webroot/upload/files/Komentarz/PISM%20Spotlight%20no%2041-2026.pdf"
+    },
+    {
+     "title": "Poland detains Belarusian man on suspicion of spying for Minsk, including in Lithuania",
+     "url": "https://www.lrt.lt/en/news-in-english/19/2848203/poland-detains-belarusian-man-on-suspicion-of-spying-for-minsk-including-in-lithuania"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2026 r. Białoruś od lat organizowała presję migracyjną na granicach z Polską, Litwą i Łotwą, a zatrzymania jej agentów powtarzały się; oczekiwano kontynuacji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Łotwa do 21 lipca 2026 r. odnotowała 8413 prób nielegalnego przekroczenia granicy z Białorusi (12 046 w 2025 r.); Białoruś relacjonowała łotewskie problemy graniczne w swoich polskojęzycznych mediach.",
+      "data": "2026-07-24",
+      "url": "https://pism.pl/webroot/upload/files/Komentarz/PISM%20Spotlight%20no%2041-2026.pdf",
+      "title": "Belarus applies increased migration pressure on Latvia"
+     },
+     {
+      "fakt": "Prokuratura poinformowała o zarzutach szpiegostwa dla białoruskiego wywiadu wojskowego dla Pawła T., który miał rozpoznawać obiekty ważne dla obrony Polski i NATO.",
+      "data": "2026-02-23",
+      "url": "https://www.lrt.lt/en/news-in-english/19/2848203/poland-detains-belarusian-man-on-suspicion-of-spying-for-minsk-including-in-lithuania",
+      "title": "Poland detains Belarusian man on suspicion of spying for Minsk, including in Lithuania"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-hybryda-z-lotwy-wyjdzie-poza-jedno-panstwo": {
+   "person": "konrad-muzyka",
+   "thesis": "Wzorce działań hybrydowych udokumentowane na Łotwie raczej nie pozostaną ograniczone do jednego państwa.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Działania hybrydowe dotykały wielu państw wschodniej flanki już przed publikacją tej prognozy, np. Litwy i Estonii, i trwały także później. Teza nie wskazuje nowych zjawisk, które dałoby się sprawdzić.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Russia Linked to 151 Hybrid Warfare Operations in Europe Since 2022, Dutch Think Tank Says",
+     "url": "https://www.themoscowtimes.com/2026/02/26/russia-linked-to-151-hybrid-warfare-operations-in-europe-since-2022-dutch-think-tank-says-a92065"
+    },
+    {
+     "title": "Estonia accuses Russia of arson attack on defence firm supplying Ukraine",
+     "url": "https://www.aljazeera.com/amp/news/2026/9/29/estonia-says-russia-ordered-august-arson-attack-on-defence"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2026 r. sabotaż, zakłócenia GPS i inne działania hybrydowe były już notowane w wielu państwach regionu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zestawienie holenderskiego ośrodka opisane w lutym 2026 r. przypisywało Rosji 151 operacji hybrydowych w Europie od 2022 r., w tym 15 na Litwie i 11 w Estonii.",
+      "data": "2026-02-26",
+      "url": "https://www.themoscowtimes.com/2026/02/26/russia-linked-to-151-hybrid-warfare-operations-in-europe-since-2022-dutch-think-tank-says-a92065",
+      "title": "Russia Linked to 151 Hybrid Warfare Operations in Europe Since 2022, Dutch Think Tank Says"
+     },
+     {
+      "fakt": "We wrześniu 2026 r. Estonia oskarżyła rosyjskie służby o zlecenie sierpniowego podpalenia firmy Milrem Robotics w Tallinnie.",
+      "data": "2026-09-29",
+      "url": "https://www.aljazeera.com/amp/news/2026/9/29/estonia-says-russia-ordered-august-arson-attack-on-defence",
+      "title": "Estonia accuses Russia of arson attack on defence firm supplying Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kms-brak-rosyjskiego-przelamania-operacyjnego": {
+   "person": "konrad-muzyka",
+   "thesis": "Przełamanie frontu przez Rosję na poziomie operacyjnym jest mało prawdopodobne, bo tempo natarcia ogranicza piechota poruszająca się pieszo lub na motocyklach.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przez ponad rok Rosja nie przełamała frontu: posuwała się powoli, a w 2026 r. według danych ISW przytaczanych w grudniu zyskała netto zaledwie około 80–110 km². W połowie grudnia 2026 r. jej wojska wciąż były co najmniej 12 km od Kramatorska i 25 km od Zaporoża.",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia’s defense minister claims 8,352 km² of Ukraine taken in 2026—ISW can find only 112.82 km²",
+     "url": "https://euromaidanpress.com/2026/12/18/russias-defense-minister-claims-8352-km%C2%B2-of-ukraine-taken-in-2026-isw-can-find-only-112-82-km%C2%B2/"
+    },
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2025 r. Rosja wchodziła do Pokrowska i naciskała pod Hulajpolem, ale posuwała się powoli; większość analityków nie spodziewała się szybkiego przełamania operacyjnego.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według ISW Rosja zdobyła w 2026 r. (do połowy grudnia) około 112,82 km², a jej wojska były co najmniej 12 km od Kramatorska i 25 km od Zaporoża.",
+      "data": "2026-12-18",
+      "url": "https://euromaidanpress.com/2026/12/18/russias-defense-minister-claims-8352-km%C2%B2-of-ukraine-taken-in-2026-isw-can-find-only-112-82-km%C2%B2/",
+      "title": "Russia’s defense minister claims 8,352 km² of Ukraine taken in 2026—ISW can find only 112.82 km²"
+     },
+     {
+      "fakt": "Według szacunku ISW z początku grudnia Rosja zyskała w 2026 r. netto tylko 83 km².",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał powolne tempo piechoty jako ograniczenie; postępy rzeczywiście były bardzo powolne, choć złożyły się na to także ukraińska obrona i kontrataki."
+    }
+   }
+  },
+  "kms-ukrainskie-ataki-na-infrastrukture-nasila-sie": {
+   "person": "konrad-muzyka",
+   "thesis": "Ukraińskie ataki na rosyjską infrastrukturę będą trwać i niemal na pewno nasilą się pod względem zasięgu i gęstości.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2026 r. ukraińskie ataki wyraźnie się nasiliły. Według danych ACLED do 11 grudnia 2026 r. uderzeń w głębi Rosji było niemal dwa razy więcej niż w całym 2025 r., a tych sięgających dalej niż 100 km było 1392, o 80% więcej. Od stycznia do maja trafiono 16 rafinerii wobec 8 rok wcześniej.",
+   "outcomeDate": "2026-12-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "In 2026, Ukraine ‘Brought the War Home’ to Russia. Will That Change Anything?",
+     "url": "https://www.themoscowtimes.com/2026/12/21/in-2026-ukraine-brought-the-war-home-to-russia-will-that-change-anything-a812581"
+    },
+    {
+     "title": "Ukraine doubles strikes on Russian oil refineries this year",
+     "url": "https://www.thestar.com.my/news/world/2026/05/15/ukraine-doubles-strikes-on-russian-oil-refineries-this-year"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2025 r. trwała intensywna ukraińska kampania przeciw rafineriom, a Ukraina zapowiadała zwiększanie produkcji dronów i rakiet. Dalsze nasilenie było powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Do 11 grudnia 2026 r. ACLED odnotował niemal dwa razy więcej ukraińskich uderzeń dalekiego zasięgu w Rosji niż w całym 2025 r.; ataków dalej niż 100 km było 1392, o 80% więcej.",
+      "data": "2026-12-21",
+      "url": "https://www.themoscowtimes.com/2026/12/21/in-2026-ukraine-brought-the-war-home-to-russia-will-that-change-anything-a812581",
+      "title": "In 2026, Ukraine ‘Brought the War Home’ to Russia. Will That Change Anything?"
+     },
+     {
+      "fakt": "Od stycznia do maja 2026 r. ukraińskie drony trafiły 16 rafinerii wobec 8 w tym samym okresie 2025 r. (wyliczenia Reutera).",
+      "data": "2026-05-15",
+      "url": "https://www.thestar.com.my/news/world/2026/05/15/ukraine-doubles-strikes-on-russian-oil-refineries-this-year",
+      "title": "Ukraine doubles strikes on Russian oil refineries this year"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na rosnącą dostępność dronów i rakiet, których rosyjska obrona nie zdoła w pełni zrównoważyć; skala uderzeń faktycznie urosła."
+    }
+   }
+  }
+ }
+}

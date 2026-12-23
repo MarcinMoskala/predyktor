@@ -1,0 +1,97 @@
+{
+ "sourceId": "50e3cd87fd32f9de0aa7",
+ "kind": "article",
+ "person": "bogdan-goralczyk",
+ "speakerShare": 0.65,
+ "notes": "Artykuł Onetu z cytatami z rozmowy; część to relacja dziennikarza.",
+ "statements": [
+  {
+   "quote": "Z tego, co wiem, to Chiny szykują \"beautiful deal\" [piękną umowę], czyli to, co [Donald] Trump lubi najbardziej",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Chiny przedstawią Donaldowi Trumpowi atrakcyjną dla niego dużą ofertę umowy przy okazji jego wizyty w Chinach.",
+   "topic": "chiny-usa-umowa",
+   "type": "prognoza",
+   "horizon": "wizyta Trumpa w Chinach (2026)",
+   "certainty": "srednia",
+   "certaintyWords": "„Z tego, co wiem”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Chiny, Trump, umowa"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "można sprawdzić, czy oferta/umowa się pojawiła"
+    ],
+    "termin": [
+     true,
+     "wizyta Trumpa w Chinach"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne „szykują”"
+    ]
+   }
+  },
+  {
+   "quote": "zapewnił, że statki chińskie będą przepuszczane, ale czy to jest możliwe, śmiem wątpić.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Chińskie statki nie będą mogły bez przeszkód przepływać przez Cieśninę Ormuz mimo zapewnień Iranu.",
+   "topic": "ciesnina-ormuz-chinskie-statki",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "„śmiem wątpić”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "chińskie statki, Ormuz"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "można sprawdzić ruch statków"
+    ],
+    "termin": [
+     false,
+     "brak okna"
+    ],
+    "kierunek": [
+     false,
+     "wyrażona tylko wątpliwość"
+    ]
+   }
+  },
+  {
+   "quote": "W tym sensie Chiny nie muszą być wygrane, natomiast w każdym innym geostrategicznym jak najbardziej, bo inne kraje są w to zamieszane",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Chiny mogą geostrategicznie zyskać na konflikcie na Bliskim Wschodzie, choć zakłócenia w Cieśninie Ormuz mogą im zaszkodzić.",
+   "topic": "chiny-beneficjent-wojny-z-iranem",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "„nie muszą”, „jak najbardziej”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Chiny, konflikt na Bliskim Wschodzie"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "„geostrategiczna wygrana” bez miary"
+    ],
+    "termin": [
+     false,
+     "brak okna"
+    ],
+    "kierunek": [
+     false,
+     "zastrzeżenia i warunki"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

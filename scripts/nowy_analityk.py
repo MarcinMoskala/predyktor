@@ -323,6 +323,8 @@ def krok_wypowiedzi(w):
         if s.get("certainty") not in ("wysoka", "srednia", "niska", "brak"):
             e.append("zła certainty")
         q = str(s.get("quote") or "")
+        if len(q.split()) < 4:  # sama litera „x” też jest gdzieś w tekście, więc porównanie z plikiem jej nie wyłapie
+            e.append("cytat za krótki: skopiuj pełne zdanie; jeśli tekst jest pomieszany (kolumny z PDF), nie zapisuj wypowiedzi")
         if len(q) > 900 and q.find(q[:28], 28) > 0:  # to samo zdanie w zajawce i w tekście skleja się w jeden cytat na pół artykułu
             e.append("cytat zaczyna się w zajawce, a kończy w tekście: podaj tylko fragment z jednego miejsca")
         cl = s.get("clarity") or {}

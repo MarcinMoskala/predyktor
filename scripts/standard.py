@@ -20,7 +20,8 @@ PROGNOZ, PROGNOZ_MAX, WIEK_DNI = 200, 10, 182
 ROZLICZONE = {"sprawdzona", "chybiona", "kierunek-zgodny", "kierunek-niezgodny"}
 OKRESY = [("do 2018", "0000", "2018"), ("2019–2021", "2019", "2021"), ("2022–2023", "2022", "2023"), ("od 2024", "2024", "9999")]
 PREFIKS = {"krzysztof-wojczal": "kws", "jacek-bartosiak": "jbs", "jakub-dymek": "jds", "pawel-jezowski": "pjs", "jaroslaw-wolski": "jws", "wojciech-szewko": "wss", "marek-budzisz": "mbs", "leszek-sykulski": "lss",
-           "bartlomiej-radziejewski": "brs", "witold-jurasz": "wjs", "stanislaw-koziej": "sks"}
+           "bartlomiej-radziejewski": "brs", "witold-jurasz": "wjs", "stanislaw-koziej": "sks",
+           "bogdan-goralczyk": "bgs", "radoslaw-pyffel": "pys", "andrzej-kohut": "aks", "roman-polko": "pos", "konrad-muzyka": "kms", "michal-lubina": "mls"}
 
 
 def load(p, default=None):

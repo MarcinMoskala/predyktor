@@ -51,6 +51,12 @@ Pomijamy:
 | Witold Jurasz | teksty i wywiady o Rosji, Ukrainie, Białorusi i polityce międzynarodowej | polska polityka krajowa, wywiady, w których sam pyta |
 | Stanisław Koziej | artykuły i wywiady o wojnie, NATO i bezpieczeństwie międzynarodowym | zakupy uzbrojenia, sprawy krajowe |
 | Bartłomiej Radziejewski | teksty i wywiady o polityce międzynarodowej | polska polityka krajowa, teksty programowe |
+| Bogdan Góralczyk | teksty i wywiady o Chinach, Azji i układzie światowym | polska polityka krajowa, historia, kultura |
+| Radosław Pyffel | teksty i wywiady o Chinach, Azji i handlu światowym | poradniki, relacje z podróży, polska polityka krajowa |
+| Andrzej Kohut | teksty i wywiady o polityce USA, w tym o wyborach | historia, recenzje, rozmowy, w których sam pyta |
+| Roman Polko | wywiady i komentarze o wojnie, NATO i bezpieczeństwie | sprawy krajowe, zakupy uzbrojenia, wspomnienia ze służby |
+| Konrad Muzyka | analizy i wywiady o wojnie i wojskach Rosji i Białorusi | noty techniczne o sprzęcie, płatne raporty |
+| Michał Lubina | teksty i wywiady o Rosji, Chinach i Azji | historia, recenzje, relacje z podróży |
 
 ## Jak wybieramy
 

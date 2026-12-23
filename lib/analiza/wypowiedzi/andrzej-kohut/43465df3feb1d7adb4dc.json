@@ -1,0 +1,184 @@
+{
+ "sourceId": "43465df3feb1d7adb4dc",
+ "kind": "article",
+ "person": "andrzej-kohut",
+ "speakerShare": 1.0,
+ "notes": "Artykuł autorski.",
+ "statements": [
+  {
+   "quote": "Teraz niezadowolenie może szybko wzrosnąć. Pandemia i lockdown, podobnie jak w innych państwach, będą miały poważne konsekwencje gospodarcze.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Pandemia i lockdown będą miały w Rosji poważne konsekwencje gospodarcze, przez co niezadowolenie społeczne może szybko wzrosnąć.",
+   "topic": "rosja-gospodarka-pandemia",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„będą miały”, „może”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Rosja"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "dane gospodarcze i sondaże"
+    ],
+    "termin": [
+     false,
+     "brak terminu"
+    ],
+    "kierunek": [
+     true,
+     "jasny kierunek"
+    ]
+   }
+  },
+  {
+   "quote": "Kłopoty gospodarcze Rosji dodatkowo pogłębią jeszcze wyjątkowo niskie ceny ropy na światowych rynkach.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Wyjątkowo niskie ceny ropy dodatkowo pogłębią kłopoty gospodarcze Rosji.",
+   "topic": "rosja-ropa",
+   "type": "prognoza",
+   "horizon": "2020",
+   "certainty": "wysoka",
+   "certaintyWords": "„pogłębią”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Rosja, ropa"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "dane gospodarcze"
+    ],
+    "termin": [
+     true,
+     "bieżący kryzys"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne"
+    ]
+   }
+  },
+  {
+   "quote": "I choć obecnie ceny surowca utrzymują się na poziomie dwudziestu kilku dolarów, to osiągnięcie poziomu pozwalającego na stabilizację rosyjskiego budżetu jest daleko.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Ceny ropy długo nie wrócą do poziomu pozwalającego ustabilizować rosyjski budżet.",
+   "topic": "rosja-ropa",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„jest daleko”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "cena ropy, budżet Rosji"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "cena vs założenie 42 dolary"
+    ],
+    "termin": [
+     false,
+     "„daleko” bez terminu"
+    ],
+    "kierunek": [
+     true,
+     "jasny kierunek"
+    ]
+   }
+  },
+  {
+   "quote": "Rosja dysponuje oczywiście ponad stumiliardowymi oszczędnościami (Fundusz Narodowego Dobrobytu), ale szybko stopnieją, jeżeli zostaną wykorzystane do pokrycia zarówno braku wpływów z ropy, jak i wydatków na ratowanie gospodarki oraz wspieranie dotkniętych kryzysem obywateli.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Oszczędności rosyjskiego Funduszu Narodowego Dobrobytu szybko stopnieją, jeśli pokryją brak wpływów z ropy i wydatki antykryzysowe.",
+   "topic": "rosja-rezerwy",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "„szybko stopnieją”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Fundusz Narodowego Dobrobytu"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "stan funduszu"
+    ],
+    "termin": [
+     false,
+     "„szybko”"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne pod warunkiem"
+    ]
+   }
+  },
+  {
+   "quote": "Kryzys i pogarszająca się sytuacja epidemiczna sprawiają, że prezydentowi trudno będzie te straty odrobić.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Putinowi trudno będzie odrobić utracone poparcie.",
+   "topic": "rosja-poparcie-putina",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„trudno będzie”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "poparcie Putina"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "sondaże"
+    ],
+    "termin": [
+     false,
+     "brak terminu"
+    ],
+    "kierunek": [
+     true,
+     "jasny kierunek"
+    ]
+   }
+  },
+  {
+   "quote": "Na dodatek dzieje się to w momencie, kiedy Putin rozpoczął grę o przedłużenie swojej władzy na kolejne kilkanaście lat. Scenariusz zmiany władzy na Kremlu zyskał właśnie najmocniejsze od lat podstawy.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Zmiana władzy na Kremlu stała się bardziej prawdopodobna niż w poprzednich latach.",
+   "topic": "rosja-zmiana-wladzy",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "„scenariusz zyskał podstawy”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "władza na Kremlu"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "wzrost prawdopodobieństwa niemierzalny"
+    ],
+    "termin": [
+     false,
+     "brak terminu"
+    ],
+    "kierunek": [
+     false,
+     "tylko scenariusz"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

@@ -96,5 +96,44 @@
   "Koziej\\w*",
   "koziej\\.pl\\S*",
   "(?<=[Pp]anie )(generale|profesorze)"
+ ],
+ "bogdan-goralczyk": [
+  "Bogdan(?:a|owi|em|ie)? Góralczyk\\w*",
+  "Góralczyk\\w*",
+  "Goralczyk\\w*",
+  "Wielki\\w* renesans\\w*",
+  "Nowy Długi Marsz",
+  "(?<=[Pp]anie )(profesorze|ambasadorze)"
+ ],
+ "radoslaw-pyffel": [
+  "Radosław\\w* Pyff?l\\w*",
+  "Radosław\\w* Pyffel\\w*",
+  "Pyffl\\w*|Pyffel\\w*",
+  "Centrum Studiów Polska.{1,3}Azja",
+  "(?<=[Pp]anie )(Radosławie|Radku)"
+ ],
+ "andrzej-kohut": [
+  "Andrzej\\w* Kohut\\w*",
+  "Kohut\\w*",
+  "Po amerykańsku",
+  "(?<=[Pp]anie )(Andrzeju)"
+ ],
+ "roman-polko": [
+  "Roman\\w* Pol(?:ko|ki|ce|kę|ką)\\b",
+  "(?:[Gg]en(?:\\.|erał\\w*) )Pol(?:ko|ki|ce|kę|ką)\\b",
+  "\\bPolko\\b",
+  "(?<=[Pp]anie )(generale)"
+ ],
+ "konrad-muzyka": [
+  "Konrad\\w* Muzyk\\w*",
+  "Muzyk(?:a|i|ę|ą|o)\\b",
+  "Rochan\\w*(?: Consulting)?",
+  "(?<=[Pp]anie )(Konradzie)"
+ ],
+ "michal-lubina": [
+  "Micha(?:ł|ła|łowi|łem|le) Lubin\\w*",
+  "Lubin(?:a|y|ie|ę|ą)\\b",
+  "Niedźwied\\w+ w cieniu smoka",
+  "(?<=[Pp]anie )(doktorze|profesorze|Michale)"
  ]
 }
