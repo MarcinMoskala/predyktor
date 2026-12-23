@@ -269,6 +269,21 @@
    }
   ]
  },
+ "kw-biden-bliski-wschod-polityka-obamy": {
+  "thesis": "Biden powróci do bliskowschodniej polityki Obamy.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "W lutym 2021 roku Biden zapowiadał powrót do porozumienia nuklearnego z Iranem pod warunkiem przestrzegania go przez Teheran i przegląd relacji z Arabią Saudyjską. Zapowiadał też utrzymanie części decyzji poprzednika dotyczących Izraela."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "W lutym 2021 roku nowa administracja USA zapowiadała rozmowy o powrocie do porozumienia nuklearnego z Iranem i rewizję relacji z Arabią Saudyjską. Jednocześnie deklarowała poparcie dla Porozumień Abrahamowych zawartych za Trumpa."
+   }
+  ]
+ },
  "kw-biden-korea-sankcje": {
   "thesis": "Biden nie ustąpi Korei Północnej w sprawie sankcji (nie zgodzi się, by USA ustąpiły pierwsze).",
   "rundy": [
@@ -446,6 +461,21 @@
     "prior": 0.85,
     "priorConfidence": "srednia",
     "priorContext": "W maju 2019 r. Chiny były głównym inwestorem i dostawcą uzbrojenia dla Pakistanu w ramach wielkiego korytarza gospodarczego."
+   }
+  ]
+ },
+ "kw-chiny-polska-bezpieczenstwo-8": {
+  "thesis": "Chiny nie będą zdesperowane, by bronić bezpieczeństwa Polski.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2021 roku Polska opierała bezpieczeństwo na NATO i sojuszu z USA. Z Chinami łączyły ją głównie handel i format współpracy z państwami Europy Środkowej, bez żadnych zobowiązań wojskowych, a Pekin utrzymywał bliskie relacje z Moskwą."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny nie miały z Polską żadnych zobowiązań obronnych i coraz bliżej współpracowały z Rosją. Kontakty polsko-chińskie, także w formacie 17+1, dotyczyły głównie gospodarki."
    }
   ]
  },
@@ -1114,6 +1144,21 @@
    }
   ]
  },
+ "kw-iran-rosja-wsparcie-sojusz": {
+  "thesis": "Iran będzie unikał działań, które mogłyby pozbawić go wsparcia Rosji.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2019 roku USA zaostrzały sankcje na Iran po wyjściu z porozumienia nuklearnego. Rosja była jednym z głównych partnerów Teheranu, zwłaszcza w Syrii."
+   },
+   {
+    "prior": 0.87,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2019 roku USA zaostrzały sankcje wobec Iranu po wyjściu z porozumienia nuklearnego. Teheran współpracował z Rosją w Syrii i liczył na jej dyplomatyczne wsparcie."
+   }
+  ]
+ },
  "kw-iran-usa-eskalacja-22": {
   "thesis": "W kadencji Bidena nastąpi eskalacja napięcia między USA a Iranem.",
   "rundy": [
@@ -1186,6 +1231,21 @@
     "prior": 0.65,
     "priorConfidence": "niska",
     "priorContext": "Pod koniec sierpnia incydent z dronami na przedmieściach Bejrutu zaostrzył napięcie. W perspektywie kilku lat łatwiej było przewidywać ponowne ograniczone działania izraelskie w Libanie niż konkretnie uderzenie na stolicę."
+   }
+  ]
+ },
+ "kw-izrael-samodzielnosc-strategiczna": {
+  "thesis": "Izrael czeka trudny okres samodzielności strategicznej.",
+  "rundy": [
+   {
+    "prior": 0.07,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lutym 2021 roku administracja Bidena zapowiadała powrót do dyplomacji z Iranem. Izrael świeżo zawarł porozumienia abrahamowe i miał wieloletnią umowę o amerykańskiej pomocy wojskowej."
+   },
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "W lutym 2021 roku Izrael świeżo zawarł Porozumienia Abrahamowe i korzystał z pomocy USA na mocy dziesięcioletniej umowy. Obawiał się jednak powrotu Waszyngtonu do porozumienia z Iranem."
    }
   ]
  },
@@ -1456,6 +1516,21 @@
     "prior": 0.93,
     "priorConfidence": "wysoka",
     "priorContext": "W kwietniu 2019 r. Niemcy popierały unijne sankcje wobec Rosji, choć budowały z nią Nord Stream 2. Relacje polityczne były chłodne."
+   }
+  ]
+ },
+ "kw-niemcy-spadek-pozycji": {
+  "thesis": "Pozycja Niemiec w Europie osłabnie.",
+  "rundy": [
+   {
+    "prior": 0.72,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2022 roku Niemcy krytykowano za uzależnienie od rosyjskiego gazu i powolną pomoc dla Ukrainy. Kryzys energetyczny obciążał ich przemysł, choć pozostawały największą gospodarką Unii."
+   },
+   {
+    "prior": 0.77,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2022 roku Niemcy krytykowano za wieloletnie uzależnienie od rosyjskiego gazu i powolne wsparcie Ukrainy. Przemysł zmagał się z drogą energią, a rząd ogłosił zwrot w polityce bezpieczeństwa."
    }
   ]
  },
@@ -3549,6 +3624,21 @@
    }
   ]
  },
+ "kw-wegry-trudna-sytuacja": {
+  "thesis": "Węgry znajdą się niebawem w trudnej sytuacji w ciągu 15 lat, jeden błędny krok Orbana może skończyć się katastrofą.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W 2019 roku Fidesz rządził z mocnym mandatem, gospodarka szybko rosła, a Węgry były w sporze z instytucjami UE i jednocześnie zacieśniały związki z Rosją i Chinami."
+   },
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W połowie 2019 roku gospodarka Węgier szybko rosła, a rząd Orbána miał silną większość. Jednocześnie trwały spory z Brukselą o praworządność, a Budapeszt zacieśniał relacje z Rosją i Chinami."
+   }
+  ]
+ },
  "kw-wegry-wydalenie-ue": {
   "thesis": "Węgry Orbána prawdopodobnie zostaną w UE w zasadzie osamotnione, co może się dla nich skończyć katastrofalnie.",
   "rundy": [
@@ -4014,6 +4104,21 @@
    }
   ]
  },
+ "kws-droga-ukrainy-na-zachod-przez-polske": {
+  "thesis": "Po wojnie lądowe połączenie Ukrainy z zachodnimi rynkami nadal będzie prowadzić przez Polskę.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2022 roku przez Polskę szła znaczna część ukraińskiego handlu lądowego i zachodniej pomocy. Planowano rozbudowę połączeń kolejowych i drogowych."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2022 roku, przy zablokowanych w dużej mierze portach i trwającej wojnie, znaczna część handlu i pomocy dla Ukrainy szła lądem przez Polskę. Rozważano też rozbudowę korytarzy przez Rumunię i inne kraje."
+   }
+  ]
+ },
  "kws-druga-rosyjska-ofensywa-na-kijow": {
   "thesis": "Rosja podejmie drugą ofensywę na Kijów – w 2023 r. albo kilka lat po tymczasowym zawieszeniu broni.",
   "rundy": [
@@ -4206,6 +4311,21 @@
     "prior": 0.93,
     "priorConfidence": "wysoka",
     "priorContext": "Po wybuchach pagerów i radiotelefonów Izrael rozpoczął bardzo intensywne naloty na Liban. Dowództwo mówiło o przesunięciu ciężaru działań na północ i możliwej operacji lądowej."
+   }
+  ]
+ },
+ "kws-kijow-bedzie-szukal-pomocy-u-wszystkich": {
+  "thesis": "Po pomyślnym zakończeniu wojny władze Ukrainy będą zabiegały o pomoc u każdego, kto może ją dać.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2022 roku władze Ukrainy intensywnie zabiegały o broń i pieniądze, a szacunki kosztów odbudowy sięgały setek miliardów dolarów."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2022 roku Ukraina była silnie zależna od zagranicznej pomocy finansowej i wojskowej, a koszty odbudowy szacowano na setki miliardów dolarów."
    }
   ]
  },

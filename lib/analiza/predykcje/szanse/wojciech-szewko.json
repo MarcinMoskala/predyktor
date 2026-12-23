@@ -3284,6 +3284,21 @@
    }
   ]
  },
+ "wss-ogloszone-pokonanie-hamasu-zostanie-zakwestionowane": {
+  "thesis": "Nawet jeśli Izrael ogłosi pokonanie Hamasu, zostanie to natychmiast zakwestionowane.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec listopada 2023 roku trwała przerwa w walkach w Gazie, a Izrael zapowiadał zniszczenie Hamasu. Wielu ekspertów wątpiło, czy da się to osiągnąć militarnie."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec listopada 2023 roku trwała przerwa w walkach w Gazie, a Izrael zapowiadał zniszczenie Hamasu. Wielu ekspertów wątpiło, czy ten cel jest osiągalny."
+   }
+  ]
+ },
  "wss-operacja-w-gazie-zburzy-wszystkie-budynki": {
   "thesis": "Operacja w mieście Gaza będzie polegać na systematycznym wyburzaniu miasta, tak by nie został w nim żaden budynek, jak w innych miastach Strefy Gazy.",
   "rundy": [
@@ -3476,6 +3491,21 @@
     "prior": 0.35,
     "priorConfidence": "srednia",
     "priorContext": "Pod koniec września 2023 r. wybuchł skandal po uhonorowaniu w kanadyjskim parlamencie weterana Waffen-SS, a Putin skomentował go na forum wałdajskim."
+   }
+  ]
+ },
+ "wss-putin-nie-osiagnie-wszystkich-celow": {
+  "thesis": "Nawet gdyby Ukraina się rozpadła, Putin nie osiągnie w pełni celów, których żąda.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2025 roku, po sierpniowym szczycie na Alasce, rozmowy pokojowe tkwiły w miejscu. Rosja powoli posuwała się na froncie i podtrzymywała maksymalne żądania, a Ukraina i państwa europejskie je odrzucały."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po szczycie na Alasce rozmowy o pokoju utknęły, a Rosja podtrzymywała daleko idące żądania wobec Ukrainy i NATO. Jej postępy na froncie były powolne i kosztowne, choć Ukraina miała poważne kłopoty z mobilizacją i dostawami."
    }
   ]
  },

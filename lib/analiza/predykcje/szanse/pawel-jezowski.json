@@ -7469,6 +7469,21 @@
    }
   ]
  },
+ "pj-zgoda-firm-na-cla-eksportowe": {
+  "thesis": "Rosyjski zakaz wywozu paliw zostanie prawdopodobnie zastąpiony cłami eksportowymi, a firmy naftowe pewnie się na to zgodzą.",
+  "rundy": [
+   {
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "We wrześniu 2023 roku Rosja wprowadziła czasowy zakaz wywozu benzyny i oleju napędowego z powodu niedoborów i wysokich cen. Rozważano różne sposoby ochrony rynku krajowego, w tym wysokie cła eksportowe."
+   },
+   {
+    "prior": 0.12,
+    "priorConfidence": "srednia",
+    "priorContext": "We wrześniu 2023 roku Rosja nagle zakazała eksportu benzyny i oleju napędowego, by opanować wzrost cen i niedobory w kraju. Rząd nie podał terminu końca zakazu i rozważał dalsze instrumenty, w tym cła."
+   }
+  ]
+ },
  "pj-ziemia-i-praca-dla-chinczykow": {
   "thesis": "Najpóźniej w 2024 r. Chińczycy będą mogli się w Rosji osiedlać i przede wszystkim dostaną pozwolenia na pracę, więc będzie ich tam pracować dużo.",
   "rundy": [
@@ -7571,6 +7586,21 @@
     "prior": 0.86,
     "priorConfidence": "srednia",
     "priorContext": "W 2023 r. chiński popyt na ropę bił rekordy po zniesieniu ograniczeń pandemicznych. Prognozy przewidywały szczyt zużycia w drugiej połowie dekady, bo auta elektryczne stanowiły już około jednej trzeciej sprzedaży nowych samochodów."
+   }
+  ]
+ },
+ "pj-zwolnienia-u-rosyjskich-dostawcow-wojska": {
+  "thesis": "Gdy po zakończeniu wojny rosyjscy dostawcy wojska wrócą na rynek cywilny, będą musieli zwalniać pracowników i restrukturyzować firmy, żeby przetrwać.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "W sierpniu 2023 roku rosyjski przemysł zbrojeniowy pracował na zwiększonych obrotach, bezrobocie było rekordowo niskie, a wielu dostawców przestawiło się na zamówienia wojskowe."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "niska",
+    "priorContext": "W sierpniu 2023 roku wiele rosyjskich zakładów przestawiło się na zamówienia wojskowe i pracowało na kilka zmian, przy bardzo niskim bezrobociu."
    }
   ]
  },
@@ -8936,6 +8966,21 @@
     "prior": 0.97,
     "priorConfidence": "wysoka",
     "priorContext": "W maju 2023 r. Rosatom budował bloki m.in. w Turcji, Egipcie, Indiach, Bangladeszu i Chinach. Energetyka jądrowa pozostawała poza głównymi sankcjami Zachodu, choć Finlandia zerwała w 2022 r. kontrakt na Hanhikivi."
+   }
+  ]
+ },
+ "pjs-rosja-nie-sprzeda-arsenalu-atomowego": {
+  "thesis": "Rosja nie sprzeda swojego arsenału atomowego, żeby ratować finanse państwa.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2024 roku rosyjska gospodarka zmagała się z inflacją i kosztami wojny, ale państwo miało dochody i rezerwy. Arsenał jądrowy był filarem rosyjskiej strategii."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2024 roku rosyjska gospodarka zmagała się z inflacją i kosztami wojny, ale państwo miało dochody i rezerwy. Kreml regularnie podkreślał znaczenie broni jądrowej."
    }
   ]
  },

@@ -159,6 +159,21 @@
    }
   ]
  },
+ "jd-duze-miasta-sufit-liberalizmu": {
+  "thesis": "Duże miasta w Polsce nie staną się już bardziej liberalne politycznie niż dziś.",
+  "rundy": [
+   {
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "W kwietniu 2021 roku, po wyborach prezydenckich i protestach w sprawie aborcji, duże miasta wyraźnie popierały opozycję, a sondaże pokazywały szybką zmianę poglądów młodszych wyborców."
+   },
+   {
+    "prior": 0.25,
+    "priorConfidence": "niska",
+    "priorContext": "W kwietniu 2021 roku, kilka miesięcy po masowych protestach przeciw wyrokowi w sprawie aborcji, duże miasta głosowały wyraźnie przeciw rządzącej prawicy. Sondaże pokazywały rosnącą liberalizację, zwłaszcza młodych."
+   }
+  ]
+ },
  "jd-energetyka-doplaty-i-nacjonalizacja": {
   "thesis": "Wkrótce w Polsce trzeba będzie dopłacać do ogrzewania i znacjonalizować spółki energetyczne.",
   "rundy": [
@@ -1546,6 +1561,21 @@
     "prior": 0.96,
     "priorConfidence": "srednia",
     "priorContext": "W marcu 2022 r. ONZ ostrzegała przed kryzysem głodu, bo Rosja i Ukraina dostarczały dużą część światowych zbóż, a ceny biły rekordy."
+   }
+  ]
+ },
+ "jd-ukraincy-wroca-po-wojnie": {
+  "thesis": "Gdy Ukraińcy po wojnie wrócą do kraju, skończy się korzystna dla Polski sytuacja napływu pracowników.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "W październiku 2023 roku w Polsce pracowało bardzo wielu Ukraińców, a mężczyźni w wieku poborowym nie mogli opuszczać Ukrainy. Badania wskazywały, że im dłużej trwa wojna, tym mniej uchodźców planuje powrót."
+   },
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "W październiku 2023 roku wojna trwała bez perspektywy szybkiego końca, a w Polsce pracowało wielu Ukraińców. Badania wskazywały, że im dłużej trwa wojna, tym mniej uchodźców deklaruje powrót."
    }
   ]
  },
@@ -2956,6 +2986,21 @@
     "prior": 0.85,
     "priorConfidence": "srednia",
     "priorContext": "W marcu 2022 roku Rosja ograniczyła eksport zbóż i cukru oraz zaleciła wstrzymanie eksportu nawozów. Od 2021 roku stosowała cła i kwoty, by hamować ceny w kraju."
+   }
+  ]
+ },
+ "jds-rosjanie-nie-wkrocza-do-berlina": {
+  "thesis": "Wojska rosyjskie nie wkroczą do Berlina; scenariusze, w których tam docierają, są nieprawdopodobne.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku lutego 2022 roku Rosja gromadziła wojska wokół Ukrainy, a dyskusje dotyczyły inwazji na to państwo. Niemcy były członkiem NATO bez granicy z Rosją."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku lutego 2022 roku Rosja gromadziła wojska wokół Ukrainy, a Zachód ostrzegał przed inwazją. Nie było przesłanek, by planowała atak na państwa w głębi NATO."
    }
   ]
  },
