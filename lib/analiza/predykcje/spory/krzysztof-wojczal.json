@@ -6879,12 +6879,22 @@
  },
  "kws-usa-przyciagna-inwestycje": {
   "teza": "Rynek USA zacznie silnie przyciągać inwestycje, zwłaszcza firm z krajów wysoko rozwiniętych, których przenosin trudno będzie powstrzymać.",
-  "ocena": "otwarta",
-  "obrona": "Dane pokazują różne rzeczy. Cały napływ inwestycji bezpośrednich w 2025 r. wyniósł 259 mld dolarów, o 8% mniej niż w 2024 r., a niemieckie inwestycje w USA w pierwszej połowie 2026 r. spadły o blisko dwie trzecie. Teza mówiła szczególnie o firmach z gospodarek rozwiniętych. Wyraźnego kierunku jeszcze nie ma, więc sprawa jest otwarta.",
-  "atak": "Zapowiedziano, że amerykański rynek zacznie silnie przyciągać inwestycje, i najbardziej bezpośrednia miara to potwierdza. Wydatki zagranicznych inwestorów na przejęcia, zakładanie i rozbudowę firm w USA wyniosły w 2025 r. 232,2 mld dolarów, o 49,5% więcej niż rok wcześniej. W pierwszym kwartale 2026 r. napływ inwestycji bezpośrednich sięgnął 92 mld. Właściwa byłaby ocena: kierunek zgodny.",
-  "odpowiedz": "Skok wydatków o 49,5% to mocny argument i nie można go pominąć. Obok niego stoi jednak spadek całego napływu w 2025 r. i gwałtowny spadek z Niemiec, czyli z dużej rozwiniętej gospodarki, o którą właśnie chodziło. Jeden dobry kwartał nie przesądza, że zasysanie inwestycji stało się trwałe. Ocena zostaje: otwarta.",
+  "ocena": "kierunek-zgodny",
+  "przedtem": "otwarta",
+  "obrona": "Autor zapowiadał, że amerykański rynek zacznie silnie przyciągać inwestycje. Dane BEA z 18 grudnia 2026 r. pokazują w pierwszych trzech kwartałach 2026 r. około 410 mld dolarów zagranicznych inwestycji bezpośrednich wobec około 255 mld w tym samym okresie 2025 r. Wzrost widać też w danych banku centralnego, a wydatki na przejęcia, zakładanie i rozbudowę firm zwiększyły się w 2025 r. o 49,5%. Kierunek jest więc wyraźny, choć bez terminu trudno mówić o ostatecznym rozstrzygnięciu.",
+  "atak": "Teza mówiła szczególnie o firmach z krajów wysoko rozwiniętych, a niemieckie inwestycje w USA w I połowie 2026 r. spadły o blisko dwie trzecie, do 4,3 mld euro. Łączne kwoty napływu nie pokazują, z jakich krajów pochodzą pieniądze ani czy firmy przenoszą działalność. Mocne są dopiero dwa ostatnie kwartały, a wstępne dane bywają poprawiane. Można więc uznać, że sprawa jest nadal otwarta.",
+  "odpowiedz": "Spadek z Niemiec to ważne zastrzeżenie, ale dotyczy jednego kraju i jednego półrocza. Łączny napływ w 2026 r. jest wyższy od ubiegłorocznego o ponad połowę, więc nawet po korektach trudno mówić o braku kierunku. Te liczby nie dowodzą jednak masowych przenosin firm z państw rozwiniętych. Z tego powodu ocena to kierunek zgodny, a nie prognoza sprawdzona.",
   "data": "2026-12-23",
-  "zrodla": []
+  "zrodla": [
+   {
+    "title": "BEA: U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+    "url": "https://bea.gov/sites/default/files/2026-12/ita-iip326.pdf"
+   },
+   {
+    "title": "FRED: Foreign Direct Investment in U.S., Transactions (ROWFDIQ027S)",
+    "url": "https://fred.stlouisfed.org/data/ROWFDIQ027S.txt"
+   }
+  ]
  },
  "kws-usa-same-bez-trwalego-ukladu-z-kndr": {
   "teza": "USA nie zdołają samodzielnie, bez udziału Chin, zawrzeć trwałego porozumienia z Koreą Północną.",
