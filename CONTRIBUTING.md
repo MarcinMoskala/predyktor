@@ -22,6 +22,8 @@ python3 scripts/badaj.py "Imię Nazwisko"
 
 Przy 25 materiałach praca trwa zwykle od pół godziny do kilku godzin, zależnie od długości tekstów i modelu. Jeśli po drodze skończy się limit subskrypcji, uruchom skrypt ponownie: postęp jest zapisany. Do rankingu przyjmujemy osoby z co najmniej 10 materiałami, a trafność pokazujemy dopiero od 8 twardych rozstrzygnięć. Ile materiałów i z jakich lat zbieramy docelowo, mówi [docs/standard-materialow.md](docs/standard-materialow.md).
 
+Na liście źródeł na stronie głównej są tylko własne kanały, blogi i książki analityków. Jeśli nowa osoba prowadzi swój kanał lub blog, dopisz go w `lib/analiza/zrodla-glowne.json` z polem `autor`. Redakcji i kanałów z wieloma gośćmi tak nie oznaczaj: kilka rozmów nie mówi nic o całym źródle.
+
 ## Sprawdzenie analizy i wnioski
 
 ```bash

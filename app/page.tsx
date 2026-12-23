@@ -49,7 +49,7 @@ export default function Page() {
         <section id="zrodla" className="pk-kotwica" {...dk(celZrodel)}>
           <span id="ksiazki" className="pk-kotwica" /> {/* dawny adres sekcji */}
           <div className="pk-h-row"><h2 className="pk-h2">Źródła</h2><Komentuj cel={celZrodel} ikona /></div>
-          <p className="pk-lead">Kanały YouTube, blogi, portale i książki, z których pochodzi najwięcej ocenionych prognoz. Liczba po prawej mówi, o ile punktów procentowych częściej te prognozy się sprawdzały, niż można było oczekiwać, a pod nią jest przedział niepewności. Ocena dotyczy prognoz wymienionych osób, a nie całego kanału czy redakcji.</p>
+          <p className="pk-lead">Własne kanały, blogi i książki analityków, od najlepszego wyniku. Liczba po prawej mówi, o ile punktów procentowych częściej prognozy z danego źródła się sprawdzały, niż można było oczekiwać, a pod nią jest przedział niepewności. Redakcji i kanałów z wieloma gośćmi tu nie ma, bo znamy z nich tylko wypowiedzi kilku osób.</p>
           <ul className="pk-zrodla">{outlets.map(z => <KartaZrodla key={z.id} z={z} />)}</ul>
         </section>
       )}

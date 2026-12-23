@@ -24,7 +24,7 @@ function Nieprzeczytane({ s }: { s: KnownList }) {
 
 /** Co z dorobku analityka jest w analizie, a co nie: rodzaj materiału i okres. Liczby liczy scripts/zbuduj.py (pokrycie). */
 export default function CoAnalizujemy({ a }: { a: Analyst }) {
-  const { rows, known, exceptions } = a.coverage;
+  const { rows, known, exceptions, places } = a.coverage;
   const razem: CoverageRow = {
     label: "Razem", kind: "article", own: false, read: suma(rows.map(r => r.read)), graded: suma(rows.map(r => r.graded)), undated: suma(rows.map(r => r.undated)),
     periods: periods.map((_, i) => [suma(rows.map(r => r.periods[i][0])), suma(rows.map(r => r.periods[i][1]))]),
@@ -44,6 +44,7 @@ export default function CoAnalizujemy({ a }: { a: Analyst }) {
         Duża liczba to przeczytane materiały, a „w wyniku” mówi, z ilu z nich co najmniej jedna prognoza weszła do trafności. Pozostałe nie zawierały sprawdzalnej prognozy, nie zostały wylosowane albo ich prognozy nie są jeszcze rozstrzygnięte.
         {razem.undated > 0 && ` ${fmt(razem.undated)} ${odmiana(razem.undated, "materiał nie ma", "materiały nie mają", "materiałów nie ma")} ustalonej daty, więc ${odmiana(razem.undated, "jest", "są", "jest")} tylko w kolumnie „Razem”.`}
       </p>
+      {places.length > 0 && <p className="pk-fine"><b>Najczęstsze redakcje i cudze kanały:</b> {places.map(m => `${m.name} (${fmt(m.read)})`).join(", ")}. W nawiasie jest liczba przeczytanych materiałów.</p>}
       {a.scope && <p className="pk-fine">{a.scope}</p>}
       <h3 className="pk-h3">Poza analizą</h3>
       <ul className="pk-poza">

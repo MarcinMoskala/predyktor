@@ -13,7 +13,8 @@
                                            w publicznym repozytorium, bo to cudze utwory
   lib/analiza/ksiazki/<id>.json          – metadane książek analizowanych w całości (scripts/ksiazka.py)
   lib/analiza/predykcje/ksiazki/<id>.json – ich predykcje; należą i do autora, i do książki (bookIds)
-  lib/analiza/zrodla-glowne.json         – kanały, blogi i redakcje: nazwa, rodzaj, adres i warianty nazwy wydawcy
+  lib/analiza/zrodla-glowne.json         – kanały, blogi i redakcje: nazwa, rodzaj, adres i warianty nazwy wydawcy; `autor` mają
+                                           tylko te, które w całości prowadzi jeden analityk, i tylko one trafiają na listę źródeł
   lib/analiza/spis.json                  – ile materiałów znamy ze spisów, a ile z nich przeczytano (scripts/spis.py)
   lib/analiza/konteksty/<osoba>.json     – zapisany kontekst cytatów; z niego budujemy, gdy brak tekstu
 
@@ -639,6 +640,7 @@ def build():
 
 # ---------- główne źródła (kanały, blogi, redakcje, książki) i pokrycie materiału ----------
 PROG_ZRODLA = 20  # tyle ocenionych prognoz musi mieć źródło, żeby dostać kartę na stronie głównej i własną stronę
+MIN_W_MIEJSCU, MAX_MIEJSC = 3, 6  # redakcje i cudze kanały wymieniane z nazwy na stronie analityka: od tylu materiałów i najwyżej tyle
 RODZAJ_DOMYSLNY = {"video": "kanał YouTube", "article": "portal"}  # wydawca spoza zrodla-glowne.json (np. u nowego analityka)
 
 
@@ -663,7 +665,8 @@ def liczy_sie(p):
 
 
 def glowne_zrodla(predictions, statements, sources, materialy, analysts, ksiazki):
-    """Źródła z co najmniej PROG_ZRODLA ocenionymi prognozami. Predykcja należy do źródła, w którym padła najpierw, bo z tego
+    """Źródła reprezentatywne: w całości jednego autora (własny kanał, blog, książka) i z co najmniej PROG_ZRODLA ocenionymi
+    prognozami. Redakcji i kanałów z wieloma gośćmi nie oceniamy, bo znamy z nich tylko wypowiedzi kilku osób. Predykcja należy do źródła, w którym padła najpierw, bo z tego
     dnia pochodzi jej szansa. Wynik liczy ta sama funkcja co dla analityka i książki."""
     mapa, grupy = mapa_zrodel(), {}
     czeka = {a["id"]: a["pending"] for a in analysts}
@@ -677,7 +680,7 @@ def glowne_zrodla(predictions, statements, sources, materialy, analysts, ksiazki
         if m["rodzaj"] != "book":
             czytane.setdefault(zrodlo_dla(mapa, m["rodzaj"], m["wydawca"])["id"], []).append(m)
     for zid, (z, ps) in grupy.items():
-        if sum(map(liczy_sie, ps)) < PROG_ZRODLA:
+        if not z.get("autor") or sum(map(liczy_sie, ps)) < PROG_ZRODLA:
             continue
         ss = {i: s for i, s in sources.items() if s["kind"] != "book" and zrodlo_dla(mapa, s["kind"], s["publisher"])["id"] == zid}
         for s in ss.values():
@@ -705,7 +708,8 @@ def glowne_zrodla(predictions, statements, sources, materialy, analysts, ksiazki
             out.append({"id": b["id"], "name": b["title"], "kind": "książka", "media": "book", "url": b["url"], "bookId": b["id"], "from": b["date"][:4], "to": b["date"][:4],
                         "read": 1, "pending": b["pending"], "metrics": b["metrics"],
                         "people": [{"person": b["person"], "read": 1, "predictions": b["metrics"]["predictions"], **{k: q[k] for k in ("n", "score", "ci")}}]})
-    return sorted(out, key=lambda z: (-z["metrics"]["quality"]["n"], z["id"]))
+    przewaga = lambda q: q["exact"][0] - q["exact"][1] if q.get("exact") else -math.inf  # przed zaokrągleniem, jak w rankingu osób
+    return sorted(out, key=lambda z: (-przewaga(z["metrics"]["quality"]), z["id"]))
 
 
 def pokrycie(osoba, predictions, statements, sources, materialy, znane):
@@ -713,7 +717,7 @@ def pokrycie(osoba, predictions, statements, sources, materialy, znane):
     mapa, typy = mapa_zrodel(), load_json(AN / "standard" / "typy.json", {})
     ocenione = {statements[i]["sourceId"] for p in predictions if p["person"] == osoba and liczy_sie(p) for i in p["statementIds"]}
     okresy = [n for n, _, _ in standard.OKRESY]
-    wiersze, wyjatki = {}, 0
+    wiersze, wyjatki, inne = {}, 0, {}
     for m in (m for m in materialy if m["osoba"] == osoba):
         if m["rodzaj"] == "book":
             klucz, opis = m["id"], {"label": f"Książka „{m['tytul']}”"}
@@ -721,6 +725,8 @@ def pokrycie(osoba, predictions, statements, sources, materialy, znane):
             z = zrodlo_dla(mapa, m["rodzaj"], m["wydawca"])
             wlasne = osoba in z.get("wlasne", {})
             klucz, opis = (z["id"], {"label": z["wlasne"][osoba], "outlet": z["id"]}) if wlasne else (m["rodzaj"], {})
+            if not wlasne:
+                inne[z["nazwa"]] = inne.get(z["nazwa"], 0) + 1
         w = wiersze.setdefault(klucz, {"kind": m["rodzaj"], "own": bool(opis), **opis, "read": 0, "graded": 0, "undated": 0, "periods": [[0, 0] for _ in okresy]})
         oceniony = m["id"] in ocenione
         w["read"] += 1
@@ -737,7 +743,8 @@ def pokrycie(osoba, predictions, statements, sources, materialy, znane):
         if not w["own"]:
             w["label"] = ("Wywiady i rozmowy na innych kanałach" if "video" in ma_wlasne else "Wywiady i komentarze na różnych kanałach") if w["kind"] == "video" \
                 else ("Teksty w innych serwisach i redakcjach" if "article" in ma_wlasne else "Teksty w różnych redakcjach")
-    return {"rows": sorted(wiersze.values(), key=lambda w: (w["kind"] == "book", not w["own"], -w["read"])), "exceptions": wyjatki,
+    return {"places": [{"name": n, "read": i} for n, i in sorted(inne.items(), key=lambda x: (-x[1], x[0])) if n and i >= MIN_W_MIEJSCU][:MAX_MIEJSC],
+            "rows": sorted(wiersze.values(), key=lambda w: (w["kind"] == "book", not w["own"], -w["read"])), "exceptions": wyjatki,
             "known": [{"what": s["co"], "name": s["nazwa"], "outlet": s.get("zrodlo"), "date": s["data"], "known": s["znane"], "read": s["przeczytane"],
                        **({"partial": s["fragmenty"]} if s.get("fragmenty") else {}), **({"note": s["uwaga"]} if s.get("uwaga") else {})}
                       for s in znane if s["osoba"] == osoba]}

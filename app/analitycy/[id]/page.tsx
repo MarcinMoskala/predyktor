@@ -38,8 +38,8 @@ export default async function Page({ params }: Props) {
 
       {own.length > 0 && (
         <>
-          <h2 className="pk-h2">Najważniejsze źródła</h2>
-          <p className="pk-fine">Miejsca, z których pochodzi najwięcej ocenionych prognoz. Liczba po prawej to trafność ponad oczekiwania w prognozach tej osoby z danego źródła, a pod nią jest przedział niepewności.</p>
+          <h2 className="pk-h2">Własne źródła</h2>
+          <p className="pk-fine">Kanały, blogi i książki tej osoby, od najlepszego wyniku. Liczba po prawej to trafność ponad oczekiwania w prognozach z danego źródła, a pod nią jest przedział niepewności.</p>
           <ul className="pk-zrodla">{own.map(z => <KartaZrodla key={z.id} z={z} person={a.id} />)}</ul>
         </>
       )}
