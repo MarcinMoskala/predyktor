@@ -1,6 +1,27 @@
 {
  "person": "witold-jurasz",
  "data": "2026-12-23",
- "oceny": {},
- "wnioski": []
+ "oceny": {
+  "wjt-ceny-surowcow-energetycznych-wzrosna": "chybiona",
+  "wjt-zyski-z-surowcow-zrekompensuja-sankcje": "chybiona",
+  "wju-iranska-ropa-obnizy-ceny": "chybiona",
+  "wju-indie-pakistan-chwilowy-wzrost-ropy": "chybiona",
+  "wju-dlugotrwaly-spadek-cen-ropy": "sprawdzona"
+ },
+ "wnioski": [
+  {
+   "tytul": "Zawodzi, gdy z wydarzeń politycznych wyprowadza kierunek cen ropy",
+   "opis": "Autor z wojny, konfliktu lub powrotu dostawcy na rynek wnioskował, dokąd pójdą ceny ropy i surowców, a ceny szły inaczej albo nie reagowały wyraźnie. Podstawa jest wąska, bo część pudeł to to samo założenie z jednej wypowiedzi. Autor trafnie zapowiedział też długi spadek cen ropy. Wniosek nie dotyczy prognoz o samych dostawach gazu.",
+   "rodzaj": "powtarzany-blad",
+   "za": [
+    "wjt-ceny-surowcow-energetycznych-wzrosna",
+    "wjt-zyski-z-surowcow-zrekompensuja-sankcje",
+    "wju-iranska-ropa-obnizy-ceny",
+    "wju-indie-pakistan-chwilowy-wzrost-ropy"
+   ],
+   "przeciw": [
+    "wju-dlugotrwaly-spadek-cen-ropy"
+   ]
+  }
+ ]
 }

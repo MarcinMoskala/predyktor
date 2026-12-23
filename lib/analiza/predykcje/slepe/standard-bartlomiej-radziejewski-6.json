@@ -1,0 +1,173 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [],
+ "oceny": {
+  "brx-cameron-wkrotce-premierem-wielkiej-brytanii": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "David Cameron zostanie wkrótce premierem Wielkiej Brytanii.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "David Cameron został premierem 11 maja 2010 r., po wyborach do Izby Gmin, stając na czele koalicji konserwatystów z liberalnymi demokratami.",
+   "outcomeDate": "2010-05-11",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Premiership of David Cameron",
+     "url": "https://en.wikipedia.org/wiki/Premiership_of_David_Cameron"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W połowie 2009 r. konserwatyści wyraźnie prowadzili w sondażach z rządzącą Partią Pracy Gordona Browna, a wybory musiały odbyć się najpóźniej w 2010 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "David Cameron został premierem Wielkiej Brytanii 11 maja 2010 r.",
+      "data": "2010-05-11",
+      "url": "https://en.wikipedia.org/wiki/Premiership_of_David_Cameron",
+      "title": "Premiership of David Cameron"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "brx-frakcja-torysow-czwarta-sila-w-pe": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Nowa frakcja konserwatywna torysów z m.in. PiS i ODS będzie czwartą siłą w Parlamencie Europejskim.",
+   "outcome": "chybiona",
+   "outcomeNote": "Po wyborach z czerwca 2009 r. Europejscy Konserwatyści i Reformatorzy mieli 54 z 736 mandatów i byli piątą frakcją: za chadekami (265), socjalistami (184), liberałami (84) i Zielonymi (55). Zabrakło niewiele, ale czwartą siłą frakcja nie została.",
+   "outcomeDate": "2009-07-14",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "The European Parliament",
+     "url": "https://www.everycrsreport.com/files/20090722_RS21998_498dc02b3622893ae2008d595d78dec09e4fbd2e.html"
+    },
+    {
+     "title": "Seventh European Parliament",
+     "url": "https://en.wikipedia.org/wiki/7th_European_Parliament"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "srednia",
+   "priorContext": "Po czerwcowych wyborach 2009 r. nowa frakcja torysów, PiS i ODS miała podobną liczbę posłów co Zieloni i wynik wyścigu o czwarte miejsce zależał od pojedynczych transferów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wyborach 2009 r.: EPP 265, S&D 184, ALDE 84, Zieloni/EFA 55, ECR 54 mandaty.",
+      "data": "2009-07-22",
+      "url": "https://www.everycrsreport.com/files/20090722_RS21998_498dc02b3622893ae2008d595d78dec09e4fbd2e.html",
+      "title": "The European Parliament"
+     },
+     {
+      "fakt": "W marcu 2010 r. ECR miała 54 mandaty, a Zieloni/EFA 55.",
+      "data": "2010-03-05",
+      "url": "https://en.wikipedia.org/wiki/7th_European_Parliament",
+      "title": "Seventh European Parliament"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor liczył na przyciągnięcie posłów z rozpadających się frakcji eurosceptycznych; frakcja powstała, ale to nie wystarczyło, by wyprzedzić Zielonych."
+    }
+   }
+  },
+  "brx-nowa-frakcja-nie-zmieni-ukladu-sil-pe": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Nowa frakcja konserwatywna nie zmieni układu sił w Parlamencie Europejskim, w którym w tej kadencji nadal dominować będzie sojusz chadeków, socjalistów i liberałów.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chadecy, socjaliści i liberałowie mieli razem 533 z 736 mandatów, a konserwatyści tylko 54. Przewodniczącymi Parlamentu w kadencji byli Jerzy Buzek z chadeków, a od 2012 r. Martin Schulz z socjalistów.",
+   "outcomeDate": "2014",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "The European Parliament",
+     "url": "https://www.everycrsreport.com/files/20090722_RS21998_498dc02b3622893ae2008d595d78dec09e4fbd2e.html"
+    },
+    {
+     "title": "Seventh European Parliament",
+     "url": "https://en.wikipedia.org/wiki/7th_European_Parliament"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po wyborach 2009 r. chadecy, socjaliści i liberałowie mieli razem około siedmiu dziesiątych mandatów, a nowa frakcja konserwatywna mniej niż jedną dziesiątą.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "EPP 265, S&D 184 i ALDE 84 mandaty (razem 533 z 736); ECR 54.",
+      "data": "2009-07-22",
+      "url": "https://www.everycrsreport.com/files/20090722_RS21998_498dc02b3622893ae2008d595d78dec09e4fbd2e.html",
+      "title": "The European Parliament"
+     },
+     {
+      "fakt": "Przewodniczącymi PE byli Jerzy Buzek (EPP, 2009–2012) i Martin Schulz (S&D, 2012–2014).",
+      "data": "2012-01-17",
+      "url": "https://en.wikipedia.org/wiki/7th_European_Parliament",
+      "title": "Seventh European Parliament"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał niezagrożoną przewagę trzech dużych frakcji i liczby to potwierdziły."
+    }
+   }
+  },
+  "brx-referendum-torysow-restart-osobowosci-prawnej-unii": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli torysi zdążą wygrać wybory (najpóźniej w połowie 2010 r.) i zorganizować referendum w sprawie Traktatu z Lizbony, zanim ratyfikują go pozostałe kraje, proces nadawania Unii osobowości prawnej zacznie się od nowa.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zakładała, że brytyjscy konserwatyści zdążą wygrać wybory i urządzić referendum przed końcem ratyfikacji traktatu. Tak się nie stało: Czechy jako ostatnie ratyfikowały go w listopadzie 2009 r., a traktat wszedł w życie 1 grudnia 2009 r., jeszcze przed brytyjskimi wyborami.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Czech president accepts Lisbon Treaty - Channel 4 News",
+     "url": "https://www.channel4.com/news/articles/politics/domestic_politics/czech%2bpresident%2baccepts%2blisbon%2btreaty/3409297.html"
+    },
+    {
+     "title": "Ratification of the Treaty of Lisbon",
+     "url": "https://en.wikipedia.org/wiki/Ratification_of_the_Treaty_of_Lisbon"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Prezydent Czech ratyfikował Traktat z Lizbony jako ostatni z 27 państw, przez co obietnica referendum Camerona straciła znaczenie.",
+      "data": "2009-11-03",
+      "url": "https://www.channel4.com/news/articles/politics/domestic_politics/czech%2bpresident%2baccepts%2blisbon%2btreaty/3409297.html",
+      "title": "Czech president accepts Lisbon Treaty - Channel 4 News"
+     },
+     {
+      "fakt": "Czechy złożyły ostatni dokument ratyfikacyjny 13 listopada 2009 r., a traktat wszedł w życie 1 grudnia 2009 r.",
+      "data": "2009-12-01",
+      "url": "https://en.wikipedia.org/wiki/Ratification_of_the_Treaty_of_Lisbon",
+      "title": "Ratification of the Treaty of Lisbon"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

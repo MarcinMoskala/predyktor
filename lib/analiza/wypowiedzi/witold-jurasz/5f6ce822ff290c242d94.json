@@ -1,0 +1,68 @@
+{
+ "sourceId": "5f6ce822ff290c242d94",
+ "kind": "article",
+ "person": "witold-jurasz",
+ "speakerShare": 0.9,
+ "notes": "Artykuł streszczający wywiad w mowie zależnej, z dwoma cytatami.",
+ "statements": [
+  {
+   "quote": "istnieje realne ryzyko porozumienia się Kremla z państwami Zachodu w sprawie Ukrainy, a bez jej udziału.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Kreml może porozumieć się z państwami Zachodu w sprawie Ukrainy bez jej udziału.",
+   "topic": "zachod-rosja-porozumienie-ukraina",
+   "type": "ostrzezenie",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„istnieje realne ryzyko”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "spełnione: Kreml, Zachód, Ukraina"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "spełnione: zawarcie porozumienia jest weryfikowalne"
+    ],
+    "termin": [
+     false,
+     "niespełnione: brak okna czasowego"
+    ],
+    "kierunek": [
+     false,
+     "niespełnione: tylko ryzyko"
+    ]
+   }
+  },
+  {
+   "quote": "Działania takie, by przyniosły żądany efekt, muszą być jednak uwieńczone sukcesem. Zmniejsza to, zdaniem prezesa OAS, prawdopodobieństwo rozpoczęcia operacji lądowej w Syrii, której skutki, siłą rzeczy, nie są do końca pewne.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Rozpoczęcie przez Rosję operacji lądowej w Syrii jest mało prawdopodobne.",
+   "topic": "rosja-syria-operacja-ladowa",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„Zmniejsza to (...) prawdopodobieństwo”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "spełnione: Rosja, operacja lądowa w Syrii"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "spełnione: da się stwierdzić"
+    ],
+    "termin": [
+     false,
+     "niespełnione: brak okna czasowego"
+    ],
+    "kierunek": [
+     true,
+     "spełnione: mało prawdopodobne"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

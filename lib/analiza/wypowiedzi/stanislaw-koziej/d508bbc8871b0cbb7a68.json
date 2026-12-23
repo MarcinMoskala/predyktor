@@ -1,0 +1,68 @@
+{
+ "sourceId": "d508bbc8871b0cbb7a68",
+ "kind": "article",
+ "person": "stanislaw-koziej",
+ "speakerShare": 0.45,
+ "notes": "Artykuł z cytatami; reszta to tło redakcyjne i cudze wypowiedzi.",
+ "statements": [
+  {
+   "quote": "nie można wykluczyć, że poszczególne państwa Zachodu same, w pojedynkę, zdecydują się na taki ruch.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Poszczególne państwa Zachodu mogą same zdecydować się na wysłanie wojsk do Ukrainy.",
+   "topic": "zachod-wojska-na-ukraine",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "„nie można wykluczyć”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "spełnione: państwa Zachodu, wojska na Ukrainie"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "spełnione: wysłanie wojsk jest weryfikowalne"
+    ],
+    "termin": [
+     false,
+     "niespełnione: brak okna czasowego"
+    ],
+    "kierunek": [
+     false,
+     "niespełnione: tylko niewykluczone"
+    ]
+   }
+  },
+  {
+   "quote": "Tego konfliktu nie chce NATO, ale Rosja też nie, bo doskonale zdaje sobie sprawę, żeby przegrała",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "W bezpośredniej wojnie z NATO Rosja by przegrała.",
+   "topic": "rosja-nato-wojna",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "„doskonale zdaje sobie sprawę”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "spełnione: Rosja, NATO"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "niespełnione: wymaga zaistnienia wojny"
+    ],
+    "termin": [
+     false,
+     "niespełnione: brak okna czasowego"
+    ],
+    "kierunek": [
+     true,
+     "spełnione: jednoznaczne"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

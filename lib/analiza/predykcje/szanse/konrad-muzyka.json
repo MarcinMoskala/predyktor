@@ -3133,5 +3133,245 @@
     "priorContext": "29 grudnia 2023 r. Rosja przeprowadziła bardzo duży atak powietrzny, a 30 grudnia ostrzelany został Biełgorod. Rosja zapowiadała odpowiedź."
    }
   ]
+ },
+ "kmv-8-armia-bez-nowych-jednostek": {
+  "thesis": "W 8. Armii Ogólnowojskowej nie powstaną już nowe jednostki bojowe (jej skład bojowy przybrał ostateczny kształt).",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "Rosja od kilku lat formowała nowe armie, dywizje i pułki na zachodzie i południu kraju. 8. Armię Ogólnowojskową utworzono w 2017 r. i stopniowo ją rozbudowywano."
+   },
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "8. Armia Ogólnowojskowa powstała w 2017 r. w Południowym Okręgu Wojskowym i była stopniowo rozbudowywana. Rosja zapowiadała dalsze formowanie jednostek."
+   }
+  ]
+ },
+ "kmv-armie-wks-opl-mobilne-rezerwy": {
+  "thesis": "Każda rosyjska armia lotnictwa i obrony powietrznej będzie teraz wystawiać mobilne rezerwowe jednostki obrony przeciwlotniczej.",
+  "rundy": [
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. rosyjskie media wojskowe informowały o tworzeniu mobilnych rezerw przeciwlotniczych w niektórych armiach lotnictwa i OPL."
+   },
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "Rosja w 2021 r. rozbudowywała warstwową obronę powietrzną i ćwiczyła manewr pododdziałami przeciwlotniczymi. Armie lotnictwa i obrony powietrznej istniały w każdym okręgu wojskowym."
+   }
+  ]
+ },
+ "kmv-braki-kadrowe-opoznia-trzeci-pulk-wdw": {
+  "thesis": "Braki kadrowe uniemożliwią albo co najmniej znacznie opóźnią dodanie trzeciego pułku manewrowego do dywizji WDW.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. większość rosyjskich dywizji powietrznodesantowych miała po dwa pułki manewrowe, a ministerstwo zapowiadało dodanie trzeciego."
+   },
+   {
+    "prior": 0.83,
+    "priorConfidence": "srednia",
+    "priorContext": "Rosyjskie ministerstwo obrony od kilku lat zapowiadało rozbudowę dywizji powietrznodesantowych o trzecie pułki. W 2021 r. analitycy wskazywali, że liczba żołnierzy kontraktowych nie rośnie zgodnie z planami."
+   }
+  ]
+ },
+ "kmv-dodatkowe-wojska-do-poludniowego-okregu": {
+  "thesis": "Do Południowego Okręgu Wojskowego prawdopodobnie zostaną przerzucone dodatkowe wojska, zwłaszcza w razie konfliktu między państwami.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "niska",
+    "priorContext": "W sierpniu 2021 po wiosennej koncentracji część wojsk pozostała przy granicy z Ukrainą, a Południowy Okręg Wojskowy był wzmacniany od lat."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "Wiosną 2021 r. Rosja przerzuciła duże siły w pobliże Ukrainy i na Krym, a część sprzętu tam pozostała. Południowy Okręg Wojskowy był uznawany za kierunek o wysokim ryzyku konfliktu."
+   }
+  ]
+ },
+ "kmv-dywizja-z-krymska-pierwsze-operacje": {
+  "thesis": "Jeśli wybuchną działania wojenne, 1. Mieszana Dywizja Lotnicza z Krymska będzie prowadzić początkowe operacje bojowe.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2021 na Krymie stacjonowało silne zgrupowanie lotnicze 4. Armii Lotnictwa i OPL, a napięcie z Ukrainą było wysokie."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. 1. Mieszana Dywizja Lotnicza wchodziła w skład 4. Armii Sił Powietrznych i Obrony Powietrznej w Południowym Okręgu Wojskowym. Napięcia wokół Ukrainy i Krymu były wysokie."
+   }
+  ]
+ },
+ "kmv-dywizjony-artylerii-po-24-dziala": {
+  "thesis": "Dywizjony artylerii samobieżnej zostaną wraz z dostawami 2S35 Koalicja rozbudowane do 24 dział zamiast 18.",
+  "rundy": [
+   {
+    "prior": 0.15,
+    "priorConfidence": "niska",
+    "priorContext": "W połowie 2021 r. nowa haubica 2S35 Koalicja-SW była dopiero w fazie prób i pierwszych partii, a typowy dywizjon artylerii samobieżnej liczył 18 dział."
+   },
+   {
+    "prior": 0.35,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. haubice 2S35 Koalicja-SW były w fazie prób i pierwszych partii, a seryjne dostawy zapowiadano na kolejne lata. Typowy dywizjon artylerii samobieżnej liczył 18 dział."
+   }
+  ]
+ },
+ "kmv-mieszana-struktura-brygad-i-dywizji": {
+  "thesis": "Rosja utrzyma mieszaną strukturę wojsk lądowych, złożoną zarówno z brygad, jak i z pułków i dywizji.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po reformie z 2008 r. rosyjskie wojska lądowe przeszły na brygady, a od połowy lat 2010. część z nich ponownie przekształcano w dywizje. Obie struktury funkcjonowały równolegle."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. rosyjskie wojska lądowe miały zarówno brygady, jak i odtworzone dywizje, a przekształcenia szły stopniowo."
+   }
+  ]
+ },
+ "kmv-okret-23900-dwa-bataliony-piechoty": {
+  "thesis": "Jeden okręt projektu 23900 będzie w stanie przewieźć około dwóch batalionów piechoty morskiej.",
+  "rundy": [
+   {
+    "prior": 0.7,
+    "priorConfidence": "niska",
+    "priorContext": "W 2020 roku w Kerczu położono stępki pod dwa okręty projektu 23900. Zapowiadano, że każdy przewiezie około tysiąca żołnierzy, sprzęt i śmigłowce."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "W 2020 r. w Kerczu położono stępki pod dwa uniwersalne okręty desantowe projektu 23900. W zapowiedziach podawano, że mają przewozić do około tysiąca żołnierzy piechoty morskiej."
+   }
+  ]
+ },
+ "kmv-okrety-23900-najpierw-polnoc-i-pacyfik": {
+  "thesis": "Okręty desantowe projektu 23900 trafią raczej najpierw do Flot Północnej i Pacyficznej niż do Czarnomorskiej.",
+  "rundy": [
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "W 2020 r. w Kerczu położono stępki pod dwa okręty projektu 23900, z planowanym przekazaniem w drugiej połowie dekady. Doniesienia o przydziale do flot były rozbieżne, wskazywano m.in. Pacyfik i Morze Czarne."
+   },
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "Dwa okręty projektu 23900 budowano w Kerczu, z dostawą planowaną na drugą połowę dekady. W rosyjskich mediach pojawiały się różne zapowiedzi co do ich przydziału, w tym do floty Pacyfiku i Czarnomorskiej."
+   }
+  ]
+ },
+ "kmv-przerzut-1-armii-pancernej-zostalby-zauwazony": {
+  "thesis": "Przerzut całej 1. Gwardyjskiej Armii Pancernej ku zachodnim granicom Rosji zostałby zauważony przez planistów NATO i prawdopodobnie także przez analityków otwartych źródeł.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wiosną 2021 r. koncentracja rosyjskich wojsk przy granicy z Ukrainą była szeroko śledzona na zdjęciach satelitarnych i nagraniach z sieci. 1. Gwardyjska Armia Pancerna stacjonuje w zachodniej Rosji."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wiosną 2021 r. koncentrację wojsk rosyjskich przy Ukrainie śledzono na bieżąco ze zdjęć satelitarnych i nagrań z transportów."
+   }
+  ]
+ },
+ "kmv-rozne-typy-czolgow-w-pierwszym-rzucie": {
+  "thesis": "Rozbudowa sił pancernych zmusi Rosję do utrzymania w jednostkach pierwszego rzutu różnych typów czołgów, opartych na T-72B3, T-80 i T-90.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosyjskie jednostki pierwszoliniowe używały równolegle zmodernizowanych T-72B3, T-80 i T-90. Seryjne dostawy nowego czołgu T-14 Armata wciąż się opóźniały."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. rosyjskie jednostki używały T-72B3, T-80BV(M) i T-90, a seryjne wdrożenie T-14 się opóźniało."
+   }
+  ]
+ },
+ "kmv-smiglowce-wsparcia-zostana-w-wks": {
+  "thesis": "W średnim terminie śmigłowcami wspierającymi wojska lądowe nadal będą zarządzać Siły Powietrzno-Kosmiczne Rosji.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Lotnictwo śmigłowcowe Rosji podlegało od 2003 roku siłom powietrznym. Postulaty oddania go wojskom lądowym nie przełożyły się na żadną decyzję."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. śmigłowce bojowe i transportowe w Rosji podlegały Siłom Powietrzno-Kosmicznym. Dyskusje o własnym lotnictwie wojsk lądowych pojawiały się, ale bez oficjalnej decyzji."
+   }
+  ]
+ },
+ "kmv-su24-floty-czarnomorskiej-bez-szybkiej-wymiany": {
+  "thesis": "Su-30SM raczej nie zastąpią szybko bombowców Su-24 w lotnictwie morskim Floty Czarnomorskiej.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. lotnictwo Floty Czarnomorskiej miało na Krymie pułk z Su-24 oraz pułk z Su-30SM, a dostawy nowych maszyn dla marynarki były nieliczne."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 r. lotnictwo morskie Floty Czarnomorskiej na Krymie używało jeszcze bombowców Su-24, obok niewielkiej liczby Su-30SM. Dostawy nowych maszyn dla marynarki były nieliczne."
+   }
+  ]
+ },
+ "kmv-su27-w-kaliningradzie-bez-wymiany": {
+  "thesis": "Su-27 689. pułku w Kaliningradzie raczej nie zostaną w średnim okresie zastąpione nowoczesnymi samolotami.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 roku lotnictwo Floty Bałtyckiej w Kaliningradzie używało starszych Su-27 obok nowszych Su-30SM. Rosja zapowiadała dostawy zmodernizowanych Su-30SM2 dla lotnictwa morskiego."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "niska",
+    "priorContext": "W 2021 r. 689. pułk w Kaliningradzie nadal używał Su-27, podczas gdy inne jednostki otrzymywały Su-30SM i Su-35S. Flota Bałtycka miała też Su-30SM w lotnictwie morskim."
+   }
+  ]
+ },
+ "kmv-ukraina-glownym-celem-presji-z-krymu": {
+  "thesis": "Ukraina pozostanie w długim okresie najbardziej bezpośrednim celem rosyjskiej presji z Krymu.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2021 r. trwał konflikt w Donbasie, Krym pozostawał okupowany i silnie zmilitaryzowany, a wiosną Rosja skoncentrowała duże siły przy granicy Ukrainy."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 roku Krym był silnie zmilitaryzowany, a Rosja wiosną skoncentrowała wojska przy Ukrainie. Konflikt nie miał perspektyw rozwiązania."
+   }
+  ]
+ },
+ "kmv-wdw-trzonem-szybkiego-reagowania": {
+  "thesis": "W najbliższych latach wojska powietrznodesantowe będą trzonem rosyjskich sił szybkiego reagowania i Sztab Generalny nadal będzie na nich polegał w operacjach wymagających szybkiego działania.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "Wojska powietrznodesantowe były w Rosji od lat uważane za elitarny odwód o podwyższonej gotowości, używany w pilnych operacjach, m.in. na Krymie. Zapowiadano ich dalsze wzmacnianie."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2021 roku wojska powietrznodesantowe uchodziły za najlepiej przygotowane rosyjskie siły szybkiego reagowania. Zapowiadano ich dalsze wzmacnianie."
+   }
+  ]
  }
 }

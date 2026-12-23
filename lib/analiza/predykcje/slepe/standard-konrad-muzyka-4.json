@@ -1,0 +1,737 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [],
+ "oceny": {
+  "kmv-8-armia-bez-nowych-jednostek": {
+   "person": "konrad-muzyka",
+   "thesis": "W 8. Armii Ogólnowojskowej nie powstaną już nowe jednostki bojowe (jej skład bojowy przybrał ostateczny kształt).",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Nie znaleźliśmy wiarygodnych, datowanych danych, czy po sierpniu 2021 r. w 8. Armii sformowano od zera nowe jednostki bojowe. W styczniu 2023 r. włączono do niej istniejący wcześniej korpus z Ługańska (później wydzielony jako osobna armia), co nie jest tworzeniem nowych jednostek.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "3rd Guards Combined Arms Army",
+     "url": "https://en.wikipedia.org/wiki/3rd_Guards_Combined_Arms_Army"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W styczniu 2023 r. istniejący od 2014 r. 2. Korpus z Ługańska został formalnie włączony do armii rosyjskiej w składzie 8. Armii; latem 2024 r. przekształcono go w 3. Armię.",
+      "data": "2023-01",
+      "url": "https://en.wikipedia.org/wiki/3rd_Guards_Combined_Arms_Army",
+      "title": "3rd Guards Combined Arms Army"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kmv-19-dywizja-sklad-pieciu-pulkow": {
+   "person": "konrad-muzyka",
+   "thesis": "Nowa 19. Dywizja Zmotoryzowana, jeśli zostanie sformowana tak jak wcześniej odtwarzane jednostki, będzie składać się z trzech pułków zmotoryzowanych, pułku artylerii i pułku obrony przeciwlotniczej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Brakuje wiarygodnego, aktualnego i pełnego składu 19. Dywizji. Dostępne zestawienie dla 2023 r. wymienia tylko pułki 429. i 503., a pełniejsze listy z trzema pułkami i pułkami artylerii oraz przeciwlotniczym dotyczą okresu sprzed 2009 r.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "58th Guards Combined Arms Army",
+     "url": "https://en.wikipedia.org/wiki/58th_Guards_Combined_Arms_Army"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W sierpniu 2021 r. dywizja była świeżo utworzona z brygady, a jej skład nie był publicznie znany.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zestawienie składu 58. Armii opisane datą 2023 wymienia w 19. Dywizji tylko 429. i 503. pułk zmotoryzowany.",
+      "data": "2023",
+      "url": "https://en.wikipedia.org/wiki/58th_Guards_Combined_Arms_Army",
+      "title": "58th Guards Combined Arms Army"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kmv-armie-wks-opl-mobilne-rezerwy": {
+   "person": "konrad-muzyka",
+   "thesis": "Każda rosyjska armia lotnictwa i obrony powietrznej będzie teraz wystawiać mobilne rezerwowe jednostki obrony przeciwlotniczej.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W 2020 r. istniał tylko jeden eksperymentalny pułk mobilnej rezerwy pod Moskwą. W lutym 2022 r. zapowiedziano takie oddziały w Południowym Okręgu Wojskowym, w grudniu 2022 r. nowy pułk z zestawami Pancyr stanął na dyżurze w Chakasji, a w 2023 r. pułk rezerwy pod Moskwą przekształcono w brygadę. Brak publicznego potwierdzenia, że takie jednostki dostała każda armia.",
+   "outcomeDate": "2023",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Прикроются «Панцирем»: в армии формируют мобильные полки ПВО",
+     "url": "https://iz.ru/1033585/anton-lavrov-roman-kretcul/prikroiutsia-pantcirem-v-armii-formiruiut-mobilnye-polki-pvo"
+    },
+    {
+     "title": "Доступ ограничен: юг страны усиливают мобильными частями ПВО",
+     "url": "https://iz.ru/1287537/aleksei-ramm-andrei-fedorov-bogdan-stepovoi/dostup-ogranichen-iug-strany-usilivaiut-mobilnymi-chastiami-pvo"
+    },
+    {
+     "title": "New regiment of Pantsyr-S anti-aircraft missile systems goes on combat alert in Siberia",
+     "url": "https://tass.com/defense/1544187"
+    },
+    {
+     "title": "Przeciwlotnicza mgła wojny wokół Moskwy [RAPORT]",
+     "url": "https://defence24.pl/sily-zbrojne/przeciwlotnicza-mgla-wojny-wokol-moskwy-raport"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "niska",
+   "priorContext": "W sierpniu 2021 r. rosyjskie media od dwóch lat zapowiadały pułk mobilnej rezerwy w każdej armii lotnictwa i obrony powietrznej, ale działał praktycznie tylko eksperymentalny pułk pod Moskwą.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W lipcu 2020 r. jedyną taką jednostką był eksperymentalny pułk w 1. armii pod Moskwą; kolejne dopiero zapowiadano.",
+      "data": "2020-07-10",
+      "url": "https://iz.ru/1033585/anton-lavrov-roman-kretcul/prikroiutsia-pantcirem-v-armii-formiruiut-mobilnye-polki-pvo",
+      "title": "Прикроются «Панцирем»: в армии формируют мобильные полки ПВО"
+     },
+     {
+      "fakt": "6 lutego 2022 r. podano, że w Południowym Okręgu Wojskowym powstaną nowe jednostki mobilnej rezerwy obrony przeciwlotniczej z zestawami Pancyr.",
+      "data": "2022-02-06",
+      "url": "https://iz.ru/1287537/aleksei-ramm-andrei-fedorov-bogdan-stepovoi/dostup-ogranichen-iug-strany-usilivaiut-mobilnymi-chastiami-pvo",
+      "title": "Доступ ограничен: юг страны усиливают мобильными частями ПВО"
+     },
+     {
+      "fakt": "1 grudnia 2022 r. nowo sformowany pułk z zestawami Pancyr-S w Centralnym Okręgu Wojskowym (Chakasja) objął dyżur bojowy.",
+      "data": "2022-12-01",
+      "url": "https://tass.com/defense/1544187",
+      "title": "New regiment of Pantsyr-S anti-aircraft missile systems goes on combat alert in Siberia"
+     },
+     {
+      "fakt": "799. pułk mobilnej rezerwy 1. Armii przekształcono w 2023 r. w 99. Brygadę z zestawami Pancyr-S.",
+      "data": "2023",
+      "url": "https://defence24.pl/sily-zbrojne/przeciwlotnicza-mgla-wojny-wokol-moskwy-raport",
+      "title": "Przeciwlotnicza mgła wojny wokół Moskwy [RAPORT]"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kmv-smiglowce-wsparcia-zostana-w-wks": {
+   "person": "konrad-muzyka",
+   "thesis": "W średnim terminie śmigłowcami wspierającymi wojska lądowe nadal będą zarządzać Siły Powietrzno-Kosmiczne Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Pięć lat po tej ocenie, we wrześniu 2026 r., brygady i pułki śmigłowców nadal tworzyły lotnictwo armijne podporządkowane lotnictwu, a nie wojskom lądowym. Opracowanie francuskiego instytutu IFRI opisuje to jako stan obowiązujący od przeniesienia tych jednostek w 2002 r.",
+   "outcomeDate": "2026-09",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "The Plight of Russia’s Air Power in the Ukraine War: Drone-Driven Innovations and Transformation of Traditional Air Force",
+     "url": "https://www.ifri.org/sites/default/files/2026-09/ifri_baev_russia_air_power_2026.pdf"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2021 r. lotnictwo armijne podlegało Siłom Powietrzno-Kosmicznym, a powtarzające się postulaty oddania go wojskom lądowym nie przynosiły skutku.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Brygady i pułki śmigłowców tworzą lotnictwo armijne, przeniesione z wojsk lądowych do sił powietrznych w 2002 r. (stan opisany we wrześniu 2026 r.).",
+      "data": "2026-09",
+      "url": "https://www.ifri.org/sites/default/files/2026-09/ifri_baev_russia_air_power_2026.pdf",
+      "title": "The Plight of Russia’s Air Power in the Ukraine War: Drone-Driven Innovations and Transformation of Traditional Air Force"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kmv-dywizja-z-krymska-pierwsze-operacje": {
+   "person": "konrad-muzyka",
+   "thesis": "Jeśli wybuchną działania wojenne, 1. Mieszana Dywizja Lotnicza z Krymska będzie prowadzić początkowe operacje bojowe.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po inwazji z 24 lutego 2022 r. jednostki 1. Mieszanej Dywizji Lotniczej walczyły od pierwszych tygodni: w połowie marca Ukraińcy zestrzelili Su-34 z jej 559. pułku bombowego.",
+   "outcomeDate": "2022-03",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia's fifth downed Su-34 was identified in Ukraine",
+     "url": "https://militarnyi.com/en/news/russia-s-fifth-downed-su-34-was-identified-in-ukraine/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2021 r. było oczywiste, że w razie konfliktu z Ukrainą lotnictwo Południowego Okręgu Wojskowego, stacjonujące najbliżej frontu, wejdzie do walki jako jedno z pierwszych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W połowie marca 2022 r. zestrzelono Su-34 (RF-95010) z 559. pułku bombowego 1. Gwardyjskiej Mieszanej Dywizji Lotniczej.",
+      "data": "2022-04-10",
+      "url": "https://militarnyi.com/en/news/russia-s-fifth-downed-su-34-was-identified-in-ukraine/",
+      "title": "Russia's fifth downed Su-34 was identified in Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał bliskość Ukrainy i przypuszczalnie wyższą gotowość dywizji; dywizja walczyła od początku, ale fakty nie mówią nic o jej gotowości."
+    }
+   }
+  },
+  "kmv-su24-floty-czarnomorskiej-bez-szybkiej-wymiany": {
+   "person": "konrad-muzyka",
+   "thesis": "Su-30SM raczej nie zastąpią szybko bombowców Su-24 w lotnictwie morskim Floty Czarnomorskiej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Cztery lata po tej ocenie, w sierpniu 2025 r., 43. pułk lotnictwa morskiego na Krymie nadal miał do eskadry Su-24 obok Su-30SM. W lipcu 2026 r. ukraińskie drony zniszczyły Su-24M na lotnisku Saki, gdzie stacjonuje ten pułk.",
+   "outcomeDate": "2026-07-16",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia Lost More Than Half of Su-30SMs in the 43rd Air Regiment of the Black Sea Fleet Since 2022",
+     "url": "https://militarnyi.com/en/news/russia-lost-more-than-half-of-su-30sms-in-the-43rd-air-regiment-of-the-black-sea-fleet-since-2022/"
+    },
+    {
+     "title": "Ukrainian National Guard drones destroy Russian Su-24M bomber at Saky airbase in Crimea – video",
+     "url": "https://www.pravda.com.ua/eng/news/2026/07/16/8044400/"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2021 r. 43. pułk miał po eskadrze Su-24 i Su-30SM, a dostawy nowych samolotów dla lotnictwa morskiego szły powoli; szybkiej wymiany nie zapowiadano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "43. pułk Floty Czarnomorskiej, oprócz Su-30SM, nadal dysponował maksymalnie eskadrą Su-24.",
+      "data": "2025-08-15",
+      "url": "https://militarnyi.com/en/news/russia-lost-more-than-half-of-su-30sms-in-the-43rd-air-regiment-of-the-black-sea-fleet-since-2022/",
+      "title": "Russia Lost More Than Half of Su-30SMs in the 43rd Air Regiment of the Black Sea Fleet Since 2022"
+     },
+     {
+      "fakt": "Drony Gwardii Narodowej Ukrainy zniszczyły rosyjski Su-24M na lotnisku Saki na Krymie.",
+      "data": "2026-07-16",
+      "url": "https://www.pravda.com.ua/eng/news/2026/07/16/8044400/",
+      "title": "Ukrainian National Guard drones destroy Russian Su-24M bomber at Saky airbase in Crimea – video"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kmv-okret-23900-dwa-bataliony-piechoty": {
+   "person": "konrad-muzyka",
+   "thesis": "Jeden okręt projektu 23900 będzie w stanie przewieźć około dwóch batalionów piechoty morskiej.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. żaden okręt projektu 23900 nie wszedł do służby, więc jego rzeczywistej pojemności nie dało się sprawdzić. Publikowane dane projektowe mówią o maksymalnie 900 żołnierzach piechoty morskiej i 75 pojazdach.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia continues construction of the landing ship \"Ivan Rogov\" in Kerch despite the war",
+     "url": "https://unn.ua/en/news/russia-continues-construction-of-ivan-rogov-landing-ship-in-kerch-despite-the-war"
+    },
+    {
+     "title": "Project 23900 amphibious assault ship",
+     "url": "https://en.wikipedia.org/wiki/Project_23900_amphibious_assault_ship"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "niska",
+   "priorContext": "W 2021 r. źródła podawały różne rozmiary i wyporność okrętu, a zwykle mówiono o około 900–1000 żołnierzach desantu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W marcu 2026 r. „Iwan Rogow” był nadal budowany w Kerczu; próby morskie planowano na 2027 r.",
+      "data": "2026-03-24",
+      "url": "https://unn.ua/en/news/russia-continues-construction-of-ivan-rogov-landing-ship-in-kerch-despite-the-war",
+      "title": "Russia continues construction of the landing ship \"Ivan Rogov\" in Kerch despite the war"
+     },
+     {
+      "fakt": "Podawana pojemność projektowa to do 900 żołnierzy piechoty morskiej i 75 pojazdów opancerzonych.",
+      "data": "2026",
+      "url": "https://en.wikipedia.org/wiki/Project_23900_amphibious_assault_ship",
+      "title": "Project 23900 amphibious assault ship"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kmv-okrety-23900-najpierw-polnoc-i-pacyfik": {
+   "person": "konrad-muzyka",
+   "thesis": "Okręty desantowe projektu 23900 trafią raczej najpierw do Flot Północnej i Pacyficznej niż do Czarnomorskiej.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. żaden z dwóch okrętów nie wszedł do służby. W marcu 2026 r. prowadzący okręt „Iwan Rogow” był wciąż w budowie w Kerczu, a próby morskie planowano na 2027 r. Nie wiadomo więc jeszcze, która flota dostanie pierwszy okręt.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia continues construction of the landing ship \"Ivan Rogov\" in Kerch despite the war",
+     "url": "https://unn.ua/en/news/russia-continues-construction-of-ivan-rogov-landing-ship-in-kerch-despite-the-war"
+    },
+    {
+     "title": "Project 23900 amphibious assault ship",
+     "url": "https://en.wikipedia.org/wiki/Project_23900_amphibious_assault_ship"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "niska",
+   "priorContext": "W sierpniu 2021 r. oba okręty były od roku w budowie w Kerczu, a dostawy zapowiadano na drugą połowę dekady; przydział do flot nie był ostatecznie ogłoszony i mówiło się także o Flocie Czarnomorskiej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W marcu 2026 r. „Iwan Rogow” był nadal budowany w stoczni Zaliw w Kerczu; próby morskie planowano na 2027 r.",
+      "data": "2026-03-24",
+      "url": "https://unn.ua/en/news/russia-continues-construction-of-ivan-rogov-landing-ship-in-kerch-despite-the-war",
+      "title": "Russia continues construction of the landing ship \"Ivan Rogov\" in Kerch despite the war"
+     },
+     {
+      "fakt": "„Iwan Rogow” jest przypisywany do Floty Pacyficznej (planowana dostawa w III kw. 2028 r.), a „Mitrofan Moskalenko” według doniesień z października 2021 r. ma być okrętem flagowym Floty Czarnomorskiej; oba są w budowie.",
+      "data": "2026",
+      "url": "https://en.wikipedia.org/wiki/Project_23900_amphibious_assault_ship",
+      "title": "Project 23900 amphibious assault ship"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kmv-ukraina-glownym-celem-presji-z-krymu": {
+   "person": "konrad-muzyka",
+   "thesis": "Ukraina pozostanie w długim okresie najbardziej bezpośrednim celem rosyjskiej presji z Krymu.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "24 lutego 2022 r. wojska rosyjskie uderzyły z Krymu na obwód chersoński, a jeszcze w lipcu 2026 r. z Krymu odpalano rakiety na Ukrainę. „Długi okres” jednak jeszcze nie minął.",
+   "outcomeDate": "2026-07-22",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Southern front of the Russo-Ukrainian war (2022–present)",
+     "url": "https://en.wikipedia.org/wiki/Southern_Ukraine_campaign"
+    },
+    {
+     "title": "Ukrainian air defences down three missiles and over 200 drones overnight, Iskander strike confirmed",
+     "url": "https://www.pravda.com.ua/eng/news/2026/07/22/8045269/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2021 r. Krym był od siedmiu lat okupowany i silnie zmilitaryzowany, a Rosja kilka miesięcy wcześniej skupiła wojska wokół Ukrainy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 lutego 2022 r. wojska rosyjskie weszły z Krymu do obwodu chersońskiego i posunęły się w stronę obwodów mikołajowskiego i zaporoskiego.",
+      "data": "2022-02-24",
+      "url": "https://en.wikipedia.org/wiki/Southern_Ukraine_campaign",
+      "title": "Southern front of the Russo-Ukrainian war (2022–present)"
+     },
+     {
+      "fakt": "W nocy na 22 lipca 2026 r. Rosja wystrzeliła na Ukrainę z okupowanego Krymu rakietę Iskander-M i z przestrzeni nad Krymem pociski Ch-59/69.",
+      "data": "2026-07-22",
+      "url": "https://www.pravda.com.ua/eng/news/2026/07/22/8045269/",
+      "title": "Ukrainian air defences down three missiles and over 200 drones overnight, Iskander strike confirmed"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na militaryzację Krymu jako narzędzie nacisku i Krym rzeczywiście posłużył do ataku na Ukrainę."
+    }
+   }
+  },
+  "kmv-dodatkowe-wojska-do-poludniowego-okregu": {
+   "person": "konrad-muzyka",
+   "thesis": "Do Południowego Okręgu Wojskowego prawdopodobnie zostaną przerzucone dodatkowe wojska, zwłaszcza w razie konfliktu między państwami.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W lutym 2022 r. wybuchła wojna Rosji z Ukrainą, a w sierpniu 2022 r. brytyjski wywiad informował, że 49. Armię z Południowego Okręgu Wojskowego w rejonie Chersonia bardzo prawdopodobnie wzmocniono jednostkami 35. Armii ze Wschodniego Okręgu Wojskowego.",
+   "outcomeDate": "2022-08-30",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "British Defence Intelligence Update Ukraine – 30 August 2022",
+     "url": "https://archive.kyivpost.com/russias-war/british-defence-intelligence-update-ukraine-30-august-2022.html"
+    },
+    {
+     "title": "Southern front of the Russo-Ukrainian war (2022–present)",
+     "url": "https://en.wikipedia.org/wiki/Southern_Ukraine_campaign"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2021 r. przerzuty wojsk do tego okręgu już się zdarzały (wiosna 2021), a wzmacnianie okręgu w razie wojny było częścią rosyjskiej praktyki.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Brytyjski wywiad ocenił, że 49. Armię (Południowy OW) w rejonie Chersonia bardzo prawdopodobnie wzmocniono oddziałami 35. Armii ze Wschodniego OW.",
+      "data": "2022-08-30",
+      "url": "https://archive.kyivpost.com/russias-war/british-defence-intelligence-update-ukraine-30-august-2022.html",
+      "title": "British Defence Intelligence Update Ukraine – 30 August 2022"
+     },
+     {
+      "fakt": "24 lutego 2022 r. wojska rosyjskie weszły z Krymu do obwodu chersońskiego, rozpoczynając wojnę na południu Ukrainy.",
+      "data": "2022-02-24",
+      "url": "https://en.wikipedia.org/wiki/Southern_Ukraine_campaign",
+      "title": "Southern front of the Russo-Ukrainian war (2022–present)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wiązał przerzut z konfliktem między państwami i tak się stało po wybuchu wojny w 2022 r."
+    }
+   }
+  },
+  "kmv-rosja-cale-panstwo-w-wojnie-z-nato": {
+   "person": "konrad-muzyka",
+   "thesis": "W razie wojny przeciwko NATO Rosja zaangażowałaby w nią całe państwo.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź dotyczy wojny Rosji z NATO, a taka wojna nie wybuchła: 20 grudnia 2026 r. szef NATO mówił, że Sojusz nie jest w stanie wojny.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
+     "url": "https://pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Sekretarz generalny NATO Mark Rutte: Sojusz nie jest w stanie wojny (z Rosją), choć nie ma też pokoju.",
+      "data": "2026-12-20",
+      "url": "https://pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom",
+      "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kmv-mieszana-struktura-brygad-i-dywizji": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosja utrzyma mieszaną strukturę wojsk lądowych, złożoną zarówno z brygad, jak i z pułków i dywizji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja przekształciła część brygad w dywizje, ale brygad nie zlikwidowała. Za 2025 r. resort obrony podał sformowanie 5 dywizji, 13 brygad i 30 pułków, a na 2026 r. zapowiedział kolejne 4 dywizje, 14 brygad i 39 pułków. Struktura pozostała więc mieszana.",
+   "outcomeDate": "2025-12-17",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "10 highlights from Russia's annual review of its war in Ukraine",
+     "url": "https://www.yahoo.com/news/articles/10-highlights-russias-annual-review-055912750.html"
+    },
+    {
+     "title": "Russia Announces Formation of Five Divisions in 2025",
+     "url": "https://militarnyi.com/en/news/russia-announces-formation-of-five-divisions-in-2025/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2021 r. Rosja od kilku lat odtwarzała część dywizji, zachowując wiele brygad; nie zapowiadano powrotu do jednolitej struktury.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjski resort obrony podał, że w 2025 r. sformowano 5 dywizji, 13 brygad i 30 pułków, a na 2026 r. zaplanował 4 dywizje, 14 brygad i 39 pułków.",
+      "data": "2025-12-18",
+      "url": "https://www.yahoo.com/news/articles/10-highlights-russias-annual-review-055912750.html",
+      "title": "10 highlights from Russia's annual review of its war in Ukraine"
+     },
+     {
+      "fakt": "71. Dywizję Zmechanizowaną utworzono z 200. brygady, a 55. dywizję piechoty morskiej ze 155. brygady.",
+      "data": "2025-12-17",
+      "url": "https://militarnyi.com/en/news/russia-announces-formation-of-five-divisions-in-2025/",
+      "title": "Russia Announces Formation of Five Divisions in 2025"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kmv-wdw-trzonem-szybkiego-reagowania": {
+   "person": "konrad-muzyka",
+   "thesis": "W najbliższych latach wojska powietrznodesantowe będą trzonem rosyjskich sił szybkiego reagowania i Sztab Generalny nadal będzie na nich polegał w operacjach wymagających szybkiego działania.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W styczniu 2022 r. trzon rosyjskich sił wysłanych w trybie pilnym do Kazachstanu stanowili spadochroniarze. W sierpniu 2024 r. po ukraińskim wejściu do obwodu kurskiego przerzucano tam oddziały powietrznodesantowe z innych odcinków frontu.",
+   "outcomeDate": "2024",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "CSTO Deployed in Kazakhstan Crisis",
+     "url": "https://mecacs.wp.st-andrews.ac.uk/2022/csto-deployed-in-kazakhstan-crisis/"
+    },
+    {
+     "title": "ISW: Russia shifts airborne units from Zaporizhia to Kursk against Ukrainian advance",
+     "url": "https://euromaidanpress.com/2024/08/23/isw-russia-shifts-airborne-units-from-zaporizhia-to-kursk-against-ukrainian-advance/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2021 r. WDW były uznawane za trzon rosyjskich sił szybkiego reagowania i nic nie zapowiadało zmiany tej roli.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Operację w Kazachstanie (6–15 stycznia 2022 r.) otwierała 98. Dywizja Powietrznodesantowa, obok m.in. 31. Brygady i 45. Brygady Specnazu WDW.",
+      "data": "2022-01-21",
+      "url": "https://mecacs.wp.st-andrews.ac.uk/2022/csto-deployed-in-kazakhstan-crisis/",
+      "title": "CSTO Deployed in Kazakhstan Crisis"
+     },
+     {
+      "fakt": "W sierpniu 2024 r. elementy 56. pułku WDW przerzucano z obwodu zaporoskiego do kurskiego; działała tam też 11. Brygada WDW.",
+      "data": "2024-08-23",
+      "url": "https://euromaidanpress.com/2024/08/23/isw-russia-shifts-airborne-units-from-zaporizhia-to-kursk-against-ukrainian-advance/",
+      "title": "ISW: Russia shifts airborne units from Zaporizhia to Kursk against Ukrainian advance"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał wysoką gotowość i wyszkolenie WDW, a to właśnie te wojska wysyłano w pilnych operacjach."
+    }
+   }
+  },
+  "kmv-rozne-typy-czolgow-w-pierwszym-rzucie": {
+   "person": "konrad-muzyka",
+   "thesis": "Rozbudowa sił pancernych zmusi Rosję do utrzymania w jednostkach pierwszego rzutu różnych typów czołgów, opartych na T-72B3, T-80 i T-90.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja nie ujednoliciła floty: w 2025 i 2026 r. wojsko nadal używało i dostawało równolegle T-72B3M, T-80BVM i T-90M. Według Janes z września 2025 r. każdy z tych typów był w wielu jednostkach.",
+   "outcomeDate": "2025",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Analysis: Russia regenerates its tank force",
+     "url": "https://www.janes.com/defence-intelligence-insights/defence-and-national-security-analysis/russia-regenerates-tank-force"
+    },
+    {
+     "title": "Uralvagonzavod Delivers T-90M, T-72B3M and T-80BVM Tanks to Russian Army",
+     "url": "https://militarnyi.com/en/news/uralvagonzavod-delivers-t-90m-t-72b3m-and-t-80bvm-tanks-to-russian-army/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2021 r. rosyjskie dywizje miały jednocześnie T-72B3, T-80 i T-90, a T-14 Armata nie wszedł do seryjnej służby; szybkie ujednolicenie floty było bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "We wrześniu 2025 r. T-90M miało około 20 jednostek, T-80BVM około 23, a rodzinę T-72B3 53; te trzy typy stanowiły około 65–70% floty czołgów.",
+      "data": "2025-10-16",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-and-national-security-analysis/russia-regenerates-tank-force",
+      "title": "Analysis: Russia regenerates its tank force"
+     },
+     {
+      "fakt": "W maju 2026 r. Urałwagonzawod dostarczył wojsku partię T-90M, T-80BVM i T-72B3M.",
+      "data": "2026-05-10",
+      "url": "https://militarnyi.com/en/news/uralvagonzavod-delivers-t-90m-t-72b3m-and-t-80bvm-tanks-to-russian-army/",
+      "title": "Uralvagonzavod Delivers T-90M, T-72B3M and T-80BVM Tanks to Russian Army"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał rozbudowę wojsk pancernych; na utrzymanie wielu typów wpłynęły potem przede wszystkim wojna i potrzeba uzupełniania strat."
+    }
+   }
+  },
+  "kmv-przerzut-1-armii-pancernej-zostalby-zauwazony": {
+   "person": "konrad-muzyka",
+   "thesis": "Przerzut całej 1. Gwardyjskiej Armii Pancernej ku zachodnim granicom Rosji zostałby zauważony przez planistów NATO i prawdopodobnie także przez analityków otwartych źródeł.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Gdy na przełomie 2021 i 2022 r. Rosja przesunęła siły 1. Gwardyjskiej Armii Pancernej ku granicy z Ukrainą, ruch ten śledzili analitycy otwartych źródeł: 14 lutego 2022 r. zespół CIT opisał jej sprzęt pod Biełgorodem, sprowadzony m.in. z baz w obwodach smoleńskim i moskiewskim.",
+   "outcomeDate": "2022-02-14",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Conflict Intelligence Team – order of battle Russia–Ukraine 2022",
+     "url": "https://citeam.org/order-of-battle-russia-ukraine-2022.html"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Wiosną 2021 r. świat śledził na zdjęciach satelitarnych i nagraniach koncentrację wojsk rosyjskich wokół Ukrainy, więc ukrycie przerzutu całej armii pancernej było bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "14 lutego 2022 r. CIT podał, że sprzęt 1. Gwardyjskiej Armii Pancernej przesunięto pod Biełgorod i Wiesiołą Łopań, mniej niż 10 km od Ukrainy, z poligonu Pogonowo i baz w obwodach smoleńskim i moskiewskim.",
+      "data": "2022-02-14",
+      "url": "https://citeam.org/order-of-battle-russia-ukraine-2022.html",
+      "title": "Conflict Intelligence Team – order of battle Russia–Ukraine 2022"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że tak duży przerzut wymaga znacznego wysiłku logistycznego, więc będzie widoczny, i tak było."
+    }
+   }
+  },
+  "kmv-dywizjony-artylerii-po-24-dziala": {
+   "person": "konrad-muzyka",
+   "thesis": "Dywizjony artylerii samobieżnej zostaną wraz z dostawami 2S35 Koalicja rozbudowane do 24 dział zamiast 18.",
+   "outcome": "otwarta",
+   "outcomeNote": "Dostawy 2S35 są na razie ograniczone i nie ma publicznego potwierdzenia, że dywizjony przeszły na 24 działa. Autor nie podał terminu, więc zmiana nadal może nastąpić.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "The 2S35 Koalitsiya-SV, Robotics and the Future of Russian Artillery Modernization",
+     "url": "https://www.canada.ca/en/army/services/canadian-army-journal/articles/2024/20-2-grau-and-bartles-russian-artillery-modernization.html"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "W 2021 r. 2S35 był jeszcze w próbach, a jego seryjne dostawy wielokrotnie przesuwano; układ 24 dział był omawiany w rosyjskiej literaturze wojskowej, bez znanej decyzji o powszechnym wdrożeniu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Analiza z 2024 r. opisuje rosyjski dywizjon haubic samobieżnych jako 18 dział (3 baterie po 6); wariant z 24 działami dla 2S35 był propozycją, a system był nadal w próbach w sile baterii.",
+      "data": "2024",
+      "url": "https://www.canada.ca/en/army/services/canadian-army-journal/articles/2024/20-2-grau-and-bartles-russian-artillery-modernization.html",
+      "title": "The 2S35 Koalitsiya-SV, Robotics and the Future of Russian Artillery Modernization"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kmv-braki-kadrowe-opoznia-trzeci-pulk-wdw": {
+   "person": "konrad-muzyka",
+   "thesis": "Braki kadrowe uniemożliwią albo co najmniej znacznie opóźnią dodanie trzeciego pułku manewrowego do dywizji WDW.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Planowane od 2015 r. trzecie pułki w 98. i 106. Dywizji nie powstały przed wojną; odtworzono je (299. i 119. pułk) dopiero w 2023 r., ponad dwa lata po prognozie.",
+   "outcomeDate": "2023",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian Airborne Forces",
+     "url": "https://en.wikipedia.org/wiki/Russian_Airborne_Forces"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W połowie 2021 r. WDW liczyły około 42–45 tys. ludzi wobec planowanych 72 tys. na 2020 r., a dywizje miały po dwa pułki.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2023 r. odtworzono 299. i 119. pułk spadochronowy, powiększając dwie dywizje WDW z dwóch do trzech pułków.",
+      "data": "2023",
+      "url": "https://en.wikipedia.org/wiki/Russian_Airborne_Forces",
+      "title": "Russian Airborne Forces"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "kmv-su27-w-kaliningradzie-bez-wymiany": {
+   "person": "konrad-muzyka",
+   "thesis": "Su-27 689. pułku w Kaliningradzie raczej nie zostaną w średnim okresie zastąpione nowoczesnymi samolotami.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Pułk przez kilka lat latał głównie na Su-27, ale pod koniec 2023 r. dostał pierwsze Su-30SM2, a w 2025 r. ruszyło przezbrojenie na Su-35S i Su-30SM2; w lipcu 2026 r. informowano o przejściu na nowe maszyny. Wymiana nie była jednak pełna, bo według części doniesień starsze Su-27P i Su-27UB nadal tam służyły.",
+   "outcomeDate": "2026-07-15",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "689th Fighter Aviation Regiment transferred from Naval Aviation to the Russian Aerospace Forces",
+     "url": "https://vpk.name/en/881556_689th-fighter-aviation-regiment-transferred-from-naval-aviation-to-the-russian-aerospace-forces.html"
+    },
+    {
+     "title": "Глава региона посетил 689-й гвардейский истребительный авиационный полк",
+     "url": "https://vesti-kaliningrad.ru/glava-regiona-posetil-689-j-gvardejskij-istrebitelnyj-aviaczionnyj-polk/"
+    },
+    {
+     "title": "Оборона Калининграда усилена истребителями Су-35С",
+     "url": "https://anna-news.info/oborona-kaliningrada-usilena-istrebitelyami-su-35s/"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "niska",
+   "priorContext": "W połowie 2021 r. pułk miał około 20 Su-27, częściowo przejętych po innej jednostce, a nowe Su-35S i Su-30SM2 trafiały stopniowo do innych pułków. Szybka wymiana w obwodzie kaliningradzkim nie wydawała się przesądzona.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W czerwcu 2024 r. ćwiczyły Su-27 689. pułku oraz Su-30SM2; przypuszczalnie cztery Su-30SM2 trafiły do pułku pod koniec 2023 r.",
+      "data": "2024-06-27",
+      "url": "https://vpk.name/en/881556_689th-fighter-aviation-regiment-transferred-from-naval-aviation-to-the-russian-aerospace-forces.html",
+      "title": "689th Fighter Aviation Regiment transferred from Naval Aviation to the Russian Aerospace Forces"
+     },
+     {
+      "fakt": "Po wizycie gubernatora w 689. pułku podano, że w ostatnich latach pułk zmodernizowano i używa on samolotów Su-30 i Su-35.",
+      "data": "2026-07-14",
+      "url": "https://vesti-kaliningrad.ru/glava-regiona-posetil-689-j-gvardejskij-istrebitelnyj-aviaczionnyj-polk/",
+      "title": "Глава региона посетил 689-й гвардейский истребительный авиационный полк"
+     },
+     {
+      "fakt": "15 lipca 2026 r. podano, że pułk ma Su-35S i Su-30SM2, a obok nich nadal starsze Su-27P i Su-27UB.",
+      "data": "2026-07-15",
+      "url": "https://anna-news.info/oborona-kaliningrada-usilena-istrebitelyami-su-35s/",
+      "title": "Оборона Калининграда усилена истребителями Су-35С"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

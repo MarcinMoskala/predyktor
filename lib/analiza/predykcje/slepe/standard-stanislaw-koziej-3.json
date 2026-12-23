@@ -1,0 +1,2512 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "lss7-rosja-rozwinie-potencjal-w-arktyce",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "jb-swiat-chaos-po-ukrainie",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "bgs-koronawirus-moze-stac-sie-pandemia",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "bgv-policja-chin-uderzy-gdy-ruch-sie-wypala",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "sku-brak-odwilzy-rosja-zachod-2019": {
+   "person": "stanislaw-koziej",
+   "thesis": "W 2019 r. nie nastąpi odwilż w stosunkach Rosji z Zachodem.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2019 r. relacje pozostały konfrontacyjne: 2 sierpnia przestał obowiązywać traktat INF, w grudniu NATO uznało agresywne działania Rosji za zagrożenie, a UE przedłużyła sankcje gospodarcze do 31 lipca 2020 r. Były gesty, jak grudniowy szczyt czwórki normandzkiej w Paryżu, ale przełomu nie przyniosły.",
+   "outcomeDate": "2019-12-19",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "EU Council formally extends economic sanctions for 6 months | AGENCE EUROPE",
+     "url": "https://agenceurope.eu/en/bulletin/article/12394/34"
+    },
+    {
+     "title": "London Declaration",
+     "url": "https://www.nato.int/cps/en/natohq/official_texts_171584.htm"
+    },
+    {
+     "title": "Press point",
+     "url": "https://www.nato.int/cps/en/natohq/opinions_168183.htm"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec 2018 r., po incydencie w Cieśninie Kerczeńskiej, sprawie Skripala i zapowiedzi wyjścia USA z INF, powszechnie nie oczekiwano szybkiej poprawy stosunków.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "19 grudnia 2019 r. Rada UE przedłużyła sankcje gospodarcze wobec Rosji do 31 lipca 2020 r.",
+      "data": "2019-12-19",
+      "url": "https://agenceurope.eu/en/bulletin/article/12394/34",
+      "title": "EU Council formally extends economic sanctions for 6 months | AGENCE EUROPE"
+     },
+     {
+      "fakt": "Deklaracja londyńska NATO z 4 grudnia 2019 r. stwierdza, że agresywne działania Rosji zagrażają bezpieczeństwu euroatlantyckiemu.",
+      "data": "2019-12-04",
+      "url": "https://www.nato.int/cps/en/natohq/official_texts_171584.htm",
+      "title": "London Declaration"
+     },
+     {
+      "fakt": "2 sierpnia 2019 r. przestał obowiązywać traktat INF, co sekretarz generalny NATO przypisał rozmieszczeniu przez Rosję pocisków SSC-8.",
+      "data": "2019-08-02",
+      "url": "https://www.nato.int/cps/en/natohq/opinions_168183.htm",
+      "title": "Press point"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor mówił o trwającej nowej zimnej wojnie, a wydarzenia 2019 r. (koniec INF, utrzymane sankcje) potwierdziły brak odprężenia."
+    }
+   }
+  },
+  "sku-zerwanie-traktatu-inf-2019": {
+   "person": "stanislaw-koziej",
+   "thesis": "W 2019 r. prawdopodobnie dojdzie do zerwania traktatu INF między USA i Rosją.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "2 sierpnia 2019 r. USA formalnie wystąpiły z traktatu INF, po zawieszeniu swojego udziału w lutym 2019 r. Traktat przestał obowiązywać w roku wskazanym w prognozie.",
+   "outcomeDate": "2019-08-02",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "U.S. withdraws from Reagan-era nuclear arms agreement with Russia - CBS News",
+     "url": "https://www.cbsnews.com/news/inf-treaty-us-withdraws-reagan-era-nuclear-arms-agreement-russia-today-2019-08-02/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2018 r. Trump zapowiedział wyjście z INF, a na początku grudnia USA dały Rosji 60 dni na powrót do przestrzegania traktatu; Rosja zaprzeczała naruszeniom, więc zerwanie w 2019 r. było powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA formalnie wycofały się z traktatu INF 2 sierpnia 2019 r., po zawieszeniu udziału w lutym 2019 r.",
+      "data": "2019-08-02",
+      "url": "https://www.cbsnews.com/news/inf-treaty-us-withdraws-reagan-era-nuclear-arms-agreement-russia-today-2019-08-02/",
+      "title": "U.S. withdraws from Reagan-era nuclear arms agreement with Russia - CBS News"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-zimna-wojna-hybrydowa-bez-zmiany-kursu": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli Rosja nie zmieni szybko i wyraźnie kursu politycznego, hybrydowa zimna wojna między Rosją i Zachodem będzie trwać.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja kursu nie zmieniła: 24 lutego 2022 r. rozpoczęła pełnoskalową inwazję na Ukrainę, a w listopadzie 2025 r. Polska oskarżyła ją o sabotaż na kolei i ogłosiła zamknięcie ostatniego rosyjskiego konsulatu.",
+   "outcomeDate": "2025-11-19",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "2021 Russian ultimatum to NATO",
+     "url": "https://en.wikipedia.org/wiki/Vladimir_Putin%27s_December_2021_ultimatum"
+    },
+    {
+     "title": "Poland to close last Russian consulate over 'unprecedented act of sabotage'",
+     "url": "https://www.aljazeera.com/news/2025/11/19/poland-to-close-last-russian-consulate-over-unprecedented-act-of-sabotage"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec 2018 r., po aneksji Krymu, sprawie Skripala i incydencie kerczeńskim, stosunki Rosji z Zachodem były najgorsze od zimnej wojny. Obowiązywały sankcje i nie widać było drogi do odprężenia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja rozpoczęła pełnoskalową inwazję na Ukrainę 24 lutego 2022 r.",
+      "data": "2022-02-24",
+      "url": "https://en.wikipedia.org/wiki/Vladimir_Putin%27s_December_2021_ultimatum",
+      "title": "2021 Russian ultimatum to NATO"
+     },
+     {
+      "fakt": "Polska po sabotażu na linii kolejowej ogłosiła zamknięcie ostatniego konsulatu Rosji; artykuł odnotowuje zachodnie oskarżenia o dziesiątki ataków i incydentów w Europie od inwazji.",
+      "data": "2025-11-19",
+      "url": "https://www.aljazeera.com/news/2025/11/19/poland-to-close-last-russian-consulate-over-unprecedented-act-of-sabotage",
+      "title": "Poland to close last Russian consulate over 'unprecedented act of sabotage'"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał, że Rosja nie daje sygnałów zmiany i to ona trzyma klucze do scenariusza, co potwierdził dalszy bieg wydarzeń."
+    }
+   }
+  },
+  "sku-ryzyko-zamkniecia-przesmyku-i-zajecia-baltow": {
+   "person": "stanislaw-koziej",
+   "thesis": "Gdyby NATO zdecydowało się na wojnę w odpowiedzi na rosyjską agresję w krajach bałtyckich, groziłoby mu realne ryzyko błyskawicznego zamknięcia przez Rosję przesmyku suwalskiego i uprzedzającego zajęcia wszystkich krajów bałtyckich.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor opisał sytuację po rosyjskiej agresji na kraj bałtycki i decyzji NATO o wojnie. Do 20 grudnia 2026 r. do takiej wojny nie doszło.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
+     "url": "https://pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pod koniec 2026 r. NATO nie jest w stanie wojny z Rosją; brytyjski szef sztabu ocenia, że Rosja niemal na pewno nie chce wojny z Sojuszem. Rakiety, które w listopadzie spadły w Polsce, nie dały twardych dowodów na celowy atak.",
+      "data": "2026-12-20",
+      "url": "https://pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom",
+      "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-w-pelni-zawodowa-armia-od-jesieni-2009": {
+   "person": "stanislaw-koziej",
+   "thesis": "Od jesieni 2009 r. polska armia będzie się składać wyłącznie z żołnierzy kontraktowych i zawodowych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na początku sierpnia 2009 r. minister obrony pożegnał ostatnich żołnierzy z poboru opuszczających koszary. Od jesieni 2009 r. w wojsku służyli już tylko ochotnicy, choć nabór do służby zawodowej hamował brak pieniędzy.",
+   "outcomeDate": "2009-08",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Zawodowa armia zwodzi - rp.pl",
+     "url": "https://www.rp.pl/sluzby/art7585321-zawodowa-armia-zwodzi"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2009 r. ostatni pobór był już za Polską, a rząd realizował plan profesjonalizacji armii. Spór dotyczył głównie pieniędzy, które kryzys finansowy ograniczył.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "4 sierpnia 2009 r. „Rzeczpospolita” opisała pożegnanie przez ministra Bogdana Klicha ostatnich poborowych opuszczających koszary; koniec poboru stał się faktem.",
+      "data": "2009-08-04",
+      "url": "https://www.rp.pl/sluzby/art7585321-zawodowa-armia-zwodzi",
+      "title": "Zawodowa armia zwodzi - rp.pl"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że ostatni żołnierze z poboru kończą służbę latem 2009 r., i tak się stało."
+    }
+   }
+  },
+  "sku-sluzba-kontraktowa-niezabezpieczona-do-2010": {
+   "person": "stanislaw-koziej",
+   "thesis": "Polsce nie uda się do końca 2010 r. w pełni zrealizować planu przejścia na służbę kontraktową w armii.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Pobór się skończył, ale pełnego planu na 2010 r. nie wykonano. 31 grudnia 2010 r. służyło 95 439 żołnierzy zawodowych wobec docelowych 100 tys., a w Narodowych Siłach Rezerwowych w 2010 r. nadano niespełna 3 tys. przydziałów zamiast 10 tys.",
+   "outcomeDate": "2010-12-31",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Jak rośnie armia. Wiemy, ilu żołnierzy ma Wojsko Polskie",
+     "url": "https://defence24.pl/sily-zbrojne/jak-rosnie-armia-wiemy-ilu-zolnierzy-ma-wojsko-polskie-analiza"
+    },
+    {
+     "title": "NIK chwali armię. \"Jest dobrze, chociaż brakuje wam nowego sprzęt – Wprost",
+     "url": "https://www.wprost.pl/313343"
+    },
+    {
+     "title": "Łapanka MON - brakuje szeregowych żołnierzy",
+     "url": "https://www.rmf24.pl/fakty/polska/news-lapanka-mon-brakuje-szeregowych-zolnierzy,nId,319572"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2009 r. rząd kończył pobór i zapowiadał w pełni zawodową, stutysięczną armię z 20 tys. rezerwistów NSR, a jednocześnie ciął wydatki obronne z powodu kryzysu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "31 grudnia 2010 r. Wojsko Polskie liczyło 95 439 żołnierzy zawodowych.",
+      "data": "2010-12-31",
+      "url": "https://defence24.pl/sily-zbrojne/jak-rosnie-armia-wiemy-ilu-zolnierzy-ma-wojsko-polskie-analiza",
+      "title": "Jak rośnie armia. Wiemy, ilu żołnierzy ma Wojsko Polskie"
+     },
+     {
+      "fakt": "Według NIK w 2010 r. w NSR nadano niespełna 3 tys. przydziałów zamiast planowanych 10 tys.; braki kadrowe w profesjonalizacji wypełniono w 2011 r.",
+      "data": "2010",
+      "url": "https://www.wprost.pl/313343",
+      "title": "NIK chwali armię. \"Jest dobrze, chociaż brakuje wam nowego sprzęt – Wprost"
+     },
+     {
+      "fakt": "Plan zakładał 100 tys. żołnierzy zawodowych i do 20 tys. w NSR; kontrakty w NSR podpisało niewiele ponad 3 tys. ochotników.",
+      "data": "2010",
+      "url": "https://www.rmf24.pl/fakty/polska/news-lapanka-mon-brakuje-szeregowych-zolnierzy,nId,319572",
+      "title": "Łapanka MON - brakuje szeregowych żołnierzy"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał cięcia budżetowe wywołane kryzysem; niedobory potwierdziły się, a NIK wymieniała też słabe zachęty do służby w NSR i mniejsze środki na promocję."
+    }
+   }
+  },
+  "sku-koniec-przydatnosci-obrony-powietrznej": {
+   "person": "stanislaw-koziej",
+   "thesis": "Termin przydatności działającego w Polsce w 2009 r. systemu obrony powietrznej skończy się za dwa–trzy lata.",
+   "outcome": "chybiona",
+   "outcomeNote": "Podstawowe polskie zestawy przeciwlotnicze nie zakończyły służby do 2012 r. W 2018 r. zestawy Newa SC miały służyć jeszcze po 2025 r., a w 2024 r. zlecano obsługę zestawów Kub i Osa na lata 2024–2026.",
+   "outcomeDate": "2012",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Przeciwlotnicze Newy w służbie po 2025 roku [ANALIZA]",
+     "url": "https://defence24.pl/przemysl/przeciwlotnicze-newy-w-sluzbie-po-2025-roku"
+    },
+    {
+     "title": "Polskie Kuby i Osy ze wsparciem WZU",
+     "url": "https://defence24.pl/sily-zbrojne/polskie-kuby-i-osy-ze-wsparciem-wzu"
+    }
+   ],
+   "prior": 0.15,
+   "priorConfidence": "niska",
+   "priorContext": "W 2009 r. polska obrona powietrzna opierała się na przestarzałych zestawach poradzieckich, a ich następców nie zamówiono, co czyniło dalsze przedłużanie ich służby bardzo prawdopodobnym.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2018 r. Dowództwo Generalne zapowiadało wycofywanie Newy SC dopiero po wejściu do służby pierwszych baterii Wisła; analiza przewidywała służbę po 2025 r.",
+      "data": "2018-05-25",
+      "url": "https://defence24.pl/przemysl/przeciwlotnicze-newy-w-sluzbie-po-2025-roku",
+      "title": "Przeciwlotnicze Newy w służbie po 2025 roku [ANALIZA]"
+     },
+     {
+      "fakt": "Do inwazji na Ukrainę Polska miała 20 zestawów Kub i 64 Osa, a w 2024 r. zawarto umowę na ich obsługę w latach 2024–2026.",
+      "data": "2024-03-16",
+      "url": "https://defence24.pl/sily-zbrojne/polskie-kuby-i-osy-ze-wsparciem-wzu",
+      "title": "Polskie Kuby i Osy ze wsparciem WZU"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-patriot-poczatkiem-wymiany-obrony-powietrznej": {
+   "person": "stanislaw-koziej",
+   "thesis": "Bateria Patriot, która wkrótce przybędzie do Polski, będzie tylko początkiem wymiany uzbrojenia obrony powietrznej, a Polska będzie ją utrzymywać z własnych pieniędzy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Amerykańska bateria szkoleniowa pojawiła się w Morągu w 2010 r. W marcu 2018 r. Polska podpisała za 4,75 mld dolarów umowę na własne Patrioty, a w grudniu 2025 r. ogłosiła pełną gotowość operacyjną systemu. Wymianę obrony powietrznej finansuje ze swojego budżetu.",
+   "outcomeDate": "2018-03-28",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "MIM-104 Patriot",
+     "url": "https://en.wikipedia.org/wiki/MIM-104_Patriot"
+    },
+    {
+     "title": "Agreement for the \"WISŁA\" system",
+     "url": "https://www.gov.pl/web/national-defence/agreement-for-the-wisa-system"
+    },
+    {
+     "title": "Republic of Poland declares Full Operational Capability of IBCS-enabled PATRIOT AMD system",
+     "url": "https://www.army.mil/article/289754"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "niska",
+   "priorContext": "W połowie 2009 r. przyjazd amerykańskiej baterii Patriot był uzgodniony z USA (deklaracja z 2008 r.), a Polska planowała modernizację przestarzałej obrony przeciwlotniczej, choć finanse były ograniczone.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W czerwcu 2010 r. żołnierze USA szkolili w Morągu polskich wojskowych z obsługi systemu Patriot.",
+      "data": "2010",
+      "url": "https://en.wikipedia.org/wiki/MIM-104_Patriot",
+      "title": "MIM-104 Patriot"
+     },
+     {
+      "fakt": "Polska podpisała umowę na dwie baterie Patriot z IBCS za 4,75 mld dolarów, płacone przez Polskę.",
+      "data": "2018-03-28",
+      "url": "https://www.gov.pl/web/national-defence/agreement-for-the-wisa-system",
+      "title": "Agreement for the \"WISŁA\" system"
+     },
+     {
+      "fakt": "Polska ogłosiła pełną gotowość operacyjną systemu Patriot z IBCS.",
+      "data": "2025-12-22",
+      "url": "https://www.army.mil/article/289754",
+      "title": "Republic of Poland declares Full Operational Capability of IBCS-enabled PATRIOT AMD system"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-obietnice-obamy-spelnione-czesciowo": {
+   "person": "stanislaw-koziej",
+   "thesis": "Obietnice wyborcze Obamy zostaną zrealizowane tylko w pojedynczych sprawach, takich jak zamknięcie Guantanamo, a jego polityka globalna zbliży się do polityki Busha.",
+   "outcome": "chybiona",
+   "outcomeNote": "Więzienia w Guantanamo Obama nie zamknął: gdy odchodził w styczniu 2017 r., przebywało tam 41 osób. Zrealizował za to kilka dużych zmian, m.in. porozumienie nuklearne z Iranem i normalizację stosunków z Kubą, a z Iraku wycofał wojska, choć ten krok uzgodniono jeszcze za Busha.",
+   "outcomeDate": "2017-01-19",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Guantanamo Bay detention camp",
+     "url": "https://en.wikipedia.org/wiki/Guantanamo_Bay_detention_camp"
+    },
+    {
+     "title": "Presidency of Barack Obama",
+     "url": "https://en.wikipedia.org/wiki/Presidency_of_Barack_Obama"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2009 r. Obama rządził od kilku miesięcy, miał większość w Kongresie i zapowiedział zamknięcie Guantanamo, choć Kongres już się temu sprzeciwiał, a część obserwatorów widziała ciągłość z polityką Busha.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Guantanamo pozostało otwarte; 19 stycznia 2017 r. było tam 41 więźniów.",
+      "data": "2017-01-19",
+      "url": "https://en.wikipedia.org/wiki/Guantanamo_Bay_detention_camp",
+      "title": "Guantanamo Bay detention camp"
+     },
+     {
+      "fakt": "Obama zawarł porozumienie nuklearne JCPOA z Iranem, znormalizował stosunki z Kubą i wycofał wojska z Iraku (2011).",
+      "data": "2017",
+      "url": "https://en.wikipedia.org/wiki/Presidency_of_Barack_Obama",
+      "title": "Presidency of Barack Obama"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał opór wobec zapowiedzi Obamy w samej Ameryce; opór Kongresu rzeczywiście zablokował zamknięcie Guantanamo, ale nie zatrzymał innych dużych zmian."
+    }
+   }
+  },
+  "sku-rosyjska-presja-zrodlem-zagrozen-dla-ue": {
+   "person": "stanislaw-koziej",
+   "thesis": "W nadchodzących latach źródłem zagrożeń będą konfrontacyjna polityka Rosji, przedłużająca się neozimnowojenna relacja Zachód–Rosja i hybrydowa presja na państwa UE.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W następnych latach konfrontacja Rosji z Zachodem się zaostrzyła: w lutym 2022 r. Rosja rozpoczęła pełnoskalową inwazję na Ukrainę, a w Europie rosła liczba aktów sabotażu przypisywanych Rosji, która zaprzecza. Jedność UE po 2022 r. nie wszędzie jednak słabła.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian forces launch full-scale invasion of Ukraine",
+     "url": "https://www.aljazeera.com/news/2022/2/24/putin-orders-military-operations-in-eastern-ukraine-as-un-meets"
+    },
+    {
+     "title": "Russia’s hybrid war on Europe evolving, but failing: IISS",
+     "url": "https://www.aljazeera.com/news/2026/11/27/russias-hybrid-war-on-europe-evolving-but-failing-iiss"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2016 r. trwały skutki aneksji Krymu i wojny w Donbasie, obowiązywały sankcje UE, a Rosja interweniowała w Syrii. Długotrwałe napięcie z Rosją było powszechnie spodziewane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję na Ukrainę.",
+      "data": "2022-02-24",
+      "url": "https://www.aljazeera.com/news/2022/2/24/putin-orders-military-operations-in-eastern-ukraine-as-un-meets",
+      "title": "Russian forces launch full-scale invasion of Ukraine"
+     },
+     {
+      "fakt": "Według IISS liczba aktów sabotażu przeciw europejskiej infrastrukturze wzrosła o 16% w 12 miesięcy do września 2026 r.",
+      "data": "2026-11-27",
+      "url": "https://www.aljazeera.com/news/2026/11/27/russias-hybrid-war-on-europe-evolving-but-failing-iiss",
+      "title": "Russia’s hybrid war on Europe evolving, but failing: IISS"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Konfrontacyjna polityka i presja hybrydowa się potwierdziły, ale przewidywane osłabienie woli wspólnego działania UE nie jest jednoznaczne."
+    }
+   }
+  },
+  "sku-szczyt-ue-2016-bez-strategii-bezpieczenstwa": {
+   "person": "stanislaw-koziej",
+   "thesis": "Na szczycie UE w czerwcu 2016 roku zapewne nie uda się jeszcze przyjąć europejskiej strategii bezpieczeństwa opartej na wspólnocie interesów narodowych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "28 czerwca 2016 r. Federica Mogherini przedstawiła przywódcom Globalną Strategię UE, ale Rada Europejska jej nie przyjęła: powitała ją „z zainteresowaniem” i zleciła dalsze prace.",
+   "outcomeDate": "2016-06-28",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "European Council calls for work on global strategy to continue",
+     "url": "https://agenceurope.eu/en/bulletin/article/11583/7/european-council-calls-for-work-on-global-strategy-to-continue"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2016 r. trwały prace nad Globalną Strategią UE, którą wysoka przedstawiciel miała przedłożyć Radzie Europejskiej w czerwcu. Państwa członkowskie różniły się w ocenie zagrożeń, a w czerwcu czekało też referendum w sprawie brexitu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "28 czerwca 2016 r. Rada Europejska powitała z zainteresowaniem przedstawioną przez wysoką przedstawiciel Globalną Strategię i poprosiła o kontynuowanie prac.",
+      "data": "2016-06-29",
+      "url": "https://agenceurope.eu/en/bulletin/article/11583/7/european-council-calls-for-work-on-global-strategy-to-continue",
+      "title": "European Council calls for work on global strategy to continue"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-rozmowa-prezydenta-o-zadaniach-armii": {
+   "person": "stanislaw-koziej",
+   "thesis": "Głównym tematem piątkowej rozmowy prezydenta z ministrem obrony będą kierunki zadań sił zbrojnych na następny rok.",
+   "outcome": "chybiona",
+   "outcomeNote": "31 marca 2017 r. prezydent spotkał się w BBN z ministrem obrony i dowódcami. Mówiono głównie o dowództwie wielonarodowej dywizji w Elblągu, zwierzchnictwie nad armią, nieobsadzonych stanowiskach attaché i obronie terytorialnej, a nie o zadaniach na następny rok.",
+   "outcomeDate": "2017-03-31",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Duda po rozmowie z Macierewiczem: Jestem zadowolony z tej odprawy",
+     "url": "https://www.rmf24.pl/fakty/polska/news-duda-po-rozmowie-z-macierewiczem-jestem-zadowolony-z-tej-odp,nId,2376465"
+    },
+    {
+     "title": "Soloch: Reforma systemu dowodzenia priorytetem podczas spotkania z kierownictwem MON i SZ",
+     "url": "https://defence24.pl/soloch-reforma-systemu-dowodzenia-priorytetem-podczas-spotkania-z-kierownictwem-mon-i-sz"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec marca 2017 r. trwał spór prezydenta z szefem MON, a BBN wysyłał listy o wakatach attaché i dywizji w Elblągu. Oczekiwano, że spotkanie będzie dotyczyć właśnie tych spraw.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po spotkaniu 31 marca 2017 r. prezydent mówił o dywizji w Elblągu, konstytucyjnym zwierzchnictwie nad armią, wakatach attaché, WOT i finansowaniu obrony.",
+      "data": "2017-03-31",
+      "url": "https://www.rmf24.pl/fakty/polska/news-duda-po-rozmowie-z-macierewiczem-jestem-zadowolony-z-tej-odp,nId,2376465",
+      "title": "Duda po rozmowie z Macierewiczem: Jestem zadowolony z tej odprawy"
+     },
+     {
+      "fakt": "Spotkanie przygotowywało kwietniową odprawę i poprzedziła je wymiana listów o dywizji w Elblągu i obsadzie attaché.",
+      "data": "2017-04-12",
+      "url": "https://defence24.pl/soloch-reforma-systemu-dowodzenia-priorytetem-podczas-spotkania-z-kierownictwem-mon-i-sz",
+      "title": "Soloch: Reforma systemu dowodzenia priorytetem podczas spotkania z kierownictwem MON i SZ"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-uruchomienie-dowodzenia-nato-po-agresji": {
+   "person": "stanislaw-koziej",
+   "thesis": "W razie agresji pełnoskalowej na Polskę dowodzenie sojusznicze NATO uruchomi się niemal automatycznie, a w razie agresji ograniczonej być może z pewnym opóźnieniem.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy agresji na Polskę uznanej przez NATO. Do grudnia 2026 r. taka sytuacja nie nastąpiła; listopadowego uderzenia rakiet nie potwierdzono jako celowego ataku.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
+     "url": "https://pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pod koniec 2026 r. NATO nie jest w stanie wojny z Rosją; brytyjski szef sztabu ocenia, że Rosja niemal na pewno nie chce wojny z Sojuszem. Rakiety, które w listopadzie spadły w Polsce, nie dały twardych dowodów na celowy atak.",
+      "data": "2026-12-20",
+      "url": "https://pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom",
+      "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-negocjacje-patriot-dopiero-w-2018": {
+   "person": "stanislaw-koziej",
+   "thesis": "Negocjacje z Amerykanami o tym, jakie technologie systemu Patriot i za ile sprzedadzą Polsce, rozpoczną się dopiero w 2018 roku.",
+   "outcome": "chybiona",
+   "outcomeNote": "Negocjacje ruszyły jeszcze w 2017 r.: 6 grudnia strona amerykańska przekazała projekt umowy, a Polska uznała cenę za nieakceptowalną i podjęła rozmowy. 26 stycznia 2018 r. uzgodniono już treść oferty, a 28 marca 2018 r. podpisano umowę na pierwszy etap.",
+   "outcomeDate": "2017-12",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Umowa na system WISŁA podpisana",
+     "url": "https://www.gov.pl/web/obrona-narodowa/umowa-na-system-wis-a-podpisana-4"
+    }
+   ],
+   "prior": 0.12,
+   "priorConfidence": "srednia",
+   "priorContext": "W lipcu 2017 r. MON podpisał z USA memorandum, które przewidywało przekazanie oferty na pierwszy etap programu Wisła do końca 2017 r. Zapytanie ofertowe było już złożone i zaktualizowane w marcu 2017 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "6 grudnia 2017 r. USA przekazały projekt umowy FMS; z powodu nieakceptowalnego kosztu rozpoczęto negocjacje (grudzień 2017 – styczeń 2018), a 26 stycznia 2018 r. uzgodniono treść LOA. Umowę podpisano 28 marca 2018 r.",
+      "data": "2018-03-28",
+      "url": "https://www.gov.pl/web/obrona-narodowa/umowa-na-system-wis-a-podpisana-4",
+      "title": "Umowa na system WISŁA podpisana"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-koniec-politycznej-roli-armii-tureckiej": {
+   "person": "stanislaw-koziej",
+   "thesis": "Nieudany pucz z lipca 2016 r. był ostatnią próbą odgrywania przez turecką armię roli strażnika kierunku polityki państwa.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Od 2016 r. armia nie próbowała ponownie ingerować w politykę. W referendum z 2017 r. zlikwidowano sądy wojskowe (poza czasem wojny), a Erdoğan wygrał kolejne wybory, w tym w 2023 r. Teza nie ma terminu, więc nie da się jej ostatecznie potwierdzić.",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "2017 Turkish constitutional referendum",
+     "url": "https://en.wikipedia.org/wiki/2017_Turkish_constitutional_referendum"
+    },
+    {
+     "title": "2023 Turkish presidential election",
+     "url": "https://en.wikipedia.org/wiki/2023_Turkish_presidential_election"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "Tuż po puczu z lipca 2016 r. spodziewano się głębokich czystek w armii i umocnienia Erdoğana, choć Turcja miała za sobą długą historię przewrotów wojskowych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W referendum 51,41% poparło zmiany konstytucji, m.in. likwidację sądów wojskowych poza czasem wojny.",
+      "data": "2017-04-16",
+      "url": "https://en.wikipedia.org/wiki/2017_Turkish_constitutional_referendum",
+      "title": "2017 Turkish constitutional referendum"
+     },
+     {
+      "fakt": "Erdoğan wygrał drugą turę wyborów prezydenckich z 52,18% głosów.",
+      "data": "2023-05-28",
+      "url": "https://en.wikipedia.org/wiki/2023_Turkish_presidential_election",
+      "title": "2023 Turkish presidential election"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-zmniejszenie-sankcji-wobec-korei-polnocnej": {
+   "person": "stanislaw-koziej",
+   "thesis": "W wyniku ofensywy dyplomatycznej Korei Północnej międzynarodowe sankcje gospodarcze wobec niej zostaną zmniejszone.",
+   "outcome": "chybiona",
+   "outcomeNote": "Sankcji ONZ nie złagodzono. Rozmowy rozpoczęte w 2018 r. nie przyniosły porozumienia, a Korea Północna zerwała odprężenie z Południem. W 2024 r. weto Rosji zlikwidowało panel monitorujący sankcje, co osłabiło kontrolę, ale same sankcje nadal obowiązują.",
+   "outcomeDate": "2024-03-28",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Russia blocks renewal of UN panel monitoring North Korea sanctions",
+     "url": "https://www.aljazeera.com/news/2024/3/29/russia-blocks-renewal-of-un-panel-monitoring-n-korea-sanction-compliance"
+    },
+    {
+     "title": "North Korea blows up liaison office as tensions rise with South",
+     "url": "https://www.aljazeera.com/news/2020/6/16/north-korea-blows-up-liaison-office-as-tensions-rise-with-south"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2018 r. szykowano szczyt Trump–Kim, chwilowo odwołany i przywracany, a USA deklarowały, że sankcje zostaną do czasu denuklearyzacji. Chiny i Rosja były przychylne ich stopniowemu łagodzeniu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "28 marca 2024 r. Rosja zawetowała przedłużenie mandatu panelu ekspertów ONZ; same sankcje nałożone od 2006 r. pozostały w mocy.",
+      "data": "2024-03-28",
+      "url": "https://www.aljazeera.com/news/2024/3/29/russia-blocks-renewal-of-un-panel-monitoring-n-korea-sanction-compliance",
+      "title": "Russia blocks renewal of UN panel monitoring North Korea sanctions"
+     },
+     {
+      "fakt": "16 czerwca 2020 r. Korea Północna wysadziła międzykoreańskie biuro łącznikowe w Kaesong, otwarte w 2018 r.",
+      "data": "2020-06-16",
+      "url": "https://www.aljazeera.com/news/2020/6/16/north-korea-blows-up-liaison-office-as-tensions-rise-with-south",
+      "title": "North Korea blows up liaison office as tensions rise with South"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor liczył, że dyplomacja wsparta bronią jądrową skłoni świat do złagodzenia presji, tymczasem sankcje utrzymano."
+    }
+   }
+  },
+  "sku-brak-denuklearyzacji-korei-polnocnej": {
+   "person": "stanislaw-koziej",
+   "thesis": "W dającej się przewidzieć przyszłości nie dojdzie do denuklearyzacji Korei Północnej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przez ponad osiem lat od tej zapowiedzi Korea Północna nie oddała broni jądrowej. W czerwcu 2026 r. instytut SIPRI szacował, że ma już około 60 głowic.",
+   "outcomeDate": "2026-06-08",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Nuclear risks rise as powers expand and modernise arsenals: SIPRI study",
+     "url": "https://www.aljazeera.com/news/2026/6/8/nuclear-risks-rise-as-powers-expand-and-modernise-arsenals-study-finds"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Wiosną 2018 r. trwała dyplomacja przed szczytem Trump–Kim w Singapurze, ale większość ekspertów uważała pełne rozbrojenie Północy za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "SIPRI szacuje, że Korea Północna złożyła już około 60 głowic jądrowych.",
+      "data": "2026-06-08",
+      "url": "https://www.aljazeera.com/news/2026/6/8/nuclear-risks-rise-as-powers-expand-and-modernise-arsenals-study-finds",
+      "title": "Nuclear risks rise as powers expand and modernise arsenals: SIPRI study"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał, że broń jądrowa jest głównym atutem strategicznym Kima, którego ten dobrowolnie nie odda; arsenał rzeczywiście zachowano i powiększono."
+    }
+   }
+  },
+  "sku-rozmowy-bez-zjednoczenia-korei": {
+   "person": "stanislaw-koziej",
+   "thesis": "Obecny proces rozmów z Koreą Północną nie zakończy się zjednoczeniem Korei.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Korea nie została zjednoczona, a Korea Północna w 2026 r. usunęła z konstytucji wszelkie odniesienia do zjednoczenia, traktując Południe jako osobne państwo. Proces rozmów z 2018 r. nie przyniósł zjednoczenia.",
+   "outcomeDate": "2026",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "N. Korea's revised constitution defines territory, drops reunification references",
+     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20260506/n-koreas-revised-constitution-defines-territory-drops-reunification-references"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "Wiosną 2018 r. trwała seria szczytów międzykoreańskich i przygotowania do spotkania Kim–Trump, ale szybkiego zjednoczenia praktycznie nikt się nie spodziewał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Znowelizowana konstytucja Korei Północnej usunęła wszystkie odniesienia do zjednoczenia.",
+      "data": "2026-05-06",
+      "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20260506/n-koreas-revised-constitution-defines-territory-drops-reunification-references",
+      "title": "N. Korea's revised constitution defines territory, drops reunification references"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-czesciowa-normalizacja-korei-i-ulga-w-sankcjach": {
+   "person": "stanislaw-koziej",
+   "thesis": "W wyniku manewru militarno-dyplomatycznego Korei Północnej nastąpi pewna normalizacja jej stosunków z Koreą Południową i USA oraz zmniejszenie lub zniesienie sankcji.",
+   "outcome": "chybiona",
+   "outcomeNote": "W 2018 r. doszło do szczytów z Południem i USA, ale odprężenie okazało się krótkie: w 2020 r. Korea Północna wysadziła biuro łącznikowe z Południem. Sankcji ONZ nie zniesiono ani nie złagodzono.",
+   "outcomeDate": "2020-06-16",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "North Korea blows up liaison office as tensions rise with South",
+     "url": "https://www.aljazeera.com/news/2020/6/16/north-korea-blows-up-liaison-office-as-tensions-rise-with-south"
+    },
+    {
+     "title": "Russia blocks renewal of UN panel monitoring North Korea sanctions",
+     "url": "https://www.aljazeera.com/news/2024/3/29/russia-blocks-renewal-of-un-panel-monitoring-n-korea-sanction-compliance"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec kwietnia 2018 r., tuż po szczycie w Panmundżomie, panował optymizm i zapowiadano spotkanie Trump–Kim. USA utrzymywały jednak, że sankcje zostaną do czasu denuklearyzacji, a wcześniejsze porozumienia z Północą zawodziły.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "16 czerwca 2020 r. Korea Północna wysadziła międzykoreańskie biuro łącznikowe w Kaesong, otwarte w 2018 r.",
+      "data": "2020-06-16",
+      "url": "https://www.aljazeera.com/news/2020/6/16/north-korea-blows-up-liaison-office-as-tensions-rise-with-south",
+      "title": "North Korea blows up liaison office as tensions rise with South"
+     },
+     {
+      "fakt": "28 marca 2024 r. Rosja zawetowała przedłużenie mandatu panelu ekspertów ONZ; same sankcje nałożone od 2006 r. pozostały w mocy.",
+      "data": "2024-03-28",
+      "url": "https://www.aljazeera.com/news/2024/3/29/russia-blocks-renewal-of-un-panel-monitoring-n-korea-sanction-compliance",
+      "title": "Russia blocks renewal of UN panel monitoring North Korea sanctions"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że świat obniży presję na państwo z bronią jądrową i poprawi z nim stosunki, czego fakty nie potwierdziły."
+    }
+   }
+  },
+  "sku-doktryna-informacyjna-odlozona-przez-kampanie": {
+   "person": "stanislaw-koziej",
+   "thesis": "Do końca 2015 r., z powodu kampanii wyborczej, w Polsce nie dojdzie do poważnego zajęcia się projektem doktryny bezpieczeństwa informacyjnego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Projekt doktryny z 24 lipca 2015 r. pozostał projektem; nie znaleziono żadnych śladów, by do końca 2015 r. podjęto nad nim poważne prace. Publikacja BBN wskazywała, że prace dopiero powinny być kontynuowane.",
+   "outcomeDate": "2015-12-31",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "PROJEKT, 24 lipca 2015r. DOKTRYNA BEZPIECZEŃSTWA INFORMACYJNEGO RP",
+     "url": "https://koziej.pl/wp-content/uploads/2015/09/Projekt_Doktryny_Bezpieczenstwa_Informacyjnego_RP.pdf"
+    },
+    {
+     "title": "WYBRANE DOKUMENTY ORAZ OPRACOWANIA WYDANE PRZEZ BIURO BEZPIECZEŃSTWA NARODOWEGO W LATACH 2010–2015",
+     "url": "https://koziej.pl/wp-content/uploads/2015/09/WYBRANE_DOKUMENTY_ORAZ_OPRACOWANIA_WYDANE_PRZEZ_BIURO_BEZPIECZENSTWA_NARODOWEGO_W_LATACH_2010-2015.pdf"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2015 r. Polska była na miesiąc przed wyborami parlamentarnymi, a kierownictwo BBN właśnie się zmieniło po wyborach prezydenckich, więc szybkich prac nad projektem poprzedników trudno było oczekiwać.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Dokument opublikowano jako projekt datowany na 24 lipca 2015 r.",
+      "data": "2015-07-24",
+      "url": "https://koziej.pl/wp-content/uploads/2015/09/Projekt_Doktryny_Bezpieczenstwa_Informacyjnego_RP.pdf",
+      "title": "PROJEKT, 24 lipca 2015r. DOKTRYNA BEZPIECZEŃSTWA INFORMACYJNEGO RP"
+     },
+     {
+      "fakt": "Zbiór dokumentów BBN z lat 2010–2015 zawiera doktrynę informacyjną tylko w postaci projektu.",
+      "data": "2015",
+      "url": "https://koziej.pl/wp-content/uploads/2015/09/WYBRANE_DOKUMENTY_ORAZ_OPRACOWANIA_WYDANE_PRZEZ_BIURO_BEZPIECZENSTWA_NARODOWEGO_W_LATACH_2010-2015.pdf",
+      "title": "WYBRANE DOKUMENTY ORAZ OPRACOWANIA WYDANE PRZEZ BIURO BEZPIECZEŃSTWA NARODOWEGO W LATACH 2010–2015"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał gorączkę przedwyborczą; rok rzeczywiście upłynął bez prac nad projektem, lecz wpływu samej kampanii nie da się oddzielić od zmiany władzy."
+    }
+   }
+  },
+  "sku-szczyt-ue-2016-rozstrzygnie-kluczowe-kwestie": {
+   "person": "stanislaw-koziej",
+   "thesis": "Na czerwcowym szczycie UE w 2016 r. będą rozstrzygane strategiczne, kluczowe dla Polski kwestie polityki obronnej.",
+   "outcome": "chybiona",
+   "outcomeNote": "Szczyt UE z 28 czerwca 2016 r. zdominował Brexit. Przywódcy nie omawiali treści nowej Globalnej Strategii UE, tylko przyjęli do wiadomości jej przedstawienie i zlecili dalsze prace; żadnych kluczowych decyzji obronnych wtedy nie podjęto.",
+   "outcomeDate": "2016-06-28",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "European Council meeting (28 June 2016) – Conclusions",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-26-2016-INIT/en/pdf"
+    },
+    {
+     "title": "Serving European Security - Towards defence cooperation becoming -the norm",
+     "url": "https://www.eda.europa.eu/webzine/issue11/cover-story"
+    }
+   ],
+   "prior": 0.15,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2016 r. spodziewano się, że w czerwcu Federica Mogherini przedstawi Globalną Strategię UE; konkretne decyzje wykonawcze w obronności były mało prawdopodobne na tym etapie, a w tle było brytyjskie referendum.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W konkluzjach z 28 czerwca 2016 r. Rada Europejska jedynie „z zadowoleniem przyjmuje przedstawienie” Globalnej Strategii i zaprasza do dalszych prac.",
+      "data": "2016-06-28",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-26-2016-INIT/en/pdf",
+      "title": "European Council meeting (28 June 2016) – Conclusions"
+     },
+     {
+      "fakt": "Europejska Agencja Obrony: szczyt był całkowicie przyćmiony przez Brexit, a przywódcy nie dyskutowali o treści strategii.",
+      "data": "2016",
+      "url": "https://www.eda.europa.eu/webzine/issue11/cover-story",
+      "title": "Serving European Security - Towards defence cooperation becoming -the norm"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-uderzenie-usa-na-iran-8-stycznia": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeszcze 8 stycznia 2020 r. USA najprawdopodobniej uderzą w wybrane obiekty wojskowe Iranu.",
+   "outcome": "chybiona",
+   "outcomeNote": "8 stycznia 2020 r. Trump nie zarządził odwetu wojskowego po irańskim ataku rakietowym na bazy w Iraku. Stwierdził, że Iran wydaje się ustępować, i zapowiedział nowe sankcje.",
+   "outcomeDate": "2020-01-08",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Operation Martyr Soleimani",
+     "url": "https://en.wikipedia.org/wiki/Operation_Martyr_Soleimani"
+    }
+   ],
+   "prior": 0.15,
+   "priorConfidence": "srednia",
+   "priorContext": "Rankiem 8 stycznia 2020 r., po irańskim ataku rakietowym, obawiano się eskalacji, ale pierwsze sygnały o braku ofiar po stronie USA wskazywały, że natychmiastowy odwet nie jest przesądzony.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po irańskim ataku z 8 stycznia Trump wykluczył bezpośrednią odpowiedź militarną i zapowiedział nowe sankcje, wprowadzone 10 stycznia.",
+      "data": "2020-01-08",
+      "url": "https://en.wikipedia.org/wiki/Operation_Martyr_Soleimani",
+      "title": "Operation Martyr Soleimani"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał, że Trump nie może okazać słabości i musi odpowiedzieć siłą, a prezydent wybrał deeskalację i sankcje."
+    }
+   }
+  },
+  "sku-konflikt-usa-iran-z-dystansu": {
+   "person": "stanislaw-koziej",
+   "thesis": "USA będą prowadzić konflikt z Iranem głównie z dużej odległości, uderzeniami rakietowymi i lotniczymi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wojna USA i Izraela z Iranem, rozpoczęta 28 lutego 2026 r., była prowadzona przede wszystkim atakami z powietrza; także w lipcu, po zerwaniu rozejmu, USA przez blisko dwa tygodnie bombardowały Iran. Lądowej inwazji nie było.",
+   "outcomeDate": "2026-07-27",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "US-Iran ceasefire deal: What are the terms, and what’s next?",
+     "url": "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next"
+    },
+    {
+     "title": "Why has the US halted its bombing of Iran?",
+     "url": "https://www.aljazeera.com/news/2026/7/27/why-has-the-us-halted-its-bombing-of-iran"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2020 r., po zabiciu Sulejmaniego, obawiano się eskalacji, ale inwazja lądowa na Iran uchodziła za bardzo mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wojna USA i Izraela z Iranem rozpoczęła się 28 lutego 2026 r.; rozejm z 8 kwietnia przerwał 40 dni ataków.",
+      "data": "2026-04-08",
+      "url": "https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next",
+      "title": "US-Iran ceasefire deal: What are the terms, and what’s next?"
+     },
+     {
+      "fakt": "W lipcu 2026 r. USA przez blisko dwa tygodnie prowadziły nasilające się uderzenia z powietrza na cele w Iranie, bez działań wojsk lądowych w tym kraju.",
+      "data": "2026-07-27",
+      "url": "https://www.aljazeera.com/news/2026/7/27/why-has-the-us-halted-its-bombing-of-iran",
+      "title": "Why has the US halted its bombing of Iran?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na chęć nienarażania żołnierzy, co zgadza się z prowadzeniem wojny z powietrza bez inwazji."
+    }
+   }
+  },
+  "sku-amerykanskie-wzmocnienia-sztabowe-w-polsce": {
+   "person": "stanislaw-koziej",
+   "thesis": "Amerykanie prawdopodobnie przyślą do Polski wzmocnienia sztabowe i siły wsparcia bojowego (rozpoznanie, obronę przeciwlotniczą i rakietową, artylerię, śmigłowce).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do Polski trafiło wysunięte dowództwo V Korpusu (Poznań, 2020 r.), w marcu 2022 r. dwie baterie Patriot, a we wrześniu 2022 r. w Powidzu stanęło dowództwo rotacyjnej brygady lotnictwa bojowego. Większość tych wzmocnień przyspieszyła rosyjska inwazja na Ukrainę.",
+   "outcomeDate": "2022",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "V Corps Headquarters (Forward) in Poland to be located in Poznan",
+     "url": "https://www.army.mil/article/238882/"
+    },
+    {
+     "title": "Air Defenders return home after reenforcing NATOs eastern flank",
+     "url": "https://www.army.mil/article/265039/air_defenders_return_home_after_reenforcing_natos_eastern_flank"
+    },
+    {
+     "title": "“Iron Eagles” assume responsibility for aviation missions in Eastern Europe",
+     "url": "https://www.army.mil/article/260158/iron_eagles_assume_responsibility_for_aviation_missions_in_eastern_europe"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W lipcu 2020 r. trwały negocjacje o wzmocnieniu obecności USA w Polsce po czerwcowych zapowiedziach prezydentów, w tym o wysuniętym dowództwie korpusu i eskadrze rozpoznawczej, a Pentagon planował wycofać część wojsk z Niemiec.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Armia USA ogłosiła, że wysunięte dowództwo V Korpusu powstanie w Poznaniu.",
+      "data": "2020-09-09",
+      "url": "https://www.army.mil/article/238882/",
+      "title": "V Corps Headquarters (Forward) in Poland to be located in Poznan"
+     },
+     {
+      "fakt": "Dwie baterie Patriot z 5-7 ADA rozmieszczono w południowo-wschodniej Polsce na początku marca 2022 r. na rok.",
+      "data": "2022-03",
+      "url": "https://www.army.mil/article/265039/air_defenders_return_home_after_reenforcing_natos_eastern_flank",
+      "title": "Air Defenders return home after reenforcing NATOs eastern flank"
+     },
+     {
+      "fakt": "12 września 2022 r. brygada lotnictwa bojowego 1. Dywizji Pancernej przejęła w Powidzu zadania lotnicze Atlantic Resolve.",
+      "data": "2022-09-12",
+      "url": "https://www.army.mil/article/260158/iron_eagles_assume_responsibility_for_aviation_missions_in_eastern_europe",
+      "title": "“Iron Eagles” assume responsibility for aviation missions in Eastern Europe"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-jednostronne-decyzje-usa-oslabia-nato": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli USA nadal będą podchodzić do dylematu Europa–Azja jednostronnie, podejmą kolejne niekonsultowane decyzje, a relacje transatlantyckie i jedność NATO będą się pogarszać.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Scenariusz zakładał kontynuację ówczesnej polityki, a autor wiązał ją z wynikiem wyborów z 2020 r. Wygrał Joe Biden, który w lutym 2021 r. zamroził wycofywanie wojsk z Niemiec, więc warunek w tym momencie się nie spełnił.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "srednia",
+   "priorContext": "Latem 2020 r. decyzja Trumpa o redukcji wojsk w Niemczech bez konsultacji wywołała protesty sojuszników; Biden prowadził w sondażach.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "sku-polityka-usa-zalezna-od-wyborow-2020": {
+   "person": "stanislaw-koziej",
+   "thesis": "Reelekcja Trumpa zwiększy prawdopodobieństwo jednostronnej polityki USA wobec sojuszników, a zwycięstwo Bidena – polityki wielostronnej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wybory w 2020 r. wygrał Biden i już 4 lutego 2021 r. wstrzymał zarządzone przez Trumpa wycofanie około 9,5 tys. żołnierzy z Niemiec, zapowiadając przegląd w porozumieniu z sojusznikami.",
+   "outcomeDate": "2021-02-04",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Germany hails Biden's move to halt Trump-ordered troop cuts",
+     "url": "https://www.aljazeera.com/news/2021/2/5/germany-hails-bidens-move-to-halt-trump-ordered-troop-cuts"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W połowie 2020 r. Trump jednostronnie ogłosił redukcję wojsk w Niemczech, a Biden zapowiadał odbudowę sojuszy. Różnica między programami kandydatów była wyraźna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Biden wstrzymał planowane przez poprzednią administrację wycofanie około 9,5 tys. żołnierzy USA z Niemiec do czasu przeglądu rozmieszczenia sił; rząd Niemiec przyjął to z zadowoleniem.",
+      "data": "2021-02-05",
+      "url": "https://www.aljazeera.com/news/2021/2/5/germany-hails-bidens-move-to-halt-trump-ordered-troop-cuts",
+      "title": "Germany hails Biden's move to halt Trump-ordered troop cuts"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uzależniał kierunek od wyniku wyborów, i zmiana prezydenta rzeczywiście przyniosła zmianę podejścia."
+    }
+   }
+  },
+  "sku-presja-usa-na-2-procent-bez-szans": {
+   "person": "stanislaw-koziej",
+   "thesis": "Presja USA, by państwa europejskie, zwłaszcza Niemcy, wydawały na obronę co najmniej 2% PKB, nie ma już szans na dalszą realizację.",
+   "outcome": "chybiona",
+   "outcomeNote": "Presja USA trwała, a wydatki rosły zamiast spadać. Niemcy w 2024 r. po raz pierwszy od końca zimnej wojny osiągnęły 2% PKB, w tym samym roku próg spełniały 23 z 32 państw NATO. W czerwcu 2025 r. sojusznicy pod naciskiem Trumpa zgodzili się na cel 5% PKB do 2035 r., w tym 3,5% na obronę w ścisłym sensie.",
+   "outcomeDate": "2025-06-25",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Can Europe guarantee Ukraine’s security without the US?",
+     "url": "https://www.aljazeera.com/news/2025/3/3/can-europe-guarantee-ukraines-security-without-the-us"
+    },
+    {
+     "title": "NATO commits to major defence spending hike sought by Trump",
+     "url": "https://www.aljazeera.com/news/2025/6/25/nato-commits-to-major-defence-spending-hike-sought-by-trump"
+    }
+   ],
+   "prior": 0.12,
+   "priorConfidence": "srednia",
+   "priorContext": "W połowie 2020 r. wydatki europejskich państw NATO rosły od kilku lat, choć pandemia budziła obawy o cięcia; obie amerykańskie partie oczekiwały od Europy większego wkładu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2024 r. budżet obronny Niemiec po raz pierwszy od końca zimnej wojny osiągnął 2% PKB.",
+      "data": "2025-03-03",
+      "url": "https://www.aljazeera.com/news/2025/3/3/can-europe-guarantee-ukraines-security-without-the-us",
+      "title": "Can Europe guarantee Ukraine’s security without the US?"
+     },
+     {
+      "fakt": "Na szczycie w Hadze sojusznicy zobowiązali się do 5% PKB do 2035 r., o co zabiegał Trump; w 2024 r. poniżej 2% było dziewięć z 32 państw NATO.",
+      "data": "2025-06-25",
+      "url": "https://www.aljazeera.com/news/2025/6/25/nato-commits-to-major-defence-spending-hike-sought-by-trump",
+      "title": "NATO commits to major defence spending hike sought by Trump"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazywał, że pandemia wymusi cięcia wydatków wojskowych, tymczasem po 2020 r. wydatki w Europie wyraźnie wzrosły."
+    }
+   }
+  },
+  "sku-niepewna-redukcja-wojsk-usa-po-wygranej-bidena": {
+   "person": "stanislaw-koziej",
+   "thesis": "W razie zwycięstwa J. Bidena w wyborach 2020 r. realizacja planu redukcji i relokacji wojsk USA w Europie nie jest pewna.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Biden wygrał wybory, a 4 lutego 2021 r. zamroził wycofywanie żołnierzy USA z Niemiec do czasu przeglądu sił. 13 kwietnia 2021 r. sekretarz obrony Lloyd Austin ogłosił, że Pentagon przestał planować redukcje i wyśle do Niemiec około 500 dodatkowych żołnierzy. Autor mówił ostrożnie tylko o tym, że realizacja planu nie jest pewna, a wydarzenia potwierdziły tę wątpliwość.",
+   "outcomeDate": "2021-04-13",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "President Biden freezes withdrawal of US troops from Germany",
+     "url": "https://www.euronews.com/2021/02/04/president-biden-freezes-withdrawal-of-american-troops-from-germany"
+    },
+    {
+     "title": "In break from Trump policy, US to deploy more troops in Germany",
+     "url": "https://www.aljazeera.com/amp/news/2021/4/13/us-to-move-500-troops-to-germany-defense-secretary"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2020 r. plan wycofania około 12 tys. żołnierzy z Niemiec krytykowali demokraci i część republikanów, a Biden prowadził w sondażach i zapowiadał odbudowę relacji z sojusznikami. Rewizja planu po jego wygranej była powszechnie spodziewana.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Biden wstrzymał zarządzone przez Trumpa wycofywanie wojsk USA z Niemiec do czasu globalnego przeglądu rozmieszczenia sił.",
+      "data": "2021-02-04",
+      "url": "https://www.euronews.com/2021/02/04/president-biden-freezes-withdrawal-of-american-troops-from-germany",
+      "title": "President Biden freezes withdrawal of US troops from Germany"
+     },
+     {
+      "fakt": "Austin ogłosił, że Pentagon przestał planować redukcje wojsk i że w Niemczech będzie stacjonować około 500 dodatkowych żołnierzy.",
+      "data": "2021-04-13",
+      "url": "https://www.aljazeera.com/amp/news/2021/4/13/us-to-move-500-troops-to-germany-defense-secretary",
+      "title": "In break from Trump policy, US to deploy more troops in Germany"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na krytykę decyzji w USA jako ryzykownej dla amerykańskich interesów; nowa administracja rzeczywiście poddała plan przeglądowi i od niego odstąpiła, choć zebrane fakty nie pokazują pełnych motywów."
+    }
+   }
+  },
+  "sku-nato-rownowazy-chiny-wspolnie-z-usa": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli USA podejmą wyzwania Chin wspólnie z Zachodem, także wojskowo przez uzgodnione działania całego NATO, równoważenie Chin stanie się wysiłkiem zbiorowym z szerokim udziałem państw europejskich.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To jeden z dwóch scenariuszy uznanych w 2020 r. za równie prawdopodobne, a jego warunek, wspólne wojskowe działanie całego NATO wobec Chin, nie został spełniony: NATO nazywa Chiny wyzwaniem, ale nie objęło Indo-Pacyfiku misją wojskową.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W połowie 2020 r. trwał spór USA z Europą o wojska w Niemczech, a rola NATO wobec Chin była dopiero dyskutowana w pracach nad wizją NATO 2030.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "sku-globalizacja-funkcji-nato-przy-wielostronnosci": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli USA wybiorą podejście wielostronne, funkcje NATO będą się prawdopodobnie stopniowo globalizować.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Za prezydentury Bidena NATO w czerwcu 2022 r. po raz pierwszy wpisało Chiny do koncepcji strategicznej, a przywódcy Japonii, Korei Południowej, Australii i Nowej Zelandii pierwszy raz uczestniczyli w szczycie Sojuszu. Był to krok w stronę szerszej roli, choć obrona zbiorowa nie objęła Azji.",
+   "outcomeDate": "2022-06-30",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "NATO declares China a security challenge for the first time",
+     "url": "https://www.aljazeera.com/news/2022/6/30/nato-names-china-a-strategic-priority-for-the-first-time"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2020 r. NATO zaczynało dyskutować o Chinach (deklaracja londyńska, proces NATO 2030), więc pewne rozszerzenie zainteresowań uchodziło za prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Nowa koncepcja strategiczna NATO po raz pierwszy uznała politykę Chin za wyzwanie dla Sojuszu, a w szczycie w Madrycie po raz pierwszy wzięli udział przywódcy Japonii, Korei Południowej, Australii i Nowej Zelandii.",
+      "data": "2022-06-30",
+      "url": "https://www.aljazeera.com/news/2022/6/30/nato-names-china-a-strategic-priority-for-the-first-time",
+      "title": "NATO declares China a security challenge for the first time"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor powiązał ten kierunek ze zwycięstwem Bidena i podejściem wielostronnym, i za jego rządów NATO zbliżyło się do partnerów z Azji."
+    }
+   }
+  },
+  "sku-turcja-nie-odwroci-antyzachodniego-kursu": {
+   "person": "stanislaw-koziej",
+   "thesis": "Turcja raczej nie odwróci swojego antyzachodniego i prorosyjskiego kursu w bliższej i średniej perspektywie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Erdoğan utrzymał władzę w wyborach 2023 r., a Turcja zachowała rosyjskie S-400 i nie zerwała z dotychczasową polityką. Jednocześnie wyraźnie ociepliła relacje z Zachodem: w styczniu 2024 r. zgodziła się na Szwecję w NATO, w październiku 2025 r. kupiła Eurofightery, więc do pełnego zwrotu nie doszło, choć kurs złagodniał.",
+   "outcomeDate": "2025",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "2023 Turkish presidential election",
+     "url": "https://en.wikipedia.org/wiki/2023_Turkish_presidential_election"
+    },
+    {
+     "title": "Sweden–NATO relations",
+     "url": "https://en.wikipedia.org/wiki/Sweden%E2%80%93NATO_relations"
+    },
+    {
+     "title": "Modernisation of Turkey's tactical air force faces challenges",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-04-03/modernisation-turkeys-tactical-air-force-faces-challenges"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "Na przełomie 2019 i 2020 r., po dostawie S-400 i operacji w Syrii, relacje Turcji z USA i NATO były bardzo napięte, a zbliżenie z Rosją uchodziło za trwałe.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Erdoğan wygrał wybory prezydenckie z 52,18% głosów.",
+      "data": "2023-05-28",
+      "url": "https://en.wikipedia.org/wiki/2023_Turkish_presidential_election",
+      "title": "2023 Turkish presidential election"
+     },
+     {
+      "fakt": "Turecki parlament ratyfikował przystąpienie Szwecji do NATO (287 do 55).",
+      "data": "2024-01-23",
+      "url": "https://en.wikipedia.org/wiki/Sweden%E2%80%93NATO_relations",
+      "title": "Sweden–NATO relations"
+     },
+     {
+      "fakt": "W październiku 2025 r. Turcja zamówiła 20 Eurofighterów; sprawa posiadanych S-400 nadal blokowała w 2026 r. zakup F-35.",
+      "data": "2026-04-03",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-04-03/modernisation-turkeys-tactical-air-force-faces-challenges",
+      "title": "Modernisation of Turkey's tactical air force faces challenges"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uzależniał zwrot głównie od odsunięcia władzy, do czego nie doszło, ale częściowe zbliżenie z Zachodem nastąpiło mimo tego."
+    }
+   }
+  },
+  "sku-turcja-wyjdzie-ze-struktur-wojskowych-nato": {
+   "person": "stanislaw-koziej",
+   "thesis": "Bardzo prawdopodobne jest, że Turcja wystąpi ze struktur wojskowych NATO, pozostając jego członkiem politycznym.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Turcja nie opuściła struktur wojskowych NATO. W styczniu 2024 r. zatwierdziła przyjęcie Szwecji do Sojuszu, a w lipcu 2026 r. gościła szczyt NATO w Ankarze.",
+   "outcomeDate": "2026-07-08",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Sweden–NATO relations",
+     "url": "https://en.wikipedia.org/wiki/Accession_of_Sweden_to_NATO"
+    },
+    {
+     "title": "The Ankara Summit Declaration",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration"
+    }
+   ],
+   "prior": 0.04,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na przełomie 2019 i 2020 r. Turcja była w ostrym sporze z sojusznikami o zakup S-400 i operację w Syrii. Żadne oficjalne zapowiedzi Ankary nie mówiły o opuszczeniu struktur wojskowych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "23 stycznia 2024 r. parlament Turcji zatwierdził przystąpienie Szwecji do NATO (287 głosów za, 55 przeciw).",
+      "data": "2024-01-23",
+      "url": "https://en.wikipedia.org/wiki/Accession_of_Sweden_to_NATO",
+      "title": "Sweden–NATO relations"
+     },
+     {
+      "fakt": "Szczyt NATO z 7–8 lipca 2026 r. odbył się w Ankarze; deklaracja dziękuje Turcji za gościnę.",
+      "data": "2026-07-08",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration",
+      "title": "The Ankara Summit Declaration"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wychodził od pogłębiającego się konfliktu Turcji z sojusznikami, który nie doprowadził do jej wycofania się."
+    }
+   }
+  },
+  "sku-turcja-nie-przejdzie-do-sojuszu-z-rosja": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jest bardzo mało prawdopodobne, by Turcja gwałtownie przeszła z NATO na pozycję otwartego, sprzymierzonego z Rosją przeciwnika Sojuszu.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Turcja pozostała w NATO: w styczniu 2024 r. jej parlament zatwierdził przyjęcie Szwecji, a w lipcu 2026 r. gościła szczyt Sojuszu w Ankarze. Prognoza nie ma terminu, więc nie można jej ostatecznie zamknąć, ale zdarzenia oddalają taki zwrot.",
+   "outcomeDate": "2026-07-08",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Turkey approves Sweden's NATO membership bid after 20-month delay",
+     "url": "https://thestar.com.my/news/world/2024/01/23/turkey-set-to-approve-sweden039s-nato-membership-bid-after-long-delay"
+    },
+    {
+     "title": "The Ankara Summit Declaration",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2019 r. relacje Turcji z USA były napięte z powodu zakupu rosyjskich S-400 i operacji w Syrii, ale wyjście z NATO i sojusz z Rosją uchodziły za skrajnie mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Turecki parlament ratyfikował przyjęcie Szwecji do NATO stosunkiem głosów 287 do 55.",
+      "data": "2024-01-23",
+      "url": "https://thestar.com.my/news/world/2024/01/23/turkey-set-to-approve-sweden039s-nato-membership-bid-after-long-delay",
+      "title": "Turkey approves Sweden's NATO membership bid after 20-month delay"
+     },
+     {
+      "fakt": "Szczyt NATO odbył się w Ankarze, a deklaracja z 8 lipca 2026 r. dziękuje Turcji za gościnę.",
+      "data": "2026-07-08",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration",
+      "title": "The Ankara Summit Declaration"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na sprzeczne interesy Turcji i Rosji oraz ryzyko uzależnienia; Turcja rzeczywiście pozostała w NATO, lecz same te fakty nie dowodzą, że to był powód."
+    }
+   }
+  },
+  "sku-inf-bez-lepszego-porozumienia-wielostronnego": {
+   "person": "stanislaw-koziej",
+   "thesis": "Traktat INF raczej nie zostanie zastąpiony lepszym, wielostronnym porozumieniem z udziałem Chin i innych mocarstw atomowych.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "INF przestał obowiązywać 2 sierpnia 2019 r. i nic go nie zastąpiło. 5 lutego 2026 r. wygasł też New START, a Chiny oświadczyły, że na tym etapie nie wezmą udziału w negocjacjach rozbrojeniowych.",
+   "outcomeDate": "2026-02-06",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "U.S. Completes INF Treaty Withdrawal",
+     "url": "https://www.armscontrol.org/act/2019-09/news/us-completes-inf-treaty-withdrawal"
+    },
+    {
+     "title": "New START Expires As U.S. Urges ‘Modernized’ Treaty",
+     "url": "https://www.armscontrol.org/act/2026-03/news/new-start-expires-us-urges-modernized-treaty"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2019 r. USA ogłosiły wyjście z INF, zarzucając Rosji łamanie traktatu. Chiny otwarcie odrzucały przystąpienie do wielostronnej wersji porozumienia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA zakończyły wyjście z traktatu INF 2 sierpnia 2019 r.",
+      "data": "2019-08-02",
+      "url": "https://www.armscontrol.org/act/2019-09/news/us-completes-inf-treaty-withdrawal",
+      "title": "U.S. Completes INF Treaty Withdrawal"
+     },
+     {
+      "fakt": "New START wygasł 5 lutego 2026 r.; 6 lutego ambasador Chin ds. rozbrojenia powiedział, że Chiny na tym etapie nie wezmą udziału w negocjacjach; nowego traktatu nie ma.",
+      "data": "2026-02-06",
+      "url": "https://www.armscontrol.org/act/2026-03/news/new-start-expires-us-urges-modernized-treaty",
+      "title": "New START Expires As U.S. Urges ‘Modernized’ Treaty"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na małe szanse włączenia Chin i problemy z przestrzeganiem traktatu przez Rosję; Chiny rzeczywiście odmawiają rozmów."
+    }
+   }
+  },
+  "sku-protesty-przeciw-rakietom-usa-w-europie": {
+   "person": "stanislaw-koziej",
+   "thesis": "Gdyby w Europie miały stanąć nowe amerykańskie rakiety jądrowe, niemal na pewno wybuchłyby gwałtowne protesty, a masowych demonstracji z żądaniem tych rakiet by nie było.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem było rozmieszczanie w Europie nowych amerykańskich rakiet jądrowych. Nic takiego nie ogłoszono, a w maju 2026 r. odwołano nawet planowane rozmieszczenie rakiet dalekiego zasięgu w Niemczech.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "US approves sale of Tomahawk missiles to Germany, Chancellor Friedrich Merz says",
+     "url": "https://www.euronews.com/2026/07/09/us-approves-sale-of-tomahawk-missiles-to-germany-chancellor-friedrich-merz-says"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Planowane rozmieszczenie amerykańskich rakiet dalekiego zasięgu w Niemczech odwołano w maju 2026 r.; w lipcu uzgodniono, że Niemcy same kupią pociski Tomahawk. Nie ogłoszono rozmieszczenia nowych amerykańskich rakiet jądrowych.",
+      "data": "2026-07-09",
+      "url": "https://www.euronews.com/2026/07/09/us-approves-sale-of-tomahawk-missiles-to-germany-chancellor-friedrich-merz-says",
+      "title": "US approves sale of Tomahawk missiles to Germany, Chancellor Friedrich Merz says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-zachodnia-europa-bez-nowych-rakiet-usa": {
+   "person": "stanislaw-koziej",
+   "thesis": "Rządom Europy Zachodniej rozmieszczenie nowych amerykańskich rakiet z głowicami jądrowymi na swoim terytorium może się okazać politycznie niemal niemożliwe.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Autor mówił o możliwej trudności, gdyby USA chciały rozmieścić w Europie nowe rakiety jądrowe. NATO w 2019 r. oświadczyło, że nie ma takiego zamiaru, więc sytuacja nie zaistniała. Niemcy zgodziły się później na amerykańskie pociski Tomahawk, które w 2026 r. postanowiły kupić, ale to inny przypadek niż opisany.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Press point",
+     "url": "https://www.nato.int/cps/en/natohq/opinions_168183.htm"
+    },
+    {
+     "title": "Germany agrees on deal to buy long-range U.S. Tomahawk missiles, Merz says",
+     "url": "https://pbs.org/newshour/world/germany-agrees-on-deal-to-buy-long-range-u-s-tomahawk-missiles-merz-says"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "2 sierpnia 2019 r. sekretarz generalny NATO oświadczył, że Sojusz nie zamierza rozmieszczać w Europie nowych lądowych rakiet jądrowych.",
+      "data": "2019-08-02",
+      "url": "https://www.nato.int/cps/en/natohq/opinions_168183.htm",
+      "title": "Press point"
+     },
+     {
+      "fakt": "9 lipca 2026 r. kanclerz Merz ogłosił porozumienie o zakupie przez Niemcy pocisków Tomahawk i ich rozmieszczeniu w Niemczech.",
+      "data": "2026-07-09",
+      "url": "https://pbs.org/newshour/world/germany-agrees-on-deal-to-buy-long-range-u-s-tomahawk-missiles-merz-says",
+      "title": "Germany agrees on deal to buy long-range U.S. Tomahawk missiles, Merz says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-redukcja-wydatkow-wojskowych-po-pandemii": {
+   "person": "stanislaw-koziej",
+   "thesis": "Po pandemii nadchodzi okres redukcji nakładów wojskowych.",
+   "outcome": "chybiona",
+   "outcomeNote": "Zamiast cięć przyszły rekordy: w 2024 r. światowe wydatki wojskowe wyniosły według SIPRI 2,718 bln dolarów, o 9,4% więcej niż rok wcześniej.",
+   "outcomeDate": "2024",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Military budget",
+     "url": "https://en.wikipedia.org/wiki/Military_budget"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2020 r. gospodarki wchodziły w głęboką recesję i wielu analityków spodziewało się cięć w obronie, jak po kryzysie 2008 r., choć rywalizacja USA–Chiny działała w przeciwną stronę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Światowe wydatki wojskowe w 2024 r.: 2,718 bln USD, wzrost o 9,4% (SIPRI).",
+      "data": "2024",
+      "url": "https://en.wikipedia.org/wiki/Military_budget",
+      "title": "Military budget"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że koszty odbudowy po pandemii zostaną pokryte z budżetów obronnych, a tymczasem te budżety rosły."
+    }
+   }
+  },
+  "sku-kreml-decyzja-o-przesileniu-ws-ukrainy": {
+   "person": "stanislaw-koziej",
+   "thesis": "Kreml już podjął albo wkrótce podejmie decyzję o przełamaniu pata w sprawie Ukrainy, możliwe że przez użycie siły.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Niespełna trzy miesiące później, 24 lutego 2022 r., Rosja rozpoczęła pełnoskalową inwazję na Ukrainę.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russo-Ukrainian war (2022–present)",
+     "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2021 r. Rosja gromadziła wojska przy Ukrainie, a USA ostrzegały sojuszników przed możliwą inwazją; wielu ekspertów widziało w tym nacisk dyplomatyczny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 lutego 2022 r. rozpoczęła się pełnoskalowa inwazja Rosji na Ukrainę.",
+      "data": "2022-02-24",
+      "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine",
+      "title": "Russo-Ukrainian war (2022–present)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor trafnie wskazał zniecierpliwienie Kremla prozachodnim kursem Ukrainy, ale za najbardziej prawdopodobne uważał ograniczoną operację w Donbasie, a nie pełną inwazję."
+    }
+   }
+  },
+  "sku-nato-wzmocni-flanke-po-ataku-rosji": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli Rosja ponownie użyje siły przeciw Ukrainie, NATO jeszcze bardziej wzmocni wschodnią flankę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po inwazji z 24 lutego 2022 r. przywódcy NATO już 24 marca zdecydowali o czterech nowych grupach bojowych w Bułgarii, na Węgrzech, w Rumunii i na Słowacji, a w 2026 r. powstała dziewiąta, w Finlandii.",
+   "outcomeDate": "2022-03-24",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Strengthening NATO’s eastern flank",
+     "url": "https://www.nato.int/en/what-we-do/deterrence-and-defence/strengthening-natos-eastern-flank"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec listopada 2021 r. Rosja koncentrowała wojska przy Ukrainie, a po 2014 r. NATO już raz odpowiedziało na agresję wysuniętą obecnością.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 marca 2022 r. uzgodniono cztery nowe grupy bojowe (Bułgaria, Węgry, Rumunia, Słowacja); w czerwcu 2026 r. utworzono dziewiątą w Finlandii.",
+      "data": "2022-03-24",
+      "url": "https://www.nato.int/en/what-we-do/deterrence-and-defence/strengthening-natos-eastern-flank",
+      "title": "Strengthening NATO’s eastern flank"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał potrzebę utrzymania odstraszania po kolejnym użyciu siły; tak właśnie uzasadniono wzmocnienia."
+    }
+   }
+  },
+  "sku-osobne-dowodztwo-pierwszego-rzutu-nato": {
+   "person": "stanislaw-koziej",
+   "thesis": "Przy wysunięciu sił osłonowych na wschód NATO najpewniej utworzy osobne dowództwo dla pierwszego rzutu na północno-wschodniej flance.",
+   "outcome": "chybiona",
+   "outcomeNote": "NATO po 2022 r. wzmocniło siły w Polsce i państwach bałtyckich, ale nie powołało jednego osobnego dowództwa dla pierwszego rzutu. Operacjami lądowymi w regionie kierował istniejący od 1999 r. Wielonarodowy Korpus Północny-Wschód w Szczecinie, a 30 czerwca 2026 r. Estonię i Łotwę przejął inny istniejący sztab, Korpus Niemiecko-Holenderski.",
+   "outcomeDate": "2026-06-30",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Multinational Corps Northeast",
+     "url": "https://en.wikipedia.org/wiki/Multinational_Corps_Northeast"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "niska",
+   "priorContext": "W lutym 2019 r. NATO miało w regionie cztery batalionowe grupy bojowe podporządkowane istniejącemu korpusowi w Szczecinie i dywizji w Elblągu. Powołanie zupełnie nowego dowództwa dla pierwszego rzutu nie było częścią oficjalnych planów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Korpusowi Północny-Wschód przypisano dowodzenie w regionie północno-wschodnim (Estonia, Łotwa, Litwa, Polska); 30 czerwca 2026 r. jego jednostki na Łotwie i w Estonii przeszły pod 1. Korpus Niemiecko-Holenderski.",
+      "data": "2026-06-30",
+      "url": "https://en.wikipedia.org/wiki/Multinational_Corps_Northeast",
+      "title": "Multinational Corps Northeast"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor przewidywał kompromis między logiką wojskową i polityczną z wysuniętymi siłami; siły rzeczywiście wysunięto, ale nie przełożyło się to na osobne dowództwo."
+    }
+   }
+  },
+  "sku-interwencja-na-bialorusi-wojska-desantowe": {
+   "person": "stanislaw-koziej",
+   "thesis": "W razie rosyjskiej interwencji na Białorusi użyte zostaną wojska powietrznodesantowe i desantowo-szturmowe oraz jednostki Zachodniego Okręgu Wojskowego.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zakładała rosyjską interwencję lub inwazję na Białorusi. Do niej nie doszło: w grudniu 2026 r. Łukaszenka nadal rządzi i pozostaje sojusznikiem Rosji.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Belarus tired of Ukraine war, ready to help end it, Lukashenko says",
+     "url": "https://www.turkiyetoday.com/world/belarus-tired-of-ukraine-war-ready-to-help-end-it-lukashenko-says-3234723"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. Łukaszenka nadal jest prezydentem Białorusi, a kraj pozostaje bliskim sojusznikiem Rosji; Łukaszenka odrzuca zerwanie z Moskwą.",
+      "data": "2026-12-17",
+      "url": "https://www.turkiyetoday.com/world/belarus-tired-of-ukraine-war-ready-to-help-end-it-lukashenko-says-3234723",
+      "title": "Belarus tired of Ukraine war, ready to help end it, Lukashenko says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-inwazja-konczy-sie-wlaczeniem-bialorusi": {
+   "person": "stanislaw-koziej",
+   "thesis": "Rosyjska inwazja na prozachodnią Białoruś po Łukaszence skończyłaby się prawdopodobnie włączeniem Białorusi do Rosji.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zakładała rosyjską interwencję lub inwazję na Białorusi. Do niej nie doszło: w grudniu 2026 r. Łukaszenka nadal rządzi i pozostaje sojusznikiem Rosji.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Belarus tired of Ukraine war, ready to help end it, Lukashenko says",
+     "url": "https://www.turkiyetoday.com/world/belarus-tired-of-ukraine-war-ready-to-help-end-it-lukashenko-says-3234723"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. Łukaszenka nadal jest prezydentem Białorusi, a kraj pozostaje bliskim sojusznikiem Rosji; Łukaszenka odrzuca zerwanie z Moskwą.",
+      "data": "2026-12-17",
+      "url": "https://www.turkiyetoday.com/world/belarus-tired-of-ukraine-war-ready-to-help-end-it-lukashenko-says-3234723",
+      "title": "Belarus tired of Ukraine war, ready to help end it, Lukashenko says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-agresja-wywola-starcia-i-opor-cywilny": {
+   "person": "stanislaw-koziej",
+   "thesis": "Rosyjska agresja na prozachodnią Białoruś wywołałaby starcia z białoruskim wojskiem i opór cywilny.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zakładała rosyjską interwencję lub inwazję na Białorusi. Do niej nie doszło: w grudniu 2026 r. Łukaszenka nadal rządzi i pozostaje sojusznikiem Rosji.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Belarus tired of Ukraine war, ready to help end it, Lukashenko says",
+     "url": "https://www.turkiyetoday.com/world/belarus-tired-of-ukraine-war-ready-to-help-end-it-lukashenko-says-3234723"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. Łukaszenka nadal jest prezydentem Białorusi, a kraj pozostaje bliskim sojusznikiem Rosji; Łukaszenka odrzuca zerwanie z Moskwą.",
+      "data": "2026-12-17",
+      "url": "https://www.turkiyetoday.com/world/belarus-tired-of-ukraine-war-ready-to-help-end-it-lukashenko-says-3234723",
+      "title": "Belarus tired of Ukraine war, ready to help end it, Lukashenko says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-zachod-bez-kontrinterwencji-na-bialorusi": {
+   "person": "stanislaw-koziej",
+   "thesis": "W razie rosyjskiej inwazji na Białoruś Zachód zareaguje dyplomatycznie, prawnie lub gospodarczo, a bezpośrednia kontrinterwencja jest wysoce nieprawdopodobna.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zakładała rosyjską interwencję lub inwazję na Białorusi. Do niej nie doszło: w grudniu 2026 r. Łukaszenka nadal rządzi i pozostaje sojusznikiem Rosji.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Belarus tired of Ukraine war, ready to help end it, Lukashenko says",
+     "url": "https://www.turkiyetoday.com/world/belarus-tired-of-ukraine-war-ready-to-help-end-it-lukashenko-says-3234723"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. Łukaszenka nadal jest prezydentem Białorusi, a kraj pozostaje bliskim sojusznikiem Rosji; Łukaszenka odrzuca zerwanie z Moskwą.",
+      "data": "2026-12-17",
+      "url": "https://www.turkiyetoday.com/world/belarus-tired-of-ukraine-war-ready-to-help-end-it-lukashenko-says-3234723",
+      "title": "Belarus tired of Ukraine war, ready to help end it, Lukashenko says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-inwazja-na-bialorus-zwiekszy-obecnosc-nato": {
+   "person": "stanislaw-koziej",
+   "thesis": "Rosyjska inwazja na Białoruś doprowadziłaby prawdopodobnie do zwiększenia obecności NATO w regionie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zakładała rosyjską interwencję lub inwazję na Białorusi. Do niej nie doszło: w grudniu 2026 r. Łukaszenka nadal rządzi i pozostaje sojusznikiem Rosji.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Belarus tired of Ukraine war, ready to help end it, Lukashenko says",
+     "url": "https://www.turkiyetoday.com/world/belarus-tired-of-ukraine-war-ready-to-help-end-it-lukashenko-says-3234723"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. Łukaszenka nadal jest prezydentem Białorusi, a kraj pozostaje bliskim sojusznikiem Rosji; Łukaszenka odrzuca zerwanie z Moskwą.",
+      "data": "2026-12-17",
+      "url": "https://www.turkiyetoday.com/world/belarus-tired-of-ukraine-war-ready-to-help-end-it-lukashenko-says-3234723",
+      "title": "Belarus tired of Ukraine war, ready to help end it, Lukashenko says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-wstrzymanie-redukcji-wojsk-usa-po-inwazji": {
+   "person": "stanislaw-koziej",
+   "thesis": "W razie rosyjskiej inwazji na Białoruś planowana redukcja wojsk USA w Europie może zostać wstrzymana, a druga zimna wojna będzie się dalej rozwijać.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zakładała rosyjską interwencję lub inwazję na Białorusi. Do niej nie doszło: w grudniu 2026 r. Łukaszenka nadal rządzi i pozostaje sojusznikiem Rosji.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Belarus tired of Ukraine war, ready to help end it, Lukashenko says",
+     "url": "https://www.turkiyetoday.com/world/belarus-tired-of-ukraine-war-ready-to-help-end-it-lukashenko-says-3234723"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. Łukaszenka nadal jest prezydentem Białorusi, a kraj pozostaje bliskim sojusznikiem Rosji; Łukaszenka odrzuca zerwanie z Moskwą.",
+      "data": "2026-12-17",
+      "url": "https://www.turkiyetoday.com/world/belarus-tired-of-ukraine-war-ready-to-help-end-it-lukashenko-says-3234723",
+      "title": "Belarus tired of Ukraine war, ready to help end it, Lukashenko says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-putin-wesprze-lukaszenke-przynajmniej-czasowo": {
+   "person": "stanislaw-koziej",
+   "thesis": "Łukaszenka będzie mógł liczyć co najmniej na czasowe wsparcie polityczne i gospodarcze Putina oraz na zakamuflowaną pomoc rosyjskiego wojska i służb.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja nadal popierała Łukaszenkę, który utrzymał władzę. Z obiecanej pożyczki 1,5 mld dolarów Mińsk dostał 500 mln w październiku 2020 r., a w maju 2021 r. Rosja zgodziła się wypłacić kolejne 500 mln. Jeszcze w sierpniu 2020 r. Putin zapowiedział też gotowość wysłania na Białoruś rosyjskich sił porządkowych; skala ukrytej pomocy służb pozostaje słabiej udokumentowana.",
+   "outcomeDate": "2021-05-30",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Russia confirms $500m loan for Belarus as West toughens sanctions",
+     "url": "https://www.aljazeera.com/news/2021/5/30/russia-confirms-500m-loan-for-belarus-as-west-toughens-sanctions"
+    },
+    {
+     "title": "Putin: Russian forces ready to enter Belarus to end protests",
+     "url": "https://www.aljazeera.com/news/2020/8/27/putin-russian-forces-ready-to-enter-belarus-to-end-protests"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "We wrześniu 2020 r., po szczycie w Soczi z obietnicą 1,5 mld dolarów pożyczki i wcześniejszej zapowiedzi rosyjskiej rezerwy sił porządkowych, dalsze wsparcie Kremla dla Łukaszenki było powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja zgodziła się wypłacić drugą transzę 500 mln dolarów z obiecanych po protestach 1,5 mld; pierwszą Mińsk dostał w październiku 2020 r.",
+      "data": "2021-05-30",
+      "url": "https://www.aljazeera.com/news/2021/5/30/russia-confirms-500m-loan-for-belarus-as-west-toughens-sanctions",
+      "title": "Russia confirms $500m loan for Belarus as West toughens sanctions"
+     },
+     {
+      "fakt": "Putin ogłosił, że na prośbę Łukaszenki przygotował rosyjskie siły porządkowe do użycia na Białorusi, jeśli sytuacja wymknie się spod kontroli.",
+      "data": "2020-08-27",
+      "url": "https://www.aljazeera.com/news/2020/8/27/putin-russian-forces-ready-to-enter-belarus-to-end-protests",
+      "title": "Putin: Russian forces ready to enter Belarus to end protests"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-rosja-okazja-do-glebszej-integracji-bialorusi": {
+   "person": "stanislaw-koziej",
+   "thesis": "Po stłumieniu protestów Rosja zyska okazję do pogłębienia integracji z Białorusią, w tym utworzenia na niej baz wojskowych.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Protesty stłumiono, a Rosja mocno rozszerzyła obecność wojskową na Białorusi: w lutym 2022 r. jej wojska zaatakowały Ukrainę z białoruskiego terytorium, w grudniu 2024 r. podpisano traktat o gwarancjach bezpieczeństwa, a w grudniu 2025 r. potwierdzono, że rosyjskie rakiety Oriesznik pełnią tam dyżur bojowy.",
+   "outcomeDate": "2025-12-31",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions",
+     "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2020 r. Łukaszenko był zdany na Kreml po protestach, a Rosja od lat bez powodzenia zabiegała o bazę lotniczą na Białorusi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosyjskie systemy rakietowe Oriesznik weszły na dyżur bojowy na Białorusi, co potwierdzili ambasador Rosji i Łukaszenko.",
+      "data": "2025-12-31",
+      "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions",
+      "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na osłabienie Łukaszenki i jego zależność od Kremla, a po stłumieniu protestów uzależnienie wojskowe Białorusi od Rosji rzeczywiście wzrosło."
+    }
+   }
+  },
+  "sku-zachod-neutralny-po-stlumieniu-protestow": {
+   "person": "stanislaw-koziej",
+   "thesis": "Po siłowym stłumieniu protestów na Białorusi Zachód prawdopodobnie pozostanie neutralny, najwyżej prowadząc dodatkowe manewry w Polsce i państwach bałtyckich.",
+   "outcome": "chybiona",
+   "outcomeNote": "Zachód nie pozostał neutralny: 2 października 2020 r. Unia Europejska objęła sankcjami około 40 białoruskich urzędników za represje i sfałszowane wybory, a Wielka Brytania i Kanada wprowadziły własne sankcje.",
+   "outcomeDate": "2020-10-02",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "EU breaks deadlock to impose Belarus sanctions, Turkey on notice",
+     "url": "https://www.aljazeera.com/news/2020/10/2/eu-breaks-deadlock-to-impose-belarus-sanctions-turkey-on-notice"
+    }
+   ],
+   "prior": 0.1,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2020 r. UE nie uznawała wyniku wyborów i od sierpnia zapowiadała sankcje, blokowane chwilowo przez Cypr.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "UE nałożyła sankcje na około 40 urzędników oskarżonych o sfałszowanie wyborów; Wielka Brytania i Kanada ogłosiły własne sankcje.",
+      "data": "2020-10-02",
+      "url": "https://www.aljazeera.com/news/2020/10/2/eu-breaks-deadlock-to-impose-belarus-sanctions-turkey-on-notice",
+      "title": "EU breaks deadlock to impose Belarus sanctions, Turkey on notice"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał bierność Zachodu; tymczasem sięgnął on po sankcje."
+    }
+   }
+  },
+  "sku-prozachodni-kurs-grozi-rosyjska-interwencja": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli nowe władze Białorusi spróbują przyjąć prozachodni kurs, krajowi będzie grozić rosyjska interwencja na znacznie większą skalę niż na Ukrainie w 2014 r.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem były nowe władze Białorusi próbujące zwrotu na Zachód. W grudniu 2026 r. nadal rządzi Łukaszenka, który odrzuca zerwanie z Rosją.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Belarus tired of Ukraine war, ready to help end it, Lukashenko says",
+     "url": "https://www.turkiyetoday.com/world/belarus-tired-of-ukraine-war-ready-to-help-end-it-lukashenko-says-3234723"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2026 r. Łukaszenka nadal jest prezydentem Białorusi, a kraj pozostaje bliskim sojusznikiem Rosji; Łukaszenka odrzuca zerwanie z Moskwą.",
+      "data": "2026-12-17",
+      "url": "https://www.turkiyetoday.com/world/belarus-tired-of-ukraine-war-ready-to-help-end-it-lukashenko-says-3234723",
+      "title": "Belarus tired of Ukraine war, ready to help end it, Lukashenko says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-nato-przeglad-planow-z-powodu-turcji": {
+   "person": "stanislaw-koziej",
+   "thesis": "Niepewność wobec Turcji prawdopodobnie zmusi NATO do przeglądu planów ewentualnościowych i być może dodania scenariuszy działania bez niej.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "W 2023 r. NATO przyjęło nowe regionalne plany obronne po przełamaniu tureckiej blokady, ale ich treść jest tajna. Nie znaleźliśmy publicznych danych, czy przegląd wynikał z niepewności wobec Turcji i czy powstały warianty bez jej udziału.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "NATO allies agree regional plans for defence against Russian attack -sources",
+     "url": "https://www.thestar.com.my/news/world/2023/07/11/nato-allies-agree-regional-plans-for-defence-against-russian-attack--sources"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Państwa NATO uzgodniły nowe regionalne plany obrony przed Rosją po przełamaniu tureckiej blokady.",
+      "data": "2023-07-10",
+      "url": "https://www.thestar.com.my/news/world/2023/07/11/nato-allies-agree-regional-plans-for-defence-against-russian-attack--sources",
+      "title": "NATO allies agree regional plans for defence against Russian attack -sources"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-turcja-moze-wetowac-decyzje-nato": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli Turcja pozostanie w NATO w pogłębiającym się konflikcie z innymi członkami, Sojusz będzie narażony na blokowanie przez nią najważniejszych decyzji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Turcja pozostała w NATO i w maju 2022 r. zablokowała rozpoczęcie rozmów o przyjęciu Szwecji (i Finlandii); ratyfikację członkostwa Szwecji parlament Turcji przyjął dopiero 23 stycznia 2024 r.",
+   "outcomeDate": "2022-05-18",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Sweden–NATO relations",
+     "url": "https://en.wikipedia.org/wiki/Accession_of_Sweden_to_NATO"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2019 r. Turcja była w ostrym sporze z sojusznikami o zakup S-400 i operację w Syrii. Decyzje w NATO wymagają jednomyślności, a Ankara już wcześniej potrafiła je wstrzymywać.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 maja 2022 r. Turcja zablokowała rozpoczęcie rozmów akcesyjnych ze Szwecją, a jej parlament zatwierdził członkostwo dopiero 23 stycznia 2024 r.",
+      "data": "2024-01-23",
+      "url": "https://en.wikipedia.org/wiki/Accession_of_Sweden_to_NATO",
+      "title": "Sweden–NATO relations"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na konflikt Turcji z sojusznikami jako źródło ryzyka weta; żądania Ankary wobec Szwecji i Finlandii rzeczywiście wstrzymały rozszerzenie."
+    }
+   }
+  },
+  "sku-turcja-bez-regionalnego-sojuszu-z-iranem": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jest bardzo mało prawdopodobne, by Turcja zbudowała regionalny sojusz z udziałem np. Iranu.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Turcja nie stworzyła sojuszu z Iranem i pozostała w NATO. 7 sierpnia 2026 r. zawarła w Mekce porozumienie obronne z Arabią Saudyjską i Pakistanem, bez Iranu, i to w czasie wojny USA i Izraela z Iranem.",
+   "outcomeDate": "2026-08-07",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Turkiye, Saudi Arabia, Pakistan sign joint defence agreement: What’s in it?",
+     "url": "https://www.aljazeera.com/news/2026/8/7/turkiye-saudi-arabi-pakistan-sign-joint-defence-agreement-whats-in-it"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2019 r. Turcja współpracowała z Iranem i Rosją w sprawie Syrii, ale pozostawała w NATO i rywalizowała z Iranem w regionie; formalny sojusz turecko-irański uchodził za bardzo mało realny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Turcja, Arabia Saudyjska i Pakistan podpisały 7 sierpnia 2026 r. w Mekce porozumienie, w którym atak na jedno państwo uznaje się za atak na wszystkie; Iran nie jest stroną.",
+      "data": "2026-08-07",
+      "url": "https://www.aljazeera.com/news/2026/8/7/turkiye-saudi-arabi-pakistan-sign-joint-defence-agreement-whats-in-it",
+      "title": "Turkiye, Saudi Arabia, Pakistan sign joint defence agreement: What’s in it?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-wyjscie-turcji-z-nato-bardziej-prawdopodobne": {
+   "person": "stanislaw-koziej",
+   "thesis": "W dłuższej perspektywie całkowite wyjście Turcji z NATO jest bardziej prawdopodobne niż jej powrót do roli zaangażowanego członka.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Turcja nie opuściła NATO: 23 stycznia 2024 r. jej parlament ratyfikował przyjęcie Szwecji, a w lipcu 2026 r. Ankara gościła szczyt sojuszu, na którym potwierdzono zobowiązania obronne. Horyzont prognozy jest długi, ale na razie wydarzenia idą w przeciwną stronę.",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Turkey's parliament approves Sweden's NATO bid",
+     "url": "https://www.aljazeera.com/amp/news/2024/1/23/turkeys-parliament-set-to-vote-on-swedens-nato-bid-this-week-reports"
+    },
+    {
+     "title": "NATO reaffirms alliance unity, collective defense in Ankara declaration",
+     "url": "https://aa.com.tr/en/turkiye/nato-reaffirms-alliance-unity-collective-defense-in-ankara-declaration/3991036"
+    }
+   ],
+   "prior": 0.07,
+   "priorConfidence": "srednia",
+   "priorContext": "Jesienią 2019 r., po zakupie rosyjskich S-400 i przed operacją w Syrii, relacje Turcji z sojusznikami były bardzo napięte, ale jej wyjście z NATO uchodziło za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Parlament Turcji ratyfikował członkostwo Szwecji w NATO stosunkiem 287 do 55.",
+      "data": "2024-01-23",
+      "url": "https://www.aljazeera.com/amp/news/2024/1/23/turkeys-parliament-set-to-vote-on-swedens-nato-bid-this-week-reports",
+      "title": "Turkey's parliament approves Sweden's NATO bid"
+     },
+     {
+      "fakt": "Turcja gościła szczyt NATO w Ankarze, na którym przyjęto deklarację o jedności i obronie zbiorowej.",
+      "data": "2026-07-08",
+      "url": "https://aa.com.tr/en/turkiye/nato-reaffirms-alliance-unity-collective-defense-in-ankara-declaration/3991036",
+      "title": "NATO reaffirms alliance unity, collective defense in Ankara declaration"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazywał na narastającą rozbieżność interesów i nieodwracalne oddalenie; spory nie doprowadziły do wyjścia ani zawieszenia udziału."
+    }
+   }
+  },
+  "sku-wydatki-obronne-polski-moga-nie-osiagnac-celu": {
+   "person": "stanislaw-koziej",
+   "thesis": "Zapisane w strategii zwiększenie polskich wydatków obronnych do 2,5% PKB do 2024 roku jest bardzo wątpliwe do zrealizowania.",
+   "outcome": "chybiona",
+   "outcomeNote": "Cel został osiągnięty z dużą nadwyżką: według danych NATO Polska wydała na obronność w 2023 r. 3,27% PKB, a w 2024 r. 3,79% PKB (szacunek z czerwca 2025 r.).",
+   "outcomeDate": "2024",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Defence Expenditure of NATO Countries (2014-2025)",
+     "url": "https://www.nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2020 r. nowa Strategia Bezpieczeństwa Narodowego przyspieszyła cel 2,5% PKB z 2030 na 2024 r. Polska wydawała około 2% PKB, a pandemia zapowiadała recesję i presję na budżet.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wydatki obronne Polski wyniosły 3,27% PKB w 2023 r. i 3,79% PKB w 2024 r. (dane za 2024 r. to szacunek).",
+      "data": "2025",
+      "url": "https://www.nato.int/content/dam/nato/webready/documents/finance/def-exp-2025-en.pdf",
+      "title": "Defence Expenditure of NATO Countries (2014-2025)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazywał na nadchodzący kryzys po pandemii i niewiążące traktowanie strategii przez rząd, a wydatki mimo to mocno wzrosły."
+    }
+   }
+  },
+  "sku-nieuchronny-kryzys-gospodarczy-po-pandemii": {
+   "person": "stanislaw-koziej",
+   "thesis": "W związku z pandemią koronawirusa nieuchronnie nadejdzie kryzys gospodarczy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2020 r. polski PKB spadł według wstępnego szacunku GUS o 2,8% (późniejsze rewizje zmniejszyły skalę spadku), co było pierwszym rocznym spadkiem od początku lat 90. Kryzys związany z pandemią nastąpił.",
+   "outcomeDate": "2020",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Pierwszy spadek polskiego PKB od lat 90. Premier: recesja łagodniejsza od prognoz",
+     "url": "https://www.money.pl/gospodarka/pierwszy-spadek-polskiego-pkb-od-lat-90-premier-recesja-lagodniejsza-od-prognoz-6602439303236480a.html"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2020 r. po lockdownie gospodarka już gwałtownie hamowała, a instytucje międzynarodowe i ekonomiści powszechnie prognozowali głęboką recesję.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według wstępnego szacunku GUS PKB Polski spadł w 2020 r. o 2,8%, pierwszy raz od lat 90.",
+      "data": "2021-01-29",
+      "url": "https://www.money.pl/gospodarka/pierwszy-spadek-polskiego-pkb-od-lat-90-premier-recesja-lagodniejsza-od-prognoz-6602439303236480a.html",
+      "title": "Pierwszy spadek polskiego PKB od lat 90. Premier: recesja łagodniejsza od prognoz"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał pandemię jako źródło kryzysu i to ona wraz z ograniczeniami wywołała recesję w 2020 r."
+    }
+   }
+  },
+  "sku-ciezar-rozejmu-na-ukrainie-spadnie-na-europe": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli dojdzie do rozejmu w Ukrainie, to niezależnie od strategii USA cały ciężar jego utrzymania spadnie na Europę.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Do 23 grudnia 2026 r. nie zawarto trwałego rozejmu. Uzgodniono jedynie krótkie przerwy świąteczne (24–26 grudnia, 31 grudnia – 2 stycznia, 6–8 stycznia), więc nie da się sprawdzić, kto utrzymywałby rozejm.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W lutym 2025 r. administracja Trumpa zapowiadała, że nie wyśle wojsk na Ukrainę i że gwarancje mają spoczywać na Europie, choć rola USA w monitorowaniu pozostawała otwarta.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja zgodziła się na dodatkową świąteczną przerwę w walkach; to czasowe pauzy, a mediatorzy USA poczynili niewielkie postępy w sprawie pełnego zawieszenia broni.",
+      "data": "2026-12-14",
+      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
+      "title": "Russia agrees additional holiday pause in hostilities against Ukraine"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-bez-nadzoru-rozejmu-wojna-trwa": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli nie będzie komu pilnować rozejmu, Ukraina się na niego nie zgodzi i wojna będzie trwać nadal.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do 23 grudnia 2026 r. nie zawarto trwałego rozejmu i wojna trwa. W styczniu 2026 r. w Paryżu Francja i Wielka Brytania zadeklarowały wysłanie wojsk po rozejmie, a USA miały kierować jego monitorowaniem, więc nie doszło do sytuacji, w której rozejm bez gwarancji zostałby Ukrainie zaproponowany i rozstrzygnięty.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "US backs security guarantees for Ukraine, as France and UK pledge troops",
+     "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2025 r. Ukraina konsekwentnie żądała gwarancji bezpieczeństwa jako warunku rozejmu, a nie było jasne, kto miałby je dać.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W Paryżu Francja i Wielka Brytania zapowiedziały obecność wojskową na Ukrainie po rozejmie, a monitorowaniem rozejmu miały kierować USA.",
+      "data": "2026-01-06",
+      "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges",
+      "title": "US backs security guarantees for Ukraine, as France and UK pledge troops"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-pierwsza-proba-rozejmu-sie-nie-powiedzie": {
+   "person": "stanislaw-koziej",
+   "thesis": "Pierwsza próba porozumienia o rozejmie na Ukrainie się nie powiedzie, błyskawicznego zawieszenia broni nie będzie, a walki potrwają przy szerokim wsparciu Zachodu dla Ukrainy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "11 marca 2025 r. Ukraina przyjęła propozycję 30-dniowego rozejmu, ale pełne zawieszenie broni nie weszło w życie, a walki trwały jeszcze w grudniu 2026 r. Po wstrzymaniu nowej pomocy USA Europa zwiększyła wsparcie, i łączna pomoc pozostała szeroka.",
+   "outcomeDate": "2025",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine accepts 30-day ceasefire in US talks: What it means for Russia war",
+     "url": "https://www.aljazeera.com/news/2025/3/12/ukraine-accepts-30-day-ceasefire-in-us-talks-what-it-means-for-russia-war"
+    },
+    {
+     "title": "Ukraine Support: Europe largely fills the US aid withdrawal, lead by the Nordics and the UK",
+     "url": "https://www.kielinstitut.de/publications/news/ukraine-support-europe-largely-fills-the-us-aid-withdrawal-lead-byn-the-nordics-and-the-uk"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2025 r. po rozmowie Trump–Putin mówiono o możliwym rozejmie do Wielkanocy lub 9 maja, choć wielu ekspertów wątpiło w szybkie porozumienie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ukraina 11 marca 2025 r. przyjęła amerykańską propozycję 30-dniowego rozejmu, uzależnioną od zgody Rosji.",
+      "data": "2025-03-12",
+      "url": "https://www.aljazeera.com/news/2025/3/12/ukraine-accepts-30-day-ceasefire-in-us-talks-what-it-means-for-russia-war",
+      "title": "Ukraine accepts 30-day ceasefire in US talks: What it means for Russia war"
+     },
+     {
+      "fakt": "Do kwietnia 2025 r. pomoc wojskowa Europy sięgnęła 72 mld EUR wobec 65 mld EUR z USA; w marcu–kwietniu 2025 r. Europa przyznała 10,4 mld EUR pomocy wojskowej.",
+      "data": "2025-06-16",
+      "url": "https://www.kielinstitut.de/publications/news/ukraine-support-europe-largely-fills-the-us-aid-withdrawal-lead-byn-the-nordics-and-the-uk",
+      "title": "Ukraine Support: Europe largely fills the US aid withdrawal, lead by the Nordics and the UK"
+     },
+     {
+      "fakt": "W grudniu 2026 r. wojna nadal trwała.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na ogromne różnice interesów i chęć Putina, by ograć partnerów; rozmowy rzeczywiście utknęły na rozbieżnych warunkach."
+    }
+   }
+  },
+  "sku-usa-nie-wyjda-z-nato-sojusz-przetrwa": {
+   "person": "stanislaw-koziej",
+   "thesis": "Zupełne wycofanie się USA z NATO i upadek Sojuszu są mało realne.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do 23 grudnia 2026 r. USA pozostają w NATO, a Sojusz działa; w lipcu 2026 r. odbył się szczyt w Ankarze. Trump groził jednak wycofaniem wojsk, a Kongres w projekcie ustawy obronnej na 2027 r. chce ograniczyć redukcję poniżej 76 tys. żołnierzy w Europie. Teza nie ma terminu.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Congressional defense bill could bolster NATO’s eastern flank amid withdrawal threats | Stars and Stripes",
+     "url": "https://www.stripes.com/theaters/europe/2026-12-09/ndaa-eucom-troop-levels-23710517.html"
+    },
+    {
+     "title": "Germany agrees on deal to buy long-range U.S. Tomahawk missiles, Merz says",
+     "url": "https://pbs.org/newshour/world/germany-agrees-on-deal-to-buy-long-range-u-s-tomahawk-missiles-merz-says"
+    }
+   ],
+   "prior": 0.94,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2025 r., po rozmowie Trump–Putin, obawiano się ograniczenia zaangażowania USA w Europie, ale formalne wyjście z NATO uchodziło za mało prawdopodobne, także z powodu ustawowego wymogu zgody Kongresu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "9 grudnia 2026 r.: w Europie jest około 80 tys. żołnierzy USA; ostateczna wersja NDAA 2027 przedłuża ograniczenia redukcji poniżej 76 tys., a Trump groził wycofaniem wojsk.",
+      "data": "2026-12-09",
+      "url": "https://www.stripes.com/theaters/europe/2026-12-09/ndaa-eucom-troop-levels-23710517.html",
+      "title": "Congressional defense bill could bolster NATO’s eastern flank amid withdrawal threats | Stars and Stripes"
+     },
+     {
+      "fakt": "Na szczycie NATO w Ankarze w lipcu 2026 r. Niemcy i USA uzgodniły sprzedaż Niemcom pocisków Tomahawk.",
+      "data": "2026-07-09",
+      "url": "https://pbs.org/newshour/world/germany-agrees-on-deal-to-buy-long-range-u-s-tomahawk-missiles-merz-says",
+      "title": "Germany agrees on deal to buy long-range U.S. Tomahawk missiles, Merz says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-rakiety-dalekiego-zasiegu-operacje-nad-rosja": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli Ukraina zacznie dostawać rakiety dalekiego zasięgu, to wraz z własnymi dronami będzie mogła prowadzić nad Rosją operacje powietrzne podobne do rosyjskich nad Ukrainą.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Ukraina w 2026 r. mocno rozwinęła ataki dalekiego zasięgu na Rosję, ale opierała je przede wszystkim na własnej broni. Znaczących dostaw zachodnich rakiet dalekiego zasięgu po lipcu 2025 r. nie udało się potwierdzić, więc warunku tej zapowiedzi nie da się uznać za spełniony.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W lipcu 2025 r. Trump zapowiedział nową broń dla Ukrainy finansowaną przez Europę, a Rosja atakowała setkami dronów i rakiet na raz. Skala ewentualnych dostaw rakiet dalekiego zasięgu nie była znana.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "sku-likwidacja-wylomu-kurskiego-oslabi-inne-odcinki": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli Putin zdecyduje się zlikwidować ukraińskie włamanie w obwodzie kurskim, będzie musiał przerzucić tam znacznie większe siły z innych kierunków, osłabiając je.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja postanowiła odbić obwód kurski i ściągała tam wojska m.in. z Zaporoża i z obwodu charkowskiego. Nie zahamowało to jednak jej natarcia w obwodzie donieckim, które w listopadzie 2024 r. przyspieszyło.",
+   "outcomeDate": "2024",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian military redeploys troops to Kursk in response to Ukrainian incursion",
+     "url": "https://www.euronews.com/2024/08/23/russian-military-redeploys-troops-to-kursk-in-response-to-ukrainian-incursion"
+    },
+    {
+     "title": "Russia threatens Europe with strikes while gnawing at Ukraine’s east",
+     "url": "https://www.aljazeera.com/news/2024/11/28/russia-threatens-europe-with-strikes-while-gnawing-at-ukraines-east"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku sierpnia 2024 r. Ukraina dopiero co weszła do obwodu kurskiego, a Rosja nacierała w Donbasie; nie było jasne, czy odciągnie stamtąd siły.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja przerzuciła do obwodu kurskiego wojska z zachodniej części obwodu zaporoskiego (m.in. pułk powietrznodesantowy) i z północy obwodu charkowskiego, ale nie z kierunku pokrowskiego.",
+      "data": "2024-08-23",
+      "url": "https://www.euronews.com/2024/08/23/russian-military-redeploys-troops-to-kursk-in-response-to-ukrainian-incursion",
+      "title": "Russian military redeploys troops to Kursk in response to Ukrainian incursion"
+     },
+     {
+      "fakt": "Od 1 listopada 2024 r. Rosja zdobywała ok. 22 km² dziennie wobec ok. 14 km² we wrześniu (dane ISW), głównie w obwodzie donieckim.",
+      "data": "2024-11-28",
+      "url": "https://www.aljazeera.com/news/2024/11/28/russia-threatens-europe-with-strikes-while-gnawing-at-ukraines-east",
+      "title": "Russia threatens Europe with strikes while gnawing at Ukraine’s east"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor przewidział przerzut sił z innych kierunków, który nastąpił, ale oczekiwana korzyść dla Ukrainy na froncie donieckim się nie pojawiła."
+    }
+   }
+  },
+  "sku-zaopatrzenie-kontyngentu-przez-polske": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli powstanie międzynarodowy kontyngent na Ukrainie, jego zaopatrzenie i rotacja będą szły przez Polskę.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem jest powstanie kontyngentu na Ukrainie. W grudniu 2026 r. misja nadal jest tylko planowana na czas po wojnie.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
+     "url": "https://pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Europejska misja bezpieczeństwa dla Ukrainy jest wciąż tylko planowana na czas po wojnie, a Kreml jej się sprzeciwia.",
+      "data": "2026-12-20",
+      "url": "https://pbs.org/newshour/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-eastern-flank-as-new-challenges-loom",
+      "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "sku-gwarancje-niebo-i-morze-czarne": {
+   "person": "stanislaw-koziej",
+   "thesis": "Realne gwarancje bezpieczeństwa dla Ukrainy to zapewnienie przez siły międzynarodowe bezpiecznego nieba i swobody żeglugi na Morzu Czarnym, przy froncie obsadzonym przez armię ukraińską.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Do grudnia 2026 r. nie zawarto rozejmu, więc żadne gwarancje nie weszły w życie. Deklaracja paryska ze stycznia 2026 r. przewiduje wysłanie sił dopiero po zawieszeniu broni.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "US backs security guarantees for Ukraine, as France and UK pledge troops",
+     "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W sierpniu 2025 r., po szczycie na Alasce i spotkaniu w Waszyngtonie, dyskutowano różne warianty gwarancji, w tym kontyngent europejski.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Francja i Wielka Brytania zapowiedziały wysłanie wojsk na Ukrainę tylko po osiągnięciu rozejmu z Rosją.",
+      "data": "2026-01-06",
+      "url": "https://www.aljazeera.com/news/2026/1/6/ukraine-talks-in-paris-yield-significant-progress-on-security-pledges",
+      "title": "US backs security guarantees for Ukraine, as France and UK pledge troops"
+     },
+     {
+      "fakt": "W grudniu 2026 r. porozumienia pokojowego nadal nie było.",
+      "data": "2026-12-10",
+      "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

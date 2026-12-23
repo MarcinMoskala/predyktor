@@ -1,0 +1,97 @@
+{
+ "sourceId": "c0e84c75baf2fd1fa680",
+ "kind": "article",
+ "person": "witold-jurasz",
+ "speakerShare": 0.7,
+ "notes": "Depesza PAP z cytatami i mową zależną; na końcu nagłówki portalu.",
+ "statements": [
+  {
+   "quote": "Jest ryzyko, że polityka prezydenta USA Donalda Trumpa w połączeniu ze zwycięstwem sił populistycznych w Europie może prowadzić do systemu koncertu mocarstw, co od lat jest marzeniem Rosji",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Polityka Trumpa w połączeniu ze zwycięstwem sił populistycznych w Europie może prowadzić do systemu koncertu mocarstw.",
+   "topic": "koncert-mocarstw",
+   "type": "ostrzezenie",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "„Jest ryzyko, że (...) może”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "spełnione: USA, Europa, koncert mocarstw"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "spełnione: można stwierdzić, czy powstał"
+    ],
+    "termin": [
+     false,
+     "niespełnione: brak okna czasowego"
+    ],
+    "kierunek": [
+     false,
+     "niespełnione: tylko ryzyko"
+    ]
+   }
+  },
+  {
+   "quote": "Nawet jeśli za trzy lata Trump okaże się proatlantyckim prezydentem, to w międzyczasie przez sam fakt powstania niestabilności i niepewności Rosja dużo wygra",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Niestabilność i niepewność wywołane początkiem prezydentury Trumpa przyniosą Rosji duże korzyści, nawet jeśli po trzech latach okaże się on proatlantycki.",
+   "topic": "trump-niepewnosc-korzysc-rosji",
+   "type": "prognoza",
+   "horizon": "3 lata",
+   "certainty": "wysoka",
+   "certaintyWords": "„Rosja dużo wygra”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "spełnione: Rosja, Trump"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "niespełnione: „dużo wygra” trudno zmierzyć"
+    ],
+    "termin": [
+     true,
+     "spełnione: około trzech lat"
+    ],
+    "kierunek": [
+     true,
+     "spełnione: jednoznaczne"
+    ]
+   }
+  },
+  {
+   "quote": "obawia się, iż niezależnie od tego, czy obecna architektura bezpieczeństwa przetrwa, czy się rozpadnie, Polska będzie osłabiona.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Niezależnie od tego, czy obecna architektura bezpieczeństwa przetrwa, czy się rozpadnie, Polska wyjdzie z tego osłabiona.",
+   "topic": "polska-oslabienie-bezpieczenstwo",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "„obawia się, iż”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "spełnione: Polska"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "niespełnione: osłabienie jest ocenne"
+    ],
+    "termin": [
+     false,
+     "niespełnione: brak okna czasowego"
+    ],
+    "kierunek": [
+     false,
+     "niespełnione: obawa"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

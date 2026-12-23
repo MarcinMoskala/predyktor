@@ -1,0 +1,842 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "jws-pierwsze-fale-rezerwistow-w-30-60-dni",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kw-td-proba-odbudowy-pozycji-wielkiej-brytanii",
+   "wzorzec": "sprawdzona",
+   "ocena": "kierunek-zgodny",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "pov-rosja-zaprotestuje-przeciw-sprzetowi-usa": {
+   "person": "roman-polko",
+   "thesis": "Rosja ostro zaprotestuje, twierdząc, że obecność sprzętu i wojsk USA w Polsce omija wcześniejsze porozumienia.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Gdy w styczniu 2017 r. do Polski przybyły amerykańskie wojska, Kreml nazwał to zagrożeniem dla bezpieczeństwa Rosji. W październiku 2017 r. rosyjski resort obrony zarzucił USA, że pozostawienie sprzętu w regionie jest sprzeczne z Aktem stanowiącym NATO–Rosja z 1997 r.",
+   "outcomeDate": "2017-10-12",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "US troops enter Poland, 1st deployment at Russia's doorstep",
+     "url": "https://www.yahoo.com/news/us-troops-enter-poland-1st-deployment-russias-doorstep-103725752.html"
+    },
+    {
+     "title": "Zapad 2017",
+     "url": "https://en.wikipedia.org/wiki/Zapad_2017"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2015 r. Rosja regularnie krytykowała wzmacnianie wschodniej flanki NATO i powoływała się na Akt z 1997 r., więc protest był niemal pewny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rzecznik Kremla Dmitrij Pieskow oświadczył, że rozmieszczenie wojsk USA w Polsce zagraża interesom i bezpieczeństwu Rosji.",
+      "data": "2017-01-12",
+      "url": "https://www.yahoo.com/news/us-troops-enter-poland-1st-deployment-russias-doorstep-103725752.html",
+      "title": "US troops enter Poland, 1st deployment at Russia's doorstep"
+     },
+     {
+      "fakt": "12 października 2017 r. rosyjski resort obrony oświadczył, że czołgi i pojazdy 3. brygady pancernej USA powinny były opuścić region, by dochować Aktu NATO–Rosja z 1997 r., a mimo to zostały.",
+      "data": "2017-10-12",
+      "url": "https://en.wikipedia.org/wiki/Zapad_2017",
+      "title": "Zapad 2017"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że rotacyjna obecność będzie w praktyce stała i Rosja to zarzuci; zarzut o sprzeczność z Aktem z 1997 r. rzeczywiście padł."
+    }
+   }
+  },
+  "pov-glowice-z-turcji-nie-trafia-do-polski": {
+   "person": "roman-polko",
+   "thesis": "Amerykańskie głowice jądrowe wycofywane z Turcji nie trafią do Polski.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zakładane wycofanie głowic z Turcji nie nastąpiło: według danych z grudnia 2025 r. w bazie Incirlik nadal przechowywano 20–30 bomb B61. Nie było więc czego przenosić do Polski ani gdzie indziej.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Incirlik Air Base",
+     "url": "https://en.wikipedia.org/wiki/Incirlik_Air_Base"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2016 r., po nieudanym zamachu stanu w Turcji, pojawiły się niepotwierdzone doniesienia o przenoszeniu bomb z Incirlik do Rumunii; przeniesienie ich do Polski uważano za bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W bazie Incirlik w Turcji nadal składowanych jest 20–30 amerykańskich bomb B61 (dane z Nuclear Notebook z 10 grudnia 2025 r.).",
+      "data": "2025-12-10",
+      "url": "https://en.wikipedia.org/wiki/Incirlik_Air_Base",
+      "title": "Incirlik Air Base"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pov-obrona-przeciwlotnicza-wymaga-wielu-lat": {
+   "person": "roman-polko",
+   "thesis": "Zbudowanie w Polsce obrony przeciwlotniczej będzie wymagało wielu lat i nie uda się w krótkim czasie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Pierwszy dywizjon Patriot (system Wisła) osiągnął pełną gotowość dopiero w grudniu 2025 r., prawie dziesięć lat po prognozie. Dostawy systemu krótkiego zasięgu Narew mają trwać do 2035 r.",
+   "outcomeDate": "2025-12-18",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "37. Dywizjon Rakietowy Obrony Powietrznej osiągnął pełną gotowość operacyjną systemu Wisła",
+     "url": "https://www.gov.pl/web/obrona-narodowa/37-dywizjon-rakietowy-obrony-powietrznej-osiagnal-pelna-gotowosc-operacyjna-systemu-wisla"
+    },
+    {
+     "title": "Sześć podpisów, które zmienią polskie niebo",
+     "url": "https://defence24.pl/przemysl/szesc-podpisow-ktore-zmienia-polskie-niebo"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2016 r. programy Wisła i Narew były przed podpisaniem umów, a polska obrona przeciwlotnicza opierała się głównie na sprzęcie z czasów ZSRR.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "37. dywizjon rakietowy OP osiągnął pełną gotowość operacyjną systemu Wisła, co zamknęło pierwszą fazę programu.",
+      "data": "2025-12-18",
+      "url": "https://www.gov.pl/web/obrona-narodowa/37-dywizjon-rakietowy-obrony-powietrznej-osiagnal-pelna-gotowosc-operacyjna-systemu-wisla",
+      "title": "37. Dywizjon Rakietowy Obrony Powietrznej osiągnął pełną gotowość operacyjną systemu Wisła"
+     },
+     {
+      "fakt": "W maju 2026 r. podpisano kolejne umowy na system Narew z dostawami do 2035 r.",
+      "data": "2026-05-31",
+      "url": "https://defence24.pl/przemysl/szesc-podpisow-ktore-zmienia-polskie-niebo",
+      "title": "Sześć podpisów, które zmienią polskie niebo"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na głęboką zapaść sprzętową, a odbudowa rzeczywiście rozciągnęła się na wiele lat."
+    }
+   }
+  },
+  "pov-produkcja-uzbrojenia-przeciwlotniczego-dla-partnerow": {
+   "person": "roman-polko",
+   "thesis": "Jeśli Polska osiągnie właściwy poziom produkcji uzbrojenia przeciwlotniczego, zaspokoi własne potrzeby i będzie zaopatrywać partnerów z NATO.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Produkcja polskich rakiet Piorun wzrosła z 300 sztuk w 2019 r. do 1500 rocznie w 2026 r., a zestawy kupują m.in. Norwegia, Litwa i Łotwa. Większe systemy przeciwlotnicze Polska nadal w dużej mierze sprowadza z zagranicy.",
+   "outcomeDate": "2026-09-16",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Produkcja Piorunów wzrosła pięciokrotnie. Będą nowe umowy eksportowe",
+     "url": "https://defence24.pl/przemysl/produkcja-piorunow-wzrosla-pieciokrotnie-beda-nowe-umowy-eksportowe"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "W styczniu 2016 r. Mesko dopiero wprowadzało nowe zestawy przenośne, a większe systemy Polska planowała kupić za granicą.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Mesko zwiększyło roczną produkcję rakiet Piorun z 300 w 2019 r. do 1500; umowy wykonawcze w ramach SAFE podpisywane są dla Norwegii, Litwy i Łotwy, dołącza Holandia.",
+      "data": "2026-09-16",
+      "url": "https://defence24.pl/przemysl/produkcja-piorunow-wzrosla-pieciokrotnie-beda-nowe-umowy-eksportowe",
+      "title": "Produkcja Piorunów wzrosła pięciokrotnie. Będą nowe umowy eksportowe"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na duży potencjał polskiego przemysłu, co potwierdził wzrost produkcji i eksportu Piorunów."
+    }
+   }
+  },
+  "pov-armia-150-tysiecy-nie-od-razu": {
+   "person": "roman-polko",
+   "thesis": "Armii liczącej 150 tysięcy żołnierzy nie da się zbudować od razu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To oczywiste zastrzeżenie, że tak dużego powiększenia wojska nie robi się z dnia na dzień, a nie prognoza, którą dałoby się sensownie sprawdzić. Dla porządku: w 2015 r. wojsko liczyło ok. 95 tys. żołnierzy, a ponad 160 tys. MON podał pod koniec 2022 r.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Wojsko Polskie silne jak nigdy",
+     "url": "https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-silne-jak-nigdy"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według MON liczebność Wojska Polskiego wzrosła z ok. 95 tys. w 2015 r. do ponad 160 tys. pod koniec 2022 r.",
+      "data": "2022-12-30",
+      "url": "https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-silne-jak-nigdy",
+      "title": "Wojsko Polskie silne jak nigdy"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pov-konflikt-na-ukrainie-nie-wojna-domowa": {
+   "person": "roman-polko",
+   "thesis": "Konflikt na Ukrainie nie będzie wojną domową, lecz wojną prowadzoną przez Rosję za pomocą dywersji, sił specjalnych i prowokacji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "12 kwietnia 2014 r. uzbrojony oddział z Rosji pod dowództwem byłego oficera GRU zajął Słowiańsk, a w sierpniu 2014 r. Rosja skrycie wysłała do Donbasu wojsko, czołgi i artylerię. W lipcu 2025 r. Europejski Trybunał Praw Człowieka uznał odpowiedzialność Rosji m.in. za zestrzelenie samolotu MH17 nad Donbasem.",
+   "outcomeDate": "2014-08",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "War in Donbas",
+     "url": "https://en.wikipedia.org/wiki/War_in_Donbas"
+    },
+    {
+     "title": "ECHR: Russia is responsible for large-scale human rights violations in Donbas and downing of flight MH17",
+     "url": "https://www.pravda.com.ua/eng/news/2025/07/09/7520922/"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku kwietnia 2014 r., po aneksji Krymu, w Doniecku, Ługańsku i Charkowie zajmowano budynki administracji; Zachód i Kijów podejrzewały rosyjską inspirację, a Moskwa mówiła o groźbie wojny domowej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "12 kwietnia 2014 r. oddział ok. 50 ludzi dowodzony przez byłego pułkownika GRU Igora Girkina przybył z Rosji i zajął Słowiańsk; w sierpniu 2014 r. Rosja skrycie wprowadziła do Donbasu żołnierzy, czołgi i artylerię.",
+      "data": "2014",
+      "url": "https://en.wikipedia.org/wiki/War_in_Donbas",
+      "title": "War in Donbas"
+     },
+     {
+      "fakt": "ETPC 9 lipca 2025 r. uznał Rosję odpowiedzialną za masowe naruszenia na okupowanych terenach Ukrainy i za zestrzelenie MH17 rosyjskim systemem Buk.",
+      "data": "2025-07-09",
+      "url": "https://www.pravda.com.ua/eng/news/2025/07/09/7520922/",
+      "title": "ECHR: Russia is responsible for large-scale human rights violations in Donbas and downing of flight MH17"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Rosja dąży do chaosu i działa dywersją oraz siłami specjalnymi; przebieg wydarzeń z 2014 r. to potwierdził, choć doszło też do udziału regularnego wojska."
+    }
+   }
+  },
+  "pov-rosja-nie-poprzestanie-na-krymie": {
+   "person": "roman-polko",
+   "thesis": "Rosja nie poprzestanie na Krymie i Donbasie, lecz będzie dążyć do dalszej ekspansji kosztem Ukrainy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję na Ukrainę, a 30 września 2022 r. ogłosiła aneksję czterech częściowo zajętych obwodów, w tym chersońskiego i zaporoskiego.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian forces launch full-scale invasion of Ukraine",
+     "url": "https://www.aljazeera.com/news/2022/2/24/putin-orders-military-operations-in-eastern-ukraine-as-un-meets"
+    },
+    {
+     "title": "Kyiv and West decry Russia’s claim to sovereignty over Ukrainian regions",
+     "url": "https://irishtimes.com/world/europe/2022/09/30/kyiv-and-west-decry-russias-claim-to-sovereingty-over-ukrainian-regions"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "niska",
+   "priorContext": "W 2016 r. trwała wojna w Donbasie i obowiązywały porozumienia mińskie; kolejne zdobycze terytorialne Rosji uchodziły za możliwe, ale raczej mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję na Ukrainę lądem, z powietrza i z morza.",
+      "data": "2022-02-24",
+      "url": "https://www.aljazeera.com/news/2022/2/24/putin-orders-military-operations-in-eastern-ukraine-as-un-meets",
+      "title": "Russian forces launch full-scale invasion of Ukraine"
+     },
+     {
+      "fakt": "30 września 2022 r. Putin ogłosił aneksję czterech częściowo okupowanych obwodów: donieckiego, ługańskiego, chersońskiego i zaporoskiego.",
+      "data": "2022-09-30",
+      "url": "https://irishtimes.com/world/europe/2022/09/30/kyiv-and-west-decry-russias-claim-to-sovereingty-over-ukrainian-regions",
+      "title": "Kyiv and West decry Russia’s claim to sovereignty over Ukrainian regions"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Putin chce utrzymać Ukrainę w swojej strefie wpływów, a jego ruchy pozostają bezkarne; późniejsza inwazja miała właśnie taki cel podporządkowania Ukrainy."
+    }
+   }
+  },
+  "pov-parlament-zatwierdzi-stan-wojenny": {
+   "person": "roman-polko",
+   "thesis": "Parlament Ukrainy zatwierdzi dekret prezydenta o wprowadzeniu stanu wojennego z listopada 2018 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rada Najwyższa zatwierdziła stan wojenny 26 listopada 2018 r. 276 głosami. Skróciła przy tym jego czas z proponowanych 60 do 30 dni i ograniczyła go do części obwodów.",
+   "outcomeDate": "2018-11-26",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Ukraine's parliament approves introduction of martial law in certain regions for 30 days with 276 votes",
+     "url": "https://en.interfax.com.ua/news/general/548564.html"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "Po zajęciu przez Rosję ukraińskich okrętów 25 listopada 2018 r. Poroszenko zażądał stanu wojennego; w parlamencie spierano się o jego długość i wpływ na wybory, ale spodziewano się przyjęcia w jakiejś formie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "276 deputowanych Rady Najwyższej poparło wprowadzenie stanu wojennego na 30 dni w części regionów Ukrainy.",
+      "data": "2018-11-27",
+      "url": "https://en.interfax.com.ua/news/general/548564.html",
+      "title": "Ukraine's parliament approves introduction of martial law in certain regions for 30 days with 276 votes"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pov-po-incydencie-wroca-glosy-o-porozumieniu": {
+   "person": "roman-polko",
+   "thesis": "Gdy sprawa incydentu z ukraińskimi okrętami ucichnie, znów pojawią się głosy, że trzeba się z Putinem dogadać.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W sierpniu 2019 r., dziewięć miesięcy po incydencie, prezydent Francji Macron gościł Putina i wezwał do zbudowania nowych ram bezpieczeństwa i zaufania między Unią Europejską a Rosją.",
+   "outcomeDate": "2019-08-19",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Déclaration conjointe d'Emmanuel Macron et de Vladimir Poutine, Président de la Fédération de Russie",
+     "url": "https://www.elysee.fr/en/emmanuel-macron/2019/08/20/declaration-de-presse-demmanuel-macron-president-de-la-republique-avec-vladimir-poutine-president-de-la-federation-de-russie"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2018 r. w części państw UE i partii politycznych stale pojawiały się wezwania do dialogu z Rosją i łagodzenia sankcji, więc ich powrót był niemal pewny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "19 sierpnia 2019 r. w Brégançon Macron mówił, że Rosja jest głęboko europejska, i wzywał do nowych ram bezpieczeństwa i zaufania między UE a Rosją.",
+      "data": "2019-08-19",
+      "url": "https://www.elysee.fr/en/emmanuel-macron/2019/08/20/declaration-de-presse-demmanuel-macron-president-de-la-republique-avec-vladimir-poutine-president-de-la-federation-de-russie",
+      "title": "Déclaration conjointe d'Emmanuel Macron et de Vladimir Poutine, Président de la Fédération de Russie"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Europa się przyzwyczaja i wraca do tego samego scenariusza, co potwierdziła francuska inicjatywa zbliżenia."
+    }
+   }
+  },
+  "pov-rosji-nie-stac-na-wyscig-zbrojen": {
+   "person": "roman-polko",
+   "thesis": "Rosja nie podejmie realnego wyścigu zbrojeń ani nie zainstaluje się na stałe na Białorusi, bo jej na to nie stać.",
+   "outcome": "chybiona",
+   "outcomeNote": "Rosja wydała w 2025 r. na wojsko około 190 mld dolarów, czyli 7,5% PKB. Na Białorusi w grudniu 2025 r. rozmieściła na stałym dyżurze bojowym system rakietowy Oriesznik na mocy traktatu o bezpieczeństwie.",
+   "outcomeDate": "2025-12-30",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Global military spending rise continues as European and Asian expenditures surge",
+     "url": "https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge"
+    },
+    {
+     "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions",
+     "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "niska",
+   "priorContext": "W 2017 r. Rosja po latach wzrostu cięła wydatki obronne w warunkach słabej gospodarki, a na Białorusi nie miała dużych stałych baz wojsk lądowych.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wydatki wojskowe Rosji w 2025 r. wyniosły ok. 190 mld dolarów (wzrost o 5,9%), czyli 7,5% PKB.",
+      "data": "2026-04-27",
+      "url": "https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge",
+      "title": "Global military spending rise continues as European and Asian expenditures surge"
+     },
+     {
+      "fakt": "Rosyjski system Oriesznik objął dyżur bojowy na Białorusi, co potwierdził ambasador Rosji, wiążąc to z traktatem o bezpieczeństwie.",
+      "data": "2025-12-31",
+      "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions",
+      "title": "Russia deploys hypersonic Oreshnik missiles in Belarus amid Europe tensions"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał, że słaba gospodarka i przestarzały sprzęt nie pozwolą Rosji na wielkie zbrojenia, a mimo to wydatki wojskowe mocno wzrosły."
+    }
+   }
+  },
+  "pov-bialorus-nie-odda-kontroli-przy-zapad": {
+   "person": "roman-polko",
+   "thesis": "Białoruś pod rządami Łukaszenki nie pozwoli Rosji przejąć nad sobą kontroli w związku z manewrami Zapad 2017.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Manewry trwały od 14 do 20 września 2017 r., a ostatni transport rosyjskich wojsk opuścił Białoruś 28 września. Łukaszenka utrzymał władzę, a Rosja nie przejęła kontroli nad krajem.",
+   "outcomeDate": "2017-09-28",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Russia Denies Ukrainian Allegations It Left Troops In Belarus",
+     "url": "https://www.rferl.org/a/russia-denies-ukrainian-allegations-troops-still-belarus/28766949.html"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "srednia",
+   "priorContext": "Wiosną 2017 r. w mediach krążył scenariusz pozostania wojsk rosyjskich po Zapad 2017, ale większość analityków uważała go za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Białoruskie ministerstwo obrony podało, że ostatni transport z rosyjskimi uczestnikami manewrów wyjechał 28 września; rosyjski resort obrony zapewniał, że wszyscy wrócili do baz.",
+      "data": "2017-10-01",
+      "url": "https://www.rferl.org/a/russia-denies-ukrainian-allegations-troops-still-belarus/28766949.html",
+      "title": "Russia Denies Ukrainian Allegations It Left Troops In Belarus"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Łukaszenka broni własnej władzy i nie odda kontroli, co się potwierdziło."
+    }
+   }
+  },
+  "pov-jednolite-nato-nie-zostanie-zaatakowane": {
+   "person": "roman-polko",
+   "thesis": "Jeśli NATO pozostanie monolitem, Rosja go nie zaatakuje.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do grudnia 2026 r. Rosja nie dokonała zbrojnego ataku, który NATO uznałoby za uruchamiający art. 5. Były jednak naruszenia przestrzeni powietrznej, m.in. upadek rosyjskich rakiet i drona w Polsce w listopadzie 2026 r. Prognoza nie ma terminu.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Russian missiles hit Poland: What happened, and could NATO respond?",
+     "url": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2016 r., przed szczytem NATO w Warszawie, otwarty atak Rosji na kraj NATO uważano za bardzo mało prawdopodobny, choć dyskutowano o zagrożeniu dla państw bałtyckich.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W nocy 20 listopada 2026 r. na terytorium Polski spadły dwie rakiety i dron odrzutowy podczas rosyjskiego ataku na Ukrainę; art. 5 nie uruchomiono.",
+      "data": "2026-11-21",
+      "url": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond",
+      "title": "Russian missiles hit Poland: What happened, and could NATO respond?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pov-zawieszenie-walk-separatystow-bez-deeskalacji": {
+   "person": "roman-polko",
+   "thesis": "Jednostronne zawieszenie walk ogłoszone przez separatystów w Donbasie nie doprowadzi do deeskalacji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Trwałej deeskalacji nie było: na przełomie stycznia i lutego 2017 r. pod Awdijiwką wybuchły ciężkie walki, z dziesiątkami zabitych i użyciem wyrzutni rakietowych.",
+   "outcomeDate": "2017-01-29",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Battle of Avdiivka (2017)",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Avdiivka_(2017)"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "We wrześniu 2016 r. rozejmy w Donbasie wielokrotnie się załamywały, a porozumienia mińskie tkwiły w impasie, więc mało kto oczekiwał trwałego uspokojenia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od 29 stycznia do 4 lutego 2017 r. trwała bitwa o Awdijiwkę; obie strony poniosły straty, zginęli też cywile.",
+      "data": "2017",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Avdiivka_(2017)",
+      "title": "Battle of Avdiivka (2017)"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pov-wojska-specjalne-przejma-dowodzenie-2020": {
+   "person": "roman-polko",
+   "thesis": "Polskie wojska specjalne ponownie przejmą dowodzenie w 2020 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przez cały 2020 r. polskie Dowództwo Komponentu Wojsk Specjalnych kierowało komponentem operacji specjalnych Sił Odpowiedzi NATO, a w 2021 r. przekazało tę rolę dowództwu duńsko-belgijsko-holenderskiemu.",
+   "outcomeDate": "2020",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Specjalsi Sił Odpowiedzi NATO pod międzynarodowym dowództwem",
+     "url": "https://defence24.pl/sily-zbrojne/kompozytowe-dowodztwo-operacji-specjalnych-na-czele-sil-odpowiedzi-nato"
+    },
+    {
+     "title": "Wojska Specjalne gotowe do dyżuru w Siłach Odpowiedzi NATO",
+     "url": "https://defence24.pl/sily-zbrojne/wojska-specjalne-gotowe-do-dyzuru-w-silach-odpowiedzi-nato"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W grudniu 2019 r. polskie dowództwo miało już certyfikat i wyznaczony dyżur w NATO na 2020 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2020 r. polskie DKWS po raz drugi dowodziło komponentem operacji specjalnych Sił Odpowiedzi NATO.",
+      "data": "2021-01-28",
+      "url": "https://defence24.pl/sily-zbrojne/kompozytowe-dowodztwo-operacji-specjalnych-na-czele-sil-odpowiedzi-nato",
+      "title": "Specjalsi Sił Odpowiedzi NATO pod międzynarodowym dowództwem"
+     },
+     {
+      "fakt": "W listopadzie 2019 r. polskie dowództwo przeszło certyfikację przed dyżurem rozpoczynającym się 1 stycznia 2020 r.",
+      "data": "2019-11-16",
+      "url": "https://defence24.pl/sily-zbrojne/wojska-specjalne-gotowe-do-dyzuru-w-silach-odpowiedzi-nato",
+      "title": "Wojska Specjalne gotowe do dyżuru w Siłach Odpowiedzi NATO"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pov-rozmowy-biden-putin-bez-przelomu": {
+   "person": "roman-polko",
+   "thesis": "Rozmowy Biden–Putin nie doprowadzą do niczego przełomowego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Szczyt w Genewie 16 czerwca 2021 r. przyniósł powrót ambasadorów i zapowiedź rozmów o broni jądrowej i cyberbezpieczeństwie, bez przełomu w sprawie Ukrainy czy Nawalnego. W lutym 2022 r. wybuchła pełnoskalowa wojna.",
+   "outcomeDate": "2021-06-16",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "2021 Russia–United States summit",
+     "url": "https://en.wikipedia.org/wiki/2021_Russia%E2%80%93United_States_summit"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2021 r. po zapowiedzi szczytu przy koncentracji wojsk u granic Ukrainy oczekiwania wobec rozmów były niskie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na szczycie w Genewie uzgodniono powrót ambasadorów i dialog o kontroli zbrojeń i cyberbezpieczeństwie; nie było przełomu w sprawie Ukrainy ani Nawalnego.",
+      "data": "2021-06-16",
+      "url": "https://en.wikipedia.org/wiki/2021_Russia%E2%80%93United_States_summit",
+      "title": "2021 Russia–United States summit"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pov-rosyjska-propaganda-oskarzy-usa-o-eskalacje": {
+   "person": "roman-polko",
+   "thesis": "Rosyjskie media propagandowe będą głosić, że USA dążą do eskalacji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W kwietniu 2021 r. rosyjskie władze i prokremlowscy publicyści obarczali USA odpowiedzialnością za napięcie: MSZ wzywał Zachód, by przestał zachęcać Kijów do użycia siły, a po sankcjach z 15 kwietnia winę przypisywał w całości Stanom.",
+   "outcomeDate": "2021-04-16",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia urges West to stop instigating Ukraine to use force in Donbass, says Zakharova",
+     "url": "https://tass.com/politics/1278671/amp"
+    },
+    {
+     "title": "'No De-Escalation': Russia Reacts to U.S. Sanctions, Biden Speech",
+     "url": "https://www.themoscowtimes.com/2021/04/16/no-de-escalation-russia-reacts-to-us-sanctions-biden-speech-a73622"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2021 r., przy koncentracji wojsk wokół Ukrainy i zapowiedzi wejścia amerykańskich okrętów na Morze Czarne, oskarżanie USA o eskalację było w rosyjskich mediach codziennością.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "15 kwietnia 2021 r. państwowa agencja TASS przekazała wezwanie MSZ, by zachodni sponsorzy Ukrainy przestali ją zbroić i zachęcać do „krwawych, samobójczych awantur” w Donbasie i na Krymie.",
+      "data": "2021-04-15",
+      "url": "https://tass.com/politics/1278671/amp",
+      "title": "Russia urges West to stop instigating Ukraine to use force in Donbass, says Zakharova"
+     },
+     {
+      "fakt": "16 kwietnia 2021 r. prokremlowski publicysta telewizyjny Władimir Sołowjow mówił, że deeskalacja w stosunkach z USA jest niemożliwa, a Zacharowa, że cała odpowiedzialność leży po stronie USA.",
+      "data": "2021-04-16",
+      "url": "https://www.themoscowtimes.com/2021/04/16/no-de-escalation-russia-reacts-to-us-sanctions-biden-speech-a73622",
+      "title": "'No De-Escalation': Russia Reacts to U.S. Sanctions, Biden Speech"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pov-sily-na-morzu-czarnym-zalagodza-napiecie": {
+   "person": "roman-polko",
+   "thesis": "Wysłanie większych sił w rejon Morza Czarnego i wsparcie Ukrainy powinno załagodzić napięcie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Większych sił w rejon Morza Czarnego nie wysłano: w kwietniu 2021 r. USA odwołały nawet przejście dwóch okrętów. Nie da się więc sprawdzić, czy taki ruch załagodziłby napięcie.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "US cancels warships deployment to Black Sea: Turkish officials",
+     "url": "https://www.aljazeera.com/news/2021/4/15/us-cancels-warships-deployment-to-black-sea-turkish-officials"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Władze Turcji poinformowały, że USA odwołały skierowanie dwóch okrętów wojennych na Morze Czarne.",
+      "data": "2021-04-15",
+      "url": "https://www.aljazeera.com/news/2021/4/15/us-cancels-warships-deployment-to-black-sea-turkish-officials",
+      "title": "US cancels warships deployment to Black Sea: Turkish officials"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pov-same-deklaracje-nie-zakoncza-zagrozenia": {
+   "person": "roman-polko",
+   "thesis": "Same deklaracje wsparcia dla Ukrainy nie zakończą sprawy rosyjskiego zagrożenia.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Mimo deklaracji poparcia z kwietnia 2021 r. zagrożenie nie zniknęło: 24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję na Ukrainę.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian forces launch full-scale invasion of Ukraine",
+     "url": "https://www.aljazeera.com/news/2022/2/24/putin-orders-military-operations-in-eastern-ukraine-as-un-meets"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2021 r. Rosja gromadziła wojska przy granicy z Ukrainą, a USA i NATO odpowiadały głównie deklaracjami poparcia; mało kto sądził, że to wystarczy do usunięcia zagrożenia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję na Ukrainę lądem, z powietrza i z morza.",
+      "data": "2022-02-24",
+      "url": "https://www.aljazeera.com/news/2022/2/24/putin-orders-military-operations-in-eastern-ukraine-as-un-meets",
+      "title": "Russian forces launch full-scale invasion of Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał, że Putin jest odporny na słowa i łamie umowy; dalszy przebieg wydarzeń był z tym zgodny."
+    }
+   }
+  },
+  "pov-solidarny-zachod-moze-wymusic-ustepstwa": {
+   "person": "roman-polko",
+   "thesis": "Zachód ma narzędzia, którymi może skłonić lub zmusić Putina do ustępstw, o ile będzie działał solidarnie, mądrze i konsekwentnie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "To stwierdzenie o tym, co Zachód byłby w stanie osiągnąć, gdyby działał solidarnie i mądrze. Nie ma w nim zapowiedzi, że Putin rzeczywiście ustąpi.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "pov-lukaszenka-nadal-bedzie-naciskal-migrantami": {
+   "person": "roman-polko",
+   "thesis": "Łukaszenka w najbliższym czasie będzie nadal wykorzystywał migrantów jako narzędzie nacisku.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Próby nielegalnego przekraczania granicy z Białorusi nie ustały: w 2022 r. było ich ponad 15 tys., w 2023 r. blisko 26 tys., a w 2024 r. (do 15 grudnia) ok. 30 tys.",
+   "outcomeDate": "2022",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland registers more migrants at border with Belarus",
+     "url": "https://www.yahoo.com/news/poland-registers-more-migrants-border-142720857.html"
+    },
+    {
+     "title": "Polish border guards observe migrants being transported from Belarus towards Russia",
+     "url": "https://www.pravda.com.ua/eng/news/2025/01/16/7493963/"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2021 r. trwał szczyt kryzysu pod Kuźnicą i większość obserwatorów spodziewała się, że presja migracyjna potrwa co najmniej przez kolejne miesiące.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Polska Straż Graniczna odnotowała ponad 15 tys. prób przekroczenia granicy z Białorusi w 2022 r., blisko 26 tys. w 2023 r. i 30 tys. od 1 stycznia do 15 grudnia 2024 r.",
+      "data": "2024-12-19",
+      "url": "https://www.yahoo.com/news/poland-registers-more-migrants-border-142720857.html",
+      "title": "Poland registers more migrants at border with Belarus"
+     },
+     {
+      "fakt": "Liczba przekroczeń wyniosła 25 701 w 2023 r. i 29 616 w 2024 r.",
+      "data": "2025-01-16",
+      "url": "https://www.pravda.com.ua/eng/news/2025/01/16/7493963/",
+      "title": "Polish border guards observe migrants being transported from Belarus towards Russia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pov-lukaszenka-dostanie-unijne-pieniadze": {
+   "person": "roman-polko",
+   "thesis": "Łukaszenka otrzyma pieniądze na migrantów z funduszy Unii Europejskiej.",
+   "outcome": "chybiona",
+   "outcomeNote": "Unia w listopadzie 2021 r. przeznaczyła 700 tys. euro na pomoc humanitarną dla ludzi na granicy, m.in. przez Czerwony Krzyż, a nie dla władz Białorusi. 2 grudnia rozszerzyła sankcje za wykorzystywanie migrantów.",
+   "outcomeDate": "2021-12-02",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarus: EU allocates €700,000 in humanitarian assistance for vulnerable people stranded at the border",
+     "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/belarus-eu-allocates-eur700000-humanitarian-assistance-vulnerable-people-stranded-border-2021-11-17_en"
+    },
+    {
+     "title": "Belarus: EU adopts 5th package of sanctions over continued human rights abuses and the instrumentalisation of migrants",
+     "url": "https://www.eeas.europa.eu/delegations/belarus/belarus-eu-adopts-5th-package-sanctions-over-continued-human-rights-abuses-and-instrumentalisation_en"
+    }
+   ],
+   "prior": 0.08,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2021 r. UE szykowała kolejne sankcje na Białoruś i wykluczała płacenie reżimowi, choć Merkel rozmawiała z Łukaszenką, a w tle przywoływano umowę z Turcją.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 listopada 2021 r. UE ogłosiła 700 tys. euro pomocy humanitarnej, w tym 200 tys. dla Międzynarodowej Federacji Czerwonego Krzyża; resztę miały wdrożyć organizacje humanitarne.",
+      "data": "2021-11-17",
+      "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/belarus-eu-allocates-eur700000-humanitarian-assistance-vulnerable-people-stranded-border-2021-11-17_en",
+      "title": "Belarus: EU allocates €700,000 in humanitarian assistance for vulnerable people stranded at the border"
+     },
+     {
+      "fakt": "2 grudnia 2021 r. UE przyjęła piąty pakiet sankcji wobec Białorusi za łamanie praw człowieka i instrumentalne wykorzystywanie migrantów (17 osób, 11 podmiotów).",
+      "data": "2021-12-02",
+      "url": "https://www.eeas.europa.eu/delegations/belarus/belarus-eu-adopts-5th-package-sanctions-over-continued-human-rights-abuses-and-instrumentalisation_en",
+      "title": "Belarus: EU adopts 5th package of sanctions over continued human rights abuses and the instrumentalisation of migrants"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że szantaż migracyjny się Łukaszence opłaci finansowo; UE odpowiedziała sankcjami."
+    }
+   }
+  },
+  "pov-administracja-usa-utrzyma-twarda-polityke": {
+   "person": "roman-polko",
+   "thesis": "Nowa administracja USA będzie kontynuować twardą politykę wobec Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Administracja Bidena już w kwietniu 2021 r. nałożyła na Rosję nowe sankcje i wydaliła dziesięciu rosyjskich dyplomatów. Twardy kurs został więc utrzymany.",
+   "outcomeDate": "2021-04-15",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "FACT SHEET: Imposing Costs for Harmful Foreign Activities by the Russian Government",
+     "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2021 r. Biden zapowiadał twardszy kurs wobec Rosji, świeżo ujawniono atak SolarWinds, a większość komentatorów spodziewała się utrzymania lub zaostrzenia sankcji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "15 kwietnia 2021 r. USA objęły sankcjami rosyjski dług, firmy technologiczne i 32 podmioty oraz osoby związane z ingerencją w wybory i wydaliły 10 dyplomatów.",
+      "data": "2021-04-15",
+      "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government",
+      "title": "FACT SHEET: Imposing Costs for Harmful Foreign Activities by the Russian Government"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [],
+ "oceny": {
+  "pyv-usa-reakcja-na-przewage-chin-w-5g": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Stany Zjednoczone nie będą biernie przyglądać się zdobywaniu przez Chiny przewagi w technologii 5G i będą na to reagować.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Stany Zjednoczone działały przeciw chińskiej pozycji w 5G: 15 maja 2020 r. rozszerzyły kontrolę eksportu, odcinając Huawei od części produktów powstających za granicą przy użyciu amerykańskiej technologii, a 25 listopada 2022 r. FCC zakazała zatwierdzania nowego sprzętu Huawei i ZTE.",
+   "outcomeDate": "2020-05-15",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Export Administration Regulations: Amendments to General Prohibition Three (Foreign-Produced Direct Product Rule) and the Entity List",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2020-05-19/html/2020-10856.htm"
+    },
+    {
+     "title": "US bans Chinese telecom devices, citing ‘national security’",
+     "url": "https://www.aljazeera.com/economy/2022/11/25/us-bans-chinese-telecom-devices-citing-national-security"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2019 r. USA miały już za sobą wpisanie Huawei na listę podmiotów objętych ograniczeniami eksportu (maj 2019) i naciskały sojuszników, by nie korzystali z jego sprzętu w sieciach 5G. Dalsze przeciwdziałanie było powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "15 maja 2020 r. weszła w życie zmiana przepisów eksportowych USA, która objęła wymogiem licencji wytwarzane za granicą produkty trafiające do Huawei i jego spółek zagranicznych.",
+      "data": "2020-05-15",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2020-05-19/html/2020-10856.htm",
+      "title": "Export Administration Regulations: Amendments to General Prohibition Three (Foreign-Produced Direct Product Rule) and the Entity List"
+     },
+     {
+      "fakt": "25 listopada 2022 r. FCC jednomyślnie zablokowała import i sprzedaż nowego sprzętu telekomunikacyjnego m.in. Huawei i ZTE ze względu na bezpieczeństwo narodowe.",
+      "data": "2022-11-25",
+      "url": "https://www.aljazeera.com/economy/2022/11/25/us-bans-chinese-telecom-devices-citing-national-security",
+      "title": "US bans Chinese telecom devices, citing ‘national security’"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał walkę o status hegemona i kontrolę nad informacją; późniejsze decyzje USA uzasadniano bezpieczeństwem narodowym, co jest z tym zbieżne, ale motywu hegemonii fakty wprost nie dowodzą."
+    }
+   }
+  },
+  "pyv-polska-ostatnia-dopusci-5g-huawei": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Jeśli Polska dołączy do krajów dopuszczających technologię 5G od Huawei, zrobi to jako ostatnia z nich.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Polska nie wydała osobnej decyzji o dopuszczeniu Huawei do 5G, a jednocześnie go nie zakazała: w marcu 2025 r. resort cyfryzacji informował, że nie planuje zakazu, a sprzęt z Chin działa w sieciach części operatorów. Nie ma więc daty „dołączenia”, którą można by porównać z datami innych państw.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Polska nie posłucha KE. Nie zakaże technologii Huawei w sieci 5G",
+     "url": "https://www.bankier.pl/wiadomosc/Polska-nie-poslucha-KE-Nie-zakaze-technologii-Huawei-w-sieci-5G-8910023.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2019 r. wiele państw UE nie podjęło jeszcze decyzji o Huawei, a USA mocno naciskały na sojuszników, w tym na Polskę. Było mało prawdopodobne, by akurat Polska okazała się ostatnim krajem na świecie czy w Europie, który dopuści tę technologię.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ministerstwo Cyfryzacji poinformowało, że nie planuje zakazu ani ograniczeń dla sprzętu Huawei; sprzęt z Chin stanowi ok. 90% sieci Play, ok. 70% sieci Orange i T-Mobile i nie występuje w Plusie.",
+      "data": "2025-03-19",
+      "url": "https://www.bankier.pl/wiadomosc/Polska-nie-poslucha-KE-Nie-zakaze-technologii-Huawei-w-sieci-5G-8910023.html",
+      "title": "Polska nie posłucha KE. Nie zakaże technologii Huawei w sieci 5G"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "title": "Materiały według standardu",
+ "person": "bartlomiej-radziejewski",
+ "prefiks": "brx",
+ "dopisz": true,
+ "uwagi": "Materiały wybrane według docs/standard-materialow.md.",
+ "maskuj": [
+  "Bartłom(?:iej|ieja|iejowi|iejem|ieju) Radziejewsk\\w*",
+  "Radziejewsk\\w*",
+  "Now(?:a|ej|ą) Konfederacj\\w*",
+  "nowakonfederacja\\S*",
+  "Między wielkością a zanikiem",
+  "(?<=[Pp]anie )(Bartłomieju|Bartku|redaktorze)"
+ ],
+ "materialy": {
+  "627120587d3bcb070845": [
+   "627120587d3bcb070845--0",
+   "627120587d3bcb070845--3",
+   "627120587d3bcb070845--4",
+   "627120587d3bcb070845--6"
+  ]
+ }
+}

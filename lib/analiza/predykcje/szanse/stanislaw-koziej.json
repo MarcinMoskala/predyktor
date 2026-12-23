@@ -2083,5 +2083,695 @@
     "priorContext": "Pod koniec 2023 r. ukraińska kontrofensywa się nie powiodła, a amerykański pakiet pomocy utknął w Kongresie. Całkowitą klęskę militarną Rosji uważano za mało prawdopodobną."
    }
   ]
+ },
+ "sku-amerykanskie-wzmocnienia-sztabowe-w-polsce": {
+  "thesis": "Amerykanie prawdopodobnie przyślą do Polski wzmocnienia sztabowe i siły wsparcia bojowego (rozpoznanie, obronę przeciwlotniczą i rakietową, artylerię, śmigłowce).",
+  "rundy": [
+   {
+    "prior": 0.65,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2020 r. Polska i USA kończyły negocjacje umowy o zwiększonej obecności wojsk, w tym dowództwa V Korpusu i sił wsparcia. Trwała dyskusja o przenoszeniu wojsk z Niemiec."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2020 r. Polska i USA kończyły umowę o wzmocnionej współpracy obronnej, obejmującą wysunięte dowództwo korpusu i około tysiąca dodatkowych żołnierzy. Ogłoszono też wycofanie części wojsk z Niemiec."
+   }
+  ]
+ },
+ "sku-bez-nadzoru-rozejmu-wojna-trwa": {
+  "thesis": "Jeśli nie będzie komu pilnować rozejmu, Ukraina się na niego nie zgodzi i wojna będzie trwać nadal.",
+  "rundy": [
+   {
+    "prior": 0.7,
+    "priorConfidence": "srednia",
+    "priorContext": "W lutym 2025 r. administracja Trumpa dążyła do szybkiego rozejmu, a Kijów domagał się gwarancji bezpieczeństwa. Nie było chętnych na pewno do nadzorowania linii frontu."
+   },
+   {
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "W lutym 2025 r. administracja Trumpa rozpoczęła rozmowy z Rosją i wykluczała wojska USA na Ukrainie. Kijów domagał się twardych gwarancji bezpieczeństwa."
+   }
+  ]
+ },
+ "sku-brak-denuklearyzacji-korei-polnocnej": {
+  "thesis": "W dającej się przewidzieć przyszłości nie dojdzie do denuklearyzacji Korei Północnej.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po szczycie międzykoreańskim w kwietniu 2018 r. szykowano spotkanie Trumpa z Kimem, a obie strony mówiły o denuklearyzacji. Wielu ekspertów było sceptycznych."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po spotkaniu przywódców obu Korei 27 kwietnia 2018 r. ogłoszono cel denuklearyzacji półwyspu i szykowano szczyt USA–Korea Północna. Wielu ekspertów wątpiło, by Pjongjang oddał arsenał."
+   }
+  ]
+ },
+ "sku-brak-odwilzy-rosja-zachod-2019": {
+  "thesis": "W 2019 r. nie nastąpi odwilż w stosunkach Rosji z Zachodem.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2018 r. po incydencie kerczeńskim Trump odwołał spotkanie z Putinem, sankcje obowiązywały, a USA zapowiadały wyjście z INF."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2018 r. relacje Rosji z Zachodem obciążały incydent kerczeński, sprawa Skripala i spór o traktat INF."
+   }
+  ]
+ },
+ "sku-czesciowa-normalizacja-korei-i-ulga-w-sankcjach": {
+  "thesis": "W wyniku manewru militarno-dyplomatycznego Korei Północnej nastąpi pewna normalizacja jej stosunków z Koreą Południową i USA oraz zmniejszenie lub zniesienie sankcji.",
+  "rundy": [
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "W końcu kwietnia 2018 r. przywódcy obu Korei spotkali się w Panmundżomie, a zapowiadano szczyt Trump–Kim. USA deklarowały utrzymanie sankcji do czasu denuklearyzacji."
+   },
+   {
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "Po szczycie w Panmundżomie z kwietnia 2018 r. szykowano spotkanie Trumpa z Kimem. Waszyngton zapowiadał utrzymanie maksymalnej presji do czasu denuklearyzacji."
+   }
+  ]
+ },
+ "sku-doktryna-informacyjna-odlozona-przez-kampanie": {
+  "thesis": "Do końca 2015 r., z powodu kampanii wyborczej, w Polsce nie dojdzie do poważnego zajęcia się projektem doktryny bezpieczeństwa informacyjnego.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "Na miesiąc przed wyborami parlamentarnymi w Polsce projekt doktryny bezpieczeństwa informacyjnego opublikowany przez BBN czekał na dalsze prace. Nowy prezydent objął urząd w sierpniu."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2015 r. BBN opublikowało projekt doktryny bezpieczeństwa informacyjnego. Polskę czekały w październiku wybory parlamentarne, po których spodziewano się zmiany rządu."
+   }
+  ]
+ },
+ "sku-globalizacja-funkcji-nato-przy-wielostronnosci": {
+  "thesis": "Jeśli USA wybiorą podejście wielostronne, funkcje NATO będą się prawdopodobnie stopniowo globalizować.",
+  "rundy": [
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "W 2019 r. NATO po raz pierwszy wskazało Chiny jako wyzwanie, trwał proces refleksji NATO 2030. Zbliżały się wybory prezydenckie w USA."
+   },
+   {
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "Od 2019 r. NATO zaczęło wymieniać Chiny jako wyzwanie. Przed wyborami w USA spierano się, czy Waszyngton będzie działał z sojusznikami, czy jednostronnie."
+   }
+  ]
+ },
+ "sku-inf-bez-lepszego-porozumienia-wielostronnego": {
+  "thesis": "Traktat INF raczej nie zostanie zastąpiony lepszym, wielostronnym porozumieniem z udziałem Chin i innych mocarstw atomowych.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku lutego 2019 r. USA ogłosiły wycofanie z traktatu INF, a Rosja zawiesiła udział. Chiny odrzucały włączenie się do wielostronnych ograniczeń."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lutym 2019 r. USA ogłosiły wycofanie z INF, a Rosja zawiesiła udział. Chiny odrzucały wielostronne ograniczenia."
+   }
+  ]
+ },
+ "sku-konflikt-usa-iran-z-dystansu": {
+  "thesis": "USA będą prowadzić konflikt z Iranem głównie z dużej odległości, uderzeniami rakietowymi i lotniczymi.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po zabiciu gen. Solejmaniego Iran ostrzelał bazy z żołnierzami USA w Iraku. Waszyngton nie przygotowywał inwazji lądowej, a opinia publiczna w USA była niechętna nowym wojnom."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "3 stycznia 2020 r. USA zabiły generała Solejmaniego, a 8 stycznia Iran ostrzelał bazy w Iraku. Trump od dawna sprzeciwiał się nowym wojnom lądowym na Bliskim Wschodzie."
+   }
+  ]
+ },
+ "sku-koniec-politycznej-roli-armii-tureckiej": {
+  "thesis": "Nieudany pucz z lipca 2016 r. był ostatnią próbą odgrywania przez turecką armię roli strażnika kierunku polityki państwa.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W nocy z 15 na 16 lipca 2016 r. część tureckiej armii próbowała przejąć władzę i poniosła porażkę. Rząd rozpoczął masowe zatrzymania; wojsko wcześniej kilkakrotnie obalało rządy."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "Dzień po próbie zamachu w Turcji trwały masowe aresztowania wojskowych. Armia w przeszłości kilkakrotnie odsuwała rządy, ale jej pozycja od lat słabła."
+   }
+  ]
+ },
+ "sku-koniec-przydatnosci-obrony-powietrznej": {
+  "thesis": "Termin przydatności działającego w Polsce w 2009 r. systemu obrony powietrznej skończy się za dwa–trzy lata.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "niska",
+    "priorContext": "Polska obrona przeciwlotnicza opierała się w 2009 r. głównie na zestawach konstrukcji radzieckiej, częściowo modernizowanych. Mówiono o potrzebie ich zastąpienia, a USA miały czasowo rozmieszczać w Polsce baterię Patriot."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2009 r. polska obrona powietrzna opierała się głównie na poradzieckich zestawach. Planowano ich modernizację lub wymianę, a czasowo oczekiwano baterii Patriot z USA."
+   }
+  ]
+ },
+ "sku-kreml-decyzja-o-przesileniu-ws-ukrainy": {
+  "thesis": "Kreml już podjął albo wkrótce podejmie decyzję o przełamaniu pata w sprawie Ukrainy, możliwe że przez użycie siły.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Rosja gromadziła wojska przy granicy z Ukrainą, a USA ostrzegały sojuszników przed możliwą inwazją. Wielu ekspertów widziało w tym wymuszanie ustępstw."
+   },
+   {
+    "prior": 0.65,
+    "priorConfidence": "srednia",
+    "priorContext": "W listopadzie 2021 r. Rosja gromadziła duże siły przy granicy z Ukrainą, a USA ostrzegały przed możliwą inwazją. Wielu ekspertów uważało to za formę nacisku."
+   }
+  ]
+ },
+ "sku-likwidacja-wylomu-kurskiego-oslabi-inne-odcinki": {
+  "thesis": "Jeśli Putin zdecyduje się zlikwidować ukraińskie włamanie w obwodzie kurskim, będzie musiał przerzucić tam znacznie większe siły z innych kierunków, osłabiając je.",
+  "rundy": [
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "Kilka dni wcześniej wojska ukraińskie wkroczyły do obwodu kurskiego. Rosja miała w tym czasie inicjatywę w Donbasie, a skala i cel ukraińskiej operacji nie były jeszcze jasne."
+   },
+   {
+    "prior": 0.4,
+    "priorConfidence": "srednia",
+    "priorContext": "6 sierpnia 2024 r. wojska ukraińskie wkroczyły do obwodu kurskiego. Rosja miała wtedy inicjatywę w Donbasie i dysponowała rezerwami."
+   }
+  ]
+ },
+ "sku-nato-wzmocni-flanke-po-ataku-rosji": {
+  "thesis": "Jeśli Rosja ponownie użyje siły przeciw Ukrainie, NATO jeszcze bardziej wzmocni wschodnią flankę.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W listopadzie 2021 r. Rosja gromadziła wojska przy granicy z Ukrainą. NATO od 2014 r. rozbudowywało obecność na wschodniej flance i ostrzegało Moskwę."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec listopada 2021 r. Rosja koncentrowała wojska przy Ukrainie. NATO ostrzegało i miało już grupy bojowe na flance."
+   }
+  ]
+ },
+ "sku-negocjacje-patriot-dopiero-w-2018": {
+  "thesis": "Negocjacje z Amerykanami o tym, jakie technologie systemu Patriot i za ile sprzedadzą Polsce, rozpoczną się dopiero w 2018 roku.",
+  "rundy": [
+   {
+    "prior": 0.35,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2017 r. podpisano memorandum w sprawie Patriotów; MON zapowiadał umowę do końca roku. Negocjacje o offsecie i konfiguracji dopiero miały ruszyć w pełni."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku lipca 2017, przy okazji wizyty prezydenta USA, ogłoszono memorandum w sprawie zakupu systemu Patriot. MON zapowiadał szybkie tempo, a warunki technologiczne i cena pozostawały otwarte."
+   }
+  ]
+ },
+ "sku-niepewna-redukcja-wojsk-usa-po-wygranej-bidena": {
+  "thesis": "W razie zwycięstwa J. Bidena w wyborach 2020 r. realizacja planu redukcji i relokacji wojsk USA w Europie nie jest pewna.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lipcu 2020 r. Pentagon ogłosił plan wycofania około 12 tys. żołnierzy z Niemiec. Plan krytykowali demokraci i część republikanów, a jego realizacja miała potrwać."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lipcu 2020 r. Pentagon ogłosił plan wycofania około 12 tys. żołnierzy z Niemiec. Krytykowali go demokraci i część republikanów."
+   }
+  ]
+ },
+ "sku-nieuchronny-kryzys-gospodarczy-po-pandemii": {
+  "thesis": "W związku z pandemią koronawirusa nieuchronnie nadejdzie kryzys gospodarczy.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2020 r. gospodarki były po lockdownach, a MFW i Komisja Europejska prognozowały głęboką recesję, także lekką w Polsce."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2020 gospodarki były częściowo zamrożone z powodu pandemii. MFW i Komisja Europejska prognozowały głęboką recesję, także w Polsce spadek PKB."
+   }
+  ]
+ },
+ "sku-obietnice-obamy-spelnione-czesciowo": {
+  "thesis": "Obietnice wyborcze Obamy zostaną zrealizowane tylko w pojedynczych sprawach, takich jak zamknięcie Guantanamo, a jego polityka globalna zbliży się do polityki Busha.",
+  "rundy": [
+   {
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "Obama rządził od stycznia 2009 r., nakazał zamknąć Guantanamo w ciągu roku i ogłosił harmonogram wyjścia z Iraku. Jednocześnie zwiększał siły w Afganistanie."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "niska",
+    "priorContext": "W czerwcu 2009 r. Obama zapowiedział zamknięcie Guantanamo, wycofanie z Iraku i nowe otwarcie z Rosją i światem muzułmańskim, a zarazem zwiększał siły w Afganistanie."
+   }
+  ]
+ },
+ "sku-osobne-dowodztwo-pierwszego-rzutu-nato": {
+  "thesis": "Przy wysunięciu sił osłonowych na wschód NATO najpewniej utworzy osobne dowództwo dla pierwszego rzutu na północno-wschodniej flance.",
+  "rundy": [
+   {
+    "prior": 0.35,
+    "priorConfidence": "niska",
+    "priorContext": "W lutym 2019 NATO miało na wschodniej flance batalionowe grupy bojowe, dowództwo korpusu w Szczecinie i dywizji w Elblągu. Proponowano dalsze wzmocnienia."
+   },
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "NATO miało w regionie batalionowe grupy bojowe i dowództwa wielonarodowe w Szczecinie i Elblągu. Dyskutowano o wzmocnieniu wschodniej flanki."
+   }
+  ]
+ },
+ "sku-patriot-poczatkiem-wymiany-obrony-powietrznej": {
+  "thesis": "Bateria Patriot, która wkrótce przybędzie do Polski, będzie tylko początkiem wymiany uzbrojenia obrony powietrznej, a Polska będzie ją utrzymywać z własnych pieniędzy.",
+  "rundy": [
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "W czerwcu 2009 r. Polska czekała na rotacyjną baterię Patriot na mocy porozumień z 2008 r. Trwały rozmowy o statusie wojsk USA, a obrona powietrzna wymagała modernizacji."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "Na mocy ustaleń z 2008 r. Polska miała gościć amerykańską baterię Patriot, a szczegóły statusu wojsk i kosztów wciąż negocjowano. Polska obrona przeciwlotnicza opierała się głównie na starym sprzęcie posowieckim."
+   }
+  ]
+ },
+ "sku-pierwsza-proba-rozejmu-sie-nie-powiedzie": {
+  "thesis": "Pierwsza próba porozumienia o rozejmie na Ukrainie się nie powiedzie, błyskawicznego zawieszenia broni nie będzie, a walki potrwają przy szerokim wsparciu Zachodu dla Ukrainy.",
+  "rundy": [
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "W lutym 2025 r. Trump rozmawiał z Putinem, a w Rijadzie spotkały się delegacje USA i Rosji. Stanowiska Moskwy i Kijowa były bardzo odległe, a relacje Trumpa z Zełenskim napięte."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "W lutym 2025 r. USA i Rosja spotkały się w Rijadzie, a Trump zapowiadał szybki pokój. Moskwa nie sygnalizowała ustępstw."
+   }
+  ]
+ },
+ "sku-polityka-usa-zalezna-od-wyborow-2020": {
+  "thesis": "Reelekcja Trumpa zwiększy prawdopodobieństwo jednostronnej polityki USA wobec sojuszników, a zwycięstwo Bidena – polityki wielostronnej.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trump krytykował sojuszników i wycofywał USA z porozumień, a Biden zapowiadał powrót do współpracy wielostronnej."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W czerwcu 2020 r. trwała kampania: Trump spierał się z sojusznikami, a Biden zapowiadał odbudowę sojuszy i powrót do porozumień wielostronnych."
+   }
+  ]
+ },
+ "sku-presja-usa-na-2-procent-bez-szans": {
+  "thesis": "Presja USA, by państwa europejskie, zwłaszcza Niemcy, wydawały na obronę co najmniej 2% PKB, nie ma już szans na dalszą realizację.",
+  "rundy": [
+   {
+    "prior": 0.1,
+    "priorConfidence": "wysoka",
+    "priorContext": "W czerwcu 2020 r. Trump zapowiedział redukcję wojsk w Niemczech, krytykując zbyt niskie wydatki obronne Berlina. Pandemia wywołała recesję, ale coraz więcej państw NATO zbliżało się do 2% PKB."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "W czerwcu 2020 USA zapowiadały redukcję wojsk w Niemczech, krytykując niskie wydatki obronne Berlina. Pandemia pogarszała budżety, a w NATO obowiązywał cel 2% PKB z terminem w 2024 roku."
+   }
+  ]
+ },
+ "sku-putin-wesprze-lukaszenke-przynajmniej-czasowo": {
+  "thesis": "Łukaszenka będzie mógł liczyć co najmniej na czasowe wsparcie polityczne i gospodarcze Putina oraz na zakamuflowaną pomoc rosyjskiego wojska i służb.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2020 r. na Białorusi trwały masowe protesty po wyborach. Putin zapowiedział pożyczkę 1,5 mld dolarów i rezerwę sił porządkowych."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po sierpniowych wyborach na Białorusi trwały masowe protesty. Kilka dni wcześniej Putin przyjął Łukaszenkę w Soczi i zapowiedział pożyczkę, a wcześniej mówił o przygotowanej rezerwie siłowej."
+   }
+  ]
+ },
+ "sku-redukcja-wydatkow-wojskowych-po-pandemii": {
+  "thesis": "Po pandemii nadchodzi okres redukcji nakładów wojskowych.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "Pandemia wywołała głęboką recesję i duże deficyty, a po kryzysie 2008 r. wiele państw cięło wydatki obronne. Jednocześnie rosła rywalizacja mocarstw."
+   },
+   {
+    "prior": 0.18,
+    "priorConfidence": "srednia",
+    "priorContext": "W połowie 2020 r. pandemia wywołała głęboką recesję i gwałtowny wzrost zadłużenia. Światowe wydatki wojskowe rosły w poprzednich latach, a napięcia między mocarstwami narastały."
+   }
+  ]
+ },
+ "sku-rosja-okazja-do-glebszej-integracji-bialorusi": {
+  "thesis": "Po stłumieniu protestów Rosja zyska okazję do pogłębienia integracji z Białorusią, w tym utworzenia na niej baz wojskowych.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Po sierpniowych wyborach 2020 r. Białoruś ogarnęły masowe protesty, a Zachód nie uznał wyniku. Łukaszenka zwrócił się o wsparcie do Rosji, choć wcześniej opierał się bazie lotniczej."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "We wrześniu 2020 r. trwały protesty, a Łukaszenka szukał wsparcia Putina. Wcześniej opierał się głębszej integracji i rosyjskiej bazie lotniczej."
+   }
+  ]
+ },
+ "sku-rosyjska-presja-zrodlem-zagrozen-dla-ue": {
+  "thesis": "W nadchodzących latach źródłem zagrożeń będą konfrontacyjna polityka Rosji, przedłużająca się neozimnowojenna relacja Zachód–Rosja i hybrydowa presja na państwa UE.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Od 2014 r. obowiązywały sankcje wobec Rosji, NATO wzmacniało wschodnią flankę, a porozumienia mińskie nie były wykonywane. Mówiono o nowej zimnej wojnie."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2016 r. obowiązywały sankcje za Ukrainę, trwała rosyjska operacja w Syrii, a w UE mówiono o zagrożeniach hybrydowych."
+   }
+  ]
+ },
+ "sku-rozmowa-prezydenta-o-zadaniach-armii": {
+  "thesis": "Głównym tematem piątkowej rozmowy prezydenta z ministrem obrony będą kierunki zadań sił zbrojnych na następny rok.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "W marcu 2017 r. trwały napięcia między prezydentem Dudą a ministrem Macierewiczem, m.in. o kadry w armii, nominacje generalskie i system dowodzenia."
+   },
+   {
+    "prior": 0.35,
+    "priorConfidence": "niska",
+    "priorContext": "W marcu 2017 między prezydentem a ministrem obrony narastały napięcia dotyczące kadr, informacji dla BBN i kształtu dowodzenia. Zapowiedziano ich spotkanie z udziałem szefa BBN."
+   }
+  ]
+ },
+ "sku-rozmowy-bez-zjednoczenia-korei": {
+  "thesis": "Obecny proces rozmów z Koreą Północną nie zakończy się zjednoczeniem Korei.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Dwa dni wcześniej przywódcy obu Korei spotkali się w Panmundżomie i zapowiedzieli prace nad pokojem i denuklearyzacją. Zapowiadano szczyt Trump–Kim."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec kwietnia 2018 r. przywódcy obu Korei spotkali się w Panmundżomie i zapowiedzieli pokój. Zjednoczenie pozostawało odległym hasłem."
+   }
+  ]
+ },
+ "sku-sluzba-kontraktowa-niezabezpieczona-do-2010": {
+  "thesis": "Polsce nie uda się do końca 2010 r. w pełni zrealizować planu przejścia na służbę kontraktową w armii.",
+  "rundy": [
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "W 2009 r. Polska zakończyła pobór i budowała armię zawodową, planując domknięcie reformy do końca 2010 r. Jednocześnie kryzys finansowy wymusił cięcia w budżecie MON."
+   },
+   {
+    "prior": 0.35,
+    "priorConfidence": "srednia",
+    "priorContext": "Rząd przyjął plan profesjonalizacji armii i zapowiedział koniec poboru w 2009 r. Kryzys finansowy przyniósł cięcia w budżecie obronnym."
+   }
+  ]
+ },
+ "sku-szczyt-ue-2016-bez-strategii-bezpieczenstwa": {
+  "thesis": "Na szczycie UE w czerwcu 2016 roku zapewne nie uda się jeszcze przyjąć europejskiej strategii bezpieczeństwa opartej na wspólnocie interesów narodowych.",
+  "rundy": [
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "Trwały prace nad nową globalną strategią UE, którą Federica Mogherini miała przedstawić na czerwcowym szczycie, tuż po referendum brytyjskim."
+   },
+   {
+    "prior": 0.8,
+    "priorConfidence": "niska",
+    "priorContext": "UE opracowywała nową globalną strategię, którą Federica Mogherini miała przedstawić na czerwcowym szczycie. Na 23 czerwca wyznaczano brytyjskie referendum, a państwa różniły się w ocenie zagrożeń."
+   }
+  ]
+ },
+ "sku-szczyt-ue-2016-rozstrzygnie-kluczowe-kwestie": {
+  "thesis": "Na szczytach NATO i Unii Europejskiej (czerwcowym) w 2016 r. będą rozstrzygane strategiczne, kluczowe dla Polski kwestie polityki obronnej obu tych filarów bezpieczeństwa.",
+  "rundy": [
+   {
+    "prior": 0.65,
+    "priorConfidence": "srednia",
+    "priorContext": "Na lipiec 2016 r. planowano szczyt NATO w Warszawie, a w czerwcu Rada Europejska miała zająć się nową strategią UE. Jednocześnie zbliżało się referendum brytyjskie."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "Na lipiec 2016 r. zapowiadano szczyt NATO w Warszawie poświęcony m.in. wschodniej flance. W czerwcu miała być przedstawiona globalna strategia UE, a Brytyjczycy szykowali się do referendum."
+   }
+  ]
+ },
+ "sku-turcja-bez-regionalnego-sojuszu-z-iranem": {
+  "thesis": "Jest bardzo mało prawdopodobne, by Turcja zbudowała regionalny sojusz z udziałem np. Iranu.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Turcja współpracowała z Rosją i Iranem w sprawie Syrii, ale popierała tam przeciwne strony. Stosunki z USA były napięte po zakupie S-400."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W październiku 2019 Turcja współpracowała z Rosją i Iranem w rozmowach o Syrii, ale o formalnym sojuszu z Teheranem nie było mowy."
+   }
+  ]
+ },
+ "sku-turcja-moze-wetowac-decyzje-nato": {
+  "thesis": "Jeśli Turcja pozostanie w NATO w pogłębiającym się konflikcie z innymi członkami, Sojusz będzie narażony na blokowanie przez nią najważniejszych decyzji.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "Relacje Turcji z częścią sojuszników były napięte z powodu zakupu rosyjskich systemów S-400 i sporów o Syrię. Decyzje w NATO wymagają jednomyślności, więc każde państwo może je wstrzymywać."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "wysoka",
+    "priorContext": "Decyzje NATO zapadają przez konsensus. Stosunki Turcji z USA i państwami europejskimi były napięte z powodu S-400, Syrii i Cypru."
+   }
+  ]
+ },
+ "sku-turcja-nie-odwroci-antyzachodniego-kursu": {
+  "thesis": "Turcja raczej nie odwróci swojego antyzachodniego i prorosyjskiego kursu w bliższej i średniej perspektywie.",
+  "rundy": [
+   {
+    "prior": 0.7,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2019 r. Turcja kupiła S-400 i spierała się z USA. Następne wybory przewidywano na 2023 r."
+   },
+   {
+    "prior": 0.7,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2019 r. Turcja kupiła rosyjskie S-400 i spierała się z USA. Kolejne wybory przewidywano na 2023 r."
+   }
+  ]
+ },
+ "sku-turcja-nie-przejdzie-do-sojuszu-z-rosja": {
+  "thesis": "Jest bardzo mało prawdopodobne, by Turcja gwałtownie przeszła z NATO na pozycję otwartego, sprzymierzonego z Rosją przeciwnika Sojuszu.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Mimo sporu o S-400 i operacji w Syrii Turcja pozostawała w NATO i nie zapowiadała sojuszu wojskowego z Rosją."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Turcja kupiła rosyjskie S-400 i spierała się z USA o Syrię. Pozostawała jednak członkiem NATO, a z Rosją dzieliły ją interesy m.in. w Syrii."
+   }
+  ]
+ },
+ "sku-turcja-wyjdzie-ze-struktur-wojskowych-nato": {
+  "thesis": "Dość prawdopodobne jest, że Turcja wystąpi ze struktur wojskowych NATO, pozostając jego członkiem politycznym.",
+  "rundy": [
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2019 r. Turcja odebrała S-400 i została usunięta z programu F-35, ale nie zapowiadała opuszczenia struktur wojskowych NATO."
+   },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "Turcja odebrała rosyjskie systemy S-400 i spierała się z USA o Syrię. Uczestniczyła jednak w strukturach dowodzenia NATO i nie zapowiadała ich opuszczenia."
+   }
+  ]
+ },
+ "sku-uderzenie-usa-na-iran-8-stycznia": {
+  "thesis": "Jeszcze 8 stycznia 2020 r. USA najprawdopodobniej uderzą w wybrane obiekty wojskowe Iranu.",
+  "rundy": [
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "8 stycznia 2020 r. nad ranem Iran ostrzelał rakietami bazy z żołnierzami USA w Iraku w odwecie za zabicie Sulejmaniego. Pierwsze informacje mówiły o braku ofiar amerykańskich, czekano na oświadczenie Trumpa."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "wysoka",
+    "priorContext": "W nocy z 7 na 8 stycznia Iran ostrzelał rakietami bazy w Iraku w odwecie za zabicie Sulejmaniego. Trump napisał, że wszystko jest w porządku, i zapowiedział oświadczenie."
+   }
+  ]
+ },
+ "sku-usa-nie-wyjda-z-nato-sojusz-przetrwa": {
+  "thesis": "Zupełne wycofanie się USA z NATO i upadek Sojuszu są mało realne.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Administracja Trumpa rozpoczęła rozmowy z Rosją ponad głowami Europy, co wywołało obawy o przyszłość Sojuszu. Ustawa z 2023 r. utrudniała prezydentowi wyjście z NATO."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lutym 2025 r. nowa administracja zaskoczyła Europę rozmowami z Rosją. Ustawa z 2023 r. wymagała zgody Kongresu na wystąpienie z NATO."
+   }
+  ]
+ },
+ "sku-w-pelni-zawodowa-armia-od-jesieni-2009": {
+  "thesis": "Od jesieni 2009 r. polska armia będzie się składać wyłącznie z żołnierzy kontraktowych i zawodowych.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rząd ogłosił program profesjonalizacji armii, a ostatni pobór przeprowadzono pod koniec 2008 r. Trwało zwalnianie ostatnich żołnierzy służby zasadniczej."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Ostatni pobór przeprowadzono pod koniec 2008 r. Rząd zapowiadał armię zawodową od 2009 r."
+   }
+  ]
+ },
+ "sku-wydatki-obronne-polski-moga-nie-osiagnac-celu": {
+  "thesis": "Zapisane w strategii zwiększenie polskich wydatków obronnych do 2,5% PKB do 2024 roku jest bardzo wątpliwe do zrealizowania.",
+  "rundy": [
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "W maju 2020 r. Polska wydawała na obronę około 2% PKB, a nowa Strategia Bezpieczeństwa Narodowego zapisała przyspieszenie dojścia do 2,5% na 2024 r. Pandemia rodziła obawy o stan finansów publicznych."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2020 r. Polska wydawała na obronę około 2% PKB, a ustawa przewidywała 2,5% do 2030 r. Nowa strategia przyspieszała ten cel na 2024 r., w chwili pandemicznej recesji."
+   }
+  ]
+ },
+ "sku-wyjscie-turcji-z-nato-bardziej-prawdopodobne": {
+  "thesis": "W dłuższej perspektywie całkowite wyjście Turcji z NATO jest bardziej prawdopodobne niż jej powrót do roli zaangażowanego członka.",
+  "rundy": [
+   {
+    "prior": 0.07,
+    "priorConfidence": "srednia",
+    "priorContext": "W październiku 2019 r. Turcja po zakupie rosyjskich S-400 rozpoczynała ofensywę w północnej Syrii, co wywołało ostry spór z sojusznikami. Nie zapowiadała wyjścia z NATO."
+   },
+   {
+    "prior": 0.07,
+    "priorConfidence": "srednia",
+    "priorContext": "W październiku 2019 relacje Turcji z USA i partnerami były napięte po zakupie rosyjskich S-400 i przed operacją w północnej Syrii. Wyjścia Turcji z NATO Ankara nie zapowiadała."
+   }
+  ]
+ },
+ "sku-zachod-neutralny-po-stlumieniu-protestow": {
+  "thesis": "Po siłowym stłumieniu protestów na Białorusi Zachód prawdopodobnie pozostanie neutralny, najwyżej prowadząc dodatkowe manewry w Polsce i państwach bałtyckich.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "Po sierpniowych wyborach trwały masowe protesty i represje. UE nie uznała wyniku i pracowała nad listą sankcyjną, a o interwencji wojskowej nie było mowy."
+   },
+   {
+    "prior": 0.08,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2020 r. UE nie uznawała wyniku wyborów za wiarygodny i przygotowywała sankcje, a Parlament Europejski wzywał do ich przyjęcia. O interwencji zbrojnej nikt nie mówił."
+   }
+  ]
+ },
+ "sku-zerwanie-traktatu-inf-2019": {
+  "thesis": "W 2019 r. prawdopodobnie dojdzie do zerwania traktatu INF między USA i Rosją.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W październiku 2018 r. Trump zapowiedział wyjście z INF, a w grudniu Pompeo dał Rosji 60 dni na powrót do przestrzegania traktatu. Rosja zaprzeczała naruszeniom."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W październiku 2018 r. Trump zapowiedział wyjście z INF, a w grudniu Pompeo dał Rosji 60 dni na powrót do jego przestrzegania."
+   }
+  ]
+ },
+ "sku-zimna-wojna-hybrydowa-bez-zmiany-kursu": {
+  "thesis": "Jeśli Rosja nie zmieni szybko i wyraźnie kursu politycznego, hybrydowa zimna wojna między Rosją i Zachodem będzie trwać.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2018 r. relacje Rosji z Zachodem były bardzo złe: sankcje, sprawa Skripala, incydent kerczeński. Nie widać było przełomu."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2018, po sprawie Skripala i incydencie w Cieśninie Kerczeńskiej, relacje Rosji z Zachodem były bardzo złe. Sankcje przedłużano."
+   }
+  ]
+ },
+ "sku-zmniejszenie-sankcji-wobec-korei-polnocnej": {
+  "thesis": "W wyniku ofensywy dyplomatycznej Korei Północnej międzynarodowe sankcje gospodarcze wobec niej zostaną zmniejszone.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "W kwietniu 2018 r. przywódcy obu Korei się spotkali, a szczyt Trump–Kim był planowany na czerwiec. Waszyngton zapowiadał utrzymanie sankcji do czasu rozbrojenia atomowego."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2018 r. szczyt Trump–Kim był odwołany i ponownie przywrócony do planów. Waszyngton zapowiadał utrzymanie sankcji do czasu denuklearyzacji."
+   }
+  ]
  }
 }

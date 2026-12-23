@@ -1,0 +1,856 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-23",
+ "kontrola": [
+  {
+   "id": "kw-td-orzeczenie-tsue-a-przesyl-nord-stream",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "bgv-tajlandia-demonstracje-po-blokadzie-premiera": {
+   "person": "bogdan-goralczyk",
+   "thesis": "W Tajlandii po zablokowaniu kandydata zwycięskiej partii na premiera będą kolejne demonstracje, a spokoju raczej nie będzie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po zablokowaniu Pity setki osób demonstrowały 19 i 23 lipca 2023 r., a w sierpniu protestowano przeciw koalicji Pheu Thai z partiami popierającymi wojsko.",
+   "outcomeDate": "2023-08",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Protests in Thailand as rivals derail Pita’s PM bid",
+     "url": "https://www.aljazeera.com/news/2023/7/19/protests-in-thailand-as-rivals-derail-pitas-pm-bid"
+    },
+    {
+     "title": "Thai protesters show support for Pita after PM bid blocked",
+     "url": "https://thestar.com.my/news/world/2023/07/23/thai-protesters-show-support-for-pita-after-pm-bid-blocked"
+    },
+    {
+     "title": "Protests against Pheu Thai shine light on ‘broken’ election promise",
+     "url": "https://www.nationthailand.com/thailand/politics/40030158"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W połowie lipca 2023 r. po pierwszych protestach powszechnie spodziewano się dalszych demonstracji zwolenników Move Forward.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po zablokowaniu Pity setki jego zwolenników demonstrowały w Bangkoku.",
+      "data": "2023-07-19",
+      "url": "https://www.aljazeera.com/news/2023/7/19/protests-in-thailand-as-rivals-derail-pitas-pm-bid",
+      "title": "Protests in Thailand as rivals derail Pita’s PM bid"
+     },
+     {
+      "fakt": "23 lipca setki prodemokratycznych demonstrantów zebrały się w Bangkoku na znak poparcia dla Pity.",
+      "data": "2023-07-23",
+      "url": "https://thestar.com.my/news/world/2023/07/23/thai-protesters-show-support-for-pita-after-pm-bid-blocked",
+      "title": "Thai protesters show support for Pita after PM bid blocked"
+     },
+     {
+      "fakt": "W sierpniu protestowano pod siedzibą Pheu Thai przeciw koalicji z partiami popierającymi wojsko, a na 14 sierpnia zapowiedziano kolejny wiec.",
+      "data": "2023-08-12",
+      "url": "https://www.nationthailand.com/thailand/politics/40030158",
+      "title": "Protests against Pheu Thai shine light on ‘broken’ election promise"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał oburzenie po głosowaniu i zapowiedzi studentów; protesty rzeczywiście nastąpiły."
+    }
+   }
+  },
+  "bgv-rosja-zapleczem-surowcowym-chin-za-putina": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Dopóki Putin rządzi na Kremlu, Rosja będzie coraz bardziej dostawcą surowców i zapleczem surowcowym Chin.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Udział Chin w rosyjskim eksporcie wzrósł z około 16% przed 2022 r. do około 30% w 2025 r. W 2024 r. ropa, węgiel i gaz stanowiły dwie trzecie rosyjskiej sprzedaży do Chin, a dostawy ropy urosły z niespełna 80 mln ton w 2021 r. do 108,5 mln ton. Putin nadal rządzi, więc okres, o którym mówi prognoza, trwa.",
+   "outcomeDate": "2025",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Russia is shifting its foreign trade massively towards China",
+     "url": "https://wiiw.ac.at/russia-is-shifting-its-foreign-trade-massively-towards-china-n-695.html"
+    },
+    {
+     "title": "Closing ranks: Russia-China energy cooperation amid escalating confrontation with the West",
+     "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-12-12/closing-ranks-russia-china-energy-cooperation-amid-escalating"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W styczniu 2022 r. Chiny były już największym partnerem handlowym Rosji, a surowce dominowały w jej eksporcie do nich; powszechnie spodziewano się dalszego zacieśniania tej zależności.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Udział Chin w rosyjskim eksporcie wzrósł z około 16% przed wojną do około 30%.",
+      "data": "2025-10-02",
+      "url": "https://wiiw.ac.at/russia-is-shifting-its-foreign-trade-massively-towards-china-n-695.html",
+      "title": "Russia is shifting its foreign trade massively towards China"
+     },
+     {
+      "fakt": "W 2024 r. ropa, węgiel kamienny i gaz to dwie trzecie rosyjskiego eksportu do Chin (85 mld USD); dostawy ropy wzrosły z niespełna 80 mln t w 2021 r. do 108,5 mln t w 2024 r.",
+      "data": "2025-12-12",
+      "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2025-12-12/closing-ranks-russia-china-energy-cooperation-amid-escalating",
+      "title": "Closing ranks: Russia-China energy cooperation amid escalating confrontation with the West"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bgv-sri-lanka-kryzys-nie-bez-pomocy": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Kryzys na Sri Lance raczej nie zostanie rozwiązany wyłącznie siłami wewnętrznymi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Sri Lanka potrzebowała pomocy z zewnątrz: 20 marca 2023 r. MFW zatwierdził program na 2,9 mld USD, a warunkiem było porozumienie z Chinami o restrukturyzacji długu.",
+   "outcomeDate": "2023-03-20",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "IMF approves Sri Lanka’s $2.9bn bailout",
+     "url": "https://www.aljazeera.com/news/2023/3/20/imf-approves-sri-lankas-2-9bn-bailout"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lipcu 2022 r. Sri Lanka była już niewypłacalna, korzystała z kredytów z Indii i prowadziła rozmowy z MFW.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "MFW zatwierdził dla Sri Lanki czteroletni program pomocy na 2,9 mld USD; ostateczna zgoda wymagała porozumienia z Chinami, największym dwustronnym wierzycielem, o restrukturyzacji długu.",
+      "data": "2023-03-20",
+      "url": "https://www.aljazeera.com/news/2023/3/20/imf-approves-sri-lankas-2-9bn-bailout",
+      "title": "IMF approves Sri Lanka’s $2.9bn bailout"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał skalę problemów gospodarczych i niechęć do brania władzy; kraj rzeczywiście nie obył się bez zewnętrznego finansowania."
+    }
+   }
+  },
+  "bgv-usa-chiny-pogorszenie-po-wizycie-pelosi": {
+   "person": "bogdan-goralczyk",
+   "thesis": "W stosunkach USA–Chiny po wizycie Pelosi należy spodziewać się raczej pogorszenia niż poprawy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po wizycie relacje dalej się psuły; w lutym 2023 r. po incydencie z chińskim balonem odwołano wizytę Blinkena w Pekinie.",
+   "outcomeDate": "2023-02-04",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China tries to minimize impact of suspected spy balloon after Blinken cancels visit",
+     "url": "https://www.pbs.org/newshour/politics/china-tries-to-minimize-impact-of-suspected-spy-balloon-after-blinken-cancels-visit"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku sierpnia 2022 r. Chiny rozpoczynały duże manewry wokół Tajwanu i zapowiadały retorsje.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wykryciu chińskiego balonu nad USA odwołano wizytę Blinkena w Pekinie.",
+      "data": "2023-02-04",
+      "url": "https://www.pbs.org/newshour/politics/china-tries-to-minimize-impact-of-suspected-spy-balloon-after-blinken-cancels-visit",
+      "title": "China tries to minimize impact of suspected spy balloon after Blinken cancels visit"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał reakcję Pekinu na wizytę i narastające od lat spory; napięcia rzeczywiście rosły."
+    }
+   }
+  },
+  "bgv-usa-chiny-rozmowy-zamiast-decouplingu": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Zamiast rozwodu (decouplingu) USA i Chin będą dalsze rozmowy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rozmowy trwały, a w maju 2026 r. Trump odwiedził Pekin i spotkał się z Xi Jinpingiem. Do zerwania stosunków nie doszło, choć handel mocno się skurczył: import towarów z Chin do USA w 2025 r. spadł o 29,9%, do ok. 308,7 mld dolarów.",
+   "outcomeDate": "2026-05-15",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Trump and Xi move towards business-first relationship after Beijing summit",
+     "url": "https://www.aljazeera.com/news/2026/5/15/trump-and-xi-move-towards-business-first-relationship-after-beijing-summit"
+    },
+    {
+     "title": "The People's Republic of China | United States Trade Representative",
+     "url": "https://ustr.gov/countries-regions/China-mongolia-taiwan/peoples-republic-China"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2022 r. Biden i Xi spotkali się na Bali i zapowiedzieli wznowienie kanałów rozmów, a jednocześnie USA zaostrzyły kontrole eksportu chipów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W maju 2026 r. Trump i Xi rozmawiali w Pekinie o współpracy gospodarczej i przedłużeniu rozejmu handlowego.",
+      "data": "2026-05-15",
+      "url": "https://www.aljazeera.com/news/2026/5/15/trump-and-xi-move-towards-business-first-relationship-after-beijing-summit",
+      "title": "Trump and Xi move towards business-first relationship after Beijing summit"
+     },
+     {
+      "fakt": "Import towarów z Chin do USA w 2025 r. wyniósł ok. 308,7 mld dolarów, o 29,9% mniej niż w 2024 r.",
+      "data": "2025",
+      "url": "https://ustr.gov/countries-regions/China-mongolia-taiwan/peoples-republic-China",
+      "title": "The People's Republic of China | United States Trade Representative"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bgv-kolejne-zderzenia-usa-chiny-z-dialogiem": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Będą kolejne zderzenia USA i Chin, m.in. wokół Tajwanu i Morza Południowochińskiego, a rywalizacja i spory pozostaną, choć z domieszką dialogu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Spory wracały: w lutym 2023 r. po incydencie z balonem odwołano wizytę szefa dyplomacji USA, a w grudniu 2025 r. po sprzedaży broni Tajwanowi Chiny ćwiczyły wokół wyspy i nałożyły sankcje na firmy z USA.",
+   "outcomeDate": "2025-12-30",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China tries to minimize impact of suspected spy balloon after Blinken cancels visit",
+     "url": "https://www.pbs.org/newshour/politics/china-tries-to-minimize-impact-of-suspected-spy-balloon-after-blinken-cancels-visit"
+    },
+    {
+     "title": "China unleashes live-fire show of force near Taiwan on second day of military drills",
+     "url": "https://www.pbs.org/newshour/world/china-unleashes-live-fire-show-of-force-near-taiwan-on-second-day-of-military-drills"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2022 r., po spotkaniu na Bali, powszechnie spodziewano się dalszej rywalizacji mimo wznowienia rozmów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wykryciu chińskiego balonu nad USA odwołano wizytę Blinkena w Pekinie.",
+      "data": "2023-02-04",
+      "url": "https://www.pbs.org/newshour/politics/china-tries-to-minimize-impact-of-suspected-spy-balloon-after-blinken-cancels-visit",
+      "title": "China tries to minimize impact of suspected spy balloon after Blinken cancels visit"
+     },
+     {
+      "fakt": "Chiny prowadziły wokół Tajwanu duże ćwiczenia z ostrym strzelaniem po amerykańskiej sprzedaży broni za ponad 10 mld USD i sankcjach na 20 firm zbrojeniowych z USA.",
+      "data": "2025-12-30",
+      "url": "https://www.pbs.org/newshour/world/china-unleashes-live-fire-show-of-force-near-taiwan-on-second-day-of-military-drills",
+      "title": "China unleashes live-fire show of force near Taiwan on second day of military drills"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał obszerny protokół rozbieżności; spory rzeczywiście się utrzymały."
+    }
+   }
+  },
+  "bgv-protesty-w-chinach-bez-glebokiej-zmiany": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Protesty w Chinach z listopada 2022 r. nie przerodzą się w rewolucję ani, przynajmniej na tym etapie, w falę demokratyzacji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Protesty stłumiono zatrzymaniami i inwigilacją, a władze ustąpiły tylko w sprawie obostrzeń covidowych; rewolucji ani demokratyzacji nie było.",
+   "outcomeDate": "2022-12",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "‘They Took My Phone and Asked for My Passwords.’ Detained Zero-COVID Protesters in China Share Their Stories",
+     "url": "https://time.com/6240747/shanghai-china-protests-zero-covid-fear"
+    },
+    {
+     "title": "China: pandemic protests force a rare retreat",
+     "url": "https://lens.civicus.org/china-pandemic-protests-force-a-rare-retreat/"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec listopada 2022 r. obalenie lub głęboką zmianę władzy KPCh uważano za skrajnie mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po rozpędzeniu protestów mieszkańcy Szanghaju bali się wracać na ulice, a władze zaczęły demontować części polityki zero-COVID.",
+      "data": "2022-12-14",
+      "url": "https://time.com/6240747/shanghai-china-protests-zero-covid-fear",
+      "title": "‘They Took My Phone and Asked for My Passwords.’ Detained Zero-COVID Protesters in China Share Their Stories"
+     },
+     {
+      "fakt": "Władze odpowiedziały na protesty szerokimi zatrzymaniami i namierzaniem uczestników oraz poluzowaniem lockdownów (wytyczne z 7 grudnia).",
+      "data": "2022-12-09",
+      "url": "https://lens.civicus.org/china-pandemic-protests-force-a-rare-retreat/",
+      "title": "China: pandemic protests force a rare retreat"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał doświadczenie 1989 r. oraz taktykę dokumentowania i stopniowego neutralizowania protestujących; tak władze postąpiły."
+    }
+   }
+  },
+  "bgv-wladze-chin-sprobuja-spacyfikowac-protesty": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Chińskie władze będą raczej próbowały spacyfikować protesty.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Władze rozmieściły w miastach setki policjantów, kontrolowały dokumenty i telefony, zatrzymywały ludzi i zapowiedziały rozprawę z „wrogimi siłami”. Fala protestów wygasła.",
+   "outcomeDate": "2022-11-30",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China threatens crackdown on ‘hostile forces’ as COVID protests continue",
+     "url": "https://www.pbs.org/newshour/world/china-threatens-crackdown-on-hostile-forces-as-covid-protests-continue"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "30 listopada 2022 r. trwały już zatrzymania w Szanghaju i wzmożona obecność policji; powszechnie spodziewano się tłumienia protestów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 listopada 2022 r. setki policjantów obsadziły ulice, sprawdzano dokumenty i telefony, a partyjna komisja ds. prawa zapowiedziała rozprawę z „wrogimi siłami”.",
+      "data": "2022-11-30",
+      "url": "https://www.pbs.org/newshour/world/china-threatens-crackdown-on-hostile-forces-as-covid-protests-continue",
+      "title": "China threatens crackdown on ‘hostile forces’ as COVID protests continue"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bgv-policja-chin-uderzy-gdy-ruch-sie-wypala": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Chińska policja na razie głównie obserwuje i dokumentuje protesty, a uderzy w uczestników, gdy ruch zacznie się wypalać.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Interwencje i pierwsze aresztowania były już podczas protestów, ale po ich wygaśnięciu policja namierzała uczestników; w Pekinie ciche zatrzymania zaczęły się od 18 grudnia 2022 r. i objęły co najmniej 40 osób.",
+   "outcomeDate": "2022-12-18",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Dozens of young people detained over November’s 'white paper' protests",
+     "url": "https://rfa.org/english/news/china/whitepaper-protesters-detained-01182023165523.html"
+    },
+    {
+     "title": "China: pandemic protests force a rare retreat",
+     "url": "https://lens.civicus.org/china-pandemic-protests-force-a-rare-retreat/"
+    },
+    {
+     "title": "‘They Took My Phone and Asked for My Passwords.’ Detained Zero-COVID Protesters in China Share Their Stories",
+     "url": "https://time.com/6240747/shanghai-china-protests-zero-covid-fear"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec listopada 2022 r. policja już obstawiła miejsca protestów i zatrzymała część osób; oczekiwano dalszych represji opartych na monitoringu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Uczestników protestu w Pekinie z 27 listopada policja zaczęła po cichu wyłapywać od 18 grudnia 2022 r.; co najmniej 40 osób uznano za zatrzymane.",
+      "data": "2023-01-18",
+      "url": "https://rfa.org/english/news/china/whitepaper-protesters-detained-01182023165523.html",
+      "title": "Dozens of young people detained over November’s 'white paper' protests"
+     },
+     {
+      "fakt": "Po protestach z końca listopada policja prowadziła zatrzymania i namierzała uczestników; wytyczne z 7 grudnia nakazały zakończyć szerokie lockdowny.",
+      "data": "2022-12-09",
+      "url": "https://lens.civicus.org/china-pandemic-protests-force-a-rare-retreat/",
+      "title": "China: pandemic protests force a rare retreat"
+     },
+     {
+      "fakt": "Policja rozpędziła czuwanie w Szanghaju, bijąc i aresztując ludzi; potem mieszkańcy bali się znów wyjść na ulice, a rząd zaczął demontować części polityki zero-COVID.",
+      "data": "2022-12-14",
+      "url": "https://time.com/6240747/shanghai-china-protests-zero-covid-fear",
+      "title": "‘They Took My Phone and Asked for My Passwords.’ Detained Zero-COVID Protesters in China Share Their Stories"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał zbieranie nagrań i informacji o uczestnikach; policja później namierzała ich i zatrzymywała."
+    }
+   }
+  },
+  "bgv-xi-nie-ulegnie-protestujacym": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Xi Jinping raczej nie ulegnie protestującym i się nie cofnie.",
+   "outcome": "chybiona",
+   "outcomeNote": "Choć protesty stłumiono, władze w ciągu około tygodnia wycofały się z twardej polityki covidowej: 7 grudnia 2022 r. nakazały zakończyć szerokie lockdowny i dopuściły domową kwarantannę. Xi zachował władzę, a uczestników ścigano.",
+   "outcomeDate": "2022-12-07",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China: pandemic protests force a rare retreat",
+     "url": "https://lens.civicus.org/china-pandemic-protests-force-a-rare-retreat/"
+    },
+    {
+     "title": "‘They Took My Phone and Asked for My Passwords.’ Detained Zero-COVID Protesters in China Share Their Stories",
+     "url": "https://time.com/6240747/shanghai-china-protests-zero-covid-fear"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "30 listopada 2022 r. zakażenia były rekordowe, władze zapowiadały rozprawę z „wrogimi siłami”, a szybkiego porzucenia polityki zero-COVID mało kto się spodziewał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po protestach z końca listopada policja prowadziła zatrzymania i namierzała uczestników; wytyczne z 7 grudnia nakazały zakończyć szerokie lockdowny.",
+      "data": "2022-12-09",
+      "url": "https://lens.civicus.org/china-pandemic-protests-force-a-rare-retreat/",
+      "title": "China: pandemic protests force a rare retreat"
+     },
+     {
+      "fakt": "Policja rozpędziła czuwanie w Szanghaju, bijąc i aresztując ludzi; potem mieszkańcy bali się znów wyjść na ulice, a rząd zaczął demontować części polityki zero-COVID.",
+      "data": "2022-12-14",
+      "url": "https://time.com/6240747/shanghai-china-protests-zero-covid-fear",
+      "title": "‘They Took My Phone and Asked for My Passwords.’ Detained Zero-COVID Protesters in China Share Their Stories"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał, że cofnięcie oznaczałoby utratę twarzy tuż po wzmocnieniu pozycji Xi; władze mimo to poluzowały politykę."
+    }
+   }
+  },
+  "bgv-zmiana-zero-covid-nie-pod-naciskiem": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Chiny będą musiały zmienić politykę zero-covid, ale zrobią to nie od razu, lecz stopniowo w ciągu roku, i nie pod naciskiem demonstrantów.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Politykę zero-covid rzeczywiście porzucono, ale nie stopniowo w ciągu roku: protesty wybuchły 25 listopada 2022 r., a już 7 grudnia władze ogłosiły ogólnokrajowe poluzowanie. Rząd nie przyznał, że ustępuje demonstrantom, jednak zmiana przyszła kilkanaście dni po protestach.",
+   "outcomeDate": "2022-12-07",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China rolls back some anti-COVID measures following protests",
+     "url": "https://www.pbs.org/newshour/world/china-rolls-back-some-anti-covid-measures-following-protests"
+    },
+    {
+     "title": "Did China's Street Protests End Harsh COVID Policies?",
+     "url": "https://www.cfr.org/blog/did-chinas-street-protests-end-harsh-covid-policies"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "srednia",
+   "priorContext": "30 listopada 2022 r., tuż po protestach, władze zapowiadały rozprawę z „wrogimi siłami”, a powszechnie spodziewano się, że Chiny będą wychodzić z zero-covid powoli, przez większą część 2023 r., bez otwartego ustępowania ulicy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "7 grudnia 2022 r., po protestach trwających od 25 listopada, władze Chin pozwoliły na izolację domową przy łagodnym przebiegu, zniosły wymóg kodu zdrowia w większości miejsc i zawęziły lockdowny.",
+      "data": "2022-12-07",
+      "url": "https://www.pbs.org/newshour/world/china-rolls-back-some-anti-covid-measures-following-protests",
+      "title": "China rolls back some anti-COVID measures following protests"
+     },
+     {
+      "fakt": "Kilka dni po wybuchu protestów Xi Jinping w rozmowie z Charles'em Michelem przyznał, że w społeczeństwie jest frustracja polityką zero-covid, a potem nastąpił nagły zwrot w tej polityce.",
+      "data": "2022-12-14",
+      "url": "https://www.cfr.org/blog/did-chinas-street-protests-end-harsh-covid-policies",
+      "title": "Did China's Street Protests End Harsh COVID Policies?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał koszty gospodarcze, które rzeczywiście ciążyły, ale protesty prawdopodobnie też przyspieszyły decyzję, a obawa przed utratą twarzy jej nie opóźniła."
+    }
+   }
+  },
+  "bgv-pekin-uzna-spotkanie-z-mccarthym-za-rangowanie": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Pekin potraktuje rozmowę prezydent Tajwanu z McCarthym jako kolejną próbę podnoszenia rangi tajwańskich partnerów i będzie jej przeciwny.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po spotkaniu 5 kwietnia 2023 r. MSZ Chin zapowiedziało zdecydowane działania w obronie suwerenności i ostrzegło USA przed dalszym krokiem w złą stronę, a w Cieśninie Tajwańskiej ruszyły chińskie działania morskie.",
+   "outcomeDate": "2023-04-06",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China denounces U.S.-Taiwan meeting, vows ‘forceful measures’",
+     "url": "https://www.pbs.org/newshour/world/china-denounces-u-s-taiwan-meeting-vows-forceful-measures"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec marca 2023 r. Pekin otwarcie ostrzegał przed spotkaniem Tsai z McCarthym, mając za sobą ostrą reakcję na wizytę Pelosi w 2022 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Chiński MSZ potępił spotkanie Tsai–McCarthy, zapowiedział „zdecydowane i mocne środki” i ostrzegł USA przed dalszym brnięciem w niebezpiecznym kierunku.",
+      "data": "2023-04-06",
+      "url": "https://www.pbs.org/newshour/world/china-denounces-u-s-taiwan-meeting-vows-forceful-measures",
+      "title": "China denounces U.S.-Taiwan meeting, vows ‘forceful measures’"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że kontakt na tak wysokim szczeblu jest sprzeczny z traktowaniem Tajwanu przez Pekin jako sprawy wewnętrznej, co potwierdziła treść chińskiego protestu."
+    }
+   }
+  },
+  "bgv-pokojowe-zjednoczenie-z-tajwanem-da-prymat": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Pokojowe połączenie Tajwanu z Chinami uczyniłoby z Chin „numer jeden” w światowej gospodarce i handlu, a nawet w wysokich technologiach.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź dotyczy sytuacji po pokojowym połączeniu Tajwanu z Chinami. Do grudnia 2026 r. do tego nie doszło: Tajwan ma własne władze, które odrzucają roszczenia Pekinu, więc skutku nie da się sprawdzić.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+     "url": "https://aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains"
+    },
+    {
+     "title": "Taiwan expects even greater Chinese pressure in Xi Jinping's fourth term - The Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261207/taiwan-expects-even-greater-chinese-pressure-in-xi-jinpings-fourth-term"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pod koniec listopada 2026 r. Chiny zapowiadały dalsze dążenie do „zjednoczenia”, a samorządny Tajwan odrzuca roszczenia Pekinu do zwierzchnictwa.",
+      "data": "2026-11-29",
+      "url": "https://aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains",
+      "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains"
+     },
+     {
+      "fakt": "7 grudnia 2026 r. szef tajwańskiej rady ds. Chin kontynentalnych oświadczył, że Tajwan nie zrezygnuje z suwerenności i demokratycznych wartości.",
+      "data": "2026-12-07",
+      "url": "https://www.koreatimes.co.kr/world/20261207/taiwan-expects-even-greater-chinese-pressure-in-xi-jinpings-fourth-term",
+      "title": "Taiwan expects even greater Chinese pressure in Xi Jinping's fourth term - The Korea Times"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bgv-rozedrganie-w-chinach-nie-potrwa-dlugo": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Stan społecznego rozedrgania w Chinach (masowe protesty) nie potrwa długo.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Protesty z końca listopada 2022 r. szybko wygasły pod naciskiem policji, a 7 grudnia władze nakazały zakończyć szerokie lockdowny.",
+   "outcomeDate": "2022-12",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "‘They Took My Phone and Asked for My Passwords.’ Detained Zero-COVID Protesters in China Share Their Stories",
+     "url": "https://time.com/6240747/shanghai-china-protests-zero-covid-fear"
+    },
+    {
+     "title": "China: pandemic protests force a rare retreat",
+     "url": "https://lens.civicus.org/china-pandemic-protests-force-a-rare-retreat/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec listopada 2022 r. protesty objęły wiele miast, lecz powszechnie spodziewano się ich szybkiego stłumienia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Policja rozpędziła czuwanie w Szanghaju, bijąc i aresztując ludzi; potem mieszkańcy bali się znów wyjść na ulice, a rząd zaczął demontować części polityki zero-COVID.",
+      "data": "2022-12-14",
+      "url": "https://time.com/6240747/shanghai-china-protests-zero-covid-fear",
+      "title": "‘They Took My Phone and Asked for My Passwords.’ Detained Zero-COVID Protesters in China Share Their Stories"
+     },
+     {
+      "fakt": "Po protestach z końca listopada policja prowadziła zatrzymania i namierzała uczestników; wytyczne z 7 grudnia nakazały zakończyć szerokie lockdowny.",
+      "data": "2022-12-09",
+      "url": "https://lens.civicus.org/china-pandemic-protests-force-a-rare-retreat/",
+      "title": "China: pandemic protests force a rare retreat"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor powołał się na naturę autorytaryzmu; do wygaszenia przyczyniły się represje, ale też ustępstwa w polityce covidowej."
+    }
+   }
+  },
+  "bgv-wladze-zneutralizuja-protesty-tysiecy": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Jeśli w Chinach będą protestować tysiące, a nie miliony, władze stopniowo je zneutralizują.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Protesty z końca listopada 2022 r. objęły tysiące osób i wygasły w ciągu kilku dni przy silnej obecności policji, a dziesiątki uczestników zatrzymano. Jednocześnie na początku grudnia władze zniosły większość restrykcji covidowych.",
+   "outcomeDate": "2022-12",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China: Free 'White Paper' Protesters",
+     "url": "https://www.hrw.org/news/2023/01/26/china-free-white-paper-protesters"
+    },
+    {
+     "title": "Rights group says several Chinese 'white paper' protestors still in detention",
+     "url": "https://www.yahoo.com/news/rights-group-says-several-chinese-082724435.html"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pod koniec listopada 2022 r. policja masowo obstawiała miejsca protestów i niewielu obserwatorów spodziewało się, że ruch przerodzi się w milionowe wystąpienia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W listopadzie 2022 r. tysiące ludzi protestowały m.in. w Szanghaju, Pekinie, Chengdu i Wuhanie; potem władze zatrzymywały lub nękały dziesiątki uczestników.",
+      "data": "2023-01-26",
+      "url": "https://www.hrw.org/news/2023/01/26/china-free-white-paper-protesters",
+      "title": "China: Free 'White Paper' Protesters"
+     },
+     {
+      "fakt": "Protesty wygasły w ciągu kilku dni przy silnej obecności policji.",
+      "data": "2023-01-26",
+      "url": "https://www.yahoo.com/news/rights-group-says-several-chinese-082724435.html",
+      "title": "Rights group says several Chinese 'white paper' protestors still in detention"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor przewidywał wyczerpywanie protestujących przez policję i aresztowania; tak się stało, ale władze zarazem ustąpiły w sprawie restrykcji covidowych, o czym nie mówił."
+    }
+   }
+  },
+  "bgv-rosja-nie-wygra-wojny-z-ukraina": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Rosja Putina raczej nie wygra wojny z Ukrainą.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Wojna trwa, ale Rosja nie jest bliska zwycięstwa: według ISW w 2026 r. zyskała netto tylko ok. 83 km², a Ukraina nadal utrzymuje ok. 19% Donbasu.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2022 r., po odwrocie Rosjan spod Kijowa i przy rosnącej pomocy Zachodu, szybkie zwycięstwo Rosji uważano za mało prawdopodobne, choć trwała ofensywa w Donbasie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według ISW Rosja zyskała w 2026 r. netto tylko ok. 83 km², Ukraina nadal trzyma ok. 19% Donbasu, a szef CIA mówił o strategicznym impasie.",
+      "data": "2026-12-11",
+      "url": "https://www.aljazeera.com/amp/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+      "title": "Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well'"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bgv-wojna-na-ukrainie-dluga-i-krwawa": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Wojna na Ukrainie będzie długotrwała i krwawa.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W grudniu 2026 r., prawie pięć lat po rosyjskiej inwazji, wojna wciąż trwa. Według szacunków CSIS opublikowanych w lipcu 2026 r. obie strony straciły łącznie ponad 2 mln żołnierzy zabitych lub rannych.",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Troop casualties in Ukraine war top 2 million, study finds",
+     "url": "https://www.irishtimes.com/world/europe/2026/07/01/troop-casualties-in-ukraine-war-top-2-million-study-finds/"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2022 r., po wycofaniu Rosjan spod Kijowa i przeniesieniu walk do Donbasu, przedstawiciele państw zachodnich i analitycy powszechnie spodziewali się przedłużającej się wojny na wyniszczenie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według badania CSIS ogłoszonego 1 lipca 2026 r. łączne straty Rosji i Ukrainy (zabici i ranni) przekroczyły 2 mln żołnierzy, w tym po stronie rosyjskiej ok. 450 tys. zabitych, a po ukraińskiej 125–150 tys.",
+      "data": "2026-07-01",
+      "url": "https://www.irishtimes.com/world/europe/2026/07/01/troop-casualties-in-ukraine-war-top-2-million-study-finds/",
+      "title": "Troop casualties in Ukraine war top 2 million, study finds"
+     },
+     {
+      "fakt": "10 grudnia 2026 r. wojna nadal trwała, a sekretarz stanu USA mówił, że po niemal pięciu latach rozstrzygnięcie nie jest bliskie.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/amp/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor oparł się na tym, że Putin wojny nie wygrał i raczej nie wygra; do grudnia 2026 r. Rosja rzeczywiście jej nie rozstrzygnęła i konflikt trwa."
+    }
+   }
+  },
+  "bgv-odblokowanie-portu-w-szanghaju-potrwa-tygodnie": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Odblokowanie portu w Szanghaju po lockdownie potrwa od czerwca 2022 r. jeszcze co najmniej tygodnie i przyniesie dalsze straty.",
+   "outcome": "chybiona",
+   "outcomeNote": "Średnie dzienne przeładunki kontenerów w porcie w Szanghaju od początku czerwca 2022 r. przekraczały 95% poziomu z tego samego okresu 2021 r., więc w połowie czerwca port nie czekał już tygodniami na odblokowanie. W lipcu przeładował rekordowe ponad 4,3 mln TEU (kontenerów dwudziestostopowych), o 16% więcej niż rok wcześniej.",
+   "outcomeDate": "2022-06",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Operation of Shanghai transport system almost back to normal, as resumption speeds up",
+     "url": "https://www.globaltimes.cn/page/202206/1269167.shtml"
+    },
+    {
+     "title": "Shanghai Handles a Record 4.3 Million TEU in July",
+     "url": "https://maritime-executive.com/article/shanghai-handles-a-record-4-3-million-teu-in-july"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "niska",
+   "priorContext": "W połowie czerwca 2022 r. lockdown Szanghaju był zniesiony od 1 czerwca, a władze już od końca maja informowały o powrocie przeładunków w porcie do ok. 90–95% normy. Obawiano się jeszcze zaległości w łańcuchach dostaw.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Przedstawiciel resortu transportu Cai Tuanjie podał, że średnie dzienne przeładunki kontenerów w porcie w Szanghaju od czerwca 2022 r. wróciły do ponad 95% poziomu z tego samego okresu 2021 r. (ok. 126 tys. TEU dziennie).",
+      "data": "2022-06-27",
+      "url": "https://www.globaltimes.cn/page/202206/1269167.shtml",
+      "title": "Operation of Shanghai transport system almost back to normal, as resumption speeds up"
+     },
+     {
+      "fakt": "W lipcu 2022 r. port w Szanghaju przeładował rekordowe ponad 4,3 mln TEU, o 13% więcej niż w czerwcu i o 16% więcej niż w lipcu 2021 r.",
+      "data": "2022",
+      "url": "https://maritime-executive.com/article/shanghai-handles-a-record-4-3-million-teu-in-july",
+      "title": "Shanghai Handles a Record 4.3 Million TEU in July"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wychodził od niemal całkowitego (95%) wstrzymania pracy portu, a dane pokazują, że w czerwcu port obsługiwał już ponad 95% zwykłego ruchu."
+    }
+   }
+  },
+  "bgv-polska-nie-wzmocni-wspolpracy-16-plus-1": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Polska raczej nie będzie promować idei wyniesienia współpracy Chin z Europą Środkowo-Wschodnią na nowy poziom.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Sygnały są niejednoznaczne: w czerwcu 2024 r. w Pekinie prezydent Duda zadeklarował chęć rozwijania współpracy państw regionu z Chinami, ale ogólna deklaracja nie pokazuje, czy Polska rzeczywiście promowała jej wyniesienie na nowy poziom.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China ready to push ties with Poland to higher level: Xi",
+     "url": "https://english.www.gov.cn/news/202406/25/content_WS6679fce6c6d0868f4e8e87d5.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "srednia",
+   "priorContext": "W lipcu 2022 r. format 16+1 tracił uczestników, a relacje z Chinami chłodziło ich stanowisko wobec wojny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Podczas wizyty w Pekinie Duda mówił o konstruktywnej roli Polski i rozwijaniu współpracy państw Europy Środkowo-Wschodniej z Chinami.",
+      "data": "2024-06-25",
+      "url": "https://english.www.gov.cn/news/202406/25/content_WS6679fce6c6d0868f4e8e87d5.html",
+      "title": "China ready to push ties with Poland to higher level: Xi"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bgv-suu-kyi-wroci-do-aresztu-domowego": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Aung San Suu Kyi w końcu trafi prawdopodobnie ponownie do aresztu domowego.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "30 kwietnia 2026 r. władze Mjanmy ogłosiły, że Aung San Suu Kyi resztę kary odbędzie w wyznaczonej rezydencji, a więc w areszcie domowym zamiast w więzieniu. Miejsca pobytu nie ujawniono, a jej syn i prawnicy nie mieli wtedy niezależnego potwierdzenia przeniesienia.",
+   "outcomeDate": "2026-04-30",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Myanmar’s former leader Aung San Suu Kyi moved to house arrest",
+     "url": "https://www.aljazeera.com/amp/news/2026/4/30/myanmars-former-leader-aung-san-suu-kyi-moved-from-prison-to-house-arrest"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2023 r. Suu Kyi była skazana na wieloletnie więzienie, a pojawiały się doniesienia, że przeniesiono ją już do budynku rządowego. Ze względu na wiek i praktykę wojska z przeszłości złagodzenie warunków w którymś momencie uchodziło za dość prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-23",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 kwietnia 2026 r. państwowe media podały, że Suu Kyi przeniesiono z więzienia do aresztu domowego, a resztę kary zamieniono na odbywaną w wyznaczonej rezydencji.",
+      "data": "2026-04-30",
+      "url": "https://www.aljazeera.com/amp/news/2026/4/30/myanmars-former-leader-aung-san-suu-kyi-moved-from-prison-to-house-arrest",
+      "title": "Myanmar’s former leader Aung San Suu Kyi moved to house arrest"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}
