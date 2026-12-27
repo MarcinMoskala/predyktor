@@ -1,0 +1,18 @@
+W pliku listy.json są główne tezy z różnych materiałów i przy każdej to, co autor powiedział odbiorcy na jej wyjaśnienie, oraz podejrzewane wady tego wyjaśnienia (`wady`) i rok publikacji. Autorzy są nieznani. Oceń, ile odbiorca może się nauczyć z tego wyjaśnienia. Nie oceniaj, czy teza jest słuszna, czy się sprawdziła ani czy zgadzasz się z autorem. Liczba i długość elementów same nic nie dają: jeden dobry wystarcza na 2 punkty.
+
+Pięć kryteriów, każde 0, 1 albo 2:
+- `fakty`: 0 – brak konkretnych, sprawdzalnych podstaw (same twierdzenia to 0); 1 – jest sprawdzalny fakt, ale luźno związany z tezą; 2 – sprawdzalne fakty wprost podpierają tezę.
+- `mechanizm`: 0 – teza bez wyjaśnienia „dlaczego”; 1 – podany powód, ale brakuje ogniwa między nim a skutkiem; 2 – odbiorca może prześledzić krok po kroku, jak z przyczyny wynika skutek.
+- `wiedza`: 0 – nic poza tym jednym przypadkiem; 1 – ogólna zasada, pojęcie lub analogia tylko przywołana; 2 – wyjaśniona tak, że odbiorca może jej użyć do oceny innych sytuacji.
+- `inne`: 0 – tylko jedna możliwość; 1 – inna możliwość lub kontrargument wspomniane; 2 – rozważone z powodem, dlaczego są mniej lub bardziej prawdopodobne.
+- `sygnaly`: 0 – brak; 1 – ogólny warunek; 2 – konkretna obserwacja, po której odbiorca sam rozpozna, czy teza się potwierdza albo upada.
+
+Potem oceń każdą pozycję z `wady`, w tej samej kolejności:
+- 0 – to nie jest prawdziwa wada: zarzut jest błędny, drobiazgowy, wynika ze skrótu myślowego albo z błędu automatycznych napisów, dotyczy słuszności tezy, a nie wyjaśnienia, albo nie masz pewności;
+- 1 – prawdziwa wada, która osłabia wyjaśnienie, ale nie jego główną część;
+- 2 – poważna wada: podważa główną podstawę tezy albo uczy odbiorcy czegoś fałszywego.
+Bądź sceptyczny wobec zarzutów. Błąd faktyczny uznaj tylko wtedy, gdy sam wiesz na pewno, że podana informacja była nieprawdziwa już w roku publikacji. Wady nie obniżają pięciu kryteriów, bo odejmujemy je osobno.
+
+Oceniaj każdą tezę osobno, tą samą miarą. Pusta lista daje same zera. Rodzaj przy elemencie jest tylko podpowiedzią.
+
+Zapisz plik wynik.json: {"<nr>": {"fakty": 0, "mechanizm": 0, "wiedza": 0, "inne": 0, "sygnaly": 0, "wady": [], "powod": "jedno zdanie"}, ...} z wpisem dla każdego nr. `wady` to lista ocen 0, 1 albo 2, po jednej dla każdej pozycji z listy.

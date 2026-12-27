@@ -6,7 +6,7 @@ import "./globals.css";
 import "./predyktor.css";
 export const metadata: Metadata = {
   title: { default: "Predyktor – ranking analityków", template: "%s | Predyktor" },
-  description: "Jak trafne, jasne i częste są prognozy analityków geopolitycznych? Oceny wypowiedzi z artykułów, nagrań i książek.",
+  description: "Jak trafne, dobrze wyjaśnione i śmiałe są prognozy analityków geopolitycznych? Oceny wypowiedzi z artykułów, nagrań i książek.",
 };
 export default function RootLayout({
   children,

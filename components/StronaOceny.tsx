@@ -2,13 +2,13 @@ import Link from "next/link";
 import { Komentuj } from "@/components/Komentarze";
 import { dk } from "@/lib/komentarz-cel";
 import {
-  analysts, analystSubject, boldness, books, bookSubject, criteria, dateLabel, metricInfo, outlet, palette, pct, signed, statementUrl, predictionUrl,
+  analysts, analystSubject, boldness, books, bookSubject, dateLabel, metricInfo, outlet, pct, signed, predictionUrl,
   rankInfo, type MetricKey, type Outcome, type Prediction, type Subject,
 } from "@/lib/dane";
-import { Avatar, Badge, Crumbs, KindIcon, Meter, fmt, metricKeys, metricMissing, metricValue, SnapshotDate } from "@/components/Widok";
+import { Avatar, Badge, Crumbs, KindIcon, fmt, metricKeys, metricMissing, metricValue, SnapshotDate } from "@/components/Widok";
 import { ZnakZrodla } from "@/components/KartaZrodla";
 import { Explain } from "@/components/Wzory";
-import { shorten } from "@/lib/tekst";
+import StronaWyjasnien from "@/components/Wyjasnienia";
 
 const OUTCOME_Y: Partial<Record<Outcome, [number, number]>> = {
   sprawdzona: [1, 1], chybiona: [0, 1], "kierunek-zgodny": [1, 0.5], "kierunek-niezgodny": [0, 0.5],
@@ -147,50 +147,6 @@ function Quality({ a }: { a: Subject }) {
   );
 }
 
-function Clarity({ a }: { a: Subject }) {
-  const m = a.metrics.clarity;
-  const scored = a.statements.filter(s => s.clarityScore != null);
-  const byDate = (x: { date: string | null }) => x.date ?? "";
-  const best = [...scored].sort((x, y) => (y.clarityScore! - x.clarityScore!) || byDate(y).localeCompare(byDate(x))).slice(0, 3);
-  const worst = [...scored].sort((x, y) => (x.clarityScore! - y.clarityScore!) || byDate(y).localeCompare(byDate(x))).slice(0, 3);
-  const color = palette[a.person]?.color ?? "#385d9a";
-  const Ex = ({ list, title }: { list: typeof best; title: string }) => (
-    <div>
-      <h3 className="pk-h3">{title}</h3>
-      <ul className="pk-examples">
-        {list.map(s => (
-          <li key={s.id}>
-            <Link href={statementUrl(s.id)}>
-              <span className="mono pk-score">{s.clarityScore}</span>
-              <q>{shorten(s.quote, 200)}</q>
-              <small>{dateLabel(s.date)}</small>
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
-  return (
-    <>
-      <div className="pk-facts">
-        <Kafelek tytul="Wynik" wartosc={fmt(m.score)} jednostka="/ 100">Średnia ocena jasności wszystkich wypowiedzi.</Kafelek>
-        <Kafelek tytul="Ile wypowiedzi oceniliśmy" wartosc={fmt(m.statements)}>Każda dostaje punkty za kryteria wymienione niżej.</Kafelek>
-      </div>
-      <h3 className="pk-h3">Ile wypowiedzi spełnia każde kryterium</h3>
-      <ul className="pk-bars">
-        {criteria.map(c => (
-          <li key={c.key}>
-            <span>{c.label}<small>{c.question}</small></span>
-            <b className="mono">{m.criteria[c.key] == null ? "—" : m.criteria[c.key] + "%"}</b>
-            <Meter value={m.criteria[c.key]} color={color} />
-          </li>
-        ))}
-      </ul>
-      {scored.length > 0 && <div className="pk-two"><Ex list={best} title="Najjaśniejsze wypowiedzi" /><Ex list={worst} title="Najmglistsze wypowiedzi" /></div>}
-    </>
-  );
-}
-
 function Frequency({ a }: { a: Subject }) {
   const f = a.metrics.frequency, sprawdzalne = f.classes.smiala + f.classes.umiarkowana + f.classes.oczywista;
   const own = a.sources.filter(s => s.fullyRead);
@@ -283,7 +239,7 @@ export default function StronaOceny({ a, k }: { a: Subject; k: MetricKey }) {
         {a.pending > 0 && <p className="pk-fine pk-czesciowy"><b>Wynik jest częściowy.</b> Kolejne prognozy są jeszcze oceniane i nie wchodzą do wyniku.</p>}
         {v == null && k !== "czestotliwosc" ? <div className="pk-null"><strong>brak danych</strong><p>{metricMissing(a, k)}</p></div> : null}
         {k === "jakosc" && v != null && <Quality a={a} />}
-        {k === "jasnosc" && v != null && <Clarity a={a} />}
+        {k === "wyjasnienia" && v != null && <StronaWyjasnien a={a} />}
         {k === "czestotliwosc" && <Frequency a={a} />}
       </section>
       <section className="pk-section" {...dk(metoda)}>

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { criteria, metricInfo, type MetricKey } from "@/lib/dane";
+import { explainCriteria, metricInfo, type MetricKey } from "@/lib/dane";
 
 const Frac = ({ top, bottom }: { top: React.ReactNode; bottom: React.ReactNode }) => (
   <span className="pk-frac"><span>{top}</span><span>{bottom}</span></span>
@@ -12,8 +12,8 @@ export function Formula({ k }: { k: MetricKey }) {
         Przewaga = trafność faktyczna − trafność oczekiwana = <Frac top="Σ waga · (wynik − szansa)" bottom="Σ waga" /> × 100 pp
       </div>
     );
-  if (k === "jasnosc")
-    return <div className="pk-formula mono" role="math">Jasność = średnia z wypowiedzi, a dla wypowiedzi: <Frac top="spełnione kryteria (0–4)" bottom="4" /> × 100</div>;
+  if (k === "wyjasnienia")
+    return <div className="pk-formula mono" role="math">Jakość wyjaśnień = <Frac top="Σ punkty materiału · słowa autora w materiale" bottom="Σ słowa autora" /></div>;
   return (
     <div className="pk-formula mono" role="math">
       Śmiałość = <Frac top="tezy z szansą najwyżej 35% w dniu wypowiedzi" bottom="wszystkie sprawdzalne tezy" /> × 100%
@@ -49,13 +49,21 @@ export function Explain({ k, own }: { k: MetricKey; own?: React.ReactNode }) {
           <p><b>Terminy.</b> „Wkrótce” i „w najbliższych miesiącach” rozumiemy jako czas do około roku, „w najbliższych latach” jako około pięć lat. Niewielkie przekroczenie terminu, do jednej dziesiątej horyzontu, nie zmienia wyniku. Te reguły działają tak samo przy trafieniach i pudłach i są wspólne dla wszystkich analityków.</p>
         </>
       )}
-      {k === "jasnosc" && (
+      {k === "wyjasnienia" && (
         <>
-          <p>Każdą wypowiedź prognostyczną sprawdzamy czterema pytaniami. Za każde „tak” jest ćwierć punktu, czyli 25 na 100. Jasność analityka to średnia ze wszystkich jego ocenionych wypowiedzi. Gdy z materiału rozliczamy tylko wylosowane prognozy, jasność liczymy mimo to ze wszystkich zapowiedzi, które w nim padły: losujemy spośród sprawdzalnych, więc same wylosowane zawyżałyby wynik. W pojedynczej kategorii takich materiałów nie liczymy, bo kategorię mają tylko rozliczane prognozy.</p>
+          <p>Kto dobrze tłumaczy swoje rozumowanie, uczy odbiorcę więcej niż ktoś, kto ma tylko dobrą intuicję. Dlatego w każdym materiale sprawdzamy, <b>jak autor uzasadnia swoje najważniejsze tezy</b>. Ta ocena nie zależy od tego, czy tezy się sprawdziły, i nie zmienia trafności.</p>
           <ol className="pk-crit">
-            {criteria.map(c => <li key={c.key}><b>{c.label}.</b> {c.question}</li>)}
+            {explainCriteria.map(c => <li key={c.key}><b>{c.label}.</b> {c.question}</li>)}
           </ol>
-          <p className="pk-example"><b>Przykład.</b> Wypowiedź „Do końca 2027 r. Rosja zaatakuje państwo NATO”: wiadomo kto i co (tak), da się sprawdzić (tak), jest termin (tak), kierunek jest jednoznaczny (tak) – 4 z 4, czyli 100. Wypowiedź „Chiny mogą kiedyś wzmocnić pozycję” spełnia najwyżej jedno kryterium – 25.</p>
+          <ul className="pk-defs">
+            <li><b>Punkty.</b> Z materiału wybieramy od jednej do czterech głównych tez, czyli te, którym autor poświęca najwięcej miejsca. Za każde kryterium teza dostaje 0, 10 albo 20 punktów. Liczba argumentów nie ma znaczenia: jeden dobry wystarczy.</li>
+            <li><b>Wady.</b> Za błąd faktyczny, sprzeczność, błąd logiczny albo chaos, w którym nie da się odtworzyć toku rozumowania, odejmujemy 10 punktów, a za poważną wadę 20. Wada liczy się tylko wtedy, gdy potwierdzi ją osobna kontrola. Prognoza, która później się nie sprawdziła, nie jest wadą. Wynik tezy nie spada poniżej zera.</li>
+            <li><b>Materiał.</b> Jego wynik to średnia z głównych tez. Książkę oceniamy rozdziałami.</li>
+            <li><b>Analityk, źródło i książka.</b> To średnia z materiałów (w książce z rozdziałów) ważona liczbą słów autora. Godzinny wykład znaczy więcej niż krótki komentarz.</li>
+            <li><b>Kto ocenia.</b> Model językowy czyta cały materiał i wypisuje tezy, wyjaśnienia i podejrzane miejsca. Potem w osobnym zleceniu, bez autora i tytułu, przyznaje punkty i sprawdza każdą wadę.</li>
+          </ul>
+          <p><b>Ograniczenia.</b> Nie oceniamy tekstów, w których autor ma mniej niż 500 słów. W dłuższych materiałach jest więcej miejsca na wyjaśnienia, więc zwykle dostają więcej punktów. Błędy faktyczne oznaczamy tylko wtedy, gdy obie kontrole są ich pewne, więc część na pewno umyka. Wynik pojedynczego materiału jest przybliżony: gdy 340 materiałów oceniliśmy dwa razy niezależnie, oceny różniły się średnio o 8 punktów. Ocen nie porównaliśmy jeszcze z ocenami ludzi, dlatego przy każdym materiale pokazujemy, z czego wynikają punkty.</p>
+          <p className="pk-example"><b>Przykład.</b> Teza ma mocne fakty (20) i w pełni wyjaśniony mechanizm (20), wspomina o innej możliwości (10), ale brakuje w niej wiedzy ogólnej i sygnałów (0). Autor przeczy sobie w mniej ważnym miejscu (−10). Wynik: <b>40</b>.</p>
         </>
       )}
       {k === "czestotliwosc" && (

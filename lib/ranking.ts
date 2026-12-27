@@ -4,7 +4,7 @@ export interface Miary {
   score: number | null; ci: [number | null, number | null]; /** 10. i 90. centyl przewagi */ band: [number | null, number | null]; exact: [number, number] | null;
   hitRate: number | null; expectedRate: number | null;
   /** ocenione tezy */ n: number; predictions: number; /** % tez niesprawdzalnych */ unverifiable: number | null;
-  clarity: { score: number | null; statements: number };
+  /** jakość wyjaśnień: średnia ważona i liczba materiałów */ explain: { score: number | null; n: number };
   /** Śmiałość: odsetek tez śmiałych (szansa najwyżej 35%) wśród sprawdzalnych. */ bold: number | null;
   boldCount?: { n: number; of: number };
 }
@@ -13,7 +13,7 @@ export interface Wiersz { id: string; name: string; total: Miary; domains: Recor
 export const sortowania = {
   przewaga: "Przewaga nad oczekiwaniami (pp)",
   trafnosc: "Odsetek trafionych tez",
-  jasnosc: "Jasność",
+  wyjasnienia: "Jakość wyjaśnień",
   smialosc: "Odsetek śmiałych tez",
   liczba: "Liczba ocenionych tez",
   sprawdzalnosc: "Najmniej tez niesprawdzalnych",
@@ -69,7 +69,7 @@ export function naCentylu(m: Pick<Miary, "score" | "band"> & { exact?: Miary["ex
 }
 const klucze: Record<Exclude<Sortowanie, "nazwisko" | "przewaga">, (m: Miary) => number | null> = {
   trafnosc: m => (m.score == null ? null : m.exact?.[0] ?? null),
-  jasnosc: m => m.clarity.score,
+  wyjasnienia: m => m.explain.score,
   smialosc: m => m.bold,
   liczba: m => m.n,
   sprawdzalnosc: m => (m.unverifiable == null ? null : -m.unverifiable),

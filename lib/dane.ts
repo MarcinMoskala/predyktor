@@ -4,10 +4,17 @@ import { outcomeInfo, rankInfo, type Outcome, type Rank } from "./wyniki";
 
 export { outcomeInfo, rankInfo, signed, type Outcome, type Rank };
 
-export type CriterionKey = "podmiot" | "rozstrzygalnosc" | "termin" | "kierunek";
-export type MetricKey = "jakosc" | "jasnosc" | "czestotliwosc";
+export type ExplainKey = "fakty" | "mechanizm" | "wiedza" | "inne" | "sygnaly";
+export type MetricKey = "jakosc" | "wyjasnienia" | "czestotliwosc";
 
 export interface Context { before: string; paragraph: string; after: string; start?: number; exact?: boolean; index?: number }
+/** Jakość wyjaśnień jednego materiału albo rozdziału książki (0–100); `words` to słowa autora, czyli waga w średniej. */
+export interface Explained {
+  score: number; words: number; /** ile niezależnych przebiegów */ runs: number;
+  theses: { text: string; score: number; /** 0–2 w kolejności `explainCriteria` */ points: number[]; why: string;
+    items: { kind: keyof typeof itemLabel; text: string }[];
+    /** potwierdzone wady wyjaśnienia i ile punktów kosztowały */ flaws: { kind: keyof typeof flawLabel; text: string; quote: string; cost: number }[] }[];
+}
 export type SourceKind = "article" | "video" | "book";
 export interface Source {
   id: string; kind: SourceKind; person: string; title: string; date: string | null; url: string;
@@ -17,12 +24,13 @@ export interface Source {
   bookId?: string;
   /** Główne źródło (kanał, blog, portal), z którego pochodzi materiał: ma stronę /zrodla/<outlet>. */
   outlet?: string;
+  /** Książka zamiast tez ma ocenione rozdziały. */
+  explain?: Explained & { chapters?: (Explained & { chapter: string })[] };
 }
 export interface Statement {
   id: string; person: string; sourceId: string; date: string | null; quote: string; claim: string | null;
   context: Context | null; time: number | null; type: string; horizon: string | null;
   certainty: string | null; certaintyWords: string | null;
-  clarity: Record<CriterionKey, [boolean, string]> | null; clarityScore: number | null;
   interpretation: string | null; origin: "artykuly-v1" | "pelna-lektura"; speaker?: string; topic?: string | null;
   /** Książka: rozdział i podrozdział, z którego pochodzą akapity w `context.paragraph` (oddzielone pustą linią). */
   chapter?: string; section?: string;
@@ -31,7 +39,7 @@ export interface Prediction {
   id: string; person: string; title: string; claim: string | null; topic?: string | null;
   statementIds: string[]; outcome: Outcome; outcomeNote: string; evidence: { title: string; url: string }[];
   horizon?: string | null; statementNotes?: Record<string, { stance: string; interpretation: string }>;
-  clarity: number | null; firstDate: string | null; lastDate: string | null; unreviewed?: boolean;
+  firstDate: string | null; lastDate: string | null; unreviewed?: boolean;
   /** Pierwotne pytanie kontrolne (tytuł sprzed ślepej oceny). */
   question?: string; thesis?: string; outcomeDate?: string | null;
   /** Wynik z pierwszej oceny, jeśli ślepa ocena go zmieniła. */
@@ -69,7 +77,7 @@ export interface ProfileGroup {
 }
 export interface DomainGroup extends ProfileGroup {
   key: string; label: string; share: number; /** bez materiałów, z których oceniamy tylko wylosowane prognozy */ unverifiable: number | null;
-  clarity: { score: number | null; statements: number };
+  explain: { score: number | null; ci: [number | null, number | null]; n: number };
   /** Ile tez z tej dziedziny było śmiałych (szansa najwyżej 35%) spośród sprawdzalnych. */
   bold: { n: number; of: number; share: number | null };
 }
@@ -95,7 +103,8 @@ export interface Metrics {
     hardOnly: { score: number | null; ci: [number | null, number | null]; hitRate: number | null; expectedRate: number | null; n: number; units: number };
     unverifiable: { n: number; of: number; share: number | null };
   };
-  clarity: { score: number | null; statements: number; criteria: Record<CriterionKey, number | null> };
+  /** Średnia z materiałów ważona liczbą słów autora. `criteria`: % tez, które spełniają kryterium [częściowo, w pełni]; `flawed`: % tez z potwierdzoną wadą. */
+  explain: { score: number | null; ci: [number | null, number | null]; n: number; words: number; theses: number; criteria: Record<ExplainKey, [number, number] | null>; flawed: number | null };
   frequency: {
     /** odsetek tez śmiałych (szansa najwyżej 35%) wśród sprawdzalnych */ score: number | null;
     /** tempo: punkty śmiałości na 100 tys. słów analityka */ per100k: number | null;
@@ -155,16 +164,23 @@ export const palette: Record<string, { initials: string; color: string; tint: st
   "pawel-jezowski": { initials: "PJ", color: "#7a3b6e", tint: "#f3e3ef" },
 };
 
-export const criteria: { key: CriterionKey; label: string; question: string }[] = [
-  { key: "podmiot", label: "Konkretny podmiot i zdarzenie", question: "Czy wiadomo, kto lub co i jakie zdarzenie jest przewidywane?" },
-  { key: "rozstrzygalnosc", label: "Rozstrzygalność", question: "Czy da się obiektywnie stwierdzić, że się spełniło lub nie?" },
-  { key: "termin", label: "Termin", question: "Czy podano okno czasowe albo jednoznacznie wynika ono z kontekstu?" },
-  { key: "kierunek", label: "Jednoznaczny kierunek i pewność", question: "Czy analityk jasno mówi „stanie się / nie stanie się” i jak bardzo jest pewny, bez asekuracji „może tak, może nie”?" },
+export const explainCriteria: { key: ExplainKey; label: string; question: string }[] = [
+  { key: "fakty", label: "Fakty", question: "Czy tezę wprost podpierają konkretne, sprawdzalne fakty?" },
+  { key: "mechanizm", label: "Mechanizm", question: "Czy można prześledzić krok po kroku, jak z przyczyny wynika skutek?" },
+  { key: "wiedza", label: "Wiedza ogólna", question: "Czy autor wyjaśnia zasadę lub porównanie, którego można użyć w innych sytuacjach?" },
+  { key: "inne", label: "Inne możliwości", question: "Czy autor rozważa, dlaczego mogłoby być inaczej?" },
+  { key: "sygnaly", label: "Sygnały", question: "Czy wiadomo, po czym poznać, że teza się potwierdza albo upada?" },
 ];
+export const itemLabel = { fakt: "Fakt", twierdzenie: "Twierdzenie bez dowodu", mechanizm: "Mechanizm", wiedza: "Wiedza ogólna", "inna-mozliwosc": "Inna możliwość", sygnal: "Sygnał" };
+export const flawLabel = { "blad-faktyczny": "Błąd faktyczny", sprzecznosc: "Sprzeczność", "blad-logiczny": "Błąd logiczny", chaos: "Chaos" };
+/** Punkty bez ułamka: dokładniejszy zapis udawałby precyzję, której ta ocena nie ma. */
+export const pts = (v: number) => Math.round(v);
+/** Słowny opis punktów. */
+export const explainLabel = (v: number) => (v >= 60 ? "bardzo dobre" : v >= 45 ? "dobre" : v >= 30 ? "częściowe" : "skąpe");
 
 export const metricInfo: Record<MetricKey, { label: string; short: string; unit: string; question: string }> = {
   jakosc: { label: "Trafność ponad oczekiwania", short: "Trafność", unit: "pp", question: "O ile częściej predykcje się sprawdzały, niż można było oczekiwać w dniu wypowiedzi?" },
-  jasnosc: { label: "Jasność predykcji", short: "Jasność", unit: "/100", question: "Czy predykcje są stawiane jasno i sprawdzalnie, czy mgliście i asekuracyjnie?" },
+  wyjasnienia: { label: "Jakość wyjaśnień", short: "Wyjaśnienia", unit: "/ 100", question: "Ile można się nauczyć z tego, jak autor uzasadnia swoje tezy?" },
   czestotliwosc: { label: "Śmiałe prognozy", short: "Śmiałość", unit: "%", question: "Jaka część sprawdzalnych tez była śmiała, czyli w dniu wypowiedzi mało kto by się ich spodziewał?" },
 };
 
@@ -205,6 +221,7 @@ export const outletSubject = (z: Outlet): Subject => ({
 });
 export const predictionOfStatement = (sid: string) => predictions.find(p => p.statementIds.includes(sid));
 export const statementUrl = (sid: string) => "/wypowiedzi/" + encodeURIComponent(sid);
+export const materialUrl = (id: string) => "/materialy/" + encodeURIComponent(id);
 export const predictionUrl = (id: string) => "/predykcje/" + encodeURIComponent(id);
 
 export function youtubeEmbed(src: Source, start: number | null) {

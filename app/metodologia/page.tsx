@@ -43,7 +43,7 @@ export default function Page() {
             <li key={o}>
               <Badge outcome={o} />
               <span>{outcomeInfo[o].desc}</span>
-              <small>{["sprawdzona", "chybiona"].includes(o) ? "Wchodzi do trafności w całości." : o.startsWith("kierunek") ? "Wchodzi do trafności w połowie." : o === "otwarta" ? "Nie wchodzi do trafności." : "Nie wchodzi do trafności ani do śmiałości, obniża jasność."}</small>
+              <small>{["sprawdzona", "chybiona"].includes(o) ? "Wchodzi do trafności w całości." : o.startsWith("kierunek") ? "Wchodzi do trafności w połowie." : o === "otwarta" ? "Nie wchodzi do trafności." : "Nie wchodzi do trafności ani do śmiałości."}</small>
             </li>
           ))}
         </ul>

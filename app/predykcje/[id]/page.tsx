@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ExternalLink } from "lucide-react";
-import { analyst, book, boldness, dateLabel, outcomeInfo, pct, prediction, rankInfo, predictions, predictionUrl, signed, sources, statements, statementUrl, timeLabel } from "@/lib/dane";
+import { analyst, book, boldness, dateLabel, materialUrl, outcomeInfo, pct, pts, prediction, rankInfo, predictions, predictionUrl, signed, sources, statements, statementUrl, timeLabel } from "@/lib/dane";
 import Akapity from "@/components/Akapity";
 import SporOcena from "@/components/SporOcena";
 import { spor } from "@/lib/spory";
@@ -32,6 +32,7 @@ export default async function Page({ params }: Props) {
     .filter(x => x.s)
     .sort((x, y) => (x.s.date ?? "9999").localeCompare(y.s.date ?? "9999"));
   const pierwsza = p.sameAs ?? p.id, same = predictions.filter(q => q.id !== p.id && (q.sameAs ?? q.id) === pierwsza);
+  const material = items[0] && sources[items[0].s.sourceId];
   const thesis = p.thesis ?? p.title, ocena = celPredykcji(p.id, thesis, a.id), sporny = spor(p.id);
   return (
     <div className="pk-page" {...dk(ocena)}>
@@ -118,8 +119,7 @@ export default async function Page({ params }: Props) {
           <div className="pk-h-row"><h2 className="pk-h3">Parametry</h2>
             <Komentuj cel={{ ...ocena, label: `Parametry predykcji: „${shorten(thesis, 120)}”`, kind: "dispute" }} ikona /></div>
           <dl className="pk-dl">
-            <dt>Jasność</dt>
-            <dd><Link href={`/analitycy/${a.id}/jasnosc`}><span className="mono">{p.clarity == null ? "—" : p.clarity + " / 100"}</span></Link></dd>
+            {material?.explain && <><dt>Wyjaśnienia</dt><dd><Link href={material.bookId ? `/ksiazki/${material.bookId}/wyjasnienia` : materialUrl(material.id)}><span className="mono">{pts(material.explain.score)}</span> / 100 w {material.bookId ? "tej książce" : "tym materiale"}</Link></dd></>}
             {p.rank != null && <><dt>Ranga</dt><dd><Link href="/metodologia#ranga">{rankInfo[p.rank].label}</Link>, waga {rankInfo[p.rank].waga}</dd></>}
             <dt>Horyzont</dt><dd>{p.horizon ?? "nie podano"}</dd>
             <dt>Wypowiedzi</dt><dd className="mono">{items.length}</dd>
@@ -155,19 +155,17 @@ export default async function Page({ params }: Props) {
                 <div className="pk-tl-card pk-tl-book">
                   <div className="pk-tl-top">
                     <time className="mono">{dateLabel(s.date)}</time>
-                    {s.clarityScore != null && <span className="pk-chip mono" title="Jasność wypowiedzi">jasność {s.clarityScore}</span>}
                   </div>
                   <div className="pk-tl-src"><KindIcon kind="book" label={false} /> <span>{src.title}</span> · <span>{s.chapter}</span>{s.section && <> · <span>{s.section}</span></>}</div>
                   <Akapity text={s.context.paragraph} quote={s.quote} />
                   {note?.interpretation && <p className="pk-tl-int"><b>Jak interpretujemy:</b> {note.interpretation}</p>}
-                  <Link className="pk-link" href={statementUrl(sid)}>Jasność i szczegóły wypowiedzi</Link>
+                  <Link className="pk-link" href={statementUrl(sid)}>Szczegóły wypowiedzi</Link>
                 </div>
               ) : (
               <Link href={statementUrl(sid)} className="pk-tl-card">
                 <div className="pk-tl-top">
                   <time className="mono">{dateLabel(s.date ?? src?.date ?? null)}</time>
                   {note && <span className="pk-chip">{stance[note.stance] ?? note.stance}</span>}
-                  {s.clarityScore != null && <span className="pk-chip mono" title="Jasność wypowiedzi">jasność {s.clarityScore}</span>}
                 </div>
                 {src && (
                   <div className="pk-tl-src">
