@@ -101,7 +101,7 @@ export default function ProfilPrognoz({ a, person = a.id }: { a: { id: string; n
                 <td><Link href={`?dziedzina=${d.key}#predykcje`} scroll={false}>{d.label}</Link></td>
                 <td className="pk-sharecell"><span style={{ width: `${(100 * d.share) / maxShare}%`, background: color }} /><small className="mono">{d.share}%</small></td>
                 <td className="r mono">{d.predictions}</td>
-                <td className="r mono">{d.unverifiable}%</td>
+                <td className="r mono">{d.unverifiable == null ? "—" : `${d.unverifiable}%`}</td>
                 <td className="r mono">{d.hitRate == null ? "—" : `${d.hitRate}% vs ${d.expectedRate}%`}<small>ocenionych {d.n}</small></td>
                 <td className="r mono"><Score g={d} /></td>
                 <td className="r mono"><Twarde g={d} /></td>
@@ -110,7 +110,7 @@ export default function ProfilPrognoz({ a, person = a.id }: { a: { id: string; n
           </tbody>
           <tfoot>
             <tr>
-              <td>Razem</td><td /><td className="r mono">{p.total.predictions}</td><td className="r mono">{a.metrics.quality.unverifiable.share}%</td>
+              <td>Razem</td><td /><td className="r mono">{p.total.predictions}</td><td className="r mono">{a.metrics.quality.unverifiable.share == null ? "—" : `${a.metrics.quality.unverifiable.share}%`}</td>
               <td className="r mono">{p.total.hitRate == null ? "—" : `${p.total.hitRate}% vs ${p.total.expectedRate}%`}<small>ocenionych {p.total.n}</small></td>
               <td className="r mono"><Score g={p.total} /></td>
               <td className="r mono"><Twarde g={p.total} /></td>

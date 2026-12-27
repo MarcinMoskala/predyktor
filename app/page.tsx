@@ -14,6 +14,7 @@ const osoby: Osoba[] = analysts.map(a => {
     total: {
       score: q.score, ci: q.ci, band: q.band, exact: q.exact, hitRate: q.hitRate, expectedRate: q.expectedRate, n: q.n, predictions: a.metrics.predictions,
       unverifiable: q.unverifiable.share, explain: { score: explain.score, n: explain.n }, bold: frequency.score,
+      boldCount: { n: frequency.classes.smiala, of: frequency.classes.smiala + frequency.classes.umiarkowana + frequency.classes.oczywista },
     },
     domains: Object.fromEntries((profile?.domains ?? []).map(d => [d.key, {
       score: d.enough ? d.score : null, ci: d.ci, band: d.band, exact: d.exact, hitRate: d.hitRate, expectedRate: d.expectedRate, n: d.n, predictions: d.predictions,
@@ -37,7 +38,7 @@ export default function Page() {
         <h1>Ranking analityków geopolitycznych</h1>
         <p>
           Predyktor zbiera prognozy, które analitycy wypowiadają w artykułach, nagraniach i książkach, sprawdza je z późniejszymi wydarzeniami
-          i ocenia trzy rzeczy: <b>czy sprawdzają się częściej, niż można było oczekiwać</b> w dniu wypowiedzi, <b>ile można się nauczyć</b> z tego, jak są uzasadniane, i <b>jak często</b> analityk stawia śmiałe, nieoczywiste tezy.
+          i ocenia trzy rzeczy: <b>czy sprawdzają się częściej, niż można było oczekiwać</b> w dniu wypowiedzi, <b>ile można się nauczyć</b> z tego, jak są uzasadniane, i <b>jaka część tez</b> analityka jest śmiała, czyli nieoczywista w dniu wypowiedzi.
           Kliknij analityka lub źródło, by zobaczyć predykcje, albo ocenę, by zobaczyć, skąd się wzięła.
         </p>
         <div className="pk-actions">
@@ -65,7 +66,7 @@ export default function Page() {
         </span>
       </aside>
       <p className="pk-fine">
-        Oceny opisują wypowiedzi z ocenionych materiałów, a nie całą działalność analityka. Trafność podajemy z 90-procentowym przedziałem niepewności: gdy przedziały dwóch analityków się nakładają, różnica między nimi nie jest rozstrzygnięta. W pojedynczej kategorii tez jest mniej, więc przedziały są szersze. Przełącznik „Centyl” układa ranking według ostrożnej (10) albo optymistycznej (90) wartości z tego przedziału. Gdy przedział obejmuje zero, nie wiadomo, czy analityk trafia częściej, niż można było oczekiwać. Rozstrzygnięcia ustalał oceniający, który nie znał autorów tez.
+        Oceny opisują wypowiedzi z ocenionych materiałów, a nie całą działalność analityka. Trafność podajemy z 90-procentowym przedziałem niepewności: gdy przedziały dwóch analityków się nakładają, różnica między nimi nie jest rozstrzygnięta. W pojedynczej kategorii tez jest mniej, więc przedziały są szersze. Przy sortowaniu według przewagi można wybrać centyl: ranking układa się wtedy według ostrożnej (10) albo optymistycznej (90) wartości z tego przedziału. Gdy przedział obejmuje zero, nie wiadomo, czy analityk trafia częściej, niż można było oczekiwać. Rozstrzygnięcia ustalał oceniający, który nie znał autorów tez.
       </p>
     </div>
   );

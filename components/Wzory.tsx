@@ -16,7 +16,7 @@ export function Formula({ k }: { k: MetricKey }) {
     return <div className="pk-formula mono" role="math">Jakość wyjaśnień = <Frac top="Σ punkty materiału · słowa autora w materiale" bottom="Σ słowa autora" /></div>;
   return (
     <div className="pk-formula mono" role="math">
-      Śmiałość = <Frac top="Σ (1 − szansa tezy w dniu wypowiedzi)" bottom="słowa analityka" /> × 100 000
+      Śmiałość = <Frac top="tezy z szansą najwyżej 35% w dniu wypowiedzi" bottom="wszystkie sprawdzalne tezy" /> × 100%
     </div>
   );
 }
@@ -37,7 +37,7 @@ export function Explain({ k, own }: { k: MetricKey; own?: React.ReactNode }) {
             <li><b>Korekta szans</b> – szacowane szanse okazały się zbyt ostrożne: tezy, którym dawano 90%, sprawdzały się niemal zawsze. Przez to bezpieczne tezy dostawały punkty za darmo, a śmiałe traciły. Dlatego każdą szansę przeliczamy jednym wzorem, wspólnym dla wszystkich i dopasowanym do tez wszystkich analityków razem: 90% zmienia się w 96%, 70% w 77%, 50% zostaje, a 10% zmienia się w 4%. Na stronie predykcji podajemy też szansę sprzed korekty.</li>
             <li><b>Wynik</b> – 1, gdy teza się sprawdziła, 0, gdy chybiła. Teza bez ostatecznego rozstrzygnięcia, w której fakty wyraźnie idą w jedną stronę (kierunek zgodny lub niezgodny), liczy się tak samo, ale <b>z wagą ½</b>, bo kierunek łatwiej dopasować po fakcie. Obok pokazujemy też wynik z samych tez rozstrzygniętych.</li>
             <li><b>Ranga</b> – teza, o której jest cały materiał, mówi o analityku więcej niż zdanie rzucone przy okazji. Dlatego główna teza ma <b>wagę 2</b>, uzasadniona 1, a rzucona mimochodem <b>½</b>. Wagę rangi mnożymy przez wagę wyniku. Rangę nadaje oceniający, który nie zna autora ani wyniku; <Link href="/metodologia#ranga">zasady i ograniczenia</Link>.</li>
-            <li><b>Tezy niesprawdzalne</b> – nie dają ani plusa, ani minusa, ale pokazujemy ich odsetek obok wyniku. Analityk, który mówi ogólnikami, jest oceniany tylko na nielicznych sprawdzalnych tezach – trzeba to widzieć.</li>
+            <li><b>Tezy niesprawdzalne</b> – nie dają ani plusa, ani minusa, ale pokazujemy ich odsetek obok wyniku. Analityk, który mówi ogólnikami, jest oceniany tylko na nielicznych sprawdzalnych tezach – trzeba to widzieć. Odsetek liczymy z materiałów ocenionych w całości. Gdy z każdego materiału ocenialiśmy tylko prognozy wylosowane spośród sprawdzalnych, nie podajemy go, bo byłby zaniżony.</li>
             <li><b>Scenariusze</b> – jeśli kilka predykcji to szczegóły jednej wizji (np. przebieg tej samej wojny), łącznie ważą tyle, co jedna prognoza (średnia ich wag). Bez tego jeden trafny lub chybiony scenariusz liczyłby się wielokrotnie.</li>
             <li><b>Przedział niepewności</b> – liczony metodą bootstrap (4000 losowań z powtórzeniami spośród osobnych prognoz; tezy z jednego scenariusza losujemy razem), 90%. Gdy przedziały dwóch analityków się nakładają, różnicy między nimi nie uznajemy za rozstrzygniętą.</li>
           </ul>
@@ -68,14 +68,16 @@ export function Explain({ k, own }: { k: MetricKey; own?: React.ReactNode }) {
       )}
       {k === "czestotliwosc" && (
         <>
-          <p>Mierzymy, jak często analityk stawia <b>nieoczywiste, sprawdzalne tezy</b>. Zapowiedź czegoś, czego wszyscy się spodziewali, prawie nic nie wnosi; odważna, konkretna teza – dużo.</p>
+          <p>Mierzymy, <b>jaka część sprawdzalnych tez analityka była śmiała</b>. Zapowiedź czegoś, czego wszyscy się spodziewali, prawie nic nie wnosi; odważna, konkretna teza – dużo.</p>
           <ul className="pk-defs">
-            <li>Każda sprawdzalna predykcja dostaje <b>punkty śmiałości = 1 − szansa</b>, jaką miała w dniu wypowiedzi. Teza z szansą 20% daje 0,8 pkt, teza z szansą 95% – 0,05 pkt. Predykcje nierozstrzygalne (mgliste, bez sprawdzalnego skutku) dają 0.</li>
-            <li>Szczegóły jednego scenariusza dzielą punkty między siebie, żeby rozpisanie jednej wizji na wiele zdań nie podbijało wyniku.</li>
-            <li>Sumę punktów dzielimy przez liczbę słów analityka i mnożymy przez 100 000. Liczymy <b>tylko materiały przeczytane w całości</b> (transkrypcje filmów, pełne artykuły). W filmach słowa analityka = słowa transkrypcji × szacowany udział analityka w rozmowie.</li>
+            <li><b>Śmiała teza</b> to taka, której w dniu wypowiedzi dawano najwyżej 35% szans. Szansę szacujemy tak samo jak przy <Link href="/metodologia#jakosc">trafności</Link>: osobno, bez wiedzy o wyniku.</li>
+            <li>Liczymy tylko tezy <b>sprawdzalne</b> z materiałów przeczytanych w całości. Predykcje nierozstrzygalne (mgliste, bez sprawdzalnego skutku) nie wchodzą ani do licznika, ani do mianownika.</li>
+            <li>Odsetek nie zależy od tego, ile materiału przeczytaliśmy ani w jakiej jest formie. Nie zmienia go też losowanie prognoz z długich materiałów, bo losujemy, nie znając szansy.</li>
+            <li><b>Tempo</b> podajemy obok jako informację. Każda sprawdzalna predykcja dostaje punkty śmiałości = 1 − szansa (teza z szansą 20% daje 0,8 pkt, z szansą 95% – 0,05 pkt), szczegóły jednego scenariusza dzielą punkty między siebie, a sumę dzielimy przez liczbę słów analityka i mnożymy przez 100 000. W filmach słowa analityka = słowa transkrypcji × szacowany udział analityka w rozmowie.</li>
+            <li>Do grudnia 2026 r. to tempo było głównym wynikiem. Okazało się jednak, że mierzy głównie formę materiału: w krótkim wywiadzie pada więcej prognoz na słowo niż w długim eseju, nagraniu albo książce, a teza powtarzana w wielu materiałach liczy się raz. Dlatego ranking układamy według odsetka.</li>
             <li>Śmiałość nie mówi, czy tezy się sprawdziły – od tego jest <Link href="/metodologia#jakosc">trafność</Link>. Razem pokazują, czy analityk mówi coś nieoczywistego i czy ma przy tym rację.</li>
           </ul>
-          <p className="pk-example"><b>Przykład.</b> W 200 000 słów analityk postawił 3 śmiałe tezy (szanse 10%, 20%, 30%) i 20 oczywistych (po 90%). Punkty: 0,9 + 0,8 + 0,7 + 20 × 0,1 = 4,4. Wynik: 4,4 / 200 000 × 100 000 = <b>2,2</b>.</p>
+          <p className="pk-example"><b>Przykład.</b> Analityk postawił 40 sprawdzalnych tez. Dziesięć z nich miało w dniu wypowiedzi najwyżej 35% szans. Wynik: 10 / 40 = <b>25%</b>.</p>
         </>
       )}
       {own}

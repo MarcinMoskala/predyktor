@@ -76,7 +76,7 @@ export interface ProfileGroup {
   /** [trafność, trafność oczekiwana] z jednym miejscem po przecinku */ exact: [number, number] | null;
 }
 export interface DomainGroup extends ProfileGroup {
-  key: string; label: string; share: number; unverifiable: number;
+  key: string; label: string; share: number; /** bez materiałów, z których oceniamy tylko wylosowane prognozy */ unverifiable: number | null;
   explain: { score: number | null; ci: [number | null, number | null]; n: number };
   /** Ile tez z tej dziedziny było śmiałych (szansa najwyżej 35%) spośród sprawdzalnych. */
   bold: { n: number; of: number; share: number | null };
@@ -106,7 +106,9 @@ export interface Metrics {
   /** Średnia z materiałów ważona liczbą słów autora. `criteria`: % tez, które spełniają kryterium [częściowo, w pełni]; `flawed`: % tez z potwierdzoną wadą. */
   explain: { score: number | null; ci: [number | null, number | null]; n: number; words: number; theses: number; criteria: Record<ExplainKey, [number, number] | null>; flawed: number | null };
   frequency: {
-    score: number | null; boldSum: number; allPer100k: number | null; statements: number; analystWords: number;
+    /** odsetek tez śmiałych (szansa najwyżej 35%) wśród sprawdzalnych */ score: number | null;
+    /** tempo: punkty śmiałości na 100 tys. słów analityka */ per100k: number | null;
+    boldSum: number; allPer100k: number | null; statements: number; analystWords: number;
     /** materiały, z których oceniamy tylko wylosowane prognozy */ sampled?: number;
     classes: Record<"smiala" | "umiarkowana" | "oczywista" | "nieoceniona" | "niesprawdzalna", number>;
     byKind: Record<SourceKind, { sources: number; analystWords: number; statements: number; per100k: number | null }>;
@@ -179,7 +181,7 @@ export const explainLabel = (v: number) => (v >= 60 ? "bardzo dobre" : v >= 45 ?
 export const metricInfo: Record<MetricKey, { label: string; short: string; unit: string; question: string }> = {
   jakosc: { label: "Trafność ponad oczekiwania", short: "Trafność", unit: "pp", question: "O ile częściej predykcje się sprawdzały, niż można było oczekiwać w dniu wypowiedzi?" },
   wyjasnienia: { label: "Jakość wyjaśnień", short: "Wyjaśnienia", unit: "/ 100", question: "Ile można się nauczyć z tego, jak autor uzasadnia swoje tezy?" },
-  czestotliwosc: { label: "Śmiałe prognozy", short: "Śmiałość", unit: "pkt na 100 tys. słów", question: "Jak często padają nieoczywiste, sprawdzalne tezy – zamiast zapowiedzi tego, czego i tak wszyscy się spodziewali?" },
+  czestotliwosc: { label: "Śmiałe prognozy", short: "Śmiałość", unit: "%", question: "Jaka część sprawdzalnych tez była śmiała, czyli w dniu wypowiedzi mało kto by się ich spodziewał?" },
 };
 
 export const analyst = (id: string) => analysts.find(a => a.id === id);

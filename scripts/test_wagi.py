@@ -27,6 +27,16 @@ class Wagi(unittest.TestCase):
         u = z.scored_units([p("a", "sprawdzona", .5, 2, "s"), p("b", "sprawdzona", .5, 2, "s")])
         self.assertEqual((len(u), sum(x[2] for x in u[0])), (1, 2))
 
+    def test_niesprawdzalne_czesci_scenariusza_nie_obnizaja_punktow_smialosci(self):
+        tezy = [p("a", "sprawdzona", .2, scenariusz="s"), p("b", "otwarta", .4, scenariusz="s"), p("c", "chybiona", .9),
+                *(p(f"n{i}", "nierozstrzygalna", None, scenariusz="s") for i in range(3))]
+        self.assertAlmostEqual(z.punkty_smialosci(tezy), (.8 + .6) / 2 + .1)
+
+    def test_probki_to_materialy_ze_wszystkich_doborow_standardu(self):
+        for plik in sorted((z.AN / "cykle").glob("standard-*.json")):
+            cykl = z.load_json(plik)
+            self.assertLessEqual(set(cykl.get("materialy") or {}), set(z.materialy_z_losu(cykl["person"])), plik.name)
+
 
 if __name__ == "__main__":
     unittest.main()

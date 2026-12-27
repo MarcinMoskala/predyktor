@@ -5,8 +5,8 @@ export interface Miary {
   hitRate: number | null; expectedRate: number | null;
   /** ocenione tezy */ n: number; predictions: number; /** % tez niesprawdzalnych */ unverifiable: number | null;
   /** jakość wyjaśnień: średnia ważona i liczba materiałów */ explain: { score: number | null; n: number };
-  /** Śmiałość: w całym rankingu punkty na 100 tys. słów, w kategorii odsetek śmiałych tez. */ bold: number | null;
-  /** tylko w kategorii */ boldCount?: { n: number; of: number };
+  /** Śmiałość: odsetek tez śmiałych (szansa najwyżej 35%) wśród sprawdzalnych. */ bold: number | null;
+  boldCount?: { n: number; of: number };
 }
 export interface Wiersz { id: string; name: string; total: Miary; domains: Record<string, Miary> }
 
@@ -14,7 +14,7 @@ export const sortowania = {
   przewaga: "Przewaga nad oczekiwaniami (pp)",
   trafnosc: "Odsetek trafionych tez",
   wyjasnienia: "Jakość wyjaśnień",
-  smialosc: "Śmiałość",
+  smialosc: "Odsetek śmiałych tez",
   liczba: "Liczba ocenionych tez",
   sprawdzalnosc: "Najmniej tez niesprawdzalnych",
   nazwisko: "Nazwisko (A–Z)",
@@ -32,6 +32,7 @@ export const CENTYLE = [10, 50, 90] as const;
 export type Centyl = (typeof CENTYLE)[number];
 export const CENTYL: Centyl = 50;
 
+/** `centyl` to ustawienie sortowania według przewagi; przy innym sortowaniu zawsze CENTYL. */
 export interface Stan { kategoria: string; min: number; sort: Sortowanie; centyl: Centyl }
 export const domyslny: Stan = { kategoria: "", min: PROG, sort: "przewaga", centyl: CENTYL };
 
@@ -42,19 +43,22 @@ export const zKategoria = (s: Stan, kategoria: string): Stan =>
 /** Stan z adresu strony; nieznane wartości zastępuje domyślnymi. */
 export function czytaj(p: { get(k: string): string | null }, kategorie: string[]): Stan {
   const z = p.get("kategoria") ?? "", kategoria = kategorie.includes(z) ? z : "", min = Number(p.get("min")), sort = p.get("sort") ?? "";
-  return {
+  const s: Stan = {
     kategoria,
     min: (PROGI as readonly number[]).includes(min) ? min : progDla(kategoria),
     sort: Object.hasOwn(sortowania, sort) ? (sort as Sortowanie) : "przewaga",
     centyl: CENTYLE.find(c => String(c) === p.get("centyl")) ?? CENTYL,
   };
+  return s.sort === "przewaga" ? s : { ...s, centyl: CENTYL };
 }
+/** Czy filtry zawężają listę inaczej niż na początku; sortowanie i centyl to nie filtry. */
+export const filtruje = (s: Stan): boolean => s.kategoria !== domyslny.kategoria || s.min !== domyslny.min;
 export function zapisz(s: Stan): string {
   const p = new URLSearchParams();
   if (s.kategoria) p.set("kategoria", s.kategoria);
   if (s.min !== progDla(s.kategoria)) p.set("min", String(s.min));
   if (s.sort !== "przewaga") p.set("sort", s.sort);
-  if (s.centyl !== CENTYL) p.set("centyl", String(s.centyl));
+  if (s.sort === "przewaga" && s.centyl !== CENTYL) p.set("centyl", String(s.centyl));
   return p.toString();
 }
 
