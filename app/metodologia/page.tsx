@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, Quote, Scale, TextSearch } from "lucide-react";
-import { REPO, analysts, books, metricInfo, outcomeInfo } from "@/lib/dane";
+import { REPO, analysts, books, metricInfo, outcomeInfo, rankInfo } from "@/lib/dane";
+import { ranks } from "@/lib/wyniki";
 import { Badge, Crumbs, metricKeys, outcomeKeys } from "@/components/Widok";
 import { Explain } from "@/components/Wzory";
 import { Komentuj } from "@/components/Komentarze";
@@ -42,10 +43,19 @@ export default function Page() {
             <li key={o}>
               <Badge outcome={o} />
               <span>{outcomeInfo[o].desc}</span>
-              <small>{["sprawdzona", "chybiona"].includes(o) ? "Wchodzi do trafności z wagą 1." : o.startsWith("kierunek") ? "Wchodzi do trafności z wagą ½." : o === "otwarta" ? "Nie wchodzi do trafności." : "Nie wchodzi do trafności, nie daje punktów śmiałości, obniża jasność."}</small>
+              <small>{["sprawdzona", "chybiona"].includes(o) ? "Wchodzi do trafności w całości." : o.startsWith("kierunek") ? "Wchodzi do trafności w połowie." : o === "otwarta" ? "Nie wchodzi do trafności." : "Nie wchodzi do trafności, nie daje punktów śmiałości, obniża jasność."}</small>
             </li>
           ))}
         </ul>
+      </section>
+      <section id="ranga" className="pk-section" {...dk({ label: "Ranga tezy", entity: { type: "method", key: "ranga" }, kind: "question" })}>
+        <div className="pk-h-row"><h2 className="pk-h2">Ranga tezy: główna czy rzucona mimochodem</h2>
+          <Komentuj cel={{ label: "Ranga tezy", entity: { type: "method", key: "ranga" }, kind: "question" }} ikona /></div>
+        <p className="pk-question">Teza, której autor poświęcił cały odcinek, liczy się w trafności cztery razy mocniej niż zdanie wtrącone przy innym temacie.</p>
+        <ul className="pk-outcomes">
+          {ranks.map(r => <li key={r}><b>{rankInfo[r].label}</b><span>{rankInfo[r].desc}</span><small>Waga {rankInfo[r].waga}.</small></li>)}
+        </ul>
+        <p>Rangę nadaje model językowy na podstawie tytułu, cytatu z otoczeniem i innych prognoz z tego materiału, bez wiedzy o autorze i wyniku. Gdy teza padła kilka razy, liczy się najwyższa ranga. Wagi ustaliliśmy z góry, a nie dobraliśmy do wyników. Oceniający nie widzi całego materiału, więc granice bywają nieostre: gdy część tez oceniono drugi raz, ranga czasem różniła się o jeden stopień. Dlatego na stronie trafności każdego analityka podajemy też wynik bez rang.</p>
       </section>
       <section id="spor" className="pk-section" {...dk({ label: "Spór o każdą ocenę", entity: { type: "method", key: "spor" }, kind: "question" })}>
         <div className="pk-h-row"><h2 className="pk-h2">Spór o każdą ocenę</h2>

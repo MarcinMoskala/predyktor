@@ -6,11 +6,11 @@ import { useRouter, usePathname, useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import { Search } from "lucide-react";
 import { norm } from "@/lib/tekst";
-import { outcomeInfo, type Outcome } from "@/lib/wyniki";
+import { outcomeInfo, rankInfo, ranks, type Outcome, type Rank } from "@/lib/wyniki";
 
 export interface Item {
   id: string; title: string; outcome: Outcome; clarity: number | null; n: number;
-  first: string | null; last: string | null; kinds: ("article" | "video" | "book")[]; chapter?: string; domain?: string;
+  first: string | null; last: string | null; kinds: ("article" | "video" | "book")[]; chapter?: string; domain?: string; rank?: Rank;
 }
 const PAGE = 25;
 const sorts = {
@@ -28,6 +28,7 @@ export default function ListaPredykcji({ items, domains = {} }: { items: Item[];
   const router = useRouter(), path = usePathname(), params = useSearchParams();
   const wynik = params.get("wynik") ?? "wszystkie";
   const dziedzina = params.get("dziedzina") ?? "";
+  const ranga = ranks.find(r => rankInfo[r].key === params.get("ranga"));
   const sort = (params.get("sort") as Sort) in sorts ? (params.get("sort") as Sort) : "data-malejaco";
   const [q, setQ] = useState("");
   const [shown, setShown] = useState(PAGE);
@@ -48,7 +49,7 @@ export default function ListaPredykcji({ items, domains = {} }: { items: Item[];
 
   const list = useMemo(() => {
     const nq = norm(q.trim());
-    const f = items.filter(i => (wynik === "wszystkie" || i.outcome === wynik) && (!dziedzina || i.domain === dziedzina)
+    const f = items.filter(i => (wynik === "wszystkie" || i.outcome === wynik) && (!dziedzina || i.domain === dziedzina) && (ranga == null || i.rank === ranga)
       && (!nq || norm(i.title).includes(nq)));
     const dir = sort.endsWith("rosnaco") ? 1 : -1;
     const byDate = (i: Item) => i.last ?? i.first ?? "";
@@ -60,7 +61,7 @@ export default function ListaPredykcji({ items, domains = {} }: { items: Item[];
       return byDate(a).localeCompare(byDate(b)) * dir;
     });
     return f;
-  }, [items, wynik, dziedzina, sort, q]);
+  }, [items, wynik, dziedzina, ranga, sort, q]);
 
   return (
     <div className="pk-list" id="predykcje">
@@ -80,6 +81,14 @@ export default function ListaPredykcji({ items, domains = {} }: { items: Item[];
         <label className="pk-search"><Search size={15} />
           <input type="search" placeholder="Szukaj w tytułach predykcji…" value={q} onChange={e => { setQ(e.target.value); setShown(PAGE); }} aria-label="Szukaj w predykcjach" />
         </label>
+        {items.some(i => i.rank != null) && (
+          <label className="pk-select">Ranga:
+            <select value={ranga == null ? "" : rankInfo[ranga].key} onChange={e => set("ranga", e.target.value, "")}>
+              <option value="">wszystkie</option>
+              {ranks.map(r => <option key={r} value={rankInfo[r].key}>{rankInfo[r].label} ({items.filter(i => i.rank === r).length})</option>)}
+            </select>
+          </label>
+        )}
         <label className="pk-select">Sortuj:
           <select value={sort} onChange={e => set("sort", e.target.value, "data-malejaco")}>
             {Object.entries(sorts).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
@@ -97,6 +106,7 @@ export default function ListaPredykcji({ items, domains = {} }: { items: Item[];
                   <span>{i.first === i.last || !i.last ? d(i.first) : `${d(i.first)} – ${d(i.last)}`}</span>
                   <span>{i.n} {i.n === 1 ? "wypowiedź" : i.n < 5 ? "wypowiedzi" : "wypowiedzi"}</span>
                   <span>{i.kinds.map(k => k === "video" ? "wideo" : k === "book" ? "książka" : "artykuł").join(" + ")}</span>
+                  {i.rank != null && i.rank !== 1 && <span>{rankInfo[i.rank].label}</span>}
                   {i.chapter && <span>{i.chapter}</span>}
                 </span>
               </span>
