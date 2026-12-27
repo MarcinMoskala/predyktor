@@ -976,7 +976,8 @@ def metrics(person, predictions, statements, sources, seed=None, wszystkie=None)
         rng = random.Random(seed)
         boots = sorted(a for a in (advantage([units[rng.randrange(len(units))] for _ in units])[0] for _ in range(4000)) if a is not None) if units else []
         ci = [round(100 * boots[int(0.05 * len(boots))]), round(100 * boots[int(0.95 * len(boots)) - 1])] if boots else [None, None]
-        return {"score": round(100 * adv) if adv is not None else None, "ci": ci,
+        band = pasmo(boots)
+        return {"score": round(100 * adv) if adv is not None else None, "ci": ci, "band": band,
                 "hitRate": round(100 * hit) if hit is not None else None, "expectedRate": round(100 * exp) if exp is not None else None,
                 "exact": [round(100 * hit, 1), round(100 * exp, 1)] if hit is not None else None,  # z ułamkiem, żeby odejmowanie na stronie się zgadzało
                 "n": sum(len(u) for u in units), "units": len(units)}
@@ -985,7 +986,7 @@ def metrics(person, predictions, statements, sources, seed=None, wszystkie=None)
     withdir = summary(scored_units(liczone), seed)
     po_rowno = advantage(scored_units(liczone, rowno=True))[0]  # dla porównania: ten sam wynik, gdyby ranga się nie liczyła
     # główny wynik liczy tezy rozstrzygnięte (waga 1) i kierunkowe (waga ½), razy waga rangi; same rozstrzygnięte są pokazane obok
-    withdir, hard = ({**x, "score": None, "ci": [None, None]} if x["n"] < MIN_N else x for x in (withdir, hard))  # garstka tez to przypadek, nie wynik
+    withdir, hard = ({**x, "score": None, "ci": [None, None], "band": [None, None]} if x["n"] < MIN_N else x for x in (withdir, hard))  # garstka tez to przypadek, nie wynik
     reviewed = [p for p in preds if p["outcome"] != "otwarta" and not p.get("unreviewed")]
     # próbki losujemy tylko spośród sprawdzalnych prognoz, więc udział niesprawdzalnych liczymy z materiałów ocenionych w całości
     probki = {k: x for k, x in sources.items() if x["person"] == person and x.get("probka")}
@@ -1055,6 +1056,11 @@ MIN_PRZYKLADOW_WNIOSKU = 4  # tyle prognoz musi potwierdzać wniosek
 PRZECIW_NA_ZA = {"mocna-strona": 1 / 3, "warunek": 1 / 3, "powtarzany-blad": 1 / 2}
 
 
+def pasmo(boots):
+    """10. i 90. centyl przewagi (w pp, z ułamkiem do układania rankingu) z posortowanych losowań."""
+    return [round(100 * boots[int(0.1 * len(boots))], 1), round(100 * boots[int(0.9 * len(boots)) - 1], 1)] if boots else [None, None]
+
+
 def group_summary(preds, seed):
     """Przewaga w podzbiorze predykcji, liczona jak główny wynik: twarde rozstrzygnięcia z wagą 1, kierunki z wagą ½, razy waga rangi."""
     units = scored_units(preds)
@@ -1065,11 +1071,12 @@ def group_summary(preds, seed):
     out = {"n": sum(len(u) for u in units), "hard": len(twarde), "hardScore": proc(ta), "hardHitRate": proc(th), "hardExpectedRate": proc(te),
            "score": round(100 * adv) if adv is not None else None,
            "hitRate": round(100 * hit) if hit is not None else None,
-           "expectedRate": round(100 * exp) if exp is not None else None, "ci": [None, None],
+           "expectedRate": round(100 * exp) if exp is not None else None, "ci": [None, None], "band": [None, None],
            "exact": [round(100 * hit, 1), round(100 * exp, 1)] if hit is not None else None}
     if len(units) >= 3:
         rng = random.Random(seed)
         boots = sorted(x for x in (advantage([units[rng.randrange(len(units))] for _ in units])[0] for _ in range(2000)) if x is not None)
+        out["band"] = pasmo(boots)
         out["ci"] = [round(100 * boots[int(0.05 * len(boots))]), round(100 * boots[int(0.95 * len(boots)) - 1])]
     return out
 
