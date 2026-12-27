@@ -64,7 +64,7 @@ export interface ProfileGroup {
   n: number; hard: number; score: number | null; hitRate: number | null; expectedRate: number | null;
   /** to samo bez tez kierunkowych */
   hardScore: number | null; hardHitRate: number | null; hardExpectedRate: number | null;
-  ci: [number | null, number | null]; predictions: number; enough: boolean;
+  ci: [number | null, number | null]; /** 10. i 90. centyl przewagi */ band: [number | null, number | null]; predictions: number; enough: boolean;
   /** [trafność, trafność oczekiwana] z jednym miejscem po przecinku */ exact: [number, number] | null;
 }
 export interface DomainGroup extends ProfileGroup {
@@ -84,7 +84,8 @@ export interface Profile {
 }
 export interface Metrics {
   quality: {
-    score: number | null; ci: [number | null, number | null]; hitRate: number | null; expectedRate: number | null;
+    score: number | null; ci: [number | null, number | null]; /** 10. i 90. centyl przewagi */ band: [number | null, number | null];
+    hitRate: number | null; expectedRate: number | null;
     /** [trafność, trafność oczekiwana] z jednym miejscem po przecinku */ exact: [number, number] | null;
     n: number; units: number; counts: Record<Outcome, number>; legacy: number | null;
     bold: { n: number; hits: number }; meanPrior: number | null;

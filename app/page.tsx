@@ -12,11 +12,11 @@ const osoby: Osoba[] = analysts.map(a => {
   return {
     id: a.id, name: a.name, color: palette[a.id].color, avatar: <Avatar id={a.id} />, karta: <Karta a={a} />,
     total: {
-      score: q.score, ci: q.ci, exact: q.exact, hitRate: q.hitRate, expectedRate: q.expectedRate, n: q.n, predictions: a.metrics.predictions,
+      score: q.score, ci: q.ci, band: q.band, exact: q.exact, hitRate: q.hitRate, expectedRate: q.expectedRate, n: q.n, predictions: a.metrics.predictions,
       unverifiable: q.unverifiable.share, clarity: { score: clarity.score, statements: clarity.statements }, bold: frequency.score,
     },
     domains: Object.fromEntries((profile?.domains ?? []).map(d => [d.key, {
-      score: d.enough ? d.score : null, ci: d.ci, exact: d.exact, hitRate: d.hitRate, expectedRate: d.expectedRate, n: d.n, predictions: d.predictions,
+      score: d.enough ? d.score : null, ci: d.ci, band: d.band, exact: d.exact, hitRate: d.hitRate, expectedRate: d.expectedRate, n: d.n, predictions: d.predictions,
       unverifiable: d.unverifiable, clarity: d.clarity, bold: d.bold.share, boldCount: { n: d.bold.n, of: d.bold.of },
     }])),
   };
@@ -65,7 +65,7 @@ export default function Page() {
         </span>
       </aside>
       <p className="pk-fine">
-        Oceny opisują wypowiedzi z ocenionych materiałów, a nie całą działalność analityka. Trafność podajemy z 90-procentowym przedziałem niepewności: gdy przedziały dwóch analityków się nakładają, różnica między nimi nie jest rozstrzygnięta. W pojedynczej kategorii tez jest mniej, więc przedziały są szersze. Gdy przedział obejmuje zero, nie wiadomo, czy analityk trafia częściej, niż można było oczekiwać. Rozstrzygnięcia ustalał oceniający, który nie znał autorów tez.
+        Oceny opisują wypowiedzi z ocenionych materiałów, a nie całą działalność analityka. Trafność podajemy z 90-procentowym przedziałem niepewności: gdy przedziały dwóch analityków się nakładają, różnica między nimi nie jest rozstrzygnięta. W pojedynczej kategorii tez jest mniej, więc przedziały są szersze. Przełącznik „Centyl” układa ranking według ostrożnej (10) albo optymistycznej (90) wartości z tego przedziału. Gdy przedział obejmuje zero, nie wiadomo, czy analityk trafia częściej, niż można było oczekiwać. Rozstrzygnięcia ustalał oceniający, który nie znał autorów tez.
       </p>
     </div>
   );

@@ -4,10 +4,11 @@ import { usePathname, useSearchParams } from "next/navigation";
 import { Fragment, Suspense, type ReactNode } from "react";
 import { ChevronRight } from "lucide-react";
 import { Komentuj } from "@/components/Komentarze";
-import { CiBar, ciTekst, Meter } from "@/components/Miary";
+import Przewaga, { CentylKontekst, nazwyCentyli } from "@/components/Centyl";
+import { ciTekst, Meter } from "@/components/Miary";
 import { dk } from "@/lib/komentarz-cel";
-import { czytaj, domyslny, PROG, PROGI, sortowania, uloz, zapisz, zKategoria, type Miary, type Sortowanie, type Stan, type Wiersz } from "@/lib/ranking";
-import { odmiana, signed } from "@/lib/tekst";
+import { CENTYL, CENTYLE, czytaj, domyslny, PROG, PROGI, sortowania, uloz, zapisz, zKategoria, type Centyl, type Miary, type Sortowanie, type Stan, type Wiersz } from "@/lib/ranking";
+import { odmiana } from "@/lib/tekst";
 
 /** Analityk w rankingu: liczby do filtrowania oraz gotowa karta z całego dorobku, zbudowana na serwerze. */
 export interface Osoba extends Wiersz { color: string; avatar: ReactNode; karta: ReactNode }
@@ -32,7 +33,7 @@ function ZAdresu(p: Props) {
 }
 
 function Widok({ osoby, kategorie, stan, zmien = () => {} }: Props & { stan: Stan; zmien?: (z: Partial<Stan>) => void }) {
-  const { lista, zaMalo, bezPrzewagi } = uloz(osoby, stan);
+  const { lista, zaMalo } = uloz(osoby, stan);
   const kategoria = kategorie.find(k => k.key === stan.kategoria);
   const osoba = new Map(osoby.map(o => [o.id, o]));
   const nizszyProg = PROGI.filter(p => p < stan.min && zaMalo.some(x => x.m.n >= p)).at(-1);
@@ -69,9 +70,16 @@ function Widok({ osoby, kategorie, stan, zmien = () => {} }: Props & { stan: Sta
               {PROGI.map(p => <option key={p} value={p}>co najmniej {p}</option>)}
             </select>
           </label>
-          <label className="pk-check">
-            <input type="checkbox" checked={stan.dodatnia} onChange={e => zmien({ dodatnia: e.target.checked })} />
-            <span>Tylko wyraźnie lepsi od oczekiwań</span>
+          <div className="pk-rank-prog pk-szeroki" role="group" aria-label="Centyl, na którym oceniamy przewagę">
+            <span>Centyl</span>
+            <div className="pk-segment">
+              {CENTYLE.map(c => <button key={c} type="button" aria-pressed={stan.centyl === c} className={stan.centyl === c ? "on" : ""} title={nazwyCentyli[c]} onClick={() => zmien({ centyl: c })}>{c}</button>)}
+            </div>
+          </div>
+          <label className="pk-select pk-waski">Centyl
+            <select value={stan.centyl} onChange={e => zmien({ centyl: Number(e.target.value) as Centyl })}>
+              {CENTYLE.map(c => <option key={c} value={c}>{c} – {nazwyCentyli[c]}</option>)}
+            </select>
           </label>
           <label className="pk-select pk-rank-sort">Sortuj
             <select value={stan.sort} onChange={e => zmien({ sort: e.target.value as Sortowanie })}>
@@ -82,10 +90,12 @@ function Widok({ osoby, kategorie, stan, zmien = () => {} }: Props & { stan: Sta
       </div>
       <p className="pk-count" aria-live="polite">
         {lista.length} z {osoby.length} analityków{kategoria && <> · kategoria: <b>{kategoria.label}</b></>}
-        {bezPrzewagi > 0 && ` · pominięci: ${bezPrzewagi}`}
         {zapisz(stan) && <> · <button className="pk-czysc" onClick={() => zmien(domyslny)}>wyczyść filtry</button></>}
       </p>
-      {stan.dodatnia && <p className="pk-rank-opis">Widać tylko osoby, które trafiają częściej, niż można było oczekiwać, i raczej nie jest to przypadek: cały 90-procentowy przedział ich przewagi leży powyżej zera.</p>}
+      {stan.centyl !== CENTYL && <p className="pk-rank-opis">{stan.centyl === 10
+        ? "Ocena ostrożna: przewaga jest najpewniej co najmniej taka jak podana (z około 90-procentową pewnością). Zyskują osoby z dużą liczbą tez."
+        : "Ocena optymistyczna: przewaga najpewniej nie jest większa niż podana (z około 90-procentową pewnością). Zyskują osoby z małą liczbą tez."}</p>}
+      <CentylKontekst value={stan.centyl}>
       <div className="pk-ranking">
         {lista.map(({ w, m }, i) => (
           <Fragment key={w.id}>
@@ -99,6 +109,7 @@ function Widok({ osoby, kategorie, stan, zmien = () => {} }: Props & { stan: Sta
           </Fragment>
         ))}
       </div>
+      </CentylKontekst>
       {!lista.length && <p className="pk-empty">Nikt nie spełnia tych warunków.</p>}
       {zaMalo.length > 0 && (
         <p className="pk-fine">
@@ -123,29 +134,32 @@ function KartaKategorii({ o, m, kategoria }: { o: Osoba; m: Miary; kategoria: { 
         <span className="pk-card-go">Zobacz predykcje <ChevronRight size={14} /></span>
       </Link>
       <div className="pk-tiles">
-        <Kafelek label="Trafność ponad oczekiwania" value={m.score == null ? null : signed(m.score)} unit=" pp" cel={cel}
-          pasek={<CiBar score={m.score} ci={m.ci} color={o.color} />}
+        <Kafelek label="Trafność ponad oczekiwania" liczba={m.score == null ? null : <Przewaga score={m.score} ci={m.ci} band={m.band} color={o.color} />} cel={cel}
           opis={[`trafność ${m.hitRate}% przy oczekiwanej ${m.expectedRate}% · ${tez(m.n)}`, ciTekst(m.ci), `niesprawdzalnych tez: ${m.unverifiable}%`]} />
-        <Kafelek label="Jasność predykcji" value={m.clarity.score} unit=" / 100"
-          pasek={<Meter value={m.clarity.score} color={o.color} />}
+        <Kafelek label="Jasność predykcji" liczba={m.clarity.score == null ? null : <Liczba value={m.clarity.score} unit=" / 100" color={o.color} />}
           opis={[`z ${m.clarity.statements} ocenionych wypowiedzi`]} />
-        <Kafelek label="Śmiałe tezy" value={m.bold} unit="%"
-          pasek={<Meter value={m.bold} color={o.color} />}
+        <Kafelek label="Śmiałe tezy" liczba={m.bold == null ? null : <Liczba value={m.bold} unit="%" color={o.color} />}
           opis={[`${m.boldCount?.n} z ${m.boldCount?.of} sprawdzalnych tez miało w dniu wypowiedzi najwyżej 35% szans`]} />
       </div>
     </section>
   );
 }
 
-function Kafelek({ label, value, unit, pasek, opis, cel }: { label: string; value: string | number | null; unit: string; pasek: ReactNode; opis: string[]; cel?: Parameters<typeof Komentuj>[0]["cel"] }) {
+const Liczba = ({ value, unit, color }: { value: number; unit: string; color: string }) => (
+  <>
+    <strong className="pk-tile-value"><span className="mono">{value}</span><em>{unit}</em></strong>
+    <Meter value={value} color={color} />
+  </>
+);
+
+function Kafelek({ label, liczba, opis, cel }: { label: string; liczba: ReactNode; opis: string[]; cel?: Parameters<typeof Komentuj>[0]["cel"] }) {
   return (
     <div className="pk-tile-wrap">
       <div className="pk-tile pk-tile-stat">
         <span className="pk-tile-label">{label}</span>
-        {value == null ? <strong className="pk-tile-null">za mało danych</strong> : (
+        {liczba == null ? <strong className="pk-tile-null">za mało danych</strong> : (
           <>
-            <strong className="pk-tile-value"><span className="mono">{value}</span><em>{unit}</em></strong>
-            {pasek}
+            {liczba}
             {opis.filter(Boolean).map(t => <small key={t} className="pk-tile-note mono">{t}</small>)}
           </>
         )}

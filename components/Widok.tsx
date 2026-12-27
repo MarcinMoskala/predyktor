@@ -1,12 +1,13 @@
 import Link from "next/link";
 import { BookOpen, FileText, Play, ChevronRight, CalendarDays } from "lucide-react";
 import { Komentuj } from "@/components/Komentarze";
-import { CiBar, ciTekst, Meter } from "@/components/Miary";
+import Przewaga from "@/components/Centyl";
+import { ciTekst, Meter } from "@/components/Miary";
 import { dk } from "@/lib/komentarz-cel";
 import { fmt } from "@/lib/tekst";
 import { analysts, dateLabel, metricInfo, outcomeInfo, palette, signed, snapshot, type MetricKey, type Metrics, type Outcome, type SourceKind } from "@/lib/dane";
 
-export { CiBar, fmt, Meter };
+export { fmt, Meter };
 export const metricSlug: Record<MetricKey, string> = { jakosc: "jakosc", jasnosc: "jasnosc", czestotliwosc: "czestotliwosc" };
 export const metricKeys: MetricKey[] = ["jakosc", "jasnosc", "czestotliwosc"];
 export const outcomeKeys = Object.keys(outcomeInfo) as Outcome[];
@@ -88,11 +89,15 @@ export function MetricTile({ a, k, compact = false, base = "/analitycy/" + a.id,
         </>
       ) : (
         <>
-          <strong className="pk-tile-value">
-            <span className="mono">{k === "jakosc" ? signed(v) : fmt(v, k === "czestotliwosc" ? 1 : 0)}</span>
-            <em>{k === "jasnosc" ? " / 100" : " " + info.unit}</em>
-          </strong>
-          {k === "jakosc" ? <CiBar score={a.metrics.quality.score} ci={a.metrics.quality.ci} color={color} /> : <Meter value={v} max={k === "czestotliwosc" ? frequencyMax() : 100} color={color} />}
+          {k === "jakosc" ? <Przewaga score={v} ci={a.metrics.quality.ci} band={a.metrics.quality.band} color={color} /> : (
+            <>
+              <strong className="pk-tile-value">
+                <span className="mono">{fmt(v, k === "czestotliwosc" ? 1 : 0)}</span>
+                <em>{k === "jasnosc" ? " / 100" : " " + info.unit}</em>
+              </strong>
+              <Meter value={v} max={k === "czestotliwosc" ? frequencyMax() : 100} color={color} />
+            </>
+          )}
           <small className="pk-tile-note mono">{metricSub(a, k)}</small>
           {k === "jakosc" && <small className="pk-tile-note mono">{ciLabel(a)}</small>}
           {k === "jakosc" && (
