@@ -11,6 +11,8 @@ export const SIGNALS_URL = process.env.NEXT_PUBLIC_SIGNALS_URL || "https://signa
 export const SIGNALS_KEY = process.env.NEXT_PUBLIC_SIGNALS_KEY ?? "pk_gYvzJ6yP1Kmu0eHhdpaE6AgzYGLaux10";
 export const signalsEnabled = Boolean(SIGNALS_URL && SIGNALS_KEY);
 
+const lokalnie = () => typeof location !== "undefined" && ["localhost", "127.0.0.1"].includes(location.hostname);
+
 let client: InsightsClient | null = null;
 
 /** Jeden klient na załadowanie strony. Poza przeglądarką (SSR) SDK zwraca klienta, który nic nie robi. */
@@ -19,14 +21,14 @@ export function signals(): InsightsClient {
     const dnt = typeof navigator !== "undefined" &&
       ((navigator as Navigator & { globalPrivacyControl?: boolean }).globalPrivacyControl === true || navigator.doNotTrack === "1");
     client = createInsights({
-      baseUrl: signalsEnabled ? SIGNALS_URL : "",
+      // Signals przyjmuje żądania tylko z adresu strony; lokalnie każde kończyłoby się błędem 403, więc pusty adres wyłącza SDK.
+      baseUrl: signalsEnabled && !lokalnie() ? SIGNALS_URL : "",
       projectKey: SIGNALS_KEY,
       app: "predyktor",
       // Identyfikator w localStorage: dzięki niemu czytelnik widzi swoje wiadomości i odpowiedzi po powrocie.
       identity: "persistent",
       autoErrors: !dnt,
       autoClicks: false,
-      internal: () => typeof location !== "undefined" && ["localhost", "127.0.0.1"].includes(location.hostname),
     });
   }
   return client;
