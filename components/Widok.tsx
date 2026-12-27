@@ -1,9 +1,12 @@
 import Link from "next/link";
 import { BookOpen, FileText, Play, ChevronRight, CalendarDays } from "lucide-react";
 import { Komentuj } from "@/components/Komentarze";
+import { CiBar, ciTekst, Meter } from "@/components/Miary";
 import { dk } from "@/lib/komentarz-cel";
+import { fmt } from "@/lib/tekst";
 import { analysts, dateLabel, metricInfo, outcomeInfo, palette, signed, snapshot, type MetricKey, type Metrics, type Outcome, type SourceKind } from "@/lib/dane";
 
+export { CiBar, fmt, Meter };
 export const metricSlug: Record<MetricKey, string> = { jakosc: "jakosc", jasnosc: "jasnosc", czestotliwosc: "czestotliwosc" };
 export const metricKeys: MetricKey[] = ["jakosc", "jasnosc", "czestotliwosc"];
 export const outcomeKeys = Object.keys(outcomeInfo) as Outcome[];
@@ -41,18 +44,6 @@ export function SnapshotDate() {
   return <span className="pk-date"><CalendarDays size={14} />stan na {dateLabel(snapshot, true)}</span>;
 }
 
-export const fmt = (n: number | null | undefined, digits = 0) =>
-  n == null ? "—" : n.toLocaleString("pl-PL", { maximumFractionDigits: digits, minimumFractionDigits: digits });
-
-export function Meter({ value, max = 100, color }: { value: number | null; max?: number; color: string }) {
-  const w = value == null ? 0 : Math.min(100, Math.max(0, (value / max) * 100));
-  return (
-    <div className="pk-meter" role="img" aria-label={value == null ? "brak danych" : `${fmt(value)} na skali do ${fmt(max)}`}>
-      <i style={{ width: w + "%", background: color }} />
-    </div>
-  );
-}
-
 /** Analityk, książka albo źródło – wszystko, co ma nazwę i miary. */
 type Rated = { name: string; pending?: number; metrics: Metrics };
 /** Znaczek przy analityku, którego tezy są jeszcze w trakcie oceny. */
@@ -80,10 +71,7 @@ export function frequencyMax() {
 }
 
 /** Przedział niepewności oceny trafności (90%) jako tekst. */
-export const ciLabel = (a: Rated) => {
-  const [lo, hi] = a.metrics.quality.ci;
-  return lo == null ? "" : `90% przedział: ${signed(lo)} … ${signed(hi)} pp`;
-};
+export const ciLabel = (a: Rated) => ciTekst(a.metrics.quality.ci);
 
 export function MetricTile({ a, k, compact = false, base = "/analitycy/" + a.id, person = a.id }: { a: Rated & { id: string }; k: MetricKey; compact?: boolean; base?: string; person?: string }) {
   const info = metricInfo[k], v = metricValue(a, k), color = palette[person]?.color ?? "#385d9a";
@@ -104,7 +92,7 @@ export function MetricTile({ a, k, compact = false, base = "/analitycy/" + a.id,
             <span className="mono">{k === "jakosc" ? signed(v) : fmt(v, k === "czestotliwosc" ? 1 : 0)}</span>
             <em>{k === "jasnosc" ? " / 100" : " " + info.unit}</em>
           </strong>
-          {k === "jakosc" ? <CiBar a={a} color={color} /> : <Meter value={v} max={k === "czestotliwosc" ? frequencyMax() : 100} color={color} />}
+          {k === "jakosc" ? <CiBar score={a.metrics.quality.score} ci={a.metrics.quality.ci} color={color} /> : <Meter value={v} max={k === "czestotliwosc" ? frequencyMax() : 100} color={color} />}
           <small className="pk-tile-note mono">{metricSub(a, k)}</small>
           {k === "jakosc" && <small className="pk-tile-note mono">{ciLabel(a)}</small>}
           {k === "jakosc" && (
@@ -118,20 +106,6 @@ export function MetricTile({ a, k, compact = false, base = "/analitycy/" + a.id,
       <span className="pk-tile-more">Szczegóły oceny <ChevronRight size={13} /></span>
     </Link>
     <Komentuj cel={cel} ikona />
-    </div>
-  );
-}
-
-/** Pasek przewagi: oś od −30 do +30 pp, kreska w zerze (= trafność zgodna z oczekiwaniami), odcinek = przedział 90%. */
-export function CiBar({ a, color }: { a: Rated; color: string }) {
-  const q = a.metrics.quality, R = 30;
-  const x = (v: number) => Math.min(100, Math.max(0, ((v + R) / (2 * R)) * 100));
-  const [lo, hi] = q.ci;
-  return (
-    <div className="pk-cibar" role="img" aria-label={`przewaga ${signed(q.score)} pp, ${ciLabel(a)}`}>
-      <span className="pk-cibar-zero" style={{ left: "50%" }} />
-      {lo != null && hi != null && <span className="pk-cibar-ci" style={{ left: x(lo) + "%", width: x(hi) - x(lo) + "%", background: color }} />}
-      {q.score != null && <span className="pk-cibar-dot" style={{ left: x(q.score) + "%", borderColor: color }} />}
     </div>
   );
 }

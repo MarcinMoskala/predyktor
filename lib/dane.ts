@@ -1,6 +1,9 @@
 import raw from "./dane/predyktor.json";
+import { signed } from "./tekst";
+import { outcomeInfo, type Outcome } from "./wyniki";
 
-export type Outcome = "sprawdzona" | "chybiona" | "kierunek-zgodny" | "kierunek-niezgodny" | "otwarta" | "nierozstrzygalna";
+export { outcomeInfo, signed, type Outcome };
+
 export type CriterionKey = "podmiot" | "rozstrzygalnosc" | "termin" | "kierunek";
 export type MetricKey = "jakosc" | "jasnosc" | "czestotliwosc";
 
@@ -60,10 +63,17 @@ export interface ProfileGroup {
   /** to samo bez tez kierunkowych */
   hardScore: number | null; hardHitRate: number | null; hardExpectedRate: number | null;
   ci: [number | null, number | null]; predictions: number; enough: boolean;
+  /** [trafność, trafność oczekiwana] z jednym miejscem po przecinku */ exact: [number, number] | null;
+}
+export interface DomainGroup extends ProfileGroup {
+  key: string; label: string; share: number; unverifiable: number;
+  clarity: { score: number | null; statements: number };
+  /** Ile tez z tej dziedziny było śmiałych (szansa najwyżej 35%) spośród sprawdzalnych. */
+  bold: { n: number; of: number; share: number | null };
 }
 export interface Profile {
   total: ProfileGroup;
-  domains: (ProfileGroup & { key: string; label: string; share: number; unverifiable: number })[];
+  domains: DomainGroup[];
   boldness: (ProfileGroup & { key: string; label: string })[];
   types: Record<"prognoza" | "warunkowa" | "scenariusz" | "ostrzezenie", number>;
   certainty: Record<"wysoka" | "srednia" | "niska" | "brak", number>;
@@ -138,15 +148,6 @@ export const palette: Record<string, { initials: string; color: string; tint: st
   "pawel-jezowski": { initials: "PJ", color: "#7a3b6e", tint: "#f3e3ef" },
 };
 
-export const outcomeInfo: Record<Outcome, { label: string; tone: "good" | "bad" | "goodSoft" | "badSoft" | "neutral" | "muted"; desc: string }> = {
-  "sprawdzona": { label: "Sprawdzona", tone: "good", desc: "Zdarzenie rozstrzygnęło się tak, jak przewidywał analityk." },
-  "chybiona": { label: "Chybiona", tone: "bad", desc: "Zdarzenie rozstrzygnęło się wbrew przewidywaniu." },
-  "kierunek-zgodny": { label: "Kierunek zgodny", tone: "goodSoft", desc: "Brak ostatecznego rozstrzygnięcia, ale późniejsze zdarzenia i twarde dane wyraźnie pokazują ruch w przewidywaną stronę." },
-  "kierunek-niezgodny": { label: "Kierunek niezgodny", tone: "badSoft", desc: "Brak ostatecznego rozstrzygnięcia, ale późniejsze zdarzenia i twarde dane wyraźnie pokazują ruch w przeciwną stronę." },
-  "otwarta": { label: "Otwarta", tone: "neutral", desc: "Termin jeszcze nie minął, zdarzenie nie zaszło albo twarde dane nie pokazują wyraźnego kierunku." },
-  "nierozstrzygalna": { label: "Nierozstrzygalna", tone: "muted", desc: "Sformułowanie nie pozwala stwierdzić, czy się spełniło (brak mierzalnego skutku, scenariusz bez wyboru, intencja zamiast zdarzenia)." },
-};
-
 export const criteria: { key: CriterionKey; label: string; question: string }[] = [
   { key: "podmiot", label: "Konkretny podmiot i zdarzenie", question: "Czy wiadomo, kto lub co i jakie zdarzenie jest przewidywane?" },
   { key: "rozstrzygalnosc", label: "Rozstrzygalność", question: "Czy da się obiektywnie stwierdzić, że się spełniło lub nie?" },
@@ -217,7 +218,6 @@ export function dateLabel(iso: string | null, long = false) {
 }
 
 export const pct = (x: number | null | undefined) => (x == null ? "—" : Math.round(x * 100) + "%");
-export const signed = (n: number | null | undefined) => (n == null ? "—" : (n > 0 ? "+" : n < 0 ? "−" : "±") + Math.abs(n));
 export function boldness(prior: number | undefined) {
   if (prior == null) return null;
   return prior <= 0.35 ? { label: "śmiała", tone: "good" } : prior >= 0.8 ? { label: "oczywista", tone: "muted" } : { label: "umiarkowana", tone: "neutral" };

@@ -6,7 +6,7 @@ import { useRouter, usePathname, useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import { Search } from "lucide-react";
 import { norm } from "@/lib/tekst";
-import { outcomeInfo, type Outcome } from "@/lib/dane";
+import { outcomeInfo, type Outcome } from "@/lib/wyniki";
 
 export interface Item {
   id: string; title: string; outcome: Outcome; clarity: number | null; n: number;
