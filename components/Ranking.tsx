@@ -7,7 +7,7 @@ import { Komentuj } from "@/components/Komentarze";
 import Przewaga, { CentylKontekst, nazwyCentyli } from "@/components/Centyl";
 import { ciTekst, Meter } from "@/components/Miary";
 import { dk } from "@/lib/komentarz-cel";
-import { CENTYL, CENTYLE, czytaj, domyslny, PROG, PROGI, sortowania, uloz, zapisz, zKategoria, type Centyl, type Miary, type Sortowanie, type Stan, type Wiersz } from "@/lib/ranking";
+import { CENTYL, CENTYLE, czytaj, domyslny, filtruje, PROG, PROGI, sortowania, uloz, zapisz, zKategoria, type Miary, type Sortowanie, type Stan, type Wiersz } from "@/lib/ranking";
 import { odmiana } from "@/lib/tekst";
 
 /** Analityk w rankingu: liczby do filtrowania oraz gotowa karta z całego dorobku, zbudowana na serwerze. */
@@ -70,28 +70,30 @@ function Widok({ osoby, kategorie, stan, zmien = () => {} }: Props & { stan: Sta
               {PROGI.map(p => <option key={p} value={p}>co najmniej {p}</option>)}
             </select>
           </label>
-          <div className="pk-rank-prog pk-szeroki" role="group" aria-label="Centyl, na którym oceniamy przewagę">
-            <span>Centyl</span>
-            <div className="pk-segment">
-              {CENTYLE.map(c => <button key={c} type="button" aria-pressed={stan.centyl === c} className={stan.centyl === c ? "on" : ""} title={nazwyCentyli[c]} onClick={() => zmien({ centyl: c })}>{c}</button>)}
-            </div>
-          </div>
-          <label className="pk-select pk-waski">Centyl
-            <select value={stan.centyl} onChange={e => zmien({ centyl: Number(e.target.value) as Centyl })}>
-              {CENTYLE.map(c => <option key={c} value={c}>{c} – {nazwyCentyli[c]}</option>)}
-            </select>
-          </label>
-          <label className="pk-select pk-rank-sort">Sortuj
+        </div>
+      </div>
+      {/* Pasek listy: po lewej, kogo widać, po prawej kolejność. Centyl dotyczy tylko przewagi, więc przy innym sortowaniu znika. */}
+      <div className="pk-rank-pasek">
+        <p className="pk-count" aria-live="polite">
+          {lista.length} z {osoby.length} analityków{kategoria && <> · kategoria: <b>{kategoria.label}</b></>}
+          {filtruje(stan) && <> · <button className="pk-czysc" onClick={() => zmien({ kategoria: domyslny.kategoria, min: domyslny.min })}>wyczyść filtry</button></>}
+        </p>
+        <div className="pk-rank-sort">
+          <label className="pk-select">Sortuj według
             <select value={stan.sort} onChange={e => zmien({ sort: e.target.value as Sortowanie })}>
               {Object.entries(sortowania).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
             </select>
           </label>
+          {stan.sort === "przewaga" && (
+            <div className="pk-rank-prog" role="group" aria-label="Centyl przewagi, według którego sortujemy">
+              <span>centyl</span>
+              <div className="pk-segment">
+                {CENTYLE.map(c => <button key={c} type="button" aria-pressed={stan.centyl === c} className={stan.centyl === c ? "on" : ""} title={nazwyCentyli[c]} onClick={() => zmien({ centyl: c })}>{c}</button>)}
+              </div>
+            </div>
+          )}
         </div>
       </div>
-      <p className="pk-count" aria-live="polite">
-        {lista.length} z {osoby.length} analityków{kategoria && <> · kategoria: <b>{kategoria.label}</b></>}
-        {zapisz(stan) && <> · <button className="pk-czysc" onClick={() => zmien(domyslny)}>wyczyść filtry</button></>}
-      </p>
       {stan.centyl !== CENTYL && <p className="pk-rank-opis">{stan.centyl === 10
         ? "Ocena ostrożna: przewaga jest najpewniej co najmniej taka jak podana (z około 90-procentową pewnością). Zyskują osoby z dużą liczbą tez."
         : "Ocena optymistyczna: przewaga najpewniej nie jest większa niż podana (z około 90-procentową pewnością). Zyskują osoby z małą liczbą tez."}</p>}

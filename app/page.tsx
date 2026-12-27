@@ -66,7 +66,7 @@ export default function Page() {
         </span>
       </aside>
       <p className="pk-fine">
-        Oceny opisują wypowiedzi z ocenionych materiałów, a nie całą działalność analityka. Trafność podajemy z 90-procentowym przedziałem niepewności: gdy przedziały dwóch analityków się nakładają, różnica między nimi nie jest rozstrzygnięta. W pojedynczej kategorii tez jest mniej, więc przedziały są szersze. Przełącznik „Centyl” układa ranking według ostrożnej (10) albo optymistycznej (90) wartości z tego przedziału. Gdy przedział obejmuje zero, nie wiadomo, czy analityk trafia częściej, niż można było oczekiwać. Rozstrzygnięcia ustalał oceniający, który nie znał autorów tez.
+        Oceny opisują wypowiedzi z ocenionych materiałów, a nie całą działalność analityka. Trafność podajemy z 90-procentowym przedziałem niepewności: gdy przedziały dwóch analityków się nakładają, różnica między nimi nie jest rozstrzygnięta. W pojedynczej kategorii tez jest mniej, więc przedziały są szersze. Przy sortowaniu według przewagi można wybrać centyl: ranking układa się wtedy według ostrożnej (10) albo optymistycznej (90) wartości z tego przedziału. Gdy przedział obejmuje zero, nie wiadomo, czy analityk trafia częściej, niż można było oczekiwać. Rozstrzygnięcia ustalał oceniający, który nie znał autorów tez.
       </p>
     </div>
   );
