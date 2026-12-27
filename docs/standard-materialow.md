@@ -68,6 +68,7 @@ Pomijamy:
 ## Co próbka zmienia w liczeniu
 
 - **Trafność** liczymy z ocenionych prognoz.
-- **Śmiałe prognozy** na 100 tys. słów: gdy oceniamy część sprawdzalnych prognoz materiału, bierzemy taką samą część jego słów. Inaczej losowanie sztucznie obniżałoby wynik.
+- **Śmiałe prognozy** to odsetek tez śmiałych (szansa najwyżej 35%) wśród sprawdzalnych. Losowanie go nie zmienia, bo losujemy, nie znając szansy.
+- **Tempo** (punkty śmiałości na 100 tys. słów), podawane obok: gdy oceniamy część sprawdzalnych prognoz materiału, bierzemy taką samą część jego słów, we wszystkich cyklach doboru. Inaczej losowanie sztucznie obniżałoby tempo.
 - **Jasność** i liczbę wszystkich zapowiedzi liczymy ze wszystkich prognoz materiału, także niewylosowanych, bo losujemy tylko spośród sprawdzalnych.
 - **Udział niesprawdzalnych** liczymy tylko z materiałów ocenionych w całości.

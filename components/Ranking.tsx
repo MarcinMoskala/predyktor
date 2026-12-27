@@ -139,7 +139,7 @@ function KartaKategorii({ o, m, kategoria }: { o: Osoba; m: Miary; kategoria: { 
         <Kafelek label="Jasność predykcji" liczba={m.clarity.score == null ? null : <Liczba value={m.clarity.score} unit=" / 100" color={o.color} />}
           opis={[`z ${m.clarity.statements} ocenionych wypowiedzi`]} />
         <Kafelek label="Śmiałe tezy" liczba={m.bold == null ? null : <Liczba value={m.bold} unit="%" color={o.color} />}
-          opis={[`${m.boldCount?.n} z ${m.boldCount?.of} sprawdzalnych tez miało w dniu wypowiedzi najwyżej 35% szans`]} />
+          opis={m.boldCount ? [`${m.boldCount.n} z ${m.boldCount.of} sprawdzalnych tez miało w dniu wypowiedzi najwyżej 35% szans`] : []} />
       </div>
     </section>
   );

@@ -97,7 +97,9 @@ export interface Metrics {
   };
   clarity: { score: number | null; statements: number; criteria: Record<CriterionKey, number | null> };
   frequency: {
-    score: number | null; boldSum: number; allPer100k: number | null; statements: number; analystWords: number;
+    /** odsetek tez śmiałych (szansa najwyżej 35%) wśród sprawdzalnych */ score: number | null;
+    /** tempo: punkty śmiałości na 100 tys. słów analityka */ per100k: number | null;
+    boldSum: number; allPer100k: number | null; statements: number; analystWords: number;
     /** materiały, z których oceniamy tylko wylosowane prognozy */ sampled?: number;
     classes: Record<"smiala" | "umiarkowana" | "oczywista" | "nieoceniona" | "niesprawdzalna", number>;
     byKind: Record<SourceKind, { sources: number; analystWords: number; statements: number; per100k: number | null }>;
@@ -163,7 +165,7 @@ export const criteria: { key: CriterionKey; label: string; question: string }[] 
 export const metricInfo: Record<MetricKey, { label: string; short: string; unit: string; question: string }> = {
   jakosc: { label: "Trafność ponad oczekiwania", short: "Trafność", unit: "pp", question: "O ile częściej predykcje się sprawdzały, niż można było oczekiwać w dniu wypowiedzi?" },
   jasnosc: { label: "Jasność predykcji", short: "Jasność", unit: "/100", question: "Czy predykcje są stawiane jasno i sprawdzalnie, czy mgliście i asekuracyjnie?" },
-  czestotliwosc: { label: "Śmiałe prognozy", short: "Śmiałość", unit: "pkt na 100 tys. słów", question: "Jak często padają nieoczywiste, sprawdzalne tezy – zamiast zapowiedzi tego, czego i tak wszyscy się spodziewali?" },
+  czestotliwosc: { label: "Śmiałe prognozy", short: "Śmiałość", unit: "%", question: "Jaka część sprawdzalnych tez była śmiała, czyli w dniu wypowiedzi mało kto by się ich spodziewał?" },
 };
 
 export const analyst = (id: string) => analysts.find(a => a.id === id);

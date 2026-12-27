@@ -5,7 +5,7 @@ import Przewaga from "@/components/Centyl";
 import { ciTekst, Meter } from "@/components/Miary";
 import { dk } from "@/lib/komentarz-cel";
 import { fmt } from "@/lib/tekst";
-import { analysts, dateLabel, metricInfo, outcomeInfo, palette, signed, snapshot, type MetricKey, type Metrics, type Outcome, type SourceKind } from "@/lib/dane";
+import { dateLabel, metricInfo, outcomeInfo, palette, signed, snapshot, type MetricKey, type Metrics, type Outcome, type SourceKind } from "@/lib/dane";
 
 export { fmt, Meter };
 export const metricSlug: Record<MetricKey, string> = { jakosc: "jakosc", jasnosc: "jasnosc", czestotliwosc: "czestotliwosc" };
@@ -58,17 +58,13 @@ export function metricSub(a: Rated, key: MetricKey): string {
   if (key === "jakosc") return m.quality.n ? `trafność ${m.quality.hitRate}% przy oczekiwanej ${m.quality.expectedRate}% · ${m.quality.n} ocenionych tez` : "";
   if (key === "jasnosc") return m.clarity.statements ? `z ${m.clarity.statements} ocenionych wypowiedzi` : "";
   const c = m.frequency.classes;
-  return m.frequency.statements ? `${c.smiala} śmiałych, ${c.umiarkowana} umiarkowanych, ${c.oczywista} oczywistych tez w ${fmt(m.frequency.analystWords)} słowach` : "";
+  return `${c.smiala} z ${c.smiala + c.umiarkowana + c.oczywista} sprawdzalnych tez miało w dniu wypowiedzi najwyżej 35% szans`;
 }
 export function metricMissing(a: Rated, key: MetricKey): string {
   if (key === "jakosc") return `Za mało ocenionych tez, żeby podać trafność (${a.metrics.quality.n}, potrzeba co najmniej 8).`;
   if (key === "jasnosc") return "Brak wypowiedzi ocenionych pod kątem jasności.";
   if (a.pending) return "Policzymy, gdy ocenimy wszystkie tezy tego analityka.";
-  return "Liczymy tylko na materiałach przeczytanych w całości (transkrypcje wideo, pełne artykuły). Nie ma ich jeszcze dla tego analityka.";
-}
-/** Maksimum skali dla częstotliwości: najwyższy wynik wśród analityków (min. 10), by paski były czytelne. */
-export function frequencyMax() {
-  return Math.max(10, ...analysts.map(a => a.metrics.frequency.score ?? 0));
+  return "Za mało sprawdzalnych tez z materiałów przeczytanych w całości (potrzeba co najmniej 8).";
 }
 
 /** Przedział niepewności oceny trafności (90%) jako tekst. */
@@ -92,14 +88,15 @@ export function MetricTile({ a, k, compact = false, base = "/analitycy/" + a.id,
           {k === "jakosc" ? <Przewaga score={v} ci={a.metrics.quality.ci} band={a.metrics.quality.band} color={color} /> : (
             <>
               <strong className="pk-tile-value">
-                <span className="mono">{fmt(v, k === "czestotliwosc" ? 1 : 0)}</span>
-                <em>{k === "jasnosc" ? " / 100" : " " + info.unit}</em>
+                <span className="mono">{fmt(v)}</span>
+                <em>{k === "jasnosc" ? " / 100" : info.unit}</em>
               </strong>
-              <Meter value={v} max={k === "czestotliwosc" ? frequencyMax() : 100} color={color} />
+              <Meter value={v} color={color} />
             </>
           )}
           <small className="pk-tile-note mono">{metricSub(a, k)}</small>
           {k === "jakosc" && <small className="pk-tile-note mono">{ciLabel(a)}</small>}
+          {k === "czestotliwosc" && a.metrics.frequency.per100k != null && <small className="pk-tile-note mono">tempo: {fmt(a.metrics.frequency.per100k, 1)} pkt śmiałości na 100 tys. słów</small>}
           {k === "jakosc" && (
             <small className="pk-tile-note mono">
               same rozstrzygnięte: {a.metrics.quality.hardOnly.score == null ? "za mało danych" : `${signed(a.metrics.quality.hardOnly.score)} pp`}{a.metrics.quality.unverifiable.share != null && ` · niesprawdzalnych tez: ${a.metrics.quality.unverifiable.share}%`}
