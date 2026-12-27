@@ -1,12 +1,12 @@
 "use client";
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
-import { Suspense, type ReactNode } from "react";
+import { Fragment, Suspense, type ReactNode } from "react";
 import { ChevronRight } from "lucide-react";
 import { Komentuj } from "@/components/Komentarze";
 import { CiBar, ciTekst, Meter } from "@/components/Miary";
 import { dk } from "@/lib/komentarz-cel";
-import { czytaj, domyslny, PROGI, sortowania, uloz, zapisz, type Miary, type Sortowanie, type Stan, type Wiersz } from "@/lib/ranking";
+import { czytaj, domyslny, PROG, PROGI, sortowania, uloz, zapisz, zKategoria, type Miary, type Sortowanie, type Stan, type Wiersz } from "@/lib/ranking";
 import { odmiana, signed } from "@/lib/tekst";
 
 /** Analityk w rankingu: liczby do filtrowania oraz gotowa karta z całego dorobku, zbudowana na serwerze. */
@@ -40,7 +40,7 @@ function Widok({ osoby, kategorie, stan, zmien = () => {} }: Props & { stan: Sta
     <section aria-label="Ranking" id="ranking" className="pk-kotwica">
       <div className="pk-toolbar pk-rank-filtry">
         <label className="pk-select">Kategoria
-          <select value={stan.kategoria} onChange={e => zmien({ kategoria: e.target.value })}>
+          <select value={stan.kategoria} onChange={e => zmien(zKategoria(stan, e.target.value))}>
             <option value="">Wszystkie</option>
             {kategorie.map(k => <option key={k.key} value={k.key}>{k.label}</option>)}
           </select>
@@ -55,9 +55,9 @@ function Widok({ osoby, kategorie, stan, zmien = () => {} }: Props & { stan: Sta
             {Object.entries(sortowania).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
           </select>
         </label>
-        <label className="pk-check" title="Cały 90-procentowy przedział niepewności leży powyżej zera">
+        <label className="pk-check">
           <input type="checkbox" checked={stan.dodatnia} onChange={e => zmien({ dodatnia: e.target.checked })} />
-          Tylko z pewną przewagą
+          <span title="Cały 90-procentowy przedział niepewności leży powyżej zera">Tylko z pewną przewagą</span>
         </label>
       </div>
       <p className="pk-count" aria-live="polite">
@@ -66,9 +66,17 @@ function Widok({ osoby, kategorie, stan, zmien = () => {} }: Props & { stan: Sta
         {zapisz(stan) && <> · <button className="pk-czysc" onClick={() => zmien(domyslny)}>wyczyść filtry</button></>}
       </p>
       <div className="pk-ranking">
-        {lista.map(({ w, m }) => kategoria
-          ? <KartaKategorii key={w.id} o={osoba.get(w.id)!} m={m} kategoria={kategoria} />
-          : <div key={w.id}>{osoba.get(w.id)!.karta}</div>)}
+        {lista.map(({ w, m }, i) => (
+          <Fragment key={w.id}>
+            {m.n < PROG && (i === 0 || lista[i - 1].m.n >= PROG) && (
+              <div className="pk-malo">
+                <h2 className="pk-h2">Mniej niż {PROG} ocenionych tez</h2>
+                <p>Przy tak małej liczbie o wyniku decyduje kilka trafień, dlatego te osoby są poza główną kolejnością.</p>
+              </div>
+            )}
+            {kategoria ? <KartaKategorii o={osoba.get(w.id)!} m={m} kategoria={kategoria} /> : <div>{osoba.get(w.id)!.karta}</div>}
+          </Fragment>
+        ))}
       </div>
       {!lista.length && <p className="pk-empty">Nikt nie spełnia tych warunków.</p>}
       {zaMalo.length > 0 && (
