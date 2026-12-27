@@ -11,7 +11,7 @@ export interface Miary {
 export interface Wiersz { id: string; name: string; total: Miary; domains: Record<string, Miary> }
 
 export const sortowania = {
-  przewaga: "Przewaga nad oczekiwaniami (pp)",
+  przewaga: "Przewaga (pp)",
   trafnosc: "Odsetek trafionych tez",
   wyjasnienia: "Jakość wyjaśnień",
   smialosc: "Odsetek śmiałych tez",
@@ -51,8 +51,6 @@ export function czytaj(p: { get(k: string): string | null }, kategorie: string[]
   };
   return s.sort === "przewaga" ? s : { ...s, centyl: CENTYL };
 }
-/** Czy filtry zawężają listę inaczej niż na początku; sortowanie i centyl to nie filtry. */
-export const filtruje = (s: Stan): boolean => s.kategoria !== domyslny.kategoria || s.min !== domyslny.min;
 export function zapisz(s: Stan): string {
   const p = new URLSearchParams();
   if (s.kategoria) p.set("kategoria", s.kategoria);

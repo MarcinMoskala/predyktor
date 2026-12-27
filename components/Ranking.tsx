@@ -1,13 +1,13 @@
 "use client";
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
-import { Fragment, Suspense, type ReactNode } from "react";
+import { Fragment, Suspense, useEffect, useRef, type ReactNode } from "react";
 import { ChevronRight } from "lucide-react";
 import { Komentuj } from "@/components/Komentarze";
 import Przewaga, { CentylKontekst, nazwyCentyli } from "@/components/Centyl";
 import { ciTekst, Meter } from "@/components/Miary";
 import { dk } from "@/lib/komentarz-cel";
-import { CENTYL, CENTYLE, czytaj, domyslny, filtruje, PROG, PROGI, sortowania, uloz, zapisz, zKategoria, type Miary, type Sortowanie, type Stan, type Wiersz } from "@/lib/ranking";
+import { CENTYL, CENTYLE, czytaj, domyslny, PROG, PROGI, sortowania, uloz, zapisz, zKategoria, type Miary, type Sortowanie, type Stan, type Wiersz } from "@/lib/ranking";
 import { odmiana } from "@/lib/tekst";
 
 /** Analityk w rankingu: liczby do filtrowania oraz gotowa karta z całego dorobku, zbudowana na serwerze. */
@@ -39,53 +39,21 @@ function Widok({ osoby, kategorie, stan, zmien = () => {} }: Props & { stan: Sta
   const nizszyProg = PROGI.filter(p => p < stan.min && zaMalo.some(x => x.m.n >= p)).at(-1);
   return (
     <section aria-label="Ranking" id="ranking" className="pk-kotwica">
-      <div className="pk-rank-filtry">
-        {/* Szeroki ekran: wszystkie kategorie i progi widać od razu. Wąski: te same wybory w listach rozwijanych. */}
-        <div className="pk-rank-kategorie pk-szeroki" role="group" aria-label="Kategoria">
-          {[{ key: "", label: "Wszystkie" }, ...kategorie].map(k => {
-            const s = zKategoria(stan, k.key), n = uloz(osoby, s).lista.length, on = stan.kategoria === k.key;
-            return (
-              <button key={k.key} type="button" aria-pressed={on} className={(on ? "on" : "") + (n ? "" : " pusta")} onClick={() => zmien(s)}
-                title={`${n} ${odmiana(n, "analityk", "analityków", "analityków")} z co najmniej ${s.min} ocenionymi tezami`}>
-                {k.label} <b className="mono">{n}</b>
-              </button>
-            );
-          })}
-        </div>
-        <label className="pk-select pk-waski">Kategoria
-          <select value={stan.kategoria} onChange={e => zmien(zKategoria(stan, e.target.value))}>
-            <option value="">Wszystkie</option>
-            {kategorie.map(k => <option key={k.key} value={k.key}>{k.label}</option>)}
-          </select>
-        </label>
-        <div className="pk-rank-opcje">
-          <div className="pk-rank-prog pk-szeroki" role="group" aria-label="Najmniejsza liczba ocenionych tez">
-            <span>Ocenione tezy od</span>
-            <div className="pk-segment">
-              {PROGI.map(p => <button key={p} type="button" aria-pressed={stan.min === p} className={stan.min === p ? "on" : ""} onClick={() => zmien({ min: p })}>{p}</button>)}
-            </div>
-          </div>
-          <label className="pk-select pk-waski">Ocenione tezy
-            <select value={stan.min} onChange={e => zmien({ min: Number(e.target.value) })}>
-              {PROGI.map(p => <option key={p} value={p}>co najmniej {p}</option>)}
-            </select>
-          </label>
-        </div>
-      </div>
-      {/* Pasek listy: po lewej, kogo widać, po prawej kolejność. Centyl dotyczy tylko przewagi, więc przy innym sortowaniu znika. */}
+      <Kategorie kategorie={kategorie} stan={stan} zmien={zmien} ilu={s => uloz(osoby, s).lista.length} />
+      {/* Po lewej, kogo widać, po prawej kolejność. Centyl dotyczy tylko przewagi, więc przy innym sortowaniu znika. */}
       <div className="pk-rank-pasek">
-        <p className="pk-count" aria-live="polite">
-          {lista.length} z {osoby.length} analityków{kategoria && <> · kategoria: <b>{kategoria.label}</b></>}
-          {filtruje(stan) && <> · <button className="pk-czysc" onClick={() => zmien({ kategoria: domyslny.kategoria, min: domyslny.min })}>wyczyść filtry</button></>}
-        </p>
+        <div className="pk-rank-kto">
+          <span aria-live="polite"><b>{lista.length}</b> z {osoby.length} analityków</span>
+          <label>min. <select value={stan.min} onChange={e => zmien({ min: Number(e.target.value) })}>
+            {PROGI.map(p => <option key={p} value={p}>{p}</option>)}
+          </select> ocenionych tez</label>
+        </div>
         <div className="pk-rank-sort">
-          <label className="pk-select">Sortuj według
-            <select value={stan.sort} onChange={e => zmien({ sort: e.target.value as Sortowanie })}>
-              {Object.entries(sortowania).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
-            </select>
-          </label>
+          <label>Sortuj <select value={stan.sort} onChange={e => zmien({ sort: e.target.value as Sortowanie })}>
+            {Object.entries(sortowania).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
+          </select></label>
           {stan.sort === "przewaga" && (
-            <div className="pk-rank-prog" role="group" aria-label="Centyl przewagi, według którego sortujemy">
+            <div className="pk-rank-centyl" role="group" aria-label="Centyl przewagi, według którego sortujemy">
               <span>centyl</span>
               <div className="pk-segment">
                 {CENTYLE.map(c => <button key={c} type="button" aria-pressed={stan.centyl === c} className={stan.centyl === c ? "on" : ""} title={nazwyCentyli[c]} onClick={() => zmien({ centyl: c })}>{c}</button>)}
@@ -120,6 +88,39 @@ function Widok({ osoby, kategorie, stan, zmien = () => {} }: Props & { stan: Sta
         </p>
       )}
     </section>
+  );
+}
+
+/** Krótkie nazwy na zakładkach, żeby wszystkie zmieściły się w jednym rzędzie; pełna jest w podpowiedzi. */
+const krotkie: Record<string, string> = {
+  "rosja-ukraina": "Rosja i Ukraina", "chiny-azja": "Chiny i Azja", gospodarka: "Gospodarka", europa: "Europa i NATO", "polska-bezpieczenstwo": "Bezpieczeństwo Polski",
+  usa: "USA", "bliski-wschod": "Bliski Wschód", inne: "Technologia", "polska-polityka": "Polityka krajowa",
+};
+
+/** Jeden rząd zakładek; gdy się nie mieści, przewija się w bok, a wybrana zakładka zawsze jest widoczna. */
+function Kategorie({ kategorie, stan, zmien, ilu }: { kategorie: Props["kategorie"]; stan: Stan; zmien: (z: Partial<Stan>) => void; ilu: (s: Stan) => number }) {
+  const rzad = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const r = rzad.current;
+    if (!r) return;
+    // Przy wczytywaniu rząd bywa jeszcze ukryty (szerokość 0), więc czekamy, aż dostanie rozmiar.
+    const o = new ResizeObserver(() => {
+      const on = r.querySelector<HTMLElement>("[aria-pressed=true]");
+      if (on) r.scrollLeft = on.offsetLeft - (r.clientWidth - on.offsetWidth) / 2;
+    });
+    o.observe(r);
+    return () => o.disconnect();
+  }, [stan.kategoria]);
+  return (
+    <div className="pk-rank-kategorie" role="group" aria-label="Kategoria" ref={rzad}>
+      {[{ key: "", label: "Wszystkie" }, ...kategorie].map(k => {
+        const s = zKategoria(stan, k.key), n = ilu(s), on = stan.kategoria === k.key;
+        return (
+          <button key={k.key} type="button" aria-pressed={on} className={n ? "" : "pusta"} onClick={() => zmien(s)}
+            title={`${k.label}: ${n} ${odmiana(n, "analityk", "analityków", "analityków")}`}>{krotkie[k.key] ?? k.label}</button>
+        );
+      })}
+    </div>
   );
 }
 
