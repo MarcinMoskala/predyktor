@@ -62,7 +62,7 @@ export function Explain({ k, own }: { k: MetricKey; own?: React.ReactNode }) {
             <li><b>Analityk, źródło i książka.</b> To średnia z materiałów (w książce z rozdziałów) ważona liczbą słów autora. Godzinny wykład znaczy więcej niż krótki komentarz.</li>
             <li><b>Kto ocenia.</b> Model językowy czyta cały materiał i wypisuje tezy, wyjaśnienia i podejrzane miejsca. Potem w osobnym zleceniu, bez autora i tytułu, przyznaje punkty i sprawdza każdą wadę.</li>
           </ul>
-          <p><b>Ograniczenia.</b> Nie oceniamy tekstów, w których autor ma mniej niż 500 słów. W dłuższych materiałach jest więcej miejsca na wyjaśnienia, więc zwykle dostają więcej punktów. Błędy faktyczne oznaczamy tylko wtedy, gdy obie kontrole są ich pewne, więc część na pewno umyka. Ocen nie porównaliśmy jeszcze z ocenami ludzi, dlatego przy każdym materiale pokazujemy, z czego wynikają punkty.</p>
+          <p><b>Ograniczenia.</b> Nie oceniamy tekstów, w których autor ma mniej niż 500 słów. W dłuższych materiałach jest więcej miejsca na wyjaśnienia, więc zwykle dostają więcej punktów. Błędy faktyczne oznaczamy tylko wtedy, gdy obie kontrole są ich pewne, więc część na pewno umyka. Wynik pojedynczego materiału jest przybliżony: gdy 340 materiałów oceniliśmy dwa razy niezależnie, oceny różniły się średnio o 8 punktów. Ocen nie porównaliśmy jeszcze z ocenami ludzi, dlatego przy każdym materiale pokazujemy, z czego wynikają punkty.</p>
           <p className="pk-example"><b>Przykład.</b> Teza ma mocne fakty (20) i w pełni wyjaśniony mechanizm (20), wspomina o innej możliwości (10), ale brakuje w niej wiedzy ogólnej i sygnałów (0). Autor przeczy sobie w mniej ważnym miejscu (−10). Wynik: <b>40</b>.</p>
         </>
       )}
