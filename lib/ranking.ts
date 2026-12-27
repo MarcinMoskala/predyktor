@@ -1,7 +1,7 @@
 // Filtrowanie i sortowanie rankingu. Bez zależności od danych, bo działa w przeglądarce, a pełny zbiór danych jest na to za duży.
 
 export interface Miary {
-  score: number | null; ci: [number | null, number | null]; exact: [number, number] | null;
+  score: number | null; ci: [number | null, number | null]; /** 10. i 90. centyl przewagi */ band: [number | null, number | null]; exact: [number, number] | null;
   hitRate: number | null; expectedRate: number | null;
   /** ocenione tezy */ n: number; predictions: number; /** % tez niesprawdzalnych */ unverifiable: number | null;
   /** jakość wyjaśnień: średnia ważona i liczba materiałów */ explain: { score: number | null; n: number };
@@ -12,7 +12,6 @@ export interface Wiersz { id: string; name: string; total: Miary; domains: Recor
 
 export const sortowania = {
   przewaga: "Przewaga nad oczekiwaniami (pp)",
-  pewna: "Pewna przewaga (dół przedziału)",
   trafnosc: "Odsetek trafionych tez",
   wyjasnienia: "Jakość wyjaśnień",
   smialosc: "Śmiałość",
@@ -29,8 +28,12 @@ export const PROG = 20;
 /** W kategorii tez jest mniej, więc domyślnie pokazujemy każdego, komu podajemy wynik. */
 export const progDla = (kategoria: string): number => (kategoria ? PROGI[0] : PROG);
 
-export interface Stan { kategoria: string; min: number; sort: Sortowanie; dodatnia: boolean }
-export const domyslny: Stan = { kategoria: "", min: PROG, sort: "przewaga", dodatnia: false };
+export const CENTYLE = [10, 50, 90] as const;
+export type Centyl = (typeof CENTYLE)[number];
+export const CENTYL: Centyl = 50;
+
+export interface Stan { kategoria: string; min: number; sort: Sortowanie; centyl: Centyl }
+export const domyslny: Stan = { kategoria: "", min: PROG, sort: "przewaga", centyl: CENTYL };
 
 /** Zmiana kategorii zmienia też próg, chyba że czytelnik ustawił własny. */
 export const zKategoria = (s: Stan, kategoria: string): Stan =>
@@ -43,7 +46,7 @@ export function czytaj(p: { get(k: string): string | null }, kategorie: string[]
     kategoria,
     min: (PROGI as readonly number[]).includes(min) ? min : progDla(kategoria),
     sort: Object.hasOwn(sortowania, sort) ? (sort as Sortowanie) : "przewaga",
-    dodatnia: p.get("dodatnia") === "1",
+    centyl: CENTYLE.find(c => String(c) === p.get("centyl")) ?? CENTYL,
   };
 }
 export function zapisz(s: Stan): string {
@@ -51,15 +54,16 @@ export function zapisz(s: Stan): string {
   if (s.kategoria) p.set("kategoria", s.kategoria);
   if (s.min !== progDla(s.kategoria)) p.set("min", String(s.min));
   if (s.sort !== "przewaga") p.set("sort", s.sort);
-  if (s.dodatnia) p.set("dodatnia", "1");
+  if (s.centyl !== CENTYL) p.set("centyl", String(s.centyl));
   return p.toString();
 }
 
-/** Różnica przed zaokrągleniem, żeby remis na stronie nie dawał przypadkowej kolejności. */
-const przewaga = (m: Miary) => (m.score == null || !m.exact ? null : m.exact[0] - m.exact[1]);
-const klucze: Record<Exclude<Sortowanie, "nazwisko">, (m: Miary) => number | null> = {
-  przewaga,
-  pewna: m => (m.score == null ? null : m.ci[0]),
+/** Przewaga na wybranym centylu; 50 to zwykły wynik. Różnica przed zaokrągleniem, żeby remis na stronie nie dawał przypadkowej kolejności. */
+export function naCentylu(m: Pick<Miary, "score" | "band"> & { exact?: Miary["exact"] }, c: Centyl): number | null {
+  if (m.score == null) return null;
+  return c === 10 ? m.band[0] : c === 90 ? m.band[1] : m.exact ? m.exact[0] - m.exact[1] : m.score;
+}
+const klucze: Record<Exclude<Sortowanie, "nazwisko" | "przewaga">, (m: Miary) => number | null> = {
   trafnosc: m => (m.score == null ? null : m.exact?.[0] ?? null),
   wyjasnienia: m => m.explain.score,
   smialosc: m => m.bold,
@@ -70,19 +74,17 @@ const nazwisko = (w: { name: string }) => w.name.split(" ").at(-1)!;
 
 export interface Pozycja { w: Wiersz; m: Miary }
 /** `lista`: kto spełnia warunki, w wybranej kolejności (bez danych na końcu); osoby z mniej niż PROG tezami zawsze po pozostałych, bo kilka trafień dawałoby pierwsze miejsce. `zaMalo`: kto ma w kategorii tezy, ale mniej niż próg. */
-export function uloz(wiersze: Wiersz[], s: Stan): { lista: Pozycja[]; zaMalo: Pozycja[]; bezPrzewagi: number } {
+export function uloz(wiersze: Wiersz[], s: Stan): { lista: Pozycja[]; zaMalo: Pozycja[] } {
   const zMiara = wiersze.flatMap(w => { const m = s.kategoria ? w.domains[s.kategoria] : w.total; return m ? [{ w, m }] : []; });
-  const dosc = zMiara.filter(x => x.m.n >= s.min);
-  const lista = s.dodatnia ? dosc.filter(x => (x.m.ci[0] ?? 0) > 0) : dosc;
+  const lista = zMiara.filter(x => x.m.n >= s.min), przewaga = (m: Miary) => naCentylu(m, s.centyl);
   const poNazwisku = (a: Pozycja, b: Pozycja) => nazwisko(a.w).localeCompare(nazwisko(b.w), "pl");
   const malejaco = (f: (m: Miary) => number | null) => (a: Pozycja, b: Pozycja) => {
     const x = f(a.m) ?? -Infinity, y = f(b.m) ?? -Infinity;
     return x === y ? 0 : y - x;
   };
-  const glowne = s.sort === "nazwisko" ? poNazwisku : malejaco(klucze[s.sort]);
+  const glowne = s.sort === "nazwisko" ? poNazwisku : malejaco(s.sort === "przewaga" ? przewaga : klucze[s.sort]);
   return {
     lista: [...lista].sort((a, b) => Number(a.m.n < PROG) - Number(b.m.n < PROG) || glowne(a, b) || malejaco(przewaga)(a, b) || poNazwisku(a, b)),
     zaMalo: zMiara.filter(x => x.m.n < s.min).sort((a, b) => b.m.n - a.m.n || poNazwisku(a, b)),
-    bezPrzewagi: dosc.length - lista.length,
   };
 }
