@@ -32,6 +32,14 @@ class Wagi(unittest.TestCase):
                 *(p(f"n{i}", "nierozstrzygalna", None, scenariusz="s") for i in range(3))]
         self.assertAlmostEqual(z.punkty_smialosci(tezy), (.8 + .6) / 2 + .1)
 
+    def test_udzial_niesprawdzalnych_ma_jeden_mianownik_z_tezami_otwartymi(self):
+        wyp = {i: {"sourceId": "caly" if i < 10 else "probka"} for i in range(12)}
+        wyniki = ["nierozstrzygalna"] * 2 + ["otwarta"] * 4 + ["sprawdzona"] * 4 + ["nierozstrzygalna", "chybiona"]
+        tezy = [{**p(str(i), w, None), "statementIds": [i]} for i, w in enumerate(wyniki)]
+        tezy.append({**p("x", "nierozstrzygalna", None), "statementIds": [0], "unreviewed": True})
+        self.assertEqual(z.udzial_niesprawdzalnych(tezy, wyp, {"probka"}), {"n": 2, "of": 10, "share": 20})
+        self.assertIsNone(z.udzial_niesprawdzalnych(tezy[:z.MIN_N - 1], wyp, {"probka"})["share"])
+
     def test_probki_to_materialy_ze_wszystkich_doborow_standardu(self):
         for plik in sorted((z.AN / "cykle").glob("standard-*.json")):
             cykl = z.load_json(plik)

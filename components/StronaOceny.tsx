@@ -103,7 +103,7 @@ function Quality({ a }: { a: Subject }) {
         </Kafelek>
         {uv.share != null ? (
           <Kafelek tytul="Nie da się sprawdzić" wartosc={`${uv.share}%`}>
-            {fmt(uv.n)} z {fmt(uv.of)} tez jest zbyt ogólnych albo zależy od warunku, który nie zaszedł. Nie wpływają na wynik.
+            {fmt(uv.n)} z {fmt(uv.of)} ocenionych tez jest zbyt ogólnych albo zależy od warunku, który nie zaszedł. Nie wpływają na wynik. Liczymy też tezy, na których wynik jeszcze czekamy.
           </Kafelek>
         ) : a.metrics.frequency.sampled ? (
           <Kafelek tytul="Nie da się sprawdzić" wartosc="brak danych">
