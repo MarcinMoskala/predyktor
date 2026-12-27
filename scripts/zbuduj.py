@@ -437,7 +437,7 @@ def build():
     grouped = {sid for p in PEOPLE for pr in (load_json(AN / "predykcje" / f"{p['id']}.json") or {"predictions": []})["predictions"]
                for sid in pr["statementIds"]} | {sid for d in book_preds.values() for pr in d["predictions"] for sid in pr["statementIds"]}
     for p in PEOPLE:
-        z_losu, dobrane = materialy_z_losu(p["id"]), materialy_dobrane(p["id"])
+        z_losu = materialy_z_losu(p["id"])
         for f in sorted(glob.glob(str(AN / "wypowiedzi" / p["id"] / "*.json"))):
             rec = load_json(f)
             if TRACKED is not None and os.path.relpath(f, ROOT) not in TRACKED:
@@ -487,14 +487,12 @@ def build():
                 if rec.get("kind") == "book":
                     statements[sid].update(chapter=s.get("chapter"), section=s.get("section"))
                 src["statementCount"] += 1
-            if sid0 in dobrane:  # oceniamy część sprawdzalnych prognoz materiału, więc do tempa bierzemy taką samą część jego słów
+            if sid0 in z_losu:  # liczbę prognoz i jasność liczymy ze wszystkich prognoz materiału, bo losujemy tylko spośród sprawdzalnych
                 pula = standard.rozliczalne(p["id"], sid0)
-                src["udzial"] = round(sum(i in statements for i in pula) / len(pula), 4) if pula else 1
-            if sid0 in z_losu:  # tempo i jasność liczymy ze wszystkich prognoz materiału, bo losujemy tylko spośród sprawdzalnych
-                pula = standard.rozliczalne(p["id"], sid0)
-                src["statementCount"] = len(rec["statements"])
+                wszystkie = [s for i, s in enumerate(rec["statements"]) if f"{sid0}--{i}" not in obce]  # bez wycofanych: cudzych słów i nieprognoz
+                src["statementCount"] = len(wszystkie)
                 src["probka"] = {"udzial": round(sum(i in statements for i in pula) / len(pula), 4) if pula else 1,
-                                 "jasnosc": [[bool(((s.get("clarity") or {}).get(k) or [False])[0]) for k in CRITERIA] for s in rec["statements"]]}
+                                 "jasnosc": [[bool(((s.get("clarity") or {}).get(k) or [False])[0]) for k in CRITERIA] for s in wszystkie]}
 
     # --- 3. predykcje: redakcja (grupowanie + ocena) albo karty v1 ---
     used = set()
@@ -708,7 +706,6 @@ def build():
 
     for src in sources.values():
         src.pop("probka", None)  # potrzebne tylko do liczenia wskaźników
-        src.pop("udzial", None)
     data = {"snapshot": SNAPSHOT, "periods": [n for n, _, _ in standard.OKRESY], "analysts": analysts, "books": ksiazki, "outlets": outlets,
             "sources": sources, "statements": statements, "predictions": predictions}
     if not os.environ.get("PREDYKTOR_WSZYSTKIE"):
@@ -952,14 +949,7 @@ def punkty_smialosci(preds):
 
 def materialy_z_losu(osoba):
     """Materiały dobrane według standardu, z których oceniamy tylko wylosowane prognozy: {id materiału: numery prognoz}.
-    Tylko pierwszy dobór: na nim opierają się jasność i udział tez niesprawdzalnych. Późniejsze dobory też są próbkami
-    (materialy_dobrane), ale te dwie miary jeszcze ich tak nie traktują."""
-    return (load_json(AN / "cykle" / f"standard-{osoba}.json") or {}).get("materialy", {})
-
-
-def materialy_dobrane(osoba):
-    """Materiały ze wszystkich doborów według standardu. Każdy dobór zapisuje osobny cykl (standard-<osoba>, -2, -3 …),
-    a z każdego materiału oceniamy najwyżej kilka wylosowanych prognoz: {id materiału: numery prognoz}."""
+    Każdy dobór zapisuje osobny cykl (standard-<osoba>, -2, -3 …), więc czytamy wszystkie."""
     cykle = (load_json(f) or {} for f in sorted((AN / "cykle").glob(f"standard-{osoba}*.json")))
     return {m: v for c in cykle if c.get("person") == osoba for m, v in (c.get("materialy") or {}).items()}
 
@@ -1011,7 +1001,7 @@ def metrics(person, predictions, statements, sources, seed=None, wszystkie=None)
                          "per100k": round(c * 100000 / w, 1) if w else None}
     W = sum(v["analystWords"] for v in by_kind.values())
     # gdy oceniamy tylko część prognoz materiału, liczymy taką samą część jego słów; inaczej próbka zaniżałaby tempo
-    W_ocen = W - round(sum(src["words"] * (src.get("speakerShare") or (0.6 if src["kind"] == "video" else 1)) * (1 - src["udzial"]) for src in full if "udzial" in src))
+    W_ocen = W - round(sum(src["words"] * (src.get("speakerShare") or (0.6 if src["kind"] == "video" else 1)) * (1 - src["probka"]["udzial"]) for src in full if src.get("probka")))
     C = sum(v["statements"] for v in by_kind.values())
     # śmiałość: predykcje z pełnej lektury. Wynik to odsetek tez śmiałych wśród sprawdzalnych; tempo to punkty
     # (1 − szansa w dniu wypowiedzi) na 100 tys. słów. Tempo zależy od formy materiału (krótki wywiad ma więcej prognoz
@@ -1037,7 +1027,7 @@ def metrics(person, predictions, statements, sources, seed=None, wszystkie=None)
         "frequency": {"score": round(100 * classes["smiala"] / sprawdzalne) if sprawdzalne >= MIN_N else None,
                       "per100k": round(bold_sum * 100000 / W_ocen, 1) if W_ocen else None, "boldSum": round(bold_sum, 1),
                       "classes": classes, "allPer100k": round(C * 100000 / W, 1) if W else None,
-                      "statements": C, "analystWords": W_ocen, "sampled": sum(1 for src in full if "udzial" in src), "byKind": by_kind},
+                      "statements": C, "analystWords": W_ocen, "sampled": sum(1 for src in full if src.get("probka")), "byKind": by_kind},
         "predictions": len(preds),
         "statements": sum(1 for s in statements.values() if s["person"] == person),
         "profile": profile(seed, bez_powtorzen(preds), wsz, probki),
@@ -1102,9 +1092,11 @@ def profile(person, preds, statements, probki=()):
         if not sub:
             continue
         g = group_summary(sub, f"{person}-{key}")
+        # jak u całego analityka: próbki losujemy spośród sprawdzalnych prognoz, więc udział niesprawdzalnych liczymy bez nich
+        calosc = [p for p in sub if any(statements[i]["sourceId"] not in probki for i in p["statementIds"])]
         by_domain.append({"key": key, "label": label, "predictions": len(sub),
                           "share": round(100 * len(sub) / len(graded)),
-                          "unverifiable": round(100 * sum(p["outcome"] == "nierozstrzygalna" for p in sub) / len(sub)),
+                          "unverifiable": round(100 * sum(p["outcome"] == "nierozstrzygalna" for p in calosc) / len(calosc)) if len(calosc) >= MIN_N else None,
                           **g, "enough": g["n"] >= MIN_N, **domain_extras(sub, statements, probki)})
     by_domain.sort(key=lambda d: -d["predictions"])
     unclassified = sum(1 for p in graded if not p.get("domain"))

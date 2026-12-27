@@ -37,7 +37,7 @@ export function Explain({ k, own }: { k: MetricKey; own?: React.ReactNode }) {
             <li><b>Korekta szans</b> – szacowane szanse okazały się zbyt ostrożne: tezy, którym dawano 90%, sprawdzały się niemal zawsze. Przez to bezpieczne tezy dostawały punkty za darmo, a śmiałe traciły. Dlatego każdą szansę przeliczamy jednym wzorem, wspólnym dla wszystkich i dopasowanym do tez wszystkich analityków razem: 90% zmienia się w 96%, 70% w 77%, 50% zostaje, a 10% zmienia się w 4%. Na stronie predykcji podajemy też szansę sprzed korekty.</li>
             <li><b>Wynik</b> – 1, gdy teza się sprawdziła, 0, gdy chybiła. Teza bez ostatecznego rozstrzygnięcia, w której fakty wyraźnie idą w jedną stronę (kierunek zgodny lub niezgodny), liczy się tak samo, ale <b>z wagą ½</b>, bo kierunek łatwiej dopasować po fakcie. Obok pokazujemy też wynik z samych tez rozstrzygniętych.</li>
             <li><b>Ranga</b> – teza, o której jest cały materiał, mówi o analityku więcej niż zdanie rzucone przy okazji. Dlatego główna teza ma <b>wagę 2</b>, uzasadniona 1, a rzucona mimochodem <b>½</b>. Wagę rangi mnożymy przez wagę wyniku. Rangę nadaje oceniający, który nie zna autora ani wyniku; <Link href="/metodologia#ranga">zasady i ograniczenia</Link>.</li>
-            <li><b>Tezy niesprawdzalne</b> – nie dają ani plusa, ani minusa, ale pokazujemy ich odsetek obok wyniku. Analityk, który mówi ogólnikami, jest oceniany tylko na nielicznych sprawdzalnych tezach – trzeba to widzieć.</li>
+            <li><b>Tezy niesprawdzalne</b> – nie dają ani plusa, ani minusa, ale pokazujemy ich odsetek obok wyniku. Analityk, który mówi ogólnikami, jest oceniany tylko na nielicznych sprawdzalnych tezach – trzeba to widzieć. Odsetek liczymy z materiałów ocenionych w całości. Gdy z każdego materiału ocenialiśmy tylko prognozy wylosowane spośród sprawdzalnych, nie podajemy go, bo byłby zaniżony.</li>
             <li><b>Scenariusze</b> – jeśli kilka predykcji to szczegóły jednej wizji (np. przebieg tej samej wojny), łącznie ważą tyle, co jedna prognoza (średnia ich wag). Bez tego jeden trafny lub chybiony scenariusz liczyłby się wielokrotnie.</li>
             <li><b>Przedział niepewności</b> – liczony metodą bootstrap (4000 losowań z powtórzeniami spośród osobnych prognoz; tezy z jednego scenariusza losujemy razem), 90%. Gdy przedziały dwóch analityków się nakładają, różnicy między nimi nie uznajemy za rozstrzygniętą.</li>
           </ul>
@@ -51,7 +51,7 @@ export function Explain({ k, own }: { k: MetricKey; own?: React.ReactNode }) {
       )}
       {k === "jasnosc" && (
         <>
-          <p>Każdą wypowiedź prognostyczną sprawdzamy czterema pytaniami. Za każde „tak” jest ćwierć punktu, czyli 25 na 100. Jasność analityka to średnia ze wszystkich jego ocenionych wypowiedzi.</p>
+          <p>Każdą wypowiedź prognostyczną sprawdzamy czterema pytaniami. Za każde „tak” jest ćwierć punktu, czyli 25 na 100. Jasność analityka to średnia ze wszystkich jego ocenionych wypowiedzi. Gdy z materiału rozliczamy tylko wylosowane prognozy, jasność liczymy mimo to ze wszystkich zapowiedzi, które w nim padły: losujemy spośród sprawdzalnych, więc same wylosowane zawyżałyby wynik. W pojedynczej kategorii takich materiałów nie liczymy, bo kategorię mają tylko rozliczane prognozy.</p>
           <ol className="pk-crit">
             {criteria.map(c => <li key={c.key}><b>{c.label}.</b> {c.question}</li>)}
           </ol>

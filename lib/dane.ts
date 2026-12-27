@@ -68,7 +68,7 @@ export interface ProfileGroup {
   /** [trafność, trafność oczekiwana] z jednym miejscem po przecinku */ exact: [number, number] | null;
 }
 export interface DomainGroup extends ProfileGroup {
-  key: string; label: string; share: number; unverifiable: number;
+  key: string; label: string; share: number; /** bez materiałów, z których oceniamy tylko wylosowane prognozy */ unverifiable: number | null;
   clarity: { score: number | null; statements: number };
   /** Ile tez z tej dziedziny było śmiałych (szansa najwyżej 35%) spośród sprawdzalnych. */
   bold: { n: number; of: number; share: number | null };

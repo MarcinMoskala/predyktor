@@ -135,7 +135,7 @@ function KartaKategorii({ o, m, kategoria }: { o: Osoba; m: Miary; kategoria: { 
       </Link>
       <div className="pk-tiles">
         <Kafelek label="Trafność ponad oczekiwania" liczba={m.score == null ? null : <Przewaga score={m.score} ci={m.ci} band={m.band} color={o.color} />} cel={cel}
-          opis={[`trafność ${m.hitRate}% przy oczekiwanej ${m.expectedRate}% · ${tez(m.n)}`, ciTekst(m.ci), `niesprawdzalnych tez: ${m.unverifiable}%`]} />
+          opis={[`trafność ${m.hitRate}% przy oczekiwanej ${m.expectedRate}% · ${tez(m.n)}`, ciTekst(m.ci), m.unverifiable == null ? "" : `niesprawdzalnych tez: ${m.unverifiable}%`]} />
         <Kafelek label="Jasność predykcji" liczba={m.clarity.score == null ? null : <Liczba value={m.clarity.score} unit=" / 100" color={o.color} />}
           opis={[`z ${m.clarity.statements} ocenionych wypowiedzi`]} />
         <Kafelek label="Śmiałe tezy" liczba={m.bold == null ? null : <Liczba value={m.bold} unit="%" color={o.color} />}
