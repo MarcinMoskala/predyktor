@@ -28,5 +28,6 @@ jobs:
           cache: npm
       - run: npm ci
       - run: python3 scripts/test_wagi.py
+      - run: python3 scripts/test_wyjasnienia.py
       - run: npm test
       - run: npm run build

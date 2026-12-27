@@ -4,7 +4,7 @@ export interface Miary {
   score: number | null; ci: [number | null, number | null]; exact: [number, number] | null;
   hitRate: number | null; expectedRate: number | null;
   /** ocenione tezy */ n: number; predictions: number; /** % tez niesprawdzalnych */ unverifiable: number | null;
-  clarity: { score: number | null; statements: number };
+  /** jakość wyjaśnień: średnia ważona i liczba materiałów */ explain: { score: number | null; n: number };
   /** Śmiałość: w całym rankingu punkty na 100 tys. słów, w kategorii odsetek śmiałych tez. */ bold: number | null;
   /** tylko w kategorii */ boldCount?: { n: number; of: number };
 }
@@ -14,7 +14,7 @@ export const sortowania = {
   przewaga: "Przewaga nad oczekiwaniami (pp)",
   pewna: "Pewna przewaga (dół przedziału)",
   trafnosc: "Odsetek trafionych tez",
-  jasnosc: "Jasność",
+  wyjasnienia: "Jakość wyjaśnień",
   smialosc: "Śmiałość",
   liczba: "Liczba ocenionych tez",
   sprawdzalnosc: "Najmniej tez niesprawdzalnych",
@@ -61,7 +61,7 @@ const klucze: Record<Exclude<Sortowanie, "nazwisko">, (m: Miary) => number | nul
   przewaga,
   pewna: m => (m.score == null ? null : m.ci[0]),
   trafnosc: m => (m.score == null ? null : m.exact?.[0] ?? null),
-  jasnosc: m => m.clarity.score,
+  wyjasnienia: m => m.explain.score,
   smialosc: m => m.bold,
   liczba: m => m.n,
   sprawdzalnosc: m => (m.unverifiable == null ? null : -m.unverifiable),

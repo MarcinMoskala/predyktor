@@ -9,15 +9,13 @@ import { norm } from "@/lib/tekst";
 import { outcomeInfo, rankInfo, ranks, type Outcome, type Rank } from "@/lib/wyniki";
 
 export interface Item {
-  id: string; title: string; outcome: Outcome; clarity: number | null; n: number;
+  id: string; title: string; outcome: Outcome; n: number;
   first: string | null; last: string | null; kinds: ("article" | "video" | "book")[]; chapter?: string; domain?: string; rank?: Rank;
 }
 const PAGE = 25;
 const sorts = {
   "data-malejaco": "Najnowsze",
   "data-rosnaco": "Najstarsze",
-  "jasnosc-malejaco": "Jasność: od najwyższej",
-  "jasnosc-rosnaco": "Jasność: od najniższej",
 } as const;
 type Sort = keyof typeof sorts;
 
@@ -53,13 +51,7 @@ export default function ListaPredykcji({ items, domains = {} }: { items: Item[];
       && (!nq || norm(i.title).includes(nq)));
     const dir = sort.endsWith("rosnaco") ? 1 : -1;
     const byDate = (i: Item) => i.last ?? i.first ?? "";
-    f.sort((a, b) => {
-      if (sort.startsWith("jasnosc")) {
-        const x = a.clarity ?? -1, y = b.clarity ?? -1;
-        return (x - y) * dir || byDate(b).localeCompare(byDate(a));
-      }
-      return byDate(a).localeCompare(byDate(b)) * dir;
-    });
+    f.sort((a, b) => byDate(a).localeCompare(byDate(b)) * dir);
     return f;
   }, [items, wynik, dziedzina, ranga, sort, q]);
 
@@ -112,9 +104,6 @@ export default function ListaPredykcji({ items, domains = {} }: { items: Item[];
               </span>
               <span className="pk-row-side">
                 <span className={"pk-badge tone-" + outcomeInfo[i.outcome].tone}>{outcomeInfo[i.outcome].label}</span>
-                <span className="pk-row-clarity" title="Jasność predykcji">
-                  <span className="mono">{i.clarity == null ? "—" : i.clarity}</span><small>jasność</small>
-                </span>
               </span>
             </Link>
             <Komentuj cel={celPredykcji(i.id, i.title)} ikona />

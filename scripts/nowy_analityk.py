@@ -39,6 +39,7 @@ import rejestr  # noqa: E402
 import silnik as ai  # noqa: E402
 import szanse  # noqa: E402
 import rangi  # noqa: E402
+import wyjasnienia  # noqa: E402
 
 AN, KORPUS = ROOT / "lib/analiza", ROOT / "korpus"
 PROMPTY = ROOT / "scripts/prompty"
@@ -93,12 +94,13 @@ class Wklad:
         self.slepe = AN / "predykcje/slepe" / f"{self.id}.json"
         self.szanse = AN / "predykcje/szanse" / f"{self.id}.json"
         self.rangi = AN / "predykcje/rangi" / f"{self.id}.json"
+        self.wyjasnienia = AN / "wyjasnienia" / f"{self.id}.json"
         self.kont = AN / "konteksty" / f"{self.id}.json"
         self.korpus = KORPUS / self.id
         self.lista = self.korpus / "materialy.json"
 
     def pliki(self):
-        return [p for p in (self.profil, self.zrodla, self.wyp, self.pred, self.scen, self.slepe, self.szanse, self.rangi, self.kont) if p.exists()]
+        return [p for p in (self.profil, self.zrodla, self.wyp, self.pred, self.scen, self.slepe, self.szanse, self.rangi, self.wyjasnienia, self.kont) if p.exists()]
 
     def zadanie(self, *args, **kw):
         a = self.a
@@ -567,6 +569,11 @@ def dodaj_rangi(w):
     rangi.ocen(rangi.tezy(d, w.id), d, w.zadanie, w.a.rownolegle)
 
 
+def dodaj_wyjasnienia(w):
+    """Jak autor uzasadnia główne tezy w każdym przeczytanym materiale."""
+    wyjasnienia.ocen(load(ROOT / "lib/dane/predyktor.json"), [w.id], wyjasnienia.Teksty(KORPUS), w.zadanie, w.a.rownolegle)
+
+
 def krok_dane(w):
     b = z()
     for d in (w.pred, w.slepe):
@@ -574,6 +581,7 @@ def krok_dane(w):
             sys.exit(f"Brakuje {d.relative_to(ROOT)} – wykonaj najpierw wcześniejsze kroki.")
     b.build()
     dodaj_rangi(w)
+    dodaj_wyjasnienia(w)
     b.build()
     bledy = sprawdz_osobe(w.id)
     if bledy:

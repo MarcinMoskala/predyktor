@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Check, ExternalLink, X } from "lucide-react";
-import { analyst, criteria, dateLabel, predictionOfStatement, predictionUrl, sources, statements, timeLabel, youtubeEmbed, youtubeLink } from "@/lib/dane";
+import { ExternalLink } from "lucide-react";
+import { analyst, dateLabel, materialUrl, predictionOfStatement, predictionUrl, pts, sources, statements, timeLabel, youtubeEmbed, youtubeLink } from "@/lib/dane";
 import Akapity from "@/components/Akapity";
 import { Badge, Crumbs, KindIcon } from "@/components/Widok";
 import { decodeId, findQuote, shorten } from "@/lib/tekst";
@@ -57,6 +57,7 @@ export default async function Page({ params }: Props) {
           <div>
             <small>Źródło</small>
             <strong>{src.title}</strong>
+            {src.explain && !src.bookId && <span><Link href={materialUrl(src.id)}>Jakość wyjaśnień w tym materiale: {pts(src.explain.score)} / 100</Link></span>}
             <span>{s.chapter ? <>{s.chapter}{s.section && <> · {s.section}</>} · akapit {s.context?.index} · </> : <>{src.publisher ?? "nieznany wydawca"} · </>}{dateLabel(src.date)}</span>
           </div>
           {src.bookId ? <Link className="pk-btn" href={"/ksiazki/" + src.bookId}>Ocena całej książki</Link>
@@ -83,21 +84,6 @@ export default async function Page({ params }: Props) {
           <p>{s.interpretation}</p>
         </section>
       )}
-
-      <h2 className="pk-h2">Jasność wypowiedzi {s.clarityScore != null && <span className="pk-h2-val mono">{s.clarityScore} / 100</span>}</h2>
-      {s.clarity ? (
-        <ul className="pk-checks">
-          {criteria.map(c => {
-            const [ok, why] = s.clarity![c.key] ?? [false, ""];
-            return (
-              <li key={c.key} className={ok ? "ok" : "no"}>
-                <span className="pk-tick" aria-label={ok ? "spełnione" : "niespełnione"}>{ok ? <Check size={14} /> : <X size={14} />}</span>
-                <span><b>{c.label}</b><small>{c.question}</small>{why && <em>{why}</em>}</span>
-              </li>
-            );
-          })}
-        </ul>
-      ) : <p className="pk-fine">Ta wypowiedź nie ma jeszcze oceny jasności.</p>}
 
       <dl className="pk-dl pk-box">
         <dt>Pewność</dt><dd>{s.certaintyWords ?? (s.certainty ? String(s.certainty) : "nie wyrażono wprost")}</dd>

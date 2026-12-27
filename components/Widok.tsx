@@ -7,8 +7,8 @@ import { fmt } from "@/lib/tekst";
 import { analysts, dateLabel, metricInfo, outcomeInfo, palette, signed, snapshot, type MetricKey, type Metrics, type Outcome, type SourceKind } from "@/lib/dane";
 
 export { CiBar, fmt, Meter };
-export const metricSlug: Record<MetricKey, string> = { jakosc: "jakosc", jasnosc: "jasnosc", czestotliwosc: "czestotliwosc" };
-export const metricKeys: MetricKey[] = ["jakosc", "jasnosc", "czestotliwosc"];
+export const metricSlug: Record<MetricKey, string> = { jakosc: "jakosc", wyjasnienia: "wyjasnienia", czestotliwosc: "czestotliwosc" };
+export const metricKeys: MetricKey[] = ["jakosc", "wyjasnienia", "czestotliwosc"];
 export const outcomeKeys = Object.keys(outcomeInfo) as Outcome[];
 
 export function Avatar({ id, size = 44 }: { id: string; size?: number }) {
@@ -50,18 +50,18 @@ type Rated = { name: string; pending?: number; metrics: Metrics };
 export const Czesciowy = ({ a }: { a: { pending: number } }) => a.pending > 0 ? <span className="pk-chip tone-neutral">wynik częściowy</span> : null;
 
 export function metricValue(a: Rated, key: MetricKey): number | null {
-  return key === "jakosc" ? a.metrics.quality.score : key === "jasnosc" ? a.metrics.clarity.score : a.metrics.frequency.score;
+  return key === "jakosc" ? a.metrics.quality.score : key === "wyjasnienia" ? a.metrics.explain.score : a.metrics.frequency.score;
 }
 export function metricSub(a: Rated, key: MetricKey): string {
   const m = a.metrics;
   if (key === "jakosc") return m.quality.n ? `trafność ${m.quality.hitRate}% przy oczekiwanej ${m.quality.expectedRate}% · ${m.quality.n} ocenionych tez` : "";
-  if (key === "jasnosc") return m.clarity.statements ? `z ${m.clarity.statements} ocenionych wypowiedzi` : "";
+  if (key === "wyjasnienia") return `z ${m.explain.theses} głównych tez w ${fmt(m.explain.words)} słowach`;
   const c = m.frequency.classes;
   return m.frequency.statements ? `${c.smiala} śmiałych, ${c.umiarkowana} umiarkowanych, ${c.oczywista} oczywistych tez w ${fmt(m.frequency.analystWords)} słowach` : "";
 }
 export function metricMissing(a: Rated, key: MetricKey): string {
   if (key === "jakosc") return `Za mało ocenionych tez, żeby podać trafność (${a.metrics.quality.n}, potrzeba co najmniej 8).`;
-  if (key === "jasnosc") return "Brak wypowiedzi ocenionych pod kątem jasności.";
+  if (key === "wyjasnienia") return `Za mało ocenionych materiałów (${a.metrics.explain.n}, potrzeba co najmniej 8).`;
   if (a.pending) return "Policzymy, gdy ocenimy wszystkie tezy tego analityka.";
   return "Liczymy tylko na materiałach przeczytanych w całości (transkrypcje wideo, pełne artykuły). Nie ma ich jeszcze dla tego analityka.";
 }
@@ -90,11 +90,12 @@ export function MetricTile({ a, k, compact = false, base = "/analitycy/" + a.id,
         <>
           <strong className="pk-tile-value">
             <span className="mono">{k === "jakosc" ? signed(v) : fmt(v, k === "czestotliwosc" ? 1 : 0)}</span>
-            <em>{k === "jasnosc" ? " / 100" : " " + info.unit}</em>
+            <em>{" " + info.unit}</em>
           </strong>
           {k === "jakosc" ? <CiBar score={a.metrics.quality.score} ci={a.metrics.quality.ci} color={color} /> : <Meter value={v} max={k === "czestotliwosc" ? frequencyMax() : 100} color={color} />}
           <small className="pk-tile-note mono">{metricSub(a, k)}</small>
           {k === "jakosc" && <small className="pk-tile-note mono">{ciLabel(a)}</small>}
+          {k === "wyjasnienia" && a.metrics.explain.ci[0] != null && <small className="pk-tile-note mono">90% przedział: {a.metrics.explain.ci[0]} … {a.metrics.explain.ci[1]}</small>}
           {k === "jakosc" && (
             <small className="pk-tile-note mono">
               same rozstrzygnięte: {a.metrics.quality.hardOnly.score == null ? "za mało danych" : `${signed(a.metrics.quality.hardOnly.score)} pp`}{a.metrics.quality.unverifiable.share != null && ` · niesprawdzalnych tez: ${a.metrics.quality.unverifiable.share}%`}

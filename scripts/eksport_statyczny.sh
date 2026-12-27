@@ -25,13 +25,14 @@ d = json.load(open("lib/dane/predyktor.json"))
 u = [base, f"{base}/szukaj.json", f"{base}/analitycy", f"{base}/ksiazki", f"{base}/zrodla", f"{base}/jak-oceniamy", f"{base}/metodologia", f"{base}/wiadomosci", f"{base}/wspoltworz"]
 for a in d["analysts"]:
     u.append(f"{base}/analitycy/{a['id']}")
-    u += [f"{base}/analitycy/{a['id']}/{m}" for m in ("jakosc", "jasnosc", "czestotliwosc")]
+    u += [f"{base}/analitycy/{a['id']}/{m}" for m in ("jakosc", "wyjasnienia", "jasnosc", "czestotliwosc")]
 for z in d["outlets"]:
     strona = f"{base}/ksiazki/{z['bookId']}" if z.get("bookId") else f"{base}/zrodla/{z['id']}"
-    u += [strona] + [f"{strona}/{m}" for m in ("jakosc", "jasnosc", "czestotliwosc")]
+    u += [strona] + [f"{strona}/{m}" for m in ("jakosc", "wyjasnienia", "jasnosc", "czestotliwosc")]
 preds = d["predictions"].values() if isinstance(d["predictions"], dict) else d["predictions"]
 u += [f"{base}/predykcje/{p['id']}" for p in preds]
 u += [f"{base}/wypowiedzi/{s}" for s in d["statements"]]
+u += [f"{base}/materialy/{i}" for i, s in d["sources"].items() if s.get("explain") and not s.get("bookId")]
 print("\n".join(f"http://localhost:{port}{x}" for x in u))
 EOF
 echo "Adresów startowych: $(wc -l < "$TMP/urls.txt")"

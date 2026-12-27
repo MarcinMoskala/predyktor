@@ -49,7 +49,8 @@ Oba skrypty możesz przerwać w każdej chwili: to samo polecenie podejmie prac�
 3. **Na tle oczekiwań.** Każda teza ma szansę, jaką można jej było dać w dniu wypowiedzi. Szacuje ją osobne zlecenie, które nie zna wyniku, a wspólny dla wszystkich przelicznik koryguje zbyt ostrożne oszacowania. Wynik analityka to różnica między trafnością faktyczną a oczekiwaną, z przedziałem niepewności.
 4. **Według rangi.** Główna teza materiału waży 2, uzasadniona 1, a rzucona mimochodem ½. Rangę nadaje oceniający, który nie zna autora ani wyniku (`scripts/rangi.py`).
 5. **Tak samo dla wszystkich.** Termin minął bez zdarzenia: chybiona. Bez terminu i bez zdarzenia: otwarta. Nie da się sprawdzić: nierozstrzygalna, i to też pokazujemy.
-6. **Ze sporem.** Każda ocena ma spisaną obronę, najmocniejszy zarzut i odpowiedź. Jeśli zarzut jest trafny i potwierdzi to druga osoba, ocena się zmienia. [Zasady](docs/spor-o-ocene.md).
+6. **Osobno za wyjaśnienia.** W każdym materiale oceniamy, ile można się nauczyć z uzasadnienia głównych tez. Za błędy faktyczne, sprzeczności, błędy logiczne i chaos odejmujemy punkty. Wynik analityka i źródła to średnia z materiałów ważona liczbą słów (`scripts/wyjasnienia.py`). Nie wpływa on na trafność.
+7. **Ze sporem.** Każda ocena ma spisaną obronę, najmocniejszy zarzut i odpowiedź. Jeśli zarzut jest trafny i potwierdzi to druga osoba, ocena się zmienia. [Zasady](docs/spor-o-ocene.md).
 
 Pełny opis: [Metodologia](https://marcinmoskala.com/predyktor/metodologia). Oceny dotyczą wypowiedzi, nie osób.
 

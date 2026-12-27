@@ -105,9 +105,9 @@ function KartaKategorii({ o, m, kategoria }: { o: Osoba; m: Miary; kategoria: { 
         <Kafelek label="Trafność ponad oczekiwania" value={m.score == null ? null : signed(m.score)} unit=" pp" cel={cel}
           pasek={<CiBar score={m.score} ci={m.ci} color={o.color} />}
           opis={[`trafność ${m.hitRate}% przy oczekiwanej ${m.expectedRate}% · ${tez(m.n)}`, ciTekst(m.ci), `niesprawdzalnych tez: ${m.unverifiable}%`]} />
-        <Kafelek label="Jasność predykcji" value={m.clarity.score} unit=" / 100"
-          pasek={<Meter value={m.clarity.score} color={o.color} />}
-          opis={[`z ${m.clarity.statements} ocenionych wypowiedzi`]} />
+        <Kafelek label="Jakość wyjaśnień" value={m.explain.score} unit=" / 100"
+          pasek={<Meter value={m.explain.score} color={o.color} />}
+          opis={[`z ${m.explain.n} ${odmiana(m.explain.n, "materiału", "materiałów", "materiałów")}, w których ta kategoria przeważa`]} />
         <Kafelek label="Śmiałe tezy" value={m.bold} unit="%"
           pasek={<Meter value={m.bold} color={o.color} />}
           opis={[`${m.boldCount?.n} z ${m.boldCount?.of} sprawdzalnych tez miało w dniu wypowiedzi najwyżej 35% szans`]} />

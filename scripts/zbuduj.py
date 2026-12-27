@@ -10,6 +10,7 @@
   lib/analiza/zrodla/<osoba>.jsonl       – metadane ich materiałów (adres, tytuł, data; bez treści)
   lib/analiza/predykcje/slepe/<osoba>.json – ich ślepa ocena
   lib/analiza/predykcje/rangi/*.json     – czy teza była główna (2), uzasadniona (1), czy padła mimochodem (0)
+  lib/analiza/wyjasnienia/*.json         – jak autor uzasadnia główne tezy materiału (scripts/wyjasnienia.py)
   korpus/…                               – teksty artykułów i transkrypcje wideo (kontekst cytatów); nie ma ich
                                            w publicznym repozytorium, bo to cudze utwory
   lib/analiza/ksiazki/<id>.json          – metadane książek analizowanych w całości (scripts/ksiazka.py)
@@ -37,6 +38,7 @@ import rejestr  # noqa: E402
 import spis  # noqa: E402
 import standard  # noqa: E402
 import szanse as szanse_osobno  # noqa: E402
+import wyjasnienia  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 CORPUS = ROOT / "korpus"
@@ -487,11 +489,10 @@ def build():
                 if rec.get("kind") == "book":
                     statements[sid].update(chapter=s.get("chapter"), section=s.get("section"))
                 src["statementCount"] += 1
-            if sid0 in z_losu:  # tempo i jasność liczymy ze wszystkich prognoz materiału, bo losujemy tylko spośród sprawdzalnych
+            if sid0 in z_losu:  # tempo liczymy ze wszystkich prognoz materiału, bo losujemy tylko spośród sprawdzalnych
                 pula = standard.rozliczalne(p["id"], sid0)
                 src["statementCount"] = len(rec["statements"])
-                src["probka"] = {"udzial": round(sum(i in statements for i in pula) / len(pula), 4) if pula else 1,
-                                 "jasnosc": [[bool(((s.get("clarity") or {}).get(k) or [False])[0]) for k in CRITERIA] for s in rec["statements"]]}
+                src["probka"] = {"udzial": round(sum(i in statements for i in pula) / len(pula), 4) if pula else 1}
 
     # --- 3. predykcje: redakcja (grupowanie + ocena) albo karty v1 ---
     used = set()
@@ -659,19 +660,15 @@ def build():
         if pr.get("scenario"):
             pr["scenario"]["size"] = scen_counts[pr["scenario"]["id"]]
 
-    # sortowanie wypowiedzi w predykcji wg daty, ocena jasności predykcji
+    # sortowanie wypowiedzi w predykcji wg daty
     for pr in predictions:
         pr["statementIds"].sort(key=lambda s: (statements[s]["date"] or "9999", statements[s].get("time") or 0))
-        cl = [statement_clarity(statements[s]) for s in pr["statementIds"]]
-        cl = [c for c in cl if c is not None]
-        pr["clarity"] = round(sum(cl) / len(cl)) if cl else None
         pr["firstDate"] = statements[pr["statementIds"][0]]["date"]
         pr["lastDate"] = statements[pr["statementIds"][-1]]["date"]
     predictions.sort(key=lambda pr: (pr["person"], pr["firstDate"] or ""))
     polacz_powtorzenia(predictions, load_json(AN / "predykcje" / "powtorzenia.json", {}))
 
-    for s in statements.values():
-        s["clarityScore"] = statement_clarity(s)
+    dodaj_wyjasnienia(sources, statements, predictions)
 
     analysts = []
     for p in PEOPLE:
@@ -705,6 +702,9 @@ def build():
 
     for src in sources.values():
         src.pop("probka", None)  # potrzebne tylko do liczenia wskaźników
+        src.pop("domain", None)
+    for s in statements.values():
+        s.pop("clarity", None)  # kryteria sprawdzalności służą tylko do obliczeń
     data = {"snapshot": SNAPSHOT, "periods": [n for n, _, _ in standard.OKRESY], "analysts": analysts, "books": ksiazki, "outlets": outlets,
             "sources": sources, "statements": statements, "predictions": predictions}
     if not os.environ.get("PREDYKTOR_WSZYSTKIE"):
@@ -718,7 +718,7 @@ def build():
         q, f = m["quality"], m["frequency"]
         sg = lambda v: "–" if v is None else f"{v:+}"
         print(f"  {a['name']}: przewaga {sg(q['score'])} pp [{sg(q['ci'][0])}, {sg(q['ci'][1])}] (trafność {q['hitRate']}% vs oczekiwana {q['expectedRate']}%, n={q['n']}), "
-              f"[same rozstrzygnięte {sg(q['hardOnly']['score'])}], niesprawdzalne {q['unverifiable']['share']}%, jasność {m['clarity']['score']}, śmiałe prognozy {f['score']}/100k (wszystkie {f['allPer100k']}/100k)")
+              f"[same rozstrzygnięte {sg(q['hardOnly']['score'])}], niesprawdzalne {q['unverifiable']['share']}%, wyjaśnienia {m['explain']['score']} (n={m['explain']['n']}), śmiałe prognozy {f['score']}/100k (wszystkie {f['allPer100k']}/100k)")
     if WARN:
         print(f"Ostrzeżenia ({len(WARN)}):")
         for w in WARN[:40]:
@@ -841,10 +841,57 @@ def pokrycie(osoba, predictions, statements, sources, materialy, znane):
             "rows": sorted(wiersze.values(), key=lambda w: (w["kind"] == "book", not w["own"], -w["read"])), "exceptions": wyjatki}
 
 
-def statement_clarity(s):
-    if not s.get("clarity"):
-        return None
-    return round(100 * sum(1 for k in CRITERIA if s["clarity"][k][0]) / len(CRITERIA))
+def srednia_wazona(pary):
+    """[(punkty, słowa)] → średnia ważona liczbą słów."""
+    return sum(p * w for p, w in pary) / sum(w for _, w in pary)
+
+
+def dodaj_wyjasnienia(sources, statements, predictions):
+    """Do każdego ocenionego materiału dopisuje jakość wyjaśnień. Książka ma ocenione rozdziały, a jej wynik to ich średnia ważona słowami."""
+    dziedziny, rozdzialy = {}, {}
+    for p in predictions:
+        if p.get("domain"):
+            for i in {statements[s]["sourceId"] for s in p["statementIds"]}:
+                dziedziny.setdefault(i, []).append(p["domain"])
+    for f in sorted((AN / "wyjasnienia").glob("*.json")):
+        for i, m in load_json(f).items():
+            zid, wynik = i.split("/")[0], wyjasnienia.wynik_materialu(m)
+            if zid not in sources or wynik is None:
+                continue
+            gotowe = [t for t in m["przebiegi"] if all("punkty" in x for x in t)]
+            # na stronie pokazujemy przebieg najbliższy średniej, a wynik liczymy ze wszystkich
+            tezy = min(gotowe, key=lambda t: abs(sum(map(wyjasnienia.punkty, t)) / len(t) - wynik))
+            e = {"score": round(wynik, 1), "words": m["slowa"], "runs": len(gotowe), "theses": [
+                {"text": t["teza"], "score": wyjasnienia.punkty(t), "points": [t["punkty"][k] for k in wyjasnienia.KRYTERIA], "why": t["powod"],
+                 "items": [{"kind": x["rodzaj"], "text": x["sens"]} for x in t["wyjasnienie"]],
+                 "flaws": [{"kind": x["rodzaj"], "text": x["sens"], "quote": x["cytat"], "cost": wyjasnienia.KARA * x["waga"]} for x in t["wady"] if x["waga"]]} for t in tezy]}
+            if "/" in i:
+                rozdzialy.setdefault(zid, []).append((int(i.split("/")[1]), {"chapter": m["rozdzial"], **e}))
+            else:
+                sources[zid]["explain"] = e
+    for zid, r in rozdzialy.items():
+        r = [e for _, e in sorted(r, key=lambda x: x[0])]
+        sources[zid]["explain"] = {"score": round(srednia_wazona([(e["score"], e["words"]) for e in r]), 1), "words": sum(e["words"] for e in r), "chapters": r}
+    for i, s in sources.items():
+        d = dziedziny.get(i)
+        s["domain"] = min(set(d), key=lambda k: (-d.count(k), k)) if d else None
+
+
+def wyjasnienia_razem(zrodla, seed):
+    """Średnia z materiałów ważona liczbą słów autora, z 90-procentowym przedziałem (bootstrap; książka losuje się rozdziałami)."""
+    materialy = [s["explain"] for s in zrodla if s.get("explain")]
+    czesci = [c for e in materialy for c in e.get("chapters", [e])]
+    tezy = [(t, c["words"] / len(c["theses"])) for c in czesci for t in c["theses"]]
+    razem = sum(w for _, w in tezy)
+    out = {"score": None, "ci": [None, None], "n": len(materialy), "words": sum(e["words"] for e in materialy), "theses": len(tezy),
+           # odsetek tez (wagi jak w wyniku): [częściowo, w pełni] w każdym kryterium
+           "criteria": {k: [round(100 * sum(w for t, w in tezy if t["points"][n] == v) / razem) for v in (1, 2)] if tezy else None for n, k in enumerate(wyjasnienia.KRYTERIA)},
+           "flawed": round(100 * sum(w for t, w in tezy if t["flaws"]) / razem) if tezy else None}
+    if len(czesci) >= MIN_N:
+        pary, rng = [(c["score"], c["words"]) for c in czesci], random.Random(seed)
+        boots = sorted(srednia_wazona(rng.choices(pary, k=len(pary))) for _ in range(2000))
+        out |= {"score": round(srednia_wazona(pary)), "ci": [round(boots[100]), round(boots[1899])]}
+    return out
 
 
 # waga rozstrzygnięcia: pełne rozstrzygnięcie liczy się w całości, sam kierunek – w połowie
@@ -974,10 +1021,7 @@ def metrics(person, predictions, statements, sources, seed=None, wszystkie=None)
     # Brier: analityk (pewność → prawdopodobieństwo) vs. tło
     conf = {"wysoka": 0.9, "srednia": 0.75, "niska": 0.6}
     priors = [p["prior"] for p in preds if p.get("prior") is not None and p["outcome"] in OUTCOME_Y]
-    st = [s for s in statements.values() if s["person"] == person and s.get("clarityScore") is not None]
-    jasne = [[bool(s["clarity"][k][0]) for k in CRITERIA] for s in st if s["sourceId"] not in probki] + [x for m in probki.values() for x in m["probka"]["jasnosc"]]
-    crit = {k: round(100 * sum(x[n] for x in jasne) / len(jasne)) if jasne else None for n, k in enumerate(CRITERIA)}
-    clarity = round(100 * sum(map(sum, jasne)) / len(jasne) / len(CRITERIA)) if jasne else None
+    moje = [x for x in sources.values() if x["person"] == person]
     full = [src for src in sources.values() if src["person"] == person and src["fullyRead"]]
     full_ids = {src["id"] for src in full}
     by_kind = {}
@@ -1015,13 +1059,13 @@ def metrics(person, predictions, statements, sources, seed=None, wszystkie=None)
             "equalScore": round(100 * po_rowno) if po_rowno is not None and withdir["n"] >= MIN_N else None,
             "meanPrior": round(100 * sum(priors) / len(priors)) if priors else None,
         },
-        "clarity": {"score": clarity, "statements": len(jasne), "criteria": crit},
+        "explain": wyjasnienia_razem(moje, seed + "-wyjasnienia"),
         "frequency": {"score": round(bold_sum * 100000 / W_ocen, 1) if W_ocen else None, "boldSum": round(bold_sum, 1),
                       "classes": classes, "allPer100k": round(C * 100000 / W, 1) if W else None,
                       "statements": C, "analystWords": W_ocen, "sampled": sum(1 for src in full if src.get("probka")), "byKind": by_kind},
         "predictions": len(preds),
         "statements": sum(1 for s in statements.values() if s["person"] == person),
-        "profile": profile(seed, bez_powtorzen(preds), wsz, probki),
+        "profile": profile(seed, bez_powtorzen(preds), wsz, moje),
     }
 
 
@@ -1056,18 +1100,16 @@ def group_summary(preds, seed):
     return out
 
 
-def domain_extras(sub, statements, probki):
-    """Jasność i śmiałość tez z jednej dziedziny (do rankingu w kategorii). Jasność pomija materiały, z których oceniamy
-    tylko wylosowane prognozy: losujemy spośród sprawdzalnych, więc zawyżałyby wynik."""
-    jasne = [statements[i]["clarityScore"] for p in sub for i in p["statementIds"]
-             if statements[i].get("clarityScore") is not None and statements[i]["sourceId"] not in probki]
+def domain_extras(key, sub, zrodla, seed):
+    """Jakość wyjaśnień i śmiałość w jednej dziedzinie (do rankingu w kategorii). Materiał należy do dziedziny, z której jest najwięcej jego prognoz."""
+    w = wyjasnienia_razem([s for s in zrodla if s.get("domain") == key], f"{seed}-{key}-wyjasnienia")
     szanse = [p["prior"] for p in sub if p.get("prior") is not None and p["outcome"] != "nierozstrzygalna"]
     smiale = sum(x <= BOLD for x in szanse)
-    return {"clarity": {"score": round(sum(jasne) / len(jasne)) if len(jasne) >= MIN_N else None, "statements": len(jasne)},
+    return {"explain": {k: w[k] for k in ("score", "ci", "n")},
             "bold": {"n": smiale, "of": len(szanse), "share": round(100 * smiale / len(szanse)) if len(szanse) >= MIN_N else None}}
 
 
-def profile(person, preds, statements, probki=()):
+def profile(person, preds, statements, zrodla=()):
     """Jakie predykcje stawia analityk (dziedziny, typy, pewność, śmiałość) i gdzie się sprawdzają."""
     first = {p["id"]: statements[p["statementIds"][0]] for p in preds}
     graded = [p for p in preds if not p.get("unreviewed")]
@@ -1080,7 +1122,7 @@ def profile(person, preds, statements, probki=()):
         by_domain.append({"key": key, "label": label, "predictions": len(sub),
                           "share": round(100 * len(sub) / len(graded)),
                           "unverifiable": round(100 * sum(p["outcome"] == "nierozstrzygalna" for p in sub) / len(sub)),
-                          **g, "enough": g["n"] >= MIN_N, **domain_extras(sub, statements, probki)})
+                          **g, "enough": g["n"] >= MIN_N, **domain_extras(key, sub, zrodla, person)})
     by_domain.sort(key=lambda d: -d["predictions"])
     unclassified = sum(1 for p in graded if not p.get("domain"))
 

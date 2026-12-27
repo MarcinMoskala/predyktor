@@ -8,16 +8,16 @@ import { dk } from "@/lib/komentarz-cel";
 import { Avatar, MetricTile, metricKeys, SnapshotDate, Czesciowy } from "@/components/Widok";
 
 const osoby: Osoba[] = analysts.map(a => {
-  const { quality: q, clarity, frequency, profile } = a.metrics;
+  const { quality: q, explain, frequency, profile } = a.metrics;
   return {
     id: a.id, name: a.name, color: palette[a.id].color, avatar: <Avatar id={a.id} />, karta: <Karta a={a} />,
     total: {
       score: q.score, ci: q.ci, exact: q.exact, hitRate: q.hitRate, expectedRate: q.expectedRate, n: q.n, predictions: a.metrics.predictions,
-      unverifiable: q.unverifiable.share, clarity: { score: clarity.score, statements: clarity.statements }, bold: frequency.score,
+      unverifiable: q.unverifiable.share, explain: { score: explain.score, n: explain.n }, bold: frequency.score,
     },
     domains: Object.fromEntries((profile?.domains ?? []).map(d => [d.key, {
       score: d.enough ? d.score : null, ci: d.ci, exact: d.exact, hitRate: d.hitRate, expectedRate: d.expectedRate, n: d.n, predictions: d.predictions,
-      unverifiable: d.unverifiable, clarity: d.clarity, bold: d.bold.share, boldCount: { n: d.bold.n, of: d.bold.of },
+      unverifiable: d.unverifiable, explain: d.explain, bold: d.bold.share, boldCount: { n: d.bold.n, of: d.bold.of },
     }])),
   };
 });
@@ -37,7 +37,7 @@ export default function Page() {
         <h1>Ranking analityków geopolitycznych</h1>
         <p>
           Predyktor zbiera prognozy, które analitycy wypowiadają w artykułach, nagraniach i książkach, sprawdza je z późniejszymi wydarzeniami
-          i ocenia trzy rzeczy: <b>czy sprawdzają się częściej, niż można było oczekiwać</b> w dniu wypowiedzi, <b>czy są sformułowane jasno</b> i <b>jak często</b> analityk stawia śmiałe, nieoczywiste tezy.
+          i ocenia trzy rzeczy: <b>czy sprawdzają się częściej, niż można było oczekiwać</b> w dniu wypowiedzi, <b>ile można się nauczyć</b> z tego, jak są uzasadniane, i <b>jak często</b> analityk stawia śmiałe, nieoczywiste tezy.
           Kliknij analityka lub źródło, by zobaczyć predykcje, albo ocenę, by zobaczyć, skąd się wzięła.
         </p>
         <div className="pk-actions">
