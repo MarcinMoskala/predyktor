@@ -564,3 +564,5 @@
 .pk-wyj-wady q { color: var(--muted); quotes: "„" "”"; }
 .pk-wyj-punkty { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 12px; color: var(--muted); margin: 14px 0 0; }
 .pk-fold .pk-wyj .pk-box { border-width: 1px 0 0; border-radius: 0; margin: 0; padding-inline: 0; }
+.pk-profile + .pk-section { margin-top: 18px; }
+.pk-bars li > b { text-align: right; }
