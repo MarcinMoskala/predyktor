@@ -144,7 +144,7 @@ export default function ProfilPrognoz({ a, person = a.id }: { a: { id: string; n
         </table>
       </div>
       <p className="pk-footnote">
-        Przewagę liczymy tak jak w kafelku „Trafność”: tezy rozstrzygnięte mają wagę 1, kierunkowe ½. Wiersz „Razem” to średnia ważona liczbą
+        Przewagę liczymy tak jak w kafelku „Trafność”: tezy rozstrzygnięte mają wagę 1, kierunkowe ½, a do tego główna teza materiału liczy się podwójnie, a rzucona mimochodem w połowie. Wiersz „Razem” to średnia ważona liczbą
         ocenionych tez, a nie suma; szczegóły jednego scenariusza ważą łącznie tyle, co jedna teza.
         Wniosków nie wyciągamy poniżej 8 ocenionych predykcji. Dziedzinę każdej tezy przypisał oceniający, który nie znał jej autora.
         {p.unclassified ? ` Bez przypisanej dziedziny: ${p.unclassified}.` : ""}

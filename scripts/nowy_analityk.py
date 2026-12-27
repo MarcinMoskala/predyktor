@@ -38,6 +38,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import rejestr  # noqa: E402
 import silnik as ai  # noqa: E402
 import szanse  # noqa: E402
+import rangi  # noqa: E402
 
 AN, KORPUS = ROOT / "lib/analiza", ROOT / "korpus"
 PROMPTY = ROOT / "scripts/prompty"
@@ -91,12 +92,13 @@ class Wklad:
         self.scen = AN / "predykcje" / f"scenariusze-{self.id}.json"
         self.slepe = AN / "predykcje/slepe" / f"{self.id}.json"
         self.szanse = AN / "predykcje/szanse" / f"{self.id}.json"
+        self.rangi = AN / "predykcje/rangi" / f"{self.id}.json"
         self.kont = AN / "konteksty" / f"{self.id}.json"
         self.korpus = KORPUS / self.id
         self.lista = self.korpus / "materialy.json"
 
     def pliki(self):
-        return [p for p in (self.profil, self.zrodla, self.wyp, self.pred, self.scen, self.slepe, self.szanse, self.kont) if p.exists()]
+        return [p for p in (self.profil, self.zrodla, self.wyp, self.pred, self.scen, self.slepe, self.szanse, self.rangi, self.kont) if p.exists()]
 
     def zadanie(self, *args, **kw):
         a = self.a
@@ -559,11 +561,19 @@ def zgodnosc(stan):
 
 
 # ---------- 6. dane strony i kontrola ----------
+def dodaj_rangi(w):
+    """Które z rozliczonych prognoz były główną tezą materiału, a które padły mimochodem. Wymaga zbudowanych danych i zmienia wagi, więc potem dane buduje się jeszcze raz."""
+    d = load(ROOT / "lib/dane/predyktor.json")
+    rangi.ocen(rangi.tezy(d, w.id), d, w.zadanie, w.a.rownolegle)
+
+
 def krok_dane(w):
     b = z()
     for d in (w.pred, w.slepe):
         if not d.exists():
             sys.exit(f"Brakuje {d.relative_to(ROOT)} – wykonaj najpierw wcześniejsze kroki.")
+    b.build()
+    dodaj_rangi(w)
     b.build()
     bledy = sprawdz_osobe(w.id)
     if bledy:

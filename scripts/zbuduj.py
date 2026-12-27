@@ -9,6 +9,7 @@
   lib/analiza/osoby/<osoba>.json         – profile analityków dodanych przez scripts/nowy_analityk.py
   lib/analiza/zrodla/<osoba>.jsonl       – metadane ich materiałów (adres, tytuł, data; bez treści)
   lib/analiza/predykcje/slepe/<osoba>.json – ich ślepa ocena
+  lib/analiza/predykcje/rangi/*.json     – czy teza była główna (2), uzasadniona (1), czy padła mimochodem (0)
   korpus/…                               – teksty artykułów i transkrypcje wideo (kontekst cytatów); nie ma ich
                                            w publicznym repozytorium, bo to cudze utwory
   lib/analiza/ksiazki/<id>.json          – metadane książek analizowanych w całości (scripts/ksiazka.py)
@@ -638,6 +639,13 @@ def build():
     for pr in predictions:
         if pr.get("prior") is not None:
             pr["priorRaw"], pr["prior"] = pr["prior"], popraw_szanse(pr["prior"])
+    rangi = {i: x for f in sorted((AN / "predykcje" / "rangi").glob("*.json")) for i, x in load_json(f).items()}
+    for pr in predictions:
+        if pr["id"] in rangi and liczy_sie(pr):
+            pr["rank"] = rangi[pr["id"]]
+    bez_rangi = [pr["id"] for pr in predictions if liczy_sie(pr) and "rank" not in pr]
+    if bez_rangi:
+        WARN.append(f"{len(bez_rangi)} predykcji nie ma rangi i waży 1 (uruchom rangi.py): {bez_rangi[:3]}")
     k = dopasuj_korekte(predictions)
     if abs(k - KOREKTA_SZANS) > 0.2:
         WARN.append(f"KOREKTA_SZANS = {KOREKTA_SZANS}, a do obecnych danych najlepiej pasuje {k}")
@@ -841,6 +849,9 @@ def statement_clarity(s):
 
 # waga rozstrzygnięcia: pełne rozstrzygnięcie liczy się w całości, sam kierunek – w połowie
 OUTCOME_Y = {"sprawdzona": (1, 1.0), "chybiona": (0, 1.0), "kierunek-zgodny": (1, 0.5), "kierunek-niezgodny": (0, 0.5)}
+# Ranga prognozy (scripts/rangi.py): zdanie rzucone przy okazji znaczy mniej niż teza, o której jest cały materiał.
+# Wagi ustalono z góry, a nie dobrano do wyników. Bez rangi teza waży 1.
+WAGA_RANGI = {0: 0.5, 1: 1.0, 2: 2.0}
 BOLD = 0.35     # teza, której w dniu wypowiedzi dawano najwyżej 35% szans, jest „śmiała”
 # Szacowane szanse są zbyt ostrożne: tezy z szansą 90% sprawdzają się niemal zawsze, a te z 10% prawie nigdy. Bez korekty
 # bezpieczne tezy dostają punkty za darmo, a śmiałe tracą. Wykładnik (na szansach w postaci p/(1-p)) dopasowano do tez
@@ -855,14 +866,14 @@ def popraw_szanse(p, k=KOREKTA_SZANS):
 
 
 def dopasuj_korekte(preds):
-    """Wykładnik, przy którym szanse najlepiej opisują to, co się naprawdę wydarzyło (największa wiarygodność, wagi jak w wyniku)."""
+    """Wykładnik, przy którym szanse najlepiej opisują to, co się naprawdę wydarzyło (największa wiarygodność; rozstrzygnięcie ma wagę jak w wyniku, a ranga się nie liczy, bo nie mówi nic o szansie)."""
     dane = [(p["priorRaw"], *OUTCOME_Y[p["outcome"]]) for p in preds if p["outcome"] in OUTCOME_Y and p.get("priorRaw") is not None]
     traf = lambda k: sum(w * math.log(popraw_szanse(p, k) if y else 1 - popraw_szanse(p, k)) for p, y, w in dane)
     return max((n / 20 for n in range(10, 61)), key=traf) if dane else KOREKTA_SZANS
 
 
-def scored_units(preds, hard=False):
-    """Jednostki oceny: każda predykcja z rozstrzygnięciem i tłem. Scenariusz (kilka predykcji
+def scored_units(preds, hard=False, rowno=False):
+    """Jednostki oceny: każda predykcja z rozstrzygnięciem i tłem, z wagą rozstrzygnięcia razy waga rangi (rowno: bez rangi). Scenariusz (kilka predykcji
     będących szczegółami jednej wizji) waży łącznie tyle, co jedna prognoza."""
     units = {}
     for p in preds:
@@ -871,6 +882,7 @@ def scored_units(preds, hard=False):
         if hard and OUTCOME_Y[p["outcome"]][1] < 1:
             continue
         y, w = OUTCOME_Y[p["outcome"]]
+        w *= 1 if rowno else WAGA_RANGI.get(p.get("rank"), 1)
         key = p["scenario"]["id"] if p.get("scenario") else p["id"]
         units.setdefault(key, []).append((y, p["prior"], w))
     out = []
@@ -948,8 +960,10 @@ def metrics(person, predictions, statements, sources, seed=None, wszystkie=None)
                 "exact": [round(100 * hit, 1), round(100 * exp, 1)] if hit is not None else None,  # z ułamkiem, żeby odejmowanie na stronie się zgadzało
                 "n": sum(len(u) for u in units), "units": len(units)}
     hard = summary(scored_units(bez_powtorzen(preds), hard=True), seed + "-hard")
-    withdir = summary(scored_units(bez_powtorzen(preds)), seed)
-    # główny wynik liczy tezy rozstrzygnięte (waga 1) i kierunkowe (waga ½); same rozstrzygnięte są pokazane obok
+    liczone = [p for p in bez_powtorzen(preds) if liczy_sie(p)]
+    withdir = summary(scored_units(liczone), seed)
+    po_rowno = advantage(scored_units(liczone, rowno=True))[0]  # dla porównania: ten sam wynik, gdyby ranga się nie liczyła
+    # główny wynik liczy tezy rozstrzygnięte (waga 1) i kierunkowe (waga ½), razy waga rangi; same rozstrzygnięte są pokazane obok
     withdir, hard = ({**x, "score": None, "ci": [None, None]} if x["n"] < MIN_N else x for x in (withdir, hard))  # garstka tez to przypadek, nie wynik
     reviewed = [p for p in preds if p["outcome"] != "otwarta" and not p.get("unreviewed")]
     # próbki losujemy tylko spośród sprawdzalnych prognoz, więc udział niesprawdzalnych liczymy z materiałów ocenionych w całości
@@ -997,6 +1011,8 @@ def metrics(person, predictions, statements, sources, seed=None, wszystkie=None)
             **withdir, "hardOnly": hard, "unverifiable": unverifiable, "counts": count,
             "legacy": round(100 * (H + 0.5 * A + 1) / (H + M + 0.5 * (A + O) + 2)) if (H + M + A + O) else None,
             "bold": {"n": len(bold_hits), "hits": sum(1 for p in bold_hits if OUTCOME_Y[p["outcome"]][0] == 1)},
+            "ranks": {k: sum(p.get("rank") == r for p in liczone) for r, k in ((2, "glowna"), (1, "uzasadniona"), (0, "mimochodem"))},
+            "equalScore": round(100 * po_rowno) if po_rowno is not None and withdir["n"] >= MIN_N else None,
             "meanPrior": round(100 * sum(priors) / len(priors)) if priors else None,
         },
         "clarity": {"score": clarity, "statements": len(jasne), "criteria": crit},
@@ -1022,7 +1038,7 @@ PRZECIW_NA_ZA = {"mocna-strona": 1 / 3, "warunek": 1 / 3, "powtarzany-blad": 1 /
 
 
 def group_summary(preds, seed):
-    """Przewaga w podzbiorze predykcji, liczona jak główny wynik: twarde rozstrzygnięcia z wagą 1, kierunki z wagą ½."""
+    """Przewaga w podzbiorze predykcji, liczona jak główny wynik: twarde rozstrzygnięcia z wagą 1, kierunki z wagą ½, razy waga rangi."""
     units = scored_units(preds)
     adv, hit, exp = advantage(units)
     twarde = [p for p in preds if p["outcome"] in ("sprawdzona", "chybiona") and p.get("prior") is not None]

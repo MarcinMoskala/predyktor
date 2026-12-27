@@ -11,7 +11,7 @@ export default function PredykcjeZRozkladem({ a }: { a: Subject }) {
   const counts = Object.fromEntries(outcomeKeys.map(o => [o, a.predictions.filter(p => p.outcome === o).length])) as Record<Outcome, number>;
   const items: Item[] = a.predictions.map(p => ({
     id: p.id, title: p.title, outcome: p.outcome, clarity: p.clarity,
-    n: p.statementIds.length, first: p.firstDate, last: p.lastDate, domain: p.domain,
+    n: p.statementIds.length, first: p.firstDate, last: p.lastDate, domain: p.domain, rank: p.rank,
     chapter: book ? statements[p.statementIds[0]]?.chapter?.replace(/^Rozdział (\S+).*$/, "rozdz. $1") : undefined,
     kinds: [...new Set(p.statementIds.map(s => sources[statements[s]?.sourceId]?.kind).filter(Boolean))],
   }));

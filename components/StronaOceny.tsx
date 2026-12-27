@@ -3,7 +3,7 @@ import { Komentuj } from "@/components/Komentarze";
 import { dk } from "@/lib/komentarz-cel";
 import {
   analysts, analystSubject, boldness, books, bookSubject, criteria, dateLabel, metricInfo, outlet, palette, pct, signed, statementUrl, predictionUrl,
-  type MetricKey, type Outcome, type Prediction, type Subject,
+  rankInfo, type MetricKey, type Outcome, type Prediction, type Subject,
 } from "@/lib/dane";
 import { Avatar, Badge, Crumbs, KindIcon, Meter, fmt, metricKeys, metricMissing, metricValue, SnapshotDate } from "@/components/Widok";
 import { ZnakZrodla } from "@/components/KartaZrodla";
@@ -14,15 +14,18 @@ const OUTCOME_Y: Partial<Record<Outcome, [number, number]>> = {
   sprawdzona: [1, 1], chybiona: [0, 1], "kierunek-zgodny": [1, 0.5], "kierunek-niezgodny": [0, 0.5],
 };
 
+/** Jak WAGA_RANGI w scripts/zbuduj.py. */
+const WAGA_RANGI = { 0: 0.5, 1: 1, 2: 2 };
+
 function PredRow({ p }: { p: Prediction }) {
   const b = boldness(p.prior), y = OUTCOME_Y[p.outcome];
   const pts = y && p.prior != null ? Math.round(100 * (y[0] - p.prior)) : null;
   return (
     <tr>
-      <td><Link href={predictionUrl(p.id)}>{p.thesis ?? p.title}</Link><small>{dateLabel(p.firstDate)}{p.scenario ? ` · scenariusz (${p.scenario.size})` : ""}</small></td>
+      <td><Link href={predictionUrl(p.id)}>{p.thesis ?? p.title}</Link><small>{dateLabel(p.firstDate)}{p.rank != null ? ` · ${rankInfo[p.rank].label}` : ""}{p.scenario ? ` · scenariusz (${p.scenario.size})` : ""}</small></td>
       <td className="r mono">{pct(p.prior ?? null)}{b && <small><span className={"pk-chip tone-" + b.tone}>{b.label}</span></small>}</td>
       <td><Badge outcome={p.outcome} /></td>
-      <td className="r mono">{pts == null ? "—" : signed(pts)}{y && y[1] < 1 && <small>waga ½</small>}</td>
+      <td className="r mono">{pts == null ? "—" : signed(pts)}{y && <small>waga {fmt(y[1] * WAGA_RANGI[p.rank ?? 1], 2)}</small>}</td>
     </tr>
   );
 }
@@ -54,7 +57,7 @@ function Rownanie({ hit, exp, score }: { hit: number; exp: number; score: number
   const adv = Math.round(10 * (hit - exp)) / 10, sto = Math.abs(score);
   return (
     <div className="pk-rownanie">
-      <Kafelek tytul="Sprawdziło się" wartosc={`${fmt(hit, 1)}%`}>Taka część ocenionych tez okazała się trafna.</Kafelek>
+      <Kafelek tytul="Sprawdziło się" wartosc={`${fmt(hit, 1)}%`}>Taka część ocenionych tez okazała się trafna, licząc z ich wagami.</Kafelek>
       <b aria-label="minus">−</b>
       <Kafelek tytul="Można było oczekiwać" wartosc={`${fmt(exp, 1)}%`}>Takie szanse dawał im przeciętnie dobrze poinformowany obserwator w dniu wypowiedzi.</Kafelek>
       <b aria-label="równa się">=</b>
@@ -90,10 +93,13 @@ function Quality({ a }: { a: Subject }) {
           </Kafelek>
         )}
         <Kafelek tytul="Ile tez oceniliśmy" wartosc={fmt(q.n)}>
-          {q.units < q.n ? <>Składają się na {fmt(q.units)} osobnych prognoz. Kilka tez o tym samym, na przykład o przebiegu jednej wojny, liczymy razem jak jedną.</> : "Każda jest osobną prognozą i liczy się tak samo."}
+          {q.units < q.n ? <>Składają się na {fmt(q.units)} osobnych prognoz. Kilka tez o tym samym, na przykład o przebiegu jednej wojny, liczymy razem jak jedną.</> : "Każda jest osobną prognozą."}
         </Kafelek>
         <Kafelek tytul="Tylko jednoznaczne wyniki" wartosc={ho.score == null ? "za mało danych" : signed(ho.score)} jednostka={ho.score == null ? undefined : "pp"}>
           Przewaga w {fmt(ho.n)} tezach, które już na pewno się sprawdziły albo nie. {ho.score != null && ho.ci[0] != null && `Zakres: ${signed(ho.ci[0])} do ${signed(ho.ci[1])}.`}
+        </Kafelek>
+        <Kafelek tytul="Główne tezy i zdania mimochodem" wartosc={`${fmt(q.ranks.glowna)} i ${fmt(q.ranks.mimochodem)}`}>
+          Główna teza materiału waży 2, uzasadniona 1, a rzucona mimochodem ½.{q.equalScore != null && ` Gdyby wszystkie ważyły tyle samo, wynik wynosiłby ${signed(q.equalScore)} pp.`}
         </Kafelek>
         {uv.share != null && (
           <Kafelek tytul="Nie da się sprawdzić" wartosc={`${uv.share}%`}>
@@ -126,11 +132,11 @@ function Quality({ a }: { a: Subject }) {
       {best.length > 0 && <><h3 className="pk-h3">Najcenniejsze trafienia – najmniej oczywiste tezy, które się sprawdziły</h3><PredTable list={best} /></>}
       {worst.length > 0 && <><h3 className="pk-h3">Najdroższe pudła – tezy, które wydawały się pewne, a się nie sprawdziły</h3><PredTable list={worst} /></>}
       <details className="pk-fold">
-        <summary>Tezy rozstrzygnięte (waga 1) <span className="mono">{hardScored.length}</span></summary>
+        <summary>Tezy rozstrzygnięte <span className="mono">{hardScored.length}</span></summary>
         <PredTable list={[...hardScored].sort((x, y) => (x.firstDate ?? "").localeCompare(y.firstDate ?? ""))} />
       </details>
       <details className="pk-fold">
-        <summary>Tezy kierunkowe (waga ½) <span className="mono">{scored.length - hardScored.length}</span></summary>
+        <summary>Tezy kierunkowe (liczą się w połowie) <span className="mono">{scored.length - hardScored.length}</span></summary>
         <PredTable list={scored.filter(p => OUTCOME_Y[p.outcome]![1] < 1).sort((x, y) => (x.firstDate ?? "").localeCompare(y.firstDate ?? ""))} />
       </details>
     </>

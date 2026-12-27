@@ -47,8 +47,9 @@ Oba skrypty możesz przerwać w każdej chwili: to samo polecenie podejmie prac�
 1. **Tylko fakty.** O wyniku decydują zdarzenia z datą, oficjalne dane i dokumenty ze źródłem. Opinie i komentarze, nawet powszechne, niczego nie rozstrzygają.
 2. **Na ślepo.** Oceniający nie wie, kto jest autorem tezy. Prognozy różnych osób są przemieszane, a nazwiska usunięte.
 3. **Na tle oczekiwań.** Każda teza ma szansę, jaką można jej było dać w dniu wypowiedzi. Szacuje ją osobne zlecenie, które nie zna wyniku, a wspólny dla wszystkich przelicznik koryguje zbyt ostrożne oszacowania. Wynik analityka to różnica między trafnością faktyczną a oczekiwaną, z przedziałem niepewności.
-4. **Tak samo dla wszystkich.** Termin minął bez zdarzenia: chybiona. Bez terminu i bez zdarzenia: otwarta. Nie da się sprawdzić: nierozstrzygalna, i to też pokazujemy.
-5. **Ze sporem.** Każda ocena ma spisaną obronę, najmocniejszy zarzut i odpowiedź. Jeśli zarzut jest trafny i potwierdzi to druga osoba, ocena się zmienia. [Zasady](docs/spor-o-ocene.md).
+4. **Według rangi.** Główna teza materiału waży 2, uzasadniona 1, a rzucona mimochodem ½. Rangę nadaje oceniający, który nie zna autora ani wyniku (`scripts/rangi.py`).
+5. **Tak samo dla wszystkich.** Termin minął bez zdarzenia: chybiona. Bez terminu i bez zdarzenia: otwarta. Nie da się sprawdzić: nierozstrzygalna, i to też pokazujemy.
+6. **Ze sporem.** Każda ocena ma spisaną obronę, najmocniejszy zarzut i odpowiedź. Jeśli zarzut jest trafny i potwierdzi to druga osoba, ocena się zmienia. [Zasady](docs/spor-o-ocene.md).
 
 Pełny opis: [Metodologia](https://marcinmoskala.com/predyktor/metodologia). Oceny dotyczą wypowiedzi, nie osób.
 

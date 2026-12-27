@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ExternalLink } from "lucide-react";
-import { analyst, book, boldness, dateLabel, outcomeInfo, pct, prediction, predictions, predictionUrl, signed, sources, statements, statementUrl, timeLabel } from "@/lib/dane";
+import { analyst, book, boldness, dateLabel, outcomeInfo, pct, prediction, rankInfo, predictions, predictionUrl, signed, sources, statements, statementUrl, timeLabel } from "@/lib/dane";
 import Akapity from "@/components/Akapity";
 import SporOcena from "@/components/SporOcena";
 import { spor } from "@/lib/spory";
@@ -120,6 +120,7 @@ export default async function Page({ params }: Props) {
           <dl className="pk-dl">
             <dt>Jasność</dt>
             <dd><Link href={`/analitycy/${a.id}/jasnosc`}><span className="mono">{p.clarity == null ? "—" : p.clarity + " / 100"}</span></Link></dd>
+            {p.rank != null && <><dt>Ranga</dt><dd><Link href="/metodologia#ranga">{rankInfo[p.rank].label}</Link>, waga {rankInfo[p.rank].waga}</dd></>}
             <dt>Horyzont</dt><dd>{p.horizon ?? "nie podano"}</dd>
             <dt>Wypowiedzi</dt><dd className="mono">{items.length}</dd>
             <dt>Zakres dat</dt><dd>{p.firstDate === p.lastDate ? dateLabel(p.firstDate) : `${dateLabel(p.firstDate)} – ${dateLabel(p.lastDate)}`}</dd>

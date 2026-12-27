@@ -1,8 +1,8 @@
 import raw from "./dane/predyktor.json";
 import { signed } from "./tekst";
-import { outcomeInfo, type Outcome } from "./wyniki";
+import { outcomeInfo, rankInfo, type Outcome, type Rank } from "./wyniki";
 
-export { outcomeInfo, signed, type Outcome };
+export { outcomeInfo, rankInfo, signed, type Outcome, type Rank };
 
 export type CriterionKey = "podmiot" | "rozstrzygalnosc" | "termin" | "kierunek";
 export type MetricKey = "jakosc" | "jasnosc" | "czestotliwosc";
@@ -50,6 +50,8 @@ export interface Prediction {
   priorRaw?: number;
   prior?: number; priorConfidence?: "wysoka" | "srednia" | "niska" | null; priorContext?: string | null;
   priorReference?: { title: string; url: string; date?: string | null }[];
+  /** Miejsce tezy w materiale: 2 główna, 1 uzasadniona, 0 mimochodem. Tylko tezy, które wchodzą do trafności. */
+  rank?: Rank;
   scenario?: { id: string; label: string; size: number };
   /** Książki, w których postawiono tę predykcję. */
   bookIds?: string[];
@@ -86,6 +88,8 @@ export interface Metrics {
     /** [trafność, trafność oczekiwana] z jednym miejscem po przecinku */ exact: [number, number] | null;
     n: number; units: number; counts: Record<Outcome, number>; legacy: number | null;
     bold: { n: number; hits: number }; meanPrior: number | null;
+    /** ile ocenionych tez ma daną rangę */ ranks: Record<"glowna" | "uzasadniona" | "mimochodem", number>;
+    /** wynik, gdyby każda teza ważyła tyle samo, bez względu na rangę */ equalScore: number | null;
     /** bez tez kierunkowych; główny wynik liczy je z wagą ½ */
     hardOnly: { score: number | null; ci: [number | null, number | null]; hitRate: number | null; expectedRate: number | null; n: number; units: number };
     unverifiable: { n: number; of: number; share: number | null };

@@ -222,6 +222,8 @@ def szanse_i_dane(w):
     tz = {i: p for i, p in n.szanse.tezy(d, w.id).items() if not (p.get("bookIds") and p.get("priorBlind"))}
     n.szanse.oszacuj(tz, d["statements"], w.zadanie, w.a.rownolegle)
     n.z().build()
+    n.dodaj_rangi(w)
+    n.z().build()
     wpisz_druga_ocene(w.id, d)
     subprocess.run([sys.executable, str(ROOT / "scripts/rejestr.py")], check=True, stdout=subprocess.DEVNULL)
 

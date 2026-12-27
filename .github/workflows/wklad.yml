@@ -27,5 +27,6 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: python3 scripts/test_wagi.py
       - run: npm test
       - run: npm run build
