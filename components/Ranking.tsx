@@ -38,33 +38,54 @@ function Widok({ osoby, kategorie, stan, zmien = () => {} }: Props & { stan: Sta
   const nizszyProg = PROGI.filter(p => p < stan.min && zaMalo.some(x => x.m.n >= p)).at(-1);
   return (
     <section aria-label="Ranking" id="ranking" className="pk-kotwica">
-      <div className="pk-toolbar pk-rank-filtry">
-        <label className="pk-select">Kategoria
+      <div className="pk-rank-filtry">
+        {/* Szeroki ekran: wszystkie kategorie i progi widać od razu. Wąski: te same wybory w listach rozwijanych. */}
+        <div className="pk-rank-kategorie pk-szeroki" role="group" aria-label="Kategoria">
+          {[{ key: "", label: "Wszystkie" }, ...kategorie].map(k => {
+            const s = zKategoria(stan, k.key), n = uloz(osoby, s).lista.length, on = stan.kategoria === k.key;
+            return (
+              <button key={k.key} type="button" aria-pressed={on} className={(on ? "on" : "") + (n ? "" : " pusta")} onClick={() => zmien(s)}
+                title={`${n} ${odmiana(n, "analityk", "analityków", "analityków")} z co najmniej ${s.min} ocenionymi tezami`}>
+                {k.label} <b className="mono">{n}</b>
+              </button>
+            );
+          })}
+        </div>
+        <label className="pk-select pk-waski">Kategoria
           <select value={stan.kategoria} onChange={e => zmien(zKategoria(stan, e.target.value))}>
             <option value="">Wszystkie</option>
             {kategorie.map(k => <option key={k.key} value={k.key}>{k.label}</option>)}
           </select>
         </label>
-        <label className="pk-select">Ocenione tezy
-          <select value={stan.min} onChange={e => zmien({ min: Number(e.target.value) })}>
-            {PROGI.map(p => <option key={p} value={p}>co najmniej {p}</option>)}
-          </select>
-        </label>
-        <label className="pk-select">Sortuj
-          <select value={stan.sort} onChange={e => zmien({ sort: e.target.value as Sortowanie })}>
-            {Object.entries(sortowania).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
-          </select>
-        </label>
-        <label className="pk-check">
-          <input type="checkbox" checked={stan.dodatnia} onChange={e => zmien({ dodatnia: e.target.checked })} />
-          <span title="Cały 90-procentowy przedział niepewności leży powyżej zera">Tylko z pewną przewagą</span>
-        </label>
+        <div className="pk-rank-opcje">
+          <div className="pk-rank-prog pk-szeroki" role="group" aria-label="Najmniejsza liczba ocenionych tez">
+            <span>Ocenione tezy od</span>
+            <div className="pk-segment">
+              {PROGI.map(p => <button key={p} type="button" aria-pressed={stan.min === p} className={stan.min === p ? "on" : ""} onClick={() => zmien({ min: p })}>{p}</button>)}
+            </div>
+          </div>
+          <label className="pk-select pk-waski">Ocenione tezy
+            <select value={stan.min} onChange={e => zmien({ min: Number(e.target.value) })}>
+              {PROGI.map(p => <option key={p} value={p}>co najmniej {p}</option>)}
+            </select>
+          </label>
+          <label className="pk-check">
+            <input type="checkbox" checked={stan.dodatnia} onChange={e => zmien({ dodatnia: e.target.checked })} />
+            <span>Tylko wyraźnie lepsi od oczekiwań</span>
+          </label>
+          <label className="pk-select pk-rank-sort">Sortuj
+            <select value={stan.sort} onChange={e => zmien({ sort: e.target.value as Sortowanie })}>
+              {Object.entries(sortowania).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
+            </select>
+          </label>
+        </div>
       </div>
       <p className="pk-count" aria-live="polite">
         {lista.length} z {osoby.length} analityków{kategoria && <> · kategoria: <b>{kategoria.label}</b></>}
-        {bezPrzewagi > 0 && ` · bez pewnej przewagi: ${bezPrzewagi}`}
+        {bezPrzewagi > 0 && ` · pominięci: ${bezPrzewagi}`}
         {zapisz(stan) && <> · <button className="pk-czysc" onClick={() => zmien(domyslny)}>wyczyść filtry</button></>}
       </p>
+      {stan.dodatnia && <p className="pk-rank-opis">Widać tylko osoby, które trafiają częściej, niż można było oczekiwać, i raczej nie jest to przypadek: cały 90-procentowy przedział ich przewagi leży powyżej zera.</p>}
       <div className="pk-ranking">
         {lista.map(({ w, m }, i) => (
           <Fragment key={w.id}>

@@ -12,7 +12,7 @@ export interface Wiersz { id: string; name: string; total: Miary; domains: Recor
 
 export const sortowania = {
   przewaga: "Przewaga nad oczekiwaniami (pp)",
-  pewna: "Pewna przewaga (dół przedziału)",
+  pewna: "Przewaga po odjęciu niepewności",
   trafnosc: "Odsetek trafionych tez",
   jasnosc: "Jasność",
   smialosc: "Śmiałość",
