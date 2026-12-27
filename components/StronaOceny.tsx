@@ -188,7 +188,7 @@ function Clarity({ a }: { a: Subject }) {
 }
 
 function Frequency({ a }: { a: Subject }) {
-  const f = a.metrics.frequency;
+  const f = a.metrics.frequency, sprawdzalne = f.classes.smiala + f.classes.umiarkowana + f.classes.oczywista;
   const own = a.sources.filter(s => s.fullyRead);
   const rows = own.map(s => {
     const share = s.kind === "video" ? s.speakerShare ?? null : 1;
@@ -204,13 +204,17 @@ function Frequency({ a }: { a: Subject }) {
   return (
     <>
       <div className="pk-facts">
-        <Kafelek tytul="Wynik" wartosc={fmt(f.score, 1)}>Tyle punktów za śmiałość przypada na 100 tys. słów.</Kafelek>
-        <Kafelek tytul="Wszystkie punkty" wartosc={fmt(f.boldSum, 1)}>Im mniejszą szansę miała teza w dniu wypowiedzi, tym więcej punktów daje.</Kafelek>
+        <Kafelek tytul="Wynik" wartosc={`${f.score}%`}>{fmt(f.classes.smiala)} z {fmt(sprawdzalne)} sprawdzalnych tez miało w dniu wypowiedzi najwyżej 35% szans.</Kafelek>
+        {f.per100k != null && (
+          <Kafelek tytul="Tempo na 100 tys. słów" wartosc={fmt(f.per100k, 1)} jednostka="pkt">
+            Razem {fmt(f.boldSum, 1)} pkt: im mniejszą szansę miała teza, tym więcej daje. Tempo zależy od formy materiału, więc nie ustawiamy według niego rankingu.
+          </Kafelek>
+        )}
         <Kafelek tytul="Ile słów przeczytaliśmy" wartosc={fmt(f.analystWords)}>Liczymy tylko słowa tego analityka z materiałów czytanych w całości.{f.sampled ? ` Z ${f.sampled} materiałów ocenialiśmy tylko wylosowane prognozy, więc bierzemy taką samą część ich słów.` : ""}</Kafelek>
         <Kafelek tytul="Wszystkie prognozy" wartosc={fmt(f.statements)}>Tyle zapowiedzi padło w tych materiałach, czyli {fmt(f.allPer100k, 1)} na 100 tys. słów.</Kafelek>
       </div>
       <table className="pk-table">
-        <thead><tr><th>Rodzaj tezy (predykcje z materiałów czytanych w całości)</th><th className="r">Liczba</th><th>Punkty</th></tr></thead>
+        <thead><tr><th>Rodzaj tezy (predykcje z materiałów czytanych w całości)</th><th className="r">Liczba</th><th>Punkty do tempa</th></tr></thead>
         <tbody>
           <tr><td><span className="pk-chip tone-good">śmiała</span> szansa w dniu wypowiedzi ≤ 35%</td><td className="r mono">{f.classes.smiala}</td><td>1 − szansa, czyli 0,65–0,99</td></tr>
           <tr><td><span className="pk-chip tone-neutral">umiarkowana</span> szansa 36–79%</td><td className="r mono">{f.classes.umiarkowana}</td><td>0,21–0,64</td></tr>

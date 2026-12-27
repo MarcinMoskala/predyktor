@@ -16,7 +16,7 @@ export function Formula({ k }: { k: MetricKey }) {
     return <div className="pk-formula mono" role="math">Jasność = średnia z wypowiedzi, a dla wypowiedzi: <Frac top="spełnione kryteria (0–4)" bottom="4" /> × 100</div>;
   return (
     <div className="pk-formula mono" role="math">
-      Śmiałość = <Frac top="Σ (1 − szansa tezy w dniu wypowiedzi)" bottom="słowa analityka" /> × 100 000
+      Śmiałość = <Frac top="tezy z szansą najwyżej 35% w dniu wypowiedzi" bottom="wszystkie sprawdzalne tezy" /> × 100%
     </div>
   );
 }
@@ -60,14 +60,16 @@ export function Explain({ k, own }: { k: MetricKey; own?: React.ReactNode }) {
       )}
       {k === "czestotliwosc" && (
         <>
-          <p>Mierzymy, jak często analityk stawia <b>nieoczywiste, sprawdzalne tezy</b>. Zapowiedź czegoś, czego wszyscy się spodziewali, prawie nic nie wnosi; odważna, konkretna teza – dużo.</p>
+          <p>Mierzymy, <b>jaka część sprawdzalnych tez analityka była śmiała</b>. Zapowiedź czegoś, czego wszyscy się spodziewali, prawie nic nie wnosi; odważna, konkretna teza – dużo.</p>
           <ul className="pk-defs">
-            <li>Każda sprawdzalna predykcja dostaje <b>punkty śmiałości = 1 − szansa</b>, jaką miała w dniu wypowiedzi. Teza z szansą 20% daje 0,8 pkt, teza z szansą 95% – 0,05 pkt. Predykcje nierozstrzygalne (mgliste, bez sprawdzalnego skutku) dają 0.</li>
-            <li>Szczegóły jednego scenariusza dzielą punkty między siebie, żeby rozpisanie jednej wizji na wiele zdań nie podbijało wyniku.</li>
-            <li>Sumę punktów dzielimy przez liczbę słów analityka i mnożymy przez 100 000. Liczymy <b>tylko materiały przeczytane w całości</b> (transkrypcje filmów, pełne artykuły). W filmach słowa analityka = słowa transkrypcji × szacowany udział analityka w rozmowie.</li>
+            <li><b>Śmiała teza</b> to taka, której w dniu wypowiedzi dawano najwyżej 35% szans. Szansę szacujemy tak samo jak przy <Link href="/metodologia#jakosc">trafności</Link>: osobno, bez wiedzy o wyniku.</li>
+            <li>Liczymy tylko tezy <b>sprawdzalne</b> z materiałów przeczytanych w całości. Predykcje nierozstrzygalne (mgliste, bez sprawdzalnego skutku) nie wchodzą ani do licznika, ani do mianownika.</li>
+            <li>Odsetek nie zależy od tego, ile materiału przeczytaliśmy ani w jakiej jest formie. Nie zmienia go też losowanie prognoz z długich materiałów, bo losujemy, nie znając szansy.</li>
+            <li><b>Tempo</b> podajemy obok jako informację. Każda sprawdzalna predykcja dostaje punkty śmiałości = 1 − szansa (teza z szansą 20% daje 0,8 pkt, z szansą 95% – 0,05 pkt), szczegóły jednego scenariusza dzielą punkty między siebie, a sumę dzielimy przez liczbę słów analityka i mnożymy przez 100 000. W filmach słowa analityka = słowa transkrypcji × szacowany udział analityka w rozmowie.</li>
+            <li>Do grudnia 2026 r. to tempo było głównym wynikiem. Okazało się jednak, że mierzy głównie formę materiału: w krótkim wywiadzie pada więcej prognoz na słowo niż w długim eseju, nagraniu albo książce, a teza powtarzana w wielu materiałach liczy się raz. Dlatego ranking układamy według odsetka.</li>
             <li>Śmiałość nie mówi, czy tezy się sprawdziły – od tego jest <Link href="/metodologia#jakosc">trafność</Link>. Razem pokazują, czy analityk mówi coś nieoczywistego i czy ma przy tym rację.</li>
           </ul>
-          <p className="pk-example"><b>Przykład.</b> W 200 000 słów analityk postawił 3 śmiałe tezy (szanse 10%, 20%, 30%) i 20 oczywistych (po 90%). Punkty: 0,9 + 0,8 + 0,7 + 20 × 0,1 = 4,4. Wynik: 4,4 / 200 000 × 100 000 = <b>2,2</b>.</p>
+          <p className="pk-example"><b>Przykład.</b> Analityk postawił 40 sprawdzalnych tez. Dziesięć z nich miało w dniu wypowiedzi najwyżej 35% szans. Wynik: 10 / 40 = <b>25%</b>.</p>
         </>
       )}
       {own}

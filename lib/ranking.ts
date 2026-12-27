@@ -5,8 +5,8 @@ export interface Miary {
   hitRate: number | null; expectedRate: number | null;
   /** ocenione tezy */ n: number; predictions: number; /** % tez niesprawdzalnych */ unverifiable: number | null;
   clarity: { score: number | null; statements: number };
-  /** Śmiałość: w całym rankingu punkty na 100 tys. słów, w kategorii odsetek śmiałych tez. */ bold: number | null;
-  /** tylko w kategorii */ boldCount?: { n: number; of: number };
+  /** Śmiałość: odsetek tez śmiałych (szansa najwyżej 35%) wśród sprawdzalnych. */ bold: number | null;
+  boldCount?: { n: number; of: number };
 }
 export interface Wiersz { id: string; name: string; total: Miary; domains: Record<string, Miary> }
 
@@ -15,7 +15,7 @@ export const sortowania = {
   pewna: "Pewna przewaga (dół przedziału)",
   trafnosc: "Odsetek trafionych tez",
   jasnosc: "Jasność",
-  smialosc: "Śmiałość",
+  smialosc: "Odsetek śmiałych tez",
   liczba: "Liczba ocenionych tez",
   sprawdzalnosc: "Najmniej tez niesprawdzalnych",
   nazwisko: "Nazwisko (A–Z)",

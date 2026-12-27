@@ -437,7 +437,7 @@ def build():
     grouped = {sid for p in PEOPLE for pr in (load_json(AN / "predykcje" / f"{p['id']}.json") or {"predictions": []})["predictions"]
                for sid in pr["statementIds"]} | {sid for d in book_preds.values() for pr in d["predictions"] for sid in pr["statementIds"]}
     for p in PEOPLE:
-        z_losu = materialy_z_losu(p["id"])
+        z_losu, dobrane = materialy_z_losu(p["id"]), materialy_dobrane(p["id"])
         for f in sorted(glob.glob(str(AN / "wypowiedzi" / p["id"] / "*.json"))):
             rec = load_json(f)
             if TRACKED is not None and os.path.relpath(f, ROOT) not in TRACKED:
@@ -487,6 +487,9 @@ def build():
                 if rec.get("kind") == "book":
                     statements[sid].update(chapter=s.get("chapter"), section=s.get("section"))
                 src["statementCount"] += 1
+            if sid0 in dobrane:  # oceniamy część sprawdzalnych prognoz materiału, więc do tempa bierzemy taką samą część jego słów
+                pula = standard.rozliczalne(p["id"], sid0)
+                src["udzial"] = round(sum(i in statements for i in pula) / len(pula), 4) if pula else 1
             if sid0 in z_losu:  # tempo i jasność liczymy ze wszystkich prognoz materiału, bo losujemy tylko spośród sprawdzalnych
                 pula = standard.rozliczalne(p["id"], sid0)
                 src["statementCount"] = len(rec["statements"])
@@ -679,7 +682,7 @@ def build():
             continue  # analityk bez żadnej wypowiedzi (np. dopiero dodany) – nie publikujemy pustego profilu
         czeka, m = (load_json(AN / "predykcje" / f"{p['id']}.json") or {}).get("czeka", 0), metrics(p["id"], predictions, statements, sources)
         if czeka:  # ocena w toku: tych dwóch miar nie da się uczciwie policzyć z części tez
-            m["frequency"]["score"] = m["quality"]["unverifiable"]["share"] = None
+            m["frequency"]["score"] = m["frequency"]["per100k"] = m["quality"]["unverifiable"]["share"] = None
         analysts.append({**{k: v for k, v in p.items() if k != "key"}, "pending": czeka, "metrics": m})
 
     ksiazki = []
@@ -705,6 +708,7 @@ def build():
 
     for src in sources.values():
         src.pop("probka", None)  # potrzebne tylko do liczenia wskaźników
+        src.pop("udzial", None)
     data = {"snapshot": SNAPSHOT, "periods": [n for n, _, _ in standard.OKRESY], "analysts": analysts, "books": ksiazki, "outlets": outlets,
             "sources": sources, "statements": statements, "predictions": predictions}
     if not os.environ.get("PREDYKTOR_WSZYSTKIE"):
@@ -718,7 +722,7 @@ def build():
         q, f = m["quality"], m["frequency"]
         sg = lambda v: "–" if v is None else f"{v:+}"
         print(f"  {a['name']}: przewaga {sg(q['score'])} pp [{sg(q['ci'][0])}, {sg(q['ci'][1])}] (trafność {q['hitRate']}% vs oczekiwana {q['expectedRate']}%, n={q['n']}), "
-              f"[same rozstrzygnięte {sg(q['hardOnly']['score'])}], niesprawdzalne {q['unverifiable']['share']}%, jasność {m['clarity']['score']}, śmiałe prognozy {f['score']}/100k (wszystkie {f['allPer100k']}/100k)")
+              f"[same rozstrzygnięte {sg(q['hardOnly']['score'])}], niesprawdzalne {q['unverifiable']['share']}%, jasność {m['clarity']['score']}, śmiałe tezy {f['score']}% (tempo {f['per100k']} pkt/100k, wszystkie prognozy {f['allPer100k']}/100k)")
     if WARN:
         print(f"Ostrzeżenia ({len(WARN)}):")
         for w in WARN[:40]:
@@ -782,7 +786,7 @@ def glowne_zrodla(predictions, statements, sources, materialy, analysts, ksiazki
             razem = lambda x: {**x, "person": zid}
             m = metrics(zid, [razem(p) for p in ps], {i: razem(s) for i, s in st.items()}, {i: razem(s) for i, s in ss.items()})
         if any(czeka[o] for o in osoby):  # jak u analityka: tych dwóch miar nie da się uczciwie policzyć z części tez
-            m["frequency"]["score"] = m["quality"]["unverifiable"]["share"] = None
+            m["frequency"]["score"] = m["frequency"]["per100k"] = m["quality"]["unverifiable"]["share"] = None
         lata = sorted(x["data"][:4] for x in czytane.get(zid, []) if x["data"])
         out.append({"id": zid, "name": z["nazwa"], "kind": z["rodzaj"], "media": z["forma"], "url": z.get("url"),
                     "from": lata[0] if lata else None, "to": lata[-1] if lata else None, "read": len({x["id"] for x in czytane.get(zid, [])}),
@@ -938,9 +942,26 @@ def bez_powtorzen(preds):
     return wynik
 
 
+def punkty_smialosci(preds):
+    """Suma punktów (1 − szansa w dniu wypowiedzi) sprawdzalnych tez. Scenariusz waży tyle, co jedna prognoza:
+    punkty dzielą między siebie tylko te jego części, które je dostają (niesprawdzalne nie obniżają wagi pozostałych)."""
+    spr = [p for p in preds if p["outcome"] != "nierozstrzygalna" and p.get("prior") is not None]
+    w_scenariuszu = Counter(p["scenario"]["id"] for p in spr if p.get("scenario"))
+    return sum((1 - p["prior"]) / (w_scenariuszu[p["scenario"]["id"]] if p.get("scenario") else 1) for p in spr)
+
+
 def materialy_z_losu(osoba):
-    """Materiały dobrane według standardu, z których oceniamy tylko wylosowane prognozy: {id materiału: numery prognoz}."""
+    """Materiały dobrane według standardu, z których oceniamy tylko wylosowane prognozy: {id materiału: numery prognoz}.
+    Tylko pierwszy dobór: na nim opierają się jasność i udział tez niesprawdzalnych. Późniejsze dobory też są próbkami
+    (materialy_dobrane), ale te dwie miary jeszcze ich tak nie traktują."""
     return (load_json(AN / "cykle" / f"standard-{osoba}.json") or {}).get("materialy", {})
+
+
+def materialy_dobrane(osoba):
+    """Materiały ze wszystkich doborów według standardu. Każdy dobór zapisuje osobny cykl (standard-<osoba>, -2, -3 …),
+    a z każdego materiału oceniamy najwyżej kilka wylosowanych prognoz: {id materiału: numery prognoz}."""
+    cykle = (load_json(f) or {} for f in sorted((AN / "cykle").glob(f"standard-{osoba}*.json")))
+    return {m: v for c in cykle if c.get("person") == osoba for m, v in (c.get("materialy") or {}).items()}
 
 
 def metrics(person, predictions, statements, sources, seed=None, wszystkie=None):
@@ -988,23 +1009,19 @@ def metrics(person, predictions, statements, sources, seed=None, wszystkie=None)
         by_kind[kind] = {"sources": len(ss), "analystWords": round(w), "statements": c,
                          "per100k": round(c * 100000 / w, 1) if w else None}
     W = sum(v["analystWords"] for v in by_kind.values())
-    # gdy oceniamy tylko część prognoz materiału, liczymy taką samą część jego słów; inaczej próbka zaniżałaby śmiałość
-    W_ocen = W - round(sum(src["words"] * (src.get("speakerShare") or (0.6 if src["kind"] == "video" else 1)) * (1 - src["probka"]["udzial"]) for src in full if src.get("probka")))
+    # gdy oceniamy tylko część prognoz materiału, liczymy taką samą część jego słów; inaczej próbka zaniżałaby tempo
+    W_ocen = W - round(sum(src["words"] * (src.get("speakerShare") or (0.6 if src["kind"] == "video" else 1)) * (1 - src["udzial"]) for src in full if "udzial" in src))
     C = sum(v["statements"] for v in by_kind.values())
-    # śmiałość: predykcje z pełnej lektury; teza warta tyle, na ile była nieoczywista (1 − szansa w dniu wypowiedzi)
-    bold_sum, classes = 0.0, {"smiala": 0, "umiarkowana": 0, "oczywista": 0, "nieoceniona": 0, "niesprawdzalna": 0}
-    for p in preds:
-        if not wszystkie and statements[p["statementIds"][0]]["sourceId"] not in full_ids:
-            continue
-        if p["outcome"] == "nierozstrzygalna":
-            classes["niesprawdzalna"] += 1
-            continue
-        if p.get("prior") is None:
-            classes["nieoceniona"] += 1
-            continue
-        k = len([1 for q in preds if q.get("scenario") and p.get("scenario") and q["scenario"]["id"] == p["scenario"]["id"]]) or 1
-        bold_sum += (1 - p["prior"]) / k
-        classes["smiala" if p["prior"] <= BOLD else "oczywista" if p["prior"] >= OBVIOUS else "umiarkowana"] += 1
+    # śmiałość: predykcje z pełnej lektury. Wynik to odsetek tez śmiałych wśród sprawdzalnych; tempo to punkty
+    # (1 − szansa w dniu wypowiedzi) na 100 tys. słów. Tempo zależy od formy materiału (krótki wywiad ma więcej prognoz
+    # na słowo niż esej, nagranie albo książka), więc nie nadaje się do porównywania analityków i jest tylko informacją.
+    classes = {"smiala": 0, "umiarkowana": 0, "oczywista": 0, "nieoceniona": 0, "niesprawdzalna": 0}
+    z_lektury = [p for p in preds if wszystkie or statements[p["statementIds"][0]]["sourceId"] in full_ids]
+    for p in z_lektury:
+        classes["niesprawdzalna" if p["outcome"] == "nierozstrzygalna" else "nieoceniona" if p.get("prior") is None
+                else "smiala" if p["prior"] <= BOLD else "oczywista" if p["prior"] >= OBVIOUS else "umiarkowana"] += 1
+    bold_sum = punkty_smialosci(z_lektury)
+    sprawdzalne = classes["smiala"] + classes["umiarkowana"] + classes["oczywista"]
     bold_hits = [p for p in preds if p.get("prior") is not None and p["prior"] <= BOLD and p["outcome"] in OUTCOME_Y]
     return {
         "quality": {
@@ -1016,9 +1033,10 @@ def metrics(person, predictions, statements, sources, seed=None, wszystkie=None)
             "meanPrior": round(100 * sum(priors) / len(priors)) if priors else None,
         },
         "clarity": {"score": clarity, "statements": len(jasne), "criteria": crit},
-        "frequency": {"score": round(bold_sum * 100000 / W_ocen, 1) if W_ocen else None, "boldSum": round(bold_sum, 1),
+        "frequency": {"score": round(100 * classes["smiala"] / sprawdzalne) if sprawdzalne >= MIN_N else None,
+                      "per100k": round(bold_sum * 100000 / W_ocen, 1) if W_ocen else None, "boldSum": round(bold_sum, 1),
                       "classes": classes, "allPer100k": round(C * 100000 / W, 1) if W else None,
-                      "statements": C, "analystWords": W_ocen, "sampled": sum(1 for src in full if src.get("probka")), "byKind": by_kind},
+                      "statements": C, "analystWords": W_ocen, "sampled": sum(1 for src in full if "udzial" in src), "byKind": by_kind},
         "predictions": len(preds),
         "statements": sum(1 for s in statements.values() if s["person"] == person),
         "profile": profile(seed, bez_powtorzen(preds), wsz, probki),

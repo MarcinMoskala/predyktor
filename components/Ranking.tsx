@@ -110,7 +110,7 @@ function KartaKategorii({ o, m, kategoria }: { o: Osoba; m: Miary; kategoria: { 
           opis={[`z ${m.clarity.statements} ocenionych wypowiedzi`]} />
         <Kafelek label="Śmiałe tezy" value={m.bold} unit="%"
           pasek={<Meter value={m.bold} color={o.color} />}
-          opis={[`${m.boldCount?.n} z ${m.boldCount?.of} sprawdzalnych tez miało w dniu wypowiedzi najwyżej 35% szans`]} />
+          opis={m.boldCount ? [`${m.boldCount.n} z ${m.boldCount.of} sprawdzalnych tez miało w dniu wypowiedzi najwyżej 35% szans`] : []} />
       </div>
     </section>
   );

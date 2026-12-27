@@ -110,7 +110,7 @@ export default function ProfilPrognoz({ a, person = a.id }: { a: { id: string; n
           </tbody>
           <tfoot>
             <tr>
-              <td>Razem</td><td /><td className="r mono">{p.total.predictions}</td><td className="r mono">{a.metrics.quality.unverifiable.share}%</td>
+              <td>Razem</td><td /><td className="r mono">{p.total.predictions}</td><td className="r mono">{a.metrics.quality.unverifiable.share == null ? "—" : `${a.metrics.quality.unverifiable.share}%`}</td>
               <td className="r mono">{p.total.hitRate == null ? "—" : `${p.total.hitRate}% vs ${p.total.expectedRate}%`}<small>ocenionych {p.total.n}</small></td>
               <td className="r mono"><Score g={p.total} /></td>
               <td className="r mono"><Twarde g={p.total} /></td>
