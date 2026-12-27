@@ -973,6 +973,15 @@ def polacz_powtorzenia(predictions, pary):
                 p["sameAs"] = pierwsza["id"]
 
 
+def udzial_niesprawdzalnych(preds, statements, probki):
+    """Jaka część ocenionych tez jest niesprawdzalna: {n, of, share}. Jeden mianownik dla analityka i dla każdej dziedziny:
+    wszystkie ocenione tezy, także otwarte (da się je sprawdzić, tylko jeszcze nie teraz). Próbki losujemy spośród
+    sprawdzalnych prognoz, więc liczymy tylko tezy mające wypowiedź w materiale ocenionym w całości."""
+    calosc = [p for p in preds if not p.get("unreviewed") and any(statements[i]["sourceId"] not in probki for i in p["statementIds"])]
+    niespr = sum(p["outcome"] == "nierozstrzygalna" for p in calosc)
+    return {"n": niespr, "of": len(calosc), "share": round(100 * niespr / len(calosc)) if len(calosc) >= MIN_N else None}
+
+
 def bez_powtorzen(preds):
     """Ta sama teza w książce i w innym materiale autora liczy się raz: z datą i tłem pierwszej wypowiedzi, którą da się rozliczyć."""
     liczone, wynik = set(), []
@@ -1024,12 +1033,8 @@ def metrics(person, predictions, statements, sources, seed=None, wszystkie=None)
     po_rowno = advantage(scored_units(liczone, rowno=True))[0]  # dla porównania: ten sam wynik, gdyby ranga się nie liczyła
     # główny wynik liczy tezy rozstrzygnięte (waga 1) i kierunkowe (waga ½), razy waga rangi; same rozstrzygnięte są pokazane obok
     withdir, hard = ({**x, "score": None, "ci": [None, None], "band": [None, None]} if x["n"] < MIN_N else x for x in (withdir, hard))  # garstka tez to przypadek, nie wynik
-    reviewed = [p for p in preds if p["outcome"] != "otwarta" and not p.get("unreviewed")]
-    # próbki losujemy tylko spośród sprawdzalnych prognoz, więc udział niesprawdzalnych liczymy z materiałów ocenionych w całości
     probki = {k: x for k, x in sources.items() if x["person"] == person and x.get("probka")}
-    calosc = [p for p in reviewed if any(wsz[i]["sourceId"] not in probki for i in p["statementIds"])]
-    niespr = sum(p["outcome"] == "nierozstrzygalna" for p in calosc)
-    unverifiable = {"n": niespr, "of": len(calosc), "share": round(100 * niespr / len(calosc)) if calosc else None}
+    unverifiable = udzial_niesprawdzalnych(preds, wsz, probki)
     # Brier: analityk (pewność → prawdopodobieństwo) vs. tło
     conf = {"wysoka": 0.9, "srednia": 0.75, "niska": 0.6}
     priors = [p["prior"] for p in preds if p.get("prior") is not None and p["outcome"] in OUTCOME_Y]
@@ -1134,11 +1139,9 @@ def profile(person, preds, statements, zrodla=(), probki=()):
         if not sub:
             continue
         g = group_summary(sub, f"{person}-{key}")
-        # jak u całego analityka: próbki losujemy spośród sprawdzalnych prognoz, więc udział niesprawdzalnych liczymy bez nich
-        calosc = [p for p in sub if any(statements[i]["sourceId"] not in probki for i in p["statementIds"])]
         by_domain.append({"key": key, "label": label, "predictions": len(sub),
                           "share": round(100 * len(sub) / len(graded)),
-                          "unverifiable": round(100 * sum(p["outcome"] == "nierozstrzygalna" for p in calosc) / len(calosc)) if len(calosc) >= MIN_N else None,
+                          "unverifiable": udzial_niesprawdzalnych(sub, statements, probki)["share"],
                           **g, "enough": g["n"] >= MIN_N, **domain_extras(key, sub, zrodla, person)})
     by_domain.sort(key=lambda d: -d["predictions"])
     unclassified = sum(1 for p in graded if not p.get("domain"))

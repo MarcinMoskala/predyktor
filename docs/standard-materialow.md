@@ -72,4 +72,4 @@ Pomijamy:
 - **Tempo** (punkty śmiałości na 100 tys. słów), podawane obok: gdy oceniamy część sprawdzalnych prognoz materiału, bierzemy taką samą część jego słów, we wszystkich cyklach doboru. Inaczej losowanie sztucznie obniżałoby tempo.
 - **Jakość wyjaśnień** oceniamy na całych materiałach, więc losowanie prognoz jej nie zmienia.
 - Liczbę wszystkich zapowiedzi liczymy ze wszystkich prognoz materiału, także niewylosowanych, bo losujemy tylko spośród sprawdzalnych.
-- **Udział niesprawdzalnych** liczymy tylko z materiałów ocenionych w całości.
+- **Udział niesprawdzalnych** liczymy tylko z materiałów ocenionych w całości, wśród wszystkich ocenionych tez (także otwartych), jedną funkcją dla analityka i dla dziedzin (`udzial_niesprawdzalnych` w `scripts/zbuduj.py`).

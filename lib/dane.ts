@@ -101,7 +101,7 @@ export interface Metrics {
     /** wynik, gdyby każda teza ważyła tyle samo, bez względu na rangę */ equalScore: number | null;
     /** bez tez kierunkowych; główny wynik liczy je z wagą ½ */
     hardOnly: { score: number | null; ci: [number | null, number | null]; hitRate: number | null; expectedRate: number | null; n: number; units: number };
-    unverifiable: { n: number; of: number; share: number | null };
+    /** of: wszystkie ocenione tezy (także otwarte) z materiałów ocenionych w całości */ unverifiable: { n: number; of: number; share: number | null };
   };
   /** Średnia z materiałów ważona liczbą słów autora. `criteria`: % tez, które spełniają kryterium [częściowo, w pełni]; `flawed`: % tez z potwierdzoną wadą. */
   explain: { score: number | null; ci: [number | null, number | null]; n: number; words: number; theses: number; criteria: Record<ExplainKey, [number, number] | null>; flawed: number | null };
