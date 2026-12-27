@@ -1,14 +1,31 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
-import { analysts, outlets, REPO } from "@/lib/dane";
+import { analysts, outlets, palette, REPO, type Analyst } from "@/lib/dane";
 import { Komentuj } from "@/components/Komentarze";
+import Ranking, { type Osoba } from "@/components/Ranking";
 import KartaZrodla from "@/components/KartaZrodla";
 import { dk } from "@/lib/komentarz-cel";
 import { Avatar, MetricTile, metricKeys, SnapshotDate, Czesciowy } from "@/components/Widok";
 
-/** Od najwyższej trafności (przewagi nad oczekiwaniami, liczonej przed zaokrągleniem); bez oceny na końcu. */
-const przewaga = ({ metrics: { quality: q } }: (typeof analysts)[number]) => q.score == null || !q.exact ? -Infinity : q.exact[0] - q.exact[1];
-const ranking = [...analysts].sort((a, b) => przewaga(b) - przewaga(a));
+const osoby: Osoba[] = analysts.map(a => {
+  const { quality: q, clarity, frequency, profile } = a.metrics;
+  return {
+    id: a.id, name: a.name, color: palette[a.id].color, avatar: <Avatar id={a.id} />, karta: <Karta a={a} />,
+    total: {
+      score: q.score, ci: q.ci, exact: q.exact, hitRate: q.hitRate, expectedRate: q.expectedRate, n: q.n, predictions: a.metrics.predictions,
+      unverifiable: q.unverifiable.share, clarity: { score: clarity.score, statements: clarity.statements }, bold: frequency.score,
+    },
+    domains: Object.fromEntries((profile?.domains ?? []).map(d => [d.key, {
+      score: d.enough ? d.score : null, ci: d.ci, exact: d.exact, hitRate: d.hitRate, expectedRate: d.expectedRate, n: d.n, predictions: d.predictions,
+      unverifiable: d.unverifiable, clarity: d.clarity, bold: d.bold.share, boldCount: { n: d.bold.n, of: d.bold.of },
+    }])),
+  };
+});
+/** Kategorie od tej, w której jest najwięcej predykcji. */
+const licznik = new Map<string, { key: string; label: string; n: number }>();
+for (const d of analysts.flatMap(a => a.metrics.profile?.domains ?? []))
+  licznik.set(d.key, { key: d.key, label: d.label, n: (licznik.get(d.key)?.n ?? 0) + d.predictions });
+const kategorie = [...licznik.values()].sort((a, b) => b.n - a.n).map(({ key, label }) => ({ key, label }));
 
 const celZrodel = { label: "Źródła (strona główna)", entity: { type: "ranking", key: "zrodla" }, kind: "feedback" as const };
 
@@ -28,23 +45,7 @@ export default function Page() {
           <Komentuj cel={{ label: "Ranking analityków (strona główna)", entity: { type: "ranking", key: "glowny" }, kind: "feedback" }} label="Skomentuj ranking" />
         </div>
       </section>
-      <div className="pk-stack">
-        {ranking.map(a => (
-          <section key={a.id} className="pk-card">
-            <Link href={"/analitycy/" + a.id} className="pk-card-head">
-              <Avatar id={a.id} />
-              <span>
-                <strong>{a.name} <Czesciowy a={a} /></strong>
-                <small className="mono">{a.metrics.predictions} predykcji · {a.metrics.statements} wypowiedzi</small>
-              </span>
-              <span className="pk-card-go">Profil <ChevronRight size={14} /></span>
-            </Link>
-            <div className="pk-tiles">
-              {metricKeys.map(k => <MetricTile key={k} a={a} k={k} />)}
-            </div>
-          </section>
-        ))}
-      </div>
+      <Ranking osoby={osoby} kategorie={kategorie} />
       {outlets.length > 0 && (
         <section id="zrodla" className="pk-kotwica" {...dk(celZrodel)}>
           <span id="ksiazki" className="pk-kotwica" /> {/* dawny adres sekcji */}
@@ -64,8 +65,26 @@ export default function Page() {
         </span>
       </aside>
       <p className="pk-fine">
-        Oceny opisują wypowiedzi z ocenionych materiałów, a nie całą działalność analityka. Trafność podajemy z 90-procentowym przedziałem niepewności: gdy przedziały dwóch analityków się nakładają, różnica między nimi nie jest rozstrzygnięta. Gdy przedział obejmuje zero, nie wiadomo, czy analityk trafia częściej, niż można było oczekiwać. Rozstrzygnięcia ustalał oceniający, który nie znał autorów tez.
+        Oceny opisują wypowiedzi z ocenionych materiałów, a nie całą działalność analityka. Trafność podajemy z 90-procentowym przedziałem niepewności: gdy przedziały dwóch analityków się nakładają, różnica między nimi nie jest rozstrzygnięta. W pojedynczej kategorii tez jest mniej, więc przedziały są szersze. Gdy przedział obejmuje zero, nie wiadomo, czy analityk trafia częściej, niż można było oczekiwać. Rozstrzygnięcia ustalał oceniający, który nie znał autorów tez.
       </p>
     </div>
+  );
+}
+
+function Karta({ a }: { a: Analyst }) {
+  return (
+    <section className="pk-card">
+      <Link href={"/analitycy/" + a.id} className="pk-card-head">
+        <Avatar id={a.id} />
+        <span>
+          <strong>{a.name} <Czesciowy a={a} /></strong>
+          <small className="mono">{a.metrics.predictions} predykcji · {a.metrics.statements} wypowiedzi</small>
+        </span>
+        <span className="pk-card-go">Profil <ChevronRight size={14} /></span>
+      </Link>
+      <div className="pk-tiles">
+        {metricKeys.map(k => <MetricTile key={k} a={a} k={k} />)}
+      </div>
+    </section>
   );
 }

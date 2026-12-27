@@ -1005,7 +1005,7 @@ def metrics(person, predictions, statements, sources, seed=None, wszystkie=None)
                       "statements": C, "analystWords": W_ocen, "sampled": sum(1 for src in full if src.get("probka")), "byKind": by_kind},
         "predictions": len(preds),
         "statements": sum(1 for s in statements.values() if s["person"] == person),
-        "profile": profile(seed, bez_powtorzen(preds), wsz),
+        "profile": profile(seed, bez_powtorzen(preds), wsz, probki),
     }
 
 
@@ -1031,7 +1031,8 @@ def group_summary(preds, seed):
     out = {"n": sum(len(u) for u in units), "hard": len(twarde), "hardScore": proc(ta), "hardHitRate": proc(th), "hardExpectedRate": proc(te),
            "score": round(100 * adv) if adv is not None else None,
            "hitRate": round(100 * hit) if hit is not None else None,
-           "expectedRate": round(100 * exp) if exp is not None else None, "ci": [None, None]}
+           "expectedRate": round(100 * exp) if exp is not None else None, "ci": [None, None],
+           "exact": [round(100 * hit, 1), round(100 * exp, 1)] if hit is not None else None}
     if len(units) >= 3:
         rng = random.Random(seed)
         boots = sorted(x for x in (advantage([units[rng.randrange(len(units))] for _ in units])[0] for _ in range(2000)) if x is not None)
@@ -1039,7 +1040,18 @@ def group_summary(preds, seed):
     return out
 
 
-def profile(person, preds, statements):
+def domain_extras(sub, statements, probki):
+    """Jasność i śmiałość tez z jednej dziedziny (do rankingu w kategorii). Jasność pomija materiały, z których oceniamy
+    tylko wylosowane prognozy: losujemy spośród sprawdzalnych, więc zawyżałyby wynik."""
+    jasne = [statements[i]["clarityScore"] for p in sub for i in p["statementIds"]
+             if statements[i].get("clarityScore") is not None and statements[i]["sourceId"] not in probki]
+    szanse = [p["prior"] for p in sub if p.get("prior") is not None and p["outcome"] != "nierozstrzygalna"]
+    smiale = sum(x <= BOLD for x in szanse)
+    return {"clarity": {"score": round(sum(jasne) / len(jasne)) if len(jasne) >= MIN_N else None, "statements": len(jasne)},
+            "bold": {"n": smiale, "of": len(szanse), "share": round(100 * smiale / len(szanse)) if len(szanse) >= MIN_N else None}}
+
+
+def profile(person, preds, statements, probki=()):
     """Jakie predykcje stawia analityk (dziedziny, typy, pewność, śmiałość) i gdzie się sprawdzają."""
     first = {p["id"]: statements[p["statementIds"][0]] for p in preds}
     graded = [p for p in preds if not p.get("unreviewed")]
@@ -1052,7 +1064,7 @@ def profile(person, preds, statements):
         by_domain.append({"key": key, "label": label, "predictions": len(sub),
                           "share": round(100 * len(sub) / len(graded)),
                           "unverifiable": round(100 * sum(p["outcome"] == "nierozstrzygalna" for p in sub) / len(sub)),
-                          **g, "enough": g["n"] >= MIN_N})
+                          **g, "enough": g["n"] >= MIN_N, **domain_extras(sub, statements, probki)})
     by_domain.sort(key=lambda d: -d["predictions"])
     unclassified = sum(1 for p in graded if not p.get("domain"))
 

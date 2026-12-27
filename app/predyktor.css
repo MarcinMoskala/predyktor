@@ -551,3 +551,17 @@
 .pk-opcje td:first-child { white-space: nowrap; }
 .pk-opcje code, .pk-text code { font: 12.5px var(--mono); background: #edf3f3; border-radius: 5px; padding: 1px 5px; }
 @media (max-width: 620px) { .pk-opcje td:first-child { white-space: normal; overflow-wrap: anywhere; } }
+
+/* Ranking: filtry i kolejność */
+.pk-ranking { display: flex; flex-direction: column; gap: 18px; }
+.pk-rank-filtry { align-items: end; gap: 12px 16px; margin-top: 0; }
+.pk-rank-filtry .pk-select { flex-direction: column; align-items: stretch; gap: 5px; min-width: 0; }
+.pk-rank-filtry select { max-width: 100%; }
+.pk-check { display: flex; align-items: center; gap: 8px; min-height: 38px; font-size: 14px; }
+.pk-check input { width: 16px; height: 16px; accent-color: var(--teal); }
+.pk-czysc { border: 0; background: none; padding: 0; font: inherit; color: var(--teal); font-weight: 600; text-decoration: underline; cursor: pointer; }
+.pk-tile-stat:hover { background: none; }
+@media (max-width: 760px) {
+  .pk-rank-filtry .pk-select { width: 100%; }
+  .pk-rank-filtry select { min-height: 44px; font-size: 16px; }
+}

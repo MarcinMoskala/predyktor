@@ -35,3 +35,8 @@ export const odmiana = (n: number, jeden: string, kilka: string, wiele: string) 
   n === 1 ? jeden : n % 10 >= 2 && n % 10 <= 4 && !(n % 100 >= 12 && n % 100 <= 14) ? kilka : wiele;
 
 export const shorten = (s: string, n = 220) => (s.length > n ? s.slice(0, n).replace(/\s+\S*$/, "") + "…" : s);
+
+export const signed = (n: number | null | undefined) => (n == null ? "—" : (n > 0 ? "+" : n < 0 ? "−" : "±") + Math.abs(n));
+
+export const fmt = (n: number | null | undefined, digits = 0) =>
+  n == null ? "—" : n.toLocaleString("pl-PL", { maximumFractionDigits: digits, minimumFractionDigits: digits });
