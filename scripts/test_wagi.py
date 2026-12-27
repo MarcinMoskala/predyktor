@@ -32,10 +32,10 @@ class Wagi(unittest.TestCase):
                 *(p(f"n{i}", "nierozstrzygalna", None, scenariusz="s") for i in range(3))]
         self.assertAlmostEqual(z.punkty_smialosci(tezy), (.8 + .6) / 2 + .1)
 
-    def test_tempo_zna_materialy_ze_wszystkich_doborow_standardu(self):
+    def test_probki_to_materialy_ze_wszystkich_doborow_standardu(self):
         for plik in sorted((z.AN / "cykle").glob("standard-*.json")):
             cykl = z.load_json(plik)
-            self.assertLessEqual(set(cykl.get("materialy") or {}), set(z.materialy_dobrane(cykl["person"])), plik.name)
+            self.assertLessEqual(set(cykl.get("materialy") or {}), set(z.materialy_z_losu(cykl["person"])), plik.name)
 
 
 if __name__ == "__main__":

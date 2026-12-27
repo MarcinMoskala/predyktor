@@ -101,11 +101,15 @@ function Quality({ a }: { a: Subject }) {
         <Kafelek tytul="Główne tezy i zdania mimochodem" wartosc={`${fmt(q.ranks.glowna)} i ${fmt(q.ranks.mimochodem)}`}>
           Główna teza materiału waży 2, uzasadniona 1, a rzucona mimochodem ½.{q.equalScore != null && ` Gdyby wszystkie ważyły tyle samo, wynik wynosiłby ${signed(q.equalScore)} pp.`}
         </Kafelek>
-        {uv.share != null && (
+        {uv.share != null ? (
           <Kafelek tytul="Nie da się sprawdzić" wartosc={`${uv.share}%`}>
             {fmt(uv.n)} z {fmt(uv.of)} tez jest zbyt ogólnych albo zależy od warunku, który nie zaszedł. Nie wpływają na wynik.
           </Kafelek>
-        )}
+        ) : a.metrics.frequency.sampled ? (
+          <Kafelek tytul="Nie da się sprawdzić" wartosc="brak danych">
+            Z tych materiałów ocenialiśmy tylko prognozy wylosowane spośród sprawdzalnych, więc nie wiemy, jaka część wszystkich jest niesprawdzalna.
+          </Kafelek>
+        ) : null}
       </div>
       <p className="pk-fine pk-dopisek">
         Teza, w której na razie zgadza się tylko kierunek zmian, liczy się w połowie.
