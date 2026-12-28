@@ -1,5 +1,7 @@
 # Instrukcja grupowania wypowiedzi i oceny predykcji
 
+Stosuj [definicję prognozy](definicja-prognozy.md). Opis trwającego stanu to nie prognoza.
+
 Stan wiedzy: **5 grudnia 2026 r.** Oceniasz z perspektywy tej daty.
 
 ## Etap A – grupowanie

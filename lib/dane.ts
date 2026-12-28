@@ -37,6 +37,7 @@ export interface Statement {
   chapter?: string; section?: string;
 }
 export interface Prediction {
+  kind: "prognoza" | "warunkowa" | "mozliwosc" | "opis";
   id: string; person: string; title: string; claim: string | null; topic?: string | null;
   statementIds: string[]; outcome: Outcome; outcomeNote: string; evidence: { title: string; url: string }[];
   horizon?: string | null; statementNotes?: Record<string, { stance: string; interpretation: string }>;
@@ -102,6 +103,8 @@ export interface Metrics {
     /** wynik, gdyby każda teza ważyła tyle samo, bez względu na rangę */ equalScore: number | null;
     /** bez tez kierunkowych; główny wynik liczy je z wagą ½ */
     hardOnly: { score: number | null; ci: [number | null, number | null]; hitRate: number | null; expectedRate: number | null; n: number; units: number };
+    nonObvious: { score: number | null; ci: [number | null, number | null]; band: [number | null, number | null]; hitRate: number | null; expectedRate: number | null; exact: [number, number] | null; n: number; units: number };
+    causes: { n: number; trafne: number; czesciowo: number; bledne: number; share: number | null };
     /** of: wszystkie ocenione tezy (także otwarte) z materiałów ocenionych w całości */ unverifiable: { n: number; of: number; share: number | null };
   };
   /** Średnia z materiałów ważona liczbą słów autora. `criteria`: % tez, które spełniają kryterium [częściowo, w pełni]; `flawed`: % tez z potwierdzoną wadą. */
@@ -115,6 +118,7 @@ export interface Metrics {
     byKind: Record<SourceKind, { sources: number; analystWords: number; statements: number; per100k: number | null }>;
   };
   predictions: number; statements: number;
+  kinds: { ocenione: number; otwarte: number; warunkowe: number; mozliwosci: number; niesprawdzalne: number };
   profile?: Profile;
 }
 /** Jeden rodzaj materiałów analityka: ile przeczytano, w ilu są prognozy i z ilu prognozy weszły do trafności, także w podziale na okresy (jak w `periods`). */

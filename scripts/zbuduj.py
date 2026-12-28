@@ -89,6 +89,19 @@ def words(text):
     return len(re.findall(r"[^\W_]+", text))
 
 
+def ustal_rodzaj(teza, wynik, wypowiedzi):
+    warunkowa = re.compile(r"^(?:jeśli|jeżeli|gdyby|gdy|w razie|dopóki)\b", re.I)
+    mozliwosc = re.compile(r"\b(?:może|mogą|mógłby|mogłaby|mogłoby|mogliby|mogłyby|niewykluczone|grozi)\b", re.I)
+    if wynik == "nierozstrzygalna":
+        typy = [s.get("type") for s in wypowiedzi]
+        if (typy and all(t == "warunkowa" for t in typy)) or warunkowa.search(teza or ""):
+            return "warunkowa"
+        if any(t == "scenariusz" for t in typy) or mozliwosc.search(teza or ""):
+            return "mozliwosc"
+        return "prognoza"
+    return "warunkowa" if wypowiedzi and wypowiedzi[0].get("type") == "warunkowa" else "prognoza"
+
+
 # ---------- kontekst cytatu: artykuł ----------
 _text_cache = {}
 
@@ -323,14 +336,15 @@ def wnioski(osoba, predictions):
     return out
 
 
-def zapisz_spory(predictions):
+def zapisz_spory(predictions, wykluczone=()):
     """Obrona, zarzut i odpowiedź do każdego rozstrzygnięcia; osobny plik, bo potrzebuje go tylko strona predykcji.
     Spór dotyczy konkretnego brzmienia i oceny: gdy któreś się zmieni, znika, dopóki nie powstanie nowy."""
     spory = {}
     for f in sorted((AN / "predykcje" / "spory").glob("*.json")):
         spory.update(load_json(f))
     razem = {p["id"]: spory[p["id"]] for p in predictions
-             if p["id"] in spory and (spory[p["id"]]["teza"], spory[p["id"]]["ocena"]) == (p.get("thesis"), p["outcome"])}
+             if p["id"] not in wykluczone and p["id"] in spory
+             and (spory[p["id"]]["teza"], spory[p["id"]]["ocena"]) == (p.get("thesis"), p["outcome"])}
     (OUT.parent / "spory.json").write_text(json.dumps(
         {i: {k: x[k] for k in ("obrona", "atak", "odpowiedz", "data", "zrodla", "przedtem") if x.get(k)} for i, x in razem.items()}, ensure_ascii=False), encoding="utf-8")
     if razem:
@@ -638,6 +652,26 @@ def build():
             znane = {e.get("url") for e in pr.get("evidence", [])}
             pr["evidence"] = pr.get("evidence", []) + [{"title": f["title"], "url": f["url"]} for f in v["fakty"] if f["url"] not in znane]
             pr["verified"] = v["data"]
+    # Rodzaj ustalamy przed korektą szans, rangami, powtórzeniami i miarami.
+    rodzaje = load_json(AN / "predykcje" / "rodzaje.json", {})
+    zastosowane = set()
+    for pr in predictions:
+        wpis = rodzaje.get(pr["id"])
+        teza = pr.get("thesis") or pr.get("title")
+        if wpis and wpis.get("teza") == teza:
+            if wpis.get("rodzaj") not in ("mozliwosc", "opis"):
+                raise ValueError(f"rodzaje.json: {pr['id']} ma nieprawidłowy rodzaj")
+            pr["kind"] = wpis["rodzaj"]
+            pr["outcome"] = "nierozstrzygalna"
+            pr["outcomeNote"] = wpis.get("powod", "")
+            for pole in ("prior", "priorRaw", "rank", "audit", "dispute", "spór"):
+                pr.pop(pole, None)
+            zastosowane.add(pr["id"])
+            continue
+        wypowiedzi = [statements[i] for i in pr["statementIds"] if i in statements]
+        pr["kind"] = ustal_rodzaj(teza, pr["outcome"], wypowiedzi)
+    nieaktualne = sorted(set(rodzaje) - zastosowane)
+    print(f"Rodzaje: zastosowano {len(zastosowane)}, nieaktualnych {len(nieaktualne)}")
     for pr in predictions:
         if pr.get("prior") is not None:
             pr["priorRaw"], pr["prior"] = pr["prior"], popraw_szanse(pr["prior"])
@@ -712,7 +746,7 @@ def build():
         kon.zapisz()
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
-    zapisz_spory(predictions)
+    zapisz_spory(predictions, zastosowane)
     print(f"Zapisano {OUT.relative_to(ROOT)}: {len(predictions)} predykcji, {len(statements)} wypowiedzi, {len(sources)} źródeł")
     for a in analysts + [{"name": f"„{x['title']}”", **x} for x in ksiazki]:
         m = a["metrics"]
@@ -977,8 +1011,9 @@ def udzial_niesprawdzalnych(preds, statements, probki):
     """Jaka część ocenionych tez jest niesprawdzalna: {n, of, share}. Jeden mianownik dla analityka i dla każdej dziedziny:
     wszystkie ocenione tezy, także otwarte (da się je sprawdzić, tylko jeszcze nie teraz). Próbki losujemy spośród
     sprawdzalnych prognoz, więc liczymy tylko tezy mające wypowiedź w materiale ocenionym w całości."""
-    calosc = [p for p in preds if not p.get("unreviewed") and any(statements[i]["sourceId"] not in probki for i in p["statementIds"])]
-    niespr = sum(p["outcome"] == "nierozstrzygalna" for p in calosc)
+    calosc = [p for p in preds if not p.get("unreviewed") and (p["outcome"] != "nierozstrzygalna" or p.get("kind", "prognoza") == "prognoza")
+              and any(statements[i]["sourceId"] not in probki for i in p["statementIds"])]
+    niespr = sum(p["outcome"] == "nierozstrzygalna" and p.get("kind", "prognoza") == "prognoza" for p in calosc)
     return {"n": niespr, "of": len(calosc), "share": round(100 * niespr / len(calosc)) if len(calosc) >= MIN_N else None}
 
 
@@ -1023,13 +1058,16 @@ def metrics(person, predictions, statements, sources, seed=None, wszystkie=None)
         boots = sorted(a for a in (advantage([units[rng.randrange(len(units))] for _ in units])[0] for _ in range(4000)) if a is not None) if units else []
         ci = [round(100 * boots[int(0.05 * len(boots))]), round(100 * boots[int(0.95 * len(boots)) - 1])] if boots else [None, None]
         band = pasmo(boots)
-        return {"score": round(100 * adv) if adv is not None else None, "ci": ci, "band": band,
+        return {"score": round(round(100 * adv, 9)) if adv is not None else None, "ci": ci, "band": band,
                 "hitRate": round(100 * hit) if hit is not None else None, "expectedRate": round(100 * exp) if exp is not None else None,
                 "exact": [round(100 * hit, 1), round(100 * exp, 1)] if hit is not None else None,  # z ułamkiem, żeby odejmowanie na stronie się zgadzało
                 "n": sum(len(u) for u in units), "units": len(units)}
     hard = summary(scored_units(bez_powtorzen(preds), hard=True), seed + "-hard")
     liczone = [p for p in bez_powtorzen(preds) if liczy_sie(p)]
     withdir = summary(scored_units(liczone), seed)
+    non_obvious = summary(scored_units([p for p in liczone if p.get("prior") is not None and p["prior"] < OBVIOUS]), seed + "-non-obvious")
+    if non_obvious["n"] < MIN_N:
+        non_obvious = {**non_obvious, "score": None, "ci": [None, None], "band": [None, None]}
     po_rowno = advantage(scored_units(liczone, rowno=True))[0]  # dla porównania: ten sam wynik, gdyby ranga się nie liczyła
     # główny wynik liczy tezy rozstrzygnięte (waga 1) i kierunkowe (waga ½), razy waga rangi; same rozstrzygnięte są pokazane obok
     withdir, hard = ({**x, "score": None, "ci": [None, None], "band": [None, None]} if x["n"] < MIN_N else x for x in (withdir, hard))  # garstka tez to przypadek, nie wynik
@@ -1056,7 +1094,8 @@ def metrics(person, predictions, statements, sources, seed=None, wszystkie=None)
     # (1 − szansa w dniu wypowiedzi) na 100 tys. słów. Tempo zależy od formy materiału (krótki wywiad ma więcej prognoz
     # na słowo niż esej, nagranie albo książka), więc nie nadaje się do porównywania analityków i jest tylko informacją.
     classes = {"smiala": 0, "umiarkowana": 0, "oczywista": 0, "nieoceniona": 0, "niesprawdzalna": 0}
-    z_lektury = [p for p in preds if wszystkie or statements[p["statementIds"][0]]["sourceId"] in full_ids]
+    z_lektury = [p for p in preds if (p["outcome"] != "nierozstrzygalna" or p.get("kind") == "prognoza")
+                 and (wszystkie or statements[p["statementIds"][0]]["sourceId"] in full_ids)]
     for p in z_lektury:
         classes["niesprawdzalna" if p["outcome"] == "nierozstrzygalna" else "nieoceniona" if p.get("prior") is None
                 else "smiala" if p["prior"] <= BOLD else "oczywista" if p["prior"] >= OBVIOUS else "umiarkowana"] += 1
@@ -1065,7 +1104,8 @@ def metrics(person, predictions, statements, sources, seed=None, wszystkie=None)
     bold_hits = [p for p in preds if p.get("prior") is not None and p["prior"] <= BOLD and p["outcome"] in OUTCOME_Y]
     return {
         "quality": {
-            **withdir, "hardOnly": hard, "unverifiable": unverifiable, "counts": count,
+            **withdir, "hardOnly": hard, "nonObvious": non_obvious,
+            "causes": causes(preds), "unverifiable": unverifiable, "counts": count,
             "legacy": round(100 * (H + 0.5 * A + 1) / (H + M + 0.5 * (A + O) + 2)) if (H + M + A + O) else None,
             "bold": {"n": len(bold_hits), "hits": sum(1 for p in bold_hits if OUTCOME_Y[p["outcome"]][0] == 1)},
             "ranks": {k: sum(p.get("rank") == r for p in liczone) for r, k in ((2, "glowna"), (1, "uzasadniona"), (0, "mimochodem"))},
@@ -1078,6 +1118,10 @@ def metrics(person, predictions, statements, sources, seed=None, wszystkie=None)
                       "classes": classes, "allPer100k": round(C * 100000 / W, 1) if W else None,
                       "statements": C, "analystWords": W_ocen, "sampled": sum(1 for src in full if src.get("probka")), "byKind": by_kind},
         "predictions": len(preds),
+        "kinds": {"ocenione": withdir["n"], "otwarte": sum(p["outcome"] == "otwarta" for p in preds),
+                  "warunkowe": sum(p["outcome"] == "nierozstrzygalna" and p.get("kind") == "warunkowa" for p in preds),
+                  "mozliwosci": sum(p.get("kind") in ("mozliwosc", "opis") for p in preds),
+                  "niesprawdzalne": sum(p["outcome"] == "nierozstrzygalna" and p.get("kind") == "prognoza" for p in preds)},
         "statements": sum(1 for s in statements.values() if s["person"] == person),
         "profile": profile(seed, bez_powtorzen(preds), wsz, moje, probki),
     }
@@ -1089,6 +1133,13 @@ DOMAINS = {
     "polska-polityka": "Polska: polityka wewnętrzna", "polska-bezpieczenstwo": "Polska: bezpieczeństwo i sojusze",
     "gospodarka": "Gospodarka, energia i finanse", "inne": "Technologia, społeczeństwo i inne",
 }
+
+
+def causes(preds):
+    wyniki = Counter(p["audit"]["causes"]["verdict"] for p in preds if p["outcome"] == "sprawdzona" and (p.get("audit") or {}).get("causes"))
+    n = sum(wyniki.values())
+    return {"n": n, "trafne": wyniki["trafne"], "czesciowo": wyniki["czesciowo"], "bledne": wyniki["bledne"],
+            "share": round(100 * wyniki["trafne"] / n) if n >= 20 else None}
 MIN_N = 8  # poniżej tylu ocenionych predykcji nie wyciągamy wniosków o dziedzinie
 MIN_PRZYKLADOW_WNIOSKU = 4  # tyle prognoz musi potwierdzać wniosek
 # Ile przeczących przykładów wolno na jeden potwierdzający. Trafień jest u wszystkich znacznie więcej niż pudeł, więc mocna strona wymaga więcej.
@@ -1107,9 +1158,11 @@ def os_czasu(osoba, predictions, statements, sources):
     tezy = []
     for p in preds:
         y, w = OUTCOME_Y.get(p["outcome"], (-1, 0))
-        flagi = (1 * (p["id"] in pojedyncze) + 2 * (not p.get("unreviewed")) + 4 * (p["outcome"] == "nierozstrzygalna")
+        eligible_unverifiable = p["outcome"] != "nierozstrzygalna" or p.get("kind") == "prognoza"
+        flagi = (1 * (p["id"] in pojedyncze) + 2 * (not p.get("unreviewed") and eligible_unverifiable)
+                 + 4 * (p["outcome"] == "nierozstrzygalna" and p.get("kind") == "prognoza")
                  + 8 * sources[statements[p["statementIds"][0]]["sourceId"]]["fullyRead"]
-                 + 16 * any(statements[i]["sourceId"] not in probki for i in p["statementIds"]))
+                 + 16 * (eligible_unverifiable and any(statements[i]["sourceId"] not in probki for i in p["statementIds"])))
         tezy.append([rok(p["firstDate"]), dz(p.get("domain")), y, None if p.get("prior") is None else round(100 * p["prior"]),
                      w * WAGA_RANGI.get(p.get("rank"), 1), scen.setdefault(p["scenario"]["id"], len(scen) + 1) if p.get("scenario") else 0, flagi])
     wyj = [[rok(s["date"]), dz(s.get("domain")), [[c["score"], c["words"]] for c in s["explain"].get("chapters", [s["explain"]])]] for s in moje if s.get("explain")]
@@ -1129,7 +1182,7 @@ def group_summary(preds, seed):
     ta, th, te = advantage(scored_units(twarde))
     proc = lambda x: round(100 * x) if x is not None else None
     out = {"n": sum(len(u) for u in units), "hard": len(twarde), "hardScore": proc(ta), "hardHitRate": proc(th), "hardExpectedRate": proc(te),
-           "score": round(100 * adv) if adv is not None else None,
+           "score": round(round(100 * adv, 9)) if adv is not None else None,
            "hitRate": round(100 * hit) if hit is not None else None,
            "expectedRate": round(100 * exp) if exp is not None else None, "ci": [None, None], "band": [None, None],
            "exact": [round(100 * hit, 1), round(100 * exp, 1)] if hit is not None else None}
@@ -1152,6 +1205,7 @@ def domain_extras(key, sub, zrodla, seed):
 
 def profile(person, preds, statements, zrodla=(), probki=()):
     """Jakie predykcje stawia analityk (dziedziny, typy, pewność, śmiałość) i gdzie się sprawdzają."""
+    preds = [p for p in preds if p["outcome"] != "nierozstrzygalna" or p.get("kind") == "prognoza"]
     first = {p["id"]: statements[p["statementIds"][0]] for p in preds}
     graded = [p for p in preds if not p.get("unreviewed")]
     by_domain = []

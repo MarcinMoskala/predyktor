@@ -45,6 +45,7 @@ export default async function Page({ params }: Props) {
         </div>
         <p className="pk-kicker">Teza analityka</p>
         <h1>{thesis}</h1>
+      {(p.kind === "mozliwosc" || p.kind === "opis") && <p className="pk-fine">To {p.kind === "mozliwosc" ? "możliwość" : "opis"}, nie prognoza, i nie wpływa na wynik.</p>}
         <div className="pk-actions">
           <Komentuj cel={ocena} />
           <Komentuj cel={{ ...ocena, label: `Predykcja: „${shorten(thesis, 140)}”`, kind: "feedback" }} label="Skomentuj" />

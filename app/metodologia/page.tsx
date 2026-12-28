@@ -22,6 +22,25 @@ export default function Page() {
       <p className="pk-lead">
         Każdy analityk dostaje trzy oceny. Każda odpowiada na jedno pytanie i jest liczona prostym wzorem. Najważniejsza zasada: <b>tezę oceniamy na tle tego, co było wiadomo w dniu, w którym padła</b> – trafienie oczywistości jest warte mało, trafienie tezy, w którą mało kto wierzył, bardzo dużo. Poniżej skrót; pełny opis z liczbami konkretnego analityka znajdziesz na stronie jego oceny.
       </p>
+      <section id="definicja" className="pk-section" {...dk({ label: "Co uznajemy za prognozę", entity: { type: "method", key: "definicja" }, kind: "question" })}>
+        <div className="pk-h-row"><h2 className="pk-h2">Co uznajemy za prognozę</h2>
+          <Komentuj cel={{ label: "Co uznajemy za prognozę", entity: { type: "method", key: "definicja" }, kind: "question" }} ikona /></div>
+        <p>Prognoza to własne twierdzenie autora, że coś się wydarzy, nie wydarzy albo jest bardziej prawdopodobne niż inne możliwości. Dotyczy przyszłości, a nie tego, co już trwa, i da się ją sprawdzić na faktach.</p>
+        <h3 className="pk-h3">Cztery testy</h3>
+        <ol className="pk-crit">
+          <li><b>Własna.</b> Autor podtrzymuje tezę w całym materiale. Cudze słowa, plany innych i teza, którą autor sam potem podważa, odpadają.</li>
+          <li><b>Wskazuje wynik.</b> „Będzie”, „raczej”, „prawdopodobnie” wystarczą. „Może”, „grozi” i „niewykluczone” nie wskazują jednego wyniku.</li>
+          <li><b>Wykracza poza stan obecny.</b> Sam opis tego, co już trwa, nie jest prognozą. Zapowiedź zmiany, utrzymania mimo próby albo końca jest prognozą.</li>
+          <li><b>Sprawdzalna.</b> Da się nazwać fakt, który by ją obalił.</li>
+        </ol>
+        <ul className="pk-outcomes">
+          <li><b>Prognoza</b><span>Przechodzi cztery testy i po rozstrzygnięciu wchodzi do wyniku.</span></li>
+          <li><b>Warunkowa</b><span>„Jeśli X, to Y”. Liczy się tylko, gdy X zaszło.</span></li>
+          <li><b>Możliwość</b><span>Autor dopuszcza wariant, ale go nie wskazuje. Nie wpływa na wynik.</span></li>
+          <li><b>Opis</b><span>Stan obecny, cudza teza albo ogólna prawidłowość. Nie wpływa na wynik.</span></li>
+        </ul>
+        <p>Ze scenariuszy prognozą jest tylko wariant wskazany jako najbardziej prawdopodobny. Oczywistość i błędne uzasadnienie nie odbierają tezie miana prognozy. <a className="pk-inline" href={`${REPO}/blob/main/docs/definicja-prognozy.md`}>Pełna definicja i zasady kontroli</a>.</p>
+      </section>
       {metricKeys.map(k => (
         <section key={k} id={k} className="pk-section" {...dk({ label: `Jak oceniamy: ${metricInfo[k].label}`, entity: { type: "method", key: k }, path: "components/Wzory.tsx", kind: "question" })}>
           <div className="pk-h-row"><h2 className="pk-h2">{metricInfo[k].label}</h2>
