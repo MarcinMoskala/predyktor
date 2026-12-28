@@ -1,0 +1,231 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-28",
+ "kontrola": [],
+ "oceny": {
+  "radoslaw-pyffel-r1-ksiazka-czy-chiny-wygraly-bez-kontrowersji": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Polskie wydanie książki Mahbubaniego o rywalizacji Chin i USA nie wzbudzi w Polsce zarzutów ani kontrowersji, bo autor prezentuje w niej stanowisko proamerykańskie i sceptyczne wobec Chin.",
+   "outcome": "chybiona",
+   "outcomeNote": "Polskie wydanie, pod tytułem „Czy Chiny już wygrały?”, ukazało się w grudniu 2023 r. nakładem Nowej Konfederacji. W marcu 2024 r. recenzent „Kultury Liberalnej” zarzucił autorowi prochińskie skrzywienie i niebezpieczne tezy o Rosji i NATO, a część czytelników pisała wprost o propagandzie na rzecz Chin. Głośnego sporu publicznego nie znaleźliśmy, ale zarzuty się pojawiły.",
+   "outcomeDate": "2024-03-15",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Czy Chiny już wygrały? - Kishore Mahbubani (lubimyczytac.pl)",
+     "url": "https://lubimyczytac.pl/ksiazka/5098340/czy-chiny-juz-wygraly"
+    },
+    {
+     "title": "LUBINA: Recenzja „Czy Chiny już wygrały?” Kishore’a Mahbubaniego",
+     "url": "https://kulturaliberalna.pl/2024/03/15/lubina-recenzja-czy-chiny-juz-wygraly-kishore-mahbubani/"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2021 r. angielski oryginał (2020) był już znany i oceniany różnie, a Mahbubani uchodził za autora życzliwego Chinom. W Polsce, silnie proamerykańskiej, głośny spór o niszową książkę był mało prawdopodobny, ale krytyczne uwagi o jej prochińskim nastawieniu były wysoce prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-28",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Polskie wydanie „Czy Chiny już wygrały?” ukazało się 1 grudnia 2023 r. (Nowa Konfederacja); na stronie książki czytelnicy zarzucają jej jednostronność na korzyść Chin, graniczącą z propagandą.",
+      "data": "2023-12-01",
+      "url": "https://lubimyczytac.pl/ksiazka/5098340/czy-chiny-juz-wygraly",
+      "title": "Czy Chiny już wygrały? - Kishore Mahbubani (lubimyczytac.pl)"
+     },
+     {
+      "fakt": "15 marca 2024 r. „Kultura Liberalna” opublikowała recenzję zarzucającą Mahbubaniemu prochińskie skrzywienie, nierówne traktowanie USA i Chin oraz groźne z polskiego punktu widzenia tezy o Rosji i NATO.",
+      "data": "2024-03-15",
+      "url": "https://kulturaliberalna.pl/2024/03/15/lubina-recenzja-czy-chiny-juz-wygraly-kishore-mahbubani/",
+      "title": "LUBINA: Recenzja „Czy Chiny już wygrały?” Kishore’a Mahbubaniego"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor tłumaczył brak kontrowersji proamerykańskim i sceptycznym wobec Chin stanowiskiem książki, tymczasem recenzenci i czytelnicy odebrali ją jako krytyczną wobec USA i przychylną Chinom."
+    }
+   }
+  },
+  "radoslaw-pyffel-r1-ocena-who-zalezna-od-strony-konfliktu": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Ocena działań WHO w pandemii będzie zależeć od strony konfliktu USA–Chiny: Amerykanie będą mówić, że organizacja zawiodła i jest zbędna, a Chińczycy, że bardzo pomogła.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Administracja Trumpa uznała, że WHO zawiodła, i w lipcu 2020 r. formalnie ogłosiła wyjście z organizacji, a Chiny ją broniły i obiecały 2 mld dolarów na walkę z pandemią. Administracja Bidena w 2021 r. cofnęła decyzję, ale po powrocie Trumpa USA wystąpiły z WHO (22 stycznia 2026 r.), a Pekin nadal ją popierał.",
+   "outcomeDate": "2020-07-07",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "US Formally Starts Withdrawal From WHO – VOA",
+     "url": "https://voanews.com/covid-19-pandemic/us-formally-starts-withdrawal-who"
+    },
+    {
+     "title": "China announces $2 billion in virus help at WHO assembly – PBS",
+     "url": "https://www.pbs.org/newshour/world/china-announces-2-billion-in-virus-help-at-who-assembly"
+    },
+    {
+     "title": "United States Completes WHO Withdrawal – CDC",
+     "url": "https://www.cdc.gov/media/releases/2026/united-states-completes-who-withdrawal.html"
+    },
+    {
+     "title": "China expresses support to WHO after US withdrawal – Anadolu",
+     "url": "https://www.aa.com.tr/en/asia-pacific/china-expresses-support-to-who-after-us-withdrawal-warns-against-politicizing-covid-19/3811183"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W chwili wypowiedzi Trump od kwietnia 2020 r. wstrzymywał już finansowanie WHO i oskarżał ją o sprzyjanie Chinom, a Pekin ją chwalił. Utrzymanie się tego podziału było powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-28",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "7 lipca 2020 r. USA formalnie zawiadomiły ONZ o wystąpieniu z WHO; Trump uzasadniał to stronniczością organizacji wobec Pekinu i brakiem reform.",
+      "data": "2020-07-07",
+      "url": "https://voanews.com/covid-19-pandemic/us-formally-starts-withdrawal-who",
+      "title": "US Formally Starts Withdrawal From WHO – VOA"
+     },
+     {
+      "fakt": "18 maja 2020 r. Xi Jinping obiecał 2 mld dolarów w ciągu dwóch lat i opowiedział się za przeglądem reakcji na pandemię prowadzonym przez WHO.",
+      "data": "2020-05-18",
+      "url": "https://www.pbs.org/newshour/world/china-announces-2-billion-in-virus-help-at-who-assembly",
+      "title": "China announces $2 billion in virus help at WHO assembly – PBS"
+     },
+     {
+      "fakt": "22 stycznia 2026 r. USA zakończyły wystąpienie z WHO, zarzucając jej m.in. spóźnioną reakcję na COVID-19 i uległość wobec Chin.",
+      "data": "2026-01-22",
+      "url": "https://www.cdc.gov/media/releases/2026/united-states-completes-who-withdrawal.html",
+      "title": "United States Completes WHO Withdrawal – CDC"
+     },
+     {
+      "fakt": "26 stycznia 2026 r. rzecznik chińskiego MSZ nazwał WHO autorytatywną i profesjonalną agencją i zadeklarował dla niej poparcie.",
+      "data": "2026-01-26",
+      "url": "https://www.aa.com.tr/en/asia-pacific/china-expresses-support-to-who-after-us-withdrawal-warns-against-politicizing-covid-19/3811183",
+      "title": "China expresses support to WHO after US withdrawal – Anadolu"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał ocenę WHO z interesem stron konfliktu USA–Chiny; tak było, ale stanowisko Waszyngtonu zależało też mocno od tego, kto rządził."
+    }
+   }
+  },
+  "radoslaw-pyffel-r1-chiny-obchodza-instytucje-wlasnymi-formatami": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Tam, gdzie zasady podziału wpływów w instytucjach międzynarodowych są skomplikowane i trudne do zmiany na korzyść Chin, Chiny będą je obchodzić, tworząc własne formaty współpracy wielostronnej.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po 2020 r. Chiny dalej tworzyły własne struktury: Międzynarodową Organizację Mediacji (2025), Światową Organizację Współpracy w dziedzinie AI (2026) oraz doprowadziły do politycznej zgody na Bank Rozwoju Szanghajskiej Organizacji Współpracy (2025), który w grudniu 2026 r. wciąż był negocjowany. To zgodne z przewidywanym kierunkiem, choć tylko bank dotyczy obszaru, w którym wpływy liczy się udziałami.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Representatives of 29 nations consult on establishing SCO Development Bank – TASS",
+     "url": "https://tass.com/economy/2189119"
+    },
+    {
+     "title": "Ministry of Foreign Affairs of China",
+     "url": "https://www.mfa.gov.cn/eng/xw/wjbxw/202510/t20251020_11736945.html"
+    },
+    {
+     "title": "29 countries sign agreement on establishing World AI Cooperation Organization",
+     "url": "https://english.www.gov.cn/news/202607/17/content_WS6a59a226c6d00ca5f9a0c432.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2020 r. działały już AIIB i Nowy Bank Rozwoju, a reforma udziałów w instytucjach z Bretton Woods szła opornie. Powszechnie oczekiwano, że Chiny będą dalej budować równoległe struktury.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-28",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na szczycie w Tianjinie 1 września 2025 r. państwa SOW zgodziły się utworzyć bank rozwoju; w 2026 r. 29 państw prowadziło kolejne rundy konsultacji o zasadach jego działania.",
+      "data": "2025-09-01",
+      "url": "https://tass.com/economy/2189119",
+      "title": "Representatives of 29 nations consult on establishing SCO Development Bank – TASS"
+     },
+     {
+      "fakt": "Konwencję o Międzynarodowej Organizacji Mediacji podpisano w Hongkongu 30 maja 2025 r.; weszła w życie 29 sierpnia 2025 r.",
+      "data": "2025-08-29",
+      "url": "https://www.mfa.gov.cn/eng/xw/wjbxw/202510/t20251020_11736945.html",
+      "title": "Ministry of Foreign Affairs of China"
+     },
+     {
+      "fakt": "16 lipca 2026 r. w Szanghaju 29 państw podpisało porozumienie o utworzeniu Światowej Organizacji Współpracy w dziedzinie AI z siedzibą w Szanghaju.",
+      "data": "2026-07-16",
+      "url": "https://english.www.gov.cn/news/202607/17/content_WS6a59a226c6d00ca5f9a0c432.html",
+      "title": "29 countries sign agreement on establishing World AI Cooperation Organization"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na niemożność zwiększenia udziałów Chin w istniejących instytucjach; to pasuje do projektu banku SOW, ale organizacje mediacji i AI powstały w dziedzinach bez takiego systemu udziałów."
+    }
+   }
+  },
+  "radoslaw-pyffel-r1-trump-bez-nowych-formatow-rownowazacych-chiny": {
+   "person": "radoslaw-pyffel",
+   "thesis": "Polityka Donalda Trumpa, nastawiona na ograniczanie kosztów i wycofywanie się, raczej nie doprowadzi do powstania nowych formatów współpracy międzynarodowej równoważących ofensywę Chin.",
+   "outcome": "chybiona",
+   "outcomeNote": "Za rządów Trumpa powstały nowe, kierowane przez USA formaty wymierzone w przewagę Chin: Clean Network w sprawie 5G (sierpień 2020 r., do grudnia 2020 r. ponad 60 państw), Pax Silica dla łańcuchów dostaw związanych ze sztuczną inteligencją (grudzień 2025 r., po roku 26 sygnatariuszy, w tym UE) i FORGE ds. surowców krytycznych (luty 2026 r.). Są to jednak porozumienia branżowe i w dużej mierze niewiążące, a nie nowy blok zastępujący dotychczasowe organizacje.",
+   "outcomeDate": "2020-08-05",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "The Clean Network – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Clean_Network"
+    },
+    {
+     "title": "One year of Pax Silica: Progress, challenges and implications for Australia – United States Studies Centre",
+     "url": "https://www.ussc.edu.au/one-year-of-pax-silica-progress-challenges-and-implications-for-australia"
+    },
+    {
+     "title": "US critical minerals policy goes collaborative with FORGE – Atlantic Council",
+     "url": "https://www.atlanticcouncil.org/dispatches/us-critical-minerals-policy-goes-collaborative-with-forge/"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "niska",
+   "priorContext": "W maju 2020 r. Trump ograniczał zaangażowanie w organizacjach wielostronnych (m.in. spór o WHO) i był skonfliktowany z sojusznikami, a jednocześnie nasilała się rywalizacja z Chinami i krążyły pomysły nowych koalicji (np. wokół 5G i łańcuchów dostaw). Do końca kadencji zostawało kilka miesięcy, a reelekcja była niepewna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-28",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "5 sierpnia 2020 r. USA ogłosiły inicjatywę Clean Network wymierzoną w chińskich dostawców; w grudniu 2020 r. informowały o ponad 60 państwach popierających jej zasady.",
+      "data": "2020-08-05",
+      "url": "https://en.wikipedia.org/wiki/The_Clean_Network",
+      "title": "The Clean Network – Wikipedia"
+     },
+     {
+      "fakt": "Pax Silica, zainicjowana 12 grudnia 2025 r. przez siedem państw, w grudniu 2026 r. miała 26 sygnatariuszy, w tym UE, Indie i Filipiny; porozumienie jest niewiążące.",
+      "data": "2026",
+      "url": "https://www.ussc.edu.au/one-year-of-pax-silica-progress-challenges-and-implications-for-australia",
+      "title": "One year of Pax Silica: Progress, challenges and implications for Australia – United States Studies Centre"
+     },
+     {
+      "fakt": "Około 4 lutego 2026 r. administracja Trumpa ogłosiła FORGE, koalicję ds. surowców krytycznych mającą przeciwdziałać dominacji Chin; jest ona następcą formatu powołanego w 2022 r.",
+      "data": "2026-02-04",
+      "url": "https://www.atlanticcouncil.org/dispatches/us-critical-minerals-policy-goes-collaborative-with-forge/",
+      "title": "US critical minerals policy goes collaborative with FORGE – Atlantic Council"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na niechęć Trumpa do ponoszenia kosztów i sceptycyzm Europy; wycofywanie się USA z części organizacji rzeczywiście nastąpiło, ale nie przeszkodziło w budowie branżowych koalicji, do których dołączyły państwa europejskie i UE."
+    }
+   }
+  }
+ }
+}
