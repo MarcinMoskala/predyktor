@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { analysts, outlets, palette, REPO, type Analyst } from "@/lib/dane";
@@ -5,7 +6,7 @@ import { Komentuj } from "@/components/Komentarze";
 import Ranking, { type Osoba } from "@/components/Ranking";
 import KartaZrodla from "@/components/KartaZrodla";
 import { dk } from "@/lib/komentarz-cel";
-import { Avatar, MetricTile, metricKeys, SnapshotDate, Czesciowy } from "@/components/Widok";
+import { Avatar, MetricTile, metricKeys, SnapshotDate, Czesciowy, TrafioneTile } from "@/components/Widok";
 
 const osoby: Osoba[] = analysts.map(a => {
   const { quality: q, explain, frequency, profile } = a.metrics;
@@ -83,8 +84,8 @@ function Karta({ a }: { a: Analyst }) {
         </span>
         <span className="pk-card-go">Profil <ChevronRight size={14} /></span>
       </Link>
-      <div className="pk-tiles">
-        {metricKeys.map(k => <MetricTile key={k} a={a} k={k} />)}
+      <div className="pk-tiles pk-tiles-4">
+        {metricKeys.map(k => <Fragment key={k}><MetricTile a={a} k={k} />{k === "jakosc" && <TrafioneTile a={a} />}</Fragment>)}
       </div>
     </section>
   );
