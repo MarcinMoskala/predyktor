@@ -38,7 +38,7 @@ EOF
 echo "Adresów startowych: $(wc -l < "$TMP/urls.txt")"
 
 cd "$TMP"
-wget -q -r -l 2 -p -E -nH --reject-regex '(\?_rsc|/api/)' -e robots=off -i urls.txt || true
+wget -q -r -l 2 -p -E -nH --reject-regex '(\?_rsc|/api/|[?&]okres=)' -e robots=off -i urls.txt || true
 rm -rf "$OUT"; mkdir -p "$OUT"
 cp -r "$TMP${BASE}/." "$OUT/"
 cp "$TMP${BASE}.html" "$OUT/index.html"

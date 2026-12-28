@@ -1,18 +1,32 @@
 "use client";
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
-import { Fragment, Suspense, useEffect, useRef, type ReactNode } from "react";
+import { Fragment, Suspense, useEffect, useMemo, useRef, type ReactNode } from "react";
 import { ChevronRight } from "lucide-react";
 import { Komentuj } from "@/components/Komentarze";
 import Przewaga, { CentylKontekst, nazwyCentyli } from "@/components/Centyl";
 import { ciTekst, Meter } from "@/components/Miary";
 import { dk } from "@/lib/komentarz-cel";
-import { CENTYL, CENTYLE, czytaj, domyslny, PROG, PROGI, sortowania, uloz, zapisz, zKategoria, type Miary, type Sortowanie, type Stan, type Wiersz } from "@/lib/ranking";
+import { licz, zakres, type Okres, type OsCzasu } from "@/lib/okresy";
+import { CENTYL, CENTYLE, czytaj, domyslny, PROG, PROGI, sortowania, uloz, zapisz, zKategoria, zOkresem, type Miary, type Sortowanie, type Stan, type Wiersz } from "@/lib/ranking";
 import { odmiana } from "@/lib/tekst";
 
 /** Analityk w rankingu: liczby do filtrowania oraz gotowa karta z całego dorobku, zbudowana na serwerze. */
-export interface Osoba extends Wiersz { color: string; avatar: ReactNode; karta: ReactNode }
-interface Props { osoby: Osoba[]; kategorie: { key: string; label: string }[] }
+export interface Osoba extends Wiersz { color: string; avatar: ReactNode; karta: ReactNode; /** dane do liczenia miar w wybranych latach */ os: OsCzasu; /** ocena w toku */ czeka: boolean }
+interface Props { osoby: Osoba[]; kategorie: { key: string; label: string }[]; /** klucze dziedzin w kolejności z danych osi czasu */ dziedziny: string[]; lata: Okres[]; okresy: Okres[] }
+
+/** Te same osoby z miarami z wybranych lat. */
+function zOkresu({ osoby, kategorie, dziedziny }: Props, okres: string): Osoba[] {
+  const z = okres ? zakres(okres) : null;
+  if (!z) return osoby;
+  return osoby.map(o => {
+    const razem = licz(o.os, z);
+    return {
+      ...o, total: o.czeka ? { ...razem, unverifiable: null, bold: null } : razem, // ocena w toku: jak w zbuduj.py
+      domains: Object.fromEntries(kategorie.map(k => [k.key, licz(o.os, z, dziedziny.indexOf(k.key))] as const).filter(([, m]) => m.predictions)),
+    };
+  });
+}
 
 const tez = (n: number) => `${n} ${odmiana(n, "oceniona teza", "ocenione tezy", "ocenionych tez")}`;
 
@@ -23,7 +37,7 @@ export default function Ranking(p: Props) {
 
 function ZAdresu(p: Props) {
   const path = usePathname(), params = useSearchParams();
-  const stan = czytaj(params, p.kategorie.map(k => k.key));
+  const stan = czytaj(params, p.kategorie.map(k => k.key), [...p.lata, ...p.okresy].map(o => o.key));
   // replaceState zamiast routera: filtr działa w przeglądarce, więc nie trzeba niczego pobierać z serwera.
   const zmien = (z: Partial<Stan>) => {
     const qs = zapisz({ ...stan, ...z });
@@ -32,7 +46,10 @@ function ZAdresu(p: Props) {
   return <Widok {...p} stan={stan} zmien={zmien} />;
 }
 
-function Widok({ osoby, kategorie, stan, zmien = () => {} }: Props & { stan: Stan; zmien?: (z: Partial<Stan>) => void }) {
+function Widok({ stan, zmien = () => {}, ...p }: Props & { stan: Stan; zmien?: (z: Partial<Stan>) => void }) {
+  const { osoby: wszyscy, kategorie, dziedziny, lata, okresy } = p;
+  const osoby = useMemo(() => zOkresu({ osoby: wszyscy, kategorie, dziedziny, lata, okresy }, stan.okres), [wszyscy, kategorie, dziedziny, lata, okresy, stan.okres]);
+  const okres = [...lata, ...okresy].find(o => o.key === stan.okres);
   const { lista, zaMalo } = uloz(osoby, stan);
   const kategoria = kategorie.find(k => k.key === stan.kategoria);
   const osoba = new Map(osoby.map(o => [o.id, o]));
@@ -44,6 +61,11 @@ function Widok({ osoby, kategorie, stan, zmien = () => {} }: Props & { stan: Sta
       <div className="pk-rank-pasek">
         <div className="pk-rank-kto">
           <span aria-live="polite"><b>{lista.length}</b> z {osoby.length} analityków</span>
+          <label>Okres <select value={stan.okres} onChange={e => zmien(zOkresem(stan, e.target.value))}>
+            <option value="">cały czas</option>
+            <optgroup label="Okresy">{okresy.map(o => <option key={o.key} value={o.key}>{o.label}</option>)}</optgroup>
+            <optgroup label="Lata">{lata.map(o => <option key={o.key} value={o.key}>{o.label}</option>)}</optgroup>
+          </select></label>
           <label>min. <select value={stan.min} onChange={e => zmien({ min: Number(e.target.value) })}>
             {PROGI.map(p => <option key={p} value={p}>{p}</option>)}
           </select> ocenionych tez</label>
@@ -65,6 +87,7 @@ function Widok({ osoby, kategorie, stan, zmien = () => {} }: Props & { stan: Sta
       {stan.centyl !== CENTYL && <p className="pk-rank-opis">{stan.centyl === 10
         ? "Ocena ostrożna: przewaga jest najpewniej co najmniej taka jak podana (z około 90-procentową pewnością). Zyskują osoby z dużą liczbą tez."
         : "Ocena optymistyczna: przewaga najpewniej nie jest większa niż podana (z około 90-procentową pewnością). Zyskują osoby z małą liczbą tez."}</p>}
+      {okres && <p className="pk-rank-opis">Oceny z okresu: <b>{okres.label}</b>. Prognoza należy do roku, w którym padła po raz pierwszy. Tez jest tu mniej, więc wyniki są mniej pewne, a z ostatnich lat widać tylko te, które już dało się rozliczyć.</p>}
       <CentylKontekst value={stan.centyl}>
       <div className="pk-ranking">
         {lista.map(({ w, m }, i) => (
@@ -75,7 +98,7 @@ function Widok({ osoby, kategorie, stan, zmien = () => {} }: Props & { stan: Sta
                 <p>Przy tak małej liczbie o wyniku decyduje kilka trafień, dlatego te osoby są poza główną kolejnością.</p>
               </div>
             )}
-            {kategoria ? <KartaKategorii o={osoba.get(w.id)!} m={m} kategoria={kategoria} /> : <div>{osoba.get(w.id)!.karta}</div>}
+            {kategoria || okres ? <KartaWycinka o={osoba.get(w.id)!} m={m} kategoria={kategoria} okres={okres} /> : <div>{osoba.get(w.id)!.karta}</div>}
           </Fragment>
         ))}
       </div>
@@ -83,7 +106,7 @@ function Widok({ osoby, kategorie, stan, zmien = () => {} }: Props & { stan: Sta
       {!lista.length && <p className="pk-empty">Nikt nie spełnia tych warunków.</p>}
       {zaMalo.length > 0 && (
         <p className="pk-fine">
-          Za mało ocenionych tez{kategoria && " w tej kategorii"}: {zaMalo.map(x => `${x.w.name} (${x.m.n})`).join(", ")}.
+          Za mało ocenionych tez{kategoria && " w tej kategorii"}{okres && " w tym okresie"}: {zaMalo.map(x => `${x.w.name} (${x.m.n})`).join(", ")}.
           {nizszyProg && <> <button className="pk-czysc" onClick={() => zmien({ min: nizszyProg })}>Pokaż od {nizszyProg} tez</button></>}
         </p>
       )}
@@ -124,15 +147,19 @@ function Kategorie({ kategorie, stan, zmien, ilu }: { kategorie: Props["kategori
   );
 }
 
-function KartaKategorii({ o, m, kategoria }: { o: Osoba; m: Miary; kategoria: { key: string; label: string } }) {
-  const cel = { label: `${o.name} – ${kategoria.label}`, entity: { type: "profile", key: `${o.id}/${kategoria.key}`, parentKey: o.id }, path: "scripts/zbuduj.py", kind: "dispute" as const };
+/** Karta analityka z miarami z jednej kategorii, z wybranych lat albo z obu naraz. */
+function KartaWycinka({ o, m, kategoria, okres }: { o: Osoba; m: Miary; kategoria?: { key: string; label: string }; okres?: Okres }) {
+  const wycinek = [kategoria, okres].filter(x => x != null), adres = new URLSearchParams();
+  if (kategoria) adres.set("dziedzina", kategoria.key);
+  if (okres) adres.set("okres", okres.key);
+  const cel = { label: `${o.name} – ${wycinek.map(x => x.label).join(", ")}`, entity: { type: "profile", key: `${o.id}/${wycinek.map(x => x.key).join("/")}`, parentKey: o.id }, path: "scripts/zbuduj.py", kind: "dispute" as const };
   return (
     <section className="pk-card" {...dk(cel)}>
-      <Link href={`/analitycy/${o.id}?dziedzina=${kategoria.key}#predykcje`} className="pk-card-head">
+      <Link href={`/analitycy/${o.id}?${adres}#predykcje`} className="pk-card-head">
         {o.avatar}
         <span>
           <strong>{o.name}</strong>
-          <small className="mono">{m.predictions} {odmiana(m.predictions, "predykcja", "predykcje", "predykcji")} w tej kategorii</small>
+          <small className="mono">{m.predictions} {odmiana(m.predictions, "predykcja", "predykcje", "predykcji")}{kategoria && " w tej kategorii"}{okres && ` · ${okres.label}`}</small>
         </span>
         <span className="pk-card-go">Zobacz predykcje <ChevronRight size={14} /></span>
       </Link>
@@ -141,8 +168,8 @@ function KartaKategorii({ o, m, kategoria }: { o: Osoba; m: Miary; kategoria: { 
           opis={[`trafność ${m.hitRate}% przy oczekiwanej ${m.expectedRate}% · ${tez(m.n)}`, ciTekst(m.ci), m.unverifiable == null ? "" : `niesprawdzalnych tez: ${m.unverifiable}%`]} />
         <Kafelek label="Trafione tezy" liczba={m.score == null || m.hitRate == null ? null : <Liczba value={m.hitRate} unit="%" color={o.color} />}
           opis={[`${tez(m.n)} · oczekiwano ${m.expectedRate}%`]} />
-        <Kafelek label="Jakość wyjaśnień" liczba={m.explain.score == null ? null : <Liczba value={m.explain.score} unit=" / 100" color={o.color} />}
-          opis={[`z ${m.explain.n} ${odmiana(m.explain.n, "materiału", "materiałów", "materiałów")}, w których ta kategoria przeważa`]} />
+        <Kafelek label="Jakość wyjaśnień" subiektywna liczba={m.explain.score == null ? null : <Liczba value={m.explain.score} unit=" / 100" color={o.color} />}
+          opis={[`z ${m.explain.n} ${odmiana(m.explain.n, "materiału", "materiałów", "materiałów")}${kategoria ? ", w których ta kategoria przeważa" : ""}`]} />
         <Kafelek label="Śmiałe tezy" liczba={m.bold == null ? null : <Liczba value={m.bold} unit="%" color={o.color} />}
           opis={m.boldCount ? [`${m.boldCount.n} z ${m.boldCount.of} sprawdzalnych tez miało w dniu wypowiedzi najwyżej 35% szans`] : []} />
       </div>
@@ -157,11 +184,12 @@ const Liczba = ({ value, unit, color }: { value: number; unit: string; color: st
   </>
 );
 
-function Kafelek({ label, liczba, opis, cel }: { label: string; liczba: ReactNode; opis: string[]; cel?: Parameters<typeof Komentuj>[0]["cel"] }) {
+function Kafelek({ label, liczba, opis, cel, subiektywna }: { label: string; subiektywna?: boolean; liczba: ReactNode; opis: string[]; cel?: Parameters<typeof Komentuj>[0]["cel"] }) {
   return (
     <div className="pk-tile-wrap">
       <div className="pk-tile pk-tile-stat">
         <span className="pk-tile-label">{label}</span>
+        {subiektywna && <span className="pk-chip pk-subiektywna">ocena subiektywna</span>}
         {liczba == null ? <strong className="pk-tile-null">za mało danych</strong> : (
           <>
             {liczba}

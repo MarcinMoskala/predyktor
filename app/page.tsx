@@ -1,17 +1,18 @@
 import { Fragment } from "react";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
-import { analysts, outlets, palette, REPO, type Analyst } from "@/lib/dane";
+import { analysts, domainKeys, outlets, palette, periods, REPO, type Analyst } from "@/lib/dane";
 import { Komentuj } from "@/components/Komentarze";
 import Ranking, { type Osoba } from "@/components/Ranking";
 import KartaZrodla from "@/components/KartaZrodla";
 import { dk } from "@/lib/komentarz-cel";
+import { lata, okresyZEtykiet } from "@/lib/okresy";
 import { Avatar, MetricTile, metricKeys, SnapshotDate, Czesciowy, TrafioneTile } from "@/components/Widok";
 
 const osoby: Osoba[] = analysts.map(a => {
   const { quality: q, explain, frequency, profile } = a.metrics;
   return {
-    id: a.id, name: a.name, color: palette[a.id].color, avatar: <Avatar id={a.id} />, karta: <Karta a={a} />,
+    id: a.id, name: a.name, color: palette[a.id].color, avatar: <Avatar id={a.id} />, karta: <Karta a={a} />, os: a.timeline, czeka: a.pending > 0,
     total: {
       score: q.score, ci: q.ci, band: q.band, exact: q.exact, hitRate: q.hitRate, expectedRate: q.expectedRate, n: q.n, predictions: a.metrics.predictions,
       unverifiable: q.unverifiable.share, explain: { score: explain.score, n: explain.n }, bold: frequency.score,
@@ -40,6 +41,7 @@ export default function Page() {
         <p>
           Predyktor zbiera prognozy, które analitycy wypowiadają w artykułach, nagraniach i książkach, sprawdza je z późniejszymi wydarzeniami
           i ocenia trzy rzeczy: <b>czy sprawdzają się częściej, niż można było oczekiwać</b> w dniu wypowiedzi, <b>ile można się nauczyć</b> z tego, jak są uzasadniane, i <b>jaka część tez</b> analityka jest śmiała, czyli nieoczywista w dniu wypowiedzi.
+          To, czy prognozy się sprawdziły, rozliczają fakty. <b>Jakość wyjaśnień to ocena subiektywna.</b>{" "}
           Kliknij analityka lub źródło, by zobaczyć predykcje, albo ocenę, by zobaczyć, skąd się wzięła.
         </p>
         <div className="pk-actions">
@@ -47,7 +49,8 @@ export default function Page() {
           <Komentuj cel={{ label: "Ranking analityków (strona główna)", entity: { type: "ranking", key: "glowny" }, kind: "feedback" }} label="Skomentuj ranking" />
         </div>
       </section>
-      <Ranking osoby={osoby} kategorie={kategorie} />
+      <Ranking osoby={osoby} kategorie={kategorie} dziedziny={domainKeys}
+        lata={lata(analysts.map(a => a.timeline)).reverse().map(r => ({ key: String(r), label: String(r) }))} okresy={okresyZEtykiet(periods).reverse()} />
       {outlets.length > 0 && (
         <section id="zrodla" className="pk-kotwica" {...dk(celZrodel)}>
           <span id="ksiazki" className="pk-kotwica" /> {/* dawny adres sekcji */}

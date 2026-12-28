@@ -40,7 +40,7 @@ export default async function Page({ params }: Props) {
       </header>
       <section className="pk-section" {...dk(cel)}>
         <div className="pk-facts">
-          <div><small>Jakość wyjaśnień</small><strong className="mono">{pts(e.score)}<i>/ 100</i></strong><p>Wyjaśnienia {explainLabel(e.score)}. Oceniamy, ile można się nauczyć z uzasadnienia głównych tez, a nie to, czy się sprawdziły. <Link className="pk-inline" href="/metodologia#wyjasnienia">Jak oceniamy</Link></p></div>
+          <div><small>Jakość wyjaśnień</small><strong className="mono">{pts(e.score)}<i>/ 100</i></strong><p>To ocena subiektywna: wyjaśnienia {explainLabel(e.score)}. Sprawdzamy, ile można się nauczyć z uzasadnienia głównych tez, a nie to, czy się sprawdziły. <Link className="pk-inline" href="/metodologia#wyjasnienia">Jak oceniamy</Link></p></div>
           <div><small>Słowa autora</small><strong className="mono">{fmt(e.words)}</strong><p>Tyle waży ten materiał w średniej autora{z ? " i źródła" : ""}.{e.runs > 1 ? " Oceniono go dwa razy, niezależnie, a wynik to średnia. Poniżej jest jedna z tych ocen." : ""}</p></div>
         </div>
         <h2 className="pk-h2">Główne tezy i ich wyjaśnienie</h2>

@@ -605,3 +605,41 @@
 .pk-fold .pk-wyj .pk-box { border-width: 1px 0 0; border-radius: 0; margin: 0; padding-inline: 0; }
 .pk-profile + .pk-section { margin-top: 18px; }
 .pk-bars li > b { text-align: right; }
+
+/* Ocena, której nie rozliczają fakty */
+.pk-subiektywna { align-self: flex-start; background: #f6ead4; color: #7a5420; font-weight: 600; letter-spacing: 0; white-space: nowrap; }
+h1 .pk-subiektywna { display: inline-block; vertical-align: middle; font-size: 13px; padding: 4px 10px; }
+.pk-uwaga { margin: 0 0 14px; font-size: 14px; color: #3a4f56; }
+
+/* Oceny w kolejnych latach */
+.pk-lata-pasek { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 24px; margin-bottom: 14px; }
+.pk-lata-pasek .pk-fine { margin: 0; }
+.pk-lata-pasek .pk-segment button { font-family: inherit; }
+.pk-lata { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 14px; }
+.pk-lata-panel { margin: 0; min-width: 0; display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px 14px; }
+.pk-lata-panel figcaption { display: flex; flex-wrap: wrap; align-items: center; align-content: flex-start; gap: 4px 8px; min-height: 62px; font-size: 14.5px; }
+.pk-lata-panel figcaption small { flex-basis: 100%; color: var(--muted); font-size: 12.5px; line-height: 1.4; }
+.pk-lata-wykres { position: relative; height: 170px; margin: 16px 0 28px 34px; }
+.pk-lata-kreska { position: absolute; left: 0; right: 0; border-top: 1px solid #e6ecec; }
+.pk-lata-kreska.zero { border-color: #8a979b; }
+.pk-lata-kreska i { position: absolute; right: 100%; top: -8px; margin-right: 8px; font-style: normal; font-size: 11px; line-height: 16px; color: var(--muted); }
+.pk-lata-kolumny { position: absolute; inset: 0; display: flex; }
+.pk-lata-kolumny > a { position: relative; flex: 1; min-width: 0; border-radius: 4px; }
+.pk-lata-kolumny > a:hover, .pk-lata-kolumny > a:focus-visible { background: #0b1f250d; }
+.pk-lata-kolumny .slupek { position: absolute; bottom: 0; left: 50%; width: min(60%, 22px); transform: translateX(-50%); border-radius: 4px 4px 0 0; }
+.pk-lata-kolumny .ci { position: absolute; left: 50%; width: 2px; margin-left: -1px; opacity: .4; }
+.pk-lata-kolumny .kropka { position: absolute; left: 50%; width: 10px; height: 10px; margin: 0 0 -5px -5px; border-radius: 50%; box-shadow: 0 0 0 2px #fff; }
+.pk-lata-kolumny .rok { position: absolute; top: calc(100% + 8px); left: 50%; transform: translateX(-50%); white-space: nowrap; font-size: 11px; color: var(--muted); }
+.pk-lata-kolumny .dymek { display: none; position: absolute; z-index: 5; bottom: calc(100% + 4px); left: 50%; transform: translateX(-50%); width: max-content; max-width: 240px; padding: 8px 11px; border-radius: 8px; background: var(--nav); color: #fff; font-size: 12.5px; line-height: 1.45; pointer-events: none; }
+.pk-lata-kolumny .dymek.lewy { left: 0; transform: none; }
+.pk-lata-kolumny .dymek.prawy { left: auto; right: 0; transform: none; }
+.pk-lata-kolumny .dymek i { display: block; font-style: normal; opacity: .85; }
+.pk-lata-kolumny > a:hover .dymek, .pk-lata-kolumny > a:focus-visible .dymek { display: block; }
+.pk-lata-brak { margin-top: auto; color: var(--muted); font-size: 12px; }
+.pk-lata-tabela .pk-scroll { margin-bottom: 16px; }
+@media (max-width: 860px) {
+  .pk-lata { grid-template-columns: 1fr; }
+  .pk-lata-panel figcaption { min-height: 0; }
+  .pk-lata-pasek { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 760px) { .pk-rank-kto { flex-wrap: wrap; } }

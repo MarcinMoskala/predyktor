@@ -5,9 +5,9 @@ import {
   analysts, analystSubject, boldness, books, bookSubject, dateLabel, metricInfo, outlet, pct, signed, predictionUrl,
   rankInfo, type MetricKey, type Outcome, type Prediction, type Subject,
 } from "@/lib/dane";
-import { Avatar, Badge, Crumbs, KindIcon, fmt, metricKeys, metricMissing, metricValue, SnapshotDate } from "@/components/Widok";
+import { Avatar, Badge, Crumbs, KindIcon, fmt, metricKeys, metricMissing, metricValue, SnapshotDate, Subiektywna } from "@/components/Widok";
 import { ZnakZrodla } from "@/components/KartaZrodla";
-import { Explain } from "@/components/Wzory";
+import { Explain, UWAGA_SUBIEKTYWNA } from "@/components/Wzory";
 import StronaWyjasnien from "@/components/Wyjasnienia";
 
 const OUTCOME_Y: Partial<Record<Outcome, [number, number]>> = {
@@ -225,7 +225,7 @@ export default function StronaOceny({ a, k }: { a: Subject; k: MetricKey }) {
       <header className="pk-profile">
         {zrodlo ? <ZnakZrodla z={zrodlo} size={52} /> : <Avatar id={a.person} size={52} />}
         <div>
-          <h1>{info.label}</h1>
+          <h1>{info.label} {info.subjective && <Subiektywna />}</h1>
           <p>{a.name} · {info.question}</p>
           <div className="pk-actions"><Komentuj cel={cel} /><Komentuj cel={{ ...cel, kind: "question" }} label="Zadaj pytanie" /></div>
         </div>
@@ -237,6 +237,7 @@ export default function StronaOceny({ a, k }: { a: Subject; k: MetricKey }) {
       <section className="pk-section" {...dk(cel)}>
         <div className="pk-h-row"><h2 className="pk-h2">{a.type === "book" ? "Dlaczego taki wynik tej książki" : zrodlo ? "Dlaczego taki wynik tego źródła" : "Dlaczego taki wynik u tego analityka"}</h2><Komentuj cel={cel} ikona /></div>
         {a.pending > 0 && <p className="pk-fine pk-czesciowy"><b>Wynik jest częściowy.</b> Kolejne prognozy są jeszcze oceniane i nie wchodzą do wyniku.</p>}
+        {info.subjective && <p className="pk-fine pk-uwaga">{UWAGA_SUBIEKTYWNA}</p>}
         {v == null && k !== "czestotliwosc" ? <div className="pk-null"><strong>brak danych</strong><p>{metricMissing(a, k)}</p></div> : null}
         {k === "jakosc" && v != null && <Quality a={a} />}
         {k === "wyjasnienia" && v != null && <StronaWyjasnien a={a} />}
