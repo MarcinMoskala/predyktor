@@ -678,7 +678,7 @@ def build():
         czeka, m = (load_json(AN / "predykcje" / f"{p['id']}.json") or {}).get("czeka", 0), metrics(p["id"], predictions, statements, sources)
         if czeka:  # ocena w toku: tych dwóch miar nie da się uczciwie policzyć z części tez
             m["frequency"]["score"] = m["frequency"]["per100k"] = m["quality"]["unverifiable"]["share"] = None
-        analysts.append({**{k: v for k, v in p.items() if k != "key"}, "pending": czeka, "metrics": m})
+        analysts.append({**{k: v for k, v in p.items() if k != "key"}, "pending": czeka, "metrics": m, "timeline": os_czasu(p["id"], predictions, statements, sources)})
 
     ksiazki = []
     for bid, m in books.items():
@@ -706,7 +706,7 @@ def build():
         src.pop("domain", None)
     for s in statements.values():
         s.pop("clarity", None)  # kryteria sprawdzalności służą tylko do obliczeń
-    data = {"snapshot": SNAPSHOT, "periods": [n for n, _, _ in standard.OKRESY], "analysts": analysts, "books": ksiazki, "outlets": outlets,
+    data = {"snapshot": SNAPSHOT, "periods": [n for n, _, _ in standard.OKRESY], "domainKeys": list(DOMAINS), "analysts": analysts, "books": ksiazki, "outlets": outlets,
             "sources": sources, "statements": statements, "predictions": predictions}
     if not os.environ.get("PREDYKTOR_WSZYSTKIE"):
         kon.zapisz()
@@ -1093,6 +1093,27 @@ MIN_N = 8  # poniżej tylu ocenionych predykcji nie wyciągamy wniosków o dzied
 MIN_PRZYKLADOW_WNIOSKU = 4  # tyle prognoz musi potwierdzać wniosek
 # Ile przeczących przykładów wolno na jeden potwierdzający. Trafień jest u wszystkich znacznie więcej niż pudeł, więc mocna strona wymaga więcej.
 PRZECIW_NA_ZA = {"mocna-strona": 1 / 3, "warunek": 1 / 3, "powtarzany-blad": 1 / 2}
+
+
+def os_czasu(osoba, predictions, statements, sources):
+    """Zwarte dane do liczenia miar w wybranych latach (lib/okresy.ts). Rok prognozy to rok pierwszej wypowiedzi, rok wyjaśnień to rok materiału; 0 = bez daty.
+    theses: [rok, dziedzina, trafiona (−1: bez wyniku), szansa w %, waga, scenariusz, flagi]; explain: [rok, dziedzina, [[punkty, słowa], …]]."""
+    preds, moje = [p for p in predictions if p["person"] == osoba], [s for s in sources.values() if s["person"] == osoba]
+    pojedyncze = {p["id"] for p in bez_powtorzen(preds)}
+    probki = {s["id"] for s in moje if s.get("probka")}
+    klucze, scen = list(DOMAINS), {}
+    rok = lambda d: int(d[:4]) if d else 0
+    dz = lambda k: klucze.index(k) if k in klucze else -1
+    tezy = []
+    for p in preds:
+        y, w = OUTCOME_Y.get(p["outcome"], (-1, 0))
+        flagi = (1 * (p["id"] in pojedyncze) + 2 * (not p.get("unreviewed")) + 4 * (p["outcome"] == "nierozstrzygalna")
+                 + 8 * sources[statements[p["statementIds"][0]]["sourceId"]]["fullyRead"]
+                 + 16 * any(statements[i]["sourceId"] not in probki for i in p["statementIds"]))
+        tezy.append([rok(p["firstDate"]), dz(p.get("domain")), y, None if p.get("prior") is None else round(100 * p["prior"]),
+                     w * WAGA_RANGI.get(p.get("rank"), 1), scen.setdefault(p["scenario"]["id"], len(scen) + 1) if p.get("scenario") else 0, flagi])
+    wyj = [[rok(s["date"]), dz(s.get("domain")), [[c["score"], c["words"]] for c in s["explain"].get("chapters", [s["explain"]])]] for s in moje if s.get("explain")]
+    return {"theses": tezy, "explain": wyj}
 
 
 def pasmo(boots):

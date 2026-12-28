@@ -1,6 +1,8 @@
 import { Komentuj } from "@/components/Komentarze";
 import { notFound } from "next/navigation";
-import { analyst, analysts, analystSubject, outletsOf } from "@/lib/dane";
+import OcenyWLatach from "@/components/OcenyWLatach";
+import { lata, licz, okresyZEtykiet, zakres, type Okres } from "@/lib/okresy";
+import { analyst, analysts, analystSubject, outletsOf, palette, periods } from "@/lib/dane";
 import { Avatar, Crumbs, Czesciowy, MetricTile, metricKeys, SnapshotDate } from "@/components/Widok";
 import CoAnalizujemy from "@/components/CoAnalizujemy";
 import KartaZrodla from "@/components/KartaZrodla";
@@ -18,6 +20,10 @@ export async function generateMetadata({ params }: Props) {
 export default async function Page({ params }: Props) {
   const a = analyst((await params).id) ?? notFound();
   const own = outletsOf(a.id);
+  const wLatach = (o: Okres[]) => o.map(x => ({ ...x, m: licz(a.timeline, zakres(x.key)!) }));
+  const zData = lata([a.timeline]);
+  const kolejne = zData.length ? Array.from({ length: zData.at(-1)! - zData[0] + 1 }, (_, i) => String(zData[0] + i)) : []; // także lata bez tez, żeby oś była równa
+  const celLat = { label: `Oceny w kolejnych latach – ${a.name}`, entity: { type: "profile", key: `${a.id}/lata`, parentKey: a.id }, path: "lib/okresy.ts", kind: "dispute" as const };
   return (
     <div className="pk-page">
       <Crumbs items={[{ href: "/", label: "Ranking" }, { label: a.name }]} />
@@ -33,6 +39,13 @@ export default async function Page({ params }: Props) {
       <h2 className="pk-h2">Oceny</h2>
       {a.pending > 0 && <p className="pk-fine pk-czesciowy"><b>Wynik jest częściowy.</b> Kolejne nagrania tego analityka są jeszcze oceniane, więc wynik może się wyraźnie zmienić.</p>}
       <div className="pk-tiles">{metricKeys.map(k => <MetricTile key={k} a={a} k={k} />)}</div>
+
+      {!a.pending && kolejne.length > 1 && (
+        <section id="lata" className="pk-kotwica">
+          <div className="pk-h-row"><h2 className="pk-h2">Oceny w kolejnych latach</h2><Komentuj cel={celLat} ikona /></div>
+          <OcenyWLatach lata={wLatach(kolejne.map(r => ({ key: r, label: r })))} okresy={wLatach(okresyZEtykiet(periods))} color={palette[a.id].color} />
+        </section>
+      )}
 
       <CoAnalizujemy a={a} />
 

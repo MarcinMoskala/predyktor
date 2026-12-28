@@ -13,7 +13,7 @@ export interface Wiersz { id: string; name: string; total: Miary; domains: Recor
 export const sortowania = {
   przewaga: "Przewaga (pp)",
   trafnosc: "Odsetek trafionych tez",
-  wyjasnienia: "Jakość wyjaśnień",
+  wyjasnienia: "Jakość wyjaśnień (subiektywna)",
   smialosc: "Odsetek śmiałych tez",
   liczba: "Liczba ocenionych tez",
   sprawdzalnosc: "Najmniej tez niesprawdzalnych",
@@ -25,27 +25,31 @@ export type Sortowanie = keyof typeof sortowania;
 export const PROGI = [8, 20, 50, 100] as const;
 /** Tyle ocenionych tez musi mieć źródło, żeby dostać kartę (PROG_ZRODLA). Wynik z mniejszej liczby oznaczamy jako niepewny. */
 export const PROG = 20;
-/** W kategorii tez jest mniej, więc domyślnie pokazujemy każdego, komu podajemy wynik. */
-export const progDla = (kategoria: string): number => (kategoria ? PROGI[0] : PROG);
+/** W kategorii i w wybranym okresie tez jest mniej, więc domyślnie pokazujemy każdego, komu podajemy wynik. */
+export const progDla = (kategoria: string, okres = ""): number => (kategoria || okres ? PROGI[0] : PROG);
 
 export const CENTYLE = [10, 50, 90] as const;
 export type Centyl = (typeof CENTYLE)[number];
 export const CENTYL: Centyl = 50;
 
 /** `centyl` to ustawienie sortowania według przewagi; przy innym sortowaniu zawsze CENTYL. */
-export interface Stan { kategoria: string; min: number; sort: Sortowanie; centyl: Centyl }
-export const domyslny: Stan = { kategoria: "", min: PROG, sort: "przewaga", centyl: CENTYL };
+export interface Stan { kategoria: string; /** klucz z lib/okresy, puste = cały czas */ okres: string; min: number; sort: Sortowanie; centyl: Centyl }
+export const domyslny: Stan = { kategoria: "", okres: "", min: PROG, sort: "przewaga", centyl: CENTYL };
 
-/** Zmiana kategorii zmienia też próg, chyba że czytelnik ustawił własny. */
-export const zKategoria = (s: Stan, kategoria: string): Stan =>
-  ({ ...s, kategoria, min: s.min === progDla(s.kategoria) ? progDla(kategoria) : s.min });
+/** Zmiana kategorii albo okresu zmienia też próg, chyba że czytelnik ustawił własny. */
+const zProgiem = (s: Stan, z: Partial<Stan>): Stan => {
+  const n = { ...s, ...z };
+  return { ...n, min: s.min === progDla(s.kategoria, s.okres) ? progDla(n.kategoria, n.okres) : s.min };
+};
+export const zKategoria = (s: Stan, kategoria: string) => zProgiem(s, { kategoria });
+export const zOkresem = (s: Stan, okres: string) => zProgiem(s, { okres });
 
 /** Stan z adresu strony; nieznane wartości zastępuje domyślnymi. */
-export function czytaj(p: { get(k: string): string | null }, kategorie: string[]): Stan {
-  const z = p.get("kategoria") ?? "", kategoria = kategorie.includes(z) ? z : "", min = Number(p.get("min")), sort = p.get("sort") ?? "";
+export function czytaj(p: { get(k: string): string | null }, kategorie: string[], okresy: string[] = []): Stan {
+  const z = p.get("kategoria") ?? "", kategoria = kategorie.includes(z) ? z : "", o = p.get("okres") ?? "", okres = okresy.includes(o) ? o : "", min = Number(p.get("min")), sort = p.get("sort") ?? "";
   const s: Stan = {
-    kategoria,
-    min: (PROGI as readonly number[]).includes(min) ? min : progDla(kategoria),
+    kategoria, okres,
+    min: (PROGI as readonly number[]).includes(min) ? min : progDla(kategoria, okres),
     sort: Object.hasOwn(sortowania, sort) ? (sort as Sortowanie) : "przewaga",
     centyl: CENTYLE.find(c => String(c) === p.get("centyl")) ?? CENTYL,
   };
@@ -54,7 +58,8 @@ export function czytaj(p: { get(k: string): string | null }, kategorie: string[]
 export function zapisz(s: Stan): string {
   const p = new URLSearchParams();
   if (s.kategoria) p.set("kategoria", s.kategoria);
-  if (s.min !== progDla(s.kategoria)) p.set("min", String(s.min));
+  if (s.okres) p.set("okres", s.okres);
+  if (s.min !== progDla(s.kategoria, s.okres)) p.set("min", String(s.min));
   if (s.sort !== "przewaga") p.set("sort", s.sort);
   if (s.sort === "przewaga" && s.centyl !== CENTYL) p.set("centyl", String(s.centyl));
   return p.toString();

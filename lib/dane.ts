@@ -1,5 +1,6 @@
 import raw from "./dane/predyktor.json";
 import { signed } from "./tekst";
+import type { OsCzasu } from "./okresy";
 import { outcomeInfo, rankInfo, type Outcome, type Rank } from "./wyniki";
 
 export { outcomeInfo, rankInfo, signed, type Outcome, type Rank };
@@ -127,7 +128,7 @@ export interface Coverage { /** redakcje i cudze kanały, z których pochodzi na
 /** Wzorzec w prognozach jednej osoby: `support` i `against` to identyfikatory prognoz, które go potwierdzają i które mu przeczą. */
 export interface Insight { title: string; text: string; kind: "mocna-strona" | "powtarzany-blad" | "warunek"; support: string[]; against: string[]; date: string }
 export interface Analyst { id: string; name: string; bio: string; /** Jak wybrano materiały i na co uważać. */ scope?: string;
-  /** Czego nie oceniamy: typy materiałów i powód braków z danych lat. */ outside?: { types: string; periods?: string }; coverage: Coverage; insights: Insight[]; /** Predykcje jeszcze bez oceny – nie wchodzą do wyników. */ pending: number; metrics: Metrics }
+  /** Czego nie oceniamy: typy materiałów i powód braków z danych lat. */ outside?: { types: string; periods?: string }; coverage: Coverage; insights: Insight[]; /** Predykcje jeszcze bez oceny – nie wchodzą do wyników. */ pending: number; metrics: Metrics; /** Dane do miar w wybranych latach. */ timeline: OsCzasu }
 export interface Book {
   id: string; person: string; title: string; subtitle: string | null; author: string; publisher: string; isbn: string;
   date: string; released: string | null; url: string; dateNote: string | null; frame: string | null;
@@ -142,11 +143,11 @@ export interface Outlet {
   people: { person: string; read: number; predictions: number; n: number; score: number | null; ci: [number | null, number | null] }[];
 }
 interface Dataset {
-  snapshot: string; periods: string[]; analysts: Analyst[]; books: Book[]; outlets: Outlet[]; sources: Record<string, Source>;
+  snapshot: string; periods: string[]; domainKeys: string[]; analysts: Analyst[]; books: Book[]; outlets: Outlet[]; sources: Record<string, Source>;
   statements: Record<string, Statement>; predictions: Prediction[];
 }
 const data = raw as unknown as Dataset;
-export const { snapshot, periods, analysts, books, outlets, sources, statements, predictions } = data;
+export const { snapshot, periods, domainKeys, analysts, books, outlets, sources, statements, predictions } = data;
 
 export const REPO = "https://github.com/MarcinMoskala/predyktor";
 
@@ -178,9 +179,9 @@ export const pts = (v: number) => Math.round(v);
 /** Słowny opis punktów. */
 export const explainLabel = (v: number) => (v >= 60 ? "bardzo dobre" : v >= 45 ? "dobre" : v >= 30 ? "częściowe" : "skąpe");
 
-export const metricInfo: Record<MetricKey, { label: string; short: string; unit: string; question: string }> = {
+export const metricInfo: Record<MetricKey, { label: string; short: string; unit: string; question: string; /** Ocena, której nie da się rozliczyć faktami; oznaczamy ją wszędzie, gdzie stoi wynik. */ subjective?: boolean }> = {
   jakosc: { label: "Trafność ponad oczekiwania", short: "Trafność", unit: "pp", question: "O ile częściej predykcje się sprawdzały, niż można było oczekiwać w dniu wypowiedzi?" },
-  wyjasnienia: { label: "Jakość wyjaśnień", short: "Wyjaśnienia", unit: "/ 100", question: "Ile można się nauczyć z tego, jak autor uzasadnia swoje tezy?" },
+  wyjasnienia: { label: "Jakość wyjaśnień", short: "Wyjaśnienia", unit: "/ 100", question: "Ile można się nauczyć z tego, jak autor uzasadnia swoje tezy?", subjective: true },
   czestotliwosc: { label: "Śmiałe prognozy", short: "Śmiałość", unit: "%", question: "Jaka część sprawdzalnych tez była śmiała, czyli w dniu wypowiedzi mało kto by się ich spodziewał?" },
 };
 

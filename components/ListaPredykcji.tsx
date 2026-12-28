@@ -5,6 +5,7 @@ import { celPredykcji, dk } from "@/lib/komentarz-cel";
 import { useRouter, usePathname, useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import { Search } from "lucide-react";
+import { wZakresie, zakres } from "@/lib/okresy";
 import { norm } from "@/lib/tekst";
 import { outcomeInfo, rankInfo, ranks, type Outcome, type Rank } from "@/lib/wyniki";
 
@@ -26,6 +27,7 @@ export default function ListaPredykcji({ items, domains = {} }: { items: Item[];
   const router = useRouter(), path = usePathname(), params = useSearchParams();
   const wynik = params.get("wynik") ?? "wszystkie";
   const dziedzina = params.get("dziedzina") ?? "";
+  const okres = zakres(params.get("okres") ?? "") ? params.get("okres")! : "";
   const ranga = ranks.find(r => rankInfo[r].key === params.get("ranga"));
   const sort = (params.get("sort") as Sort) in sorts ? (params.get("sort") as Sort) : "data-malejaco";
   const [q, setQ] = useState("");
@@ -45,15 +47,20 @@ export default function ListaPredykcji({ items, domains = {} }: { items: Item[];
     return c;
   }, [items]);
 
+  /** Rok pierwszej wypowiedzi, tak samo jak w ocenach w kolejnych latach. */
+  const rok = (i: Item) => Number(i.first?.slice(0, 4) ?? 0);
+  const lata = useMemo(() => [...new Set(items.map(rok))].filter(Boolean).sort((a, b) => b - a).map(String), [items]);
+
   const list = useMemo(() => {
+    const z = zakres(okres);
     const nq = norm(q.trim());
-    const f = items.filter(i => (wynik === "wszystkie" || i.outcome === wynik) && (!dziedzina || i.domain === dziedzina) && (ranga == null || i.rank === ranga)
+    const f = items.filter(i => (wynik === "wszystkie" || i.outcome === wynik) && (!dziedzina || i.domain === dziedzina) && (ranga == null || i.rank === ranga) && (!z || wZakresie(rok(i), z))
       && (!nq || norm(i.title).includes(nq)));
     const dir = sort.endsWith("rosnaco") ? 1 : -1;
     const byDate = (i: Item) => i.last ?? i.first ?? "";
     f.sort((a, b) => byDate(a).localeCompare(byDate(b)) * dir);
     return f;
-  }, [items, wynik, dziedzina, ranga, sort, q]);
+  }, [items, wynik, dziedzina, okres, ranga, sort, q]);
 
   return (
     <div className="pk-list" id="predykcje">
@@ -73,6 +80,15 @@ export default function ListaPredykcji({ items, domains = {} }: { items: Item[];
         <label className="pk-search"><Search size={15} />
           <input type="search" placeholder="Szukaj w tytułach predykcji…" value={q} onChange={e => { setQ(e.target.value); setShown(PAGE); }} aria-label="Szukaj w predykcjach" />
         </label>
+        {lata.length > 1 && (
+          <label className="pk-select">Rok:
+            <select value={okres} onChange={e => set("okres", e.target.value, "")}>
+              <option value="">wszystkie</option>
+              {okres && !lata.includes(okres) && <option value={okres}>{okres.replace(/^(do|od)-/, "$1 ").replace("-", "–")}</option>}
+              {lata.map(r => <option key={r} value={r}>{r}</option>)}
+            </select>
+          </label>
+        )}
         {items.some(i => i.rank != null) && (
           <label className="pk-select">Ranga:
             <select value={ranga == null ? "" : rankInfo[ranga].key} onChange={e => set("ranga", e.target.value, "")}>

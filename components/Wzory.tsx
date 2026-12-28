@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { explainCriteria, metricInfo, type MetricKey } from "@/lib/dane";
 
+/** Jedno brzmienie zastrzeżenia na stronie oceny i w metodologii. */
+export const UWAGA_SUBIEKTYWNA = "To ocena subiektywna. Trafność rozliczają późniejsze fakty, a jakości wyjaśnień nie da się tak sprawdzić: punkty przyznaje model językowy według stałych kryteriów.";
+
 const Frac = ({ top, bottom }: { top: React.ReactNode; bottom: React.ReactNode }) => (
   <span className="pk-frac"><span>{top}</span><span>{bottom}</span></span>
 );
@@ -51,6 +54,7 @@ export function Explain({ k, own }: { k: MetricKey; own?: React.ReactNode }) {
       )}
       {k === "wyjasnienia" && (
         <>
+          <p><b>{UWAGA_SUBIEKTYWNA}</b></p>
           <p>Kto dobrze tłumaczy swoje rozumowanie, uczy odbiorcę więcej niż ktoś, kto ma tylko dobrą intuicję. Dlatego w każdym materiale sprawdzamy, <b>jak autor uzasadnia swoje najważniejsze tezy</b>. Ta ocena nie zależy od tego, czy tezy się sprawdziły, i nie zmienia trafności.</p>
           <ol className="pk-crit">
             {explainCriteria.map(c => <li key={c.key}><b>{c.label}.</b> {c.question}</li>)}
