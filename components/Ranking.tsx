@@ -136,9 +136,11 @@ function KartaKategorii({ o, m, kategoria }: { o: Osoba; m: Miary; kategoria: { 
         </span>
         <span className="pk-card-go">Zobacz predykcje <ChevronRight size={14} /></span>
       </Link>
-      <div className="pk-tiles">
+      <div className="pk-tiles pk-tiles-4">
         <Kafelek label="Trafność ponad oczekiwania" liczba={m.score == null ? null : <Przewaga score={m.score} ci={m.ci} band={m.band} color={o.color} />} cel={cel}
           opis={[`trafność ${m.hitRate}% przy oczekiwanej ${m.expectedRate}% · ${tez(m.n)}`, ciTekst(m.ci), m.unverifiable == null ? "" : `niesprawdzalnych tez: ${m.unverifiable}%`]} />
+        <Kafelek label="Trafione tezy" liczba={m.score == null || m.hitRate == null ? null : <Liczba value={m.hitRate} unit="%" color={o.color} />}
+          opis={[`${tez(m.n)} · oczekiwano ${m.expectedRate}%`]} />
         <Kafelek label="Jakość wyjaśnień" liczba={m.explain.score == null ? null : <Liczba value={m.explain.score} unit=" / 100" color={o.color} />}
           opis={[`z ${m.explain.n} ${odmiana(m.explain.n, "materiału", "materiałów", "materiałów")}, w których ta kategoria przeważa`]} />
         <Kafelek label="Śmiałe tezy" liczba={m.bold == null ? null : <Liczba value={m.bold} unit="%" color={o.color} />}
