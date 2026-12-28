@@ -4,7 +4,8 @@
   rodzaje.py glos --runda 1 --model M     pierwszy głos o wszystkich tezach
   rodzaje.py glos --runda 2 --model M     drugi głos: tezy odrzucone w pierwszym i próbka kontrolna
   rodzaje.py scal                         zapisuje rodzaje.json (odrzucenie wymaga dwóch głosów);
-                                          rodzaje/uzgodnione.json to decyzje spoza rund, z uzasadnieniem
+                                          rodzaje/uzgodnione.json to decyzje spoza rund, a rodzaje/zostaje.json
+                                          tezy przywrócone w przeglądzie, z uzasadnieniem
 Przerwaną pracę wznawia to samo polecenie. --probka N i --ids ograniczają zakres (pilotaż: --kat osobny katalog)."""
 import argparse, json, random, sys
 from collections import Counter
@@ -46,10 +47,10 @@ def main():
     a.kat.mkdir(parents=True, exist_ok=True)
     g = lambda r: {k: v for k, v in load(a.kat / f"glos-{r}.json").items() if k in tezy and v["teza"] == teza(tezy[k])}
     if a.krok == "scal":
-        g1, g2 = g(1), g(2); wynik = {}
+        g1, g2, zostaje = g(1), g(2), load(a.kat / "zostaje.json"); wynik = {}
         for k, v in g1.items():
             w = g2.get(k)
-            if v["rodzaj"] in ODPADA and w and w["rodzaj"] in ODPADA:
+            if k not in zostaje and v["rodzaj"] in ODPADA and w and w["rodzaj"] in ODPADA:
                 wynik[k] = {"teza": v["teza"], "rodzaj": w["rodzaj"], "powod": w["powod"] or v["powod"]}
         wynik.update({k: v for k, v in load(PRED / "rodzaje" / "uzgodnione.json").items() if k in tezy and v["teza"] == teza(tezy[k])})
         (PRED / "rodzaje.json").write_text(json.dumps(wynik, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
