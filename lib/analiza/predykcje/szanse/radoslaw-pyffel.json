@@ -420,17 +420,17 @@
   ]
  },
  "pys-chiny-raczej-bez-inwazji-na-tajwan": {
-  "thesis": "Chiny raczej nie dokonają inwazji zbrojnej na Tajwan; bardziej prawdopodobna jest blokada lub nacisk ekonomiczny.",
+  "thesis": "Chiny raczej nie zdecydują się na zbrojną inwazję i aneksję Tajwanu; bardziej prawdopodobne są inne środki, np. blokada lub nacisk ekonomiczny, choć siły nie można całkiem wykluczyć.",
   "rundy": [
    {
-    "prior": 0.95,
+    "prior": 0.97,
     "priorConfidence": "wysoka",
-    "priorContext": "Po manewrach wokół Tajwanu i w czasie zjazdu KPCh Xi powtórzył, że nie wyklucza użycia siły. Większość ekspertów nie spodziewała się rychłej inwazji."
+    "priorContext": "W kwietniu 2014 r., tuż po aneksji Krymu, pytano, czy Chiny mogłyby pójść podobną drogą wobec Tajwanu. Jednocześnie rząd w Tajpej prowadził politykę zbliżenia z Pekinem, choć właśnie przeciw umowie o handlu usługami protestował tzw. ruch słonecznikowy."
    },
    {
-    "prior": 0.94,
+    "prior": 0.97,
     "priorConfidence": "wysoka",
-    "priorContext": "W październiku 2022 roku, po sierpniowych manewrach wokół Tajwanu, Xi mówił na zjeździe, że nie wyrzeka się użycia siły. USA ostrzegały przed przyspieszeniem chińskich planów."
+    "priorContext": "W kwietniu 2014 r., tuż po aneksji Krymu, dyskutowano, czy może ona zachęcić inne mocarstwa. Na Tajwanie rządził przychylny zbliżeniu Ma Ying-jeou, choć ruch słoneczników właśnie zablokował umowę o handlu usługami z Chinami; eksperci w większości nie spodziewali się rychłej inwazji."
    }
   ]
  },
@@ -2546,6 +2546,66 @@
     "prior": 0.98,
     "priorConfidence": "wysoka",
     "priorContext": "W maju 2019 r. USA wpisały Huawei na czarną listę eksportową i naciskały sojuszników, by nie dopuszczali firmy do sieci 5G. Trwała wojna handlowa z Chinami."
+   }
+  ]
+ },
+ "radoslaw-pyffel-r1-chiny-obchodza-instytucje-wlasnymi-formatami": {
+  "thesis": "Tam, gdzie zasady liczenia udziałów i głosów w instytucjach międzynarodowych utrudniają Chinom zwiększenie wpływów, będą one próbowały obchodzić ten system, tworząc własne formaty współpracy wielostronnej.",
+  "rundy": [
+   {
+    "prior": 0.91,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2020 r. Chiny miały już za sobą powołanie AIIB i udział w tworzeniu Nowego Banku Rozwoju oraz rozwijały inicjatywę Pasa i Szlaku. Przegląd kwot w MFW zakończył się niedawno bez zmiany udziałów, a spór z USA o wpływy w organizacjach międzynarodowych narastał."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2020 r. Chiny miały już za sobą powołanie AIIB, współtworzenie Nowego Banku Rozwoju i kilka lat Inicjatywy Pasa i Szlaku. Ich udziały i głosy w MFW i Banku Światowym powszechnie uznawano za niższe niż waga gospodarcza kraju, a relacje z USA były bardzo napięte."
+   }
+  ]
+ },
+ "radoslaw-pyffel-r1-ksiazka-czy-chiny-wygraly-bez-kontrowersji": {
+  "thesis": "Polskie wydanie książki Mahbubaniego o rywalizacji Chin i USA nie wzbudzi w Polsce zarzutów ani kontrowersji, bo autor prezentuje w niej stanowisko proamerykańskie i sceptyczne wobec Chin.",
+  "rundy": [
+   {
+    "prior": 0.22,
+    "priorConfidence": "niska",
+    "priorContext": "W marcu 2021 r. rywalizacja USA–Chiny była w Polsce żywo dyskutowana, a opinia publiczna i elity były wyraźnie proamerykańskie. Kishore Mahbubani, były dyplomata Singapuru, był znany z tez o wzroście Azji i krytyki polityki Zachodu wobec Chin."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "W marcu 2021 roku rywalizacja USA i Chin była w Polsce żywym tematem, a opinia publiczna i elity były w większości proamerykańskie. Mahbubani był znany na świecie jako autor podkreślający siłę Chin i krytyczny wobec polityki Zachodu."
+   }
+  ]
+ },
+ "radoslaw-pyffel-r1-ocena-who-zalezna-od-strony-konfliktu": {
+  "thesis": "Ocena działań WHO w pandemii będzie zależeć od strony konfliktu USA–Chiny: Amerykanie będą mówić, że organizacja zawiodła i jest zbędna, a Chińczycy, że bardzo pomogła.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2020 r. administracja Trumpa ostro krytykowała WHO za reakcję na pandemię i zawiesiła wpłaty. Chiny broniły organizacji i deklarowały dla niej dodatkowe środki."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2020 roku administracja USA miała już za sobą wstrzymanie finansowania WHO i zarzucała jej uleganie Chinom. Pekin bronił organizacji i obiecywał jej wsparcie, a w samych USA decyzja Białego Domu budziła spory."
+   }
+  ]
+ },
+ "radoslaw-pyffel-r1-trump-bez-nowych-formatow-rownowazacych-chiny": {
+  "thesis": "Polityka Donalda Trumpa, nastawiona na ograniczanie kosztów i wycofywanie się, raczej nie doprowadzi do powstania nowych formatów współpracy międzynarodowej równoważących ofensywę Chin.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2020 r. USA pod rządami Trumpa miały za sobą wyjście z TPP i spory z sojusznikami, a relacje z Chinami gwałtownie się pogarszały. W listopadzie czekały je wybory prezydenckie, w których sondaże dawały przewagę Joe Bidenowi."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2020 roku USA miały za sobą wyjście z TPP i porozumienia paryskiego oraz spory z sojusznikami. Jednocześnie konflikt z Chinami szybko się zaostrzał, a jesienią czekały wybory prezydenckie."
    }
   ]
  }
