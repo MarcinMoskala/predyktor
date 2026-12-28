@@ -12,7 +12,7 @@ import { Avatar, MetricTile, metricKeys, SnapshotDate, Czesciowy, TrafioneTile }
 const osoby: Osoba[] = analysts.map(a => {
   const { quality: q, explain, frequency, profile } = a.metrics;
   return {
-    id: a.id, name: a.name, color: palette[a.id].color, avatar: <Avatar id={a.id} />, karta: <Karta a={a} />, os: a.timeline, czeka: a.pending > 0,
+    id: a.id, name: a.name, color: palette[a.id].color, avatar: <Avatar id={a.id} />, karta: <Karta a={a} />, os: a.timeline, otwarte: a.metrics.kinds.otwarte, czeka: a.pending > 0,
     total: {
       score: q.score, ci: q.ci, band: q.band, exact: q.exact, hitRate: q.hitRate, expectedRate: q.expectedRate, n: q.n, predictions: a.metrics.predictions,
       unverifiable: q.unverifiable.share, explain: { score: explain.score, n: explain.n }, bold: frequency.score,
@@ -83,7 +83,7 @@ function Karta({ a }: { a: Analyst }) {
         <Avatar id={a.id} />
         <span>
           <strong>{a.name} <Czesciowy a={a} /></strong>
-          <small className="mono">{a.metrics.predictions} predykcji · {a.metrics.statements} wypowiedzi</small>
+          <small className="mono">{a.metrics.quality.n} ocenionych prognoz · {a.metrics.kinds.otwarte} czeka na wynik</small>
         </span>
         <span className="pk-card-go">Profil <ChevronRight size={14} /></span>
       </Link>

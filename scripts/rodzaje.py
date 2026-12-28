@@ -14,7 +14,7 @@ import silnik
 
 ROOT = Path(__file__).resolve().parents[1]
 PRED = ROOT / "lib/analiza/predykcje"
-PORCJA, RODZAJE, ODPADA = 25, ("prognoza", "warunkowa", "mozliwosc", "opis"), ("mozliwosc", "opis")
+PORCJA, RODZAJE, ODPADA = 40, ("prognoza", "warunkowa", "mozliwosc", "opis"), ("mozliwosc", "opis")
 KONTROLA = 150  # tyle tez uznanych za prognozy dostaje drugi głos, żeby zmierzyć przeoczenia
 
 
@@ -52,6 +52,7 @@ def main():
         (PRED / "rodzaje.json").write_text(json.dumps(wynik, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
         print("ocenione", len(g1), "z", len(tezy), "odrzucone", len(wynik), Counter(tezy[k]["outcome"] for k in wynik)); return
     ids = sorted(tezy); random.Random(28).shuffle(ids)
+    ids.sort(key=lambda k: tezy[k]["outcome"] == "otwarta")  # najpierw tezy, które już są w wyniku; oceniający tego nie wie
     if a.runda == 2 and not a.probka:
         g1 = g(1); zle = [k for k in ids if k in g1 and g1[k]["rodzaj"] in ODPADA]
         ids = zle + [k for k in ids if k in g1 and k not in zle][:KONTROLA]; random.Random(29).shuffle(ids)

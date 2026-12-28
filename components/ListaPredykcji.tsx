@@ -10,7 +10,7 @@ import { norm } from "@/lib/tekst";
 import { outcomeInfo, rankInfo, ranks, type Outcome, type Rank } from "@/lib/wyniki";
 
 export interface Item {
-  id: string; title: string; outcome: Outcome; n: number;
+  id: string; title: string; outcome: Outcome; kind: "prognoza" | "warunkowa" | "mozliwosc" | "opis"; n: number;
   first: string | null; last: string | null; kinds: ("article" | "video" | "book")[]; chapter?: string; domain?: string; rank?: Rank;
 }
 const PAGE = 25;
@@ -26,6 +26,7 @@ const d = (iso: string | null) =>
 export default function ListaPredykcji({ items, domains = {} }: { items: Item[]; domains?: Record<string, string> }) {
   const router = useRouter(), path = usePathname(), params = useSearchParams();
   const wynik = params.get("wynik") ?? "wszystkie";
+  const rodzaj = params.get("rodzaj") ?? "prognozy";
   const dziedzina = params.get("dziedzina") ?? "";
   const okres = zakres(params.get("okres") ?? "") ? params.get("okres")! : "";
   const ranga = ranks.find(r => rankInfo[r].key === params.get("ranga"));
@@ -54,13 +55,13 @@ export default function ListaPredykcji({ items, domains = {} }: { items: Item[];
   const list = useMemo(() => {
     const z = zakres(okres);
     const nq = norm(q.trim());
-    const f = items.filter(i => (wynik === "wszystkie" || i.outcome === wynik) && (!dziedzina || i.domain === dziedzina) && (ranga == null || i.rank === ranga) && (!z || wZakresie(rok(i), z))
+    const f = items.filter(i => (wynik === "wszystkie" || i.outcome === wynik) && (rodzaj === "wszystkie" || (rodzaj === "mozliwosci" ? i.kind === "mozliwosc" || i.kind === "opis" : i.kind === "prognoza" || i.kind === "warunkowa")) && (!dziedzina || i.domain === dziedzina) && (ranga == null || i.rank === ranga) && (!z || wZakresie(rok(i), z))
       && (!nq || norm(i.title).includes(nq)));
     const dir = sort.endsWith("rosnaco") ? 1 : -1;
     const byDate = (i: Item) => i.last ?? i.first ?? "";
     f.sort((a, b) => byDate(a).localeCompare(byDate(b)) * dir);
     return f;
-  }, [items, wynik, dziedzina, okres, ranga, sort, q]);
+  }, [items, wynik, rodzaj, dziedzina, okres, ranga, sort, q]);
 
   return (
     <div className="pk-list" id="predykcje">
@@ -72,6 +73,13 @@ export default function ListaPredykcji({ items, domains = {} }: { items: Item[];
           </button>
         ))}
       </div>
+      <label className="pk-select">Rodzaj:
+        <select value={rodzaj} onChange={e => set("rodzaj", e.target.value, "prognozy")}>
+          <option value="prognozy">Prognozy i warunkowe</option>
+          <option value="mozliwosci">Możliwości i opisy</option>
+          <option value="wszystkie">Wszystkie wpisy</option>
+        </select>
+      </label>
       {dziedzina && (
         <p className="pk-active-filter">Dziedzina: <b>{domains[dziedzina] ?? dziedzina}</b>
           <button onClick={() => set("dziedzina", "", "")} aria-label="Usuń filtr dziedziny">× wyczyść</button></p>
@@ -114,6 +122,7 @@ export default function ListaPredykcji({ items, domains = {} }: { items: Item[];
                   <span>{i.first === i.last || !i.last ? d(i.first) : `${d(i.first)} – ${d(i.last)}`}</span>
                   <span>{i.n} {i.n === 1 ? "wypowiedź" : i.n < 5 ? "wypowiedzi" : "wypowiedzi"}</span>
                   <span>{i.kinds.map(k => k === "video" ? "wideo" : k === "book" ? "książka" : "artykuł").join(" + ")}</span>
+                  {i.kind !== "prognoza" && <span>{i.kind === "warunkowa" ? "warunkowa" : i.kind === "mozliwosc" ? "możliwość" : "opis"}</span>}
                   {i.rank != null && i.rank !== 1 && <span>{rankInfo[i.rank].label}</span>}
                   {i.chapter && <span>{i.chapter}</span>}
                 </span>

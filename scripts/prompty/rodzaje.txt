@@ -7,6 +7,7 @@ Dla KAŻDEGO wpisu podaj:
   „opis” wybierz tylko wtedy, gdy umiesz wskazać, że zjawisko już trwało w dniu DATA (słowa autora albo powszechnie znany fakt sprzed tego dnia) i autor nie zapowiada zmiany, nasilenia ani przetrwania próby, albo gdy to cudza teza lub ogólna prawidłowość.
   „mozliwosc” tylko wtedy, gdy autor nigdzie nie mówi, że to nastąpi lub jest prawdopodobne.
   To, że teza jest oczywista, zbyt ogólna albo łatwa, NIE czyni jej opisem. W razie wątpliwości „prognoza”.
+  Uwaga na streszczenia w artykułach: gdy redakcja pisze „X uważa, że…” albo cytuje rozmówcę, to X jest zwykle ocenianym autorem, więc to jego własna teza. „Cudza” jest dopiero teza, którą autor przytacza za kimś innym i jej nie podziela.
 – "zakres": "ok" albo "zgubiony". „zgubiony”, gdy z otoczenia jasno wynika termin, etap lub warunek, który teza pomija i który mógłby zmienić jej rozliczenie.
 – "powod": jedno zdanie z przytoczonymi słowami; dla prognoza + ok może być puste.
 Oceń każdy wpis sam, nie skryptem ani po słowach kluczowych. Zapisz wynik.json: {"T01": {"rodzaj": "…", "zakres": "…", "powod": "…"}, …} ze wszystkimi kodami.

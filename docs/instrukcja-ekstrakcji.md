@@ -1,5 +1,7 @@
 # Instrukcja wyłowienia wypowiedzi prognostycznych
 
+Stosuj [definicję prognozy](definicja-prognozy.md). Opis trwającego stanu to nie prognoza.
+
 Czytasz **w całości** wskazane transkrypcje (lub artykuły) i zapisujesz **każdą** wypowiedź analityka o przyszłości. Nie pomijamy wypowiedzi mglistych – ich mglistość zostanie oceniona w kryteriach jasności. Lepiej zapisać za dużo niż za mało, ale tylko słowa samego analityka.
 
 ## Co jest wypowiedzią prognostyczną

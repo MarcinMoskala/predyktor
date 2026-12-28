@@ -12,7 +12,6 @@ export interface Wiersz { id: string; name: string; total: Miary; domains: Recor
 
 export const sortowania = {
   przewaga: "Przewaga (pp)",
-  trafnosc: "Odsetek trafionych tez",
   wyjasnienia: "Jakość wyjaśnień (subiektywna)",
   smialosc: "Odsetek śmiałych tez",
   liczba: "Liczba ocenionych tez",
@@ -71,7 +70,6 @@ export function naCentylu(m: Pick<Miary, "score" | "band"> & { exact?: Miary["ex
   return c === 10 ? m.band[0] : c === 90 ? m.band[1] : m.exact ? m.exact[0] - m.exact[1] : m.score;
 }
 const klucze: Record<Exclude<Sortowanie, "nazwisko" | "przewaga">, (m: Miary) => number | null> = {
-  trafnosc: m => (m.score == null ? null : m.exact?.[0] ?? null),
   wyjasnienia: m => m.explain.score,
   smialosc: m => m.bold,
   liczba: m => m.n,

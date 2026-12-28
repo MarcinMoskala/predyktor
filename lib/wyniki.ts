@@ -7,7 +7,7 @@ export const outcomeInfo: Record<Outcome, { label: string; tone: "good" | "bad" 
   "kierunek-zgodny": { label: "Kierunek zgodny", tone: "goodSoft", desc: "Brak ostatecznego rozstrzygnięcia, ale późniejsze zdarzenia i twarde dane wyraźnie pokazują ruch w przewidywaną stronę." },
   "kierunek-niezgodny": { label: "Kierunek niezgodny", tone: "badSoft", desc: "Brak ostatecznego rozstrzygnięcia, ale późniejsze zdarzenia i twarde dane wyraźnie pokazują ruch w przeciwną stronę." },
   "otwarta": { label: "Otwarta", tone: "neutral", desc: "Termin jeszcze nie minął, zdarzenie nie zaszło albo twarde dane nie pokazują wyraźnego kierunku." },
-  "nierozstrzygalna": { label: "Nierozstrzygalna", tone: "muted", desc: "Sformułowanie nie pozwala stwierdzić, czy się spełniło (brak mierzalnego skutku, scenariusz bez wyboru, intencja zamiast zdarzenia)." },
+  "nierozstrzygalna": { label: "Nierozstrzygalna", tone: "muted", desc: "Nie da się sprawdzić, czy teza się spełniła, albo autor nie wskazał, który wariant uważa za najbardziej prawdopodobny." },
 };
 
 /** Ranga tezy: jej miejsce w materiale, w którym padła. `waga` jak WAGA_RANGI w scripts/zbuduj.py. */

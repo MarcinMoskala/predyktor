@@ -12,7 +12,7 @@ import { CENTYL, CENTYLE, czytaj, domyslny, PROG, PROGI, sortowania, uloz, zapis
 import { odmiana } from "@/lib/tekst";
 
 /** Analityk w rankingu: liczby do filtrowania oraz gotowa karta z całego dorobku, zbudowana na serwerze. */
-export interface Osoba extends Wiersz { color: string; avatar: ReactNode; karta: ReactNode; /** dane do liczenia miar w wybranych latach */ os: OsCzasu; /** ocena w toku */ czeka: boolean }
+export interface Osoba extends Wiersz { color: string; avatar: ReactNode; karta: ReactNode; /** dane do liczenia miar w wybranych latach */ os: OsCzasu; /** prognozy, na których wynik czekamy */ otwarte: number; /** ocena w toku */ czeka: boolean }
 interface Props { osoby: Osoba[]; kategorie: { key: string; label: string }[]; /** klucze dziedzin w kolejności z danych osi czasu */ dziedziny: string[]; lata: Okres[]; okresy: Okres[] }
 
 /** Te same osoby z miarami z wybranych lat. */
@@ -159,7 +159,7 @@ function KartaWycinka({ o, m, kategoria, okres }: { o: Osoba; m: Miary; kategori
         {o.avatar}
         <span>
           <strong>{o.name}</strong>
-          <small className="mono">{m.predictions} {odmiana(m.predictions, "predykcja", "predykcje", "predykcji")}{kategoria && " w tej kategorii"}{okres && ` · ${okres.label}`}</small>
+          <small className="mono">{m.n} {odmiana(m.n, "oceniona prognoza", "ocenione prognozy", "ocenionych prognoz")}{kategoria && " w tej kategorii"}{okres && ` · ${okres.label}`}{!kategoria && !okres && o.otwarte > 0 && ` · ${o.otwarte} czeka na wynik`}</small>
         </span>
         <span className="pk-card-go">Zobacz predykcje <ChevronRight size={14} /></span>
       </Link>

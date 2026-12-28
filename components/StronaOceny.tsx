@@ -89,7 +89,7 @@ function Quality({ a }: { a: Subject }) {
       <div className="pk-facts">
         {q.score != null && lo != null && hi != null && (
           <Kafelek tytul="Na ile to pewne" wartosc={`${signed(lo)} do ${signed(hi)}`} jednostka="pp">
-            Prawdziwa przewaga leży w tym zakresie z 90-procentową pewnością. {lo > 0 || hi < 0 ? "Zakres nie obejmuje zera, więc to raczej nie przypadek." : "Zakres obejmuje zero, więc to może być przypadek."}
+            Szanse to nasze szacunki i prawdopodobnie są zbyt ostrożne. Wynik służy przede wszystkim do porównywania analityków; zakres pokazuje niepewność tego porównania.
           </Kafelek>
         )}
         <Kafelek tytul="Ile tez oceniliśmy" wartosc={fmt(q.n)}>
@@ -97,6 +97,12 @@ function Quality({ a }: { a: Subject }) {
         </Kafelek>
         <Kafelek tytul="Tylko jednoznaczne wyniki" wartosc={ho.score == null ? "za mało danych" : signed(ho.score)} jednostka={ho.score == null ? undefined : "pp"}>
           Przewaga w {fmt(ho.n)} tezach, które już na pewno się sprawdziły albo nie. {ho.score != null && ho.ci[0] != null && `Zakres: ${signed(ho.ci[0])} do ${signed(ho.ci[1])}.`}
+        </Kafelek>
+        <Kafelek tytul="Bez oczywistych tez" wartosc={q.nonObvious.score == null ? "za mało danych" : signed(q.nonObvious.score)} jednostka={q.nonObvious.score == null ? undefined : "pp"}>
+          Wynik z {fmt(q.nonObvious.n)} tez z szansą poniżej 80%. {q.nonObvious.ci[0] != null && `Zakres: ${signed(q.nonObvious.ci[0])} do ${signed(q.nonObvious.ci[1])}.`}
+        </Kafelek>
+        <Kafelek tytul="Trafne przyczyny" wartosc={q.causes.share == null ? "za mało danych" : `${q.causes.share}%`}>
+          {q.causes.trafne} trafnych, {q.causes.czesciowo} częściowo trafnych i {q.causes.bledne} błędnych wśród {fmt(q.causes.n)} sprawdzonych tez, w których autor podał przyczynę. Ta ocena nie wpływa na wynik.
         </Kafelek>
         <Kafelek tytul="Główne tezy i zdania mimochodem" wartosc={`${fmt(q.ranks.glowna)} i ${fmt(q.ranks.mimochodem)}`}>
           Główna teza materiału waży 2, uzasadniona 1, a rzucona mimochodem ½.{q.equalScore != null && ` Gdyby wszystkie ważyły tyle samo, wynik wynosiłby ${signed(q.equalScore)} pp.`}
@@ -123,7 +129,7 @@ function Quality({ a }: { a: Subject }) {
             <tr key={o}><td><Badge outcome={o} /></td><td className="r mono">{c[o]}</td><td>{o === "sprawdzona" ? "1 − szansa (zysk tym większy, im mniej oczywista teza)" : o === "chybiona" ? "0 − szansa (strata tym większa, im bardziej oczywista teza)" : o === "kierunek-zgodny" ? "jak sprawdzona, waga ½" : "jak chybiona, waga ½"}</td></tr>
           ))}
           {(["otwarta", "nierozstrzygalna"] as Outcome[]).map(o => (
-            <tr key={o} className="dim"><td><Badge outcome={o} /></td><td className="r mono">{c[o]}</td><td>{o === "nierozstrzygalna" ? "nie wchodzi do wyniku – pokazujemy osobno jako odsetek tez niesprawdzalnych" : "nie wchodzi do wyniku"}</td></tr>
+            <tr key={o} className="dim"><td><Badge outcome={o} /></td><td className="r mono">{c[o]}</td><td>{o === "nierozstrzygalna" ? "nie wchodzi do wyniku; tylko nierozstrzygalne prognozy wliczamy do odsetka niesprawdzalnych" : "nie wchodzi do wyniku"}</td></tr>
           ))}
         </tbody>
       </table>
