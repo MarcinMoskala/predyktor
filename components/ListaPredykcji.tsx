@@ -111,7 +111,7 @@ export default function ListaPredykcji({ items, domains = {} }: { items: Item[];
           </select>
         </label>
       </div>
-      <p className="pk-count mono">{list.length} z {items.length} predykcji</p>
+      <p className="pk-count mono">{list.length} z {items.length} wpisów</p>
       <ul className="pk-rows">
         {list.slice(0, shown).map(i => (
           <li key={i.id} className="pk-row-li" {...dk(celPredykcji(i.id, i.title))}>
