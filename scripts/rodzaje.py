@@ -3,7 +3,8 @@
 
   rodzaje.py glos --runda 1 --model M     pierwszy głos o wszystkich tezach
   rodzaje.py glos --runda 2 --model M     drugi głos: tezy odrzucone w pierwszym i próbka kontrolna
-  rodzaje.py scal                         zapisuje rodzaje.json (odrzucenie wymaga dwóch głosów)
+  rodzaje.py scal                         zapisuje rodzaje.json (odrzucenie wymaga dwóch głosów);
+                                          rodzaje/uzgodnione.json to decyzje spoza rund, z uzasadnieniem
 Przerwaną pracę wznawia to samo polecenie. --probka N i --ids ograniczają zakres (pilotaż: --kat osobny katalog)."""
 import argparse, json, random, sys
 from collections import Counter
@@ -40,7 +41,8 @@ def main():
     ap.add_argument("--ids", nargs="*", default=[]); ap.add_argument("--kat", type=Path, default=PRED / "rodzaje")
     a = ap.parse_args()
     d = json.loads((ROOT / "lib/dane/predyktor.json").read_text(encoding="utf-8")); st = d["statements"]
-    tezy = {p["id"]: p for p in d["predictions"] if p["outcome"] != "nierozstrzygalna"}
+    stare = load(PRED / "rodzaje.json")  # już odrzucone mają w danych wynik „nierozstrzygalna”
+    tezy = {p["id"]: p for p in d["predictions"] if p["outcome"] != "nierozstrzygalna" or p["id"] in stare}
     a.kat.mkdir(parents=True, exist_ok=True)
     g = lambda r: {k: v for k, v in load(a.kat / f"glos-{r}.json").items() if k in tezy and v["teza"] == teza(tezy[k])}
     if a.krok == "scal":
@@ -49,6 +51,7 @@ def main():
             w = g2.get(k)
             if v["rodzaj"] in ODPADA and w and w["rodzaj"] in ODPADA:
                 wynik[k] = {"teza": v["teza"], "rodzaj": w["rodzaj"], "powod": w["powod"] or v["powod"]}
+        wynik.update({k: v for k, v in load(PRED / "rodzaje" / "uzgodnione.json").items() if k in tezy and v["teza"] == teza(tezy[k])})
         (PRED / "rodzaje.json").write_text(json.dumps(wynik, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
         print("ocenione", len(g1), "z", len(tezy), "odrzucone", len(wynik), Counter(tezy[k]["outcome"] for k in wynik)); return
     ids = sorted(tezy); random.Random(28).shuffle(ids)
