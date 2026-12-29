@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { Activity, ArrowUpRight, Menu, Search, X } from "lucide-react";
+import { ArrowUpRight, Menu, Search, X } from "lucide-react";
 import { norm } from "@/lib/tekst";
 import { KomentarzeHost } from "@/components/Komentarze";
 import { WiadomosciLink } from "@/components/Wiadomosci";
@@ -54,7 +54,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
       <header className="pk-top">
         <div className="pk-top-in">
           <Link href="/" className="pk-brand" onClick={() => setOpen(false)}>
-            <span><Activity size={18} strokeWidth={2.5} /></span>Predyktor
+            <span><svg viewBox="1 1 14 14" width="20" height="20" aria-hidden="true"><rect x="3" y="2" width="2" height="12" rx=".3" fill="currentColor" /><circle cx="8" cy="7" r="4" fill="none" stroke="currentColor" strokeWidth="2" /><rect x="7" y="6" width="2" height="2" rx=".5" fill="currentColor" /></svg></span>Predyktor
           </Link>
           <nav className={"pk-nav" + (open ? " open" : "")} aria-label="Główna nawigacja">
             {links.map(l => (
