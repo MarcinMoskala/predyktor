@@ -1,0 +1,17 @@
+[
+ {"id": "czy-rosja-zaatakuje-ukraine", "tytul": "Czy Rosja zaatakuje Ukrainę?", "opis": "Wypowiedzi sprzed 24 lutego 2022 r. o tym, czy Rosja zacznie otwartą, dużą wojnę z Ukrainą.",
+  "od": "2014-03-01", "do": "2022-02-23", "wzor": "Ukrain|Kij[oó]w|Donbas",
+  "pytanie": "Czy Rosja zaatakuje Ukrainę na dużą skalę (otwarta inwazja, a nie walki w Donbasie trwające od 2014 r.)?",
+  "skala": ["nie zaatakuje", "raczej nie", "możliwe, bez wskazania", "raczej zaatakuje", "zaatakuje"],
+  "zdarzenia": [["2014-03-18", "Rosja anektuje Krym"], ["2015-02-12", "Drugie porozumienie mińskie"], ["2021-04-22", "Rosja ogłasza wycofanie wojsk po wiosennej koncentracji"], ["2021-12-17", "Rosja publikuje żądania wobec NATO"], ["2022-02-24", "Rosja rozpoczyna pełnoskalową inwazję"]]},
+ {"id": "jak-skonczy-sie-wojna-w-ukrainie", "tytul": "Jak skończy się wojna w Ukrainie?", "opis": "Wypowiedzi od 24 lutego 2022 r. o wyniku wojny: kto osiągnie swoje cele i czym się ona zakończy.",
+  "od": "2022-02-24", "do": null, "wzor": "Ukrain|Kij[oó]w|Donbas|Krym",
+  "pytanie": "Jak skończy się wojna Rosji z Ukrainą: kto osiągnie swoje cele albo jaki będzie jej wynik? (Nie pojedyncze bitwy, dostawy broni ani termin końca bez wskazania wyniku.)",
+  "skala": ["Rosja wygra", "lepiej wyjdzie Rosja", "pat, rozejm lub zamrożenie", "lepiej wyjdzie Ukraina", "Ukraina wygra"],
+  "zdarzenia": [["2022-02-24", "Rosja rozpoczyna pełnoskalową inwazję"], ["2022-04-02", "Rosja wycofuje się spod Kijowa"], ["2022-11-11", "Ukraina odzyskuje Chersoń"], ["2023-06-04", "Początek ukraińskiej kontrofensywy na południu"], ["2024-08-06", "Ukraina wkracza do obwodu kurskiego"], ["2025-01-20", "Donald Trump ponownie obejmuje urząd"]]},
+ {"id": "czym-skonczy-sie-starcie-usa-z-iranem", "tytul": "Czym skończy się starcie USA z Iranem?", "opis": "Wypowiedzi od czerwca 2025 r. o tym, kto wyjdzie zwycięsko ze starcia Stanów Zjednoczonych i Izraela z Iranem i czy wojna się przeciągnie.",
+  "od": "2025-06-01", "do": null, "wzor": "Iran|Ormuz|ajatol|Teheran",
+  "pytanie": "Czym skończy się starcie USA (i Izraela) z Iranem: kto wyjdzie z niego zwycięsko i czy wojna się przeciągnie? (Samo zdanie, że władze Iranu przetrwają, że Iran nie zgodzi się na układ albo że będą kolejne naloty, to pozycja 2, chyba że autor uznaje to za porażkę lub zwycięstwo którejś strony. Pozycje 0 i 1 tylko wtedy, gdy autor mówi o porażce USA albo o przeciąganiu się wojny z ich szkodą.)",
+  "skala": ["porażka USA", "USA ugrzęzną lub nie osiągną celów", "rozejm bez rozstrzygnięcia", "przewaga USA", "zwycięstwo USA"],
+  "zdarzenia": [["2025-06-22", "USA bombardują irańskie zakłady jądrowe"], ["2026-02-28", "USA i Izrael rozpoczynają wojnę z Iranem"], ["2026-06-17", "USA i Iran podpisują memorandum o końcu wojny"], ["2026-07-08", "Załamuje się zawieszenie broni"]]}
+]

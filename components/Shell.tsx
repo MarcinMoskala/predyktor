@@ -13,6 +13,7 @@ export interface IndexEntry { t: string; m: string; h: string }
 
 const links = [
   { href: "/", label: "Ranking" },
+  { href: "/ewolucja", label: "Ewolucja poglądów" },
   { href: "/metodologia", label: "Metodologia" },
   { href: "/wspoltworz", label: "Współtwórz" },
 ];

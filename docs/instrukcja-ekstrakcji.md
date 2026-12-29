@@ -12,7 +12,7 @@ Zdanie lub krótki fragment, w którym analityk **twierdzi coś o przyszłym sta
 - ostrzeżenia z ukrytą prognozą: „jeżeli nic nie zrobimy, za 10 lat będzie wojna”,
 - prognozy warunkowe („jeśli X, to Y”) – oznacz `type: "warunkowa"`.
 
-**Nie zapisuj:** opisów teraźniejszości i przeszłości, postulatów („Polska powinna…”) bez przewidywania, pytań retorycznych bez odpowiedzi, słów prowadzącego/innych gości, cytowania cudzych prognoz bez przyjęcia ich za swoje.
+**Nie zapisuj:** opisów teraźniejszości i przeszłości, postulatów („Polska powinna…”) bez przewidywania, pytań retorycznych bez odpowiedzi, słów prowadzącego/innych gości, cytowania cudzych prognoz bez przyjęcia ich za swoje, ironii, żartów i przedrzeźniania cudzego toku myślenia wziętych dosłownie.
 
 W transkrypcjach wideo brak podziału na mówców. Ustal z kontekstu, kto mówi (pytania prowadzącego, odpowiedzi gościa, zwroty do rozmówcy). Jeśli w debacie jest kilku gości i nie masz pewności – pomiń wypowiedź lub ustaw `speaker: "prawdopodobnie"`.
 

@@ -601,6 +601,8 @@
 
 /* Ocena, której nie rozliczają fakty */
 .pk-subiektywna { align-self: flex-start; background: #f6ead4; color: #7a5420; font-weight: 600; letter-spacing: 0; white-space: nowrap; }
+.pk-tile-etykieta { display: flex; align-items: center; gap: 8px; padding-right: 22px; white-space: nowrap; }
+.pk-tile-etykieta .pk-subiektywna { text-transform: none; align-self: center; margin-block: -3px; }
 h1 .pk-subiektywna { display: inline-block; vertical-align: middle; font-size: 13px; padding: 4px 10px; }
 .pk-uwaga { margin: 0 0 14px; font-size: 14px; color: #3a4f56; }
 
@@ -636,3 +638,65 @@ h1 .pk-subiektywna { display: inline-block; vertical-align: middle; font-size: 1
   .pk-lata-pasek { flex-direction: column; align-items: flex-start; }
 }
 @media (max-width: 760px) { .pk-rank-kto { flex-wrap: wrap; } }
+
+/* Ewolucja poglądów: wykres stanowisk w czasie i etapy z cytatami. */
+.pk-ew-sprawy { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+.pk-ew-sprawa { display: flex; flex-direction: column; gap: 10px; padding: 20px; }
+.pk-ew-sprawa:hover { background: #f8fbfb; }
+.pk-ew-sprawa strong { font-size: 19px; letter-spacing: -0.02em; line-height: 1.3; }
+.pk-ew-sprawa p { color: var(--muted); font-size: 14.5px; line-height: 1.5; flex: 1; }
+.pk-ew-sprawa small { color: var(--muted); font-size: 12px; }
+.pk-ew-linki { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 12px; }
+.pk-ew-linki a { display: block; height: 100%; padding: 14px 16px; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+.pk-ew-linki a:hover { border-color: var(--teal); }
+.pk-ew-linki strong { display: block; font-size: 15px; margin-bottom: 4px; }
+.pk-ew-linki span { font-size: 13.5px; line-height: 1.45; color: var(--muted); }
+.pk-ew-kto { display: flex; gap: 4px; }
+.pk-ew-wybor { display: flex; flex-wrap: wrap; gap: 6px; margin: 18px 0; }
+.pk-ew-wybor button { display: inline-flex; align-items: center; gap: 7px; min-height: 34px; padding: 0 11px; border: 1px solid var(--line); border-radius: 17px; background: #fff; color: var(--muted); font: inherit; font-size: 13.5px; cursor: pointer; }
+.pk-ew-wybor i { width: 9px; height: 9px; border-radius: 50%; opacity: .35; }
+.pk-ew-wybor button[aria-pressed="true"] { color: var(--ink); border-color: var(--teal); background: #eef6f5; font-weight: 600; }
+.pk-ew-wybor button[aria-pressed="true"] i { opacity: 1; }
+.pk-ew-wybor small { font-size: 11px; color: var(--muted); font-weight: 400; }
+.pk-ew-wykres { display: grid; grid-template-columns: 148px minmax(0, 1fr); background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 26px 18px 14px 16px; margin: 0 0 18px; }
+.pk-ew-osie { padding-top: 12px; }
+.pk-ew-osie span { display: flex; align-items: center; font-size: 12px; line-height: 1.25; color: var(--muted); padding-right: 10px; }
+.pk-ew-pole { position: relative; }
+.pk-ew-pole svg { display: block; width: 100%; }
+.pk-ew-pole line { vector-effect: non-scaling-stroke; }
+.pk-ew-pole .siatka { stroke: #e6eded; }
+.pk-ew-pole .rok { stroke: #9db0b2; }
+.pk-ew-pole .zdarzenie { stroke: #b98a3c; stroke-dasharray: 3 3; }
+.pk-ew-punkt { position: absolute; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; opacity: .72; border: 1px solid #fff; }
+.pk-ew-punkt:hover, .pk-ew-punkt:focus-visible { opacity: 1; transform: scale(1.5); z-index: 2; }
+.pk-ew-rok { position: absolute; bottom: 0; transform: translateX(-50%); font-size: 11px; color: var(--muted); }
+.pk-ew-nr { position: absolute; top: -12px; transform: translateX(-50%); min-width: 18px; text-align: center; font-size: 11px; line-height: 18px; border-radius: 9px; background: #f6ead4; color: #7a5420; }
+.pk-ew-wykres figcaption { grid-column: 1 / -1; margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+.pk-ew-wykres ol { display: flex; flex-wrap: wrap; gap: 4px 26px; padding-left: 18px; margin: 0; font-size: 12.5px; color: #3a4f56; }
+.pk-ew-wykres li::marker { color: #7a5420; font-weight: 600; }
+.pk-ew-wykres li span { color: var(--muted); font-size: 11.5px; }
+.pk-ew-drogi { display: grid; gap: 16px; align-items: start; }
+.pk-ew-drogi.obok { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.pk-ew-skrot { padding: 16px 20px 0; font-size: 15.5px; line-height: 1.5; font-weight: 550; }
+.pk-ew-etapy { list-style: none; margin: 0; padding: 14px 20px 6px; display: grid; gap: 14px; }
+.pk-ew-etap { border-left: 3px solid; padding-left: 14px; }
+.pk-ew-etap > small { color: var(--muted); font-size: 11.5px; }
+.pk-ew-etap h3 { font-size: 16px; letter-spacing: -0.02em; margin: 2px 0 4px; }
+.pk-ew-etap > p { font-size: 14.5px; line-height: 1.5; color: #3a4f56; }
+.pk-ew-etap blockquote { margin: 9px 0 0; padding: 9px 12px; background: #f4f8f8; border-radius: 8px; font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+.pk-ew-etap blockquote::before, .pk-ew-etap blockquote::after { content: none; }
+.pk-ew-droga cite { display: block; margin-top: 4px; font-style: normal; font-size: 12px; color: var(--muted); }
+.pk-ew-droga cite a { color: var(--teal); }
+.pk-ew-zdarzenie { margin: 0 0 12px; padding: 6px 10px; border-radius: 7px; background: #fbf4e6; color: #7a5420; font-size: 13px; }
+.pk-ew-droga > .pk-ew-zdarzenie { margin: 8px 20px; }
+.pk-ew-zdarzenie span { font-size: 11.5px; }
+.pk-ew-wszystkie { border-top: 1px solid var(--line); margin-top: 10px; padding: 0 20px; }
+.pk-ew-wszystkie summary { cursor: pointer; padding: 13px 0; font-weight: 600; font-size: 14px; color: var(--teal); }
+.pk-ew-wszystkie ul { list-style: none; margin: 0; padding: 0 0 14px; }
+.pk-ew-wszystkie li { padding: 9px 0; border-top: 1px solid #eef2f2; font-size: 14px; line-height: 1.5; scroll-margin-top: 80px; }
+.pk-ew-wszystkie li:target { background: #fff8e6; }
+@media (max-width: 860px) {
+  .pk-ew-drogi.obok { grid-template-columns: minmax(0, 1fr); }
+  .pk-ew-wykres { grid-template-columns: 84px minmax(0, 1fr); padding-inline: 10px; }
+  .pk-ew-osie span { font-size: 11px; padding-right: 6px; }
+}

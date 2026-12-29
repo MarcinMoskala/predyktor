@@ -48,7 +48,7 @@ export function SnapshotDate() {
 /** Analityk, książka albo źródło – wszystko, co ma nazwę i miary. */
 type Rated = { name: string; pending?: number; metrics: Metrics };
 /** Przy ocenach, których nie da się rozliczyć faktami. */
-export const Subiektywna = () => <span className="pk-chip pk-subiektywna">ocena subiektywna</span>;
+export const Subiektywna = () => <span className="pk-chip pk-subiektywna">Subiektywna</span>;
 /** Znaczek przy analityku, którego tezy są jeszcze w trakcie oceny. */
 export const Czesciowy = ({ a }: { a: { pending: number } }) => a.pending > 0 ? <span className="pk-chip tone-neutral">wynik częściowy</span> : null;
 
@@ -78,8 +78,7 @@ export function MetricTile({ a, k, compact = false, base = "/analitycy/" + a.id,
   return (
     <div className="pk-tile-wrap" {...dk(cel)}>
     <Link href={`${base}/${metricSlug[k]}`} className={"pk-tile" + (v == null ? " is-null" : "")}>
-      <span className="pk-tile-label">{info.label}</span>
-      {info.subjective && <Subiektywna />}
+      <span className="pk-tile-label pk-tile-etykieta">{info.label}{info.subjective && <Subiektywna />}</span>
       {v == null ? (
         <>
           <strong className="pk-tile-null">za mało danych</strong>

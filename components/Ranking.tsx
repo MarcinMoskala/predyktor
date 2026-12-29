@@ -186,8 +186,7 @@ function Kafelek({ label, liczba, opis, cel, subiektywna }: { label: string; sub
   return (
     <div className="pk-tile-wrap">
       <div className="pk-tile pk-tile-stat">
-        <span className="pk-tile-label">{label}</span>
-        {subiektywna && <span className="pk-chip pk-subiektywna">ocena subiektywna</span>}
+        <span className="pk-tile-label pk-tile-etykieta">{label}{subiektywna && <span className="pk-chip pk-subiektywna">Subiektywna</span>}</span>
         {liczba == null ? <strong className="pk-tile-null">za mało danych</strong> : (
           <>
             {liczba}

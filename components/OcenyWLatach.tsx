@@ -64,7 +64,7 @@ function Panel({ w, punkty, color }: { w: Wykres; punkty: Punkt[]; color: string
   const co = Math.ceil(punkty.length / 7); // podpisy co drugi albo trzeci rok, gdy lat jest dużo; ostatni zawsze
   return (
     <figure className="pk-lata-panel">
-      <figcaption><b>{w.tytul}</b>{w.subiektywna && <span className="pk-chip pk-subiektywna">ocena subiektywna</span>}<small>{w.opis}</small></figcaption>
+      <figcaption><b>{w.tytul}</b>{w.subiektywna && <span className="pk-chip pk-subiektywna">Subiektywna</span>}<small>{w.opis}</small></figcaption>
       <div className="pk-lata-wykres">
         {w.kreski.map(k => <span key={k} className={"pk-lata-kreska" + (k === 0 ? " zero" : "")} style={{ bottom: y(k) + "%" }}><i className="mono">{w.min < 0 ? signed(k) : k}</i></span>)}
         <div className="pk-lata-kolumny">
