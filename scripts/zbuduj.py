@@ -450,6 +450,8 @@ def build():
     # --- 2. wypowiedzi z pełnej lektury ---
     obce = load_json(AN / "predykcje" / "nie-ten-mowca.json", {})  # słowa kogoś innego albo niepewny mówca: nie należą do analityka
     obce |= load_json(AN / "predykcje" / "nie-prognoza.json", {})  # opis stanu, cudze zamiary albo rada: autor niczego nie zapowiada
+    for sid in obce.keys() & statements.keys():  # karty v1 są już wczytane, a wycofanie dotyczy także ich
+        del statements[sid]
     grouped = {sid for p in PEOPLE for pr in (load_json(AN / "predykcje" / f"{p['id']}.json") or {"predictions": []})["predictions"]
                for sid in pr["statementIds"]} | {sid for d in book_preds.values() for pr in d["predictions"] for sid in pr["statementIds"]}
     for p in PEOPLE:
@@ -527,7 +529,8 @@ def build():
             predictions.append(pr)
             used.update(ids)
     for pid, pr in legacy_outcome.items():
-        if not any(s in used for s in pr["statementIds"]):
+        pr["statementIds"] = [s for s in pr["statementIds"] if s in statements]
+        if pr["statementIds"] and not any(s in used for s in pr["statementIds"]):
             predictions.append(pr)
             used.update(pr["statementIds"])
     # wypowiedzi bez przypisanej predykcji – każda staje się osobną predykcją (wynik nieoceniony)

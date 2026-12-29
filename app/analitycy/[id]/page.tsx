@@ -2,6 +2,8 @@ import { Komentuj } from "@/components/Komentarze";
 import { notFound } from "next/navigation";
 import OcenyWLatach from "@/components/OcenyWLatach";
 import { lata, licz, okresyZEtykiet, zakres, type Okres } from "@/lib/okresy";
+import Link from "next/link";
+import { sprawyOsoby } from "@/lib/ewolucja";
 import { analyst, analysts, analystSubject, outletsOf, palette, periods } from "@/lib/dane";
 import { Avatar, Crumbs, Czesciowy, MetricTile, metricKeys, SnapshotDate } from "@/components/Widok";
 import CoAnalizujemy from "@/components/CoAnalizujemy";
@@ -19,7 +21,7 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function Page({ params }: Props) {
   const a = analyst((await params).id) ?? notFound();
-  const own = outletsOf(a.id);
+  const own = outletsOf(a.id), ewolucje = sprawyOsoby(a.id);
   const wLatach = (o: Okres[]) => o.map(x => ({ ...x, m: licz(a.timeline, zakres(x.key)!) }));
   const zData = lata([a.timeline]);
   const kolejne = zData.length ? Array.from({ length: zData.at(-1)! - zData[0] + 1 }, (_, i) => String(zData[0] + i)) : []; // także lata bez tez, żeby oś była równa
@@ -45,6 +47,15 @@ export default async function Page({ params }: Props) {
           <div className="pk-h-row"><h2 className="pk-h2">Oceny w kolejnych latach</h2><Komentuj cel={celLat} ikona /></div>
           <OcenyWLatach lata={wLatach(kolejne.map(r => ({ key: r, label: r })))} okresy={wLatach(okresyZEtykiet(periods))} color={palette[a.id].color} />
         </section>
+      )}
+
+      {ewolucje.length > 0 && (
+        <>
+          <h2 className="pk-h2">Jak zmieniało się zdanie</h2>
+          <ul className="pk-ew-linki">{ewolucje.map(s => (
+            <li key={s.id}><Link href={`/ewolucja/${s.id}?osoby=${a.id}`}><strong>{s.title}</strong><span>{s.people.find(p => p.person === a.id)!.summary}</span></Link></li>
+          ))}</ul>
+        </>
       )}
 
       <CoAnalizujemy a={a} />
