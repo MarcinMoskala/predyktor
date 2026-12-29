@@ -72,32 +72,6 @@ export function metricMissing(a: Rated, key: MetricKey): string {
 /** Przedział niepewności oceny trafności (90%) jako tekst. */
 export const ciLabel = (a: Rated) => ciTekst(a.metrics.quality.ci);
 
-/** Odsetek trafionych tez: sama trafność, bez odniesienia do tego, czego można było oczekiwać. Stoi w rankingu obok przewagi. */
-export function TrafioneTile({ a }: { a: Rated & { id: string } }) {
-  const q = a.metrics.quality, color = palette[a.id]?.color ?? "#385d9a";
-  return (
-    <div className="pk-tile-wrap">
-      <Link href={`/analitycy/${a.id}/${metricSlug.jakosc}`} className={"pk-tile" + (q.score == null ? " is-null" : "")}>
-        <span className="pk-tile-label">Trafione tezy</span>
-        {q.score == null ? (
-          <>
-            <strong className="pk-tile-null">za mało danych</strong>
-            <Meter value={null} color={color} />
-          </>
-        ) : (
-          <>
-            <strong className="pk-tile-value"><span className="mono">{fmt(q.hitRate!)}</span><em>%</em></strong>
-            <Meter value={q.hitRate} color={color} />
-            <small className="pk-tile-note mono">z {q.n} ocenionych tez · oczekiwano {q.expectedRate}%</small>
-          </>
-        )}
-        <span className="pk-tile-q">Jaka część tez się sprawdziła? Te same wagi co w przewadze: ważniejsze tezy liczą się mocniej.</span>
-        <span className="pk-tile-more">Szczegóły oceny <ChevronRight size={13} /></span>
-      </Link>
-    </div>
-  );
-}
-
 export function MetricTile({ a, k, compact = false, base = "/analitycy/" + a.id, person = a.id }: { a: Rated & { id: string }; k: MetricKey; compact?: boolean; base?: string; person?: string }) {
   const info = metricInfo[k], v = metricValue(a, k), color = palette[person]?.color ?? "#385d9a";
   const cel = { label: `${info.label} – ${a.name}`, entity: { type: "metric", key: `${a.id}/${metricSlug[k]}`, parentKey: person }, path: "scripts/zbuduj.py", kind: "dispute" as const };

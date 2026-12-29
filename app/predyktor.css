@@ -48,7 +48,6 @@
 .pk-card-go { margin-left: auto; display: inline-flex; align-items: center; color: var(--teal); font-weight: 600; font-size: 13px; }
 
 .pk-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.pk-tiles.pk-tiles-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .pk-card .pk-tile-wrap + .pk-tile-wrap { border-left: 1px solid var(--line); }
 .pk-page > .pk-tiles { gap: 14px; }
 .pk-page > .pk-tiles .pk-tile { border: 1px solid var(--line); border-radius: 12px; background: #fff; }
@@ -238,14 +237,8 @@
 .pk-ts { background: #eef3f3; padding: 2px 7px; border-radius: 6px; }
 .pk-tick { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; flex-shrink: 0; margin-top: 1px; }
 
-/* Cztery kafelki w karcie rankingu: na średnim ekranie po dwa w rzędzie. */
-@media (max-width: 1000px) {
-  .pk-tiles.pk-tiles-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .pk-card .pk-tiles-4 .pk-tile-wrap:nth-child(3) { border-left: 0; }
-  .pk-card .pk-tiles-4 .pk-tile-wrap:nth-child(n+3) { border-top: 1px solid var(--line); }
-}
 @media (max-width: 860px) {
-  .pk-tiles, .pk-tiles.pk-tiles-4 { grid-template-columns: 1fr; }
+  .pk-tiles { grid-template-columns: 1fr; }
   .pk-card .pk-tile-wrap + .pk-tile-wrap { border-left: 0; border-top: 1px solid var(--line); }
   .pk-grid2, .pk-two { grid-template-columns: 1fr; }
   .pk-legend { grid-template-columns: 1fr 1fr; }
