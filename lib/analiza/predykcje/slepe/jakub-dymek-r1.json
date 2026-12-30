@@ -1,0 +1,105 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-30",
+ "kontrola": [],
+ "oceny": {
+  "jakub-dymek-r1-reforma-sadownictwa-pis-bez-konca": {
+   "person": "jakub-dymek",
+   "thesis": "Reforma sądownictwa prowadzona przez PiS i spór wokół niej nie zakończą się w przewidywalnym czasie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2022 r. zlikwidowano Izbę Dyscyplinarną i zastąpiono ją nową izbą, a PiS wciąż zapowiadał kolejny etap zmian w strukturze sądów, którego do utraty władzy w 2023 r. nie przeprowadził. Spór o skutki reformy trwał jeszcze pod koniec 2026 r.: 30 listopada prezydent zawetował ustawę o statusie sędziów powołanych po zmianach.",
+   "outcomeDate": "2023",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Koniec Izby Dyscyplinarnej. Weszła w życie nowelizacja ustawy o Sądzie Najwyższym",
+     "url": "https://forsal.pl/gospodarka/prawo/artykuly/8492533,koniec-izby-dyscyplinarnej-weszla-w-zycie-nowelizacja-ustawy-o-sadzie-najwyzszym.html"
+    },
+    {
+     "title": "Kaczyński zapowiedział powrót do reformy sądów. Ziobro: Projekt od pięciu lat czeka na zgodę polityczną",
+     "url": "https://www.wprost.pl/10844458"
+    },
+    {
+     "title": "Poland's president vetoes government bill to resolve status of illegitimately appointed judges",
+     "url": "https://notesfrompoland.com/2026/12/01/polands-president-vetoes-government-bill-to-resolve-status-of-illegitimately-appointed-judges/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2020 r. obowiązywała świeżo przyjęta tzw. ustawa kagańcowa, trwał ostry konflikt z częścią sędziów i instytucjami UE, a PiS miał przed sobą kolejne lata rządów. Szybkie zakończenie sporu wydawało się bardzo mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "15 lipca 2022 r. weszła w życie nowelizacja likwidująca Izbę Dyscyplinarną SN i tworząca Izbę Odpowiedzialności Zawodowej.",
+      "data": "2022-07-15",
+      "url": "https://forsal.pl/gospodarka/prawo/artykuly/8492533,koniec-izby-dyscyplinarnej-weszla-w-zycie-nowelizacja-ustawy-o-sadzie-najwyzszym.html",
+      "title": "Koniec Izby Dyscyplinarnej. Weszła w życie nowelizacja ustawy o Sądzie Najwyższym"
+     },
+     {
+      "fakt": "We wrześniu 2022 r. Kaczyński zapowiadał skierowanie do Sejmu dalszej reformy struktury sądów, a Ziobro mówił, że projekt od pięciu lat czeka na zgodę polityczną.",
+      "data": "2022-09-05",
+      "url": "https://www.wprost.pl/10844458",
+      "title": "Kaczyński zapowiedział powrót do reformy sądów. Ziobro: Projekt od pięciu lat czeka na zgodę polityczną"
+     },
+     {
+      "fakt": "30 listopada 2026 r. prezydent Nawrocki zawetował rządową ustawę regulującą status około 3 tys. sędziów powołanych po reformie KRS.",
+      "data": "2026-11-30",
+      "url": "https://notesfrompoland.com/2026/12/01/polands-president-vetoes-government-bill-to-resolve-status-of-illegitimately-appointed-judges/",
+      "title": "Poland's president vetoes government bill to resolve status of illegitimately appointed judges"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na upór PiS i grę na zmęczenie przeciwników; PiS rzeczywiście zapowiadał dalsze zmiany, ale przeciąganie sporu wynikało też z nacisków UE, a później z wet prezydenckich wobec prób odwrócenia reformy."
+    }
+   }
+  },
+  "jakub-dymek-r1-kryzys-gospodarczy-w-polsce-po-pandemii": {
+   "person": "jakub-dymek",
+   "thesis": "Nadchodzi kryzys gospodarczy, a w najłagodniejszym scenariuszu spowolnienie i gorsza koniunktura.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2020 r. polskie PKB spadło (wstępnie o 2,8%, dane potem skorygowano na łagodniejsze), co było pierwszym rocznym spadkiem od początku lat 90. Po odbiciu w 2021 r. przyszło kolejne ostre hamowanie: w 2023 r. gospodarka urosła tylko o 0,1%.",
+   "outcomeDate": "2021-01-29",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Pierwszy spadek polskiego PKB od lat 90. Premier: recesja łagodniejsza od prognoz",
+     "url": "https://www.money.pl/gospodarka/pierwszy-spadek-polskiego-pkb-od-lat-90-premier-recesja-lagodniejsza-od-prognoz-6602439303236480a.html"
+    },
+    {
+     "title": "Informacja GUS w sprawie skorygowanego szacunku PKB za 2023 rok",
+     "url": "https://stat.gov.pl/obszary-tematyczne/rachunki-narodowe/roczne-rachunki-narodowe/informacja-glownego-urzedu-statystycznego-w-sprawie-skorygowanego-szacunku-produktu-krajowego-brutto-za-2023-rok,9,10.html"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lipcu 2020 r. trwał już szok pandemiczny po wiosennym lockdownie, a krajowe i międzynarodowe prognozy powszechnie zakładały spadek PKB Polski w 2020 r. Gorsza koniunktura była oczekiwana niemal przez wszystkich.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według wstępnego szacunku GUS PKB Polski spadł w 2020 r. o 2,8%, pierwszy raz od lat 90.",
+      "data": "2021-01-29",
+      "url": "https://www.money.pl/gospodarka/pierwszy-spadek-polskiego-pkb-od-lat-90-premier-recesja-lagodniejsza-od-prognoz-6602439303236480a.html",
+      "title": "Pierwszy spadek polskiego PKB od lat 90. Premier: recesja łagodniejsza od prognoz"
+     },
+     {
+      "fakt": "Według skorygowanego szacunku GUS realne PKB wzrosło w 2023 r. tylko o 0,1%.",
+      "data": "2024",
+      "url": "https://stat.gov.pl/obszary-tematyczne/rachunki-narodowe/roczne-rachunki-narodowe/informacja-glownego-urzedu-statystycznego-w-sprawie-skorygowanego-szacunku-produktu-krajowego-brutto-za-2023-rok,9,10.html",
+      "title": "Informacja GUS w sprawie skorygowanego szacunku PKB za 2023 rok"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

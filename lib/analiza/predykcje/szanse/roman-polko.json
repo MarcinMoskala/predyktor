@@ -300,17 +300,17 @@
   ]
  },
  "pos-polsce-nie-grozi-wojna-filmowa": {
-  "thesis": "Polsce nie grozi konwencjonalna wojna znana z filmów, natomiast możliwe są działania hybrydowe, terrorystyczne i uderzenia w infrastrukturę krytyczną.",
+  "thesis": "Polsce nie grozi w najbliższym czasie klasyczna wojna z Rosją czy Białorusią (kolumny czołgów); konflikt będzie się toczył metodami hybrydowymi: w cyberprzestrzeni i sferze informacji, przez dywersję i możliwe uderzenia w infrastrukturę krytyczną.",
   "rundy": [
    {
-    "prior": 0.93,
+    "prior": 0.97,
     "priorConfidence": "wysoka",
-    "priorContext": "W drugą rocznicę inwazji mówiono o ryzyku rosyjskiego zagrożenia dla NATO w perspektywie lat. W Europie notowano akty sabotażu i cyberataki."
+    "priorContext": "Na początku listopada 2021 r. trwał kryzys na granicy polsko-białoruskiej, głośno było o cyberatakach i dezinformacji, a Zachód zwracał uwagę na koncentrację wojsk rosyjskich w pobliżu Ukrainy. Otwartej inwazji na Polskę, członka NATO, powszechnie nie uważano za realny scenariusz na najbliższy czas."
    },
    {
     "prior": 0.97,
     "priorConfidence": "wysoka",
-    "priorContext": "W lutym 2024 r. trwała wojna na Ukrainie i dyskutowano o zagrożeniu dla flanki NATO. W Europie notowano przypadki sabotażu, cyberataków i presji na granicach."
+    "priorContext": "Na początku listopada 2021 trwał kryzys migracyjny na granicy z Białorusią, a media donosiły o koncentracji wojsk rosyjskich w pobliżu Ukrainy. Mówiono o zagrożeniach hybrydowych i cyberatakach, a Polska pozostawała członkiem NATO objętym gwarancjami sojuszniczymi."
    }
   ]
  },
@@ -2561,6 +2561,216 @@
     "prior": 0.78,
     "priorConfidence": "srednia",
     "priorContext": "We wrześniu 2016 rozejm mińsko-drugi był stale łamany, a strony ogłaszały kolejne krótkotrwałe przerwy w walkach."
+   }
+  ]
+ },
+ "roman-polko-r1-armia-nie-urosnie-do-250-tysiecy": {
+  "thesis": "Polska armia nie zostanie w ciągu roku powiększona ze 111 tys. do 250 tys. żołnierzy.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rząd zapowiedział zwiększenie armii do około 250 tys. żołnierzy zawodowych i terytorialnych w perspektywie wielu lat. Wojsko liczyło wtedy nieco ponad 110 tys. żołnierzy zawodowych."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W październiku 2021 r. rząd zapowiedział zwiększenie armii do 250 tys. żołnierzy zawodowych i 50 tys. WOT, bez tak krótkiego terminu. Wojsko zawodowe liczyło wtedy około 111 tys."
+   }
+  ]
+ },
+ "roman-polko-r1-dowodztwo-v-korpusu-dowodzenie-na-miejscu": {
+  "thesis": "Dzięki stacjonowaniu dowództwa V Korpusu w Polsce w razie kryzysu siły amerykańskie będą miały dowództwo na miejscu.",
+  "rundy": [
+   {
+    "prior": 0.91,
+    "priorConfidence": "srednia",
+    "priorContext": "Podpisano polsko-amerykańską umowę o wzmocnionej współpracy obronnej, przewidującą wysunięte dowództwo V Korpusu w Polsce. W USA zbliżały się wybory prezydenckie."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "W sierpniu 2020 r. Polska i USA podpisały umowę o wzmocnionej współpracy obronnej. Amerykanie zapowiadali ulokowanie w Polsce wysuniętego dowództwa V Korpusu, a jednocześnie ogłosili przegrupowanie części wojsk z Niemiec."
+   }
+  ]
+ },
+ "roman-polko-r1-dymisja-boltona-nie-zaszkodzi-wspolpracy-z-polska": {
+  "thesis": "Dymisja Johna Boltona nie zaszkodzi współpracy USA z Polską w dziedzinie bezpieczeństwa, w tym projektowi Fort Trump.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trump właśnie zdymisjonował doradcę do spraw bezpieczeństwa Johna Boltona. W czerwcu prezydenci Polski i USA podpisali deklarację o zwiększeniu obecności wojskowej, a dalsze szczegóły były negocjowane."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2019 r. Trump zdymisjonował doradcę ds. bezpieczeństwa narodowego Johna Boltona. Wcześniej, w czerwcu, prezydenci Polski i USA uzgodnili zwiększenie obecności wojskowej, a szczegóły były negocjowane."
+   }
+  ]
+ },
+ "roman-polko-r1-eskalacja-na-granicy-przy-oslabionej-czujnosci": {
+  "thesis": "Na granicy polsko-białoruskiej dojdzie do dalszej eskalacji, prawdopodobnie w chwili, gdy Łukaszenka uzna, że czujność polskich służb osłabła.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W pobliżu Kuźnicy zgromadziły się duże grupy migrantów, dochodziło do prób forsowania ogrodzenia. UE zapowiadała kolejne sankcje wobec Białorusi, a napięcie było najwyższe od początku kryzysu."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "8 listopada 2021 r. duża grupa migrantów dotarła pod przejście w Kuźnicy i próbowała przekroczyć granicę. Polska skierowała tam dodatkowe siły, a UE przygotowywała kolejne sankcje wobec Białorusi."
+   }
+  ]
+ },
+ "roman-polko-r1-niezawodowa-sluzba-pozwoli-zbudowac-rezerwy": {
+  "thesis": "Przewidziane w projekcie ustawy niezawodowe formy służby pozwolą w przyszłości budować rezerwy wojskowe, czego nie da się zrobić, opierając się tylko na armii zawodowej i jej emerytach.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "Po zawieszeniu poboru rezerwy się starzały i kurczyły. Przedstawiony właśnie projekt ustawy o obronie Ojczyzny przewidywał między innymi dobrowolną zasadniczą służbę wojskową."
+   },
+   {
+    "prior": 0.86,
+    "priorConfidence": "srednia",
+    "priorContext": "Po zawieszeniu poboru rezerwy w Polsce starzały się i kurczyły. Projekt ustawy o obronie ojczyzny z października 2021 r. przewidywał m.in. dobrowolną zasadniczą służbę wojskową."
+   }
+  ]
+ },
+ "roman-polko-r1-nowe-zachety-zwieksza-zainteresowanie-wojskiem": {
+  "thesis": "Nowe zachęty, w tym kwalifikacje techniczne przydatne także w cywilu, powinny zwiększyć zainteresowanie młodych ludzi wstępowaniem do wojska.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "Rząd przedstawił projekt ustawy o obronie Ojczyzny, zakładający duże powiększenie armii i nowe zachęty do służby. Trwał kryzys na granicy z Białorusią, a eksperci wątpili, czy uda się pozyskać tylu chętnych."
+   },
+   {
+    "prior": 0.83,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec października 2021 r. rząd przedstawił projekt ustawy o obronie ojczyzny, z zachętami finansowymi i szkoleniowymi oraz planem dużego powiększenia armii. Trwał kryzys na granicy z Białorusią."
+   }
+  ]
+ },
+ "roman-polko-r1-porozumienie-o-trwalym-wzmocnieniu-wojsk-usa": {
+  "thesis": "Dojdzie do zawarcia i ratyfikacji porozumienia o trwałym wzmocnieniu obecności wojsk USA w Polsce.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "Trwały rozmowy o zwiększeniu obecności wojsk USA w Polsce, a przed czerwcową wizytą prezydenta Dudy w Waszyngtonie spodziewano się ogłoszenia porozumienia. Szczegóły prawne i finansowe nie były jeszcze uzgodnione."
+   },
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec maja 2019 r. trwały negocjacje o zwiększeniu obecności wojsk USA w Polsce, przed zapowiedzianym na czerwiec spotkaniem Dudy z Trumpem. Polska deklarowała gotowość do ponoszenia kosztów."
+   }
+  ]
+ },
+ "roman-polko-r1-porzucenie-misji-sprowadzi-terroryzm-lub-imigracje": {
+  "thesis": "Jeśli Zachód, w tym Polska, przestanie angażować się w misje takie jak w Afganistanie, rozwiną się tam siatki terrorystyczne, co sprowadzi zamachy na terytorium Polski, a w najlepszym razie masową imigrację.",
+  "rundy": [
+   {
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "USA prowadziły rozmowy z talibami o wycofaniu wojsk, a w Afganistanie nadal służył polski kontyngent. Polska nie doświadczyła dotąd zamachu dżihadystów na swoim terytorium, a Afgańczycy stanowili w niej nieliczną grupę."
+   },
+   {
+    "prior": 0.05,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2019 r. USA prowadziły rozmowy z talibami o wycofaniu wojsk, a talibowie kontrolowali lub atakowali znaczną część kraju. Polska uczestniczyła w misji szkoleniowej NATO i nie doświadczyła zamachów dżihadystycznych na swoim terytorium."
+   }
+  ]
+ },
+ "roman-polko-r1-redukcje-usa-omina-wschodnia-flanke-nato": {
+  "thesis": "USA utrzymają siły w pobliżu Rosji, a redukcje wojsk nie zagrożą ich obecności na wschodniej flance NATO.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po wyborach wygranych przez Bidena Pentagon ogłosił redukcje wojsk w Afganistanie i Iraku, a wcześniej plan wycofania części sił z Niemiec. Kongres krytycznie odnosił się do osłabiania obecności w Europie."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W listopadzie 2020 r. administracja Trumpa ogłaszała redukcje wojsk w Afganistanie i Iraku oraz planowała wycofanie części sił z Niemiec. Wybory wygrał Joe Biden, zapowiadający odbudowę relacji z sojusznikami."
+   }
+  ]
+ },
+ "roman-polko-r1-rosja-storpeduje-konferencje-bliskowschodnia-w-warszawie": {
+  "thesis": "Rosyjska dyplomacja będzie usilnie starała się storpedować warszawską konferencję bliskowschodnią z lutego 2019 r.",
+  "rundy": [
+   {
+    "prior": 0.7,
+    "priorConfidence": "niska",
+    "priorContext": "USA i Polska zapowiedziały na luty konferencję o Bliskim Wschodzie, postrzeganą jako wymierzoną w Iran. Teheran ostro protestował, a Rosja odnosiła się do inicjatywy krytycznie."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "W styczniu 2019 r. USA i Polska ogłosiły organizację w Warszawie konferencji o Bliskim Wschodzie. Iran ostro protestował, a Rosja odnosiła się do przedsięwzięcia krytycznie."
+   }
+  ]
+ },
+ "roman-polko-r1-talibow-nie-zalatwi-jedno-porozumienie": {
+  "thesis": "Problemu talibów nie da się zamknąć jednym porozumieniem.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Kilka dni wcześniej Trump zerwał rozmowy z talibami, gdy porozumienie wydawało się bliskie. Talibowie kontrolowali lub kwestionowali znaczną część kraju i nie chcieli rozmawiać z rządem w Kabulu."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2019 r. Trump ogłosił zerwanie rozmów z talibami tuż przed spodziewanym porozumieniem. Walki i zamachy w Afganistanie trwały."
+   }
+  ]
+ },
+ "roman-polko-r1-trump-nie-rozpocznie-nowej-wojny": {
+  "thesis": "Donald Trump nie rozpocznie nowej wojny przed końcem kadencji w styczniu 2021 r.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trump przegrał wybory, których wyniku nie uznawał, i wymienił kierownictwo Pentagonu. Media informowały, że pytał o możliwość uderzenia na Iran, co mu odradzano."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po wyborach z listopada 2020 r. Trump nie uznawał porażki i wymienił kierownictwo Pentagonu. Media spekulowały o możliwych działaniach wobec Iranu, choć administracja ogłaszała dalsze redukcje wojsk w Afganistanie i Iraku."
+   }
+  ]
+ },
+ "roman-polko-r1-wzmocniona-obecnosc-usa-w-polsce-nieodwracalna": {
+  "thesis": "Wzmocnienie amerykańskiej obecności wojskowej w Polsce, które zaczęło się za Trumpa, jest nieodwracalne i nie zostanie cofnięte mimo nieprzychylności części polityków z Francji i Niemiec.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "Polska i USA negocjowały zwiększenie amerykańskiej obecności wojskowej, a na czerwiec zapowiadano wizytę prezydenta Dudy w Waszyngtonie. Część polityków w Europie Zachodniej odnosiła się do tych planów z rezerwą."
+   },
+   {
+    "prior": 0.91,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2019 r. w Polsce stacjonowały rotacyjnie wojska amerykańskie, a rządy negocjowały ich wzmocnienie. Część polityków zachodnioeuropejskich patrzyła na dwustronne ustalenia z rezerwą."
+   }
+  ]
+ },
+ "roman-polko-r1-zapora-pozwoli-wycofac-wojsko-z-granicy": {
+  "thesis": "Po zbudowaniu zapory z czujnikami na granicy z Białorusią będzie można luzować zwarte oddziały wojska i zostawić ochronę tego obszaru Straży Granicznej, a wcześniej nie.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "srednia",
+    "priorContext": "Na granicy z Białorusią trwał kryzys migracyjny, obowiązywał stan wyjątkowy, a Straż Graniczną wspierały tysiące żołnierzy. Sejm przyjął ustawę o budowie zapory, która miała powstać w 2022 roku."
+   },
+   {
+    "prior": 0.25,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku listopada 2021 r. parlament przyjął ustawę o budowie zapory na granicy z Białorusią, planowanej na 2022 r. Granicy strzegły tysiące żołnierzy wspierających Straż Graniczną."
    }
   ]
  }

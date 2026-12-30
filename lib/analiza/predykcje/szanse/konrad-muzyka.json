@@ -1020,17 +1020,17 @@
   ]
  },
  "kmt-brak-ponownego-uderzenia-na-kijow": {
-  "thesis": "Nie dojdzie do ponownego rosyjskiego uderzenia na Kijów.",
+  "thesis": "Rosja w krótkim okresie nie przeprowadzi ponownego natarcia na Kijów (scenariusz ponownego uderzenia na ten kierunek jest nierealny).",
   "rundy": [
    {
-    "prior": 0.93,
-    "priorConfidence": "srednia",
-    "priorContext": "W maju 2022 r. Rosja wycofała się z okolic Kijowa i skupiła na Donbasie."
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec maja 2022 r. wojska rosyjskie od niemal dwóch miesięcy były wycofane spod Kijowa i koncentrowały się na Donbasie, zwłaszcza na obwodzie ługańskim. Analitycy powszechnie oceniali, że Rosji brakuje sił na drugą ofensywę w kierunku stolicy, choć obserwowano aktywność na Białorusi."
    },
    {
-    "prior": 0.95,
+    "prior": 0.98,
     "priorConfidence": "wysoka",
-    "priorContext": "Po wycofaniu spod Kijowa Rosja skupiła siły w Donbasie, gdzie postępowała powoli i z dużymi stratami."
+    "priorContext": "Pod koniec maja 2022 r., po wycofaniu wojsk rosyjskich spod Kijowa na przełomie marca i kwietnia, główne walki toczyły się w Donbasie, zwłaszcza o obwód ługański. Analitycy powszechnie wskazywali, że Rosji brakuje sił do jednoczesnych dużych operacji na kilku kierunkach."
    }
   ]
  },
@@ -3371,6 +3371,171 @@
     "prior": 0.9,
     "priorConfidence": "srednia",
     "priorContext": "W 2021 roku wojska powietrznodesantowe uchodziły za najlepiej przygotowane rosyjskie siły szybkiego reagowania. Zapowiadano ich dalsze wzmacnianie."
+   }
+  ]
+ },
+ "konrad-muzyka-r1-bez-konwencjonalnego-ataku-na-nato": {
+  "thesis": "Dopóki Rosja prowadzi wojnę na Ukrainie, nie przeprowadzi działań zbrojnych w tradycyjnym znaczeniu przeciwko państwom NATO, bo nie jest do tego zdolna.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2026 r. większość rosyjskich sił lądowych walczyła na Ukrainie. Zachodnie służby ostrzegały przed możliwym zagrożeniem dla NATO raczej w perspektywie kilku lat, zwłaszcza po zakończeniu tej wojny."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2026 większość sił lądowych Rosji była zaangażowana na Ukrainie. Zachodnie służby ostrzegały przed zagrożeniem dla NATO głównie w perspektywie kilku lat, zwłaszcza po zakończeniu tej wojny."
+   }
+  ]
+ },
+ "konrad-muzyka-r1-bitwa-o-slowiansk-kramatorsk-2026": {
+  "thesis": "Do końca 2026 r. rozpocznie się bitwa o Słowiańsk i Kramatorsk, a Rosjanie zaczną je infiltrować niewielkimi oddziałami.",
+  "rundy": [
+   {
+    "prior": 0.47,
+    "priorConfidence": "niska",
+    "priorContext": "Latem 2026 r. Słowiańsk i Kramatorsk były głównym ostatnim dużym ośrodkiem obwodu donieckiego pod kontrolą Ukrainy. Rosjanie zbliżali się do nich powoli, a analitycy spodziewali się, że aglomeracja stanie się kolejnym celem."
+   },
+   {
+    "prior": 0.37,
+    "priorConfidence": "niska",
+    "priorContext": "W końcu sierpnia 2026 Rosjanie zbliżali się do Słowiańska i Kramatorska, ale nie toczyły się jeszcze walki w samych miastach. Dotychczasowe natarcia na umocnione miasta postępowały wolno."
+   }
+  ]
+ },
+ "konrad-muzyka-r1-brak-rosyjskiego-ataku-z-bialorusi": {
+  "thesis": "Na obecnym etapie wojny Rosja nie uderzy na Ukrainę z terytorium Białorusi (ryzyko minimalne, bliskie zeru).",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Od wycofania Rosjan spod Kijowa w 2022 r. nie było ataków lądowych z Białorusi. W kwietniu 2026 r. co pewien czas pojawiały się ostrzeżenia o zagrożeniu z północy, ale nie informowano o dużym zgrupowaniu uderzeniowym."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W kwietniu 2026 Rosja nie miała na Białorusi sił zdolnych do dużej ofensywy, a walki toczyły się głównie na wschodzie i południu Ukrainy. Mińsk prowadził w tym czasie rozmowy z administracją USA."
+   }
+  ]
+ },
+ "konrad-muzyka-r1-dalsze-dzialania-hybrydowe-przeciw-nato": {
+  "thesis": "Dopóki NATO nie zareaguje zdecydowanie, Rosja będzie nadal prowadzić działania hybrydowe: incydenty z dronami, uderzenia rakietowe w pola i naruszenia przestrzeni powietrznej państw Sojuszu.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2025 i 2026 r. drony i rakiety wielokrotnie naruszały przestrzeń państw wschodniej flanki. Wojna trwała, a perspektywy szybkiego rozejmu były niewielkie."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec sierpnia 2026 wojna na Ukrainie trwała piąty rok, a naruszenia przestrzeni powietrznej państw NATO i incydenty z dronami powtarzały się. Szybkiego porozumienia kończącego wojnę nie było widać."
+   }
+  ]
+ },
+ "konrad-muzyka-r1-kramatorsk-slowiansk-niezajete-do-polowy-2027": {
+  "thesis": "Rosjanie prawdopodobnie nie zajmą Kramatorska i Słowiańska do połowy 2027 r.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec sierpnia 2026 r. oba miasta były w rękach ukraińskich i stanowiły silnie ufortyfikowany węzeł. Zdobywanie mniejszych miast w Donbasie zajmowało Rosjanom wiele miesięcy; Kijów odrzucał żądania oddania regionu bez walki."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "W sierpniu 2026 Rosjanie posuwali się w Donbasie powoli, a Słowiańsk i Kramatorsk tworzyły silnie umocnioną aglomerację pozostającą pod kontrolą Ukrainy. Kijów odrzucał oddanie ich bez walki."
+   }
+  ]
+ },
+ "konrad-muzyka-r1-nasilenie-rosyjskich-prowokacji-wobec-nato": {
+  "thesis": "Dopóki NATO nie odpowie zdecydowanie, rosyjskie prowokacje wobec państw Sojuszu będą się nasilać, a Rosja będzie coraz bardziej podnosić poprzeczkę.",
+  "rundy": [
+   {
+    "prior": 0.77,
+    "priorConfidence": "srednia",
+    "priorContext": "Od 2025 r. państwa wschodniej flanki notowały wtargnięcia dronów i samolotów oraz akty sabotażu przypisywane Rosji. Toczyła się dyskusja, czy odpowiedź NATO jest wystarczająco stanowcza."
+   },
+   {
+    "prior": 0.76,
+    "priorConfidence": "niska",
+    "priorContext": "W sierpniu 2026 państwa wschodniej flanki regularnie zgłaszały naruszenia przestrzeni powietrznej i akty sabotażu przypisywane Rosji. Trwała dyskusja, czy odpowiedź NATO jest wystarczająco stanowcza."
+   }
+  ]
+ },
+ "konrad-muzyka-r1-nato-nie-zaatakuje-bialorusi-rosji": {
+  "thesis": "NATO nie zaatakuje Białorusi ani Rosji.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Sojusz konsekwentnie deklarował, że nie chce wojny z Rosją ani Białorusią. Administracja USA dążyła do porozumienia z Moskwą i rozmawiała z Mińskiem."
+   },
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "W kwietniu 2026 państwa NATO konsekwentnie deklarowały, że nie chcą bezpośredniej wojny z Rosją. Żaden z członków nie rozważał publicznie ataku na Rosję lub Białoruś."
+   }
+  ]
+ },
+ "konrad-muzyka-r1-ograniczone-ukrainskie-kontrataki-na-poludniu": {
+  "thesis": "Przez najbliższe 2–3 miesiące od końca sierpnia 2026 r. Ukraińcy będą próbowali ograniczonych kontrataków poza priorytetowymi dla Rosji odcinkami, głównie na południu i południowym wschodzie.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2026 r. ukraińskie wojska kilkakrotnie przeprowadzały lokalne kontrataki, m.in. na południowym wschodzie frontu. Jednocześnie zmagały się z niedoborem ludzi."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2026 roku siły ukraińskie przeprowadzały lokalne kontrataki, m.in. na południu i południowym wschodzie frontu. Pod koniec sierpnia główny wysiłek Rosji skupiał się na Donbasie."
+   }
+  ]
+ },
+ "konrad-muzyka-r1-polska-niechec-do-kontaktow-z-bialorusia": {
+  "thesis": "Polska niechęć do zacieśniania kontaktów z Białorusią będzie się utrzymywać.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2025 r. stosunki polsko-białoruskie były bardzo napięte: trwały manewry Zapad, kryzys na granicy i spór o uwięzionych, a tuż wcześniej drony naruszyły polską przestrzeń powietrzną. Równocześnie USA prowadziły rozmowy z Łukaszenką."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "12 września 2025 ruszały manewry Zapad-2025, Polska zamykała przejścia graniczne z Białorusią, a kilka dni wcześniej rosyjskie drony naruszyły jej przestrzeń powietrzną. Dzień wcześniej Mińsk po rozmowach z wysłannikiem USA zwolnił grupę więźniów, wśród których nie było Andrzeja Poczobuta."
+   }
+  ]
+ },
+ "konrad-muzyka-r1-rosja-skupiona-na-aglomeracji-slowiansko-kramatorskiej": {
+  "thesis": "Przez 2–3 miesiące od końca sierpnia 2026 r. sposób prowadzenia walk się nie zmieni, a Rosjanie skupią się na aglomeracji słowiańsko-kramatorskiej, przy ograniczonych ukraińskich kontratakach gdzie indziej.",
+  "rundy": [
+   {
+    "prior": 0.89,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec sierpnia 2026 r. wojna miała od dłuższego czasu charakter wyniszczający, z powolnymi postępami Rosjan. Opanowanie reszty obwodu donieckiego pozostawało jednym z głównych celów i żądań Moskwy."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec sierpnia 2026 front zmieniał się powoli, dominowały drony i ataki małych grup piechoty. Głównym rosyjskim celem w Donbasie była aglomeracja słowiańsko-kramatorska."
+   }
+  ]
+ },
+ "konrad-muzyka-r1-wyludnienie-i-zniszczenie-slowianska-kramatorska": {
+  "thesis": "Słowiańsk i Kramatorsk czeka wyludnienie i poważne zniszczenie w walkach.",
+  "rundy": [
+   {
+    "prior": 0.86,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec sierpnia 2026 r. front zbliżał się do Słowiańska i Kramatorska, a miasta były ostrzeliwane. Wcześniejsze bitwy o miasta Donbasu kończyły się ich ruiną."
+   },
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec sierpnia 2026 Słowiańsk i Kramatorsk były głównym celem Rosji w Donbasie, a front zbliżał się do nich. Rozmowy pokojowe nie przynosiły przełomu, a los Donbasu był w nich kwestią sporną."
    }
   ]
  }

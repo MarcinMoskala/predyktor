@@ -1,0 +1,37 @@
+{
+ "title": "Przebieg 1",
+ "person": "konrad-muzyka",
+ "prefiks": "konrad-muzyka-r1",
+ "dopisz": true,
+ "maskuj": [
+  "Konrad\\w* Muzyk\\w*",
+  "Muzyk(?:a|i|ę|ą|o)\\b",
+  "Rochan\\w*(?: Consulting)?",
+  "(?<=[Pp]anie )(Konradzie)",
+  "Rochan\\ Consulting",
+  "Rochan",
+  "(?:\\bKonra\\w{0,4}\\s+)?\\bMuzyk\\w{0,5}\\b|Rochan\\ Consulting|Rochan"
+ ],
+ "zrodlo": "",
+ "materialy": {
+  "45ad08bc6f5479a70cba": [
+   "45ad08bc6f5479a70cba--0",
+   "45ad08bc6f5479a70cba--1"
+  ],
+  "c99925bdfdd45f657bf5": [
+   "c99925bdfdd45f657bf5--0"
+  ],
+  "e292fcca847739bc2ad3": [
+   "e292fcca847739bc2ad3--0",
+   "e292fcca847739bc2ad3--1",
+   "e292fcca847739bc2ad3--2",
+   "e292fcca847739bc2ad3--4",
+   "e292fcca847739bc2ad3--5",
+   "e292fcca847739bc2ad3--7",
+   "e292fcca847739bc2ad3--8",
+   "e292fcca847739bc2ad3--9",
+   "e292fcca847739bc2ad3--10"
+  ]
+ },
+ "gotowe": "2026-12-30"
+}

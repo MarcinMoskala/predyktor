@@ -1,0 +1,741 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-30",
+ "kontrola": [],
+ "oceny": {
+  "marek-budzisz-r1-lukaszenka-powrot-do-balansowania": {
+   "person": "marek-budzisz",
+   "thesis": "Łukaszenka, otrzymawszy od Rosji zapewnienia o pomocy gospodarczej, znów zacznie balansować między Rosją a Zachodem.",
+   "outcome": "chybiona",
+   "outcomeNote": "Po obietnicy rosyjskiej pożyczki 1,5 mld dolarów we wrześniu 2020 r. Łukaszenka nie wrócił do balansowania: w 2021 r. narastał konflikt z Zachodem, w listopadzie 2021 r. przyjęto 28 programów integracji z Rosją, a w 2022 r. Rosja zaatakowała Ukrainę także z terytorium Białorusi. Rozmowy z USA o więźniach i sankcjach przyszły dopiero kilka lat później.",
+   "outcomeDate": "2021-11-04",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Putin Vows to Back Lukashenko Against 'Interference' – The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2021/11/04/putin-vows-to-back-lukashenko-against-interference-a75485"
+    },
+    {
+     "title": "Have U.S.-Belarusian Negotiations Stalled? – Carnegie",
+     "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/09/belarus-us-talks-hindrance"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2020 r. po sfałszowanych wyborach i brutalnych represjach UE nie uznawała wyniku i szykowała sankcje, a Łukaszenka szukał ratunku w Moskwie; szybki powrót do balansowania uchodził za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "4 listopada 2021 r. Łukaszenka i Putin zatwierdzili 28 programów integracyjnych, a Putin zapowiedział wsparcie przeciw ingerencji z zewnątrz; Łukaszenka był wtedy izolowany przez Zachód.",
+      "data": "2021-11-04",
+      "url": "https://www.themoscowtimes.com/2021/11/04/putin-vows-to-back-lukashenko-against-interference-a75485",
+      "title": "Putin Vows to Back Lukashenko Against 'Interference' – The Moscow Times"
+     },
+     {
+      "fakt": "W 2026 r. Mińsk negocjował z Waszyngtonem uwalnianie więźniów w zamian za znoszenie sankcji, pozostając związany z Rosją.",
+      "data": "2026",
+      "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/09/belarus-us-talks-hindrance",
+      "title": "Have U.S.-Belarusian Negotiations Stalled? – Carnegie"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Zakładano, że rosyjska pomoc da Łukaszence swobodę powrotu do dawnej gry, tymczasem zerwanie z Zachodem po represjach z 2020 r. uzależniło go od Moskwy."
+    }
+   }
+  },
+  "marek-budzisz-r1-usa-nie-wycofaja-sie-z-europy": {
+   "person": "marek-budzisz",
+   "thesis": "Przesunięcie wojskowego zaangażowania USA do Azji nie doprowadzi do całkowitego wycofania się Amerykanów z Europy.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do końca 2026 r. USA nie wycofały się z Europy: w grudniu 2026 r. szacowano, że jest tam około 80 tys. żołnierzy wliczając rotacje. W 2025 i 2026 r. ogłaszano jednak redukcje, m.in. około 5 tys. z Niemiec. Teza nie ma terminu, więc nie da się jej ostatecznie zamknąć.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "The Future of the U.S. Military Presence in Europe – Robert Lansing Institute",
+     "url": "https://lansinginstitute.org/2026/12/28/the-future-of-the-u-s-military-presence-in-europe-implications-for-natos-eastern-flank/"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2021 r. mówiono o zwrocie USA ku Azji po wyjściu z Afganistanu, ale administracja Bidena odwołała planowaną przez Trumpa redukcję wojsk w Niemczech. Całkowitego wycofania z Europy praktycznie nikt się nie spodziewał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na 30 września 2026 r. ok. 70 tys. żołnierzy służby czynnej miało stały przydział w Europie, a w grudniu łącznie z rotacjami szacowano ok. 80 tys.; w 2026 r. ogłoszono m.in. cięcie ok. 5 tys. w Niemczech, ale nie pełne wycofanie.",
+      "data": "2026-12-28",
+      "url": "https://lansinginstitute.org/2026/12/28/the-future-of-the-u-s-military-presence-in-europe-implications-for-natos-eastern-flank/",
+      "title": "The Future of the U.S. Military Presence in Europe – Robert Lansing Institute"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "marek-budzisz-r1-brak-wzrostu-sil-usa-na-flance": {
+   "person": "marek-budzisz",
+   "thesis": "W dającej się przewidzieć przyszłości wojskowe zaangażowanie USA na wschodniej flance NATO nie wzrośnie.",
+   "outcome": "chybiona",
+   "outcomeNote": "Od początku 2022 r. USA wzmocniły siły w Europie: w Polsce powstało stałe wysunięte dowództwo V Korpusu, do Rumunii skierowano dodatkową rotacyjną brygadę, a w lipcu 2024 r. w Europie było pięć brygadowych zespołów bojowych. Redukcje z lat 2025–2026 przyszły dopiero po tym wzroście.",
+   "outcomeDate": "2022",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Fact Sheet: U.S. Contributions to NATO Deterrence and Defense",
+     "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/07/11/fact-sheet-u-s-contributions-to-nato-deterrence-and-defense/"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2021 r. po wycofaniu z Afganistanu USA kierowały uwagę ku Chinom i oczekiwały większego wkładu Europy; pełnoskalowa inwazja Rosji nie była jeszcze powszechnie oczekiwana, choć koncentracja wojsk przy Ukrainie budziła niepokój.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według Białego Domu od 2022 r. USA wzmocniły obecność w Europie: stałe wysunięte dowództwo V Korpusu w Polsce, dodatkowa rotacyjna brygada w Rumunii, łącznie pięć brygad w Europie w lipcu 2024 r.",
+      "data": "2024-07-11",
+      "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/07/11/fact-sheet-u-s-contributions-to-nato-deterrence-and-defense/",
+      "title": "Fact Sheet: U.S. Contributions to NATO Deterrence and Defense"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor zakładał, że USA będą oczekiwać większego wysiłku od sojuszników; ten nacisk rzeczywiście się nasilił (zwłaszcza w latach 2025–2026), ale rosyjska inwazja najpierw wymusiła zwiększenie amerykańskich sił."
+    }
+   }
+  },
+  "marek-budzisz-r1-usa-oczekuja-wiekszego-wysilku-sojusznikow": {
+   "person": "marek-budzisz",
+   "thesis": "W najbliższym czasie USA będą oczekiwać od pozostałych państw NATO, zwłaszcza z zapalnych rejonów, większego zaangażowania we własne bezpieczeństwo.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W październiku 2022 r., rok po tej wypowiedzi, sekretarz obrony USA Lloyd Austin zachęcał sojuszników do wydawania na obronę więcej niż 2% PKB. USA jednocześnie zwiększyły po inwazji Rosji swoją obecność w Europie, ale nie zrezygnowały z oczekiwań wobec partnerów.",
+   "outcomeDate": "2022-10-13",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Austin Urges NATO Members States To Spend More Than 2% Of GDP On Defense – UrduPoint/PakistanPoint",
+     "url": "https://www.pakistanpoint.com/en/story/1578016/austin-urges-nato-members-states-to-spend-more-than-2.html"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Od lat kolejne administracje USA domagały się od sojuszników większych wydatków na obronę, a cel 2% PKB z 2014 r. spełniała w 2021 r. tylko mniejszość państw NATO. Kontynuacja tej presji była powszechnie oczekiwana.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po spotkaniu ministrów obrony NATO w Brukseli Lloyd Austin powiedział, że USA zachęcają państwa do wydatków obronnych powyżej 2% PKB.",
+      "data": "2022-10-13",
+      "url": "https://www.pakistanpoint.com/en/story/1578016/austin-urges-nato-members-states-to-spend-more-than-2.html",
+      "title": "Austin Urges NATO Members States To Spend More Than 2% Of GDP On Defense – UrduPoint/PakistanPoint"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "marek-budzisz-r1-rosyjska-presja-na-sasiadow": {
+   "person": "marek-budzisz",
+   "thesis": "W najbliższych miesiącach Rosja będzie prowokować napięcia, destabilizować i naciskać na sąsiadów, aby wymusić ustępstwa polityczne i gospodarcze.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Jeszcze w październiku 2021 r. Mołdawia ogłosiła stan wyjątkowy po ograniczeniu dostaw i podwyżce cen gazu przez Gazprom. W grudniu 2021 r. Rosja postawiła żądania wobec NATO dotyczące m.in. Ukrainy, a 24 lutego 2022 r. rozpoczęła inwazję.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Moldova declares state of emergency over gas crisis – Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2021/10/22/moldova-declares-state-of-emergency-over-gas-crisis"
+    },
+    {
+     "title": "Vladimir Putin's December 2021 ultimatum – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vladimir_Putin's_December_2021_ultimatum"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2021 r. trwał kryzys na granicy z Białorusią, rosły ceny gazu, zaczynał się spór gazowy z Mołdawią, a Rosja utrzymywała duże siły w pobliżu Ukrainy. Dalsza presja Moskwy na sąsiadów była niemal pewnym oczekiwaniem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "22 października 2021 r. Mołdawia wprowadziła stan wyjątkowy: Gazprom dostarczał o ok. jedną trzecią mniej gazu i podniósł cenę z 550 do 790 dolarów za 1000 m3; część ekspertów uznała to za nacisk na proeuropejskie władze.",
+      "data": "2021-10-22",
+      "url": "https://www.aljazeera.com/news/2021/10/22/moldova-declares-state-of-emergency-over-gas-crisis",
+      "title": "Moldova declares state of emergency over gas crisis – Al Jazeera"
+     },
+     {
+      "fakt": "17 grudnia 2021 r. Rosja opublikowała żądania wobec USA i NATO, m.in. zakazu przyjęcia Ukrainy do Sojuszu, a 24 lutego 2022 r. napadła na Ukrainę.",
+      "data": "2022-02-24",
+      "url": "https://en.wikipedia.org/wiki/Vladimir_Putin's_December_2021_ultimatum",
+      "title": "Vladimir Putin's December 2021 ultimatum – Wikipedia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor trafnie wskazał chęć wymuszenia ustępstw, ale opisywał „strategię nękania”, tymczasem Rosja posunęła się do otwartej wojny."
+    }
+   }
+  },
+  "marek-budzisz-r1-referendum-zmieni-system-wladzy-bialorusi": {
+   "person": "marek-budzisz",
+   "thesis": "Wraz z referendum konstytucyjnym zapowiedzianym na luty 2022 r. zmieni się system sprawowania władzy na Białorusi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Referendum z 27 lutego 2022 r. przyjęło poprawki, które zmieniły układ organów władzy: Ogólnobiałoruskie Zgromadzenie Ludowe stało się konstytucyjnym najwyższym organem przedstawicielskim z prawem m.in. usunięcia prezydenta. W kwietniu 2024 r. na jego czele stanął Łukaszenka, więc zmiana ustrojowa nie odebrała mu faktycznej władzy.",
+   "outcomeDate": "2022-02-27",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "2022 Belarusian constitutional referendum – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2022_Belarusian_constitutional_referendum"
+    },
+    {
+     "title": "All-Belarusian People's Assembly – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/All-Belarusian_People%27s_Assembly"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2021 r. referendum konstytucyjne było już zapowiedziane na luty 2022 r., a władze zapowiadały m.in. wzmocnienie roli Ogólnobiałoruskiego Zgromadzenia Ludowego. Przyjęcie poprawek w kontrolowanym głosowaniu było niemal pewne, choć powszechnie wątpiono, by realnie ograniczyły władzę Łukaszenki.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "27 lutego 2022 r. przyjęto w referendum poprawki do konstytucji (według komisji wyborczej poparło je 65,2% uprawnionych), m.in. nowe uprawnienia Zgromadzenia Ludowego, limit dwóch kadencji prezydenta liczony od kolejnych wyborów i immunitet dla byłych prezydentów; opozycja i Zachód uznały głosowanie za fikcję.",
+      "data": "2022-02-27",
+      "url": "https://en.wikipedia.org/wiki/2022_Belarusian_constitutional_referendum",
+      "title": "2022 Belarusian constitutional referendum – Wikipedia"
+     },
+     {
+      "fakt": "Po zmianach Zgromadzenie Ludowe zyskało status najwyższego organu przedstawicielskiego, a 24 kwietnia 2024 r. jego przewodniczącym został Alaksandr Łukaszenka.",
+      "data": "2024-04-24",
+      "url": "https://en.wikipedia.org/wiki/All-Belarusian_People%27s_Assembly",
+      "title": "All-Belarusian People's Assembly – Wikipedia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "marek-budzisz-r1-niewolne-wybory-na-bialorusi-2019": {
+   "person": "marek-budzisz",
+   "thesis": "Wybory parlamentarne na Białorusi w listopadzie 2019 r. nie będą naprawdę wolne.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W wyborach 17 listopada 2019 r. opozycja nie zdobyła żadnego ze 110 mandatów i straciła te, które miała. Obserwatorzy OBWE stwierdzili, że nie przestrzegano podstawowych wolności, a rzetelność głosowania nie była należycie zabezpieczona.",
+   "outcomeDate": "2019-11-17",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "2019 Belarusian parliamentary election – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2019_Belarusian_parliamentary_election"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "Żadne wybory na Białorusi od połowy lat 90. nie zostały uznane przez OBWE za wolne i uczciwe. W 2019 r. spodziewano się najwyżej drobnych ustępstw wobec opozycji w ramach ocieplenia z Zachodem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po wyborach 17 listopada 2019 r. opozycja nie miała żadnego ze 110 mandatów; według OBWE lekceważono podstawowe wolności i nie zabezpieczono należycie rzetelności procesu wyborczego.",
+      "data": "2019-11-17",
+      "url": "https://en.wikipedia.org/wiki/2019_Belarusian_parliamentary_election",
+      "title": "2019 Belarusian parliamentary election – Wikipedia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "marek-budzisz-r1-rejestracja-opozycyjnych-poslanek-wymaga-presji": {
+   "person": "marek-budzisz",
+   "thesis": "Bez silnej presji Zachodu władze Białorusi nie cofną odmowy rejestracji kandydatur Aleny Anisim i Hanny Konopackiej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W październiku 2019 r. obu posłankom odmówiono rejestracji z powodu zakwestionowanych podpisów i nie wróciły one na listy przed wyborami 17 listopada 2019 r. Opozycja nie zdobyła wtedy ani jednego mandatu.",
+   "outcomeDate": "2019-11-17",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Belarus's 2019 parliamentary election: consequential or not? – Belarus Digest",
+     "url": "https://belarusdigest.com/story/belaruss-2019-parliamentary-election-consequential-or-not/"
+    },
+    {
+     "title": "Belarus: Freedom in the World 2020 – Freedom House",
+     "url": "https://freedomhouse.org/country/belarus/freedom-world/2020"
+    },
+    {
+     "title": "2019 Belarusian parliamentary election – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2019_Belarusian_parliamentary_election"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2019 r. władze Białorusi rutynowo odrzucały kandydatów opozycji, a odwołania prawie nigdy nie przynosiły skutku; Zachód był wtedy w fazie ocieplania relacji z Mińskiem i nie zanosiło się na silny nacisk.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 października 2019 r. odmówiono rejestracji Anisim i Konopackiej, powołując się na nieprawidłowości przy zbieraniu podpisów.",
+      "data": "2019-10-17",
+      "url": "https://belarusdigest.com/story/belaruss-2019-parliamentary-election-consequential-or-not/",
+      "title": "Belarus's 2019 parliamentary election: consequential or not? – Belarus Digest"
+     },
+     {
+      "fakt": "Dwoje niezwiązanych z Łukaszenką deputowanych poprzedniej kadencji pozostało poza kartami do głosowania w wyborach w listopadzie 2019 r.",
+      "data": "2019",
+      "url": "https://freedomhouse.org/country/belarus/freedom-world/2020",
+      "title": "Belarus: Freedom in the World 2020 – Freedom House"
+     },
+     {
+      "fakt": "W wyborach 17 listopada 2019 r. opozycja nie zdobyła żadnego ze 110 mandatów.",
+      "data": "2019-11-17",
+      "url": "https://en.wikipedia.org/wiki/2019_Belarusian_parliamentary_election",
+      "title": "2019 Belarusian parliamentary election – Wikipedia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor tłumaczył to stałą strategią niedopuszczania rozpoznawalnych polityków opozycji, co potwierdził wynik wyborów bez żadnego opozycyjnego mandatu."
+    }
+   }
+  },
+  "marek-budzisz-r1-wiecej-opozycji-bez-jakosciowej-zmiany": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli władze Białorusi zdecydują się w wyborach 2019 r. na pewne poluzowanie i dopuszczą nieco więcej opozycji do parlamentu, nie będzie to zmiana jakościowa.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunek się nie spełnił: w wyborach 17 listopada 2019 r. władze nie poluzowały kursu i opozycja nie zdobyła żadnego mandatu, choć wcześniej miała dwie posłanki. Nie można więc sprawdzić, jak wyglądałby skutek większej obecności opozycji.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "2019 Belarusian parliamentary election – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2019_Belarusian_parliamentary_election"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W wyborach 17 listopada 2019 r. opozycja nie zdobyła żadnego ze 110 mandatów.",
+      "data": "2019-11-17",
+      "url": "https://en.wikipedia.org/wiki/2019_Belarusian_parliamentary_election",
+      "title": "2019 Belarusian parliamentary election – Wikipedia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "marek-budzisz-r1-ratowanie-rosyjskich-bankow-przez-hipoteki": {
+   "person": "marek-budzisz",
+   "thesis": "Jeśli trwający od lat spadek dochodów do dyspozycji Rosjan będzie się utrzymywał, banki mogą mieć problemy z kredytami hipotecznymi (10–20% kredytobiorców niewypłacalnych), a państwo będzie musiało ratować sektor bankowy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź zależała od tego, że dochody Rosjan będą nadal spadać. Tak się nie stało: według Rosstatu już w całym 2019 r. realne dochody wzrosły o 0,8%, a mimo późniejszych wahań w pierwszych trzech kwartałach 2025 r. były o 9,2% wyższe niż rok wcześniej.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Росстат отчитался о росте реальных доходов россиян — на 0,8% за год",
+     "url": "https://meduza.io/news/2020/01/28/rosstat-otchitalsya-o-roste-realnyh-dohodov-rossiyan-na-0-8-za-god"
+    },
+    {
+     "title": "Real disposable incomes of Russians rise 9.2% in first nine months of 2025",
+     "url": "https://tass.com/economy/2037133"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według Rosstatu realne dochody do dyspozycji Rosjan wzrosły w 2019 r. o 0,8%.",
+      "data": "2020-01-28",
+      "url": "https://meduza.io/news/2020/01/28/rosstat-otchitalsya-o-roste-realnyh-dohodov-rossiyan-na-0-8-za-god",
+      "title": "Росстат отчитался о росте реальных доходов россиян — на 0,8% за год"
+     },
+     {
+      "fakt": "W okresie styczeń–wrzesień 2025 r. realne dochody do dyspozycji Rosjan wzrosły o 9,2% rok do roku.",
+      "data": "2025",
+      "url": "https://tass.com/economy/2037133",
+      "title": "Real disposable incomes of Russians rise 9.2% in first nine months of 2025"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "marek-budzisz-r1-brak-poprawy-sytuacji-zadluzonych-rosjan": {
+   "person": "marek-budzisz",
+   "thesis": "Sytuacja materialna zadłużonych Rosjan i stan rosyjskiej gospodarki nie poprawią się w przewidywalnej przyszłości (brak perspektyw poprawy).",
+   "outcome": "chybiona",
+   "outcomeNote": "W kolejnych latach Rosja miała okresy spadku (PKB w 2020 r. i 2022 r.), ale potem gospodarka wyraźnie odbiła: PKB wzrósł o 4,1% w 2023 r. i 4,9% w 2024 r., a realne dochody do dyspozycji rosły o 6,1–8,2% rocznie w latach 2023–2025. W 2025 r. wzrost gospodarczy spadł do 1% i mocno przybyło bankructw osobistych, lecz nie przekreśla to wcześniejszej wyraźnej poprawy.",
+   "outcomeDate": "2024",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russian Economy in 2025. Trends and Outlooks, Section 4 (Gaidar Institute)",
+     "url": "https://www.iep.ru/files/RePEc/gai/ppaper/ppaper-2026-1613.pdf"
+    },
+    {
+     "title": "Interfax: Russia's GDP growth in 2024",
+     "url": "https://interfax.com/newsroom/top-stories/109660/"
+    },
+    {
+     "title": "ЦБ: долговая нагрузка россиян обновила минимум с 2019 года",
+     "url": "https://expert.ru/news/tsb-dolgovaya-nagruzka-rossiyan-obnovila-minimum-s-2019-goda"
+    },
+    {
+     "title": "Федресурс: в 2025 году зафиксировано свыше 500 тысяч судебных банкротств россиян",
+     "url": "https://rg.ru/2026/01/26/fedresurs-v-2025-godu-zafiksirovano-svyshe-500-tysiach-sudebnyh-bankrotstv-rossiian.html"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "niska",
+   "priorContext": "W połowie 2019 r. Rosja miała za sobą kilka lat spadku lub stagnacji realnych dochodów, słaby wzrost PKB i szybki przyrost kredytów konsumpcyjnych, przed którym ostrzegano publicznie. Typowo oczekiwano jednak powolnego wzrostu (rzędu 1–2% rocznie), a nie całkowitego braku poprawy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Realne dochody do dyspozycji (Rosstat): +3,3% w 2021, +4,5% w 2022, +6,1% w 2023, +8,2% w 2024, +7,4% w 2025 r.; PKB: +5,9%, −1,4%, +4,1%, +4,9%, +1,0%.",
+      "data": "2026",
+      "url": "https://www.iep.ru/files/RePEc/gai/ppaper/ppaper-2026-1613.pdf",
+      "title": "Russian Economy in 2025. Trends and Outlooks, Section 4 (Gaidar Institute)"
+     },
+     {
+      "fakt": "PKB Rosji wzrósł w 2024 r. o 4,1% (wstępne dane Rosstatu), a wynik za 2023 r. zrewidowano z 3,6% do 4,1%.",
+      "data": "2025-02-07",
+      "url": "https://interfax.com/newsroom/top-stories/109660/",
+      "title": "Interfax: Russia's GDP growth in 2024"
+     },
+     {
+      "fakt": "Na 1 października 2026 r. obsługa długów pochłaniała 8,8% dochodów ludności, najmniej od 2019 r. (Bank Rosji).",
+      "data": "2026",
+      "url": "https://expert.ru/news/tsb-dolgovaya-nagruzka-rossiyan-obnovila-minimum-s-2019-goda",
+      "title": "ЦБ: долговая нагрузка россиян обновила минимум с 2019 года"
+     },
+     {
+      "fakt": "W 2025 r. odnotowano ok. 568 tys. sądowych bankructw osób fizycznych i przedsiębiorców indywidualnych, o 31,5% więcej niż w 2024 r.",
+      "data": "2026-01-26",
+      "url": "https://rg.ru/2026/01/26/fedresurs-v-2025-godu-zafiksirovano-svyshe-500-tysiach-sudebnyh-bankrotstv-rossiian.html",
+      "title": "Федресурс: в 2025 году зафиксировано свыше 500 тысяч судебных банкротств россиян"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na przekredytowanie i wieloletni spadek dochodów; kłopoty części dłużników są realne (rosnące bankructwa), ale dochody zaczęły silnie rosnąć i zadłużenie nie zablokowało poprawy."
+    }
+   }
+  },
+  "marek-budzisz-r1-rosja-bez-resetu-z-zachodem": {
+   "person": "marek-budzisz",
+   "thesis": "Rosja nie porzuci agresywnej polityki na rzecz resetu i porozumienia z Zachodem; będzie szukać dialogu i współpracy tylko w wybranych obszarach, a w sprawach takich jak Ukraina i Białoruś dalej realizować swoje interesy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Zamiast resetu Rosja w grudniu 2021 r. postawiła USA i NATO żądania „gwarancji bezpieczeństwa”, a 24 lutego 2022 r. rozpoczęła pełnoskalową inwazję na Ukrainę. Pod koniec 2026 r. wojna nadal trwała, a rozmowy pokojowe z udziałem USA nie przyniosły przełomu.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "2021–2022 Russo-Ukrainian crisis – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2021%E2%80%932022_Russo-Ukrainian_crisis"
+    },
+    {
+     "title": "2021–2022 Russo-Ukrainian crisis – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2021%E2%80%932022_Russo-Ukrainian_crisis"
+    },
+    {
+     "title": "New Ukraine peace talks possible in January, Kremlin says – Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2021 r., tuż po szczycie Biden–Putin w Genewie i po wiosennej koncentracji rosyjskich wojsk przy granicy z Ukrainą, mało kto spodziewał się trwałego zwrotu Rosji ku Zachodowi. Oczekiwano co najwyżej ograniczonego dialogu o stabilności strategicznej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2021 r. Rosja przedstawiła dwa projekty traktatów, żądając m.in. prawnie wiążącej gwarancji, że Ukraina nie wejdzie do NATO, oraz redukcji sił NATO w Europie Wschodniej; NATO te żądania odrzuciło.",
+      "data": "2021-12",
+      "url": "https://en.wikipedia.org/wiki/2021%E2%80%932022_Russo-Ukrainian_crisis",
+      "title": "2021–2022 Russo-Ukrainian crisis – Wikipedia"
+     },
+     {
+      "fakt": "24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję na Ukrainę.",
+      "data": "2022-02-24",
+      "url": "https://en.wikipedia.org/wiki/2021%E2%80%932022_Russo-Ukrainian_crisis",
+      "title": "2021–2022 Russo-Ukrainian crisis – Wikipedia"
+     },
+     {
+      "fakt": "W grudniu 2026 r. walki nadal trwały, listopadowe rozmowy w ZEA nie dały przełomu, a Rosja wciąż żądała m.in. wycofania wojsk ukraińskich z reszty Donbasu.",
+      "data": "2026-12-30",
+      "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says",
+      "title": "New Ukraine peace talks possible in January, Kremlin says – Al Jazeera"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Rosja nie chce resetu, lecz wybiórczej współpracy, ma własne czerwone linie i zamierza nadal realizować interesy wobec Ukrainy i Białorusi, co późniejsze wydarzenia potwierdziły."
+    }
+   }
+  },
+  "marek-budzisz-r1-trwajaca-rywalizacja-o-ukraine": {
+   "person": "marek-budzisz",
+   "thesis": "Rywalizacja o dominację na Ukrainie będzie trwała, bo żadna ze stron nie zrezygnuje ze swoich interesów.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja w grudniu 2021 r. zażądała zamknięcia Ukrainie drogi do NATO, co Zachód odrzucił, a 24 lutego 2022 r. rozpoczęła pełnoskalową inwazję. W grudniu 2026 r. wojna i spór o jej zakończenie nadal trwały.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Vladimir Putin's December 2021 ultimatum – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vladimir_Putin's_December_2021_ultimatum"
+    },
+    {
+     "title": "Ukraine, US and Europe weigh peace talks with Russia – Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2021 r. trwała wojna w Donbasie, wiosną Rosja skoncentrowała wojska przy granicy Ukrainy, a porozumienia mińskie tkwiły w impasie. Mało kto oczekiwał, że którakolwiek strona odpuści.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 grudnia 2021 r. Rosja opublikowała projekty traktatów z żądaniem m.in. zakazu przyjęcia Ukrainy do NATO; USA i NATO je odrzuciły, a 24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję.",
+      "data": "2022-02-24",
+      "url": "https://en.wikipedia.org/wiki/Vladimir_Putin's_December_2021_ultimatum",
+      "title": "Vladimir Putin's December 2021 ultimatum – Wikipedia"
+     },
+     {
+      "fakt": "10 grudnia 2026 r. rozmowy o zakończeniu wojny nadal trwały bez porozumienia; przedstawiciele USA, Ukrainy i Europy uzgadniali stanowiska na kolejne rundy.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia – Al Jazeera"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że żadna ze stron nie zamierza rezygnować ze swoich interesów, i rzeczywiście ani Rosja, ani Ukraina ze wsparciem Zachodu z nich nie ustąpiły."
+    }
+   }
+  },
+  "marek-budzisz-r1-rosja-zagrozeniem-dla-europy-srodkowo-wschodniej": {
+   "person": "marek-budzisz",
+   "thesis": "Mimo słabej demografii i gospodarki Rosja pozostanie w nieodległej przyszłości zagrożeniem dla Europy Środkowo-Wschodniej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "24 lutego 2022 r. Rosja rozpoczęła pełnoskalową inwazję na Ukrainę. W nocy z 9 na 10 września 2025 r. rosyjskie drony naruszyły przestrzeń powietrzną Polski i część z nich zestrzelono, po czym NATO uruchomiło operację Eastern Sentry.",
+   "outcomeDate": "2022-02-24",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian invasion of Ukraine — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine"
+    },
+    {
+     "title": "NATO Downs Russian Drones over Poland — Arms Control Association",
+     "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W czerwcu 2021 r., po wiosennej koncentracji wojsk rosyjskich przy granicy Ukrainy, NATO i większość analityków uznawały Rosję za główne zagrożenie dla wschodniej flanki.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "24 lutego 2022 r. rozpoczęła się pełnoskalowa rosyjska inwazja na Ukrainę.",
+      "data": "2022-02-24",
+      "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine",
+      "title": "Russian invasion of Ukraine — Wikipedia"
+     },
+     {
+      "fakt": "W polskiej przestrzeni powietrznej wykryto 21 rosyjskich dronów, co najmniej trzy zestrzelono; NATO uruchomiło Eastern Sentry.",
+      "data": "2025-09-10",
+      "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland",
+      "title": "NATO Downs Russian Drones over Poland — Arms Control Association"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Słabości demograficzne i gospodarcze istotnie nie powstrzymały Rosji, ale zamiast krótkiej „chirurgicznej” wojny z małym znaczeniem liczebności toczy ona wieloletnią wojnę na wyniszczenie, w której zasoby ludzkie są kluczowe."
+    }
+   }
+  },
+  "marek-budzisz-r1-polityka-klimatyczna-zagrozi-rosji-po-2030": {
+   "person": "marek-budzisz",
+   "thesis": "Europejska polityka klimatyczna zacznie poważnie zagrażać interesom Rosji dopiero w latach 2030–2040.",
+   "outcome": "otwarta",
+   "outcomeNote": "Okres 2030–2040 jeszcze się nie zaczął. Unijny graniczny podatek węglowy (CBAM) wszedł w fazę płatną 1 stycznia 2026 r., ale to za mało, by rozstrzygnąć, kiedy polityka klimatyczna UE stanie się dla Rosji realnym zagrożeniem.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Start of the definitive period of the CBAM in the EU",
+     "url": "https://trade.ec.europa.eu/access-to-markets/en/news/start-definitive-period-cbam-eu"
+    }
+   ],
+   "prior": 0.5,
+   "priorConfidence": "niska",
+   "priorContext": "W czerwcu 2021 r. trwały zapowiedzi pakietu „Fit for 55” z CBAM, a w Rosji dyskutowano o kosztach dla eksportu; przeważał pogląd, że największe skutki dekarbonizacji Europy dla rosyjskich surowców przyjdą po 2030 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "1 stycznia 2026 r. rozpoczął się okres właściwy unijnego mechanizmu CBAM, w którym importerzy płacą za emisje wbudowane w towary.",
+      "data": "2026-01-01",
+      "url": "https://trade.ec.europa.eu/access-to-markets/en/news/start-definitive-period-cbam-eu",
+      "title": "Start of the definitive period of the CBAM in the EU"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "marek-budzisz-r1-rosja-zdolna-pokonac-ukraine-militarnie": {
+   "person": "marek-budzisz",
+   "thesis": "W razie wojny Rosja będzie miała potencjał, by pokonać Ukrainę militarnie (choć skuteczna okupacja jest wątpliwa).",
+   "outcome": "chybiona",
+   "outcomeNote": "Rosja rozpoczęła pełnoskalową inwazję w lutym 2022 r., ale już na przełomie marca i kwietnia wycofała się spod Kijowa. Do końca 2026 r. nie pokonała Ukrainy: walki trwają, a według cytowanego przez Reutersa analityka netto zdobyła w 2026 r. tylko około 200 km².",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Battle of Kyiv (2022) – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Kyiv_(2022)"
+    },
+    {
+     "title": "Russia took 1,400 sq km of Ukraine in 2026, Kyiv retook 1,200 sq km, analyst says",
+     "url": "https://www.yahoo.com/news/world/articles/russia-took-1-400-sq-180626428.html"
+    },
+    {
+     "title": "ISW Russian Offensive Campaign Assessment, December 28, 2026 – Kyiv Post",
+     "url": "https://www.kyivpost.com/post/94130"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W czerwcu 2021 r., po wiosennej koncentracji rosyjskich wojsk przy granicy, dominowało przekonanie o dużej przewadze militarnej Rosji i o tym, że w otwartej wojnie Ukraina nie zdoła jej powstrzymać, choć okupacja byłaby kosztowna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja ogłosiła 29 marca 2022 r. wycofanie sił spod Kijowa, a 2 kwietnia Ukraina poinformowała o odzyskaniu całego obwodu kijowskiego.",
+      "data": "2022-04-02",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kyiv_(2022)",
+      "title": "Battle of Kyiv (2022) – Wikipedia"
+     },
+     {
+      "fakt": "Według analityka Clémenta Molina Rosja zajęła w 2026 r. ok. 1400 km², a Ukraina odzyskała ok. 1200 km².",
+      "data": "2026",
+      "url": "https://www.yahoo.com/news/world/articles/russia-took-1-400-sq-180626428.html",
+      "title": "Russia took 1,400 sq km of Ukraine in 2026, Kyiv retook 1,200 sq km, analyst says"
+     },
+     {
+      "fakt": "28 grudnia 2026 r. wojna nadal trwała: Ukraina odpierała rosyjskie ataki, a żadna ze stron nie posunęła się tego dnia naprzód.",
+      "data": "2026-12-28",
+      "url": "https://www.kyivpost.com/post/94130",
+      "title": "ISW Russian Offensive Campaign Assessment, December 28, 2026 – Kyiv Post"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na przewagę budżetową, własny przemysł zbrojeniowy i głębię strategiczną Rosji; te zasoby pozwoliły jej prowadzić długą wojnę i zająć część terytorium, ale nie wystarczyły do pokonania Ukrainy."
+    }
+   }
+  },
+  "marek-budzisz-r1-bez-nuclear-sharing-dla-polski": {
+   "person": "marek-budzisz",
+   "thesis": "Administracja Bidena nie włączy Polski do programu NATO Nuclear Sharing.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do końca kadencji Joe Bidena (styczeń 2025 r.) Polski nie włączono do programu. W październiku 2022 r., po sugestiach prezydenta Dudy, Departament Stanu oświadczył, że USA nie planują rozmieszczać broni jądrowej w państwach przyjętych do NATO po 1997 r.",
+   "outcomeDate": "2025-01-20",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Department of State says US doesn't plan to deploy nuclear weapons in post-1997 NATO member states",
+     "url": "https://tvn24.pl/tvn24-news-in-english/department-of-state-says-us-doesnt-plan-to-deploy-nuclear-weapons-in-post-1997-nato-member-states-6152707"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W połowie 2021 r. NATO trzymało się deklaracji z 1997 r. o braku zamiaru rozmieszczania broni jądrowej w nowych państwach członkowskich, a administracja Bidena szukała dialogu o stabilności strategicznej z Rosją (szczyt w Genewie).",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "6 października 2022 r. rzecznik Departamentu Stanu oświadczył, że USA nie mają planów rozmieszczenia broni jądrowej na terytorium państw NATO przyjętych po 1997 r.",
+      "data": "2022-10-06",
+      "url": "https://tvn24.pl/tvn24-news-in-english/department-of-state-says-us-doesnt-plan-to-deploy-nuclear-weapons-in-post-1997-nato-member-states-6152707",
+      "title": "Department of State says US doesn't plan to deploy nuclear weapons in post-1997 NATO member states"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na chęć Waszyngtonu do porozumienia strategicznego i rozbrojeniowego z Rosją; po inwazji z 2022 r. ten dialog się załamał, a mimo to USA nadal nie planowały rozszerzenia programu."
+    }
+   }
+  }
+ }
+}

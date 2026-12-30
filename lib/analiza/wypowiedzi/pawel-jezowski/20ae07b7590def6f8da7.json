@@ -1,0 +1,97 @@
+{
+ "sourceId": "20ae07b7590def6f8da7",
+ "kind": "article",
+ "person": "pawel-jezowski",
+ "speakerShare": 0.7,
+ "notes": "Przegląd wiadomości; liczne cytaty z mediów (Wiorstka, RBC, związki, eksperci). Komentarze autora przy awariach ciepłowniczych i taksówkach/leasingu. Ironię o weteranach pominięto.",
+ "statements": [
+  {
+   "quote": "Zimowe bingo się rozkręca kolejne awarie. Regiony rosyjskie borykały się z serią awarii mediów jeszcze przed pojawieniem się pierwszych silnych mrozów.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Zimą 2024/2025 awarie ogrzewania i sieci komunalnych w rosyjskich regionach będą się nasilać.",
+   "topic": "rosja-awarie-komunalne-zima",
+   "type": "prognoza",
+   "horizon": "zima 2024/2025",
+   "certainty": "srednia",
+   "certaintyWords": "„się rozkręca”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "awarie mediów w regionach Rosji"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "brak progu liczby awarii"
+    ],
+    "termin": [
+     true,
+     "trwająca zima"
+    ],
+    "kierunek": [
+     true,
+     "nasilenie"
+    ]
+   }
+  },
+  {
+   "quote": "Bank VTB, rozmawialiśmy wczoraj o nich z Markiem Meissnerem, oraz mówiliśmy wam jak wysokie stopy przełożą się na sektor firm leasingowch.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Wysokie stopy procentowe w Rosji uderzą w sektor firm leasingowych.",
+   "topic": "rosja-stopy-kryzys-leasingu",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "„przełożą się”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "rosyjski sektor leasingowy"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "nie określono skali ani miary skutku"
+    ],
+    "termin": [
+     false,
+     "brak okna czasowego"
+    ],
+    "kierunek": [
+     true,
+     "negatywny wpływ wynika z kontekstu"
+    ]
+   }
+  },
+  {
+   "quote": "W Rosji nastąpi spadek oddawania do użytku centrów handlowych o 70%",
+   "time": null,
+   "speaker": "prawdopodobnie",
+   "claim": "W latach 2022–2027 średni roczny wolumen oddawanych w Rosji powierzchni handlowych będzie o 70% niższy niż w latach 2015–2019 (ok. 400 tys. m² rocznie).",
+   "topic": "rosja-centra-handlowe-spadek",
+   "type": "prognoza",
+   "horizon": "2022–2027",
+   "certainty": "wysoka",
+   "certaintyWords": "„nastąpi”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "oddawane centra handlowe w Rosji"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "mierzalny wolumen"
+    ],
+    "termin": [
+     true,
+     "2022–2027 według tekstu"
+    ],
+    "kierunek": [
+     true,
+     "spadek o 70%"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

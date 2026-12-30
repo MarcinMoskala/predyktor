@@ -1,0 +1,539 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-30",
+ "kontrola": [],
+ "oceny": {
+  "konrad-muzyka-r1-brak-rosyjskiego-ataku-z-bialorusi": {
+   "person": "konrad-muzyka",
+   "thesis": "Na obecnym etapie wojny Rosja nie uderzy na Ukrainę z terytorium Białorusi (ryzyko minimalne, bliskie zeru).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od kwietnia do końca grudnia 2026 r. nie doszło do żadnego uderzenia lądowego z Białorusi. 27 grudnia ukraińska straż graniczna informowała, że nie ma tam rosyjskich sił zdolnych do natarcia. Białoruś pomagała jedynie pośrednio, m.in. przez przekaźniki dla dronów i przestrzeń powietrzną dla rosyjskich rakiet.",
+   "outcomeDate": "2026-12-27",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "No Russian strike force in Belarus for Ukraine offensive",
+     "url": "https://ukrmedia.news/en/viyna/no-russian-strike-group-belarus-dpsu/"
+    },
+    {
+     "title": "Ukraine says Russian missiles crossed Belarusian airspace in pre-truce attack",
+     "url": "https://thedefensepost.com/2026/12/25/ukraine-says-russian-missiles-crossed-belarusian-airspace-in-pre-truce-attack/"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2026 r. Rosja nie miała na Białorusi zgrupowania uderzeniowego, a Łukaszenka od 2022 r. unikał bezpośredniego udziału w wojnie; ukraińskie ostrzeżenia dotyczyły głównie dronów i możliwych prowokacji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rzecznik ukraińskiej straży granicznej Andrij Demczenko oświadczył, że na Białorusi nie ma rosyjskich wojsk w liczbie wystarczającej nawet na małą grupę uderzeniową.",
+      "data": "2026-12-27",
+      "url": "https://ukrmedia.news/en/viyna/no-russian-strike-group-belarus-dpsu/",
+      "title": "No Russian strike force in Belarus for Ukraine offensive"
+     },
+     {
+      "fakt": "Podczas zmasowanego ataku 23 grudnia 2026 r. część rosyjskich rakiet przeleciała przez białoruską przestrzeń powietrzną; nie doniesiono o ataku lądowym z Białorusi.",
+      "data": "2026-12-25",
+      "url": "https://thedefensepost.com/2026/12/25/ukraine-says-russian-missiles-crossed-belarusian-airspace-in-pre-truce-attack/",
+      "title": "Ukraine says Russian missiles crossed Belarusian airspace in pre-truce attack"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że rola Białorusi ogranicza się do udostępniania terytorium i przestrzeni powietrznej dla dronów i rakiet, i tak było do końca 2026 r."
+    }
+   }
+  },
+  "konrad-muzyka-r1-nato-nie-zaatakuje-bialorusi-rosji": {
+   "person": "konrad-muzyka",
+   "thesis": "NATO nie zaatakuje Białorusi ani Rosji.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do końca 2026 r. NATO nie zaatakowało ani Rosji, ani Białorusi. Autor nie podał jednak terminu, więc tej zapowiedzi nie da się jeszcze ostatecznie rozliczyć.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2026 r. żadne państwo NATO nie planowało ani nie zapowiadało ataku na Rosję czy Białoruś, a sojusz podkreślał obronny charakter swoich działań.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "konrad-muzyka-r1-polska-niechec-do-kontaktow-z-bialorusia": {
+   "person": "konrad-muzyka",
+   "thesis": "Polska niechęć do zacieśniania kontaktów z Białorusią będzie się utrzymywać.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "17 listopada 2025 r. Polska ponownie otworzyła dwa przejścia graniczne z Białorusią, a 28 kwietnia 2026 r. doszło do wymiany więźniów, w której wolność odzyskał Andrzej Poczobut. We wrześniu 2026 r. Radosław Sikorski spotkał się w Nowym Jorku z szefem białoruskiego MSZ i mówił o gotowości do odmrażania relacji. Warszawa pozostaje ostrożna, ale kontakty wyraźnie się ożywiły.",
+   "outcomeDate": "2026-09-22",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Od poniedziałku otwieramy dwa przejścia graniczne z Białorusią – MSWiA",
+     "url": "https://www.gov.pl/web/mswia/od-poniedzialku-otwieramy-dwa-przejscia-graniczne-z-bialorusia"
+    },
+    {
+     "title": "Andrzej Poczobut uwolniony. Radosław Sikorski komentuje – TVN24",
+     "url": "https://tvn24.pl/polska/andrzej-poczobut-uwolniony-radoslaw-sikorski-komentuje-st9020891"
+    },
+    {
+     "title": "Radosław Sikorski spotkał się w Nowym Jorku z szefem białoruskiej dyplomacji – Polskie Radio",
+     "url": "https://www.polskieradio.pl/399/7975/Artykul/3734688,radoslaw-sikorski-spotkal-sie-w-nowym-jorku-z-szefem-bialoruskiej-dyplomacji"
+    }
+   ],
+   "prior": 0.82,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2025 r., tuż po wtargnięciu rosyjskich dronów i przed zamknięciem granicy w związku z manewrami Zapad, stosunki Polski z Białorusią były bardzo złe: trwał kryzys migracyjny, a Poczobut siedział w więzieniu. Jednocześnie USA zaczynały rozmowy z Mińskiem, ale szybkiego ocieplenia po stronie polskiej raczej nie oczekiwano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od 17 listopada 2025 r. Polska przywróciła ruch na przejściach Kuźnica Białostocka–Bruzgi i Bobrowniki–Bierestowica (z ograniczeniami).",
+      "data": "2025-11-17",
+      "url": "https://www.gov.pl/web/mswia/od-poniedzialku-otwieramy-dwa-przejscia-graniczne-z-bialorusia",
+      "title": "Od poniedziałku otwieramy dwa przejścia graniczne z Białorusią – MSWiA"
+     },
+     {
+      "fakt": "28 kwietnia 2026 r. Andrzej Poczobut został uwolniony w ramach wymiany więźniów; Sikorski przestrzegał jednocześnie przed zbyt dużymi nadziejami na poprawę relacji.",
+      "data": "2026-04-28",
+      "url": "https://tvn24.pl/polska/andrzej-poczobut-uwolniony-radoslaw-sikorski-komentuje-st9020891",
+      "title": "Andrzej Poczobut uwolniony. Radosław Sikorski komentuje – TVN24"
+     },
+     {
+      "fakt": "22 września 2026 r. Sikorski spotkał się w Nowym Jorku z ministrem Maksymem Ryżenkowem, rozmawiał o granicy i bezpieczeństwie i zadeklarował gotowość do odmrażania stosunków, gdy chce tego sąsiad.",
+      "data": "2026-09-22",
+      "url": "https://www.polskieradio.pl/399/7975/Artykul/3734688,radoslaw-sikorski-spotkal-sie-w-nowym-jorku-z-szefem-bialoruskiej-dyplomacji",
+      "title": "Radosław Sikorski spotkał się w Nowym Jorku z szefem białoruskiej dyplomacji – Polskie Radio"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał, że Polska nie nabierze się na białoruską strategię kija i marchewki w warunkach presji migracyjnej; Warszawa rzeczywiście zachowała zastrzeżenia, ale mimo to podjęła kontakty."
+    }
+   }
+  },
+  "konrad-muzyka-r1-bitwa-o-slowiansk-kramatorsk-2026": {
+   "person": "konrad-muzyka",
+   "thesis": "Do końca 2026 r. rozpocznie się bitwa o Słowiańsk i Kramatorsk, a Rosjanie zaczną je infiltrować niewielkimi oddziałami.",
+   "outcome": "chybiona",
+   "outcomeNote": "Do końca grudnia 2026 r. walki toczyły się na podejściach do obu miast, a w grudniu Rosjanie byli około 8–10 km od Słowiańska. Miasta były intensywnie bombardowane i atakowane dronami, ale nie znaleziono doniesień o rosyjskich grupach w ich granicach. Pod koniec listopada strona ukraińska informowała, że rosyjski plan dotarcia do obu miast przed zimą się nie powiódł.",
+   "outcomeDate": "2026",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "'We need to hope for the best' as Russian troops approach Sloviansk – Kyiv Independent",
+     "url": "https://kyivindependent.com/we-need-to-hope-for-the-best-as-russian-troops-approach-sloviansk-residents-cling-to-christmas-celebrations/"
+    },
+    {
+     "title": "«Найважча зима з часів Другої світової». Мер Словʼянська – Радіо Свобода",
+     "url": "https://www.radiosvoboda.org/a/slovyansk-vadym-lyakh-zhyttya-v-misti-evakuatsiya/33912766.html"
+    },
+    {
+     "title": "Russian plans to reach Kramatorsk and Sloviansk by winter completely foiled – Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4188946-russian-plans-to-reach-kramatorsk-and-sloviansk-by-winter-completely-foiled-military.html"
+    }
+   ],
+   "prior": 0.5,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec sierpnia 2026 r. Rosjanie nacierali na Słowiańsk od wschodu, infiltrowali Mikołajówkę i byli kilkanaście kilometrów od miast. Część analityków spodziewała się pierwszych infiltracji do grudnia, inni uważali szybkie dojście za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku grudnia 2026 r. siły rosyjskie były 8–10 km od Słowiańska; reportaż opisuje bombardowania i ataki dronów, bez wojsk rosyjskich w mieście.",
+      "data": "2026-12-20",
+      "url": "https://kyivindependent.com/we-need-to-hope-for-the-best-as-russian-troops-approach-sloviansk-residents-cling-to-christmas-celebrations/",
+      "title": "'We need to hope for the best' as Russian troops approach Sloviansk – Kyiv Independent"
+     },
+     {
+      "fakt": "4 grudnia 2026 r. Rosjanie byli około 8 km w linii prostej od Słowiańska; ostatni odnotowany przez DeepState postęp (25 listopada) był pod Raj-Ołeksandriwką.",
+      "data": "2026-12-04",
+      "url": "https://www.radiosvoboda.org/a/slovyansk-vadym-lyakh-zhyttya-v-misti-evakuatsiya/33912766.html",
+      "title": "«Найважча зима з часів Другої світової». Мер Словʼянська – Радіо Свобода"
+     },
+     {
+      "fakt": "26 listopada 2026 r. ppłk Maksym Żorin mówił, że Rosjanie planowali dojść do Kramatorska i Słowiańska przed zimą, ale nie są w stanie wejść do Kramatorska ani go obejść.",
+      "data": "2026-11-26",
+      "url": "https://www.ukrinform.net/rubric-ato/4188946-russian-plans-to-reach-kramatorsk-and-sloviansk-by-winter-completely-foiled-military.html",
+      "title": "Russian plans to reach Kramatorsk and Sloviansk by winter completely foiled – Ukrinform"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "konrad-muzyka-r1-kramatorsk-slowiansk-niezajete-do-polowy-2027": {
+   "person": "konrad-muzyka",
+   "thesis": "Rosjanie prawdopodobnie nie zajmą Kramatorska i Słowiańska do połowy 2027 r.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do końca grudnia 2026 r. Rosjanie nie zajęli żadnego z tych miast, choć są blisko: pod koniec grudnia od Słowiańska dzieliło ich około 8–10 km, a na początku grudnia toczyli ciężkie walki o Dobropillę, próbując przebić się ku zachodnim podejściom do Kramatorska. Termin upływa dopiero w połowie 2027 r.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Moscow and Kyiv enter winter locked in a fierce new battle (Meduza)",
+     "url": "https://meduza.io/en/feature/2026/12/02/moscow-and-kyiv-enter-winter-locked-in-a-fierce-new-battle-as-russian-forces-try-to-seize-a-town-vital-to-the-defense-of-the-entire-donbas-but-struggle-to-overcome-ukrainian-resistance"
+    },
+    {
+     "title": "Sloviansk under glide bombs: how Ukraine is holding a Donetsk hub now 8 to 10 km from the front",
+     "url": "https://oskarhallgrimsson.substack.com/p/sloviansk-under-glide-bombs-how-ukraine"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec sierpnia 2026 r. Rosjanie byli kilka–kilkanaście kilometrów od obu miast i uznawali je za główny cel, ale ich postępy były bardzo powolne i większość analityków nie oczekiwała szybkiego zdobycia tak dużej aglomeracji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku grudnia 2026 r. główne rosyjskie natarcie szło przez rejon Dobropilli ku zachodnim podejściom do Kramatorska; Rosjanie nie byli w położeniu pozwalającym nacierać na wschodnie przedmieścia Kramatorska ani na Słowiańsk.",
+      "data": "2026-12-02",
+      "url": "https://meduza.io/en/feature/2026/12/02/moscow-and-kyiv-enter-winter-locked-in-a-fierce-new-battle-as-russian-forces-try-to-seize-a-town-vital-to-the-defense-of-the-entire-donbas-but-struggle-to-overcome-ukrainian-resistance",
+      "title": "Moscow and Kyiv enter winter locked in a fierce new battle (Meduza)"
+     },
+     {
+      "fakt": "Pod koniec grudnia 2026 r. wojska rosyjskie były około 8–10 km od Słowiańska, który pozostawał pod kontrolą Ukrainy.",
+      "data": "2026-12-27",
+      "url": "https://oskarhallgrimsson.substack.com/p/sloviansk-under-glide-bombs-how-ukraine",
+      "title": "Sloviansk under glide bombs: how Ukraine is holding a Donetsk hub now 8 to 10 km from the front"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor oparł się na dotychczasowym sposobie działania Rosjan (infiltracja małymi grupami, powolne postępy); do końca 2026 r. posuwali się wolno i miast nie zdobyli, ale pełna weryfikacja nastąpi w 2027 r."
+    }
+   }
+  },
+  "konrad-muzyka-r1-wyludnienie-i-zniszczenie-slowianska-kramatorska": {
+   "person": "konrad-muzyka",
+   "thesis": "Słowiańsk i Kramatorsk czeka wyludnienie i poważne zniszczenie w walkach.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Jesienią 2026 r. oba miasta szybko się wyludniały: w gminach Kramatorska i Słowiańska pod koniec października zostało 49 tys. cywilów, a pod koniec listopada 37 tys. (przed 2022 r. same miasta miały razem około 320 tys.). Codzienne bombardowania bombami szybującymi mocno je zniszczyły, a większość dzielnic została bez prądu, gazu i ogrzewania.",
+   "outcomeDate": "2026-11-26",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "37,000 civilians remain in Kramatorsk and Sloviansk communities (Ukrinform)",
+     "url": "https://www.ukrinform.net/rubric-society/4188694-37000-civilians-remain-in-kramatorsk-and-sloviansk-communities.html"
+    },
+    {
+     "title": "Ukraine: Escalating fighting in the Donbas leads to a 'wave of evacuations' (France 24)",
+     "url": "https://www.france24.com/en/europe/20261217-ukraine-fighting-donbas-wave-evacuations"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2026 r. front był już blisko, na miasta spadały bomby szybujące i trwała ewakuacja, a los Bachmutu czy Pokrowska sugerował podobny scenariusz.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Liczba cywilów w gminach Kramatorska i Słowiańska spadła z 49 tys. (28 października) do 37 tys.",
+      "data": "2026-11-26",
+      "url": "https://www.ukrinform.net/rubric-society/4188694-37000-civilians-remain-in-kramatorsk-and-sloviansk-communities.html",
+      "title": "37,000 civilians remain in Kramatorsk and Sloviansk communities (Ukrinform)"
+     },
+     {
+      "fakt": "W listopadzie z obu miast wyjechało ponad 10 tys. osób; w miastach widać zburzone budynki, większość dzielnic nie ma ogrzewania, gazu ani prądu, a 1 grudnia trzy bomby FAB-500 uszkodziły w Słowiańsku 10 bloków.",
+      "data": "2026-12-17",
+      "url": "https://www.france24.com/en/europe/20261217-ukraine-fighting-donbas-wave-evacuations",
+      "title": "Ukraine: Escalating fighting in the Donbas leads to a 'wave of evacuations' (France 24)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor przewidywał, że zbliżający się front i bomby KAB wypędzą cywilów i zniszczą miasta, co pokazały ewakuacje i naloty z jesieni 2026 r."
+    }
+   }
+  },
+  "konrad-muzyka-r1-rosja-skupiona-na-aglomeracji-slowiansko-kramatorskiej": {
+   "person": "konrad-muzyka",
+   "thesis": "Przez 2–3 miesiące od końca sierpnia 2026 r. sposób prowadzenia walk się nie zmieni, a Rosjanie skupią się na aglomeracji słowiańsko-kramatorskiej, przy ograniczonych ukraińskich kontratakach gdzie indziej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od września do listopada 2026 r. walki nadal miały charakter pozycyjny, z dronami i infiltracją małymi grupami. Główny rosyjski wysiłek szedł ku Kramatorskowi (przez Kostiantynówkę i Dobropillę), a Ukraińcy kontratakowali lokalnie, m.in. na styku obwodów zaporoskiego, dniepropetrowskiego i donieckiego, ale też pod Łymanem.",
+   "outcomeDate": "2026-11-30",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Moscow and Kyiv enter winter locked in a fierce new battle (Meduza)",
+     "url": "https://meduza.io/en/feature/2026/12/02/moscow-and-kyiv-enter-winter-locked-in-a-fierce-new-battle-as-russian-forces-try-to-seize-a-town-vital-to-the-defense-of-the-entire-donbas-but-struggle-to-overcome-ukrainian-resistance"
+    },
+    {
+     "title": "Ukraine Front Line, November 2026: Ground Gained, Ground Lost, and Why the Counters Disagree",
+     "url": "https://www.projectleaflet.com/post/ukraine-front-line-november-2026-ground-gained-ground-lost-and-why-the-counters-disagree"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec sierpnia 2026 r. front zmieniał się powoli, a Kramatorsk i Słowiańsk powszechnie uznawano za główny cel Rosji; niewiadomą były ewentualna mobilizacja i rozmowy pokojowe.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku grudnia jedynym aktywnym rosyjskim odcinkiem ofensywnym był front Kostiantynówka–Pokrowsk z celem przebicia się ku Kramatorskowi; Ukraińcy kontratakowali m.in. nad rzeką Mokri Jały i pod Łymanem (operacja Vivaldi).",
+      "data": "2026-12-02",
+      "url": "https://meduza.io/en/feature/2026/12/02/moscow-and-kyiv-enter-winter-locked-in-a-fierce-new-battle-as-russian-forces-try-to-seize-a-town-vital-to-the-defense-of-the-entire-donbas-but-struggle-to-overcome-ukrainian-resistance",
+      "title": "Moscow and Kyiv enter winter locked in a fierce new battle (Meduza)"
+     },
+     {
+      "fakt": "Według danych ISW we wrześniu i październiku 2026 r. zdobycze Rosji były niewielkie (ok. 176 i 140 km²), a najsilniejszy nacisk szedł w rejonie Dobropilli ku drodze na Kramatorsk.",
+      "data": "2026-11",
+      "url": "https://www.projectleaflet.com/post/ukraine-front-line-november-2026-ground-gained-ground-lost-and-why-the-counters-disagree",
+      "title": "Ukraine Front Line, November 2026: Ground Gained, Ground Lost, and Why the Counters Disagree"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "konrad-muzyka-r1-ograniczone-ukrainskie-kontrataki-na-poludniu": {
+   "person": "konrad-muzyka",
+   "thesis": "Przez najbliższe 2–3 miesiące od końca sierpnia 2026 r. Ukraińcy będą próbowali ograniczonych kontrataków poza priorytetowymi dla Rosji odcinkami, głównie na południu i południowym wschodzie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od września do listopada 2026 r. Ukraińcy dalej kontratakowali na południowym wschodzie: odzyskali m.in. wsie nad rzeką Mokri Jały, Komar i pod koniec listopada Filię. Prowadzili też od września dużą operację pod Łymanem na północy (według ukraińskich danych blisko 400 km²), więc kontrataki nie ograniczały się do południa.",
+   "outcomeDate": "2026-11-30",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "2026 Southern Ukraine counteroffensive – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Southern_Ukraine_counteroffensive"
+    },
+    {
+     "title": "2026 Ukrainian counteroffensives – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Ukrainian_counteroffensives"
+    },
+    {
+     "title": "2026 Ukrainian counteroffensives – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Ukrainian_counteroffensives"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec sierpnia 2026 r. ukraińskie kontrataki na południu (kierunek ołeksandriwski) trwały od miesięcy i przynosiły zyski terenowe, więc ich kontynuacja była bardzo prawdopodobna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku września wojska ukraińskie poszerzyły teren na wschodnim brzegu Mokrych Jałów, a 25 października ISW odnotował ukraińską kontrolę nad Komarem, Perebudową i Fedoriwką.",
+      "data": "2026-10-25",
+      "url": "https://en.wikipedia.org/wiki/2026_Southern_Ukraine_counteroffensive",
+      "title": "2026 Southern Ukraine counteroffensive – Wikipedia"
+     },
+     {
+      "fakt": "30 listopada 1. Korpus Azow ogłosił odzyskanie Filii po trzytygodniowej operacji.",
+      "data": "2026-11-30",
+      "url": "https://en.wikipedia.org/wiki/2026_Ukrainian_counteroffensives",
+      "title": "2026 Ukrainian counteroffensives – Wikipedia"
+     },
+     {
+      "fakt": "15 września gen. Biłecki potwierdził ukraińską operację zaczepną pod Łymanem (Vivaldi), czyli poza południem.",
+      "data": "2026-09-15",
+      "url": "https://en.wikipedia.org/wiki/2026_Ukrainian_counteroffensives",
+      "title": "2026 Ukrainian counteroffensives – Wikipedia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor zakładał, że Rosjanie skupią się na aglomeracji słowiańsko-kramatorskiej, a Ukraińcy wykorzystają inne odcinki; kontrataki poszły jednak także na kierunek łymański, bezpośrednio związany z walką o Słowiańsk."
+    }
+   }
+  },
+  "konrad-muzyka-r1-mobilizacja-w-rosji-a-zalamanie-obrony": {
+   "person": "konrad-muzyka",
+   "thesis": "Jeśli Rosja zmobilizuje kilkaset tysięcy dodatkowych żołnierzy, sytuacja na froncie zasadniczo się zmieni: Ukraińcom może zabraknąć dronów do odpierania kolejnych fal natarcia, a bez wsparcia dronowego ich obrona się załamie.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza zakładała, że Rosja zmobilizuje dodatkowo kilkaset tysięcy żołnierzy. Do 30 grudnia 2026 r. takiej mobilizacji nie ogłoszono; dekret z 25 grudnia o powołaniu 286 tys. osób w 2027 r. dotyczy zwykłego poboru, a nie mobilizacji rezerwistów.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin Orders 286,000 Russians Drafted for 2027, Second-Largest Call-Up in a Decade",
+     "url": "https://political.org/2026/12/25/putin-orders-286000-russians-drafted-for-2027-second-largest-call-up-in-a-decade/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Dekret z 25 grudnia 2026 r. o powołaniu 286 tys. osób w 2027 r. obejmuje zwykły pobór, a nie mobilizację rezerwistów.",
+      "data": "2026-12-25",
+      "url": "https://political.org/2026/12/25/putin-orders-286000-russians-drafted-for-2027-second-largest-call-up-in-a-decade/",
+      "title": "Putin Orders 286,000 Russians Drafted for 2027, Second-Largest Call-Up in a Decade"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "konrad-muzyka-r1-bez-konwencjonalnego-ataku-na-nato": {
+   "person": "konrad-muzyka",
+   "thesis": "Dopóki Rosja prowadzi wojnę na Ukrainie, nie przeprowadzi działań zbrojnych w tradycyjnym znaczeniu przeciwko państwom NATO, bo nie jest do tego zdolna.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do 30 grudnia 2026 r. nie doszło do konwencjonalnej napaści Rosji na żadne państwo NATO; były natomiast incydenty z dronami i pociskami oraz przypisywane Rosji ataki na statki u wybrzeży Rumunii. Wojna na Ukrainie nadal trwa, więc okres, którego dotyczy prognoza, się nie skończył.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace - CBS News",
+     "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2026 r. pojawiały się doniesienia o możliwej rosyjskiej prowokacji lub ograniczonym ataku na państwo NATO, ale otwartą konwencjonalną napaść w czasie trwania wojny na Ukrainie powszechnie uważano za bardzo mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "19 grudnia 2026 r. drony uderzyły w trzy statki na wodach rumuńskich, a następnego dnia rumuńskie F-16 zestrzeliły drona; Rumunia obwinia Rosję, która zaprzecza.",
+      "data": "2026-12-20",
+      "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+      "title": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace - CBS News"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "konrad-muzyka-r1-dalsze-dzialania-hybrydowe-przeciw-nato": {
+   "person": "konrad-muzyka",
+   "thesis": "Dopóki NATO nie zareaguje zdecydowanie, Rosja będzie nadal prowadzić działania hybrydowe: incydenty z dronami, uderzenia rakietowe w pola i naruszenia przestrzeni powietrznej państw Sojuszu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Incydenty trwały przez całą jesień: 20 listopada trzy rosyjskie pociski Ch-101 spadły w Polsce, 23 grudnia Finlandia zestrzeliła pocisk nad swoim terytorium, a 26 grudnia dron rozbił się w polu pod Hrubieszowem. NATO wzmacniało obronę, ale nie uzgodniło ostrzejszej odpowiedzi.",
+   "outcomeDate": "2026-12-26",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian Drone and Missile Incursions into NATO Territory: The Running Record",
+     "url": "https://www.grosswald.org/russian-drone-and-missile-incursions-nato-territory/"
+    },
+    {
+     "title": "Putin zabrał głos w sprawie drona, który naruszył polską przestrzeń powietrzną | Euronews",
+     "url": "https://pl.euronews.com/2026/12/28/putin-zabral-glos-w-sprawie-drona-ktory-naruszyl-polska-przestrzen-powietrzna"
+    },
+    {
+     "title": "As Russia probes NATO airspace, Europe debates defending Ukraine's skies - Atlantic Council",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-probes-nato-airspace-europe-debates-defending-ukraines-skies/"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2026 r. naruszenia przestrzeni powietrznej, incydenty z dronami i sabotaż przypisywane Rosji powtarzały się regularnie, a wojna z częstymi nalotami blisko granic NATO trwała. Ich dalsze występowanie było niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "20 listopada 2026 r. trzy pociski Ch-101 spadły w południowo-wschodniej Polsce; wcześniej jesienią odnotowano też liczne incydenty z dronami w Rumunii, na Litwie i w Estonii.",
+      "data": "2026-11-20",
+      "url": "https://www.grosswald.org/russian-drone-and-missile-incursions-nato-territory/",
+      "title": "Russian Drone and Missile Incursions into NATO Territory: The Running Record"
+     },
+     {
+      "fakt": "26 grudnia o 19:24 dron naruszył polską przestrzeń powietrzną i eksplodował na polu w Miętkiem-Kolonii; Putin zaprzecza, a polski rząd twierdzi, że dron był rosyjski. Putin przyznał natomiast naruszenie przestrzeni Finlandii przez rosyjski pocisk.",
+      "data": "2026-12-26",
+      "url": "https://pl.euronews.com/2026/12/28/putin-zabral-glos-w-sprawie-drona-ktory-naruszyl-polska-przestrzen-powietrzna",
+      "title": "Putin zabrał głos w sprawie drona, który naruszył polską przestrzeń powietrzną | Euronews"
+     },
+     {
+      "fakt": "Sekretarz generalny NATO przyznał, że nie ma konsensusu w sprawie rozszerzenia osłony powietrznej nad Ukrainę; po listopadowych pociskach nie zapadła decyzja całego Sojuszu o ostrzejszej reakcji.",
+      "data": "2026-12-22",
+      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-probes-nato-airspace-europe-debates-defending-ukraines-skies/",
+      "title": "As Russia probes NATO airspace, Europe debates defending Ukraine's skies - Atlantic Council"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "konrad-muzyka-r1-nasilenie-rosyjskich-prowokacji-wobec-nato": {
+   "person": "konrad-muzyka",
+   "thesis": "Dopóki NATO nie odpowie zdecydowanie, rosyjskie prowokacje wobec państw Sojuszu będą się nasilać, a Rosja będzie coraz bardziej podnosić poprzeczkę.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po 29 sierpnia 2026 r. incydenty stały się poważniejsze: od października drony uderzały w statki na Morzu Czarnym, 20 listopada trzy pociski manewrujące Ch-101 spadły w Polsce, 23 grudnia Finlandia zestrzeliła taki pocisk nad swoim terytorium, a 26 grudnia uzbrojony dron rozbił się pod Hrubieszowem. To wyraźny ruch w przewidywaną stronę, choć minęły dopiero cztery miesiące.",
+   "outcomeDate": "2026-12-26",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian Drone and Missile Incursions into NATO Territory: The Running Record",
+     "url": "https://www.grosswald.org/russian-drone-and-missile-incursions-nato-territory/"
+    },
+    {
+     "title": "Poland and Finland report new Russian military airspace violations",
+     "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations"
+    },
+    {
+     "title": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace - CBS News",
+     "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2026 r. mówiło się o możliwej rosyjskiej prowokacji wobec NATO, incydenty z dronami i sabotażem były częste, a w połowie sierpnia Sojusz przeprowadził demonstracyjne ćwiczenia lotnicze w rejonie Królewca. Dalsze nasilanie działań hybrydowych było powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "20 listopada 2026 r. trzy rosyjskie pociski manewrujące Ch-101 spadły w południowo-wschodniej Polsce (Nowy Lipowiec, Rudnik nad Sanem, Mołodycz).",
+      "data": "2026-11-20",
+      "url": "https://www.grosswald.org/russian-drone-and-missile-incursions-nato-territory/",
+      "title": "Russian Drone and Missile Incursions into NATO Territory: The Running Record"
+     },
+     {
+      "fakt": "Około 23 grudnia fińskie lotnictwo zestrzeliło obiekt uznany za prawdopodobnie uzbrojony rosyjski pocisk manewrujący, a 26 grudnia rosyjski dron naruszył przestrzeń powietrzną Polski.",
+      "data": "2026-12-26",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations",
+      "title": "Poland and Finland report new Russian military airspace violations"
+     },
+     {
+      "fakt": "19 grudnia drony uderzyły w trzy statki handlowe na wodach rumuńskich; prezydent Rumunii przypisał atak Rosji (Moskwa zaprzecza). Seria takich ataków trwa od października.",
+      "data": "2026-12-19",
+      "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+      "title": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace - CBS News"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}

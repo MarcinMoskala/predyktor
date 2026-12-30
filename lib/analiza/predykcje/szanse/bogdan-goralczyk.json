@@ -1170,17 +1170,17 @@
   ]
  },
  "bgs-rywalizacja-usa-chiny-bedzie-trwala": {
-  "thesis": "Strategiczna rywalizacja USA z Chinami ma charakter strukturalny: będzie długotrwała, wszechstronna i narastająca, niezależnie od wyniku wyborów w USA w 2024 r.",
+  "thesis": "Stosunki USA–Chiny wchodzą w długotrwałą, strukturalną erę rywalizacji i sporów, której nie da się zatrzymać i która będzie narastać niezależnie od tego, kto rządzi w USA.",
   "rundy": [
    {
-    "prior": 0.94,
+    "prior": 0.91,
     "priorConfidence": "wysoka",
-    "priorContext": "Pod koniec 2023 r. po spotkaniu Biden–Xi w San Francisco trwała ostrożna stabilizacja, ale spory o technologie i Tajwan pozostawały. Obaj główni kandydaci USA byli twardzi wobec Chin."
+    "priorContext": "Wrześniowa wizyta Xi Jinpinga w USA przyniosła uzgodnienia w sprawie klimatu i cyberbezpieczeństwa, ale nie usunęła sporów o Morze Południowochińskie, hakerskie włamania i reguły gospodarcze. Wielu ekspertów mówiło już o rosnącej rywalizacji obu mocarstw, choć inni liczyli, że współzależność gospodarcza ją ograniczy."
    },
    {
-    "prior": 0.97,
-    "priorConfidence": "wysoka",
-    "priorContext": "Po spotkaniu Biden–Xi w listopadzie 2023 r. napięcie nieco zelżało, ale restrykcje technologiczne i cła pozostały. W USA panował ponadpartyjny konsensus wobec Chin."
+    "prior": 0.87,
+    "priorConfidence": "srednia",
+    "priorContext": "Xi Jinping właśnie zakończył wizytę państwową w USA, podczas której ogłoszono uzgodnienia w sprawie klimatu i cyberbezpieczeństwa, ale spory o Morze Południowochińskie i włamania hakerskie pozostały. Wśród ekspertów toczyła się żywa debata, czy wschodząca potęga i dotychczasowy hegemon są skazane na konfrontację."
    }
   ]
  },
@@ -3071,6 +3071,276 @@
     "prior": 0.5,
     "priorConfidence": "srednia",
     "priorContext": "Pod koniec listopada 2022 r. w Chinach trwały protesty przeciw restrykcjom, a liczba zakażeń była rekordowa. Władze ogłosiły wcześniej pewne poluzowania, a powszechnie spodziewano się powolnego otwierania w 2023 r. ze względu na słabe zaszczepienie seniorów."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-biden-przywroci-wartosci-w-dyplomacji": {
+  "thesis": "Prezydent Biden przywróci znaczenie wartości w polityce wobec Chin: ważne będą dla niego Tybet i Hongkong, a sprawa Tajwanu urośnie do kluczowej rangi w miesiącach po zaprzysiężeniu.",
+  "rundy": [
+   {
+    "prior": 0.81,
+    "priorConfidence": "srednia",
+    "priorContext": "Tuż po wyborach w USA oczekiwano, że Biden utrzyma twardy kurs wobec Chin, ale mocniej oprze go na sojuszach i prawach człowieka. W 2020 r. relacje zaostrzyły ustawa o bezpieczeństwie w Hongkongu i częstsze chińskie manewry lotnicze w pobliżu Tajwanu."
+   },
+   {
+    "prior": 0.84,
+    "priorConfidence": "srednia",
+    "priorContext": "Trzy tygodnie po wyborach w USA Joe Biden szykował się do objęcia urzędu, zapowiadając odbudowę sojuszy i większy nacisk na prawa człowieka. Relacje z Chinami były bardzo napięte po wojnie handlowej, ustawie o bezpieczeństwie w Hongkongu i nasileniu chińskiej aktywności wojskowej wokół Tajwanu; dyskutowano, na ile nowa administracja utrzyma twardy kurs."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-brak-interwencji-wojska-w-hongkongu": {
+  "thesis": "Chińskie wojsko raczej nie będzie interweniować w Hongkongu, by stłumić protesty z 2019 r.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Protesty w Hongkongu trwały od czerwca i stawały się coraz gwałtowniejsze. Media pokazywały koncentrację chińskich sił w Shenzhen, a Carrie Lam zapewniała, że władze chcą poradzić sobie same."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Latem 2019 r. protesty się radykalizowały, a chińskie media pokazywały siły zbrojne ćwiczące przy granicy. Szefowa administracji zapewniała, że Hongkong poradzi sobie sam, i większość analityków uważała interwencję za mało prawdopodobną."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-chiny-nieustepliwe-w-sporze-handlowym": {
+  "thesis": "Chiny na pewno nie ustąpią wobec próby narzucenia im przez USA własnych warunków w sporze handlowym.",
+  "rundy": [
+   {
+    "prior": 0.68,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2019 r. rozmowy handlowe załamały się, USA podniosły cła i uderzyły w Huawei, a Chiny odpowiedziały własnymi taryfami. Czekano na możliwe spotkanie Trumpa i Xi na szczycie G20 w Osace."
+   },
+   {
+    "prior": 0.87,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2019 r. rozmowy handlowe się załamały, USA podniosły cła i uderzyły w Huawei, a Chiny odpowiedziały własnymi cłami i białą księgą. Spodziewano się rozmów Trumpa z Xi na szczycie G20, ale bez pewności co do przełomu."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-chiny-rosja-bez-pelnej-odpowiedzialnosci-afganistan": {
+  "thesis": "Chiny, podobnie jak Rosja, nie wkroczą do Afganistanu biorąc na siebie całą odpowiedzialność za ten kraj, ale będą w nim odgrywać ważną rolę gospodarczo-polityczną.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "Talibowie właśnie zajęli Kabul, a zachodnie wojska kończyły ewakuację. Chiny w lipcu przyjęły delegację talibów i zachowywały otwarte kanały, a komentatorzy spierali się, czy Pekin wypełni próżnię po USA, czy pozostanie ostrożny z obawy przed niestabilnością."
+   },
+   {
+    "prior": 0.83,
+    "priorConfidence": "srednia",
+    "priorContext": "Dwa dni wcześniej talibowie zajęli Kabul, a Amerykanie i ich sojusznicy prowadzili chaotyczną ewakuację. Chiny, które w lipcu przyjęły delegację talibów, sygnalizowały gotowość do przyjaznych relacji; spekulowano, czy wypełnią próżnię po USA."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-nowy-pivot-usa-ku-azji": {
+  "thesis": "Administracja Bidena dokona kolejnego zwrotu USA ku Azji.",
+  "rundy": [
+   {
+    "prior": 0.91,
+    "priorConfidence": "wysoka",
+    "priorContext": "Biden wygrał wybory, a rywalizacja z Chinami była w Waszyngtonie przedmiotem rzadkiej zgody obu partii. Jego doradcy zapowiadali odbudowę sojuszy, także w Azji."
+   },
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po wyborach 2020 r. oczekiwano, że nowa administracja skupi się na rywalizacji z Chinami i odbudowie sojuszy w Azji. Pierwszy „pivot” z czasów Obamy uważano za niedokończony."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-odsloniecie-memorialu-trianon-w-budapeszcie": {
+  "thesis": "4 czerwca 2020 r. Viktor Orbán odsłoni przed parlamentem w Budapeszcie Memoriał Jedności Narodowej upamiętniający traktat z Trianon.",
+  "rundy": [
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku kwietnia 2020 r. Węgry były objęte stanem zagrożenia i ograniczeniami z powodu pandemii. Na 4 czerwca, stulecie traktatu z Trianon, planowano wcześniej uroczyste odsłonięcie memoriału w Budapeszcie."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku kwietnia 2020 r. Węgry miały stan zagrożenia i ograniczenia w poruszaniu się, a szczytu epidemii spodziewano się dopiero za kilka tygodni lub miesięcy. Rząd wcześniej zapowiadał obchody stulecia Trianon 4 czerwca."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-opozycja-nie-pokona-systemu-orbana": {
+  "thesis": "System Viktora Orbána zaszedł tak daleko, że nie da się go pokonać kartką wyborczą.",
+  "rundy": [
+   {
+    "prior": 0.64,
+    "priorConfidence": "srednia",
+    "priorContext": "Sześć partii opozycyjnych uzgodniło wspólny start i szykowało prawybory przed wyborami w 2022 r. Sondaże pokazywały wyrównaną walkę, choć Fidesz miał przewagę instytucjonalną i medialną."
+   },
+   {
+    "prior": 0.69,
+    "priorConfidence": "srednia",
+    "priorContext": "Latem 2021 r. sześć partii opozycyjnych szykowało prawybory i wspólny start, a sondaże pokazywały wyrównany wyścig. Wybory miały się odbyć wiosną 2022 r. w systemie korzystnym dla rządzących."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-pekin-bez-ustepstw-wobec-hongkongu": {
+  "thesis": "Pekin nie ustąpi przed żądaniami protestujących w Hongkongu i raczej nie dojdzie tam do rozmów okrągłego stołu.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Protesty trwały trzeci miesiąc, ustawa ekstradycyjna była zawieszona, lecz formalnie niewycofana. Demonstranci stawiali pięć żądań, w tym powszechne wybory, a Pekin mówił o nich coraz ostrzej."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Protesty trwały od trzech miesięcy i przybierały coraz ostrzejszą formę. Projekt ustawy ekstradycyjnej był zawieszony, lecz niewycofany, a Pekin ostro potępiał demonstrantów."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-pogorszenie-sytuacji-afganskich-kobiet": {
+  "thesis": "Pod rządami talibów los afgańskich kobiet się pogorszy.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Talibowie przejęli Kabul i zapowiadali, że prawa kobiet będą respektowane w ramach szariatu. Pamięć ich wcześniejszych rządów budziła powszechne obawy."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po zajęciu Kabulu talibowie obiecywali prawa kobiet „w ramach szariatu”. Wiele osób nie ufało tym zapewnieniom, pamiętając ich wcześniejsze rządy."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-polskie-media-bez-wegierskiego-wzoru": {
+  "thesis": "W Polsce sytuacja mediów nie eskaluje do podporządkowania ich władzy na wzór węgierski.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Kilka dni wcześniej Sejm uchwalił tzw. lex TVN, co wywołało protesty i ostrą reakcję USA; ustawa czekała na Senat i prezydenta. W 2020 r. państwowy Orlen ogłosił zakup Polska Press."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Kilka dni wcześniej Sejm przyjął lex TVN przy protestach i ostrej reakcji USA, a koalicja rządząca pękła. Senat i prezydent mogli jeszcze zablokować ustawę, a rynek mediów pozostawał zróżnicowany."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-portret-mao-zostanie-na-tiananmen": {
+  "thesis": "Dopóki Komunistyczna Partia Chin będzie u władzy, portret Mao będzie wisiał na bramie Tiananmen.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Chiny szykowały się do obchodów 70-lecia ChRL. Portret Mao wisiał na Tiananmen od dekad, a kierownictwo Xi Jinpinga przestrzegało przed podważaniem dorobku epoki maoistowskiej."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na kilka dni przed 70-leciem ChRL władze pod rządami Xi Jinpinga mocno podkreślały ciągłość z epoką Mao. Portret na Tiananmen uchodził za trwały symbol państwa i nie toczyła się publiczna debata o jego usunięciu."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-proba-rozszerzenia-pasa-i-szlaku-afganistan": {
+  "thesis": "Chiny będą próbowały rozszerzyć swoją Inicjatywę Pasa i Szlaku na Afganistan.",
+  "rundy": [
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "Po przejęciu władzy przez talibów Chiny deklarowały chęć przyjaznych relacji. Już wcześniej rozmawiano o włączeniu Afganistanu do Pasa i Szlaku, a talibowie mówili, że chińskie inwestycje są mile widziane."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "Po przejęciu władzy przez talibów Chiny utrzymały ambasadę i sygnalizowały gotowość do współpracy, a talibowie mówili o chęci przyjęcia chińskich inwestycji. Eksperci wskazywali też na duże ryzyko dla bezpieczeństwa."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-swiat-po-pandemii-pod-znakiem-sporu": {
+  "thesis": "Świat po pandemii będzie definiowany przez narastający spór amerykańsko-chiński.",
+  "rundy": [
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "Administracja Bidena uznała Chiny za głównego konkurenta, a spory dotyczyły handlu, technologii, Tajwanu i pochodzenia wirusa. Powszechnie mówiono o nowej zimnej wojnie."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "srednia",
+    "priorContext": "Administracja Bidena utrzymała większość twardych posunięć wobec Chin, a spotkania dyplomatów były pełne napięć. Określenie „nowa zimna wojna” było już w obiegu."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-symetryczne-odpowiedzi-chin-na-dzialania-usa": {
+  "thesis": "Chiny będą odpowiadać na twardy kurs USA na zasadzie „oko za oko” i nie ustąpią.",
+  "rundy": [
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "Administracja Bidena utrzymała cła i sankcje, a rozmowy na Alasce w marcu 2021 r. przebiegły w ostrym tonie. Chiny odpowiadały własnymi sankcjami i ustawą przeciw obcym sankcjom."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2021 r. Chiny odpowiadały kontrsankcjami na działania Zachodu, a rozmowy na Alasce i w Tiencinie przebiegły ostro. Administracja Bidena utrzymywała twardy kurs."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-tajwan-kluczowa-sprawa-po-zaprzysiezeniu": {
+  "thesis": "W miesiącach po zaprzysiężeniu Bidena sprawa Tajwanu urośnie do kluczowej rangi.",
+  "rundy": [
+   {
+    "prior": 0.77,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2020 roku chińskie samoloty coraz częściej naruszały tajwańską strefę identyfikacji, a administracja Trumpa zacieśniała kontakty z Tajpej i sprzedawała mu broń. Zastanawiano się, czy Biden utrzyma ten kurs."
+   },
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2020 r. chińskie lotnictwo coraz częściej zbliżało się do Tajwanu, a USA zwiększały sprzedaż broni i rangę kontaktów z Tajpej. Nie było jasne, jak mocno nowa administracja będzie akcentować tę sprawę."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-talibowie-ustanowia-rodzaj-kalifatu": {
+  "thesis": "Talibowie ustanowią w Afganistanie rodzaj kalifatu, czyli połączą władzę polityczną z islamem.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Talibowie zajęli Kabul i od lat nazywali swoje państwo Islamskim Emiratem Afganistanu. Trwały rozmowy o kształcie nowych władz, a rzecznicy zapowiadali porządek oparty na szariacie."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Dwa dni po zajęciu Kabulu talibowie zapowiadali rządy w ramach prawa islamskiego. Toczyły się rozmowy o składzie władz, a pamiętano ich emirat z lat 1996–2001."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-twardy-kurs-usa-wobec-chin": {
+  "thesis": "Twardy, ponadpartyjny kurs USA wobec Chin utrzyma się po odejściu Donalda Trumpa, a rywalizacja pozostanie długoterminowa.",
+  "rundy": [
+   {
+    "prior": 0.94,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trwała wojna handlowa i technologiczna, a krytyka Chin płynęła zarówno od republikanów, jak i demokratów. Strategie USA z lat 2017–2018 nazywały Chiny strategicznym rywalem."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trwała wojna handlowa i technologiczna, a czołowi Demokraci również deklarowali twardą postawę wobec Pekinu. Strategie USA określały Chiny jako długoterminowego rywala."
+   }
+  ]
+ },
+ "bogdan-goralczyk-r1-wazna-rola-chin-w-afganistanie": {
+  "thesis": "Chiny będą odgrywać ważną rolę gospodarczą i polityczną w Afganistanie rządzonym przez talibów (bez wkraczania tam militarnie).",
+  "rundy": [
+   {
+    "prior": 0.81,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2021 r. szef chińskiej dyplomacji przyjął delegację talibów w Tiencinie. Po upadku Kabulu chińska ambasada działała dalej, choć komentatorzy zwracali uwagę na ostrożność Pekinu wobec inwestycji."
+   },
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec lipca Chiny przyjęły delegację talibów, a po upadku Kabulu nie zamknęły ambasady. Oczekiwano wzrostu ich wpływów, choć wielu ekspertów przewidywało dużą ostrożność gospodarczą."
    }
   ]
  }

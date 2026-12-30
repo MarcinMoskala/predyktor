@@ -1,0 +1,97 @@
+{
+ "sourceId": "50dc8d3e406a8385f600",
+ "kind": "article",
+ "person": "wojciech-szewko",
+ "speakerShare": 0.4,
+ "notes": "Artykuł relacjonujący wypowiedź w programie „Gość Wydarzeń”: część to cytaty, część mowa zależna dziennikarza. Rekord o migrantach oparty na mowie zależnej (speaker: prawdopodobnie). Pominięto oświadczenie szefa MSZ Jordanii i plany Netanjahu jako cudze zamiary. speakerShare to szacunek udziału cytatów w tekście.",
+ "statements": [
+  {
+   "quote": "Z każdym dniem ryzyko rozszerzenia konfliktu na Bliskim Wschodzie jest coraz większe",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Ryzyko rozszerzenia się konfliktu w Strefie Gazy na kolejne państwa Bliskiego Wschodu będzie z każdym dniem rosło.",
+   "topic": "bliski-wschod-rozszerzenie-konfliktu",
+   "type": "ostrzezenie",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„z każdym dniem”, „coraz większe”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "konflikt na Bliskim Wschodzie i jego rozszerzenie na kolejne państwa"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "wzrostu ryzyka nie da się obiektywnie zmierzyć"
+    ],
+    "termin": [
+     false,
+     "brak okna czasowego"
+    ],
+    "kierunek": [
+     false,
+     "mowa o rosnącym ryzyku, bez twierdzenia, że rozszerzenie nastąpi"
+    ]
+   }
+  },
+  {
+   "quote": "Może być tak, że za rok dowiemy się, że najpóźniej za kolejny rok kończy nam się wojna na Ukrainie, która zostanie zmuszona do przyjęcia warunków Rosji",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Wojna na Ukrainie może zakończyć się najpóźniej około końca 2025 r., a Ukraina zostanie zmuszona do przyjęcia warunków Rosji w następstwie przekierowania uwagi i potencjału USA na Bliski Wschód.",
+   "topic": "rosja-ukraina-koniec-wojny",
+   "type": "prognoza",
+   "horizon": "najpóźniej ok. końca 2025",
+   "certainty": "niska",
+   "certaintyWords": "„Może być tak”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "wojna na Ukrainie i przyjęcie przez Ukrainę warunków Rosji"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "da się stwierdzić, czy wojna się skończyła i na czyich warunkach"
+    ],
+    "termin": [
+     true,
+     "„za rok” i „najpóźniej za kolejny rok” od listopada 2023"
+    ],
+    "kierunek": [
+     false,
+     "asekuracyjne „może być tak”"
+    ]
+   }
+  },
+  {
+   "quote": "Jako drugie poważne zagrożenie wymienił możliwość ściągnięcia przez reżimy w Mińsku i Moskwie na granicę polsko-białoruską imigrantów, którzy będą chcieli uciec z Bliskiego Wschodu ogarniętego konfliktem.",
+   "time": null,
+   "speaker": "prawdopodobnie",
+   "claim": "Władze Białorusi i Rosji mogą ściągnąć na granicę polsko-białoruską migrantów uciekających z ogarniętego konfliktem Bliskiego Wschodu.",
+   "topic": "migranci-granica-polsko-bialoruska",
+   "type": "ostrzezenie",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "„możliwość”, „zagrożenie”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Mińsk i Moskwa, ściąganie migrantów na granicę z Polską"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "da się stwierdzić, czy napłynęli migranci z Bliskiego Wschodu"
+    ],
+    "termin": [
+     false,
+     "brak okna czasowego"
+    ],
+    "kierunek": [
+     false,
+     "wskazana jedynie możliwość"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

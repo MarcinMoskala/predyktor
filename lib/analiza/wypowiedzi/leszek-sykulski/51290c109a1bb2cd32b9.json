@@ -1,0 +1,97 @@
+{
+ "sourceId": "51290c109a1bb2cd32b9",
+ "kind": "article",
+ "person": "leszek-sykulski",
+ "speakerShare": 0.9,
+ "notes": "Artykuł autorski. Reszta to cytat z doktryny wojskowej FR, pogróżka Żyrinowskiego i przypisy. Postulaty (wojska obrony terytorialnej, kanał informacyjny) pominięto jako niebędące prognozami.",
+ "statements": [
+  {
+   "quote": "Chłodna analiza każe odrzucić pogróżki takich polityków jak Władimir Żyrinowski o tym, że „Warszawa zostanie doszczętnie spalona”",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Rosja nie spełni gróźb doszczętnego spalenia Warszawy atakiem jądrowym.",
+   "topic": "rosja-atak-jadrowy-na-polske",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„Chłodna analiza każe odrzucić”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Rosja, atak jądrowy na Warszawę"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "da się stwierdzić, czy atak nastąpił"
+    ],
+    "termin": [
+     false,
+     "brak okna czasowego"
+    ],
+    "kierunek": [
+     true,
+     "odrzucenie groźby, czyli „nie stanie się”"
+    ]
+   }
+  },
+  {
+   "quote": "Nawet hipotetyczne użycie tego rodzaju broni byłoby praktycznie ograniczone wyłącznie do niewielkich ładunków, obliczonych na wywołanie ogromnego efektu psychologicznego.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli Rosja użyje broni jądrowej, ograniczy się praktycznie wyłącznie do niewielkich ładunków obliczonych na efekt psychologiczny.",
+   "topic": "rosja-uzycie-broni-jadrowej",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„byłoby praktycznie ograniczone wyłącznie”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Rosja, sposób użycia broni jądrowej"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "w razie użycia można ocenić skalę ładunków"
+    ],
+    "termin": [
+     false,
+     "brak okna czasowego"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne ograniczenie do małych ładunków"
+    ]
+   }
+  },
+  {
+   "quote": "Choć nie można wykluczyć ograniczonego użycia TBJ, to jednak powielanie rosyjskich pogróżek przez polskie media wpisuje się w politykę siania strachu",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Możliwe jest ograniczone użycie przez Rosję taktycznej broni jądrowej.",
+   "topic": "rosja-uzycie-broni-jadrowej",
+   "type": "scenariusz",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "„nie można wykluczyć”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Rosja, ograniczone użycie taktycznej broni jądrowej"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "samej możliwości nie da się sfalsyfikować"
+    ],
+    "termin": [
+     false,
+     "brak okna czasowego"
+    ],
+    "kierunek": [
+     false,
+     "asekuracyjne „nie można wykluczyć”"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

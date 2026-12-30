@@ -1,0 +1,1210 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-30",
+ "kontrola": [
+  {
+   "id": "mlt-rzady-zza-kulis-po-wyborach-2020",
+   "wzorzec": "chybiona",
+   "ocena": "chybiona",
+   "oceniajacy": "claude"
+  },
+  {
+   "id": "kmv-armie-wks-opl-mobilne-rezerwy",
+   "wzorzec": "kierunek-zgodny",
+   "ocena": "otwarta",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "jacek-bartosiak-r1-trzech-nowych-czlonkow-zarzadu-cpk": {
+   "person": "jacek-bartosiak",
+   "thesis": "W grudniu 2018 r. do zarządu spółki CPK dołączy trzech członków z rynku odpowiedzialnych za lotnictwo, kolej i finanse.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "4 grudnia 2018 r. spółka przedstawiła trzech nowych członków zarządu: Dariusza Sawickiego (lotnictwo), Piotra Malepszaka (kolej) i Michała Wronę (finanse).",
+   "outcomeDate": "2018-12-04",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Zarząd CPK sp. z o.o. skompletowany",
+     "url": "https://www.pasazer.com/news/40169/zarzad,cpk,sp,z,o,o,skompletowany.html"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "Zapowiedź złożył w listopadzie 2018 r. ówczesny prezes i jedyny członek zarządu świeżo zarejestrowanej spółki państwowej, na kilka tygodni przed planowanym terminem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "4 grudnia 2018 r. do zarządu CPK weszli Michał Wrona (finanse), Piotr Malepszak (kolej) i Dariusz Sawicki (lotnictwo).",
+      "data": "2018-12-04",
+      "url": "https://www.pasazer.com/news/40169/zarzad,cpk,sp,z,o,o,skompletowany.html",
+      "title": "Zarząd CPK sp. z o.o. skompletowany"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jacek-bartosiak-r1-intermodalny-wezel-z-nowymi-liniami": {
+   "person": "jacek-bartosiak",
+   "thesis": "Oprócz lotniska CPK powstanie intermodalny węzeł komunikacyjny z nowymi liniami kolejowymi.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Węzeł i nowe linie jeszcze nie istnieją, ale projekt przeszedł do realizacji. W czerwcu 2026 r. podpisano umowę na fundamenty terminala, w lipcu trwały postępowania na budowę linii dużych prędkości Warszawa–Łódź, a 15 grudnia 2026 r. wydano pozwolenie na palowanie pod terminalem. Lotnisko z przystankiem kolejowym i linią do Łodzi ma ruszyć w 2032 r.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Podpisano umowę na prace fundamentowe pod terminal Portu Polska – Ministerstwo Infrastruktury",
+     "url": "https://www.gov.pl/web/infrastruktura/rusza-budowa-jednego-z-najwiekszych-projektow-infrastrukturalnych-w-historii-polski---podpisano-umowe-na-prace-fundamentowe-pod-terminal-portu-polska"
+    },
+    {
+     "title": "Ośmiu chętnych na budowę odcinka KDP do CPK",
+     "url": "https://obserwatorlogistyczny.pl/2026/07/06/osmiu-chetnych-na-budowe-odcinka-kdp-do-cpk/"
+    },
+    {
+     "title": "Port Polska budowa 2026. Jest pozwolenie na budowę terminala",
+     "url": "https://superbiz.se.pl/wiadomosci/mamy-film-z-kosmosu-tak-zmienia-sie-plac-budowy-portu-polska-aa-gztT-AdG7-kzP1.html"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "niska",
+   "priorContext": "W listopadzie 2018 r. obowiązywała już specustawa o CPK i powołano spółkę, a rząd zapowiadał otwarcie około 2027 r. Projekt budził jednak spory polityczne, a wielkie inwestycje kolejowe w Polsce często się opóźniały.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "22 czerwca 2026 r. CPK podpisała z Budimeksem umowę na prace fundamentowe pod terminal pasażerski (blisko 146 mln zł).",
+      "data": "2026-06-22",
+      "url": "https://www.gov.pl/web/infrastruktura/rusza-budowa-jednego-z-najwiekszych-projektow-infrastrukturalnych-w-historii-polski---podpisano-umowe-na-prace-fundamentowe-pod-terminal-portu-polska",
+      "title": "Podpisano umowę na prace fundamentowe pod terminal Portu Polska – Ministerstwo Infrastruktury"
+     },
+     {
+      "fakt": "W lipcu 2026 r. trwały postępowania budowlane na linię dużych prędkości Warszawa–Łódź; o odcinek 14,3 km ubiegało się 19 firm w ośmiu zgłoszeniach. Uruchomienie linii zaplanowano na 2032 r.",
+      "data": "2026-07-06",
+      "url": "https://obserwatorlogistyczny.pl/2026/07/06/osmiu-chetnych-na-budowe-odcinka-kdp-do-cpk/",
+      "title": "Ośmiu chętnych na budowę odcinka KDP do CPK"
+     },
+     {
+      "fakt": "15 grudnia 2026 r. wojewoda mazowiecki wydał pozwolenie na budowę głębokich fundamentów terminala; przystanek kolejowy i linia Warszawa–Łódź mają być otwarte z lotniskiem w 2032 r.",
+      "data": "2026-12-15",
+      "url": "https://superbiz.se.pl/wiadomosci/mamy-film-z-kosmosu-tak-zmienia-sie-plac-budowy-portu-polska-aa-gztT-AdG7-kzP1.html",
+      "title": "Port Polska budowa 2026. Jest pozwolenie na budowę terminala"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jacek-bartosiak-r1-lotnisko-centralne-37-km-od-warszawy": {
+   "person": "jacek-bartosiak",
+   "thesis": "Nowe lotnisko centralne powstanie 37 km od centrum Warszawy i będzie doskonale skomunikowane drogowo (A2, planowana obwodnica) oraz kolejowo (linia dużych prędkości i CMK).",
+   "outcome": "otwarta",
+   "outcomeNote": "Lotnisko (dziś Port Polska) jeszcze nie istnieje: na grudzień 2026 r. trwały prace przygotowawcze w Baranowie, około 37 km na zachód od Warszawy, a 15 grudnia 2026 r. wydano pozwolenie na palowanie pod terminal. Otwarcie jest planowane na 2032 r., więc nie da się jeszcze ocenić ani powstania, ani skomunikowania lotniska.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Port Polska powstaje. Trwają prace na terenie lotniska",
+     "url": "https://portpolska.pl/pl/aktualnosci-2/port-polska-powstaje-trwaja-prace-na-terenie-lotniska"
+    },
+    {
+     "title": "Port Polska: jest zgoda na fundamenty terminala, start w 2027 r.",
+     "url": "https://www.money.pl/mobility/port-polska-jest-zgoda-na-fundamenty-terminala-start-w-2027-r-7361969271343200a.html"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "niska",
+   "priorContext": "W listopadzie 2018 r. projekt CPK miał specustawę i świeżo powołaną spółkę, ale budził spory, a jego realizacja zależała od utrzymania się poparcia politycznego przez wiele lat.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Trwają prace przygotowawcze na terenie lotniska ok. 37 km na zachód od Warszawy, przy autostradzie A2; planowane otwarcie w 2032 r.",
+      "data": "2026-12-04",
+      "url": "https://portpolska.pl/pl/aktualnosci-2/port-polska-powstaje-trwaja-prace-na-terenie-lotniska",
+      "title": "Port Polska powstaje. Trwają prace na terenie lotniska"
+     },
+     {
+      "fakt": "15 grudnia 2026 r. wojewoda mazowiecki wydał pozwolenie na budowę fundamentów głębokich terminala; prace mają ruszyć na początku 2027 r.",
+      "data": "2026-12-15",
+      "url": "https://www.money.pl/mobility/port-polska-jest-zgoda-na-fundamenty-terminala-start-w-2027-r-7361969271343200a.html",
+      "title": "Port Polska: jest zgoda na fundamenty terminala, start w 2027 r."
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jacek-bartosiak-r1-mapa-drogowa-realizacji-cpk": {
+   "person": "jacek-bartosiak",
+   "thesis": "W ciągu kilku miesięcy od przełomu 2018 i 2019 r. spółka CPK opracuje mapę drogową realizacji inwestycji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Spółka CPK przyjęła 13 czerwca 2019 r. biznesplan budowy lotniska z terminem uruchomienia w 2030 r., a 6 grudnia 2019 r. plan inwestycji kolejowych do 2030 r. Całościowy program wieloletni rząd przyjął jednak dopiero jesienią 2020 r., a NIK wskazywała na brak szczegółowego harmonogramu całego przedsięwzięcia.",
+   "outcomeDate": "2019-06-13",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "NIK, wystąpienie pokontrolne KGP.410.008.03.2020 (CPK)",
+     "url": "https://www.nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,kgp~p_20_020_202011271139511606473591~id2~01,typ,kj.pdf"
+    },
+    {
+     "title": "NIK, wystąpienie pokontrolne KGP.410.008.03.2020 (CPK)",
+     "url": "https://www.nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,kgp~p_20_020_202011271139511606473591~id2~01,typ,kj.pdf"
+    },
+    {
+     "title": "NIK, wystąpienie pokontrolne KGP.410.008.03.2020 (CPK)",
+     "url": "https://www.nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,kgp~p_20_020_202011271139511606473591~id2~01,typ,kj.pdf"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "niska",
+   "priorContext": "W listopadzie 2018 r. spółka CPK dopiero powstała i budowała zespół; rządowa Koncepcja z 2017 r. zakładała otwarcie lotniska w 2027 r., więc przygotowanie planu prac było naturalnym pierwszym krokiem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "13 czerwca 2019 r. spółka CPK przyjęła Biznesplan budowy portu lotniczego, zakładający rozpoczęcie eksploatacji w 2030 r.",
+      "data": "2019-06-13",
+      "url": "https://www.nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,kgp~p_20_020_202011271139511606473591~id2~01,typ,kj.pdf",
+      "title": "NIK, wystąpienie pokontrolne KGP.410.008.03.2020 (CPK)"
+     },
+     {
+      "fakt": "6 grudnia 2019 r. zatwierdzono pierwszy wewnętrzny Plan Inwestycyjny Komponentu Kolejowego CPK do 2030 r.",
+      "data": "2019-12-06",
+      "url": "https://www.nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,kgp~p_20_020_202011271139511606473591~id2~01,typ,kj.pdf",
+      "title": "NIK, wystąpienie pokontrolne KGP.410.008.03.2020 (CPK)"
+     },
+     {
+      "fakt": "Program wieloletni CPK 2020–2023 rząd przyjął w październiku 2020 r.; opublikowano go 18 listopada 2020 r.",
+      "data": "2020-11-18",
+      "url": "https://www.nik.gov.pl/kontrole/wyniki-kontroli-nik/pobierz,kgp~p_20_020_202011271139511606473591~id2~01,typ,kj.pdf",
+      "title": "NIK, wystąpienie pokontrolne KGP.410.008.03.2020 (CPK)"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jacek-bartosiak-r1-finansowanie-czesci-lotniskowej-cpk": {
+   "person": "jacek-bartosiak",
+   "thesis": "Na część lotniskową CPK, jako projekt komercyjny, uda się bez kłopotów pozyskać finansowanie zewnętrzne.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do końca 2026 r. finansowanie dłużne lotniska (mowa o ok. 30 mld zł) nie zostało jeszcze zamknięte. W lutym 2026 r. PPL, główny inwestor, podpisały kredyt 3,3 mld zł (głównie na Lotnisko Chopina i udział w projekcie), a w listopadzie Europejski Bank Inwestycyjny zaczął oceniać możliwość pożyczki do 1,5 mld euro. Jest zainteresowanie finansujących, ale nie ma jeszcze rozstrzygnięcia.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Miliardy na lotnisko CPK. Rusza wyścig po finansowanie",
+     "url": "https://biznes.interia.pl/gospodarka/news-miliardy-na-port-polska-rozpoczyna-sie-wyscig-z-czasem,nId,22546955"
+    },
+    {
+     "title": "Port Polska: Nawet 1,5 mld euro z Europejskiego Banku Inwestycyjnego na lotnisko",
+     "url": "https://www.rynek-lotniczy.pl/wiadomosci/port-polska-nawet-15-mld-euro-z-europejskiego-banku-inwestycyjnego%E2%80%AFna-lotnisko-29851.html"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "niska",
+   "priorContext": "Jesienią 2018 r. CPK był na wczesnym etapie, bez master planu i modelu finansowego, a projekt budził spory co do opłacalności; lotniska bywają finansowane komercyjnie, lecz budowa od zera niesie duże ryzyko.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na początku 2026 r. dług na lotnisko (ok. 30 mld zł z ok. 43 mld zł kosztu) nie był jeszcze pozyskany; Skarb Państwa nie planował gwarancji, a część wkładu miał dać CPK w obligacjach skarbowych.",
+      "data": "2026",
+      "url": "https://biznes.interia.pl/gospodarka/news-miliardy-na-port-polska-rozpoczyna-sie-wyscig-z-czasem,nId,22546955",
+      "title": "Miliardy na lotnisko CPK. Rusza wyścig po finansowanie"
+     },
+     {
+      "fakt": "EBI zakwalifikował projekt lotniska do etapu oceny z możliwym finansowaniem do 1,5 mld euro; nie jest to jeszcze przyznany kredyt.",
+      "data": "2026-11-24",
+      "url": "https://www.rynek-lotniczy.pl/wiadomosci/port-polska-nawet-15-mld-euro-z-europejskiego-banku-inwestycyjnego%E2%80%AFna-lotnisko-29851.html",
+      "title": "Port Polska: Nawet 1,5 mld euro z Europejskiego Banku Inwestycyjnego na lotnisko"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jacek-bartosiak-r1-miasto-lotniskowe-z-miedzynarodowego-konkursu": {
+   "person": "jacek-bartosiak",
+   "thesis": "Miasto lotniskowe przy CPK będzie przedsięwzięciem komercyjnym, zaprojektowanym w drodze międzynarodowego konkursu.",
+   "outcome": "otwarta",
+   "outcomeNote": "Airport City jest planowane jako przedsięwzięcie komercyjne. Założenia urbanistyczne w fazie koncepcji zlecono pracowni Foster + Partners, a w listopadzie 2025 r. ogłoszono przetarg na 30-letnią wizję miasta; osobnego międzynarodowego konkursu na jego projekt dotąd nie znaleziono. Miasto nie jest jeszcze zaprojektowane w całości.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Miasto przyszłości między Warszawą a Łodzią. To będzie polska Dolina Krzemowa?",
+     "url": "https://forsal.pl/gospodarka/inwestycje/artykuly/10615167,miasto-przyszlosci-miedzy-warszawa-a-lodzia-to-bedzie-polska-dolina-k.html"
+    },
+    {
+     "title": "Airport City w Porcie Polska. Architektura, hotele i biznesowy hub przyszłości",
+     "url": "https://architektura.muratorplus.pl/projekty/architektoniczna-wizja-lotniskowego-miasta-nabiera-ksztaltow-airport-city-ma-juz-doradce-do-spraw-bazy-hotelowej-aa-zGmf-w2Zs-ebgc.html"
+    }
+   ],
+   "prior": 0.5,
+   "priorConfidence": "niska",
+   "priorContext": "W 2018 r. istniał tylko ogólny zamysł miasta lotniskowego; plany wielkich inwestycji na tym etapie często zmieniają formułę i terminy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pracownia Foster + Partners dostała w fazie koncepcji zadanie określenia założeń urbanistycznych Airport City; w listopadzie 2025 r. CPK ogłosiło przetarg na wizję miasta na 30 lat, do którego zgłosiły się cztery podmioty.",
+      "data": "2026-01-07",
+      "url": "https://forsal.pl/gospodarka/inwestycje/artykuly/10615167,miasto-przyszlosci-miedzy-warszawa-a-lodzia-to-bedzie-polska-dolina-k.html",
+      "title": "Miasto przyszłości między Warszawą a Łodzią. To będzie polska Dolina Krzemowa?"
+     },
+     {
+      "fakt": "W kwietniu 2026 r. wybrano Deloitte Advisory do biznesplanu bazy hotelowej Airport City, którą ma budować spółka joint venture.",
+      "data": "2026",
+      "url": "https://architektura.muratorplus.pl/projekty/architektoniczna-wizja-lotniskowego-miasta-nabiera-ksztaltow-airport-city-ma-juz-doradce-do-spraw-bazy-hotelowej-aa-zGmf-w2Zs-ebgc.html",
+      "title": "Airport City w Porcie Polska. Architektura, hotele i biznesowy hub przyszłości"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jacek-bartosiak-r1-spolka-cpk-zachowa-kontrole-nad-projektem": {
+   "person": "jacek-bartosiak",
+   "thesis": "Spółka CPK zachowa kontrolę nad całym przedsięwzięciem, także przy ewentualnym udziale partnerów prywatnych i zagranicznych.",
+   "outcome": "otwarta",
+   "outcomeNote": "Dotąd spółka CPK prowadzi inwestycję, a w grudniu 2025 r. inwestorem spółki lotniskowej zostały państwowe Polskie Porty Lotnicze, z początkowo mniejszościowym pakietem. Umowa pozwala jednak PPL w przyszłości objąć do 100% udziałów, a projekt jest na wczesnym etapie.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "CPK ma umowę z Polskimi Portami Lotniczymi o współpracy przy budowie lotniska Port Polska",
+     "url": "https://isbiznes.pl/2025/12/15/cpk-ma-umowe-z-polskimi-portami-lotniczymi-o-wspolpracy-przy-budowie-lotniska-port-polska/"
+    },
+    {
+     "title": "PPL wyłoży miliardy na CPK. I będzie zarządzać nowym portem",
+     "url": "https://www.rynek-lotniczy.pl/wiadomosci/ppl-wylozy-miliardy-na-cpk-i-bedzie-zarzadzac-nowym-portem--26333.html"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "niska",
+   "priorContext": "W listopadzie 2018 r. CPK była nową spółką w całości państwową, która miała koordynować projekt, ale model finansowania i udział partnerów nie były jeszcze ustalone.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W grudniu 2025 r. CPK i PPL podpisały umowę inwestycyjną: PPL angażuje ok. 4,6 mld zł do 2032 r. i może w przyszłości uzyskać kontrolę nad spółką zarządzającą lotniskiem.",
+      "data": "2025-12",
+      "url": "https://isbiznes.pl/2025/12/15/cpk-ma-umowe-z-polskimi-portami-lotniczymi-o-wspolpracy-przy-budowie-lotniska-port-polska/",
+      "title": "CPK ma umowę z Polskimi Portami Lotniczymi o współpracy przy budowie lotniska Port Polska"
+     },
+     {
+      "fakt": "PPL obejmuje na początku pakiet mniejszościowy w PortPolska.Lotnisko; CPK odpowiada za inwestycję i budowę, PPL ma być operatorem z możliwością objęcia docelowo 100% udziałów.",
+      "data": "2025-12",
+      "url": "https://www.rynek-lotniczy.pl/wiadomosci/ppl-wylozy-miliardy-na-cpk-i-bedzie-zarzadzac-nowym-portem--26333.html",
+      "title": "PPL wyłoży miliardy na CPK. I będzie zarządzać nowym portem"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jacek-bartosiak-r1-planowanie-komunikacji-wokol-cpk-2019": {
+   "person": "jacek-bartosiak",
+   "thesis": "W 2019 r. rozpocznie się szczegółowe planowanie systemu komunikacyjnego wokół węzła CPK.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2019 r. spółka CPK ruszyła z pracami planistycznymi: od kwietnia uzgadniała założenia infrastruktury lotniska, w maju powołano komitet przewoźników z udziałem IATA, a 8 lipca rozpoczęły się regionalne konsultacje przebiegu linii kolejowych do CPK. Formalne prace nad master planem lotniska i stacji zapowiedziano dopiero na połowę 2020 r.",
+   "outcomeDate": "2019",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "CPK chce przystąpić do prac nad master planem lotniska w połowie 2020 r.",
+     "url": "https://www.money.pl/gielda/cpk-chce-przystapic-do-prac-nad-master-planem-lotniska-w-polowie-2020-r-6452449214593153a.html"
+    },
+    {
+     "title": "Rozpoczęły się regionalne konsultacje ws. programu CPK",
+     "url": "https://dlapilota.pl/wiadomosci/pap/rozpoczely-sie-regionalne-konsultacje-ws-programu-cpk"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2018 r. spółka CPK właśnie uzyskała pełny zarząd, a projekt miał silne poparcie rządu i ustawę specjalną; rozpoczęcie prac planistycznych w 2019 r. było oficjalnym i bardzo prawdopodobnym planem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od połowy kwietnia 2019 r. CPK uzgadniało założenia infrastruktury (drogi startowe, płyty postojowe, terminale); powstał 350-stronicowy brief strategiczny, a w maju komitet konsultacyjny przewoźników z IATA; master plan lotniska i stacji kolejowej zapowiedziano na połowę 2020 r.",
+      "data": "2019-12-02",
+      "url": "https://www.money.pl/gielda/cpk-chce-przystapic-do-prac-nad-master-planem-lotniska-w-polowie-2020-r-6452449214593153a.html",
+      "title": "CPK chce przystąpić do prac nad master planem lotniska w połowie 2020 r."
+     },
+     {
+      "fakt": "8 lipca 2019 r. w Poznaniu rozpoczęły się regionalne konsultacje Programu CPK dotyczące planowanych kolejowych linii dużych prędkości do CPK i Warszawy.",
+      "data": "2019-07-08",
+      "url": "https://dlapilota.pl/wiadomosci/pap/rozpoczely-sie-regionalne-konsultacje-ws-programu-cpk",
+      "title": "Rozpoczęły się regionalne konsultacje ws. programu CPK"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wiązał start planowania ze skompletowaniem zarządu i ekspertów pod koniec 2018 r., po czym w 2019 r. spółka rzeczywiście rozpoczęła te prace."
+    }
+   }
+  },
+  "jacek-bartosiak-r1-nowe-miasto-wokol-wezla-cpk": {
+   "person": "jacek-bartosiak",
+   "thesis": "Wokół węzła CPK wyrośnie całe nowe miasto.",
+   "outcome": "otwarta",
+   "outcomeNote": "Lotnisko (dziś Port Polska) jest dopiero na etapie przygotowań i początku robót, a jego otwarcie zaplanowano na koniec 2032 r. Dzielnica Airport City istnieje w planach; miasta jeszcze nie ma i nie można było oczekiwać, że już powstanie.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Jak duże będzie lotnisko w Baranowie? CPK zmieniło plany, przepustowość wzrośnie",
+     "url": "https://www.rp.pl/transport/art44672761-port-polska-jednak-wiekszy-niz-planowano-cpk-podaje-powody-zmian-w-projekcie"
+    },
+    {
+     "title": "CPK Airport City moves a step closer to fruition",
+     "url": "https://www.aircargonews.net/cargo-airport/2025/06/cpk-airport-city-moves-a-step-closer-to-fruition/"
+    }
+   ],
+   "prior": 0.15,
+   "priorConfidence": "niska",
+   "priorContext": "W grudniu 2018 r. CPK był na wczesnym etapie, z planowanym otwarciem ok. 2027 r. i koncepcją Airport City, a projekt budził spory polityczne i finansowe. Powstanie całego miasta uchodziło za odległą i niepewną perspektywę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Lotnisko z częścią inwestycji kolejowych ma być oddane pod koniec 2032 r.; w połowie 2026 r. główne roboty ziemne jeszcze nie ruszyły.",
+      "data": "2026",
+      "url": "https://www.rp.pl/transport/art44672761-port-polska-jednak-wiekszy-niz-planowano-cpk-podaje-powody-zmian-w-projekcie",
+      "title": "Jak duże będzie lotnisko w Baranowie? CPK zmieniło plany, przepustowość wzrośnie"
+     },
+     {
+      "fakt": "CPK i Łódzka Specjalna Strefa Ekonomiczna zawarły porozumienie o współpracy przy Airport City, które pozostaje w fazie przygotowań.",
+      "data": "2025-06-12",
+      "url": "https://www.aircargonews.net/cargo-airport/2025/06/cpk-airport-city-moves-a-step-closer-to-fruition/",
+      "title": "CPK Airport City moves a step closer to fruition"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jacek-bartosiak-r1-fundusze-na-czesc-kolejowa-cpk": {
+   "person": "jacek-bartosiak",
+   "thesis": "Finansowanie części kolejowej CPK jest zabezpieczone, bo zaplanowano je w kolejnych perspektywach finansowych, i uda się na nią pozyskać fundusze unijne.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na kolejową część CPK pozyskano pieniądze z UE, m.in. w 2023 r. umowę z instrumentu CEF na dokumentację linii Warszawa–Łódź; łącznie około 600 mln zł. Program rządowy przewiduje na kolej w latach 2024–2032 około 77 mld zł, choć dotacji unijnych w latach 2024–2026 było dużo mniej, niż planowano (264 mln zł z 1,4 mld zł).",
+   "outcomeDate": "2023-10-09",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Linia kolejowa CPK między Warszawą a Łodzią – jest umowa na finansowanie projektu",
+     "url": "https://inzynierbudownictwa.pl/linia-kolejowa-cpk-miedzy-warszawa-a-lodzia-jest-umowa-na-finansowanie-projektu/"
+    },
+    {
+     "title": "Bruksela na ratunek? CPK złożyło wnioski o dotację dla szybkiej kolei",
+     "url": "https://www.money.pl/mobility/bruksela-na-ratunek-cpk-zlozylo-wnioski-o-dotacje-dla-szybkiej-kolei-7339608837921216a.html"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2018 r. Polska była dużym beneficjentem unijnych funduszy na kolej, więc zdobycie jakiegoś dofinansowania było prawdopodobne, choć budżet UE po 2020 r. i sam projekt CPK były niepewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "9 października 2023 r. podpisano umowę o dofinansowaniu z CEF (do 85%) dokumentacji projektowej linii Warszawa–CPK–Łódź wartej blisko 350 mln zł.",
+      "data": "2023-10-09",
+      "url": "https://inzynierbudownictwa.pl/linia-kolejowa-cpk-miedzy-warszawa-a-lodzia-jest-umowa-na-finansowanie-projektu/",
+      "title": "Linia kolejowa CPK między Warszawą a Łodzią – jest umowa na finansowanie projektu"
+     },
+     {
+      "fakt": "Spółka pozyskała łącznie ok. 600 mln zł z UE na kolej; w latach 2024–2026 uzyskała 264,3 mln zł z planowanych 1,4 mld zł. Plan wydatków kolejowych na 2024–2032 to ok. 77 mld zł.",
+      "data": "2026",
+      "url": "https://www.money.pl/mobility/bruksela-na-ratunek-cpk-zlozylo-wnioski-o-dotacje-dla-szybkiej-kolei-7339608837921216a.html",
+      "title": "Bruksela na ratunek? CPK złożyło wnioski o dotację dla szybkiej kolei"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na zaplanowanie środków w kolejnych perspektywach; plan powstał i część pieniędzy z UE wpłynęła, ale w latach 2024–2026 wyraźnie mniej, niż zakładano."
+    }
+   }
+  },
+  "jacek-bartosiak-r1-szybki-wzrost-ruchu-na-okeciu": {
+   "person": "jacek-bartosiak",
+   "thesis": "Ruch pasażerski na lotnisku Okęcie będzie nadal szybko rósł aż do uruchomienia CPK.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Lotnisko Chopina obsłużyło 17,7 mln pasażerów w 2018 r. i 24,1 mln w 2025 r., a 18 grudnia 2026 r. przekroczyło 25 mln. Po drodze było załamanie w pandemii (5,5 mln w 2020 r.), a CPK jeszcze nie otwarto, więc prognozy nie można w pełni rozliczyć.",
+   "outcomeDate": "2026-12-18",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Warsaw Chopin Airport",
+     "url": "https://en.wikipedia.org/wiki/Warsaw_Chopin_Airport"
+    },
+    {
+     "title": "Historyczny 25 mln pasażer! Lotnisko Chopina stało się Mega Lotniskiem!",
+     "url": "https://www.rynek-lotniczy.pl/wiadomosci/historyczny-dzien-lotnisko-chopina-stalo-sie-mega-lotniskiem-30138.html"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W 2018 r. ruch na Okęciu rósł w dwucyfrowym tempie, a prognozy branżowe zakładały dalszy szybki wzrost; głównym ograniczeniem była przepustowość lotniska.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Liczba pasażerów: 2018 – 17,74 mln, 2019 – 18,84 mln, 2020 – 5,47 mln, 2024 – 21,28 mln, 2025 – 24,10 mln.",
+      "data": "2025",
+      "url": "https://en.wikipedia.org/wiki/Warsaw_Chopin_Airport",
+      "title": "Warsaw Chopin Airport"
+     },
+     {
+      "fakt": "18 grudnia 2026 r. Lotnisko Chopina po raz pierwszy obsłużyło 25 mln pasażerów w jednym roku.",
+      "data": "2026-12-18",
+      "url": "https://www.rynek-lotniczy.pl/wiadomosci/historyczny-dzien-lotnisko-chopina-stalo-sie-mega-lotniskiem-30138.html",
+      "title": "Historyczny 25 mln pasażer! Lotnisko Chopina stało się Mega Lotniskiem!"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor powołał się na prognozy IATA o szybkim wzroście; po odbudowie z pandemii ruch rzeczywiście szybko rośnie."
+    }
+   }
+  },
+  "jacek-bartosiak-r1-analiza-rozstrzygnie-o-przyszlosci-okecia": {
+   "person": "jacek-bartosiak",
+   "thesis": "O przyszłości lotniska Okęcie i o sposobie jego rozbudowy rozstrzygnie analiza funkcjonowania systemu lotniczego na Mazowszu.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "O przeniesieniu ruchu cywilnego na CPK przesądził 25 maja 2023 r. Stały Komitet Rady Ministrów, a później rząd utrzymał plan modernizacji Okęcia do otwarcia nowego portu. Analizy towarzyszyły tym decyzjom, ale z faktów nie da się ustalić, czy to one, a nie polityka, rozstrzygnęły sprawę.",
+   "outcomeDate": null,
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "Lotnisko Chopina zostanie zamknięte. Jest decyzja",
+     "url": "https://www.money.pl/gospodarka/lotnisko-chopina-zostanie-zamkniete-jest-decyzja-6921928745360352a.html"
+    },
+    {
+     "title": "Lotnisko Chopina po otwarciu nowego portu",
+     "url": "https://nowelotnisko.pl/lotnisko-chopina-po-otwarciu-nowego-portu/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "25 maja 2023 r. Stały Komitet Rady Ministrów rozstrzygnął spór na rzecz przeniesienia ruchu cywilnego z Lotniska Chopina na CPK.",
+      "data": "2023-05-25",
+      "url": "https://www.money.pl/gospodarka/lotnisko-chopina-zostanie-zamkniete-jest-decyzja-6921928745360352a.html",
+      "title": "Lotnisko Chopina zostanie zamknięte. Jest decyzja"
+     },
+     {
+      "fakt": "Według stanu z października 2026 r. nie ma ustawy ani decyzji z datą zakończenia lotów na Okęciu ani o przyszłości jego terenu.",
+      "data": "2026-10-12",
+      "url": "https://nowelotnisko.pl/lotnisko-chopina-po-otwarciu-nowego-portu/",
+      "title": "Lotnisko Chopina po otwarciu nowego portu"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jacek-bartosiak-r1-rotacyjna-obecnosc-usa-w-eurazji": {
+   "person": "jacek-bartosiak",
+   "thesis": "USA będą w Eurazji stawiać na obecność punktową, czyli rotacyjną, zamiast nowych dużych stałych baz.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wzmocnienia na wschodniej flance NATO opierały się głównie na rotacjach, także po 2022 r., gdy trzy z pięciu brygad w Europie były rotacyjne. Stałe pozostało m.in. wysunięte dowództwo V Korpusu w Poznaniu. O dużej stałej bazie w Polsce rozmawiano w 2026 r., ale do końca grudnia nie było decyzji.",
+   "outcomeDate": "2026",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "US troop levels in Europe near congressional threshold",
+     "url": "https://www.stripes.com/theaters/europe/2026-11-15/us-troop-levels-europe-eucom-nato-23470991.html"
+    },
+    {
+     "title": "Operation Atlantic Resolve – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Operation_Atlantic_Resolve"
+    },
+    {
+     "title": "Polish foreign minister denies government dispute over costs of planned US military base",
+     "url": "https://notesfrompoland.com/2026/12/28/polish-foreign-minister-denies-government-dispute-over-costs-of-planned-us-military-base/"
+    }
+   ],
+   "prior": 0.82,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2016 r. NATO po szczycie w Warszawie zapowiadało na wschodniej flance obecność rotacyjną, a amerykańska brygada pancerna miała tam rotować od 2017 r. Stałych baz w Polsce nie planowano.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po 2022 r. armia USA w Europie rozrosła się do pięciu brygad bojowych, z czego trzy rotacyjne; w 2026 r. zakończenie dwóch misji rotacyjnych obniżyło liczebność wojsk.",
+      "data": "2026-11-15",
+      "url": "https://www.stripes.com/theaters/europe/2026-11-15/us-troop-levels-europe-eucom-nato-23470991.html",
+      "title": "US troop levels in Europe near congressional threshold"
+     },
+     {
+      "fakt": "Operation Atlantic Resolve od 2014 r. polega na rotowaniu sił przez wschodnią flankę; od 2022 r. w Poznaniu działa wysunięte dowództwo V Korpusu.",
+      "data": "2025",
+      "url": "https://en.wikipedia.org/wiki/Operation_Atlantic_Resolve",
+      "title": "Operation Atlantic Resolve – Wikipedia"
+     },
+     {
+      "fakt": "Polska poprosiła w czerwcu 2026 r. o stałą bazę USA, a pod koniec grudnia nadal czekała na decyzję Waszyngtonu.",
+      "data": "2026-12-28",
+      "url": "https://notesfrompoland.com/2026/12/28/polish-foreign-minister-denies-government-dispute-over-costs-of-planned-us-military-base/",
+      "title": "Polish foreign minister denies government dispute over costs of planned US military base"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał koszty i potrzebę elastyczności wobec rywalizacji z Chinami i Rosją; elastyczność i ograniczanie zaangażowania widać w późniejszych decyzjach, choć po 2022 r. USA czasowo mocno zwiększyły siły w Europie."
+    }
+   }
+  },
+  "jacek-bartosiak-r1-flota-usa-nie-wplynie-na-baltyk": {
+   "person": "jacek-bartosiak",
+   "thesis": "W razie wybuchu wojny z Rosją flota amerykańska nie będzie wpływała na Bałtyk z powodu rozwoju technologii antydostępowych.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź dotyczy wyłącznie sytuacji, w której wybuchnie wojna z Rosją w regionie bałtyckim. Do takiej wojny nie doszło: 19 grudnia 2026 r. szef estońskiego wywiadu wojskowego oceniał, że Rosja nie planuje w najbliższym czasie ataku na państwa NATO.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Estonian intelligence sees no imminent Russian attack on NATO",
+     "url": "https://en.lb.ua/news/2026/12/19/55338_estonian_intelligence_sees_signs.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Szef estońskiego wywiadu wojskowego ocenił, że Rosja nie planuje w najbliższym czasie ataku na państwa NATO.",
+      "data": "2026-12-19",
+      "url": "https://en.lb.ua/news/2026/12/19/55338_estonian_intelligence_sees_signs.html",
+      "title": "Estonian intelligence sees no imminent Russian attack on NATO"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jacek-bartosiak-r1-brak-znaczacych-sil-usa-w-baltach": {
+   "person": "jacek-bartosiak",
+   "thesis": "W państwach bałtyckich nie ma i nie będzie znaczących sił amerykańskich.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Przez dziesięć lat USA nie rozmieściły w Estonii, na Łotwie ani Litwie dużych sił: na Litwie rotował od 2019 r. batalion liczący ok. 1000 żołnierzy, a w Estonii kontyngent 500–700. W 2026 r. większość Amerykanów wyjechała z Estonii, a na Litwie nastąpiła przerwa w rotacji; jesienią zapowiedziano powrót ok. 1000 żołnierzy.",
+   "outcomeDate": "2026",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Two US Army battalions to arrive in Lithuania in October, minister says - LRT",
+     "url": "https://www.lrt.lt/en/news-in-english/19/3062086/two-us-army-battalions-to-arrive-in-lithuania-in-october-minister-says"
+    },
+    {
+     "title": "US soldiers left for a \"summer rotation.\" Estonia doesn't know how many are coming back—or when - Euromaidan Press",
+     "url": "https://euromaidanpress.com/2026/07/06/us-soldiers-left-for-a-summer-rotation-estonia-doesnt-know-how-many-are-coming-back-or-when/"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Po szczycie NATO w Warszawie (lipiec 2016) w państwach bałtyckich planowano batalionowe grupy pod dowództwem Wielkiej Brytanii, Kanady i Niemiec, a USA objęły taką grupę w Polsce. Dużych sił amerykańskich w krajach bałtyckich nie planowano, a zwycięstwo Trumpa było wtedy jeszcze niepewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA wysyłają na Litwę bataliony od 2019 r. (po 2022 r. w ciągłej rotacji); we wrześniu 2026 r. litewski minister zapowiedział powrót ok. 1000 żołnierzy na 9 miesięcy.",
+      "data": "2026-09-24",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3062086/two-us-army-battalions-to-arrive-in-lithuania-in-october-minister-says",
+      "title": "Two US Army battalions to arrive in Lithuania in October, minister says - LRT"
+     },
+     {
+      "fakt": "Umowa przewidywała w Estonii kontyngent 500–700 żołnierzy USA; latem 2026 r. pozostała tylko niewielka część, a z Litwy od czerwca wyjeżdżało ponad 1000.",
+      "data": "2026-07-06",
+      "url": "https://euromaidanpress.com/2026/07/06/us-soldiers-left-for-a-summer-rotation-estonia-doesnt-know-how-many-are-coming-back-or-when/",
+      "title": "US soldiers left for a \"summer rotation.\" Estonia doesn't know how many are coming back—or when - Euromaidan Press"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał niechęć USA do poważnego zaangażowania wojskowego w regionie; ograniczona, rotacyjna obecność i cięcia z 2026 r. są z tym zgodne, choć po 2022 r. Amerykanie obecność okresowo zwiększali."
+    }
+   }
+  },
+  "jacek-bartosiak-r1-polska-nie-nadrobi-dystansu-do-rdzenia": {
+   "person": "jacek-bartosiak",
+   "thesis": "Polska w ramach obecnego układu ze światem zachodnim nie zdoła nadrobić dystansu cywilizacyjnego do krajów rdzenia Europy.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "PKB na mieszkańca Polski według parytetu siły nabywczej wzrósł z 68% średniej UE w 2016 r. do 81% w 2025 r., a Niemiec spadł ze 123% do 115%. Dystans nie zniknął, ale wyraźnie się zmniejszył.",
+   "outcomeDate": "2025",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Luksemburg w czołówce najbogatszych państw Unii Europejskiej, Polska w ogonie",
+     "url": "https://www.rp.pl/dane-gospodarcze/art10016161-luksemburg-w-czolowce-najbogatszych-panstw-unii-europejskiej-polska-w-ogonie"
+    },
+    {
+     "title": "Poland's wealth gap to EU average narrows to record low level",
+     "url": "https://notesfrompoland.com/2026/03/26/polands-wealth-gap-to-eu-average-narrows-to-record-low-level/"
+    },
+    {
+     "title": "GDP per capita in purchasing power: which were Europe's richest and poorest countries in 2025",
+     "url": "https://www.euronews.com/2026/04/07/gdp-per-capita-in-purchasing-power-which-were-europes-richest-and-poorest-countries-in-202"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "niska",
+   "priorContext": "W 2016 r. Polska od lat systematycznie zbliżała się do średniej UE (do 68%), ale toczyła się debata o pułapce średniego dochodu i o tym, czy konwergencja nie wyhamuje.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2016 r. PKB per capita Polski (PPS) wynosił 68% średniej UE, a Niemiec 123%.",
+      "data": "2017-12-25",
+      "url": "https://www.rp.pl/dane-gospodarcze/art10016161-luksemburg-w-czolowce-najbogatszych-panstw-unii-europejskiej-polska-w-ogonie",
+      "title": "Luksemburg w czołówce najbogatszych państw Unii Europejskiej, Polska w ogonie"
+     },
+     {
+      "fakt": "W 2025 r. PKB per capita Polski (PPS) sięgnął 81% średniej UE, najwięcej w historii.",
+      "data": "2026-03-26",
+      "url": "https://notesfrompoland.com/2026/03/26/polands-wealth-gap-to-eu-average-narrows-to-record-low-level/",
+      "title": "Poland's wealth gap to EU average narrows to record low level"
+     },
+     {
+      "fakt": "W 2025 r. Niemcy miały 115% średniej UE, a Polska 81%.",
+      "data": "2026-04-07",
+      "url": "https://www.euronews.com/2026/04/07/gdp-per-capita-in-purchasing-power-which-were-europes-richest-and-poorest-countries-in-202",
+      "title": "GDP per capita in purchasing power: which were Europe's richest and poorest countries in 2025"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor twierdził, że utrwalone przewagi Zachodu są zbyt duże, by je nadrobić, tymczasem różnica dochodów w latach 2016–2025 wyraźnie zmalała."
+    }
+   }
+  },
+  "jacek-bartosiak-r1-dalszy-rozpad-unii-europejskiej": {
+   "person": "jacek-bartosiak",
+   "thesis": "Unia Europejska będzie się dalej rozpadać wzdłuż szwów ustrojowych i gospodarczych.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Po brexicie (przesądzonym w referendum jeszcze przed tą wypowiedzią, a sfinalizowanym w 2020 r.) żadne państwo nie opuściło Unii. UE w 2020 r. uzgodniła wspólny dług na 750 mld euro, strefa euro w 2026 r. liczy 21 państw po przyjęciu Bułgarii, a bezrobocie na południu mocno spadło (Hiszpania 10,0%, Grecja 7,5% w grudniu 2025 r.).",
+   "outcomeDate": "2026-01-01",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Next Generation EU – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Next_Generation_EU"
+    },
+    {
+     "title": "Bulgaria adopts euro as of 1 January 2026",
+     "url": "https://trade.ec.europa.eu/access-to-markets/en/news/bulgaria-adopts-euro-1-january-2026"
+    },
+    {
+     "title": "Euro area unemployment at 6.2% - Eurostat",
+     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-30012026-bp"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2016 r., kilka miesięcy po referendum brexitowym i przed wyborami we Francji i Holandii w 2017 r., obawy o dalszy rozpad UE były powszechne. Kolejne wyjścia uważano jednak za możliwe, a nie za najbardziej prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "UE przyjęła fundusz odbudowy NextGenerationEU o wartości 750 mld euro, finansowany wspólnymi obligacjami.",
+      "data": "2020-12-14",
+      "url": "https://en.wikipedia.org/wiki/Next_Generation_EU",
+      "title": "Next Generation EU – Wikipedia"
+     },
+     {
+      "fakt": "Bułgaria przyjęła euro jako 21. państwo strefy euro.",
+      "data": "2026-01-01",
+      "url": "https://trade.ec.europa.eu/access-to-markets/en/news/bulgaria-adopts-euro-1-january-2026",
+      "title": "Bulgaria adopts euro as of 1 January 2026"
+     },
+     {
+      "fakt": "Bezrobocie w grudniu 2025 r.: Hiszpania 10,0%, Grecja 7,5%, strefa euro 6,2%.",
+      "data": "2026-01-30",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-30012026-bp",
+      "title": "Euro area unemployment at 6.2% - Eurostat"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazał spór o przywództwo i przepaść gospodarczą między południem a północą, tymczasem w kryzysach UE zdołała uzgodnić wspólne działania, a bezrobocie na południu wyraźnie spadło."
+    }
+   }
+  },
+  "jacek-bartosiak-r1-sojusze-usa-z-wybranymi-panstwami": {
+   "person": "jacek-bartosiak",
+   "thesis": "Jeśli Europa Zachodnia nie dołączy do koalicji chroniącej pax americana, USA będą grać w balansowanie sił i dobierać sobie konkretnych sojuszników (np. Polskę, Tajwan, Japonię), a Europa Zachodnia będzie musiała sama zadbać o swoje bezpieczeństwo.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W marcu 2026 r. główne państwa europejskie odmówiły udziału w amerykańskiej operacji w cieśninie Ormuz, a strategia obronna USA ze stycznia 2026 r. oczekuje, że Europa sama przejmie odpowiedzialność za swoją obronę. W maju 2026 r. USA ogłosiły cięcia wojsk w Niemczech i zapowiedziały 5 tys. żołnierzy dla Polski. Zwrot nie jest jednak pełny: USA pozostają w NATO i w lipcu 2026 r. potwierdziły art. 5, a sojusznicy w 2025 r. zgodzili się na cel 5% PKB.",
+   "outcomeDate": "2026",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "US National Defense Strategy: homeland security and the balance of power (OSW)",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-01-26/us-national-defense-strategy-homeland-security-and-balance-power"
+    },
+    {
+     "title": "European leaders reject military involvement in Strait of Hormuz (Al Jazeera)",
+     "url": "https://www.aljazeera.com/news/2026/3/16/eu-leaders-reject-military-involvement-in-strait-of-hormuz-amid-war-on-iran"
+    },
+    {
+     "title": "US deepens European uncertainty with deployment of 5,000 troops to Poland (Al Jazeera)",
+     "url": "https://www.aljazeera.com/news/2026/5/22/us-deepens-european-uncertainty-with-deployment-of-5000-troops-to-poland"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "niska",
+   "priorContext": "W lipcu 2018 r., tuż po burzliwym szczycie NATO w Brukseli, Trump ostro naciskał na sojuszników w sprawie wydatków, ale dominowało oczekiwanie, że Kongres i Pentagon utrzymają dotychczasowe zobowiązania wobec całego NATO. Trwalszy zwrot ku wybiórczym sojuszom uznawano za możliwy, lecz raczej mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Strategia obronna USA opublikowana 23 stycznia 2026 r. oczekuje, że europejscy sojusznicy przejmą odpowiedzialność za zbiorową obronę w Europie, a USA będą stopniowo zmniejszać tam swoją obecność wojskową.",
+      "data": "2026-01-23",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-01-26/us-national-defense-strategy-homeland-security-and-balance-power",
+      "title": "US National Defense Strategy: homeland security and the balance of power (OSW)"
+     },
+     {
+      "fakt": "16 marca 2026 r. Niemcy, Wielka Brytania, Włochy, Grecja i inne państwa europejskie nie zgodziły się na udział w operacji wojskowej w cieśninie Ormuz, o którą zabiegał Trump.",
+      "data": "2026-03-16",
+      "url": "https://www.aljazeera.com/news/2026/3/16/eu-leaders-reject-military-involvement-in-strait-of-hormuz-amid-war-on-iran",
+      "title": "European leaders reject military involvement in Strait of Hormuz (Al Jazeera)"
+     },
+     {
+      "fakt": "W maju 2026 r., po sporze z kanclerzem Merzem, Trump zapowiedział wycofanie 5 tys. żołnierzy z Niemiec, a 21 maja ogłosił wysłanie 5 tys. dodatkowych żołnierzy do Polski.",
+      "data": "2026-05-21",
+      "url": "https://www.aljazeera.com/news/2026/5/22/us-deepens-european-uncertainty-with-deployment-of-5000-troops-to-poland",
+      "title": "US deepens European uncertainty with deployment of 5,000 troops to Poland (Al Jazeera)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał amerykańskie żądanie, by Europa dołączyła do obrony amerykańskiego ładu, pod groźbą wybiórczych sojuszy; presja USA i spór o udział Europy (np. w sprawie Iranu) faktycznie wpłynęły na decyzje o wojskach, choć Europa częściowo spełniła żądania, podnosząc cele wydatków."
+    }
+   }
+  },
+  "jacek-bartosiak-r1-koniec-wolnego-handlu-i-cla-usa": {
+   "person": "jacek-bartosiak",
+   "thesis": "Wolny handel się skończy: USA będą wprowadzać kolejne taryfy i cła, a amerykańska flota będzie pilnować ich realizacji.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "USA rzeczywiście nakładały kolejne cła: średnia stawka wzrosła z ok. 2,5% na początku 2025 r. do ok. 11% w grudniu 2026 r., mimo że Sąd Najwyższy w lutym 2026 r. unieważnił część taryf. Flota i siły USA wymuszały blokady i sankcje (Wenezuela od grudnia 2025 r., Iran w 2026 r.), ale nie ma faktów, by pilnowały poboru ceł.",
+   "outcomeDate": "2025",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Tariffs in the second Trump administration – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tariffs_in_the_second_Trump_administration"
+    },
+    {
+     "title": "The US tariff level barely moves as Section 122 lapses – Global Trade Alert",
+     "url": "https://globaltradealert.org/blog/us-import-tariffs-24-july-2026"
+    },
+    {
+     "title": "U.S. forces stop 2nd oil tanker off Venezuelan coast",
+     "url": "https://www.pbs.org/newshour/world/u-s-forces-stop-2nd-oil-tanker-off-venezuelan-coast-as-trump-follows-up-on-blockade-promise"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "niska",
+   "priorContext": "W lipcu 2018 r. trwała pierwsza runda wojny celnej z Chinami i cła na stal, więc dalsze taryfy były bardzo prawdopodobne. Całkowity koniec wolnego handlu, a zwłaszcza egzekwowanie ceł przez marynarkę, uchodziłyby za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Średnia efektywna stawka celna USA wzrosła z 2,5% na początku 2025 r. do szacowanych 27% w kwietniu 2025 r.; w grudniu 2026 r. wynosiła ok. 11%.",
+      "data": "2026",
+      "url": "https://en.wikipedia.org/wiki/Tariffs_in_the_second_Trump_administration",
+      "title": "Tariffs in the second Trump administration – Wikipedia"
+     },
+     {
+      "fakt": "24 lipca 2026 r. średnie cło ważone handlem wynosiło ok. 11,2%, a wygasającą dopłatę zastąpiły nowe cła z sekcji 301.",
+      "data": "2026-07-24",
+      "url": "https://globaltradealert.org/blog/us-import-tariffs-24-july-2026",
+      "title": "The US tariff level barely moves as Section 122 lapses – Global Trade Alert"
+     },
+     {
+      "fakt": "20 grudnia 2025 r. siły USA zatrzymały drugi tankowiec u wybrzeży Wenezueli w ramach blokady objętych sankcjami statków (egzekwowano sankcje, nie cła).",
+      "data": "2025-12-20",
+      "url": "https://www.pbs.org/newshour/world/u-s-forces-stop-2nd-oil-tanker-off-venezuelan-coast-as-trump-follows-up-on-blockade-promise",
+      "title": "U.S. forces stop 2nd oil tanker off Venezuelan coast"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Rywalizacja z Chinami faktycznie towarzyszyła wojnom celnym, lecz cła egzekwowano prawem i administracją celną, a nie kontrolą mórz."
+    }
+   }
+  },
+  "jacek-bartosiak-r1-brak-resetu-po-szczycie-w-helsinkach": {
+   "person": "jacek-bartosiak",
+   "thesis": "Spotkanie Trumpa z Putinem w Helsinkach nie doprowadzi do resetu w stosunkach USA z Rosją.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po szczycie z lipca 2018 r. resetu nie było: USA nakładały kolejne sankcje na Rosję (m.in. w sierpniu i grudniu 2018 r. oraz w sierpniu 2019 r.), a w lutym 2019 r. ogłosiły zawieszenie traktatu INF, który w sierpniu 2019 r. przestał obowiązywać.",
+   "outcomeDate": "2019-08-02",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "On the record: The U.S. administration's actions on Russia",
+     "url": "https://www.brookings.edu/articles/on-the-record-the-u-s-administrations-actions-on-russia/"
+    },
+    {
+     "title": "Trump levies more sanctions on Russia in spy poisoning case",
+     "url": "https://www.pbs.org/newshour/world/trump-levies-more-sanctions-on-russia-in-spy-poisoning-case"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lipcu 2018 r. helsiński szczyt wywołał w USA ostrą krytykę, także wśród republikanów, obowiązywała ustawa CAATSA i trwało śledztwo Muellera, więc reset uchodził za bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Po szczycie USA wprowadziły kolejne sankcje i restrykcje wobec Rosji (m.in. 8 sierpnia, 20 września i 19 grudnia 2018 r.), a 1 lutego 2019 r. ogłosiły zawieszenie zobowiązań z traktatu INF.",
+      "data": "2019",
+      "url": "https://www.brookings.edu/articles/on-the-record-the-u-s-administrations-actions-on-russia/",
+      "title": "On the record: The U.S. administration's actions on Russia"
+     },
+     {
+      "fakt": "1 sierpnia 2019 r. Trump podpisał rozporządzenie nakładające drugą rundę sankcji za otrucie Skripala.",
+      "data": "2019-08-01",
+      "url": "https://www.pbs.org/newshour/world/trump-levies-more-sanctions-on-russia-in-spy-poisoning-case",
+      "title": "Trump levies more sanctions on Russia in spy poisoning case"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jacek-bartosiak-r1-usa-nie-wroca-militarnie-do-europy": {
+   "person": "jacek-bartosiak",
+   "thesis": "Mimo kryzysu krymskiego USA nie zmienią strategii zwrotu ku Pacyfikowi, zareagują tylko drobnymi gestami i nie wrócą militarnie do Europy.",
+   "outcome": "chybiona",
+   "outcomeNote": "Priorytet Azji pozostał, ale Amerykanie wrócili do Europy wojskowo: w styczniu 2017 r. do Polski przybyła brygada pancerna (ok. 3500 żołnierzy), w 2022 r. ogłoszono stałe wysunięte dowództwo V Korpusu w Polsce, a w 2024 r. USA miały w Europie pięć brygad bojowych. Cięcia z lat 2025–2026 tylko częściowo cofnęły ten powrót.",
+   "outcomeDate": "2017-01",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "EUCOM commander: US armored brigade's deployment to Poland 'significant'",
+     "url": "https://www.army.mil/article/180629/eucom_commander_us_armored_brigades_deployment_to_poland_significant"
+    },
+    {
+     "title": "Thousands more soldiers will be posted to Europe and rotating through",
+     "url": "https://www.militarytimes.com/news/your-army/2022/06/29/thousands-more-soldiers-will-be-posted-to-europe-and-rotating-through/"
+    },
+    {
+     "title": "Fact Sheet: U.S. Contributions to NATO Deterrence and Defense",
+     "url": "https://www.presidency.ucsb.edu/documents/fact-sheet-us-contributions-nato-deterrence-and-defense"
+    }
+   ],
+   "prior": 0.65,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2014 r. Obama nazywał Rosję mocarstwem regionalnym, a USA wysłały do Polski i państw bałtyckich tylko niewielkie pododdziały; pivot do Azji był oficjalną strategią. Większość obserwatorów spodziewała się wzmocnienia ograniczonego, bez dużego powrotu wojsk.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Amerykańska brygada pancerna (ok. 3500 żołnierzy ze sprzętem) przybyła do Polski w ramach Atlantic Resolve.",
+      "data": "2017-01-13",
+      "url": "https://www.army.mil/article/180629/eucom_commander_us_armored_brigades_deployment_to_poland_significant",
+      "title": "EUCOM commander: US armored brigade's deployment to Poland 'significant'"
+     },
+     {
+      "fakt": "W czerwcu 2022 r. ogłoszono stałą obsadę wysuniętego dowództwa V Korpusu w Poznaniu i co najmniej cztery brygady bojowe w Europie.",
+      "data": "2022-06-29",
+      "url": "https://www.militarytimes.com/news/your-army/2022/06/29/thousands-more-soldiers-will-be-posted-to-europe-and-rotating-through/",
+      "title": "Thousands more soldiers will be posted to Europe and rotating through"
+     },
+     {
+      "fakt": "W lipcu 2024 r. USA miały w Europie pięć brygadowych zespołów bojowych i rozszerzone rotacje w państwach bałtyckich.",
+      "data": "2024-07-11",
+      "url": "https://www.presidency.ucsb.edu/documents/fact-sheet-us-contributions-nato-deterrence-and-defense",
+      "title": "Fact Sheet: U.S. Contributions to NATO Deterrence and Defense"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Ograniczone zasoby i priorytet Chin rzeczywiście ciążyły na polityce USA i sprzyjały cięciom po 2025 r., ale nie powstrzymały wzmocnienia Europy po 2014, a zwłaszcza po 2022 r."
+    }
+   }
+  },
+  "jacek-bartosiak-r1-bez-pelnego-powstrzymywania-rosji": {
+   "person": "jacek-bartosiak",
+   "thesis": "Po aneksji Krymu USA nie wprowadzą wobec Rosji pełnej polityki powstrzymywania w stylu zimnej wojny, a jedynie będą dawać sojusznikom ze wschodu pewne ustępstwa dla ich uspokojenia.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po 2014 r. USA ograniczyły się do sankcji i wzmocnień rotacyjnych na wschodniej flance, a w 2015 r. Obama wstrzymał się z przekazaniem Ukrainie broni. Znacznie twardszy kurs, z celem „powstrzymywania Rosji” w strategii z października 2022 r., przyszedł dopiero po pełnoskalowej inwazji, osiem lat później. W 2025 r. administracja Trumpa znów od niego odeszła.",
+   "outcomeDate": "2019",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "German ambassador: Obama agreed not to send arms to Ukraine",
+     "url": "https://www.militarytimes.com/news/pentagon-congress/2015/03/09/german-ambassador-obama-agreed-not-to-send-arms-to-ukraine/"
+    },
+    {
+     "title": "Obama to reconsider providing lethal aid to Ukraine",
+     "url": "https://www.pbs.org/newshour/world/obama-reconsider-providing-lethal-aid-ukraine"
+    },
+    {
+     "title": "Biden's national security plan identifies Russia as imminent danger, China as long-term threat",
+     "url": "https://www.cnbc.com/2022/10/12/bidens-national-security-plan-identifies-russia-as-imminent-danger-china-as-long-term-threat.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2014 r. Obama wykluczał interwencję wojskową, stosował stopniowane sankcje i nadal mówił o zwrocie ku Azji. Część komentatorów pisała o nowej zimnej wojnie, lecz administracja to określenie odrzucała.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ambasador Niemiec poinformował, że Obama i Merkel uzgodnili w lutym 2015 r. wstrzymanie się z dostawami broni defensywnej dla Ukrainy.",
+      "data": "2015-03-09",
+      "url": "https://www.militarytimes.com/news/pentagon-congress/2015/03/09/german-ambassador-obama-agreed-not-to-send-arms-to-ukraine/",
+      "title": "German ambassador: Obama agreed not to send arms to Ukraine"
+     },
+     {
+      "fakt": "W lutym 2015 r. pomoc USA dla Ukrainy ograniczała się do sprzętu nieśmiercionośnego.",
+      "data": "2015-02-02",
+      "url": "https://www.pbs.org/newshour/world/obama-reconsider-providing-lethal-aid-ukraine",
+      "title": "Obama to reconsider providing lethal aid to Ukraine"
+     },
+     {
+      "fakt": "Strategia bezpieczeństwa z 12 października 2022 r. uznała Rosję za bezpośrednie zagrożenie, a Chiny za jedynego długofalowego rywala.",
+      "data": "2022-10-12",
+      "url": "https://www.cnbc.com/2022/10/12/bidens-national-security-plan-identifies-russia-as-imminent-danger-china-as-long-term-threat.html",
+      "title": "Biden's national security plan identifies Russia as imminent danger, China as long-term threat"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Ocena, że Krym nie zagraża żywotnym interesom USA, a priorytety leżą gdzie indziej, pasowała do reakcji z lat 2014–2021, ale po inwazji z 2022 r. USA mocno zaangażowały się przeciw Rosji."
+    }
+   }
+  },
+  "jacek-bartosiak-r1-sankcje-na-chiny-rozbija-jednosc-zachodu": {
+   "person": "jacek-bartosiak",
+   "thesis": "Gdyby Zachód próbował nałożyć sankcje gospodarcze na Chiny, jego jedność pękłaby natychmiast, a pierwsze wyłamałyby się Niemcy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź zakłada próbę nałożenia przez Zachód sankcji gospodarczych na Chiny jako państwo. Do grudnia 2026 r. takiej próby nie było: UE objęła restrykcjami jedynie wybrane firmy z Chin i Hongkongu za pomoc Rosji, a poza tym toczą się spory handlowe.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "The EU's 21st Sanctions Package: China's Retaliation and the Limits of European De-Risking",
+     "url": "https://atlasinstitute.org/the-eus-21st-sanctions-package-chinas-retaliation-and-the-limits-of-european-de-risking/"
+    },
+    {
+     "title": "DiversifyEU tightens squeeze on China ahead of Xi-Trump talks",
+     "url": "https://asiatimes.com/2026/12/diversifyeu-tightens-squeeze-on-china-ahead-of-xi-trump-talks/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "21. pakiet sankcji UE przeciw Rosji objął ograniczeniami eksportowymi 14 podmiotów z Chin i Hongkongu; nie są to szerokie sankcje wobec Chin.",
+      "data": "2026-08-07",
+      "url": "https://atlasinstitute.org/the-eus-21st-sanctions-package-chinas-retaliation-and-the-limits-of-european-de-risking/",
+      "title": "The EU's 21st Sanctions Package: China's Retaliation and the Limits of European De-Risking"
+     },
+     {
+      "fakt": "W grudniu 2026 r. UE miała dopiero w fazie propozycji narzędzia handlowe ograniczające zależność od Chin, a USA utrzymywały z Chinami rozejm handlowy.",
+      "data": "2026-12-15",
+      "url": "https://asiatimes.com/2026/12/diversifyeu-tightens-squeeze-on-china-ahead-of-xi-trump-talks/",
+      "title": "DiversifyEU tightens squeeze on China ahead of Xi-Trump talks"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jacek-bartosiak-r1-lad-niemiecko-rosyjski-bez-usa": {
+   "person": "jacek-bartosiak",
+   "thesis": "Rosja skłoni Niemcy do ułożenia z nią nowego ładu bezpieczeństwa w Europie bez USA – to już „wisi w powietrzu” i za około 10 lat będzie oczywiste.",
+   "outcome": "chybiona",
+   "outcomeNote": "W ciągu dekady Niemcy nie ułożyły z Rosją żadnego ładu bezpieczeństwa bez USA. Po inwazji z 2022 r. poszły w przeciwną stronę: w strategii bezpieczeństwa z czerwca 2023 r. uznały Rosję za największe zagrożenie, a pomoc wojskowa dla Ukrainy (udzielona i zaplanowana) sięgnęła ok. 57,8 mld euro.",
+   "outcomeDate": "2023-06-14",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Germany singles out Russia and China in new national security strategy document",
+     "url": "https://www.euronews.com/2023/06/14/germany-singles-out-russia-and-china-in-new-national-security-strategy-document"
+    },
+    {
+     "title": "How Germany is supporting Ukraine",
+     "url": "https://www.bundesregierung.de/breg-en/issues/germany-aid-for-ukraine-2192480"
+    }
+   ],
+   "prior": 0.06,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2014 r., po aneksji Krymu, w Niemczech było wielu zwolenników dialogu z Rosją, ale Berlin popierał sankcje i pozostawał mocno osadzony w NATO. Osobny ład bezpieczeństwa bez USA uchodził za skrajnie mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pierwsza niemiecka strategia bezpieczeństwa narodowego uznała dzisiejszą Rosję za największe w dającej się przewidzieć przyszłości zagrożenie dla pokoju i bezpieczeństwa w obszarze euroatlantyckim.",
+      "data": "2023-06-14",
+      "url": "https://www.euronews.com/2023/06/14/germany-singles-out-russia-and-china-in-new-national-security-strategy-document",
+      "title": "Germany singles out Russia and China in new national security strategy document"
+     },
+     {
+      "fakt": "Rząd Niemiec podaje ok. 57,8 mld euro pomocy wojskowej dla Ukrainy (udzielonej i zarezerwowanej na kolejne lata) od lutego 2022 r.",
+      "data": "2026-11-06",
+      "url": "https://www.bundesregierung.de/breg-en/issues/germany-aid-for-ukraine-2192480",
+      "title": "How Germany is supporting Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor trafnie wskazał, że Rosja chce obalić istniejącą architekturę bezpieczeństwa, ale błędnie założył, że niemiecka skłonność do spokoju doprowadzi do porozumienia – agresja z 2022 r. pchnęła Niemcy w przeciwną stronę."
+    }
+   }
+  },
+  "jacek-bartosiak-r1-polska-nie-przescignie-sila-niemiec": {
+   "person": "jacek-bartosiak",
+   "thesis": "Polska raczej nie stanie się silniejsza od Niemiec w wyobrażalnym terminie.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do końca 2026 r. Polska nie prześcignęła Niemiec: w 2025 r. PKB Polski wyniósł ok. 923 mld euro, a Niemiec ok. 4,47 bln euro, czyli prawie pięć razy więcej. Horyzont „wyobrażalnego terminu” jest jednak znacznie dłuższy niż dotychczas miniony czas.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Poland now sixth largest EU economy, ahead of Switzerland and Belgium",
+     "url": "https://www.euronews.com/2026/08/09/poland-now-sixth-largest-eu-economy-ahead-of-switzerland-and-belgium"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2014 r. gospodarka Niemiec była około siedmiu razy większa od polskiej, a ludność ponad dwukrotnie liczniejsza. Nikt poważny nie oczekiwał odwrócenia tej relacji w przewidywalnym czasie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2025 r. PKB Polski wyniósł 922,9 mld euro (6. miejsce w UE), a Niemiec 4,47 bln euro (1. miejsce).",
+      "data": "2026-08-09",
+      "url": "https://www.euronews.com/2026/08/09/poland-now-sixth-largest-eu-economy-ahead-of-switzerland-and-belgium",
+      "title": "Poland now sixth largest EU economy, ahead of Switzerland and Belgium"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "jacek-bartosiak-r1-nato-nie-obroni-panstw-baltyckich": {
+   "person": "jacek-bartosiak",
+   "thesis": "Państwa bałtyckie prawdopodobnie nie będą bronione przez NATO na wypadek wojny, gdyby Rosja chciała je zaanektować.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Przewidywanie dotyczy tego, jak NATO zachowałoby się, gdyby Rosja zbrojnie sięgnęła po państwa bałtyckie. Do takiej wojny nie doszło: 19 grudnia 2026 r. estoński wywiad wojskowy oceniał, że Rosja nie planuje w najbliższym czasie ataku na państwa NATO.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Estonian intelligence sees no imminent Russian attack on NATO",
+     "url": "https://en.lb.ua/news/2026/12/19/55338_estonian_intelligence_sees_signs.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Szef estońskiego wywiadu wojskowego ocenił, że Rosja nie planuje w najbliższym czasie ataku na państwa NATO.",
+      "data": "2026-12-19",
+      "url": "https://en.lb.ua/news/2026/12/19/55338_estonian_intelligence_sees_signs.html",
+      "title": "Estonian intelligence sees no imminent Russian attack on NATO"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}
