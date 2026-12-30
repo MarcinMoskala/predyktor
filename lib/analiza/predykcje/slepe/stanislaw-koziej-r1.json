@@ -1,0 +1,821 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-30",
+ "kontrola": [],
+ "oceny": {
+  "stanislaw-koziej-r1-brak-wojny-totalnej-usa-chiny": {
+   "person": "stanislaw-koziej",
+   "thesis": "Między USA a Chinami raczej nie dojdzie do wojny totalnej (w tym jądrowej).",
+   "outcome": "otwarta",
+   "outcomeNote": "Do końca 2026 r. nie doszło do żadnej wojny między USA a Chinami, a we wrześniu 2026 r. Xi Jinping złożył wizytę państwową w Waszyngtonie. Horyzont prognozy jest jednak wieloletni, więc nie można jej jeszcze rozstrzygnąć.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Trump-Xi summit: Four key takeaways – Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/9/24/trump-xi-summit-four-key-takeaways-from-the-washington-dc-meeting"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2020 r., w czasie sporu o pandemię i po wojnie handlowej, napięcie było wysokie, ale otwartą totalną wojnę mocarstw jądrowych powszechnie uważano za bardzo mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Xi Jinping złożył trzydniową wizytę państwową w Waszyngtonie; obaj przywódcy deklarowali chęć stabilizacji relacji mimo głębokich sporów.",
+      "data": "2026-09-24",
+      "url": "https://www.aljazeera.com/news/2026/9/24/trump-xi-summit-four-key-takeaways-from-the-washington-dc-meeting",
+      "title": "Trump-Xi summit: Four key takeaways – Al Jazeera"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "stanislaw-koziej-r1-konfrontacja-w-otoczeniu-chin": {
+   "person": "stanislaw-koziej",
+   "thesis": "Ewentualna konfrontacja USA–Chiny rozegra się raczej w strategicznym otoczeniu Chin.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do wojny USA–Chiny nie doszło, ale napięcia wojskowe skupiały się wokół Chin. W czerwcu 2023 r. chiński okręt niebezpiecznie przeciął drogę amerykańskiemu niszczycielowi w Cieśninie Tajwańskiej, a w grudniu 2025 r. Chiny przeprowadziły manewry blokady Tajwanu.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "US slams China’s navy for ‘unsafe’ actions in Taiwan Strait",
+     "url": "https://www.aljazeera.com/news/2023/6/4/us-slams-chinas-navy-for-unsafe-actions-in-taiwan-strait"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2020 r. za główne punkty zapalne powszechnie uważano Tajwan i Morze Południowochińskie. Mało kto oczekiwał starcia wojskowego z dala od Azji Wschodniej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "3 czerwca 2023 r. chiński okręt przeciął drogę niszczycielowi USS Chung-Hoon w Cieśninie Tajwańskiej, zmuszając go do zwolnienia.",
+      "data": "2023-06-03",
+      "url": "https://www.aljazeera.com/news/2023/6/4/us-slams-chinas-navy-for-unsafe-actions-in-taiwan-strait",
+      "title": "US slams China’s navy for ‘unsafe’ actions in Taiwan Strait"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Chiny są obronną potęgą kontynentalną, a USA ekspansywną potęgą morsko-powietrzną, i napięcia wojskowe rzeczywiście koncentrowały się przy chińskich wybrzeżach."
+    }
+   }
+  },
+  "stanislaw-koziej-r1-rakiety-usa-blisko-chin-po-inf": {
+   "person": "stanislaw-koziej",
+   "thesis": "Po wyjściu z traktatu INF Stany Zjednoczone będą mogły rozmieszczać rakiety w pobliżu Chin.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W kwietniu 2024 r. USA po raz pierwszy przerzuciły na północne Filipiny wyrzutnię Typhon, zdolną do wystrzeliwania pocisków o zasięgu zakazanym wcześniej przez INF. We wrześniu 2025 r. system pojawił się także w Japonii na ćwiczeniach.",
+   "outcomeDate": "2024-04",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "U.S. Sends Once-Barred Missiles to Philippines Exercise",
+     "url": "https://www.armscontrol.org/node/14095"
+    },
+    {
+     "title": "Army Deploys Typhon Missile System To Japan For The First Time",
+     "url": "https://www.twz.com/land/army-deploys-typhon-missile-system-to-japan-for-the-first-time"
+    }
+   ],
+   "prior": 0.87,
+   "priorConfidence": "srednia",
+   "priorContext": "USA wyszły z INF w sierpniu 2019 r., a sekretarz obrony mówił o chęci rozmieszczenia takich rakiet w Azji. Formalna przeszkoda zniknęła, choć nie było jasne, który sojusznik je przyjmie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W połowie kwietnia 2024 r. USA rozmieściły na północy Filipin system Typhon z pociskami Tomahawk (ponad 1600 km), pierwsze takie rozmieszczenie za granicą od wyjścia z INF.",
+      "data": "2024-04",
+      "url": "https://www.armscontrol.org/node/14095",
+      "title": "U.S. Sends Once-Barred Missiles to Philippines Exercise"
+     },
+     {
+      "fakt": "We wrześniu 2025 r. Typhon został przerzucony do bazy Iwakuni w Japonii na ćwiczenia Resolute Dragon.",
+      "data": "2025-09",
+      "url": "https://www.twz.com/land/army-deploys-typhon-missile-system-to-japan-for-the-first-time",
+      "title": "Army Deploys Typhon Missile System To Japan For The First Time"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że wyjście z INF usunie zakaz takich rozmieszczeń, i właśnie rakiety wcześniej zakazane trafiły na Filipiny."
+    }
+   }
+  },
+  "stanislaw-koziej-r1-chiny-poza-negocjacjami-new-start": {
+   "person": "stanislaw-koziej",
+   "thesis": "Chiny bardzo prawdopodobnie nie przystąpią do amerykańsko-rosyjskich negocjacji o redukcji zbrojeń strategicznych (New START).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chiny nie dołączyły do rozmów, a traktat New START wygasł 5 lutego 2026 r. Dzień później chiński ambasador oświadczył, że Chiny na tym etapie nie będą uczestniczyć w negocjacjach o rozbrojeniu jądrowym.",
+   "outcomeDate": "2026-02-05",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "New START Expires As U.S. Urges ‘Modernized’ Treaty",
+     "url": "https://www.armscontrol.org/act/2026-03/news/new-start-expires-us-urges-modernized-treaty"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2019 i 2020 r. administracja Trumpa naciskała na trójstronne porozumienie, a chińskie MSZ wielokrotnie i jednoznacznie odmawiało. Udziału Chin prawie nikt nie oczekiwał.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "New START wygasł 5 lutego 2026 r.; 6 lutego ambasador Chin Shen Jian oświadczył, że Chiny na tym etapie nie wezmą udziału w negocjacjach o rozbrojeniu jądrowym.",
+      "data": "2026-02-06",
+      "url": "https://www.armscontrol.org/act/2026-03/news/new-start-expires-us-urges-modernized-treaty",
+      "title": "New START Expires As U.S. Urges ‘Modernized’ Treaty"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uzależniał udział Chin od nierealnych ustępstw ws. Korei Płd. i Tajwanu, tymczasem Pekin uzasadniał odmowę dysproporcją arsenałów i żądał najpierw redukcji po stronie USA i Rosji."
+    }
+   }
+  },
+  "stanislaw-koziej-r1-rosnaca-konfrontacyjnosc-usa-chiny": {
+   "person": "stanislaw-koziej",
+   "thesis": "Rywalizacja USA i Chin w najbliższych dekadach będzie coraz bardziej konfrontacyjna, a nie kooperacyjna.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Od 2020 r. spór wyraźnie się zaostrzył: w październiku 2022 r. USA mocno ograniczyły Chinom dostęp do zaawansowanych chipów, a w kwietniu 2025 r. cła na chińskie towary sięgnęły 145%. Potem przyszło odprężenie (w grudniu 2026 r. rozejm handlowy przedłużono do lipca 2027 r.), ale spór o technologie trwa. Prognoza obejmuje dekady, więc nie jest jeszcze rozstrzygnięta.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Commerce Implements New Export Controls on Advanced Computing and Semiconductor Manufacturing Items to the PRC – BIS",
+     "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples"
+    },
+    {
+     "title": "Trump Raises Tariffs on China to 145% – China Briefing",
+     "url": "https://www.china-briefing.com/news/trump-raises-tariffs-on-china-to-145-overview-and-trade-implications/"
+    },
+    {
+     "title": "Trump, Xi extend U.S.-China trade truce, even as Congress passes sweeping chip controls – Fortune",
+     "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills/"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "W maju 2020 r. trwały wojna handlowa, spór o Huawei i wzajemne oskarżenia o pandemię. Wśród ekspertów dominowało przekonanie, że rywalizacja USA i Chin jest trwała i będzie się zaostrzać.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "7 października 2022 r. USA wprowadziły szerokie ograniczenia eksportu do Chin zaawansowanych chipów i sprzętu do ich produkcji.",
+      "data": "2022-10-07",
+      "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples",
+      "title": "Commerce Implements New Export Controls on Advanced Computing and Semiconductor Manufacturing Items to the PRC – BIS"
+     },
+     {
+      "fakt": "W kwietniu 2025 r. łączne cła USA na towary z Chin sięgnęły 145%.",
+      "data": "2025-04-10",
+      "url": "https://www.china-briefing.com/news/trump-raises-tariffs-on-china-to-145-overview-and-trade-implications/",
+      "title": "Trump Raises Tariffs on China to 145% – China Briefing"
+     },
+     {
+      "fakt": "W grudniu 2026 r. USA i Chiny przedłużyły rozejm handlowy do 10 lipca 2027 r., a Kongres przyjął ustawę zaostrzającą kontrolę eksportu chipów, na którą Pekin zapowiedział odpowiedź.",
+      "data": "2026-12-24",
+      "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills/",
+      "title": "Trump, Xi extend U.S.-China trade truce, even as Congress passes sweeping chip controls – Fortune"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Rywalizacja o hegemonię jako źródło konfrontacji znajduje potwierdzenie w sporze o technologie i handel, natomiast wskazywanego przy okazji ryzyka przypadkowej wojny przez nowe rodzaje broni nie da się na tej podstawie sprawdzić."
+    }
+   }
+  },
+  "stanislaw-koziej-r1-wspolpraca-usa-chiny-po-kryzysie": {
+   "person": "stanislaw-koziej",
+   "thesis": "Współpraca USA i Chin, choć bardzo mało prawdopodobna, stałaby się realna głównie dopiero po fazie ostrej konfrontacji i wydarzeniu pokazującym śmiertelne ryzyko wojny.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem była ostra konfrontacja z kryzysem na miarę kubańskiego z 1962 roku, np. konfliktem zbrojnym z groźbą użycia broni jądrowej lub użyciem nowej, groźnej cyberbroni. Do 30 grudnia 2026 roku do takiego przełomowego kryzysu między USA a Chinami nie doszło, a w maju 2026 roku przywódcy obu państw rozmawiali w Pekinie o stabilizacji relacji.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "2026 state visit by Donald Trump to China",
+     "url": "https://en.wikipedia.org/wiki/2026_state_visit_by_Donald_Trump_to_China"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Podczas wizyty Trumpa w Chinach (13–15 maja 2026) Xi ogłosił, że obie strony zgodziły się budować konstruktywne relacje strategicznej stabilności; spór o Tajwan pozostał otwarty.",
+      "data": "2026-05-14",
+      "url": "https://en.wikipedia.org/wiki/2026_state_visit_by_Donald_Trump_to_China",
+      "title": "2026 state visit by Donald Trump to China"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "stanislaw-koziej-r1-nowa-zimna-wojna-usa-chiny": {
+   "person": "stanislaw-koziej",
+   "thesis": "W najbliższych dekadach rywalizacja USA–Chiny będzie coraz bardziej konfrontacyjna, a najbardziej prawdopodobnym scenariuszem jest nowa zimna wojna.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Od 2020 r. rywalizacja się zaostrzyła, m.in. przez amerykańskie ograniczenia eksportu chipów z 2022 r. i cła z 2025 r., bez bezpośredniego starcia zbrojnego. W 2026 r. doszło do szczytów i przedłużenia rozejmu handlowego, ale spory o technologie i Tajwan trwają. Horyzont dekad pozostaje otwarty.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "United States New Export Controls on Advanced Computing and Semiconductors to China – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/United_States_New_Export_Controls_on_Advanced_Computing_and_Semiconductors_to_China"
+    },
+    {
+     "title": "US-China Relations in the Trump 2.0 Era: A Timeline – China Briefing",
+     "url": "https://www.china-briefing.com/news/us-china-relations-in-the-trump-2-0-implications/"
+    },
+    {
+     "title": "Trump-Xi summit: Four key takeaways – Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/9/24/trump-xi-summit-four-key-takeaways-from-the-washington-dc-meeting"
+    }
+   ],
+   "prior": 0.78,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2020 r. relacje gwałtownie się pogarszały po wojnie handlowej i sporze o pochodzenie pandemii, a określenie „nowa zimna wojna” było już szeroko używane. Wielu obserwatorów spodziewało się długiej rywalizacji bez bezpośredniej wojny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "7 października 2022 r. USA wprowadziły szerokie ograniczenia eksportu zaawansowanych chipów i sprzętu do ich produkcji do Chin.",
+      "data": "2022-10-07",
+      "url": "https://en.wikipedia.org/wiki/United_States_New_Export_Controls_on_Advanced_Computing_and_Semiconductors_to_China",
+      "title": "United States New Export Controls on Advanced Computing and Semiconductors to China – Wikipedia"
+     },
+     {
+      "fakt": "W grudniu 2026 r. Kongres USA przyjął ustawę zaostrzającą kontrolę eksportu chipów, a Chiny zapowiedziały odwet; 23–24 grudnia obie strony przedłużyły rozejm handlowy do 10 lipca 2027 r.",
+      "data": "2026-12-24",
+      "url": "https://www.china-briefing.com/news/us-china-relations-in-the-trump-2-0-implications/",
+      "title": "US-China Relations in the Trump 2.0 Era: A Timeline – China Briefing"
+     },
+     {
+      "fakt": "Podczas wizyty Xi Jinpinga w Waszyngtonie utrzymywały się spory o Tajwan, handel, technologie i Iran.",
+      "data": "2026-09-24",
+      "url": "https://www.aljazeera.com/news/2026/9/24/trump-xi-summit-four-key-takeaways-from-the-washington-dc-meeting",
+      "title": "Trump-Xi summit: Four key takeaways – Al Jazeera"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał rywalizację o hegemonię jako źródło konfrontacji, co potwierdzają spory technologiczne i handlowe, choć rozejmy z lat 2025–2026 pokazują też okresy odprężenia."
+    }
+   }
+  },
+  "stanislaw-koziej-r1-wyscig-zbrojen-kosmos-i-cyberprzestrzen": {
+   "person": "stanislaw-koziej",
+   "thesis": "Z upływem czasu wyścig zbrojeń między USA a Chinami będzie się nasilał, obejmując także kosmos i cyberprzestrzeń.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Chiny zwiększyły w 2025 r. wydatki wojskowe o 7,4% do 336 mld USD (31. rok wzrostu z rzędu) i według SIPRI najszybciej na świecie rozbudowują arsenał jądrowy (ok. 620 głowic). W USA rosną z kolei plany finansowania sił kosmicznych: ustawa obronna na 2027 r. przewiduje dla nich ok. 56,7 mld USD. Wydatki USA w 2025 r. spadły (o 7,5%), głównie z powodu braku nowej pomocy dla Ukrainy.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Global military expenditure rises in 2025 (SIPRI)",
+     "url": "https://www.sipri.org/media/press-release/2026/global-military-expenditure-rises-2025"
+    },
+    {
+     "title": "Nuclear risks rise as powers expand and modernise arsenals: SIPRI study",
+     "url": "https://www.aljazeera.com/news/2026/6/8/nuclear-risks-rise-as-powers-expand-and-modernise-arsenals-study-finds"
+    },
+    {
+     "title": "Final FY2027 NDAA Funds the Space Force Near Its Request",
+     "url": "https://cosmicherald.com/article/final-fy2027-ndaa-space-force-golden-dome-interceptors-stopgap-december-2026"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W 2020 r. rywalizacja USA–Chiny była już otwarta: powstały amerykańskie Siły Kosmiczne, a Chiny od ponad dwóch dekad co roku zwiększały budżet obronny. Dalsze nasilenie zbrojeń było powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wydatki wojskowe Chin wzrosły w 2025 r. o 7,4% do 336 mld USD, 31. rok z rzędu; wydatki USA wyniosły 954 mld USD (o 7,5% mniej).",
+      "data": "2025",
+      "url": "https://www.sipri.org/media/press-release/2026/global-military-expenditure-rises-2025",
+      "title": "Global military expenditure rises in 2025 (SIPRI)"
+     },
+     {
+      "fakt": "Arsenał jądrowy Chin wzrósł z ok. 600 do 620 głowic i rozrasta się szybciej niż jakikolwiek inny.",
+      "data": "2026-06-08",
+      "url": "https://www.aljazeera.com/news/2026/6/8/nuclear-risks-rise-as-powers-expand-and-modernise-arsenals-study-finds",
+      "title": "Nuclear risks rise as powers expand and modernise arsenals: SIPRI study"
+     },
+     {
+      "fakt": "Ostateczna wersja ustawy obronnej USA na rok 2027 przewiduje ok. 56,7 mld USD dla Sił Kosmicznych (bez płac wojskowych).",
+      "data": "2026",
+      "url": "https://cosmicherald.com/article/final-fy2027-ndaa-space-force-golden-dome-interceptors-stopgap-december-2026",
+      "title": "Final FY2027 NDAA Funds the Space Force Near Its Request"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał długotrwałą rywalizację na wzór zimnej wojny, a zbrojenia obu stron faktycznie się nasiliły."
+    }
+   }
+  },
+  "stanislaw-koziej-r1-trudna-obrona-terytorium-polski": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli nastąpi nagła, niespodziewana agresja na dużą skalę, Polsce jako państwu granicznemu NATO i UE trudno będzie utrzymać przestrzeń.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem była nagła agresja zbrojna na dużą skalę przeciwko Polsce. Do 30 grudnia 2026 roku do niej nie doszło; były incydenty z dronami i groźby ze strony Rosji, więc nie dało się sprawdzić, czy Polska utrzymałaby terytorium.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Russia threatens Poland and Romania with priority strikes in the event of war with NATO",
+     "url": "https://unn.ua/en/news/russia-threatens-poland-and-romania-with-priority-strikes-in-the-event-of-war-with-nato-bild"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Pod koniec grudnia 2026 roku Rosja groziła uderzeniami na cele w Polsce i Rumunii jedynie na wypadek bezpośredniego konfliktu z NATO; do ataku nie doszło.",
+      "data": "2026-12-30",
+      "url": "https://unn.ua/en/news/russia-threatens-poland-and-romania-with-priority-strikes-in-the-event-of-war-with-nato-bild",
+      "title": "Russia threatens Poland and Romania with priority strikes in the event of war with NATO"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "stanislaw-koziej-r1-f35-pochlonie-budzet-modernizacji": {
+   "person": "stanislaw-koziej",
+   "thesis": "Zakup F-35 pochłonie większość budżetu na modernizację polskiej armii.",
+   "outcome": "chybiona",
+   "outcomeNote": "Kontrakt na 32 samoloty F-35 ze stycznia 2020 r. to ok. 20,7 mld zł brutto, podczas gdy plan modernizacji na lata 2021–2035 opiewał na 524 mld zł. Później podpisano też znacznie droższe umowy, np. na II fazę Wisły (47,6 mld zł) i śmigłowce Apache (48,2 mld zł), więc F-35 to tylko niewielka część wydatków.",
+   "outcomeDate": "2024",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Plan Modernizacji Technicznej 2021-2035 zatwierdzony – Defence24",
+     "url": "https://defence24.pl/sily-zbrojne/plan-modernizacji-technicznej-2021-2035-zatwierdzony"
+    },
+    {
+     "title": "Najdroższe zakupy w historii Wojska Polskiego – GeekWeek Interia",
+     "url": "https://geekweek.interia.pl/militaria/news-najdrozsze-zakupy-w-historii-wojska-polskiego-oto-na-co-ida,nId,22424118"
+    },
+    {
+     "title": "Poland to become world's second largest Apache operator – gov.pl",
+     "url": "https://www.gov.pl/web/primeminister/poland-to-become-worlds-second-largest-apache-operator"
+    }
+   ],
+   "prior": 0.04,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lutym 2021 r. znana była już wartość kontraktu na F-35 (4,6 mld USD) oraz plan modernizacji na 524 mld zł do 2035 r. Z tych liczb wynikało, że F-35 nie zajmie większości środków, choć obawiano się, że będzie dużym obciążeniem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Plan Modernizacji Technicznej 2021–2035 ma wartość 524 mld zł; F-35 (Harpia) to jeden z jego programów.",
+      "data": "2019-10-10",
+      "url": "https://defence24.pl/sily-zbrojne/plan-modernizacji-technicznej-2021-2035-zatwierdzony",
+      "title": "Plan Modernizacji Technicznej 2021-2035 zatwierdzony – Defence24"
+     },
+     {
+      "fakt": "Umowa na 32 F-35 (31 stycznia 2020): 20,7 mld zł brutto; II faza Wisły (2023): 47,6 mld zł; 96 Apache (2024): 48,2 mld zł; 212 K9 (2022): 13,9 mld zł.",
+      "data": "2025",
+      "url": "https://geekweek.interia.pl/militaria/news-najdrozsze-zakupy-w-historii-wojska-polskiego-oto-na-co-ida,nId,22424118",
+      "title": "Najdroższe zakupy w historii Wojska Polskiego – GeekWeek Interia"
+     },
+     {
+      "fakt": "13 sierpnia 2024 r. Polska podpisała umowę na 96 śmigłowców AH-64E Apache, o wartości przekraczającej 10 mld dolarów, ponad dwukrotnie więcej niż kontrakt na F-35.",
+      "data": "2024-08-13",
+      "url": "https://www.gov.pl/web/primeminister/poland-to-become-worlds-second-largest-apache-operator",
+      "title": "Poland to become world's second largest Apache operator – gov.pl"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazywał na bardzo wysoką cenę sprzętu; samolot jest drogi, ale budżet modernizacji i inne zakupy okazały się dużo większe."
+    }
+   }
+  },
+  "stanislaw-koziej-r1-usa-moga-zostawic-europe-srodkowa": {
+   "person": "stanislaw-koziej",
+   "thesis": "Istnieje duże ryzyko, że kiedyś Stany Zjednoczone mogą stracić zainteresowanie naszym regionem i skupić się na Chinach, a Polska zostałaby wówczas osamotniona.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Była to przestroga, że USA mogą kiedyś odwrócić się od regionu i skupić na Chinach. Nie padła zapowiedź, że tak się stanie, ani termin, w którym miałoby to nastąpić.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "stanislaw-koziej-r1-przemysl-zbrojeniowy-wymaga-kooperacji": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli Polska nie będzie starała się zostać kooperantem wielopaństwowych koncernów zbrojeniowych, nie będzie zdolna utrzymać i rozwijać własnego przemysłu obronnego.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem była rezygnacja ze starań o kooperację z międzynarodowymi koncernami. Tak się nie stało: np. w czerwcu 2026 roku Polska Grupa Zbrojeniowa podpisała z francuską firmą EURENCO umowę o przyszłej wspólnej spółce, więc nie da się sprawdzić, co byłoby bez takiej współpracy.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Kluczowy składnik amunicji 155 mm powstanie w Polsce. PGZ i EURENCO podpisały umowę",
+     "url": "https://defence24.pl/przemysl/kluczowy-skladnik-amunicji-155-mm-powstanie-w-polsce-pgz-i-eurenco-podpisaly-umowe"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PGZ i EURENCO podpisały umowę o przyszłej spółce joint venture, która ma produkować w Polsce ładunki modułowe do amunicji 155 mm.",
+      "data": "2026-06-15",
+      "url": "https://defence24.pl/przemysl/kluczowy-skladnik-amunicji-155-mm-powstanie-w-polsce-pgz-i-eurenco-podpisaly-umowe",
+      "title": "Kluczowy składnik amunicji 155 mm powstanie w Polsce. PGZ i EURENCO podpisały umowę"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "stanislaw-koziej-r1-bezzalogowce-przyszloscia-marynarek": {
+   "person": "stanislaw-koziej",
+   "thesis": "Przyszłość marynarek wojennych, w tym polskiej, należy do systemów bezzałogowych (podwodnych, nawodnych i dronów).",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Od 2021 r. rola bezzałogowców na morzu wyraźnie wzrosła: ukraińskie drony nawodne zatopiły w 2024 r. rosyjskie okręty, NATO w 2025 r. testowało 70 dronów na Bałtyku, a plan US Navy z 2026 r. przewiduje 83 jednostki bezzałogowe w 2031 r. Okręty załogowe nadal są jednak trzonem flot (w tym samym planie 299 okrętów bojowych), więc to trend, a nie zakończona zmiana.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "MAGURA V5 – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/MAGURA_V5"
+    },
+    {
+     "title": "NATO Allies agree to expedite innovation adoption and integration for Baltic Sea security",
+     "url": "https://www.nato.int/en/news-and-events/articles/news/2026/02/12/nato-allies-agree-to-expedite-innovation-adoption-and-integration-for-baltic-sea-security"
+    },
+    {
+     "title": "Drone boats make debut in Navy's 30-year shipbuilding plan – Defense One",
+     "url": "https://www.defenseone.com/defense-systems/2026/05/drone-boats-navy-shipbuilding-plan/413504/"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2021 r. duże floty, zwłaszcza amerykańska, miały już programy bezzałogowych jednostek nawodnych i podwodnych, a rosnące znaczenie dronów było szeroko dyskutowane po wojnie o Górski Karabach. Spór dotyczył raczej tempa i tego, na ile bezzałogowce zastąpią okręty załogowe.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ukraińskie drony nawodne MAGURA V5 zatopiły m.in. korwetę Iwanowiec (1 lutego 2024), okręt desantowy Cezar Kunikow (14 lutego 2024) i patrolowiec Siergiej Kotow (5 marca 2024).",
+      "data": "2024",
+      "url": "https://en.wikipedia.org/wiki/MAGURA_V5",
+      "title": "MAGURA V5 – Wikipedia"
+     },
+     {
+      "fakt": "Osiem państw NATO, w tym Polska, uzgodniło współpracę przy szybkim pozyskiwaniu nowych zdolności morskich; od marca do października 2025 r. Task Force X-Baltic testował na Bałtyku 70 dronów powietrznych i morskich.",
+      "data": "2026-02-12",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2026/02/12/nato-allies-agree-to-expedite-innovation-adoption-and-integration-for-baltic-sea-security",
+      "title": "NATO Allies agree to expedite innovation adoption and integration for Baltic Sea security"
+     },
+     {
+      "fakt": "Plan budowy floty US Navy z maja 2026 r. zakłada na 2031 r. 83 jednostki bezzałogowe obok 299 okrętów bojowych i 68 pomocniczych.",
+      "data": "2026-05-12",
+      "url": "https://www.defenseone.com/defense-systems/2026/05/drone-boats-navy-shipbuilding-plan/413504/",
+      "title": "Drone boats make debut in Navy's 30-year shipbuilding plan – Defense One"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "stanislaw-koziej-r1-iran-uzyska-bron-atomowa": {
+   "person": "stanislaw-koziej",
+   "thesis": "Iran jest na drodze do uzyskania broni atomowej i ją uzyska, choć nie wiadomo, czy zajmie to rok, dwa czy więcej.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do końca 2026 r. nie ma informacji, by Iran zbudował lub przetestował broń atomową. W czerwcu 2025 r. Izrael i USA zaatakowały irańskie instalacje, a los ok. 440,9 kg uranu wzbogaconego do 60% pozostaje niejasny; 27 grudnia 2026 r. Iran zapowiedział dalsze prace. Ponieważ nie podano ostatecznego terminu, sprawa pozostaje otwarta.",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Iran says it will continue nuclear activities ‘stronger than before’",
+     "url": "https://www.cp24.com/news/world/2026/12/27/iran-says-it-will-continue-nuclear-activities-stronger-than-before/"
+    },
+    {
+     "title": "Iran says it will continue nuclear activities ‘stronger than before’",
+     "url": "https://www.cp24.com/news/world/2026/12/27/iran-says-it-will-continue-nuclear-activities-stronger-than-before/"
+    }
+   ],
+   "prior": 0.12,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2020 r., tuż po zabiciu gen. Sulejmaniego, Iran ogłosił odejście od limitów porozumienia nuklearnego. Obawy przed skróceniem czasu potrzebnego na zdobycie materiału rozszczepialnego rosły, ale zbudowanie broni w kilka lat uchodziło za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według MAEA w chwili ataków Izraela i USA w czerwcu 2025 r. Iran miał 440,9 kg uranu wzbogaconego do 60%; nie wiadomo, ile z niego przetrwało.",
+      "data": "2025",
+      "url": "https://www.cp24.com/news/world/2026/12/27/iran-says-it-will-continue-nuclear-activities-stronger-than-before/",
+      "title": "Iran says it will continue nuclear activities ‘stronger than before’"
+     },
+     {
+      "fakt": "Szef irańskiej organizacji energii atomowej zapowiedział 27 grudnia 2026 r., że prace jądrowe będą prowadzone „mocniej niż dotąd”.",
+      "data": "2026-12-27",
+      "url": "https://www.cp24.com/news/world/2026/12/27/iran-says-it-will-continue-nuclear-activities-stronger-than-before/",
+      "title": "Iran says it will continue nuclear activities ‘stronger than before’"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na porzucenie ograniczeń porozumienia z 2015 r.; Iran rzeczywiście zgromadził uran wzbogacony do 60%, ale broni nie uzyskał, a jego instalacje zostały zaatakowane."
+    }
+   }
+  },
+  "stanislaw-koziej-r1-atomowy-szantaz-iranu": {
+   "person": "stanislaw-koziej",
+   "thesis": "Iran będzie wykorzystywał swoje dążenie do broni atomowej jako narzędzie szantażu wobec USA i ich sojuszników.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Iran wielokrotnie używał programu jądrowego jako środka nacisku. W kwietniu 2021 r., w czasie rozmów w Wiedniu i po sabotażu w Natanz, zaczął wzbogacać uran do 60%. W sierpniu 2025 r. irański deputowany groził wystąpieniem z układu o nierozprzestrzenianiu broni jądrowej, jeśli Europa przywróci sankcje ONZ.",
+   "outcomeDate": "2021-04-17",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Iran begins enriching uranium to 60% – World Nuclear News",
+     "url": "https://world-nuclear-news.org/Articles/Iran-begins-enriching-uranium-to-60percent%20"
+    },
+    {
+     "title": "Iranian Lawmaker Warns UN Sanctions Could Lead To NPT Withdrawal – RFE/RL",
+     "url": "https://www.rferl.org/a/iran-un-sanctions-withdraw-nuclear-npt/33502164.html"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "5 stycznia 2020 r. Iran ogłosił, że nie będzie już przestrzegał limitów porozumienia nuklearnego dotyczących wzbogacania. Od 2019 r. stopniowo łamał je, otwarcie po to, by wymusić złagodzenie sankcji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "17 kwietnia 2021 r. Iran rozpoczął wzbogacanie uranu do 60% w Natanz, zapowiedziane 13 kwietnia m.in. w odpowiedzi na sabotaż; Francja, Niemcy i Wielka Brytania wyraziły poważne zaniepokojenie.",
+      "data": "2021-04-17",
+      "url": "https://world-nuclear-news.org/Articles/Iran-begins-enriching-uranium-to-60percent%20",
+      "title": "Iran begins enriching uranium to 60% – World Nuclear News"
+     },
+     {
+      "fakt": "13 sierpnia 2025 r. deputowany Manuszehr Mottaki ostrzegł, że Iran może wystąpić z NPT, jeśli państwa europejskie zrobią krok ku przywróceniu sankcji ONZ.",
+      "data": "2025-08-13",
+      "url": "https://www.rferl.org/a/iran-un-sanctions-withdraw-nuclear-npt/33502164.html",
+      "title": "Iranian Lawmaker Warns UN Sanctions Could Lead To NPT Withdrawal – RFE/RL"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że po porzuceniu ograniczeń z porozumienia z 2015 r. postęp programu stanie się kartą nacisku, co potwierdziło wzbogacanie do 60% i groźby wobec państw zachodnich."
+    }
+   }
+  },
+  "stanislaw-koziej-r1-odwet-iranu-za-sulejmaniego": {
+   "person": "stanislaw-koziej",
+   "thesis": "Iran odpowie na zabicie generała Sulejmaniego, bezpośrednio lub przez sojuszników.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "8 stycznia 2020 r., dwa dni po tej wypowiedzi, Iran wystrzelił rakiety balistyczne na bazy z wojskami USA w Iraku (Al Asad i Irbil). U ponad stu amerykańskich żołnierzy stwierdzono później lekkie urazy mózgu.",
+   "outcomeDate": "2020-01-08",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Operation Martyr Soleimani – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Operation_Martyr_Soleimani"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po zabiciu Sulejmaniego 3 stycznia 2020 r. najwyższy przywódca Iranu publicznie zapowiedział surową zemstę. Odwet w jakiejś formie był powszechnie oczekiwany, a niepewne były jego skala i termin.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "8 stycznia 2020 r. Iran zaatakował rakietami balistycznymi bazy w Iraku z żołnierzami USA; u 110 z nich zdiagnozowano lekkie urazowe uszkodzenie mózgu.",
+      "data": "2020-01-08",
+      "url": "https://en.wikipedia.org/wiki/Operation_Martyr_Soleimani",
+      "title": "Operation Martyr Soleimani – Wikipedia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał, że Iran musi odpowiedzieć na zabicie generała, i Teheran rzeczywiście przedstawił atak jako odwet za Sulejmaniego."
+    }
+   }
+  },
+  "stanislaw-koziej-r1-uderzenia-na-iran-po-ataku": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli Iran w odwecie za zabicie Sulejmaniego zaatakuje amerykańskie obiekty lub żołnierzy, można liczyć się z bezpośrednimi uderzeniami zbrojnymi na Iran, przede wszystkim na obiekty programu atomowego.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Iran zaatakował bazy z wojskami USA w Iraku 8 stycznia 2020 r., ale USA odpowiedziały sankcjami, bez uderzeń na Iran. Amerykanie zbombardowali obiekty w Fordo, Natanz i Isfahanie w czerwcu 2025 r., lecz w ramach kampanii przeciw programowi atomowemu rozpoczętej przez Izrael. Autor mówił tylko o możliwości takich uderzeń, więc nie da się uznać tego ani za trafienie, ani za pudło.",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Trump: US imposing new powerful sanctions on Iran after attacks",
+     "url": "https://www.aljazeera.com/amp/news/2020/1/8/trump-us-imposing-new-powerful-sanctions-on-iran-after-attacks"
+    },
+    {
+     "title": "U.S.-Israel Attack Iranian Nuclear Targets: Assessing the Damage",
+     "url": "https://www.cfr.org/article/us-israel-attack-iranian-nuclear-targets-assessing-damage"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W dniach po zabiciu Sulejmaniego Trump publicznie groził uderzeniami na wiele celów w Iranie w razie odwetu, więc samą możliwość takich uderzeń powszechnie brano pod uwagę, choć ich faktyczne przeprowadzenie było znacznie mniej pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "8 stycznia 2020 r. po irańskim ataku rakietowym Trump ogłosił sankcje, a nie uderzenie zbrojne.",
+      "data": "2020-01-08",
+      "url": "https://www.aljazeera.com/amp/news/2020/1/8/trump-us-imposing-new-powerful-sanctions-on-iran-after-attacks",
+      "title": "Trump: US imposing new powerful sanctions on Iran after attacks"
+     },
+     {
+      "fakt": "W czerwcu 2025 r., w trakcie izraelskiej kampanii rozpoczętej 13 czerwca, USA uderzyły w obiekty jądrowe w Fordo, Natanz i Isfahanie.",
+      "data": "2025-06-21",
+      "url": "https://www.cfr.org/article/us-israel-attack-iranian-nuclear-targets-assessing-damage",
+      "title": "U.S.-Israel Attack Iranian Nuclear Targets: Assessing the Damage"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor trafnie uznał, że Iran musi odpowiedzieć na zabicie Sulejmaniego, ale ta odpowiedź nie wywołała uderzeń USA na Iran."
+    }
+   }
+  },
+  "stanislaw-koziej-r1-wycofanie-misji-nato-z-iraku": {
+   "person": "stanislaw-koziej",
+   "thesis": "Irak zdecyduje o zakończeniu misji NATO i sojusz będzie musiał wycofać z tego kraju swoje wojska.",
+   "outcome": "chybiona",
+   "outcomeNote": "Irak nie zakończył misji NATO. 18 lutego 2021 r. ministrowie obrony państw Sojuszu na prośbę Iraku zdecydowali o jej rozszerzeniu. W marcu 2026 r. NATO przeniosło personel do Neapolu z powodu wojny z Iranem, ale misja trwa, a w sierpniu 2026 r. uzgodniono otwarcie jej biura w Bagdadzie.",
+   "outcomeDate": "2021-02-18",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "NATO – news 181571",
+     "url": "https://www.nato.int/cps/en/natohq/news_181571.htm"
+    },
+    {
+     "title": "NATO and Iraq hold high-level political dialogue",
+     "url": "https://www.nato.int/en/news-and-events/articles/news/2026/11/05/nato-and-iraq-hold-high-level-political-dialogue"
+    },
+    {
+     "title": "NATO Mission Iraq – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/NATO_Mission_Iraq"
+    }
+   ],
+   "prior": 0.09,
+   "priorConfidence": "srednia",
+   "priorContext": "5 stycznia 2020 r., dzień przed wypowiedzią, iracki parlament przyjął rezolucję wzywającą do usunięcia obcych wojsk, a NATO zawiesiło szkolenia. Rezolucja uderzała głównie w USA, rząd był tymczasowy, a Irak nadal potrzebował pomocy w walce z ISIS.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "18 lutego 2021 r. ministrowie obrony NATO zgodzili się na prośbę Iraku rozszerzyć zakres misji NATO w Iraku.",
+      "data": "2021-02-18",
+      "url": "https://www.nato.int/cps/en/natohq/news_181571.htm",
+      "title": "NATO – news 181571"
+     },
+     {
+      "fakt": "W marcu 2026 r. NATO przeniosło personel misji z Bagdadu do Neapolu z powodu sytuacji bezpieczeństwa w regionie; misja jest kontynuowana stamtąd.",
+      "data": "2026-11-05",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2026/11/05/nato-and-iraq-hold-high-level-political-dialogue",
+      "title": "NATO and Iraq hold high-level political dialogue"
+     },
+     {
+      "fakt": "2 sierpnia 2026 r. Irak i dowódca misji uzgodnili otwarcie biura misji NATO w Bagdadzie.",
+      "data": "2026-08-02",
+      "url": "https://en.wikipedia.org/wiki/NATO_Mission_Iraq",
+      "title": "NATO Mission Iraq – Wikipedia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wiązał spodziewaną decyzję Iraku ze skutkami zabicia Sulejmaniego, tymczasem w lutym 2021 r. NATO rozszerzyło misję na prośbę samego Iraku."
+    }
+   }
+  },
+  "stanislaw-koziej-r1-grozby-usa-prowadza-do-wojny": {
+   "person": "stanislaw-koziej",
+   "thesis": "Jeśli USA będą wobec Iranu stosować wyłącznie groźbę bezpośredniego ataku i wzbudzać tam emocje religijne i narodowe, kryzys musi w niekontrolowany sposób przerodzić się w otwartą wojnę na pełną skalę.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "8 stycznia 2020 r., po irańskim ataku rakietowym na bazy z wojskami USA w Iraku, Trump nie odpowiedział siłą, lecz zapowiedział sankcje i mówił o gotowości do pokoju. Polityka samych gróźb, o której mowa w warunku, nie była więc kontynuowana. Wojna USA i Izraela z Iranem wybuchła dopiero 28 lutego 2026 r., w innych okolicznościach, m.in. po wojnie z czerwca 2025 r. i w trakcie rozmów nuklearnych.",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Trump: US imposing new powerful sanctions on Iran after attacks",
+     "url": "https://www.aljazeera.com/amp/news/2020/1/8/trump-us-imposing-new-powerful-sanctions-on-iran-after-attacks"
+    },
+    {
+     "title": "Fighting Mars U.S.-Iranian Pledges to End War, Restart Nuclear Talks",
+     "url": "https://www.armscontrol.org/index.php/act/2026-07/news/fighting-mars-us-iranian-pledges-end-war-restart-nuclear-talks"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "Na początku stycznia 2020 r., po zabiciu generała Sulejmaniego, obawy przed wojną USA–Iran były bardzo duże, ale obie strony miały silne powody, by unikać konfliktu na pełną skalę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "8 stycznia 2020 r. po irańskim ataku Trump zapowiedział nowe sankcje zamiast odpowiedzi zbrojnej.",
+      "data": "2020-01-08",
+      "url": "https://www.aljazeera.com/amp/news/2020/1/8/trump-us-imposing-new-powerful-sanctions-on-iran-after-attacks",
+      "title": "Trump: US imposing new powerful sanctions on Iran after attacks"
+     },
+     {
+      "fakt": "28 lutego 2026 r. USA i Izrael zaatakowały Iran, co rozpoczęło wojnę; 8 kwietnia zawarto wstępne zawieszenie broni.",
+      "data": "2026-02-28",
+      "url": "https://www.armscontrol.org/index.php/act/2026-07/news/fighting-mars-us-iranian-pledges-end-war-restart-nuclear-talks",
+      "title": "Fighting Mars U.S.-Iranian Pledges to End War, Restart Nuclear Talks"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}
