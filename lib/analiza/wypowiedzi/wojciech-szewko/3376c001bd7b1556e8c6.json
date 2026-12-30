@@ -1,0 +1,126 @@
+{
+ "sourceId": "3376c001bd7b1556e8c6",
+ "kind": "article",
+ "person": "wojciech-szewko",
+ "speakerShare": 0.5,
+ "notes": "Relacja z Polsat News: cytaty i mowa zależna dziennikarza. Rekord o odpowiedzi USA zawiera słowa dziennikarza wokół krótkiego cytatu.",
+ "statements": [
+  {
+   "quote": "Wojna jest w tej chwili na najbardziej niebezpiecznym etapie, ponieważ perspektywa użycia przez Rosję wszystkich rodzajów broni którymi dysponują, w obronie tych terytoriów, które będą próbowali anektować, jest bardzo wysokie.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Istnieje bardzo wysokie ryzyko, że Rosja użyje wszystkich rodzajów broni, w tym jądrowej, w obronie anektowanych terytoriów.",
+   "topic": "rosja-bron-jadrowa",
+   "type": "ostrzezenie",
+   "horizon": "obecny etap wojny",
+   "certainty": "srednia",
+   "certaintyWords": "„perspektywa… jest bardzo wysokie”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Rosja, użycie broni"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "użycie jest weryfikowalne"
+    ],
+    "termin": [
+     false,
+     "brak daty"
+    ],
+    "kierunek": [
+     false,
+     "mowa o ryzyku"
+    ]
+   }
+  },
+  {
+   "quote": "im gorzej będzie szło Rosji na polu bitwy konwencjonalnej, tym będzie bardziej skłonna do sięgania po taktyczną broń nuklearną",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Im gorzej Rosji będzie szło w walce konwencjonalnej, tym bardziej będzie skłonna użyć taktycznej broni jądrowej.",
+   "topic": "rosja-bron-jadrowa",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "„będzie bardziej skłonna”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Rosja, broń taktyczna"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "„skłonność” trudna do zmierzenia"
+    ],
+    "termin": [
+     false,
+     "brak"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczna zależność"
+    ]
+   }
+  },
+  {
+   "quote": "Wszyscy spodziewają się, że Putin zaszantażuje rządy państw europejskich, żeby spowodować rozłam albo zmianę stanowiska ws. Ukrainy",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Putin użyje groźby broni jądrowej do szantażowania rządów europejskich, by je podzielić i skłonić do wstrzymania pomocy Ukrainie.",
+   "topic": "rosja-szantaz-nuklearny",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„Wszyscy spodziewają się”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Putin, szantaż"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "groźby są publiczne"
+    ],
+    "termin": [
+     false,
+     "brak"
+    ],
+    "kierunek": [
+     true,
+     "zaszantażuje"
+    ]
+   }
+  },
+  {
+   "quote": "jeśli Rosja użyje taktycznej broni nuklearnej, to nie wiadomo jaka będzie odpowiedź Stanów Zjednoczonych, choć \"prawie na pewno nie będzie to odpowiedź nuklearna\"",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Jeśli Rosja użyje taktycznej broni jądrowej, USA niemal na pewno nie odpowiedzą bronią jądrową.",
+   "topic": "usa-odpowiedz-na-atak-jadrowy",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "wysoka",
+   "certaintyWords": "„prawie na pewno nie”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "USA, odpowiedź"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "w razie spełnienia warunku"
+    ],
+    "termin": [
+     false,
+     "brak"
+    ],
+    "kierunek": [
+     true,
+     "nie nuklearna"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

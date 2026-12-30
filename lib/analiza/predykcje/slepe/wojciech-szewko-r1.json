@@ -1,0 +1,841 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-30",
+ "kontrola": [],
+ "oceny": {
+  "wojciech-szewko-r1-putin-nie-obalony-przez-spisek": {
+   "person": "wojciech-szewko",
+   "thesis": "Putin w najbliższym czasie nie zostanie obalony przez spisek w swoim otoczeniu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W ciągu roku od wypowiedzi nie doszło do żadnego pałacowego przewrotu. Bunt Grupy Wagnera w czerwcu 2023 r. trwał około doby i nie odsunął Putina od władzy. W grudniu 2026 r. nadal był prezydentem.",
+   "outcomeDate": "2023",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Wagner Group rebellion",
+     "url": "https://en.wikipedia.org/wiki/Wagner_mutiny"
+    },
+    {
+     "title": "Putin's year-end news conference: What are the key takeaways?",
+     "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Po nieudanym uderzeniu na Kijów w kwietniu 2022 r. spekulowano o chorobie Putina i niezadowoleniu elit. Większość znawców Rosji uważała jednak szybki przewrót pałacowy za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Bunt Wagnera rozpoczął się 23 czerwca 2023 r. i zakończył następnego dnia porozumieniem; Putin pozostał u władzy.",
+      "data": "2023-06-24",
+      "url": "https://en.wikipedia.org/wiki/Wagner_mutiny",
+      "title": "Wagner Group rebellion"
+     },
+     {
+      "fakt": "Putin jako prezydent przeprowadził doroczną konferencję prasową.",
+      "data": "2026-12-10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways",
+      "title": "Putin's year-end news conference: What are the key takeaways?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Putin pilnuje otoczenia i nie widać wystarczająco licznej grupy spiskowców; spisek w jego otoczeniu rzeczywiście się nie ujawnił."
+    }
+   }
+  },
+  "wojciech-szewko-r1-putin-odsuniety-dopiero-przy-niezdolnosci": {
+   "person": "wojciech-szewko",
+   "thesis": "Jeżeli Putin nie będzie w stanie sprawować władzy i zacznie wydawać chaotyczne polecenia, to prawie na pewno dopiero wtedy zostanie od niej odsunięty.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczyła sytuacji, w której Putin przestaje być zdolny do rządzenia. Do tego nie doszło: jeszcze 11 grudnia 2026 r. rozmawiał telefonicznie z Trumpem i proponował świąteczne zawieszenia broni.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Putin proposed Ukraine ceasefires for New Year, Orthodox Christmas in Trump call",
+     "url": "https://en.yenisafak.com/world/putin-proposes-holiday-ceasefires-in-ukraine-in-trump-call-3726605"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "11 grudnia 2026 r. Putin odbył 45-minutową rozmowę z Trumpem i zaproponował dwa świąteczne zawieszenia broni.",
+      "data": "2026-12-12",
+      "url": "https://en.yenisafak.com/world/putin-proposes-holiday-ceasefires-in-ukraine-in-trump-call-3726605",
+      "title": "Putin proposed Ukraine ceasefires for New Year, Orthodox Christmas in Trump call"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wojciech-szewko-r1-ryzyko-broni-jadrowej-w-obronie-aneksji": {
+   "person": "wojciech-szewko",
+   "thesis": "Bardzo prawdopodobne jest, że w obronie anektowanych terytoriów Rosja użyje wszystkich rodzajów broni, w tym jądrowej.",
+   "outcome": "chybiona",
+   "outcomeNote": "Rosja ogłosiła aneksję czterech obwodów 30 września 2022 r., a już 9–11 listopada wycofała się z Chersonia, stolicy jednego z nich. Nie użyła przy tym broni jądrowej i do końca 2026 r. nie odnotowano jej użycia, choć groźby się powtarzały.",
+   "outcomeDate": "2022-11-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Liberation of Kherson – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Liberation_of_Kherson"
+    },
+    {
+     "title": "Russia abandons Kherson city and digs in farther east",
+     "url": "https://www.aljazeera.com/news/2022/11/10/russia-abandons-kherson-city-and-digs-in-farther-east"
+    }
+   ],
+   "prior": 0.08,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec września 2022 r., po mobilizacji, pseudoreferendach i groźbach Putina, obawy przed użyciem broni jądrowej były najwyższe od początku wojny, a USA publicznie ostrzegały Moskwę. Większość analityków nadal uważała jednak użycie za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja ogłosiła aneksję obwodu chersońskiego we wrześniu 2022 r., a 9–11 listopada 2022 r. wycofała wojska z Chersonia; 11 listopada do miasta weszły siły ukraińskie.",
+      "data": "2022-11-11",
+      "url": "https://en.wikipedia.org/wiki/Liberation_of_Kherson",
+      "title": "Liberation of Kherson – Wikipedia"
+     },
+     {
+      "fakt": "Rosja ogłosiła porzucenie zachodniej części obwodu chersońskiego i przejście na wschodni brzeg Dniepru, nie sięgając po broń jądrową.",
+      "data": "2022-11-10",
+      "url": "https://www.aljazeera.com/news/2022/11/10/russia-abandons-kherson-city-and-digs-in-farther-east",
+      "title": "Russia abandons Kherson city and digs in farther east"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor przewidywał, że im gorzej Rosji pójdzie na polu walki, tym chętniej sięgnie po taktyczną broń jądrową; porażka pod Chersoniem do tego nie doprowadziła."
+    }
+   }
+  },
+  "wojciech-szewko-r1-szantaz-jadrowy-wobec-rzadow-europejskich": {
+   "person": "wojciech-szewko",
+   "thesis": "Putin będzie szantażował rządy europejskie groźbą użycia broni jądrowej, by je podzielić lub zmienić ich stanowisko wobec Ukrainy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "29 lutego 2024 r., po słowach Macrona o możliwym wysłaniu wojsk na Ukrainę, Putin ostrzegł Zachód przed konfliktem jądrowym. We wrześniu 2024 r. ogłosił obniżenie progu użycia broni jądrowej, aby zniechęcić Zachód do zgody na uderzenia w głąb Rosji bronią dalekiego zasięgu. Pomocy dla Ukrainy tym nie zatrzymał, ale prognoza dotyczyła samego szantażu.",
+   "outcomeDate": "2024-02-29",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "How real is Putin's threat to nuke the West?",
+     "url": "https://www.aljazeera.com/news/2024/3/1/how-real-is-putins-threat-to-nuke-the-west"
+    },
+    {
+     "title": "Putin lowers nuclear response threshold as he renews warnings to the West over Ukraine",
+     "url": "https://www.pbs.org/newshour/world/putin-lowers-nuclear-response-threshold-as-he-renews-warnings-to-the-west-over-ukraine"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "Pięć dni wcześniej, 21 września 2022 r., Putin ogłosił mobilizację i zagroził użyciem wszelkich środków, dodając, że to nie blef. Dalsze groźby nuklearne wobec Zachodu były powszechnie oczekiwane.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W orędziu Putin, odpowiadając na sugestię wysłania wojsk europejskich na Ukrainę, ostrzegł przed realną groźbą konfliktu z użyciem broni jądrowej.",
+      "data": "2024-02-29",
+      "url": "https://www.aljazeera.com/news/2024/3/1/how-real-is-putins-threat-to-nuke-the-west",
+      "title": "How real is Putin's threat to nuke the West?"
+     },
+     {
+      "fakt": "Putin zapowiedział zmianę doktryny nuklearnej obniżającą próg użycia broni, by odwieść państwa zachodnie od zgody na ataki Ukrainy bronią dalekiego zasięgu w głąb Rosji.",
+      "data": "2024-09-25",
+      "url": "https://www.pbs.org/newshour/world/putin-lowers-nuclear-response-threshold-as-he-renews-warnings-to-the-west-over-ukraine",
+      "title": "Putin lowers nuclear response threshold as he renews warnings to the West over Ukraine"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na psychologiczną siłę broni jądrowej jako narzędzia nacisku na Europę i tak właśnie Kreml jej używał, choć bez zatrzymania pomocy."
+    }
+   }
+  },
+  "wojciech-szewko-r1-usa-bez-jadrowej-odpowiedzi-dla-rosji": {
+   "person": "wojciech-szewko",
+   "thesis": "Jeśli Rosja użyje taktycznej broni jądrowej, odpowiedź Stanów Zjednoczonych prawie na pewno nie będzie nuklearna.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza mówiła, jak zareagują USA, gdyby Rosja użyła taktycznej broni jądrowej. Do 30 grudnia 2026 r. Rosja jej nie użyła, więc amerykańskiej odpowiedzi nie dało się sprawdzić.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "War in Ukraine (Global Conflict Tracker, CFR)",
+     "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Przegląd przebiegu wojny z najnowszymi wpisami z 30 grudnia 2026 r. mówi o rosyjskich zawoalowanych groźbach nuklearnych, ale nie odnotowuje żadnego użycia broni jądrowej.",
+      "data": "2026-12-30",
+      "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine",
+      "title": "War in Ukraine (Global Conflict Tracker, CFR)"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wojciech-szewko-r1-brak-szans-na-pokoj-izrael-palestyna": {
+   "person": "wojciech-szewko",
+   "thesis": "Między Izraelem a Palestyńczykami nie dojdzie do pokoju, bo po obu stronach brakuje partnerów do rozmów.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Do końca 2026 r. nie zawarto pokoju. W lipcu 2024 r. Kneset stosunkiem głosów 68 do 9 odrzucił powstanie państwa palestyńskiego. Zawieszenie broni z października 2025 r. nie zakończyło izraelskich operacji w Gazie. Prognoza nie ma terminu, więc nie da się jej ostatecznie zamknąć, ale wydarzenia poszły w przewidywaną stronę.",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Israel's Knesset votes to reject Palestinian statehood",
+     "url": "https://www.aljazeera.com/amp/news/2024/7/18/israels-knesset-votes-to-reject-palestinian-statehood"
+    },
+    {
+     "title": "Yearender: Between truce and turmoil, lasting peace remains distant hope for Palestinians",
+     "url": "https://en.people.cn/n3/2026/1226/c90000-20533339.html"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "Tydzień po ataku Hamasu z 7 października 2023 r. trwała wojna, w Izraelu rządziła skrajnie prawicowa koalicja, a rozmów pokojowych z Palestyńczykami nie prowadzono od 2014 r. Niemal nikt nie oczekiwał pokoju w dającej się przewidzieć przyszłości.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Kneset przyjął stosunkiem 68 do 9 rezolucję odrzucającą utworzenie państwa palestyńskiego.",
+      "data": "2024-07-18",
+      "url": "https://www.aljazeera.com/amp/news/2024/7/18/israels-knesset-votes-to-reject-palestinian-statehood",
+      "title": "Israel's Knesset votes to reject Palestinian statehood"
+     },
+     {
+      "fakt": "W 2026 r. zawieszenie broni z 10 października 2025 r. nie zakończyło izraelskich operacji wojskowych; od jego wejścia w życie zginęło w Gazie ok. 1800 osób, a plan Rady Pokoju z lipca prawie nie jest realizowany.",
+      "data": "2026-12-26",
+      "url": "https://en.people.cn/n3/2026/1226/c90000-20533339.html",
+      "title": "Yearender: Between truce and turmoil, lasting peace remains distant hope for Palestinians"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał radykalizację i brak stron do rozmów; rozmów pokojowych rzeczywiście nie podjęto, choć zmiana rządu w Izraelu w grudniu 2026 r. pokazuje, że układ polityczny nie jest niezmienny."
+    }
+   }
+  },
+  "wojciech-szewko-r1-wyludnienie-gazy-i-wypchniecie-do-egiptu": {
+   "person": "wojciech-szewko",
+   "thesis": "Izrael prawdopodobnie wyludni Strefę Gazy, spychając mieszkańców na południe, a potem do Egiptu.",
+   "outcome": "chybiona",
+   "outcomeNote": "Ludność Gazy została masowo przesiedlona wewnątrz Strefy, a Izrael rozważał i wspierał jej wyjazd, ale do wypchnięcia do Egiptu nie doszło. Plan z 29 września 2025 r. stwierdza, że nikt nie będzie zmuszany do opuszczenia Gazy. W 2026 r. w Strefie nadal mieszkało ok. 2,1 mln ludzi.",
+   "outcomeDate": "2025-09-29",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Gaza war",
+     "url": "https://en.wikipedia.org/wiki/Gaza_war"
+    },
+    {
+     "title": "Here's the full text of Trump's 20-point plan to end Israel's war on Gaza",
+     "url": "https://www.aljazeera.com/news/2025/9/29/heres-the-full-text-of-trumps-20-point-plan-to-end-israels-war-on-gaza"
+    },
+    {
+     "title": "Some 320 Gazans with dual citizenship, plus companions, leave Strip in recent days",
+     "url": "https://www.timesofisrael.com/liveblog_entry/some-320-gazans-with-dual-citizenship-plus-companions-leave-strip-in-recent-days"
+    },
+    {
+     "title": "Intelligence Ministry 'concept paper' proposes transferring Gazans to Egypt's Sinai",
+     "url": "https://timesofisrael.com/intelligence-ministry-concept-paper-proposes-transferring-gazans-to-egypts-sinai"
+    }
+   ],
+   "prior": 0.08,
+   "priorConfidence": "srednia",
+   "priorContext": "13 października 2023 r. Izrael nakazał ok. milionowi ludzi przenieść się na południe Gazy i pojawiły się obawy przed wysiedleniem na Synaj. Egipt stanowczo sprzeciwiał się przyjęciu uchodźców, więc masowe przejście ludności uchodziło za mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Około 2,1 mln mieszkańców pozostaje w Strefie Gazy, stłoczonych w coraz węższej zachodniej części; Izrael kontrolował w październiku 2026 r. ok. 65% terytorium.",
+      "data": "2026",
+      "url": "https://en.wikipedia.org/wiki/Gaza_war",
+      "title": "Gaza war"
+     },
+     {
+      "fakt": "20-punktowy plan dla Gazy stanowi, że nikt nie będzie zmuszany do opuszczenia Strefy, a ci, którzy wyjadą, będą mogli wrócić.",
+      "data": "2025-09-29",
+      "url": "https://www.aljazeera.com/news/2025/9/29/heres-the-full-text-of-trumps-20-point-plan-to-end-israels-war-on-gaza",
+      "title": "Here's the full text of Trump's 20-point plan to end Israel's war on Gaza"
+     },
+     {
+      "fakt": "Według izraelskiej agencji COGAT od zawieszenia broni wyjechało przez dwa przejścia ponad 52 tys. mieszkańców Gazy.",
+      "data": "2026-11-25",
+      "url": "https://www.timesofisrael.com/liveblog_entry/some-320-gazans-with-dual-citizenship-plus-companions-leave-strip-in-recent-days",
+      "title": "Some 320 Gazans with dual citizenship, plus companions, leave Strip in recent days"
+     },
+     {
+      "fakt": "Dokument izraelskiego Ministerstwa Wywiadu z 13 października 2023 r. proponował przeniesienie ludności Gazy na Synaj; biuro premiera nazwało go niewiążącym.",
+      "data": "2023-10-31",
+      "url": "https://timesofisrael.com/intelligence-ministry-concept-paper-proposes-transferring-gazans-to-egypts-sinai",
+      "title": "Intelligence Ministry 'concept paper' proposes transferring Gazans to Egypt's Sinai"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Pomysły wysiedlenia w izraelskich kręgach rządowych istniały (dokument z 2023 r., dyrekcja ds. dobrowolnej emigracji z 2025 r.), ale nie przełożyły się na wypchnięcie ludności do Egiptu."
+    }
+   }
+  },
+  "wojciech-szewko-r1-rosja-nie-ustapi-bez-sukcesu-militarnego": {
+   "person": "wojciech-szewko",
+   "thesis": "Putin nie ustąpi ze swoich warunków pokojowych, dopóki nie odniesie w wojnie znaczącego sukcesu, który mógłby ogłosić.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W rozmowach w Stambule pod koniec marca 2022 r. Rosja zgodziła się m.in. rozłożyć sprawę Krymu na 15 lat konsultacji, ale w kwietniu dołożyła żądania i rozmowy utknęły. Potem nie złagodziła warunków, lecz je rozszerzyła: we wrześniu 2022 r. ogłosiła aneksję czterech obwodów, a w maju 2026 r. nadal żądała wycofania Ukrainy z Donbasu, Zaporoża i Chersońszczyzny.",
+   "outcomeDate": "2022-09-30",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "2022 Russia–Ukraine peace negotiations – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2022_Russia%E2%80%93Ukraine_peace_negotiations"
+    },
+    {
+     "title": "Putin's speech on annexation: What exactly did he say? – Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2022/9/30/russia-ukraine-war-putins-annexation-speech-what-did-he-say"
+    },
+    {
+     "title": "Kremlin terms unchanged – Euromaidan Press",
+     "url": "https://euromaidanpress.com/2026/05/13/russia-issues-demand-for-kyiv-ukraine-must-leave-four-oblasts-if-it-wants-peace-not-only-donbas/"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "niska",
+   "priorContext": "9 marca 2022 r. Rosja żądała neutralności, demilitaryzacji, „denazyfikacji” oraz uznania Krymu i republik donbaskich, a kolejne rundy rozmów nie dawały przełomu. Większość obserwatorów nie spodziewała się szybkich rosyjskich ustępstw, choć trudności militarne budziły nadzieje na kompromis.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na przełomie marca i kwietnia 2022 r. projekt stambulski przewidywał 15-letnie konsultacje w sprawie Krymu, ale w kwietniu Rosja zażądała m.in. weta wobec działań gwarantów i rozmowy utknęły bez porozumienia.",
+      "data": "2022-04",
+      "url": "https://en.wikipedia.org/wiki/2022_Russia%E2%80%93Ukraine_peace_negotiations",
+      "title": "2022 Russia–Ukraine peace negotiations – Wikipedia"
+     },
+     {
+      "fakt": "30 września 2022 r. Putin ogłosił, że mieszkańcy czterech anektowanych obwodów stają się obywatelami Rosji „na zawsze”, i wykluczył rozmowy o ich statusie.",
+      "data": "2022-09-30",
+      "url": "https://www.aljazeera.com/news/2022/9/30/russia-ukraine-war-putins-annexation-speech-what-did-he-say",
+      "title": "Putin's speech on annexation: What exactly did he say? – Al Jazeera"
+     },
+     {
+      "fakt": "13 maja 2026 r. Pieskow oświadczył, że warunkiem rozejmu jest pełne wycofanie wojsk ukraińskich z Donbasu oraz obwodów zaporoskiego i chersońskiego.",
+      "data": "2026-05-13",
+      "url": "https://euromaidanpress.com/2026/05/13/russia-issues-demand-for-kyiv-ukraine-must-leave-four-oblasts-if-it-wants-peace-not-only-donbas/",
+      "title": "Kremlin terms unchanged – Euromaidan Press"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor tłumaczył, że ustępstwo bez sukcesu byłoby klęską Putina; Rosja istotnie trwała przy żądaniach, choć w Stambule okazała pewną elastyczność jeszcze bez takiego sukcesu."
+    }
+   }
+  },
+  "wojciech-szewko-r1-ustepstwo-przed-rozstrzygnieciem-kosztuje-putina-wladze": {
+   "person": "wojciech-szewko",
+   "thesis": "Jeśli Putin pójdzie na ustępstwa, gdy wojna wciąż się toczy i jest nierozstrzygnięta, zostanie to odczytane jako jego klęska i straci władzę prędzej, niż myśli.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem były ustępstwa Putina w nierozstrzygniętej wojnie. Do 30 grudnia 2026 r. wojna trwa, a porozumienia pokojowego ani trwałego rozejmu nie ma; uzgodniono tylko krótkie świąteczne zawieszenia broni i wymiany jeńców.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
+     "url": "https://www.yahoo.com/news/world/articles/ceasefire-between-russia-ukraine-begins-215115055.html"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 grudnia 2026 r. zaczął się krótki noworoczny rozejm, ale nie ma postępu w sprawie trwałego zawieszenia broni ani porozumienia kończącego wojnę.",
+      "data": "2026-12-30",
+      "url": "https://www.yahoo.com/news/world/articles/ceasefire-between-russia-ukraine-begins-215115055.html",
+      "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wojciech-szewko-r1-ukraina-bez-ustepstw-w-rozmowach": {
+   "person": "wojciech-szewko",
+   "thesis": "Ukraina w obecnych rozmowach (marzec 2022) raczej nie zgodzi się na ustępstwa wobec Rosji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Spotkanie ministrów spraw zagranicznych w Antalyi 10 marca 2022 r. nie przyniosło żadnych uzgodnień ani ustępstw. Pod koniec marca w Stambule Ukraina zaproponowała neutralność pod warunkiem gwarancji bezpieczeństwa, ale żadne porozumienie nie zostało zawarte.",
+   "outcomeDate": "2022-03-10",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "'No progress' as top Russia, Ukraine diplomats talk in Turkey",
+     "url": "https://www.aljazeera.com/news/2022/3/10/top-russia-ukraine-diplomats-arrive-in-turkey-for-talks"
+    },
+    {
+     "title": "Ukraine-Russia talks offer glimmer of hope in fifth week of war",
+     "url": "https://www.aljazeera.com/news/2022/3/30/ukraine-russia-talks-offer-glimmer-of-hope-in-fifth-week-of-war"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "Dwa tygodnie po inwazji Ukraina skutecznie się broniła, a Rosja żądała m.in. neutralności, uznania aneksji Krymu i niepodległości republik donbaskich. Przed Antalyą nie oczekiwano przełomu, choć Zełenski sygnalizował gotowość do rozmów o kompromisie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rozmowy Kułeby i Ławrowa w Antalyi zakończyły się bez postępu, nawet w sprawie 24-godzinnego zawieszenia broni.",
+      "data": "2022-03-10",
+      "url": "https://www.aljazeera.com/news/2022/3/10/top-russia-ukraine-diplomats-arrive-in-turkey-for-talks",
+      "title": "'No progress' as top Russia, Ukraine diplomats talk in Turkey"
+     },
+     {
+      "fakt": "W Stambule Ukraina zaproponowała status neutralny z gwarancjami, 15-letnie konsultacje w sprawie Krymu i referendum nad porozumieniem.",
+      "data": "2022-03-29",
+      "url": "https://www.aljazeera.com/news/2022/3/30/ukraine-russia-talks-offer-glimmer-of-hope-in-fifth-week-of-war",
+      "title": "Ukraine-Russia talks offer glimmer of hope in fifth week of war"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor uznał, że bez sukcesu Putin nie złagodzi warunków, a Ukraina w tej sytuacji ich nie przyjmie; impas się potwierdził, choć Kijów już w marcu okazał gotowość do rozmów o neutralności."
+    }
+   }
+  },
+  "wojciech-szewko-r1-masowe-przesiedlenia-przy-buncie-ukrainy": {
+   "person": "wojciech-szewko",
+   "thesis": "Gdyby podbita Ukraina stale się buntowała, Rosjanie nie zawahaliby się przesiedlić milionów ludzi.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczyła Ukrainy podbitej przez Rosję i stale się buntującej. Do tego nie doszło: pod koniec 2026 r. Ukraina nadal się broni, a Rosja okupuje około 20 procent jej terytorium.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "War in Ukraine (Global Conflict Tracker, CFR)",
+     "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja okupuje około 20 procent terytorium Ukrainy, a wojna trwa.",
+      "data": "2026-12-30",
+      "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine",
+      "title": "War in Ukraine (Global Conflict Tracker, CFR)"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wojciech-szewko-r1-droga-ropa-zrekompensuje-straty-sprzetu": {
+   "person": "wojciech-szewko",
+   "thesis": "Dzięki drogiej ropie Rosja prawdopodobnie zarobiła i jeszcze zarobi tyle, ile straciła na sprzęcie zniszczonym w Ukrainie.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wartość rosyjskiego eksportu paliw wzrosła w 2022 r. o 42,8%, do 383,7 mld dolarów, czyli o ponad 100 mld dolarów rok do roku. Zniszczony do sierpnia 2022 r. sprzęt Forbes Ukraina szacował na ok. 16,6 mld dolarów, a do sierpnia 2023 r. na ok. 34 mld.",
+   "outcomeDate": "2022",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russia's oil, fuel exports up 42.8% in 2022 — TASS",
+     "url": "https://tass.com/economy/1587861"
+    },
+    {
+     "title": "Forbes Ukraine: Ukraine destroyed Russian equipment worth $16.6 billion – Kyiv Independent",
+     "url": "https://kyivindependent.com/forbes-ukraine-ukraine-destroyed-russian-military-equipment-worth-16-6-billion-since-feb-24"
+    },
+    {
+     "title": "Forbes: Russia spent $167B on invasion, with $34B destroyed – Kyiv Independent",
+     "url": "https://kyivindependent.com/forbes-russia-spent-167b-on-invasion-with-34b-destroyed-by-ukraine/amp"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku marca 2022 r. ropa i gaz gwałtownie drożały, a sankcje w dużej mierze omijały eksport energii do Europy. Straty sprzętu po dwóch tygodniach wojny szacowano na kilka miliardów dolarów.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Eksport paliw z Rosji w 2022 r. wzrósł o 42,8%, do 383,7 mld USD.",
+      "data": "2023",
+      "url": "https://tass.com/economy/1587861",
+      "title": "Russia's oil, fuel exports up 42.8% in 2022 — TASS"
+     },
+     {
+      "fakt": "Według szacunku Forbesa z 24 sierpnia 2022 r. Rosja straciła w pół roku sprzęt wart ok. 16,56 mld USD (bez rakiet).",
+      "data": "2022-08-24",
+      "url": "https://kyivindependent.com/forbes-ukraine-ukraine-destroyed-russian-military-equipment-worth-16-6-billion-since-feb-24",
+      "title": "Forbes Ukraine: Ukraine destroyed Russian equipment worth $16.6 billion – Kyiv Independent"
+     },
+     {
+      "fakt": "Do 24 sierpnia 2023 r. wartość zniszczonego rosyjskiego sprzętu szacowano na ok. 34 mld USD.",
+      "data": "2023-08-24",
+      "url": "https://kyivindependent.com/forbes-russia-spent-167b-on-invasion-with-34b-destroyed-by-ukraine/amp",
+      "title": "Forbes: Russia spent $167B on invasion, with $34B destroyed – Kyiv Independent"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał wzrost cen surowców przy dziurawych sankcjach, a eksport paliw Rosji w 2022 r. rzeczywiście mocno wzrósł pod względem wartości."
+    }
+   }
+  },
+  "wojciech-szewko-r1-koniec-wojny-w-kilka-miesiecy": {
+   "person": "wojciech-szewko",
+   "thesis": "Wojna na Ukrainie zapewne zakończy się w ciągu około trzech–czterech miesięcy od 9 marca 2022 r., czyli do lata 2022, zanim sankcje zaczną realnie działać na Rosję.",
+   "outcome": "chybiona",
+   "outcomeNote": "Wojna nie skończyła się latem 2022 r.: na początku lipca trwały ciężkie walki (2–3 lipca Rosjanie zajęli Łysyczańsk), a we wrześniu Ukraina ruszyła z kontrofensywą w obwodzie charkowskim. Pod koniec grudnia 2026 r. konflikt nadal trwa.",
+   "outcomeDate": "2022-07",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Battle of Lysychansk – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Lysychansk"
+    },
+    {
+     "title": "2022 Kharkiv counteroffensive – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2022_Kharkiv_counteroffensive"
+    },
+    {
+     "title": "Russian invasion of Ukraine – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine"
+    }
+   ],
+   "prior": 0.35,
+   "priorConfidence": "srednia",
+   "priorContext": "9 marca 2022 r., dwa tygodnie po inwazji, rosyjska ofensywa na Kijów grzęzła i trwały rozmowy rosyjsko-ukraińskie, więc rozstrzygnięcie lub rozejm w ciągu kilku miesięcy uchodziły za możliwe. Jednocześnie wielu zachodnich urzędników i ekspertów ostrzegało już przed długim, wyniszczającym konfliktem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "2–3 lipca 2022 r., niemal cztery miesiące po wypowiedzi, Rosjanie zajęli Łysyczańsk, a walki trwały dalej w okolicznych miejscowościach.",
+      "data": "2022-07-03",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lysychansk",
+      "title": "Battle of Lysychansk – Wikipedia"
+     },
+     {
+      "fakt": "6 września 2022 r. Ukraina rozpoczęła kontrofensywę w obwodzie charkowskim, która trwała do początku października.",
+      "data": "2022-09-06",
+      "url": "https://en.wikipedia.org/wiki/2022_Kharkiv_counteroffensive",
+      "title": "2022 Kharkiv counteroffensive – Wikipedia"
+     },
+     {
+      "fakt": "Według stanu na 29 grudnia 2026 r. rosyjska inwazja ma status trwającej, a Rosja okupuje około 20% Ukrainy.",
+      "data": "2026-12-29",
+      "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine",
+      "title": "Russian invasion of Ukraine – Wikipedia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wojciech-szewko-r1-kreml-wymieni-zbuntowanych-oligarchow": {
+   "person": "wojciech-szewko",
+   "thesis": "Jeśli oligarchowie wystąpią przeciw Putinowi, Kreml ich zwalczy i zastąpi innymi.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Oligarchowie jako grupa nie wystąpili przeciw Putinowi, więc warunek się nie spełnił. Pojedynczy przypadek Olega Tińkowa, który skrytykował wojnę i w kwietniu 2022 r. sprzedał swój pakiet firmie Władimira Potanina (według Tińkowa pod presją Kremla), był zgodny z opisanym mechanizmem, ale nie przesądza o całej grupie.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian Bank Founder Sells Group Stake After Ukraine Criticism",
+     "url": "https://themoscowtimes.com/2022/04/29/russian-bank-founder-sells-group-stake-after-ukraine-criticism-a77541"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W marcu 2022 r. Zachód obejmował oligarchów sankcjami, licząc po części na ich nacisk na Kreml, choć wielu ekspertów uważało, że nie mają wpływu na decyzje Putina.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "28 kwietnia 2022 r. Interros Władimira Potanina ogłosił przejęcie 35% udziałów w TCS (Tinkoff Bank) od Olega Tińkowa, który wcześniej skrytykował wojnę.",
+      "data": "2022-04-28",
+      "url": "https://themoscowtimes.com/2022/04/29/russian-bank-founder-sells-group-stake-after-ukraine-criticism-a77541",
+      "title": "Russian Bank Founder Sells Group Stake After Ukraine Criticism"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "wojciech-szewko-r1-armia-rosji-nie-pojdzie-na-zachod": {
+   "person": "wojciech-szewko",
+   "thesis": "Rosyjska armia w ówczesnym stanie nie jest w stanie pójść po Ukrainie dalej na zachód, przez Polskę i Europę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na przełomie marca i kwietnia 2022 r. Rosjanie wycofali się spod Kijowa oraz z obwodów kijowskiego, żytomierskiego, czernihowskiego i sumskiego, nie zdobywając stolicy. Armia, która nie zdołała podbić Ukrainy, nie ruszyła dalej na Polskę ani Europę.",
+   "outcomeDate": "2022-04",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Kyiv offensive (2022) – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kyiv_offensive_(2022)"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W marcu 2022 r., dwa tygodnie po inwazji, rosyjska ofensywa grzęzła pod Kijowem, a armia miała widoczne problemy logistyczne. Bezpośredni atak na Polskę, członka NATO, uważano za bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na przełomie marca i kwietnia 2022 r. Rosja wycofała wojska z obwodów kijowskiego, żytomierskiego, czernihowskiego i sumskiego; ofensywa na Kijów zakończyła się zwycięstwem Ukrainy.",
+      "data": "2022-04",
+      "url": "https://en.wikipedia.org/wiki/Kyiv_offensive_(2022)",
+      "title": "Kyiv offensive (2022) – Wikipedia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że wojna obnażyła słabość rosyjskiej armii, co potwierdził jej odwrót spod Kijowa."
+    }
+   }
+  },
+  "wojciech-szewko-r1-atak-na-kolejne-panstwa-po-odbudowie": {
+   "person": "wojciech-szewko",
+   "thesis": "Rosja nie poprzestanie na Ukrainie i może następnie zaatakować kolejne państwa, w tym Polskę, a na przygotowanie się jest około dwóch lat.",
+   "outcome": "otwarta",
+   "outcomeNote": "Do końca 2026 r. Rosja nie zaatakowała zbrojnie Polski ani innego państwa NATO. Wojna z Ukrainą wciąż trwa, więc zapowiedź, że Rosja po niej i po odbudowie sił nie poprzestanie, nie została jeszcze sprawdzona.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [],
+   "prior": 0.08,
+   "priorConfidence": "niska",
+   "priorContext": "Dwa tygodnie po inwazji z 24 lutego 2022 r. obawy o wschodnią flankę NATO były duże, ale armia rosyjska utknęła pod Kijowem, a atak na państwo objęte art. 5 uchodził za mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [],
+    "kontekst": true
+   }
+  },
+  "wojciech-szewko-r1-sankcje-wyczerpia-pieniadze-rosji": {
+   "person": "wojciech-szewko",
+   "thesis": "Jeśli sankcje zostaną utrzymane, rosyjska gospodarka zostanie złamana i w ciągu dwóch lat Rosji skończą się pieniądze.",
+   "outcome": "chybiona",
+   "outcomeNote": "Sankcje utrzymano, ale po dwóch latach Rosji nie skończyły się pieniądze: 1 marca 2024 r. płynna część Funduszu Dobrobytu Narodowego wynosiła 5,045 bln rubli (ok. 55 mld dolarów). Gospodarka się nie załamała, a PKB w 2024 r. wzrósł według Rosstatu o 4,3%.",
+   "outcomeDate": "2024-03-01",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russia's National Wealth Fund up 336.3 bln rubles to 12.259 trln rubles in Feb (Interfax)",
+     "url": "https://interfax.com/newsroom/top-stories/100212/"
+    },
+    {
+     "title": "Russian statistical service increases GDP growth estimate to 4.3% in 2024 (TASS)",
+     "url": "https://tass.com/economy/1942505/amp"
+    },
+    {
+     "title": "Russia's National Wealth Fund totals almost 12 trillion rubles as of March 1 (TASS)",
+     "url": "https://tass.com/economy/1923275/amp"
+    }
+   ],
+   "prior": 0.08,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2022 r. po bezprecedensowych sankcjach i załamaniu rubla powszechnie oczekiwano głębokiej recesji w Rosji, ale wysokie ceny ropy i gazu oraz duże rezerwy czyniły wyczerpanie pieniędzy w dwa lata mało prawdopodobnym.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "1 marca 2024 r. płynna część rosyjskiego Funduszu Dobrobytu Narodowego wynosiła 5,045 bln rubli (ok. 54,9 mld USD), czyli 2,8% prognozowanego PKB.",
+      "data": "2024-03-01",
+      "url": "https://interfax.com/newsroom/top-stories/100212/",
+      "title": "Russia's National Wealth Fund up 336.3 bln rubles to 12.259 trln rubles in Feb (Interfax)"
+     },
+     {
+      "fakt": "Według drugiego szacunku Rosstatu PKB Rosji wzrósł w 2024 r. o 4,3%.",
+      "data": "2025-04-11",
+      "url": "https://tass.com/economy/1942505/amp",
+      "title": "Russian statistical service increases GDP growth estimate to 4.3% in 2024 (TASS)"
+     },
+     {
+      "fakt": "1 marca 2025 r., trzy lata po wypowiedzi, płynna część funduszu wciąż wynosiła ok. 3,39 bln rubli.",
+      "data": "2025-03-01",
+      "url": "https://tass.com/economy/1923275/amp",
+      "title": "Russia's National Wealth Fund totals almost 12 trillion rubles as of March 1 (TASS)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor przewidywał, że Europa odejdzie od rosyjskich surowców, ceny spadną i rezerwy stopnieją; płynne rezerwy rzeczywiście się skurczyły, ale nie do zera, a gospodarka nadal rosła."
+    }
+   }
+  },
+  "wojciech-szewko-r1-gwaltowne-zmiany-w-dowodztwie-armii-rosji": {
+   "person": "wojciech-szewko",
+   "thesis": "Wkrótce dojdzie do bardzo gwałtownej i głębokiej zmiany w kierownictwie rosyjskiej armii, pod którą przygotowywany jest grunt w rosyjskich mediach.",
+   "outcome": "chybiona",
+   "outcomeNote": "W październiku 2022 r. mianowano jednego dowódcę wojsk w Ukrainie (Surowikina) i wymieniano dowódców niższego szczebla, m.in. Łapina. Ścisłe kierownictwo armii się jednak nie zmieniło: w styczniu 2023 r. szef sztabu generalnego Gierasimow dostał nawet dowództwo nad operacją, a Szojgu pozostał ministrem obrony do maja 2024 r.",
+   "outcomeDate": "2023-01-11",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Sergey Surovikin – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sergey_Surovikin"
+    },
+    {
+     "title": "RFE/RL: Gerasimov takes command in Ukraine",
+     "url": "https://www.rferl.org/a/russia-gerasimov-ukraine-commander-politics-war-surovikin/32220840.html"
+    },
+    {
+     "title": "Putin fires Shoigu as defense minister – NBC News",
+     "url": "https://www.nbcnews.com/news/world/putin-fires-shoigu-defense-minister-russia-war-economy-ukraine-west-rcna151920"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "Po utracie obwodu charkowskiego i Łymanu i przy chaotycznej mobilizacji rosyjscy komentatorzy wojenni, Kadyrow i Prigożyn ostro atakowali generałów. Spodziewano się zmian personalnych, ale Putin zwykle unikał zwalniania najwyższych urzędników pod presją.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "8 października 2022 r. Surowikin został dowódcą zgrupowania wojsk w strefie „operacji specjalnej”.",
+      "data": "2022-10-08",
+      "url": "https://en.wikipedia.org/wiki/Sergey_Surovikin",
+      "title": "Sergey Surovikin – Wikipedia"
+     },
+     {
+      "fakt": "11 stycznia 2023 r. Gierasimow zastąpił Surowikina jako dowódca operacji; Szojgu i Gierasimow zachowali stanowiska.",
+      "data": "2023-01-11",
+      "url": "https://www.rferl.org/a/russia-gerasimov-ukraine-commander-politics-war-surovikin/32220840.html",
+      "title": "RFE/RL: Gerasimov takes command in Ukraine"
+     },
+     {
+      "fakt": "Szojgu przestał być ministrem obrony dopiero 12 maja 2024 r.",
+      "data": "2024-05-12",
+      "url": "https://www.nbcnews.com/news/world/putin-fires-shoigu-defense-minister-russia-war-economy-ukraine-west-rcna151920",
+      "title": "Putin fires Shoigu as defense minister – NBC News"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uznał falę krytyki generałów i sztabu za przygotowanie gruntu pod czystkę, tymczasem Kreml utrzymał Szojgu i Gierasimowa."
+    }
+   }
+  },
+  "wojciech-szewko-r1-eskalacja-konfliktu-izrael-hezbollah": {
+   "person": "wojciech-szewko",
+   "thesis": "Prawdopodobnie dojdzie do eskalacji konfliktu między Izraelem a Hezbollahem.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wymiana ognia trwała przez kolejne miesiące, a we wrześniu 2024 r. przerodziła się w otwartą wojnę: doszło do masowych nalotów i zabicia Nasrallaha, a 1 października 2024 r. Izrael rozpoczął inwazję lądową na Liban. Rozejm zawarto 26 listopada 2024 r.",
+   "outcomeDate": "2024-09",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "2024 Israeli invasion of Lebanon – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2024_Israeli_invasion_of_Lebanon"
+    },
+    {
+     "title": "Israel–Hezbollah conflict (2023–present) – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Hezbollah_conflict_(2023%E2%80%93present)"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "srednia",
+   "priorContext": "Kilka dni po ataku Hamasu z 7 października 2023 r. na granicy libańskiej trwała już wymiana ognia, a USA wysłały lotniskowiec, by odstraszyć Hezbollah i Iran. Ryzyko otwarcia drugiego frontu uważano za realne, choć nieprzesądzone.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "1 października 2024 r. wojska izraelskie przekroczyły Błękitną Linię i rozpoczęły inwazję lądową na Liban.",
+      "data": "2024-10-01",
+      "url": "https://en.wikipedia.org/wiki/2024_Israeli_invasion_of_Lebanon",
+      "title": "2024 Israeli invasion of Lebanon – Wikipedia"
+     },
+     {
+      "fakt": "Po eskalacji z września 2024 r. Izrael i Liban uzgodniły rozejm 26 listopada 2024 r.; walki wznowiono w marcu 2026 r.",
+      "data": "2024-11-26",
+      "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Hezbollah_conflict_(2023%E2%80%93present)",
+      "title": "Israel–Hezbollah conflict (2023–present) – Wikipedia"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał codzienną wymianę ognia i gotowość Hezbollahu do walki, a właśnie ta trwająca konfrontacja przerosła w wojnę."
+    }
+   }
+  }
+ }
+}

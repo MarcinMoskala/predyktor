@@ -1,4 +1,214 @@
 {
+ "wojciech-szewko-r1-armia-rosji-nie-pojdzie-na-zachod": {
+  "thesis": "Rosyjska armia w ówczesnym stanie nie jest w stanie pójść po Ukrainie dalej na zachód, przez Polskę i Europę.",
+  "rundy": [
+   {
+    "prior": 0.99,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po dwóch tygodniach inwazji rosyjska ofensywa wyraźnie się opóźniała, a Kijów się bronił. NATO przerzucało dodatkowe siły na wschodnią flankę."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po dwóch tygodniach inwazji ujawniły się poważne problemy logistyczne i duże straty Rosjan. Nie zdobyli Kijowa ani Charkowa, a NATO przerzucało siły na wschodnią flankę."
+   }
+  ]
+ },
+ "wojciech-szewko-r1-atak-na-kolejne-panstwa-po-odbudowie": {
+  "thesis": "Rosja nie poprzestanie na Ukrainie i może następnie zaatakować kolejne państwa, w tym Polskę, a na przygotowanie się jest około dwóch lat.",
+  "rundy": [
+   {
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trwały pierwsze tygodnie inwazji, w Polsce i regionie silnie obawiano się dalszej agresji. Jednocześnie rosyjska ofensywa napotykała poważne trudności, a NATO potwierdzało gwarancje z artykułu 5."
+   },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "Dwa tygodnie po rozpoczęciu inwazji rosyjska ofensywa napotykała silny opór, a na Rosję nakładano bezprecedensowe sankcje. Obawiano się rozszerzenia konfliktu, ale NATO wzmacniało wschodnią flankę i przypominało o art. 5."
+   }
+  ]
+ },
+ "wojciech-szewko-r1-brak-szans-na-pokoj-izrael-palestyna": {
+  "thesis": "Między Izraelem a Palestyńczykami nie dojdzie do pokoju, bo po obu stronach brakuje partnerów do rozmów.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trwała wojna po ataku Hamasu, rozmów izraelsko-palestyńskich nie prowadzono od 2014 roku. Władze Autonomii były słabe, a rząd Izraela niechętny państwu palestyńskiemu."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Tydzień po ataku Hamasu Izrael bombardował Gazę i szykował operację lądową. Rozmowy pokojowe były zamrożone od 2014 roku, a Autonomia Palestyńska uchodziła za słabą."
+   }
+  ]
+ },
+ "wojciech-szewko-r1-droga-ropa-zrekompensuje-straty-sprzetu": {
+  "thesis": "Dzięki drogiej ropie Rosja prawdopodobnie zarobiła i jeszcze zarobi tyle, ile straciła na sprzęcie zniszczonym w Ukrainie.",
+  "rundy": [
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "Ropa Brent kosztowała wtedy około 120–130 dolarów, gaz w Europie bił rekordy, a Rosja nadal eksportowała surowce. USA ogłosiły embargo, Europa się na to nie zdecydowała; armia rosyjska notowała duże straty sprzętu."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "Ceny ropy sięgały wieloletnich szczytów, a USA właśnie ogłosiły zakaz importu z Rosji. Europa wciąż kupowała rosyjskie surowce, a straty sprzętu po dwóch tygodniach walk były już znaczne."
+   }
+  ]
+ },
+ "wojciech-szewko-r1-eskalacja-konfliktu-izrael-hezbollah": {
+  "thesis": "Prawdopodobnie dojdzie do eskalacji konfliktu między Izraelem a Hezbollahem.",
+  "rundy": [
+   {
+    "prior": 0.72,
+    "priorConfidence": "srednia",
+    "priorContext": "Kilka dni po ataku Hamasu na granicy izraelsko-libańskiej dochodziło do ostrzałów. USA ostrzegały Hezbollah przed otwieraniem drugiego frontu i obawiano się wojny regionalnej."
+   },
+   {
+    "prior": 0.8,
+    "priorConfidence": "srednia",
+    "priorContext": "Kilka dni po ataku Hamasu z 7 października na granicy izraelsko-libańskiej dochodziło do wymiany ognia. USA wysłały lotniskowiec i ostrzegały Hezbollah oraz Iran przed włączeniem się do wojny."
+   }
+  ]
+ },
+ "wojciech-szewko-r1-gwaltowne-zmiany-w-dowodztwie-armii-rosji": {
+  "thesis": "Wkrótce dojdzie do bardzo gwałtownej i głębokiej zmiany w kierownictwie rosyjskiej armii, pod którą przygotowywany jest grunt w rosyjskich mediach.",
+  "rundy": [
+   {
+    "prior": 0.25,
+    "priorConfidence": "niska",
+    "priorContext": "Po wrześniowych porażkach na froncie i chaotycznej mobilizacji w Rosji narastała publiczna krytyka generałów i ministerstwa obrony. Spekulowano o dymisjach, także na najwyższych stanowiskach."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "Rosyjska armia traciła teren, a mobilizacja przebiegała chaotycznie. W państwowych mediach i wśród blogerów wojennych coraz otwarciej krytykowano dowództwo i pojawiały się doniesienia o dymisjach dowódców."
+   }
+  ]
+ },
+ "wojciech-szewko-r1-koniec-wojny-w-kilka-miesiecy": {
+  "thesis": "Wojna na Ukrainie zapewne zakończy się w ciągu trzech–czterech miesięcy (licząc od 9 marca 2022 r.), zanim sankcje zaczną realnie działać na Rosję.",
+  "rundy": [
+   {
+    "prior": 0.24,
+    "priorConfidence": "srednia",
+    "priorContext": "Dwa tygodnie po rozpoczęciu pełnoskalowej inwazji rosyjskie natarcie szło wolniej, niż powszechnie przewidywano, a Ukraina broniła Kijowa. Trwały pierwsze rundy rozmów, Zachód nakładał bezprecedensowe sankcje, a opinie o długości wojny były mocno podzielone między szybkim rozejmem a długim konfliktem."
+   },
+   {
+    "prior": 0.18,
+    "priorConfidence": "srednia",
+    "priorContext": "Dwa tygodnie po rozpoczęciu inwazji rosyjskie natarcie na Kijów wyraźnie grzęzło, Zachód nakładał kolejne sankcje, a delegacje Rosji i Ukrainy miały za sobą trzy rundy rozmów bez przełomu. Część komentatorów liczyła na porozumienie w ciągu tygodni lub miesięcy, natomiast wywiad USA ostrzegał, że Putin prawdopodobnie nasili działania i konflikt może się przeciągnąć."
+   }
+  ]
+ },
+ "wojciech-szewko-r1-putin-nie-obalony-przez-spisek": {
+  "thesis": "Putin w najbliższym czasie nie zostanie obalony przez spisek w swoim otoczeniu.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po wycofaniu spod Kijowa i nałożeniu sankcji spekulowano o niezadowoleniu w rosyjskich elitach i służbach. Nie było jednak widocznych oznak rozłamu, a poparcie w sondażach wzrosło."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po wycofaniu spod Kijowa i nałożeniu dotkliwych sankcji spekulowano o niezadowoleniu w rosyjskiej elicie i służbach. Nie było jednak wiarygodnych sygnałów o zorganizowanej opozycji wobec Putina."
+   }
+  ]
+ },
+ "wojciech-szewko-r1-rosja-nie-ustapi-bez-sukcesu-militarnego": {
+  "thesis": "Putin nie ustąpi ze swoich warunków pokojowych, dopóki nie odniesie w wojnie znaczącego sukcesu, który mógłby ogłosić.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Rosja przedstawiła twarde warunki: neutralność i demilitaryzację Ukrainy, uznanie Krymu i republik w Donbasie. Po dwóch tygodniach walk nie zdobyła Kijowa ani innych największych miast."
+   },
+   {
+    "prior": 0.68,
+    "priorConfidence": "niska",
+    "priorContext": "Toczyły się rozmowy na Białorusi, a Rosja żądała m.in. neutralności Ukrainy oraz uznania Krymu i separatystycznych republik. Ofensywa posuwała się wolniej, niż powszechnie oczekiwano."
+   }
+  ]
+ },
+ "wojciech-szewko-r1-ryzyko-broni-jadrowej-w-obronie-aneksji": {
+  "thesis": "Bardzo prawdopodobne jest, że w obronie anektowanych terytoriów Rosja użyje wszystkich rodzajów broni, w tym jądrowej.",
+  "rundy": [
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja kończyła pseudoreferenda i szykowała aneksję czterech obwodów, których w całości nie kontrolowała. Na Zachodzie poważnie dyskutowano o ryzyku nuklearnym, choć większość ekspertów uważała użycie za mało prawdopodobne."
+   },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "Trwały pseudoreferenda poprzedzające aneksję, a Putin zapowiadał obronę tych ziem wszelkimi środkami. Ryzyko nuklearne oceniano jako najwyższe od początku wojny, choć większość ekspertów uznawała użycie za mało prawdopodobne."
+   }
+  ]
+ },
+ "wojciech-szewko-r1-sankcje-wyczerpia-pieniadze-rosji": {
+  "thesis": "Jeśli sankcje zostaną utrzymane, rosyjska gospodarka zostanie złamana i w ciągu dwóch lat Rosji skończą się pieniądze.",
+  "rundy": [
+   {
+    "prior": 0.06,
+    "priorConfidence": "wysoka",
+    "priorContext": "Zachód właśnie zamroził część rezerw banku centralnego i odciął wiele banków, rubel tracił na wartości. Prognozowano głęboką recesję, ale Europa nadal kupowała rosyjską ropę i gaz."
+   },
+   {
+    "prior": 0.05,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po pierwszych sankcjach rubel gwałtownie tracił, giełda w Moskwie była zamknięta i mówiono o możliwej niewypłacalności. Jednocześnie ceny ropy i gazu były rekordowo wysokie, a Europa nadal je kupowała."
+   }
+  ]
+ },
+ "wojciech-szewko-r1-szantaz-jadrowy-wobec-rzadow-europejskich": {
+  "thesis": "Putin będzie szantażował rządy europejskie groźbą użycia broni jądrowej, by je podzielić lub zmienić ich stanowisko wobec Ukrainy.",
+  "rundy": [
+   {
+    "prior": 0.92,
+    "priorConfidence": "srednia",
+    "priorContext": "Rosja ogłosiła częściową mobilizację i przeprowadzała pseudoreferenda na okupowanych terenach, a Putin mówił, że nie blefuje w sprawie obrony terytorium wszelkimi środkami. Zachód traktował te słowa jako groźbę nuklearną."
+   },
+   {
+    "prior": 0.91,
+    "priorConfidence": "srednia",
+    "priorContext": "Rosja ogłosiła częściową mobilizację i prowadziła pseudoreferenda na okupowanych terenach. Putin kilka dni wcześniej zapewniał, że jego nuklearne ostrzeżenia to nie blef, co szeroko komentowano na Zachodzie."
+   }
+  ]
+ },
+ "wojciech-szewko-r1-ukraina-bez-ustepstw-w-rozmowach": {
+  "thesis": "Ukraina w obecnych rozmowach (marzec 2022) raczej nie zgodzi się na ustępstwa wobec Rosji.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W drugim tygodniu inwazji trwały rozmowy delegacji; Rosja żądała neutralności, uznania aneksji Krymu i niepodległości republik donbaskich. Ukraina dopuszczała dyskusję o gwarancjach i statusie, ale odrzucała kapitulację."
+   },
+   {
+    "prior": 0.93,
+    "priorConfidence": "srednia",
+    "priorContext": "Trwały kolejne rundy rozmów, a Rosja domagała się neutralności i uznania strat terytorialnych. Zełenski dzień wcześniej dawał do zrozumienia, że nie upiera się przy członkostwie w NATO, ale odrzucał ultimata."
+   }
+  ]
+ },
+ "wojciech-szewko-r1-wyludnienie-gazy-i-wypchniecie-do-egiptu": {
+  "thesis": "Izrael prawdopodobnie wyludni Strefę Gazy, spychając mieszkańców na południe, a potem do Egiptu.",
+  "rundy": [
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po ataku Hamasu z 7 października Izrael bombardował Gazę, wezwał mieszkańców północy do przejścia na południe i szykował operację lądową. Egipt publicznie sprzeciwiał się przyjęciu uchodźców na Synaj."
+   },
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "Izrael wezwał około miliona mieszkańców północy Strefy Gazy do przejścia na południe i szykował ofensywę lądową. Egipt i Jordania ostrzegały przed przesiedleniem Palestyńczyków."
+   }
+  ]
+ },
  "ws-afd-i-bsw-bez-koalicji": {
   "thesis": "AfD i BSW raczej nigdy nie stworzą ze sobą koalicji.",
   "rundy": [

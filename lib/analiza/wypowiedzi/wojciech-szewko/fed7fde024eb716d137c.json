@@ -1,0 +1,97 @@
+{
+ "sourceId": "fed7fde024eb716d137c",
+ "kind": "article",
+ "person": "wojciech-szewko",
+ "speakerShare": 0.4,
+ "notes": "Relacja Polsatnews.pl: cytaty i mowa zależna. Warianty celu wysłania lotniskowców to ocena bieżących zamiarów – pominięte. Rekord o miesiącu opiera się na mowie zależnej.",
+ "statements": [
+  {
+   "quote": "Natomiast eskalacja między Bejrutem a Tel Awiwem wydaje się prawdopodobna. - Jest duże ryzyko, bo wymiana ognia ma miejsce codziennie.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Prawdopodobna jest eskalacja konfliktu między Izraelem a Hezbollahem.",
+   "topic": "izrael-hezbollah-eskalacja",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„prawdopodobna”, „duże ryzyko”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Izrael i Hezbollah"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "eskalacja obserwowalna"
+    ],
+    "termin": [
+     false,
+     "brak"
+    ],
+    "kierunek": [
+     true,
+     "prawdopodobnie tak"
+    ]
+   }
+  },
+  {
+   "quote": "\"taki konflikt, jeśli by wybuchł, byłby trudny w sensie wojskowym do wygrania\"",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Ewentualna wojna Izraela z Hezbollahem byłaby dla Izraela militarnie trudna do wygrania.",
+   "topic": "izrael-hezbollah-wojna",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„byłby trudny”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "wojna Izrael–Hezbollah"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "„trudny do wygrania” ocenne"
+    ],
+    "termin": [
+     false,
+     "brak"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczne"
+    ]
+   }
+  },
+  {
+   "quote": "Ekspert tłumaczył, że w obliczu brutalnego ataku Hamasu, Tel Awiw uzyskał \"zielone światło\" od społeczności międzynarodowej i USA na działanie w Strefie Gazy. Jego zdaniem może to potrwać nawet do miesiąca.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Przyzwolenie międzynarodowe na izraelską operację w Strefie Gazy może potrwać nawet do miesiąca.",
+   "topic": "izrael-gaza-przyzwolenie",
+   "type": "prognoza",
+   "horizon": "do ok. listopada 2023",
+   "certainty": "niska",
+   "certaintyWords": "„może”, „nawet do”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Izrael, przyzwolenie USA i świata"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "koniec przyzwolenia ocenny"
+    ],
+    "termin": [
+     true,
+     "do miesiąca"
+    ],
+    "kierunek": [
+     false,
+     "„może”"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

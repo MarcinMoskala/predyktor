@@ -9771,13 +9771,27 @@
   "reason": "Wcześniej oceniono zdanie, które nie całkiem zgadzało się z wypowiedzią. Słowa „zawsze” nie da się ostatecznie potwierdzić, ale działania Izraela wyraźnie idą w tę stronę."
  },
  "ws-izraelski-atak-na-irak": {
-  "date": "2026-12-23",
+  "date": "2026-12-30",
   "zrodlo": "kontrola",
   "thesis": "Izrael nie zaatakował jeszcze Iraku, ale taki atak jest w perspektywie.",
-  "outcome": "kierunek-zgodny",
-  "outcomeNote": "W 2026 r., w czasie wojny z Iranem, media i część irackich władz przypisywały Izraelowi uderzenia w Iraku, m.in. ostrzał irackiego oddziału w marcu. Izrael tego oficjalnie nie potwierdził.",
-  "outcomeDate": null,
-  "reason": "Wcześniej oceniono zdanie, które nie całkiem zgadzało się z wypowiedzią. Są poważne doniesienia o izraelskich atakach w Iraku, ale bez ostatecznego potwierdzenia."
+  "outcome": "sprawdzona",
+  "outcomeNote": "Zapowiadany atak nastąpił w marcu 2026 r.: według doniesień WSJ i innych mediów siły izraelskie ostrzelały i zbombardowały irackich żołnierzy zbliżających się do tajnej bazy Izraela na pustyni. Zginął jeden żołnierz, a dwóch zostało rannych; Irak obwinił „obce” siły, a izraelska armia odmówiła komentarza.",
+  "outcomeDate": "2026-03-04",
+  "reason": "Zarzut wobec poprzedniej oceny okazał się trafny. Ocena zmienia się z „nierozstrzygalnej”, bo słowa, że Iraku „jeszcze” nie zaatakowano, ale atak jest „w perspektywie”, to zapowiedź, a nie samo dopuszczenie możliwości, i później doszło do izraelskiego ataku na terytorium Iraku.",
+  "evidence": [
+   {
+    "title": "The Times of Israel: tajna baza Izraela na irackiej pustyni",
+    "url": "https://www.timesofisrael.com/israel-said-to-have-built-secret-base-in-iraqi-desert-to-support-iran-air-campaign/"
+   },
+   {
+    "title": "The Irish Times: izraelskie posterunki na irackiej pustyni",
+    "url": "https://www.irishtimes.com/world/middle-east/2026/05/18/israeli-outposts-in-iraq-desert-kept-secret-for-months/"
+   },
+   {
+    "title": "Wikipedia: Israeli bases in Iraq",
+    "url": "https://en.wikipedia.org/wiki/Israeli_bases_in_Iraq"
+   }
+  ]
  },
  "jd-kampania-2023-pikniki-nie-zmieniaja-zdania": {
   "date": "2026-12-23",
@@ -14976,12 +14990,12 @@
   ]
  },
  "wss-po-smierci-chameneiego-fatwa-przestanie-wiazac": {
-  "date": "2026-12-23",
+  "date": "2026-12-30",
   "zrodlo": "kontrola",
-  "outcome": "sprawdzona",
-  "outcomeNote": "Chamenei zginął 28 lutego 2026 r., a 8 grudnia opublikowano wypowiedzi szefa irańskiej dyplomacji Abbasa Araghcziego, który stwierdził, że takiej fatwy już nie ma. Araghczi zaznaczył przy tym, że doktryna nuklearna Iranu na razie się nie zmieniła.",
-  "outcomeDate": "2026-12-08",
-  "reason": "Zarzut wobec poprzedniej oceny okazał się trafny. Urzędujący minister spraw zagranicznych Iranu publicznie potwierdził, że po śmierci Chameneiego jego fatwa przestała istnieć.",
+  "outcome": "otwarta",
+  "outcomeNote": "Ali Chamenei zginął 28 lutego 2026 r., a 8 marca następcą został jego syn Modżtaba. Sygnały o fatwie są sprzeczne: we wrześniu Mohsen Rezaei mówił, że Iran nadal jej przestrzega, na początku grudnia szef MSZ Aragczi stwierdził, że już nie obowiązuje, a 26 grudnia – że nowy przywódca jak dotąd jej nie zmienił. Nowej, łagodniejszej fatwy nie ogłoszono.",
+  "outcomeDate": null,
+  "reason": "Dwie niezależne ponowne oceny, bez wiedzy o autorze, nie potwierdziły poprzedniej.",
   "evidence": [
    {
     "title": "Jerusalem Post: 'There is no fatwa', says Araghchi",
@@ -14990,6 +15004,32 @@
    {
     "title": "Outlook India: Araghchi on the nuclear fatwa",
     "url": "https://www.outlookindia.com/international/iran-nuclear-policy-khamenei-fatwa-abbas-araghchi-nuclear-weapons-us-israel"
+   }
+  ],
+  "fakty": [
+   {
+    "fakt": "Ali Chamenei zginął 28 lutego 2026 r. w ataku USA i Izraela; 8 marca następcą ogłoszono Modżtabę Chameneiego.",
+    "data": "2026-03-08",
+    "title": "Iran names Khamenei's son as new supreme leader after father's killing",
+    "url": "https://www.aljazeera.com/amp/news/2026/3/8/iran-names-khameneis-son-as-new-supreme-leader-after-fathers-killing-2"
+   },
+   {
+    "fakt": "19 września 2026 r. Mohsen Rezaei oświadczył, że Iran nadal przestrzega fatwy Alego Chameneiego i nie zmienił doktryny nuklearnej.",
+    "data": "2026-09-19",
+    "title": "Iran International – Rezaei on nuclear fatwa",
+    "url": "https://www.iranintl.com/en/202609208326"
+   },
+   {
+    "fakt": "W wywiadzie opublikowanym na początku grudnia Aragczi powiedział, że po zabiciu Chameneiego fatwa zakazująca broni jądrowej już nie obowiązuje.",
+    "data": "2026-12-07",
+    "title": "Iran reaffirms nuclear red lines amid calls for diplomacy",
+    "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy"
+   },
+   {
+    "fakt": "26 grudnia Aragczi powiedział, że nowy przywódca jak dotąd nie zmienił fatwy, a polityka nuklearna Iranu pozostaje bez zmian.",
+    "data": "2026-12-26",
+    "title": "Araghchi says Khamenei has not changed fatwa banning nuclear weapons",
+    "url": "https://www.iranintl.com/en/202612266107"
    }
   ]
  },
@@ -16360,16 +16400,24 @@
   ]
  },
  "wss-putin-nie-osiagnie-wszystkich-celow": {
-  "date": "2026-12-23",
+  "date": "2026-12-30",
   "zrodlo": "kontrola",
-  "outcome": "kierunek-zgodny",
-  "outcomeNote": "Ukraina się nie rozpadła, a Rosja nie osiągnęła swoich celów: w grudniu 2026 r. Siergiej Ławrow mówił, że Putin ich nie zmienił, tymczasem rosyjskie natarcia słabły i na części frontu Ukraińcy odzyskiwali teren. Wojna trwa, więc to nie jest jeszcze ostateczne rozstrzygnięcie.",
+  "outcome": "nierozstrzygalna",
+  "outcomeNote": "Do końca 2026 r. Ukraina się nie rozpadła, więc nie można sprawdzić, co Putin osiągnąłby w takiej sytuacji. W grudniu 2026 r. wojna nadal trwała, a Putin jako najbliższy cel wskazywał dokończenie zajmowania obwodu donieckiego.",
   "outcomeDate": null,
-  "reason": "Zarzut wobec poprzedniej oceny okazał się trafny. Słowa „nawet gdyby” wzmacniają zapowiedź, że Rosja nie dostanie wszystkiego, a wydarzenia po wypowiedzi szły w tę stronę.",
+  "reason": "Dwie niezależne ponowne oceny, bez wiedzy o autorze, nie potwierdziły poprzedniej.",
   "evidence": [
    {
     "title": "Russia pounds Ukraine’s cities as its forces struggle on the battlefield (Al Jazeera)",
     "url": "https://aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield"
+   }
+  ],
+  "fakty": [
+   {
+    "fakt": "W grudniu 2026 r. Putin mówił o dokończeniu zajmowania obwodu donieckiego jako celu na najbliższe miesiące; wojna trwała.",
+    "data": "2026-12-10",
+    "title": "Putin’s year in review in Russia: What are the key takeaways?",
+    "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways"
    }
   ]
  },
@@ -33755,22 +33803,42 @@
   "reason": "Dodatkowe badanie potwierdziło ocenę; uzupełniono fakty i źródła."
  },
  "wss-chiny-raczej-nie-sprzedadza-rosji-broni": {
-  "date": "2026-12-23",
+  "date": "2026-12-30",
   "zrodlo": "kontrola",
   "outcome": "kierunek-zgodny",
-  "outcomeNote": "Od października 2023 r. do grudnia 2026 r. Chiny nie zaczęły jawnie, jako państwo, sprzedawać Rosji broni i temu zaprzeczają, choć trwająca wojna dawała ku temu powody. Wsparcie szło innymi drogami: części, technologia i materiały, w tym ok. 46 ton surowca na włókno węglowe ujawnione we wrześniu 2026 r. 17 października 2024 r. USA ukarały jednak chińskie prywatne firmy za udział w produkcji dronów uderzeniowych Garpija dla Rosji.",
+  "outcomeNote": "Do końca 2026 r., mimo długiej wojny i potrzeb Rosji, nie ma potwierdzenia, by państwo chińskie zaczęło po prostu sprzedawać jej gotową broń, i Pekin temu zaprzecza. Pomoc płynie innymi drogami: według szacunków KSE Chiny dostarczają 65–85% rosyjskiego importu towarów krytycznych dla wojny, a chińskie firmy objęto sankcjami za udział w produkcji dronów Garpija. Teza mówi „nigdy”, więc ostatecznie nie da się jej jeszcze rozliczyć.",
   "outcomeDate": null,
-  "reason": "Po dodatkowym badaniu ocena się zmieniła. Ocena zmienia się z otwartej: przez ponad trzy lata wojny, w warunkach sprzyjających takiej sprzedaży, Chiny jej nie podjęły, a pomagały pośrednio, tak jak zapowiedział autor. Bez terminu nie można uznać tego za ostateczne trafienie.",
+  "reason": "Zarzut wobec poprzedniej oceny okazał się trafny. Ocena zmienia się z „otwartej”, bo lata wojny były realną próbą dla tezy, a przewidziany w niej podział (pomoc i zarobek tak, zwykła sprzedaż broni nie) się utrzymał.",
   "evidence": [
    {
-    "title": "China’s Position on Russia’s Invasion of Ukraine",
-    "url": "https://www.uscc.gov/research/chinas-position-russias-invasion-ukraine"
-   },
-   {
-    "title": "Treasury Targets Actors Involved in Drone Production for Russia's War Against Ukraine",
+    "title": "Departament Skarbu USA: sankcje za drony Garpija",
     "url": "https://home.treasury.gov/news/press-releases/jy2651"
    },
    {
+    "title": "Euromaidan Press: Chiny jako zaplecze rosyjskiej produkcji wojennej",
+    "url": "https://euromaidanpress.com/2026/12/30/china-became-russias-lifeline-for-war-goods-then-the-lifeline-sent-a-bigger-bill/"
+   },
+   {
+    "title": "USCC: stanowisko Chin wobec inwazji Rosji na Ukrainę",
+    "url": "https://www.uscc.gov/research/chinas-position-russias-invasion-ukraine"
+   }
+  ],
+  "fakty": [
+   {
+    "fakt": "17 października 2024 r. USA objęły sankcjami m.in. chińskie firmy Xiamen Limbach i Redlepus za udział w programie rosyjskich dronów uderzeniowych Garpija, produkowanych w zakładach w Chinach.",
+    "data": "2024-10-17",
+    "title": "U.S. Department of the Treasury – press release jy2651",
+    "url": "https://home.treasury.gov/news/press-releases/jy2651"
+   },
+   {
+    "fakt": "Według szacunków KSE Chiny dostarczają 65–85% rosyjskiego importu towarów krytycznych dla wojny (przed inwazją około 30%) i pobierają od Rosji wyższe ceny; Pekin twierdzi, że nie zbroi żadnej ze stron.",
+    "data": "2026-12-30",
+    "title": "China became Russia's lifeline for war goods. Then the lifeline sent a bigger bill",
+    "url": "https://euromaidanpress.com/2026/12/30/china-became-russias-lifeline-for-war-goods-then-the-lifeline-sent-a-bigger-bill/"
+   },
+   {
+    "fakt": "We wrześniu 2026 r. ujawniono, że chińska państwowa firma wysłała do rosyjskiego producenta 46 ton surowca do włókna węglowego; ambasada Chin zaprzeczyła, by Chiny kiedykolwiek zbroiły którąś ze stron.",
+    "data": "2026-09-15",
     "title": "A Chinese state-owned firm was found shipping 46 tons of drone-making material to Russia",
     "url": "https://www.techradar.com/pro/a-chinese-state-owned-firm-was-found-shipping-46-tons-of-drone-making-material-to-russia"
    }
@@ -34965,24 +35033,38 @@
   ]
  },
  "wss-autostrada-peszawar-kabul-dalej": {
-  "date": "2026-12-23",
+  "date": "2026-12-30",
   "zrodlo": "kontrola",
   "outcome": "kierunek-niezgodny",
-  "outcomeNote": "Nawet pierwszy etap stoi: w czerwcu 2026 r. pakistański odcinek Peszawar–Torkham nadal nie był rozpoczęty, przetargi kilka razy unieważniano, a termin zamknięcia pożyczki Banku Światowego (28 maja 2026 r.) minął. Od lutego 2026 r. Pakistan mówi o „otwartej wojnie” z Afganistanem, a w grudniu 2026 r. nadal dochodziło do nalotów. Autor nie podał terminu, więc trasa nie jest ostatecznie przekreślona.",
+  "outcomeNote": "Od wypowiedzi sprawa wyraźnie oddaliła się od zapowiedzi: w czerwcu 2026 r. pakistański odcinek Peszawar–Torkham wciąż nie ruszył, a termin finansującej go pożyczki minął. Od października 2025 r. główne przejścia graniczne z Afganistanem były zamknięte, a od lutego 2026 r. trwał konflikt zbrojny obu państw. Teza nie ma terminu, więc nie można jej uznać za ostatecznie chybioną.",
   "outcomeDate": null,
-  "reason": "Po dodatkowym badaniu ocena się zmieniła. Ocena zmienia się z „otwarta” na „kierunek niezgodny”: to już nie samo opóźnienie, bo wojna między oboma państwami i zastój pierwszego odcinka wyraźnie oddalają drogę do Kabulu i dalej.",
+  "reason": "Zarzut wobec poprzedniej oceny okazał się trafny. Ocena zmienia się z „otwartej”, bo długie zamknięcie granicy, konflikt zbrojny i brak rozpoczęcia pierwszego odcinka to wyraźne zdarzenia przeciwne przewidywanej budowie i przedłużeniu autostrady.",
   "evidence": [
    {
+    "title": "Dawn: projekt autostrady Peszawar–Torkham",
+    "url": "https://www.dawn.com/news/2010134"
+   },
+   {
+    "title": "RFE/RL: rok zamknięcia granicy afgańsko-pakistańskiej",
+    "url": "https://www.rferl.org/a/families-torn-apart-trade-at-a-standstill-one-year-of-the-afghan-pakistan-border-closure/33868985.html"
+   },
+   {
+    "title": "Wikipedia: naloty i wojna Pakistan–Afganistan w 2026 r.",
+    "url": "https://en.wikipedia.org/wiki/2026_Pakistani_airstrikes_in_Afghanistan"
+   }
+  ],
+  "fakty": [
+   {
+    "fakt": "W czerwcu 2026 r. 47-kilometrowy projekt Peszawar–Torkham wciąż nie ruszył; przetargi unieważniano, a rząd rozważał jego przebudowę.",
+    "data": "2026-06-23",
     "title": "Peshawar-Torkham motorway project may be revamped",
     "url": "https://www.dawn.com/news/2010134"
    },
    {
-    "title": "Pakistan defense minister says country is in 'open war' with Afghanistan after latest strikes",
-    "url": "https://www.pbs.org/newshour/world/pakistan-defense-minister-says-country-is-in-open-war-with-afghanistan-after-latest-strikes"
-   },
-   {
-    "title": "2026 Afghanistan–Pakistan war",
-    "url": "https://en.wikipedia.org/wiki/2026_Afghanistan%E2%80%93Pakistan_war"
+    "fakt": "Pakistan zamknął przejścia z Afganistanem 12 października 2025 r.; po roku główne przejścia nadal były zamknięte.",
+    "data": "2026-10-04",
+    "title": "One year of the Afghan-Pakistan border closure",
+    "url": "https://www.rferl.org/a/families-torn-apart-trade-at-a-standstill-one-year-of-the-afghan-pakistan-border-closure/33868985.html"
    }
   ]
  },
@@ -36715,16 +36797,34 @@
   ]
  },
  "wss-indie-brazylia-rpa-bez-statusu-w-onz": {
-  "date": "2026-12-23",
+  "date": "2026-12-30",
   "zrodlo": "kontrola",
   "outcome": "kierunek-zgodny",
-  "outcomeNote": "Do grudnia 2026 r. Indie, Brazylia i RPA nie dostały żadnego nowego statusu w Radzie Bezpieczeństwa. We wrześniu 2026 r. Indie i Brazylia, razem z Niemcami i Japonią, skarżyły się na brak konkretnych postępów. Negocjacje trwają od 2008 r. bez porozumienia, a zmiana Karty wymaga zgody wszystkich pięciu stałych członków.",
+  "outcomeNote": "Indie, Brazylia i RPA nie dostały nowego statusu w Radzie Bezpieczeństwa, także w Pakcie dla Przyszłości z 22 września 2024 r., który zapowiadał szerszą reprezentację, ale nie przyznał miejsc. W 2026 r. negocjacje tylko przedłużono, a G4 skarżyła się na brak konkretnych postępów. Teza nie ma terminu, więc nie jest jeszcze ostatecznie rozstrzygnięta.",
   "outcomeDate": null,
-  "reason": "Po dodatkowym badaniu ocena się zmieniła. Ocena zmienia się z „otwarta” na „kierunek zgodny”, bo po wypowiedzi żądania reformy były ponawiane i nie przyniosły zmiany.",
+  "reason": "Zarzut wobec poprzedniej oceny okazał się trafny. Ocena zmienia się z „otwartej”, bo po wypowiedzi była realna okazja do przełomu (Szczyt Przyszłości 2024) i kolejna runda negocjacji, a nowy status mimo to nie powstał.",
   "evidence": [
    {
-    "title": "UNGA81: Why has Africa’s Security Council reform push remained unresolved?",
-    "url": "https://www.aljazeera.com/news/2026/9/26/unga81-why-has-africas-security-council-reform-push-remained-unresolved"
+    "title": "ASPI Strategist: Pakt dla Przyszłości",
+    "url": "https://www.aspistrategist.org.au/un-looks-to-rectify-the-past-in-its-pact-for-the-future/"
+   },
+   {
+    "title": "News On AIR: oświadczenie ministrów G4",
+    "url": "https://newsonair.gov.in/foreign-ministers-of-g4-countries-call-for-early-reform-of-un-security-council/"
+   }
+  ],
+  "fakty": [
+   {
+    "fakt": "28 lipca 2026 r. Zgromadzenie Ogólne ONZ bez głosowania zdecydowało o kontynuowaniu negocjacji w sprawie reformy Rady Bezpieczeństwa.",
+    "data": "2026-07-28",
+    "title": "General Assembly (GA/12774)",
+    "url": "https://press.un.org/en/2026/ga12774.doc.htm"
+   },
+   {
+    "fakt": "We wrześniu 2026 r. ministrowie G4 wyrazili zaniepokojenie brakiem konkretnych postępów w negocjacjach.",
+    "data": "2026-09-24",
+    "title": "Foreign ministers of G4 countries call for early reform of UN Security Council",
+    "url": "https://newsonair.gov.in/foreign-ministers-of-g4-countries-call-for-early-reform-of-un-security-council/"
    }
   ]
  },
@@ -55653,18 +55753,24 @@
   "reason": "Poprawione uzasadnienie. Ocena się nie zmieniła."
  },
  "ws-afd-i-bsw-bez-koalicji": {
-  "date": "2026-12-23",
+  "date": "2026-12-30",
   "zrodlo": "kontrola",
-  "outcomeNote": "W Saksonii-Anhalt AfD zabrakło w 2026 r. trzech mandatów do większości, a mimo to koalicja z BSW nie powstała: 28 listopada zjazd BSW wykluczył koalicje z AfD, a rząd wybrany 8 grudnia powstał bez niej. Teza nie ma terminu, a obie partie zbliżyły się we współpracy, więc nie jest to rozstrzygnięcie ostateczne.",
-  "outcome": "kierunek-zgodny",
+  "outcomeNote": "Do końca 2026 r. AfD i BSW nie zawarły koalicji, także w Saksonii-Anhalt, gdzie AfD zabrakło trzech mandatów do większości. Partie zbliżyły się jednak: w listopadzie zjazd BSW poparł współpracę z AfD bez koalicji, a 8 grudnia BSW wstrzymał się przy wyborze premiera z AfD. Przy tezie bez terminu sprawa pozostaje otwarta.",
+  "outcome": "otwarta",
   "outcomeDate": null,
-  "reason": "Weryfikacja w innych źródłach dała inną ocenę. Ocena się zmienia, bo była realna okazja do koalicji, BSW ją odrzucił i formalnie wykluczył.",
+  "reason": "Dwie niezależne ponowne oceny, bez wiedzy o autorze, nie potwierdziły poprzedniej.",
   "fakty": [
    {
-    "fakt": "AfD zdobyła 39 z 83 mandatów, BSW pięć; 28 listopada zjazd BSW wykluczył koalicje z AfD, dopuszczając wspólne głosowania, a 8 grudnia Siegmund został premierem, przy czym BSW według Wagenknecht wstrzymał się od głosu.",
-    "data": "2026-12-08",
-    "title": "2026 Saxony-Anhalt state election – Wikipedia",
+    "fakt": "W wyborach w Saksonii-Anhalt AfD zdobyła 39 z 83 mandatów, BSW 5; BSW wykluczał formalną koalicję z AfD.",
+    "data": "2026-09-06",
+    "title": "2026 Saxony-Anhalt state election",
     "url": "https://en.wikipedia.org/wiki/2026_Saxony-Anhalt_state_election"
+   },
+   {
+    "fakt": "8 grudnia 2026 r. Siegmund (AfD) został premierem przy wstrzymaniu się BSW; wcześniej zjazd BSW poparł współpracę z AfD, bez pisemnych umów.",
+    "data": "2026-12-09",
+    "title": "BSW sieht rechtsextreme Einstufung von AfD nicht als Hemmnis",
+    "url": "https://www.stuttgarter-zeitung.de/politik/wahl-von-afd-ministerpraesident-bsw-sieht-rechtsextreme-einstufung-von-afd-nicht-als-hemmnis-79834931.html"
    }
   ]
  },
@@ -60463,6 +60569,49 @@
    {
     "title": "Russia deploys hypersonic Oreshnik missiles in Belarus (Al Jazeera)",
     "url": "https://www.aljazeera.com/news/2025/12/31/russia-deploys-hypersonic-oreshnik-missiles-in-belarus-amid-europe-tensions"
+   }
+  ]
+ },
+ "wojciech-szewko-r1-koniec-wojny-w-kilka-miesiecy": {
+  "date": "2026-12-30",
+  "zrodlo": "kontrola",
+  "thesis": "Wojna na Ukrainie zapewne zakończy się w ciągu trzech–czterech miesięcy (licząc od 9 marca 2022 r.), zanim sankcje zaczną realnie działać na Rosję.",
+  "outcome": "chybiona",
+  "outcomeNote": "Po czterech miesiącach, w lipcu 2022 r., wojna trwała w pełnej skali: 3 lipca Rosja ogłosiła zajęcie Lysyczańska, a walki toczyły się dalej. Jeszcze 30 grudnia 2026 r. nie było trwałego rozejmu ani porozumienia pokojowego.",
+  "outcomeDate": "2022-07",
+  "fakty": [
+   {
+    "fakt": "3 lipca 2022 r., niemal cztery miesiące po wypowiedzi, Rosja ogłosiła zajęcie Lysyczańska i całego obwodu ługańskiego; walki trwały dalej.",
+    "data": "2022-07-03",
+    "title": "Russia claims capture of Lysychansk, Luhansk region – Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2022/7/3/russia-claims-capture-of-lysychansk-luhansk-region-ukraine"
+   },
+   {
+    "fakt": "30 grudnia 2026 r. walki nadal trwały (m.in. duży rosyjski atak rakietowo-dronowy), a Kreml mówił dopiero o możliwych rozmowach pokojowych w styczniu.",
+    "data": "2026-12-30",
+    "title": "New Ukraine peace talks possible in January, Kremlin says – Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says"
+   }
+  ],
+  "reason": "Wcześniej oceniono zdanie, które nie całkiem zgadzało się z wypowiedzią. Ocena się nie zmieniła."
+ },
+ "wojciech-szewko-r1-sankcje-wyczerpia-pieniadze-rosji": {
+  "date": "2026-12-30",
+  "zrodlo": "kontrola",
+  "outcomeNote": "Sankcje utrzymano, ale po dwóch latach Rosji nie skończyły się pieniądze: 1 marca 2024 r. płynna część Funduszu Dobrobytu Narodowego wynosiła 5,045 bln rubli (ok. 55 mld dolarów). Gospodarka się nie załamała, a PKB w 2024 r. wzrósł według zrewidowanych w 2026 r. danych Rosstatu o 4,9%.",
+  "reason": "Poprawione uzasadnienie. Ocena się nie zmieniła.",
+  "evidence": [
+   {
+    "title": "Interfax: płynne aktywa Funduszu Dobrobytu Narodowego",
+    "url": "https://interfax.com/newsroom/top-stories/100212/"
+   },
+   {
+    "title": "The Moscow Times: Rosstat o wzroście PKB za 2025 i 2024 r.",
+    "url": "https://ru.themoscowtimes.com/2026/02/06/rosstat-otsenil-rost-vvp-rf-v-25g-v-10-posle-49-v-24g-a186651"
+   },
+   {
+    "title": "TASS: płynna część funduszu w marcu 2025 r.",
+    "url": "https://tass.com/economy/1923275/amp"
    }
   ]
  }
