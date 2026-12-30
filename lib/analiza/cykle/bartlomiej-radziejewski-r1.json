@@ -1,0 +1,28 @@
+{
+ "title": "Przebieg 1",
+ "person": "bartlomiej-radziejewski",
+ "prefiks": "bartlomiej-radziejewski-r1",
+ "dopisz": true,
+ "maskuj": [
+  "Bartłom(?:iej|ieja|iejowi|iejem|ieju) Radziejewsk\\w*",
+  "Radziejewsk\\w*",
+  "Now(?:a|ej|ą) Konfederacj\\w*",
+  "nowakonfederacja\\S*",
+  "Między wielkością a zanikiem",
+  "(?<=[Pp]anie )(Bartłomieju|Bartku|redaktorze)",
+  "Nowa\\ Konfederacja",
+  "Nowej\\ Konfederacji",
+  "Nową\\ Konfederację",
+  "Nowa\\ Konfederacją",
+  "Między\\ wielkością\\ a\\ zanikiem",
+  "(?:\\bBartłomie\\w{0,4}\\s+)?\\bRadziejewsk\\w{0,5}\\b|Nowa\\ Konfederacja|Nowej\\ Konfederacji|Nową\\ Konfederację|Nowa\\ Konfederacją|Między\\ wielkością\\ a\\ zanikiem"
+ ],
+ "zrodlo": "",
+ "materialy": {
+  "27b2295da88f476c78c5": [
+   "27b2295da88f476c78c5--2",
+   "27b2295da88f476c78c5--4"
+  ]
+ },
+ "gotowe": "2026-12-30"
+}

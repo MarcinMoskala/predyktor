@@ -1,0 +1,95 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-30",
+ "kontrola": [],
+ "oceny": {
+  "bartlomiej-radziejewski-r1-polska-pulapka-sredniego-dochodu": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Polsce przy dotychczasowym modelu rozwoju grozi utknięcie w pułapce średniego dochodu (bez podanego terminu).",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Po 2015 r. Polska nadal szybko nadrabiała dystans: PKB na mieszkańca według siły nabywczej wzrósł z ok. 70% średniej UE w 2015 r. do ok. 80–81% w 2025 r., a bezrobocie według Eurostatu spadło w okolice 3%. Ostrzeżenie nie miało terminu, więc nie da się go ostatecznie zamknąć, ale dotychczasowe dane wyraźnie przeczą scenariuszowi ugrzęźnięcia.",
+   "outcomeDate": "2025",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Poland GDP 2015–2027: growth and catching up with the EU",
+     "url": "https://tvfcons.pl/en/indicators/poland-gdp-growth"
+    },
+    {
+     "title": "Poland’s wealth gap to EU average narrows to record low level",
+     "url": "https://notesfrompoland.com/2026/03/26/polands-wealth-gap-to-eu-average-narrows-to-record-low-level/"
+    },
+    {
+     "title": "Polish jobless rate second-lowest in EU at 3% in April: Eurostat",
+     "url": "https://polskieradio.pl/395/7786/Artykul/3694314,polish-jobless-rate-secondlowest-in-eu-at-3-in-april-eurostat"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "niska",
+   "priorContext": "W 2015 r. pułapka średniego dochodu była w Polsce głośnym tematem debaty, a długoterminowe projekcje (m.in. OECD) przewidywały wyraźne wyhamowanie konwergencji, zwłaszcza po 2030 r., głównie z powodu demografii. Jednocześnie Polska od ponad dwóch dekad rosła szybko i miała już w Banku Światowym status kraju o wysokim dochodzie, więc utknięcie w najbliższych kilkunastu latach uchodziło raczej za ryzyko niż za scenariusz bazowy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKB na mieszkańca Polski według parytetu siły nabywczej wzrósł z 70% średniej UE w 2015 r. do 80% w 2025 r. (w części zestawień 81%); realny PKB wzrósł w tym czasie o ok. 42,5%.",
+      "data": "2025",
+      "url": "https://tvfcons.pl/en/indicators/poland-gdp-growth",
+      "title": "Poland GDP 2015–2027: growth and catching up with the EU"
+     },
+     {
+      "fakt": "Według Eurostatu PKB na mieszkańca Polski (PPS) osiągnął w 2025 r. 81% średniej unijnej, wobec 44% w 1995 r.",
+      "data": "2026-03-26",
+      "url": "https://notesfrompoland.com/2026/03/26/polands-wealth-gap-to-eu-average-narrows-to-record-low-level/",
+      "title": "Poland’s wealth gap to EU average narrows to record low level"
+     },
+     {
+      "fakt": "Stopa bezrobocia w Polsce według Eurostatu wyniosła w kwietniu 2026 r. 3,0%.",
+      "data": "2026-06-02",
+      "url": "https://polskieradio.pl/395/7786/Artykul/3694314,polish-jobless-rate-secondlowest-in-eu-at-3-in-april-eurostat",
+      "title": "Polish jobless rate second-lowest in EU at 3% in April: Eurostat"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazywał na wyczerpywanie się „neokolonialnego” modelu opartego na wyprzedaży majątku i korozję instytucji, tymczasem w następnej dekadzie Polska dalej szybko doganiała średnią UE."
+    }
+   }
+  },
+  "bartlomiej-radziejewski-r1-polski-czempion-technologiczny-z-msp": {
+   "person": "bartlomiej-radziejewski",
+   "thesis": "Jeśli powstanie polska firma na miarę Nokii, wyrośnie zapewne z jakiejś małej lub średniej firmy.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza mówi tylko, skąd wzięłaby się „polska Nokia”, gdyby powstała. Do 28 grudnia 2026 r. Polska nie doczekała się czempiona technologicznego tej skali; publicysta w maju 2026 r. wciąż pisał o jego braku.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Poland at the G20 Summit: A Massive Economic Leap, But Where Are Our Global Business Champions?",
+     "url": "https://nakitreklam.com/2026/05/02/polscy-czempioni-na-tle-swiatowej-elity-biznesowo-daleko-nam-do-g20-damian-sloms/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Tekst z maja 2026 r. stwierdza, że polski sektor technologiczny nie wyłonił jeszcze czempiona zdolnego rzucić wyzwanie liderom z USA i Azji.",
+      "data": "2026-05-02",
+      "url": "https://nakitreklam.com/2026/05/02/polscy-czempioni-na-tle-swiatowej-elity-biznesowo-daleko-nam-do-g20-damian-sloms/",
+      "title": "Poland at the G20 Summit: A Massive Economic Leap, But Where Are Our Global Business Champions?"
+     }
+    ],
+    "kontekst": true
+   }
+  }
+ }
+}
