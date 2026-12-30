@@ -1,4 +1,334 @@
 {
+ "jacek-bartosiak-r1-bez-pelnego-powstrzymywania-rosji": {
+  "thesis": "Po aneksji Krymu USA nie wprowadzą wobec Rosji pełnej polityki powstrzymywania w stylu zimnej wojny, a jedynie będą dawać sojusznikom ze wschodu pewne ustępstwa dla ich uspokojenia.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2014 r. USA odpowiadały na aneksję Krymu ograniczonymi sankcjami i niewielkim wzmocnieniem obecności na wschodniej flance. Waszyngton dawał do zrozumienia, że nie chce nowej zimnej wojny."
+   },
+   {
+    "prior": 0.88,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2014 r. USA i UE nałożyły ograniczone sankcje i wysłały niewielkie siły na wschodnią flankę. Obama określał Rosję jako mocarstwo regionalne i wykluczał działania wojskowe na Ukrainie."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-brak-resetu-po-szczycie-w-helsinkach": {
+  "thesis": "Spotkanie Trumpa z Putinem w Helsinkach nie doprowadzi do resetu w stosunkach USA z Rosją.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po spotkaniu w Helsinkach w lipcu 2018 r. Trump był ostro krytykowany także przez własną partię. Kongres popierał sankcje wobec Rosji, a nie ich łagodzenie."
+   },
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po szczycie w Helsinkach 16 lipca 2018 r. Trumpa krytykowały obie partie za uległość wobec Putina. Sankcje wobec Rosji były zapisane w ustawie, a Kongres rozważał kolejne."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-brak-znaczacych-sil-usa-w-baltach": {
+  "thesis": "W państwach bałtyckich nie ma i nie będzie znaczących sił amerykańskich.",
+  "rundy": [
+   {
+    "prior": 0.91,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po szczycie NATO w Warszawie w 2016 r. ustalono, że batalionami w Estonii, na Łotwie i Litwie dowodzić będą Wielka Brytania, Kanada i Niemcy, a USA obejmą batalion w Polsce."
+   },
+   {
+    "prior": 0.87,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po szczycie NATO w Warszawie w 2016 r. do państw bałtyckich miały trafić wielonarodowe bataliony pod dowództwem Wielkiej Brytanii, Kanady i Niemiec. USA objęły batalion w Polsce i prowadziły w regionie rotacyjne ćwiczenia."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-dalszy-rozpad-unii-europejskiej": {
+  "thesis": "Unia Europejska będzie się dalej rozpadać wzdłuż szwów ustrojowych i gospodarczych.",
+  "rundy": [
+   {
+    "prior": 0.17,
+    "priorConfidence": "srednia",
+    "priorContext": "Jesienią 2016 r. Unia była po referendum w sprawie brexitu, w trakcie sporów o uchodźców i z silnymi ruchami eurosceptycznymi w kilku krajach. O możliwości dalszego rozpadu dyskutowano powszechnie."
+   },
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "W listopadzie 2016 r., po referendum brytyjskim, powszechnie mówiono o egzystencjalnym kryzysie UE i ryzyku kolejnych wyjść. Zbliżały się wybory we Francji, w Holandii i w Niemczech."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-finansowanie-czesci-lotniskowej-cpk": {
+  "thesis": "Na część lotniskową CPK, jako projekt komercyjny, uda się bez kłopotów pozyskać finansowanie zewnętrzne.",
+  "rundy": [
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "W 2018 r. rząd przedstawiał lotnisko CPK jako przedsięwzięcie komercyjne, na które uda się zdobyć kapitał zewnętrzny. Nie było jeszcze modelu finansowego ani inwestora, a opozycja i część ekspertów wątpiły w opłacalność."
+   },
+   {
+    "prior": 0.33,
+    "priorConfidence": "niska",
+    "priorContext": "W 2018 r. koszt części lotniskowej CPK szacowano na kilkanaście miliardów złotych lub więcej i nie było jeszcze partnera finansowego. Opozycja i część ekspertów kwestionowały opłacalność projektu."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-fundusze-na-czesc-kolejowa-cpk": {
+  "thesis": "Finansowanie kolejowej części CPK jest bezpieczne, bo zaplanowano je w kolejnych perspektywach finansowych, i uda się na nią pozyskać fundusze unijne.",
+  "rundy": [
+   {
+    "prior": 0.52,
+    "priorConfidence": "niska",
+    "priorContext": "W grudniu 2018 r. CPK był na wczesnym etapie, świeżo po powołaniu spółki, i budził spory polityczne. Trwały negocjacje budżetu UE na lata 2021–2027, w których zapowiadano mniejsze środki na spójność dla Polski."
+   },
+   {
+    "prior": 0.72,
+    "priorConfidence": "srednia",
+    "priorContext": "Program CPK zakładał budowę nowych linii kolejowych rozłożoną na wiele lat i kilka unijnych budżetów. Trwały dopiero negocjacje nad perspektywą 2021–2027."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-intermodalny-wezel-z-nowymi-liniami": {
+  "thesis": "Oprócz lotniska CPK powstanie intermodalny węzeł komunikacyjny z nowymi liniami kolejowymi.",
+  "rundy": [
+   {
+    "prior": 0.48,
+    "priorConfidence": "niska",
+    "priorContext": "W 2018 r. rząd przyjął ramy prawne dla CPK jako lotniska zintegrowanego z nowymi liniami kolejowymi. Projekt budził spór polityczny i wątpliwości co do kosztów i terminów."
+   },
+   {
+    "prior": 0.67,
+    "priorConfidence": "niska",
+    "priorContext": "W 2018 r. Sejm przyjął ustawę o CPK, a rząd zapowiadał otwarcie lotniska i nowych linii w 2027 r. Opozycja i część ekspertów projekt krytykowali."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-koniec-wolnego-handlu-i-cla-usa": {
+  "thesis": "Wolny handel się skończy: USA będą wprowadzać kolejne taryfy i cła, a amerykańska flota będzie pilnować ich realizacji.",
+  "rundy": [
+   {
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2018 r. USA miały już cła na stal i aluminium oraz pierwsze taryfy na towary z Chin i groziły kolejnymi. Spodziewano się eskalacji, choć wielu liczyło na negocjacje."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2018 r. USA właśnie nałożyły pierwsze cła na towary z Chin i groziły następnymi, także wobec Europy. Wielu ekspertów spodziewało się, że skończy się to negocjacjami."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-lad-niemiecko-rosyjski-bez-usa": {
+  "thesis": "Niemcy i Rosja zmierzają ku ułożeniu nowego ładu bezpieczeństwa w Europie bez USA, co za około 10 lat będzie już oczywiste.",
+  "rundy": [
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2014 r. trwał kryzys ukraiński; Niemcy zabiegały o dialog, ale popierały sankcje UE. W Niemczech krytykowano USA po aferze podsłuchowej, a gaz z Rosji płynął gazociągiem Nord Stream."
+   },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "W maju 2014 roku, po aneksji Krymu i wybuchu walk w Donbasie, Niemcy popierały ograniczone sankcje, zabiegając jednocześnie o dialog z Moskwą. Zależność od rosyjskiego gazu była przedmiotem szerokiej debaty."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-lotnisko-centralne-37-km-od-warszawy": {
+  "thesis": "Nowe lotnisko centralne powstanie 37 km od centrum Warszawy i będzie doskonale skomunikowane drogowo (A2, planowana obwodnica) oraz kolejowo (linia dużych prędkości i CMK).",
+  "rundy": [
+   {
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "Rząd wskazał na lokalizację CPK gminę Baranów, około 37 km od Warszawy, i zapowiadał otwarcie w 2027 r. Opozycja i część ekspertów kwestionowały sens i realność inwestycji."
+   },
+   {
+    "prior": 0.65,
+    "priorConfidence": "niska",
+    "priorContext": "Rząd wskazał na lokalizację CPK okolice Baranowa, około 37 km od Warszawy, przy autostradzie A2. Obwodnica i linie dużych prędkości były dopiero planowane."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-mapa-drogowa-realizacji-cpk": {
+  "thesis": "W ciągu najbliższych miesięcy spółka CPK opracuje mapę drogową realizacji projektu.",
+  "rundy": [
+   {
+    "prior": 0.82,
+    "priorConfidence": "srednia",
+    "priorContext": "Jesienią 2018 r. spółka CPK właśnie powstała i kompletowała zespół. Rząd deklarował otwarcie lotniska około 2027 r., co wymagało szybkiego planowania."
+   },
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Jesienią 2018 roku spółka CPK rozpoczynała działalność na podstawie przyjętej w maju specustawy. Rząd zakładał otwarcie lotniska pod koniec 2027 roku."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-miasto-lotniskowe-z-miedzynarodowego-konkursu": {
+  "thesis": "Miasto lotniskowe (airport city) przy CPK będzie projektem komercyjnym, na którego zaprojektowanie planowany jest konkurs międzynarodowy.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "W listopadzie 2018 r. spółka CPK dopiero rozpoczynała działalność, a koncepcja miasta lotniskowego istniała na poziomie ogólnych zapowiedzi. Priorytetem były lotnisko i linie kolejowe."
+   },
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "Ustawa o CPK obowiązywała od kilku miesięcy, a spółka celowa dopiero rozpoczynała prace. Miasto lotniskowe pojawiało się w koncepcji jako element towarzyszący, bez szczegółowego harmonogramu."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-nowe-miasto-wokol-wezla-cpk": {
+  "thesis": "Wokół węzła CPK wyrośnie całe nowe miasto.",
+  "rundy": [
+   {
+    "prior": 0.07,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2018 r. CPK był na etapie ustawy i powołanej spółki, bez rozpoczętych prac. Rząd kreślił wizję lotniska z miastem lotniskowym, a wielu ekspertów podchodziło do skali przedsięwzięcia sceptycznie."
+   },
+   {
+    "prior": 0.1,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2018 r. CPK istniał głównie na etapie planów, na terenach w dużej mierze rolniczych. Rząd porównywał go do budowy Gdyni i zapowiadał Airport City."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-planowanie-komunikacji-wokol-cpk-2019": {
+  "thesis": "W 2019 r. rozpocznie się szczegółowe planowanie systemu komunikacyjnego wokół węzła CPK.",
+  "rundy": [
+   {
+    "prior": 0.85,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2018 r. obowiązywała specustawa o CPK, a spółka rozpoczynała działalność. Rząd zapowiadał na 2019 r. prace planistyczne i studialne."
+   },
+   {
+    "prior": 0.83,
+    "priorConfidence": "srednia",
+    "priorContext": "W grudniu 2018 r. spółka CPK rozpoczynała działalność, a rząd zapowiadał na 2019 r. prace planistyczne nad węzłem i dojazdami."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-polska-nie-nadrobi-dystansu-do-rdzenia": {
+  "thesis": "Polska w ramach obecnego układu ze światem zachodnim nie zdoła nadrobić dystansu cywilizacyjnego do krajów rdzenia Europy.",
+  "rundy": [
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "W 2016 r. PKB na mieszkańca Polski według parytetu siły nabywczej wynosił około dwóch trzecich średniej unijnej i systematycznie rósł. Jednocześnie toczyła się debata o pułapce średniego rozwoju."
+   },
+   {
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "W 2016 r. PKB Polski na mieszkańca według siły nabywczej wynosił niespełna 70% średniej UE i od lat rósł w relacji do niej. Toczyła się debata o „pułapce średniego dochodu”."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-polska-nie-przescignie-sila-niemiec": {
+  "thesis": "Polska raczej nie stanie się silniejsza od Niemiec w wyobrażalnym terminie.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2014 r. niemiecka gospodarka była wielokrotnie większa od polskiej, a Niemcy miały ponad dwa razy więcej mieszkańców. Nikt poważnie nie oczekiwał odwrócenia tej proporcji."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2014 r. gospodarka Niemiec była kilkakrotnie większa od polskiej, a ludność ponad dwa razy liczniejsza. Niemcy uchodziły za najsilniejsze państwo UE."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-rotacyjna-obecnosc-usa-w-eurazji": {
+  "thesis": "USA będą w Eurazji stawiać na obecność punktową, czyli rotacyjną, zamiast nowych dużych stałych baz.",
+  "rundy": [
+   {
+    "prior": 0.91,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2016 r. NATO i USA wzmacniały wschodnią flankę siłami rotacyjnymi, unikając formalnie stałych baz. W Azji Waszyngton także rozwijał rotacyjny dostęp do cudzych obiektów."
+   },
+   {
+    "prior": 0.9,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2016 r. USA i NATO wzmacniały wschodnią flankę siłami rotacyjnymi, a w Azji rozwijały dostęp do baz sojuszników. Kampania prezydencka w USA dobiegała końca."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-sojusze-usa-z-wybranymi-panstwami": {
+  "thesis": "Jeśli Europa Zachodnia nie dołączy do koalicji chroniącej pax americana, USA będą grać w balansowanie sił i dobierać sobie konkretnych sojuszników (np. Polskę, Tajwan, Japonię), a Europa Zachodnia będzie musiała sama zadbać o swoje bezpieczeństwo.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "Latem 2018 r., po napiętym szczycie NATO, Trump publicznie atakował Niemcy i podważał sens części zobowiązań. Większość ekspertów uważała jednak, że instytucje amerykańskie utrzymają sojusz."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2018 r., po burzliwym szczycie NATO i spotkaniu w Helsinkach, Trump ostro krytykował Niemcy i UE za wydatki obronne i handel. W Europie dyskutowano o „autonomii strategicznej”, ale większość ekspertów uważała NATO za trwałe."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-spolka-cpk-zachowa-kontrole-nad-projektem": {
+  "thesis": "Spółka CPK zachowa kontrolę nad całym przedsięwzięciem, także przy ewentualnym udziale partnerów prywatnych i zagranicznych.",
+  "rundy": [
+   {
+    "prior": 0.75,
+    "priorConfidence": "niska",
+    "priorContext": "Specustawa z 2018 r. dawała państwowej spółce CPK centralną rolę. Dopuszczano partnerstwo publiczno-prywatne i inwestorów zagranicznych, bez konkretnych umów."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2018 r. CPK był spółką w całości państwową, a udział partnerów prywatnych i zagranicznych pozostawał otwartą opcją. Rząd podkreślał strategiczny charakter przedsięwzięcia."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-szybki-wzrost-ruchu-na-okeciu": {
+  "thesis": "Ruch pasażerski na Okęciu będzie nadal szybko rósł aż do otwarcia CPK.",
+  "rundy": [
+   {
+    "prior": 0.28,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2018 r. Lotnisko Chopina notowało dwucyfrowe wzrosty i zbliżało się do granic przepustowości. Otwarcie CPK zapowiadano na około 2027 r."
+   },
+   {
+    "prior": 0.23,
+    "priorConfidence": "srednia",
+    "priorContext": "Lotnisko Chopina biło rekordy ruchu i zbliżało się do limitów przepustowości, więc dyskutowano o jego rozbudowie jako rozwiązaniu pomostowym. Otwarcie CPK rząd planował na koniec 2027 roku."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-trzech-nowych-czlonkow-zarzadu-cpk": {
+  "thesis": "W grudniu 2018 r. do zarządu spółki CPK dołączy trzech członków z rynku odpowiedzialnych za lotnictwo, kolej i finanse.",
+  "rundy": [
+   {
+    "prior": 0.65,
+    "priorConfidence": "srednia",
+    "priorContext": "W listopadzie 2018 r. spółka CPK miała niepełny zarząd. Zapowiadano uzupełnienie go w grudniu o osoby od lotnictwa, kolei i finansów."
+   },
+   {
+    "prior": 0.4,
+    "priorConfidence": "srednia",
+    "priorContext": "W listopadzie 2018 r. spółka CPK dopiero powstawała i kompletowała władze. Zapowiadano, że w grudniu do zarządu dołączą kolejni trzej członkowie z rynku."
+   }
+  ]
+ },
+ "jacek-bartosiak-r1-usa-nie-wroca-militarnie-do-europy": {
+  "thesis": "USA mimo kryzysu krymskiego nie zmienią swojej strategii (zwrotu ku Pacyfikowi) i nie dokonają zwrotu ku Europie, reagując na Rosję tylko w ograniczony sposób.",
+  "rundy": [
+   {
+    "prior": 0.91,
+    "priorConfidence": "srednia",
+    "priorContext": "W maju 2014 r., po aneksji Krymu i w trakcie walk w Donbasie, USA nakładały ograniczone sankcje i wysyłały niewielkie pododdziały na wschodnią flankę. Obowiązywały cięcia budżetu obronnego, a oficjalnym priorytetem pozostawała Azja."
+   },
+   {
+    "prior": 0.77,
+    "priorConfidence": "srednia",
+    "priorContext": "Po aneksji Krymu USA nałożyły ograniczone sankcje i wysłały do Polski i państw bałtyckich niewielkie oddziały. Administracja Obamy podtrzymywała zwrot ku Azji i cięła wydatki obronne."
+   }
+  ]
+ },
  "jb-ai-fundamentalna-zmiana": {
   "thesis": "Sztuczna inteligencja przyniesie fundamentalną zmianę (i stanie się czołową technologią cywilną).",
   "rundy": [
@@ -5209,6 +5539,21 @@
    }
   ]
  },
+ "jbt-konflikt-chiny-usa-na-morzu-poludniowochinskim": {
+  "thesis": "Jeśli Chiny nie załamią się wewnętrznie, konflikt z USA o hegemonię nadejdzie i bardzo prawdopodobne, że zacznie się na Morzu Południowochińskim.",
+  "rundy": [
+   {
+    "prior": 0.27,
+    "priorConfidence": "niska",
+    "priorContext": "W połowie 2015 r. Chiny szybko usypywały wyspy na Morzu Południowochińskim, co wywoływało protesty USA i sąsiadów. Jednocześnie oba kraje utrzymywały intensywne więzi gospodarcze i przygotowywały wizytę Xi w USA, a chińska gospodarka zwalniała."
+   },
+   {
+    "prior": 0.28,
+    "priorConfidence": "niska",
+    "priorContext": "W 2015 roku Chiny intensywnie rozbudowywały sztuczne wyspy na Morzu Południowochińskim, co wywoływało protesty USA i państw regionu. Jednocześnie giełda w Szanghaju gwałtownie spadała, a o chińską transformację gospodarczą pytano coraz częściej."
+   }
+  ]
+ },
  "jbt-konflikt-usa-chiny-nieuchronny": {
   "thesis": "Konflikt amerykańsko-chiński jest nieuchronny, co najmniej w sferze światowych finansów i kapitalizmu, i może przerodzić się w wojnę.",
   "rundy": [
@@ -5435,17 +5780,17 @@
   ]
  },
  "jbt-trump-sankcje-za-incydenty-na-baltyku": {
-  "thesis": "W 2025 r. Trump będzie chciał wykorzystać kolejne incydenty na Bałtyku jako pretekst do wzmocnienia presji sankcyjnej na Rosję i wynegocjowania pokoju; dojdzie też do próby zamknięcia Bałtyku dla rosyjskiego handlu.",
+  "thesis": "Trump wykorzysta kolejne incydenty na Bałtyku jako pretekst do zwiększenia presji sankcyjnej na Rosję w celu wynegocjowania pokoju, czemu będą towarzyszyć próba zamknięcia Bałtyku dla rosyjskiego handlu i nasilenie działań hybrydowych w 2025 r.",
   "rundy": [
    {
     "prior": 0.03,
     "priorConfidence": "wysoka",
-    "priorContext": "W grudniu 2024 r. na Bałtyku doszło do kolejnych uszkodzeń kabli, a NATO i państwa regionu rozważały kontrole floty cieni. Trump zapowiadał szybkie porozumienie z Rosją, a swoboda żeglugi w cieśninach wynika z prawa morskiego."
+    "priorContext": "W grudniu 2024 r. badano świeże uszkodzenia kabli podmorskich na Bałtyku. Trump przed objęciem urzędu zapowiadał szybkie zakończenie wojny w drodze negocjacji."
    },
    {
-    "prior": 0.05,
-    "priorConfidence": "srednia",
-    "priorContext": "W grudniu 2024 r. po uszkodzeniach kabli na Bałtyku rosło zainteresowanie flotą cieni. Trump przed objęciem urzędu zapowiadał szybkie zakończenie wojny, nie przedstawiając szczegółów."
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2024 roku po serii uszkodzeń podmorskich kabli NATO dyskutowało o ochronie infrastruktury. Trump jako prezydent elekt zapowiadał szybkie doprowadzenie do pokoju na Ukrainie."
    }
   ]
  },

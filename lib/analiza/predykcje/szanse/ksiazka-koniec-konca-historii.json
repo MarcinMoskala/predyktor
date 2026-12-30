@@ -915,17 +915,17 @@
   ]
  },
  "jb-kk-rewolucja-komunikacyjna-w-kosmosie": {
-  "thesis": "Czeka nas rewolucja komunikacyjna w kosmosie: rakiety wielorazowe pozwolą opuszczać Ziemię setkom ludzi.",
+  "thesis": "Czeka nas rewolucja komunikacyjna w kosmosie: jeśli Starship spełni nadzieje (na co się zanosi), lada moment atmosferę będzie mogło opuszczać kilkaset osób miesięcznie.",
   "rundy": [
    {
-    "prior": 0.3,
-    "priorConfidence": "niska",
-    "priorContext": "We wrześniu 2020 r. SpaceX regularnie odzyskiwał pierwsze stopnie i wykonał pierwszy lot załogowy. Łącznie w kosmosie było dotąd mniej niż 600 osób."
+    "prior": 0.02,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2020 r. prototypy Starship wykonywały dopiero krótkie skoki na małą wysokość. SpaceX kilka miesięcy wcześniej po raz pierwszy wysłał ludzi na orbitę, a w kosmos latało rocznie zaledwie kilkanaście osób."
    },
    {
-    "prior": 0.2,
-    "priorConfidence": "niska",
-    "priorContext": "We wrześniu 2020 r. rakiety Falcon 9 były już odzyskiwane, a pierwszy prywatny statek z załogą poleciał w maju. W całej historii w kosmosie było mniej niż sześciuset ludzi."
+    "prior": 0.01,
+    "priorConfidence": "wysoka",
+    "priorContext": "We wrześniu 2020 roku prototypy Starshipa wykonywały jedynie niskie skoki testowe. SpaceX miał za sobą pierwszy załogowy lot kapsuły Dragon, a łączna liczba ludzi, którzy byli w kosmosie, wynosiła mniej niż 600."
    }
   ]
  },
