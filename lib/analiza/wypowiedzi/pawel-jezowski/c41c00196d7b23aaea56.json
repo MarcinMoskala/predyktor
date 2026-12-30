@@ -1,0 +1,155 @@
+{
+ "sourceId": "c41c00196d7b23aaea56",
+ "kind": "article",
+ "person": "pawel-jezowski",
+ "speakerShare": 0.2,
+ "notes": "Większość tekstu to przedrukowane lub tłumaczone wiadomości i cudze wypowiedzi (media, ekonomiści, Prigożyn, deputowany). Zapisano tylko komentarze autora. Zdanie o cenach (miejsce 2) może pochodzić ze źródła – oznaczone „prawdopodobnie”. „Zdecydowanie podrożeją nieruchomości” to cudzy głos, autor go podważa.",
+ "statements": [
+  {
+   "quote": "Wydaje się że duma przyjmie po poprawkach przedstawiany projekt, pomimo świetnych danych którymi chwali się rząd",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Duma przyjmie po poprawkach projekt podatku wojennego.",
+   "topic": "rosja-podatek-wojenny",
+   "type": "prognoza",
+   "horizon": null,
+   "certainty": "niska",
+   "certaintyWords": "„wydaje się”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "Duma, projekt podatku"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "przyjęcie ustawy"
+    ],
+    "termin": [
+     false,
+     "brak"
+    ],
+    "kierunek": [
+     true,
+     "przyjmie"
+    ]
+   }
+  },
+  {
+   "quote": "W następnych miesiącach należy się spodziewać że pomimo droższej ropy Urals pod koniec 2 kwartału Rosja odnotuje deficyt w handlu z Chinami.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Pod koniec II kwartału 2023 r. Rosja odnotuje deficyt w handlu z Chinami.",
+   "topic": "rosja-chiny-handel-deficyt",
+   "type": "prognoza",
+   "horizon": "koniec II kw. 2023",
+   "certainty": "wysoka",
+   "certaintyWords": "„należy się spodziewać”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "bilans handlowy Rosja–Chiny"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "dane celne"
+    ],
+    "termin": [
+     true,
+     "koniec II kw. 2023"
+    ],
+    "kierunek": [
+     true,
+     "deficyt"
+    ]
+   }
+  },
+  {
+   "quote": "Oznacza to że Rosja w 2023 nie może liczyć na powtórzenie nadwyżki z 2023.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Nadwyżka handlowa Rosji w 2023 r. nie powtórzy poziomu z 2022 r.",
+   "topic": "rosja-nadwyzka-handlowa",
+   "type": "prognoza",
+   "horizon": "2023",
+   "certainty": "wysoka",
+   "certaintyWords": "„nie może liczyć”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "nadwyżka handlowa Rosji"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "dane o handlu"
+    ],
+    "termin": [
+     true,
+     "2023"
+    ],
+    "kierunek": [
+     true,
+     "niższa (w tekście omyłkowo „z 2023”)"
+    ]
+   }
+  },
+  {
+   "quote": "Bez znaczącej nadwyżki będzie niemożliwe utrzymać kursu rubla jak i gospodarki bez silnego wsparcia zewnętrznego.",
+   "time": null,
+   "speaker": "pewne",
+   "claim": "Bez znaczącej nadwyżki handlowej Rosja nie utrzyma kursu rubla ani gospodarki bez silnego wsparcia z zewnątrz.",
+   "topic": "rosja-rubel-kurs",
+   "type": "warunkowa",
+   "horizon": "2023",
+   "certainty": "wysoka",
+   "certaintyWords": "„będzie niemożliwe”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "rubel i gospodarka Rosji"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "„utrzymać” bez progu"
+    ],
+    "termin": [
+     true,
+     "z kontekstu: 2023"
+    ],
+    "kierunek": [
+     true,
+     "niemożliwe"
+    ]
+   }
+  },
+  {
+   "quote": "Oczywiście proces wzrostu cen nie ograniczy się do mebli i zagranicznych samochodów.",
+   "time": null,
+   "speaker": "prawdopodobnie",
+   "claim": "Wzrost cen w Rosji w 2023 r. rozszerzy się poza meble i samochody zagraniczne na inne towary i usługi.",
+   "topic": "rosja-inflacja",
+   "type": "prognoza",
+   "horizon": "2023",
+   "certainty": "wysoka",
+   "certaintyWords": "„oczywiście”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "ceny w Rosji"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "dane o cenach"
+    ],
+    "termin": [
+     true,
+     "z kontekstu: 2023"
+    ],
+    "kierunek": [
+     true,
+     "wzrost"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

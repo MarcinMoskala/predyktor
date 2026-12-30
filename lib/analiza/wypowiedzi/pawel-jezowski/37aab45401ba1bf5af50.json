@@ -1,0 +1,68 @@
+{
+ "sourceId": "37aab45401ba1bf5af50",
+ "kind": "article",
+ "person": "pawel-jezowski",
+ "speakerShare": 0.75,
+ "notes": "Przegląd wiadomości; plany Kremla, Trumpa i rządu Rosji oraz prognozy cytowanych osób pominięto. Uwaga o dzieciach przy zakazie gier ma lekko ironiczny ton.",
+ "statements": [
+  {
+   "quote": "Pierwszymi ofiarami mogą być dzieci, które prawdopodobnie zostaną wysłane do krajowych odpowiedników.",
+   "time": null,
+   "speaker": "prawdopodobnie",
+   "claim": "Jeśli w Rosji zakazane zostaną gry wideo, dzieci zostaną skierowane do ich krajowych odpowiedników.",
+   "topic": "rosja-zakaz-gier-wideo",
+   "type": "warunkowa",
+   "horizon": null,
+   "certainty": "srednia",
+   "certaintyWords": "„prawdopodobnie”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "dzieci w Rosji, krajowe gry"
+    ],
+    "rozstrzygalnosc": [
+     false,
+     "trudno zmierzyć „wysłanie” do odpowiedników"
+    ],
+    "termin": [
+     false,
+     "brak okna czasowego"
+    ],
+    "kierunek": [
+     true,
+     "„prawdopodobnie zostaną”"
+    ]
+   }
+  },
+  {
+   "quote": "Propaganda będzie kosztować budżet średnio 11,4 miliarda rubli miesięcznie lub 2,6 miliarda rubli tygodniowo, a głównymi odbiorcami środków pozostaną kanały telewizji państwowej.",
+   "time": null,
+   "speaker": "prawdopodobnie",
+   "claim": "W 2025 r. rosyjski budżet wyda na propagandę średnio 11,4 mld rubli miesięcznie, a głównymi odbiorcami pozostaną państwowe kanały telewizyjne.",
+   "topic": "rosja-wydatki-na-propagande",
+   "type": "prognoza",
+   "horizon": "2025",
+   "certainty": "wysoka",
+   "certaintyWords": "„będzie kosztować”, „pozostaną”",
+   "clarity": {
+    "podmiot": [
+     true,
+     "budżet Rosji, media państwowe"
+    ],
+    "rozstrzygalnosc": [
+     true,
+     "można porównać z wykonaniem budżetu"
+    ],
+    "termin": [
+     true,
+     "rok budżetowy 2025"
+    ],
+    "kierunek": [
+     true,
+     "jednoznaczny"
+    ]
+   }
+  }
+ ],
+ "model": "claude:claude-sonnet-5-6"
+}

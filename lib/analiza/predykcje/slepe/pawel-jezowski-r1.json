@@ -1,0 +1,1424 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-30",
+ "kontrola": [
+  {
+   "id": "kw-td-dluzsza-wspolpraca-indii-i-usa",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "pawel-jezowski-r1-rosja-bron-strzelecka-najwyzej-dwukrotnie": {
+   "person": "pawel-jezowski",
+   "thesis": "Produkcję broni strzeleckiej w Rosji uda się w obecnych warunkach (ok. 2023 r.) zwiększyć najwyżej około dwukrotnie, znacznie poniżej potrzeb wynikających z ogromnych zamówień.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Główny producent, koncern Kałasznikow, podał wzrost produkcji broni o 38% w I kwartale 2023 r., a w sierpniu 2023 r. przedstawiciel Rostechu mówił o wzroście o 40% w ciągu roku. Nic nie wskazuje na więcej niż podwojenie całej produkcji broni strzeleckiej, choć oficjalnej łącznej liczby za 2023 r. brak, a dane pochodzą od samych producentów.",
+   "outcomeDate": "2023",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "«Калашников» сообщил о возросшем почти на 40% производстве оружия",
+     "url": "https://iz.ru/1511296/2023-05-11/kalashnikov-soobshchil-o-vozrosshem-pochti-na-40-proizvodstve-oruzhiia"
+    },
+    {
+     "title": "Russia’s Kalashnikov Concern increases small arms production by 40% — Rostec corporation",
+     "url": "https://tass.com/defense/1667423"
+    },
+    {
+     "title": "«Калашников» в 5 раз увеличил объем выпуска пистолетов",
+     "url": "https://www1.ru/news/2024/01/16/modulnyi-pistolet-lebedeva-6p72-udav-kalasnikov-v-5-raz-uvelicil-obieem-vypuska-pistoletov.html"
+    },
+    {
+     "title": "Концерн «Калашников» увеличил объем производства",
+     "url": "https://www1.ru/news/2024/05/02/koncern-kalasnikov-uvelicil-obieem-proizvodstva-na-50.html"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "niska",
+   "priorContext": "W lipcu 2023 r. Rosja przestawiała przemysł na potrzeby wojny, ale mówiło się o niedoborach kadr i maszyn; Kałasznikow raportował wzrosty rzędu 40%, więc więcej niż podwojenie produkcji broni strzeleckiej w krótkim czasie wydawało się mało prawdopodobne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Kałasznikow zwiększył produkcję broni o 38% w I kwartale 2023 r. rok do roku.",
+      "data": "2023-05-11",
+      "url": "https://iz.ru/1511296/2023-05-11/kalashnikov-soobshchil-o-vozrosshem-pochti-na-40-proizvodstve-oruzhiia",
+      "title": "«Калашников» сообщил о возросшем почти на 40% производстве оружия"
+     },
+     {
+      "fakt": "Według Rostechu Kałasznikow zwiększył w ciągu roku produkcję broni strzeleckiej o 40%.",
+      "data": "2023",
+      "url": "https://tass.com/defense/1667423",
+      "title": "Russia’s Kalashnikov Concern increases small arms production by 40% — Rostec corporation"
+     },
+     {
+      "fakt": "Wyjątkowo w jednym segmencie (pistolety bojowe zakładu w Iżewsku) produkcja w 2023 r. wzrosła pięciokrotnie.",
+      "data": "2024-01-16",
+      "url": "https://www1.ru/news/2024/01/16/modulnyi-pistolet-lebedeva-6p72-udav-kalasnikov-v-5-raz-uvelicil-obieem-vypuska-pistoletov.html",
+      "title": "«Калашников» в 5 раз увеличил объем выпуска пистолетов"
+     },
+     {
+      "fakt": "W I kwartale 2024 r. produkcja bojowej broni strzeleckiej Kałasznikowa wzrosła już tylko o 9%.",
+      "data": "2024-05-02",
+      "url": "https://www1.ru/news/2024/05/02/koncern-kalasnikov-uvelicil-obieem-proizvodstva-na-50.html",
+      "title": "Концерн «Калашников» увеличил объем производства"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pawel-jezowski-r1-wydatki-obronne-kosztem-uslug-publicznych-2024": {
+   "person": "pawel-jezowski",
+   "thesis": "W 2024 r. rosyjski rząd ponownie zwiększy wydatki obronne kosztem cięć w służbie zdrowia, kulturze i edukacji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wydatki wojskowe Rosji wzrosły w 2024 r. według SIPRI o 38% realnie, do około 149 mld dol. W budżecie federalnym zdrowie i edukacja zostały wyraźnie w tyle: plan zakładał nominalne obniżki (zdrowie z 1,65 do 1,62 bln rubli, edukacja z 1,6 do 1,4 bln), choć inne zestawienia pokazują niewielkie wzrosty nominalne, poniżej inflacji. Pełnego porównania wykonania obu lat dla tych działów, w tym kultury, nie udało się zweryfikować.",
+   "outcomeDate": "2024",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "SIPRI: Unprecedented rise in global military expenditure",
+     "url": "https://www.sipri.org/media/press-release/2025/unprecedented-rise-global-military-expenditure-european-and-middle-east-spending-surges"
+    },
+    {
+     "title": "The crisis affecting Russia's public services: healthcare, education, and the postal service – OSW",
+     "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2024-06-27/crisis-affecting-russias-public-services-healthcare-education"
+    },
+    {
+     "title": "На здравоохранение в России в 2025 году направят более 1,86 трлн рублей – Интерфакс",
+     "url": "https://www.interfax.ru/business/984437"
+    },
+    {
+     "title": "Brief annual information on federal budget execution – Minfin",
+     "url": "https://minfin.gov.ru/en/document?id_4=119255-brief_annual_information_on_federal_budget_execution_bln._rub."
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W lipcu 2023 r. wojna trwała i spodziewano się dalszego wzrostu wydatków wojskowych, ale projekt budżetu na 2024 r. nie był jeszcze znany. Nominalne cięcia w sektorach społecznych w roku przed wyborami prezydenckimi były mniej pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Wydatki wojskowe Rosji w 2024 r. wyniosły ok. 149 mld dol., o 38% więcej realnie niż w 2023 r.; 7,1% PKB.",
+      "data": "2025-04-28",
+      "url": "https://www.sipri.org/media/press-release/2025/unprecedented-rise-global-military-expenditure-european-and-middle-east-spending-surges",
+      "title": "SIPRI: Unprecedented rise in global military expenditure"
+     },
+     {
+      "fakt": "W planie budżetu na 2024 r. federalne wydatki na zdrowie spadały z 1,65 do 1,62 bln rubli, a na edukację z 1,6 do 1,4 bln rubli.",
+      "data": "2024-06-27",
+      "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2024-06-27/crisis-affecting-russias-public-services-healthcare-education",
+      "title": "The crisis affecting Russia's public services: healthcare, education, and the postal service – OSW"
+     },
+     {
+      "fakt": "Federalne wydatki na zdrowie w 2024 r. to 1 620 306,4 mln rubli.",
+      "data": "2024",
+      "url": "https://www.interfax.ru/business/984437",
+      "title": "На здравоохранение в России в 2025 году направят более 1,86 трлн рублей – Интерфакс"
+     },
+     {
+      "fakt": "Wydatki budżetu federalnego ogółem wyniosły w 2024 r. 40,18 bln rubli wobec 32,35 bln w 2023 r.",
+      "data": "2025",
+      "url": "https://minfin.gov.ru/en/document?id_4=119255-brief_annual_information_on_federal_budget_execution_bln._rub.",
+      "title": "Brief annual information on federal budget execution – Minfin"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor przewidywał, że przedpłaty dla zbrojeniówki wybiją dziurę w budżecie i wymuszą cięcia; priorytet dla wojska się potwierdził, ale całe wydatki federalne wzrosły o około 24%, więc ściskanie usług publicznych nie wynikało z ogólnego braku pieniędzy na wydatki."
+    }
+   }
+  },
+  "pawel-jezowski-r1-niezrealizowane-plany-rozbudowy-wojska-2023": {
+   "person": "pawel-jezowski",
+   "thesis": "W 2023 r. Rosja zasadniczo nie zrealizuje swoich planów rozbudowy wojska i zwiększenia produkcji wojennej.",
+   "outcome": "chybiona",
+   "outcomeNote": "W 2023 r. kontrakty z ministerstwem obrony podpisało według Putina 486 tys. ochotników, więcej niż opisywany wiosną 2023 r. plan naboru ok. 400 tys. Produkcja i odnawianie amunicji artyleryjskiej wzrosły do 3–4 mln sztuk wobec ok. 400 tys. rocznie przed wojną. Były ograniczenia (mało nowych pojazdów pancernych, zawyżane oficjalne wskaźniki), ale rozbudowa zasadniczo postępowała.",
+   "outcomeDate": "2023-12-31",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian Defense Ministry says over 640,000 contract soldiers currently serving in Russian army",
+     "url": "https://meduza.io/en/news/2023/12/28/russian-defense-ministry-says-over-640-000-contract-soldiers-currently-serving-in-russian-army"
+    },
+    {
+     "title": "Russian military industry – Estonian Foreign Intelligence Service report 2024",
+     "url": "https://raport.valisluureamet.ee/2024/en/1-russian-armed-forces-and-the-war-in-ukraine/1-3-russian-military-industry/"
+    },
+    {
+     "title": "Rosstat confirms 3.6% Russian GDP growth estimate for 2023",
+     "url": "https://interfax.com/newsroom/top-stories/101129/"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "niska",
+   "priorContext": "W lipcu 2023 r. Rosja przestawiała przemysł na potrzeby wojny i prowadziła szeroki nabór kontraktowy, ale wielu zachodnich komentatorów podkreślało skutki sankcji, niedobory komponentów i kadr. Pełne wykonanie planów uchodziło za wątpliwe, choć wyraźny wzrost produkcji był już widoczny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Putin podał, że w 2023 r. 486 tys. ochotników podpisało kontrakty z ministerstwem obrony.",
+      "data": "2023-12-28",
+      "url": "https://meduza.io/en/news/2023/12/28/russian-defense-ministry-says-over-640-000-contract-soldiers-currently-serving-in-russian-army",
+      "title": "Russian Defense Ministry says over 640,000 contract soldiers currently serving in Russian army"
+     },
+     {
+      "fakt": "Według estońskiego wywiadu produkcja i renowacja amunicji artyleryjskiej osiągnęła w 2023 r. 3–4 mln sztuk (przed wojną ok. 400 tys. rocznie); produkcja nowych pojazdów pancernych istotnie nie wzrosła.",
+      "data": "2024",
+      "url": "https://raport.valisluureamet.ee/2024/en/1-russian-armed-forces-and-the-war-in-ukraine/1-3-russian-military-industry/",
+      "title": "Russian military industry – Estonian Foreign Intelligence Service report 2024"
+     },
+     {
+      "fakt": "PKB Rosji wzrósł w 2023 r. o 3,6% według Rosstatu.",
+      "data": "2024",
+      "url": "https://interfax.com/newsroom/top-stories/101129/",
+      "title": "Rosstat confirms 3.6% Russian GDP growth estimate for 2023"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wskazywał na brak kapitału, kadr i technologii oraz zapaść gospodarczą w 2023 r.; braki istniały, ale gospodarka urosła o 3,6% i nie zatrzymały one zwiększania produkcji."
+    }
+   }
+  },
+  "pawel-jezowski-r1-wzrost-zbrojeniowki-kilkanascie-procent": {
+   "person": "pawel-jezowski",
+   "thesis": "Rosyjski przemysł zbrojeniowy zacznie rosnąć średnio o kilkanaście procent, a liczba zaangażowanych i współpracujących firm będzie się zwiększać.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W 2023 r. branże związane z uzbrojeniem urosły o ponad 25% (wyroby metalowe o 27,8%, komputery o 32,8%, pozostały sprzęt transportowy o 25,5%), a w I połowie 2024 r. tempo było podobne lub wyższe. W lutym 2024 r. Putin mówił o 6 tys. przedsiębiorstw zbrojeniowych i około 10 tys. współpracujących. Wyraźne wyhamowanie pojawiło się dopiero w 2025 r.",
+   "outcomeDate": "2024",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Рост промпроизводства в России в 2023 году составил 3,5%",
+     "url": "https://www.interfax.ru/business/943933"
+    },
+    {
+     "title": "Russia's Arms Manufacturing in January–June 2024",
+     "url": "https://jamestown.org/russias-arms-manufacturing-in-january-june-2024"
+    },
+    {
+     "title": "Путин назвал количество предприятий ОПК в России",
+     "url": "https://www.mk.ru/politics/2024/02/02/putin-nazval-kolichestvo-predpriyatiy-opk-v-rossii.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W lipcu 2023 r. Rosja miała rekordowy budżet obronny, fabryki przechodziły na pracę wielozmianową, a statystyki już pokazywały dwucyfrowe wzrosty w branżach związanych z wojskiem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 2023 r. produkcja komputerów wzrosła o 32,8%, gotowych wyrobów metalowych o 27,8%, pozostałego sprzętu transportowego o 25,5% (dane Rosstatu).",
+      "data": "2024",
+      "url": "https://www.interfax.ru/business/943933",
+      "title": "Рост промпроизводства в России в 2023 году составил 3,5%"
+     },
+     {
+      "fakt": "W I połowie 2024 r. rok do roku: wyroby metalowe +36,1%, komputery i elektronika +35%, pozostały sprzęt transportowy +26,5%.",
+      "data": "2024",
+      "url": "https://jamestown.org/russias-arms-manufacturing-in-january-june-2024",
+      "title": "Russia's Arms Manufacturing in January–June 2024"
+     },
+     {
+      "fakt": "Putin podał, że do kompleksu zbrojeniowego należy około 6 tys. przedsiębiorstw zatrudniających 3,5 mln osób.",
+      "data": "2024-02-02",
+      "url": "https://www.mk.ru/politics/2024/02/02/putin-nazval-kolichestvo-predpriyatiy-opk-v-rossii.html",
+      "title": "Путин назвал количество предприятий ОПК в России"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pawel-jezowski-r1-braki-w-zbrojeniowce-2023-2024": {
+   "person": "pawel-jezowski",
+   "thesis": "Braki kapitału, wykwalifikowanego personelu i dostępnej technologii w rosyjskim przemyśle zbrojeniowym nie znikną ani w 2023, ani w 2024 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W czerwcu 2024 r. wicepremier Manturow mówił o braku 160 tys. pracowników w zakładach zbrojeniowych, mimo przyjęcia 520 tys. osób. W październiku 2024 r. szef Rostechu Czemiezow ostrzegał, że przy stopie 19% odsetki zjadają zyski i inwestycje. Zależność od importowanej technologii trwała: w 2023 r. 76% sprowadzanych towarów o znaczeniu wojskowym pochodziło z Chin i Hongkongu.",
+   "outcomeDate": "2024",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "В правительстве заявили о нехватке 160 тысяч работников для производства оружия",
+     "url": "https://ru.themoscowtimes.com/2024/06/07/v-pravitelstve-zayavili-o-nehvatke-160-tisyach-rabotnikov-dlya-proizvodstva-oruzhiya-a133353"
+    },
+    {
+     "title": "Большинство предприятий станут банкротами: глава Ростеха предупредил об угрозе коллапса российской промышленности",
+     "url": "https://ru.themoscowtimes.com/2024/10/23/bolshinstvo-predpriyatii-stanut-bankrotami-glava-rosteha-predupredil-obugroze-kollapsa-rossiiskoi-promishlennosti-a145698"
+    },
+    {
+     "title": "China Supplied 76% of Russia's Battlefield Goods in 2023 – KSE Institute",
+     "url": "https://institute.kse.ua/news/china-supplied-76-of-russia-s-battlefield-goods-in-2023-kse-institute-report/"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "W lipcu 2023 r. braki kadr (rekordowo niskie bezrobocie, mobilizacja i emigracja) oraz skutki sankcji technologicznych były powszechnie znane. Mało kto spodziewał się, że znikną w ciągu półtora roku.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Manturow poinformował, że zakładom zbrojeniowym brakuje 160 tys. pracowników, choć przyjęły już 520 tys.",
+      "data": "2024-06-07",
+      "url": "https://ru.themoscowtimes.com/2024/06/07/v-pravitelstve-zayavili-o-nehvatke-160-tisyach-rabotnikov-dlya-proizvodstva-oruzhiya-a133353",
+      "title": "В правительстве заявили о нехватке 160 тысяч работников для производства оружия"
+     },
+     {
+      "fakt": "Czemiezow: przy rekordowej stopie 19% odsetki pochłaniają zysk z kontraktów, a większości przedsiębiorstw grozi bankructwo.",
+      "data": "2024-10-23",
+      "url": "https://ru.themoscowtimes.com/2024/10/23/bolshinstvo-predpriyatii-stanut-bankrotami-glava-rosteha-predupredil-obugroze-kollapsa-rossiiskoi-promishlennosti-a145698",
+      "title": "Большинство предприятий станут банкротами: глава Ростеха предупредил об угрозе коллапса российской промышленности"
+     },
+     {
+      "fakt": "W 2023 r. Chiny i Hongkong dostarczyły 76% wartości importowanych przez Rosję towarów o znaczeniu wojskowym (2022: 68%).",
+      "data": "2023",
+      "url": "https://institute.kse.ua/news/china-supplied-76-of-russia-s-battlefield-goods-in-2023-kse-institute-report/",
+      "title": "China Supplied 76% of Russia's Battlefield Goods in 2023 – KSE Institute"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał trudności m.in. z zapaścią gospodarki i rosnącą zależnością od Chin; zależność od Chin się potwierdziła, ale wydatki Rosji i produkcja wojenna rosły, a zapowiadanej zapaści w tym czasie nie widać w przytoczonych danych budżetowych."
+    }
+   }
+  },
+  "pawel-jezowski-r1-zapasc-i-uzaleznienie-od-chin": {
+   "person": "pawel-jezowski",
+   "thesis": "Zapaść gospodarcza Rosji i jej uzależnienie od Chin w latach 2023–2024 się pogłębią, co utrudni produkcję.",
+   "outcome": "chybiona",
+   "outcomeNote": "Zapaść nie nastąpiła: PKB Rosji wzrósł o 4,1% w 2023 r. i o ponad 4% w 2024 r., a produkcja w branżach zbrojeniowych mocno rosła. Sprawdziła się tylko część o Chinach, bo handel z nimi osiągnął rekord 240,1 mld USD w 2023 r. i 244,8 mld USD w 2024 r.",
+   "outcomeDate": "2024",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Interfax: Rosstat GDP estimates",
+     "url": "https://interfax.com/newsroom/top-stories/109666/"
+    },
+    {
+     "title": "Рост промпроизводства в России в 2023 году составил 3,5%",
+     "url": "https://www.interfax.ru/business/943933"
+    },
+    {
+     "title": "China-Russia Trade Hit Record High in 2024",
+     "url": "https://www.themoscowtimes.com/2025/01/13/china-russia-trade-hit-record-high-in-2024-a87590"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "W połowie 2023 r. prognozy międzynarodowych instytucji i rosyjskiego banku centralnego zakładały niewielki wzrost PKB w 2023 i 2024 r., a nie zapaść. Dalsze zbliżenie gospodarcze z Chinami uważano natomiast za niemal pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "PKB Rosji za 2023 r. zrewidowano w górę z 3,6% do 4,1%, a pierwszy szacunek za 2024 r. to 4,1%.",
+      "data": "2025-02-07",
+      "url": "https://interfax.com/newsroom/top-stories/109666/",
+      "title": "Interfax: Rosstat GDP estimates"
+     },
+     {
+      "fakt": "Produkcja przemysłowa w 2023 r. wzrosła o 3,5%, a przetwórstwo o 7,5%.",
+      "data": "2024",
+      "url": "https://www.interfax.ru/business/943933",
+      "title": "Рост промпроизводства в России в 2023 году составил 3,5%"
+     },
+     {
+      "fakt": "Handel chińsko-rosyjski wyniósł 240,1 mld USD w 2023 r. (wzrost o 26,3%) i 244,8 mld USD w 2024 r.",
+      "data": "2025-01-13",
+      "url": "https://www.themoscowtimes.com/2025/01/13/china-russia-trade-hit-record-high-in-2024-a87590",
+      "title": "China-Russia Trade Hit Record High in 2024"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Braki kadr i technologii oraz rosnąca rola Chin były realne, ale w latach 2023–2024 nie wywołały zapaści."
+    }
+   }
+  },
+  "pawel-jezowski-r1-kosztowny-powrot-do-produkcji-cywilnej": {
+   "person": "pawel-jezowski",
+   "thesis": "Gdy nastaną czasy pokoju, ponowne przestawienie rosyjskich firm na produkcję cywilną będzie niezwykle kosztowne i często skończy się ich bankructwem.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Prognoza dotyczy tego, co stanie się po nastaniu pokoju. Na 30 grudnia 2026 r. wojna nadal trwa: obowiązują tylko krótkie świąteczne rozejmy, a rozmowy pokojowe nie przyniosły przełomu.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
+     "url": "https://www.regionalmedianews.com/world/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na 30 grudnia 2026 r. walki trwają; rozmowy w Abu Zabi z listopada nie przyniosły przełomu, a obowiązuje jedynie krótki świąteczny rozejm.",
+      "data": "2026-12-30",
+      "url": "https://www.regionalmedianews.com/world/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says/",
+      "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pawel-jezowski-r1-spadek-pkb-po-gospodarce-wojennej": {
+   "person": "pawel-jezowski",
+   "thesis": "Po przestawieniu gospodarki z produkcji wojennej na cywilną w czasach pokoju wzrost gospodarczy Rosji spadnie do dwucyfrowych wartości ujemnych, a ubogie społeczeństwo jeszcze bardziej zubożeje.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiadany spadek miał nastąpić po powrocie Rosji do gospodarki czasu pokoju. Na 30 grudnia 2026 r. wojna nadal trwa i nie zawarto porozumienia pokojowego, więc ten moment jeszcze nie nadszedł.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
+     "url": "https://www.regionalmedianews.com/world/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na 30 grudnia 2026 r. walki trwają, a kolejna runda rozmów pokojowych jest dopiero zapowiadana na styczeń.",
+      "data": "2026-12-30",
+      "url": "https://www.regionalmedianews.com/world/us-working-on-new-round-of-russia-ukraine-peace-talks-in-january-kremlin-says/",
+      "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pawel-jezowski-r1-wydobycie-gazu-spadek-30-procent": {
+   "person": "pawel-jezowski",
+   "thesis": "Wydobycie gazu w Rosji spadnie w 2023 r. o ponad 30%.",
+   "outcome": "chybiona",
+   "outcomeNote": "Wydobycie gazu w Rosji spadło w 2023 r. o 5,5%, z 673,8 do 636,7 mld m³. Nawet w samym Gazpromie spadek wyniósł około 13% (z 412,9 do 359 mld m³).",
+   "outcomeDate": "2024",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russia produces 636.7 bcm of gas in 2023, less than forecast due to warm Nov",
+     "url": "https://interfax.com/newsroom/top-stories/98753/"
+    },
+    {
+     "title": "Russia's Gazprom reduced gas production to all-time annual low in 2023",
+     "url": "https://www.naturalgasworld.com/russias-gazprom-reduced-gas-production-to-all-time-annual-low-in-2023-111580"
+    }
+   ],
+   "prior": 0.03,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2022 r. po utracie większości eksportu rurociągowego do Europy oczekiwano dalszego spadku wydobycia w 2023 r., ale o kilka do kilkunastu procent. Duży rynek krajowy sprawiał, że spadek całkowity o ponad 30% w rok był bardzo mało prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja wydobyła w 2023 r. 636,7 mld m³ gazu, o 5,5% mniej niż w 2022 r. (673,8 mld m³).",
+      "data": "2024",
+      "url": "https://interfax.com/newsroom/top-stories/98753/",
+      "title": "Russia produces 636.7 bcm of gas in 2023, less than forecast due to warm Nov"
+     },
+     {
+      "fakt": "Wydobycie Gazpromu spadło w 2023 r. o około 13%, z 412,94 do 359 mld m³.",
+      "data": "2023",
+      "url": "https://www.naturalgasworld.com/russias-gazprom-reduced-gas-production-to-all-time-annual-low-in-2023-111580",
+      "title": "Russia's Gazprom reduced gas production to all-time annual low in 2023"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał spadek z kłopotami Gazpromu po utracie dostaw do Europy; Gazprom rzeczywiście zanotował rekordowo niskie wydobycie, ale skala spadku, zwłaszcza w całym kraju, była dużo mniejsza."
+    }
+   }
+  },
+  "pawel-jezowski-r1-brak-zakazu-eksportu-ropy-rurociagami": {
+   "person": "pawel-jezowski",
+   "thesis": "Rosja nie zakaże eksportu ropy rurociągami do Europy Zachodniej.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosja nie wprowadziła takiego zakazu; ropa rurociągiem Przyjaźń nadal płynęła na Węgry i Słowację, a import do Niemiec i Polski ograniczały głównie same te państwa. Były wstrzymania punktowe: dostaw do Polski w lutym 2023 r. i tranzytu kazachskiej ropy do Niemiec od maja 2026 r., ale nie był to ogólny zakaz.",
+   "outcomeDate": "2023",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russia halts pipeline oil supplies to Poland, refiner PKN Orlen says",
+     "url": "https://www.aljazeera.com/news/2023/2/25/russia-halts-pipeline-oil-supplies-to-poland-refiner-pkn-orlen"
+    },
+    {
+     "title": "Russia says will halt oil flow to Germany via Druzhba pipeline",
+     "url": "https://www.aljazeera.com/economy/2026/4/22/russia-says-will-halt-oil-flow-to-germany-via-druzhba-pipeline"
+    },
+    {
+     "title": "U.S. Extends Guidance on Hungary’s Russian Oil Imports Until March 2027",
+     "url": "https://bbj.hu/economy/energy/energy-trade/u-s-extends-guidance-on-hungarys-russian-oil-imports-until-march-2027/"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2022 r. wchodził pułap cenowy i Rosja szykowała dekret zakazujący sprzedaży na jego warunkach; całkowite odcięcie rurociągowych odbiorców w Europie uważano za mało prawdopodobne, bo Rosja potrzebowała dochodów z ropy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "25 lutego 2023 r. Rosja wstrzymała pozostałe dostawy ropy rurociągiem Przyjaźń do Polski (około 10% surowca Orlenu).",
+      "data": "2023-02-25",
+      "url": "https://www.aljazeera.com/news/2023/2/25/russia-halts-pipeline-oil-supplies-to-poland-refiner-pkn-orlen",
+      "title": "Russia halts pipeline oil supplies to Poland, refiner PKN Orlen says"
+     },
+     {
+      "fakt": "Rosja zapowiedziała wstrzymanie od 1 maja 2026 r. tranzytu kazachskiej (nie rosyjskiej) ropy do Niemiec, powołując się na względy techniczne.",
+      "data": "2026-04-22",
+      "url": "https://www.aljazeera.com/economy/2026/4/22/russia-says-will-halt-oil-flow-to-germany-via-druzhba-pipeline",
+      "title": "Russia says will halt oil flow to Germany via Druzhba pipeline"
+     },
+     {
+      "fakt": "USA przedłużyły do 19 marca 2027 r. zgodę na import przez węgierski MOL rosyjskiej ropy rurociągiem Przyjaźń.",
+      "data": "2026",
+      "url": "https://bbj.hu/economy/energy/energy-trade/u-s-extends-guidance-on-hungarys-russian-oil-imports-until-march-2027/",
+      "title": "U.S. Extends Guidance on Hungary’s Russian Oil Imports Until March 2027"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał taki zakaz za ruch nieopłacalny; Rosja rzeczywiście nadal sprzedawała ropę rurociągiem tym odbiorcom, którzy chcieli ją kupować."
+    }
+   }
+  },
+  "pawel-jezowski-r1-dekret-o-limicie-cenowym-bez-skutkow": {
+   "person": "pawel-jezowski",
+   "thesis": "Dekret Putina w odpowiedzi na limit cenowy na ropę nie przyniesie żadnych praktycznych skutków poza medialnymi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Dekret z 27 grudnia 2022 r. zakazał od 1 lutego 2023 r. sprzedaży ropy na kontraktach przewidujących limit cenowy, z możliwością wyjątków. Rosja nadal sprzedawała ropę, a całkowity eksport ropy i paliw w marcu 2023 r. sięgnął 8,1 mln baryłek dziennie, najwięcej od niemal trzech lat. Nie widać, by zakaz realnie zmienił przepływy lub rynek.",
+   "outcomeDate": "2023",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russia Enacts Oil Sale Ban on Price Cap Compliant Countries",
+     "url": "https://www.themoscowtimes.com/2023/02/01/russia-enacts-oil-sale-ban-on-price-cap-compliant-countries-a80105"
+    },
+    {
+     "title": "Russian Oil Exports Hit Near 3-Year High in March Despite Revenue Drop",
+     "url": "https://www.themoscowtimes.com/2023/04/14/russian-oil-exports-hit-near-3-year-high-in-march-despite-revenue-drop-a80828"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec grudnia 2022 r. dekret był zapowiadany od tygodni, a oczekiwano głównie gestu politycznego z furtkami dla wyjątków, bo Rosja potrzebowała dochodów z eksportu i sprzedawała głównie do państw nieuczestniczących w limicie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od 1 lutego 2023 r. obowiązywał zakaz sprzedaży ropy nabywcom, których kontrakty bezpośrednio lub pośrednio przewidują mechanizm limitu cenowego; możliwe były wyjątki decyzją Putina.",
+      "data": "2023-02-01",
+      "url": "https://www.themoscowtimes.com/2023/02/01/russia-enacts-oil-sale-ban-on-price-cap-compliant-countries-a80105",
+      "title": "Russia Enacts Oil Sale Ban on Price Cap Compliant Countries"
+     },
+     {
+      "fakt": "Według MAE eksport ropy i paliw z Rosji w marcu 2023 r. wzrósł o 600 tys. baryłek dziennie, do 8,1 mln, najwyższego poziomu od niemal trzech lat.",
+      "data": "2023-04-14",
+      "url": "https://www.themoscowtimes.com/2023/04/14/russian-oil-exports-hit-near-3-year-high-in-march-despite-revenue-drop-a80828",
+      "title": "Russian Oil Exports Hit Near 3-Year High in March Despite Revenue Drop"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pawel-jezowski-r1-urals-bez-wzrostu-przed-marcem": {
+   "person": "pawel-jezowski",
+   "thesis": "Cena rosyjskiej ropy Urals nie wzrośnie przed kontraktami marcowymi 2023 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Średnia cena Urals wyniosła 50,47 USD za baryłkę w grudniu 2022 r., 49,48 USD w styczniu, 49,56 USD w lutym i 47,85 USD w marcu 2023 r. Wyraźne odbicie, do ok. 58,6 USD, przyszło dopiero w kwietniu.",
+   "outcomeDate": "2023-03",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Urals crude averages at $49.48/bbl in Jan, spread widens vs. Dec but growth slows by end-Jan - MinFin",
+     "url": "https://interfax.com/newsroom/top-stories/87504/"
+    },
+    {
+     "title": "Russian Urals crude price $47.85 in March, says finance ministry",
+     "url": "https://www.kitco.com/news/off-the-wire/2023-04-03/update-1-russian-urals-crude-price-4785-march-says-finance-ministry"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec grudnia 2022 r., po wejściu embarga i limitu, Urals był sprzedawany z dużym dyskontem, często poniżej 50 USD. Krótkoterminowego odbicia raczej nie oczekiwano, choć ceny ropy są z natury zmienne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Średnia cena Urals: 50,47 USD w grudniu 2022 r. i 49,48 USD w styczniu 2023 r.",
+      "data": "2023-02-01",
+      "url": "https://interfax.com/newsroom/top-stories/87504/",
+      "title": "Urals crude averages at $49.48/bbl in Jan, spread widens vs. Dec but growth slows by end-Jan - MinFin"
+     },
+     {
+      "fakt": "Średnia cena Urals: 49,56 USD w lutym i 47,85 USD w marcu 2023 r. według rosyjskiego ministerstwa finansów.",
+      "data": "2023-04-03",
+      "url": "https://www.kitco.com/news/off-the-wire/2023-04-03/update-1-russian-urals-crude-price-4785-march-says-finance-ministry",
+      "title": "Russian Urals crude price $47.85 in March, says finance ministry"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na rabaty i limit cenowy; duży dyskont rzeczywiście trzymał cenę nisko, ale limit nie zablokował późniejszych wzrostów w 2023 r."
+    }
+   }
+  },
+  "pawel-jezowski-r1-nagly-spadek-wplywow-z-ropy": {
+   "person": "pawel-jezowski",
+   "thesis": "Wpływy rosyjskiego budżetu z ropy spadną nagle i drastycznie wskutek jednoczesnego spadku wolumenu i ceny.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W styczniu 2023 r. podatek od wydobycia ropy przyniósł 364,1 mld rubli, o 42,6% mniej niż rok wcześniej i o ok. 23% mniej niż w grudniu 2022 r. Cło eksportowe na ropę spadło o 53,8% rok do roku, a całe dochody z ropy i gazu o 46,4%. Od drugiej połowy 2023 r. dochody się odbudowały.",
+   "outcomeDate": "2023-02-03",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "TABLE-Russian budget income from oil and gas revenues in January 2023",
+     "url": "https://www.kitco.com/news/off-the-wire/2023-02-03/table-russian-budget-income-oil-and-gas-revenues-january-2023"
+    },
+    {
+     "title": "Russian Oil Exports Hit Near 3-Year High in March Despite Revenue Drop",
+     "url": "https://www.themoscowtimes.com/2023/04/14/russian-oil-exports-hit-near-3-year-high-in-march-despite-revenue-drop-a80828"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2022 r. właśnie weszły w życie unijne embargo na ropę i limit cenowy, a Urals mocno potaniał. Spodziewano się spadku dochodów Rosji, choć spierano się o jego skalę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Styczeń 2023: podatek od wydobycia ropy 364,1 mld rubli (-42,6% r/r; grudzień 2022: 474,8 mld), cło na ropę 24,4 mld (-53,8%), dochody z ropy i gazu 425,5 mld (-46,4%).",
+      "data": "2023-02-03",
+      "url": "https://www.kitco.com/news/off-the-wire/2023-02-03/table-russian-budget-income-oil-and-gas-revenues-january-2023",
+      "title": "TABLE-Russian budget income from oil and gas revenues in January 2023"
+     },
+     {
+      "fakt": "Według MAE dochody z eksportu ropy i paliw w marcu 2023 r. były o 43% niższe niż rok wcześniej.",
+      "data": "2023-04-14",
+      "url": "https://www.themoscowtimes.com/2023/04/14/russian-oil-exports-hit-near-3-year-high-in-march-despite-revenue-drop-a80828",
+      "title": "Russian Oil Exports Hit Near 3-Year High in March Despite Revenue Drop"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Spadek ceny Urals rzeczywiście uderzył w dochody, ale zapowiadany spadek wolumenu eksportu się nie utrzymał – w marcu eksport był najwyższy od niemal trzech lat."
+    }
+   }
+  },
+  "pawel-jezowski-r1-zimowa-ofensywa-opozniona-i-skompromitowana": {
+   "person": "pawel-jezowski",
+   "thesis": "Rosyjska zimowa ofensywa ruszy z opóźnieniem (koniec stycznia lub początek lutego), osłabionymi siłami, i skończy się kompromitacją.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Rosyjskie natarcia nasiliły się od końca stycznia 2023 r. Szturm na Wuhłedar (24 stycznia – 15 lutego) załamał się z ciężkimi stratami, a w połowie marca ofensywa traciła impet, z ograniczonymi postępami głównie pod Bachmutem. Celów w Donbasie nie osiągnięto.",
+   "outcomeDate": "2023-03",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Battle of Vuhledar – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Vuhledar"
+    },
+    {
+     "title": "Wagner advance in Bakhmut as Russian offensive appears to weaken",
+     "url": "https://www.aljazeera.com/news/2023/3/17/wagner-advance-in-bakhmut-as-russian-offensive-appears-to-weaken"
+    }
+   ],
+   "prior": 0.6,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2022 r. władze Ukrainy i zachodni analitycy spodziewali się dużej rosyjskiej ofensywy zimą z udziałem zmobilizowanych. Wielu wątpiło w jej powodzenie, ale niektórzy ostrzegali przed poważnym zagrożeniem, także dla Kijowa.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Główny rosyjski szturm na Wuhłedar od 24 stycznia do 15 lutego 2023 r. się nie powiódł; Rosjanie ponieśli ciężkie straty w ludziach i sprzęcie i nie zdobyli miasta.",
+      "data": "2023-02-15",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Vuhledar",
+      "title": "Battle of Vuhledar – Wikipedia"
+     },
+     {
+      "fakt": "W połowie marca 2023 r. liczba rosyjskich ataków wyraźnie spadła, a brytyjski resort obrony wskazywał Bachmut jako jedyny niedawny sukces taktyczny.",
+      "data": "2023-03-17",
+      "url": "https://www.aljazeera.com/news/2023/3/17/wagner-advance-in-bakhmut-as-russian-offensive-appears-to-weaken",
+      "title": "Wagner advance in Bakhmut as Russian offensive appears to weaken"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazywał na błoto, choroby i osłabione siły; słabe wyszkolenie zmobilizowanych się potwierdziło, ale o porażce decydowały też błędy taktyczne i ukraińska obrona."
+    }
+   }
+  },
+  "pawel-jezowski-r1-styczniowa-ofensywa-ugrzeznie-w-blocie": {
+   "person": "pawel-jezowski",
+   "thesis": "Jeśli Rosjanie rozpoczną ofensywę na początku stycznia 2023 r., to ich czołgi i wozy bojowe ugrzęzną w błocie z powodu zbyt ciepłej pogody.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Warunkiem było rozpoczęcie ofensywy na początku stycznia 2023 r. Kolejna duża rosyjska ofensywa, w obwodzie ługańskim, ruszyła dopiero na początku lutego, więc nie dało się sprawdzić, czy styczniowe natarcie utknęłoby w błocie.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russians advance on Luhansk Oblast, but Ukrainian Armed Forces prevent them from securing significant gains – ISW",
+     "url": "https://www.pravda.com.ua/eng/news/2023/02/9/7388564/"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według oceny ISW z 8 lutego 2023 r. siły rosyjskie rozpoczęły kolejną dużą ofensywę w obwodzie ługańskim; tempo działań wyraźnie wzrosło w poprzedzającym tygodniu.",
+      "data": "2023-02-09",
+      "url": "https://www.pravda.com.ua/eng/news/2023/02/9/7388564/",
+      "title": "Russians advance on Luhansk Oblast, but Ukrainian Armed Forces prevent them from securing significant gains – ISW"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pawel-jezowski-r1-ofensywa-oslabionymi-silami-styczen-luty": {
+   "person": "pawel-jezowski",
+   "thesis": "Rosja rozpocznie ofensywę osłabionymi siłami z końcem stycznia lub na początku lutego 2023 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Pod koniec stycznia 2023 r. Rosjanie zaatakowali pod Wuhłedarem, a około 8 lutego ruszyła ofensywa w obwodzie ługańskim. Nie miała rezerw na poważne rozszerzenie i przyniosła niewielkie postępy.",
+   "outcomeDate": "2023-02-08",
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "RFE/RL: Russia's new offensive is under way",
+     "url": "https://www.rferl.org/a/32266536.html"
+    },
+    {
+     "title": "ISW: Russia likely lacking reserves to mount offensive in Ukraine's Luhansk region",
+     "url": "https://novayagazeta.eu/articles/2023/02/20/isw-russia-likely-lacking-reserves-to-mount-offensive-in-ukraines-luhansk-region-en-news"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2022 r. ukraińscy dowódcy, w tym gen. Załużny, publicznie ostrzegali przed nową rosyjską ofensywą na początku 2023 r., najpewniej między styczniem a marcem.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "8 lutego 2023 r. ISW ocenił, że Rosjanie rozpoczęli kolejną dużą ofensywę w obwodzie ługańskim; walki trwały m.in. pod Kreminną, Bachmutem i Wuhłedarem.",
+      "data": "2023-02-11",
+      "url": "https://www.rferl.org/a/32266536.html",
+      "title": "RFE/RL: Russia's new offensive is under way"
+     },
+     {
+      "fakt": "Według ISW Rosji brakowało rezerw, by wyraźnie rozszerzyć ofensywę zimową, a dywizje pod Ługańskiem poczyniły niewielkie postępy.",
+      "data": "2023-02-20",
+      "url": "https://novayagazeta.eu/articles/2023/02/20/isw-russia-likely-lacking-reserves-to-mount-offensive-in-ukraines-luhansk-region-en-news",
+      "title": "ISW: Russia likely lacking reserves to mount offensive in Ukraine's Luhansk region"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pawel-jezowski-r1-proba-zdobycia-kijowa-i-odciecia-dostaw": {
+   "person": "pawel-jezowski",
+   "thesis": "Rosja podejmie próbę zdobycia Kijowa i odcięcia Ukrainy od dostaw z Polski.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "W ofensywie zimowo-wiosennej 2023 r. Rosja atakowała w Donbasie (Bachmut, Wuhłedar, Awdijiwka) i na linii Kupiańsk–Kreminna, nie ruszyła na Kijów ani z Białorusi. Także pod koniec 2026 r. jej natarcia lądowe toczą się na wschodzie i południu, a Kijów jest atakowany z powietrza.",
+   "outcomeDate": null,
+   "domain": "rosja-ukraina",
+   "evidence": [
+    {
+     "title": "Russian winter offensive in Ukraine (2022–2023)",
+     "url": "https://en.wikipedia.org/wiki/Russian_winter_offensive_in_Ukraine_(2022%E2%80%932023)"
+    },
+    {
+     "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning"
+    }
+   ],
+   "prior": 0.1,
+   "priorConfidence": "srednia",
+   "priorContext": "W grudniu 2022 r. ukraińskie dowództwo ostrzegało przed nową ofensywą, być może także na Kijów z Białorusi. ISW i wielu analityków uważało jednak taki atak za mało prawdopodobny ze względu na brak sił.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ofensywa rosyjska z początku 2023 r. skupiła się na obwodzie donieckim i linii Kupiańsk–Swatowe–Kreminna; z terytorium Białorusi od 2022 r. ataku lądowego nie było.",
+      "data": "2023",
+      "url": "https://en.wikipedia.org/wiki/Russian_winter_offensive_in_Ukraine_(2022%E2%80%932023)",
+      "title": "Russian winter offensive in Ukraine (2022–2023)"
+     },
+     {
+      "fakt": "W grudniu 2026 r. Rosja prowadziła duży atak zmechanizowany w obwodzie zaporoskim; nacisk na Kijów miał formę uderzeń powietrznych.",
+      "data": "2026-12-25",
+      "url": "https://www.aljazeera.com/amp/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning",
+      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pawel-jezowski-r1-import-rownolegly-nizszy-w-2023": {
+   "person": "pawel-jezowski",
+   "thesis": "Import równoległy do Rosji będzie w 2023 r. jeszcze niższy niż w 2022 r.",
+   "outcome": "chybiona",
+   "outcomeNote": "Służba celna Rosji oceniała import równoległy od maja do grudnia 2022 r. na ponad 20 mld dolarów, a wicepremier Biełousow w grudniu 2023 r. mówił o ponad 70 mld dolarów łącznie za dwa lata. Oznacza to, że w 2023 r. był on wyraźnie wyższy niż w 2022 r., około 40–50 mld dolarów.",
+   "outcomeDate": "2023-12-21",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Customs boss reveals how many goods Russia brought in via parallel import mechanism",
+     "url": "https://tass.com/economy/1552609"
+    },
+    {
+     "title": "Белоусов оценил объем параллельного российского импорта за два года",
+     "url": "https://1prime.ru/20231221/842638224.html"
+    },
+    {
+     "title": "The route has been set up: parallel imports may be extended to 2026",
+     "url": "https://en.iz.ru/en/1909616/lubov-lezneva/route-has-been-set-parallel-imports-may-be-extended-2026"
+    }
+   ],
+   "prior": 0.25,
+   "priorConfidence": "srednia",
+   "priorContext": "Na początku 2023 r. mechanizm działał dopiero od maja 2022 r. i się rozkręcał, a rząd przedłużył go na cały 2023 r.; pełny rok dawał raczej wyższą wartość niż niepełny 2022 r.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od początku maja do 19 grudnia 2022 r. w ramach importu równoległego wwieziono towary za ponad 20 mld dolarów (szef służby celnej Bułavin).",
+      "data": "2022-12-19",
+      "url": "https://tass.com/economy/1552609",
+      "title": "Customs boss reveals how many goods Russia brought in via parallel import mechanism"
+     },
+     {
+      "fakt": "Wicepremier Biełousow ocenił import równoległy za dwa lata na ponad 70 mld dolarów.",
+      "data": "2023-12-21",
+      "url": "https://1prime.ru/20231221/842638224.html",
+      "title": "Белоусов оценил объем параллельного российского импорта за два года"
+     },
+     {
+      "fakt": "Według eksperta rosyjskiej akademii handlu zagranicznego import równoległy w 2023 r. przekroczył 40 mld dolarów.",
+      "data": "2025",
+      "url": "https://en.iz.ru/en/1909616/lubov-lezneva/route-has-been-set-parallel-imports-may-be-extended-2026",
+      "title": "The route has been set up: parallel imports may be extended to 2026"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor zakładał, że załamanie konsumpcji po mobilizacji i recesja zmniejszą import, tymczasem konsumpcja i import w 2023 r. odbiły, a kanały pośrednie się rozwinęły."
+    }
+   }
+  },
+  "pawel-jezowski-r1-import-z-azji-ponad-polowa": {
+   "person": "pawel-jezowski",
+   "thesis": "W 2023 r. import Rosji z krajów azjatyckich, głównie z Chin, wzrośnie i przekroczy 50% całego importu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Według rosyjskiej służby celnej import z Azji wzrósł w 2023 r. o 29,2% do 187,5 mld dol. z 285,1 mld dol. ogółem, czyli do około 66%. Same Chiny miały jednak według BOFIT około 40% rosyjskiego importu, więc próg 50% przekroczyła cała Azja, a nie Chiny osobno.",
+   "outcomeDate": "2023",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Экспорт из РФ снизился в 23г на 28%, поставки в Азию выросли на 5,6%, а ее доля до 72%",
+     "url": "https://ru.themoscowtimes.com/2024/02/12/eksport-iz-rf-snizilsya-v-23g-na-28-postavki-v-aziyu-vyrosli-na-56-a-ee-dolya-do-72-a121356"
+    },
+    {
+     "title": "BOFIT Weekly Review 20/2024",
+     "url": "https://www.bofit.fi/en/monitoring/weekly/2024/vw202420_3"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2023 r. import z Chin szybko rósł i zastępował dostawy z Europy, więc dalszy wzrost udziału Azji był oczekiwany. Rosja ograniczała publikację danych celnych, a szacunki udziałów różniły się.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Import Rosji w 2023 r. wyniósł 285,1 mld dol. (+11,7%), w tym z Azji 187,5 mld dol. (+29,2%).",
+      "data": "2024-02-12",
+      "url": "https://ru.themoscowtimes.com/2024/02/12/eksport-iz-rf-snizilsya-v-23g-na-28-postavki-v-aziyu-vyrosli-na-56-a-ee-dolya-do-72-a121356",
+      "title": "Экспорт из РФ снизился в 23г на 28%, поставки в Азию выросли на 5,6%, а ее доля до 72%"
+     },
+     {
+      "fakt": "Udział Chin (z Hongkongiem) w imporcie Rosji w 2023 r. wyniósł około 40%.",
+      "data": "2024",
+      "url": "https://www.bofit.fi/en/monitoring/weekly/2024/vw202420_3",
+      "title": "BOFIT Weekly Review 20/2024"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pawel-jezowski-r1-wyjscie-zachodnich-firm-serwisowych-z-pol": {
+   "person": "pawel-jezowski",
+   "thesis": "Pozostałe zachodnie koncerny serwisowe na pewno zakończą działalność na rosyjskich polach naftowych.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Do końca 2026 r., prawie cztery lata po prognozie, Weatherford nadal działa w Rosji: w II kwartale 2026 r. kraj ten dawał mu niemal 10% przychodów. SLB również nie ogłosiło wyjścia i mimo zaostrzania sankcji deklarowało, że zostaje.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Weatherford International plc – Form 10-Q za II kwartał 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001603923/000160392326000085/wfrd-20260630.htm"
+    },
+    {
+     "title": "U.S. Oilfield Services Company Weatherford Expands Russia Operations Despite Sanctions",
+     "url": "https://www.themoscowtimes.com/2025/08/21/us-oilfield-services-company-weatherford-expands-russia-operations-despite-sanctions-a90317"
+    },
+    {
+     "title": "#LeaveRussia: Schlumberger (SLB)",
+     "url": "https://leave-russia.org/schlumberger"
+    }
+   ],
+   "prior": 0.2,
+   "priorConfidence": "srednia",
+   "priorContext": "W marcu 2023 r. Halliburton i Baker Hughes sprzedały już rosyjskie biznesy, a SLB i Weatherford ograniczyły nowe inwestycje, lecz nie zapowiadały wyjścia. Pełne wycofanie wszystkich pozostałych firm nie było oczekiwane jako pewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja odpowiadała za niemal 10% przychodów Weatherford w II kwartale 2026 r. i 9% w I półroczu 2026 r.",
+      "data": "2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001603923/000160392326000085/wfrd-20260630.htm",
+      "title": "Weatherford International plc – Form 10-Q za II kwartał 2026"
+     },
+     {
+      "fakt": "W sierpniu 2025 r. Weatherford rozszerzał działalność w Rosji, a SLB nadal tam działało i od końca lutego 2025 r. opublikowało 382 ogłoszenia o pracy.",
+      "data": "2025-08-21",
+      "url": "https://www.themoscowtimes.com/2025/08/21/us-oilfield-services-company-weatherford-expands-russia-operations-despite-sanctions-a90317",
+      "title": "U.S. Oilfield Services Company Weatherford Expands Russia Operations Despite Sanctions"
+     },
+     {
+      "fakt": "SLB deklarowało brak planów zakończenia działalności w Rosji; w styczniu 2025 r. media opisywały, że opiera się naciskom, by wyjść.",
+      "data": "2025",
+      "url": "https://leave-russia.org/schlumberger",
+      "title": "#LeaveRussia: Schlumberger (SLB)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor wiązał wyjście firm z zaostrzaniem sankcji, a mimo ich zaostrzenia SLB i Weatherford pozostały w Rosji."
+    }
+   }
+  },
+  "pawel-jezowski-r1-wieloletni-niedobor-pracownikow-w-rosji": {
+   "person": "pawel-jezowski",
+   "thesis": "W Rosji będzie brakować pracowników jeszcze przez wiele lat.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Po trzech latach bezrobocie pozostaje rekordowo niskie (2,2% we wrześniu 2026 r.), a przemysł, budownictwo, handel i logistyka nadal zgłaszają braki. Napięcie jednak słabnie: liczba ofert pracy spada od 24 miesięcy, a w wielu zawodach biurowych jest nadmiar kandydatów. „Wiele lat” jeszcze nie minęło.",
+   "outcomeDate": null,
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "В правительстве заявили о нехватке 160 тысяч работников для производства оружия",
+     "url": "https://ru.themoscowtimes.com/2024/06/07/v-pravitelstve-zayavili-o-nehvatke-160-tisyach-rabotnikov-dlya-proizvodstva-oruzhiya-a133353"
+    },
+    {
+     "title": "Почему при рекордно низкой безработице россиянам сложно найти работу – Российская газета",
+     "url": "https://rg.ru/2026/09/28/pochemu-pri-rekordno-nizkoj-bezrabotice-rossiianam-slozhno-najti-rabotu.html"
+    },
+    {
+     "title": "Рынок труда в России: вакансии падают 24 месяца подряд",
+     "url": "https://digirpt.com/2026/12/04/rynok-truda-rossii-noyabr-2026-indeks-hh/"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "srednia",
+   "priorContext": "W październiku 2023 r. bezrobocie było rekordowo niskie, a bank centralny i ekonomiści wskazywali na demografię, mobilizację i emigrację jako trwałe źródła braków.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Zakładom zbrojeniowym brakowało 160 tys. pracowników.",
+      "data": "2024-06-07",
+      "url": "https://ru.themoscowtimes.com/2024/06/07/v-pravitelstve-zayavili-o-nehvatke-160-tisyach-rabotnikov-dlya-proizvodstva-oruzhiya-a133353",
+      "title": "В правительстве заявили о нехватке 160 тысяч работников для производства оружия"
+     },
+     {
+      "fakt": "Bezrobocie we wrześniu 2026 r. utrzymało się na rekordowo niskim poziomie 2,1–2,2%; braki są w handlu, przemyśle, budownictwie i logistyce.",
+      "data": "2026-09-28",
+      "url": "https://rg.ru/2026/09/28/pochemu-pri-rekordno-nizkoj-bezrabotice-rossiianam-slozhno-najti-rabotu.html",
+      "title": "Почему при рекордно низкой безработице россиянам сложно найти работу – Российская газета"
+     },
+     {
+      "fakt": "W listopadzie 2026 r. indeks hh.ru wzrósł do 9,6 (rynek pracodawcy), a liczba ofert spada od 24 miesięcy; w przemyśle i budownictwie popyt pozostaje stabilny.",
+      "data": "2026-12-04",
+      "url": "https://digirpt.com/2026/12/04/rynok-truda-rossii-noyabr-2026-indeks-hh/",
+      "title": "Рынок труда в России: вакансии падают 24 месяца подряд"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pawel-jezowski-r1-deficyt-w-handlu-z-chinami": {
+   "person": "pawel-jezowski",
+   "thesis": "Pod koniec II kwartału 2023 r. Rosja będzie miała deficyt w handlu z Chinami.",
+   "outcome": "chybiona",
+   "outcomeNote": "W czerwcu 2023 r. Chiny kupiły z Rosji towary za 11,28 mld dol., a sprzedały jej za 9,55 mld dol., więc Rosja miała nadwyżkę około 1,7 mld dol. W całym pierwszym półroczu Rosja również była na plusie: 429,68 mld juanów eksportu wobec 361,75 mld juanów importu.",
+   "outcomeDate": "2023-07-13",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "China-Russia Trade at Highest Since Start of Ukraine War – VOA",
+     "url": "https://www.voanews.com/a/china-russia-trade-at-its-highest-since-start-of-ukraine-war-/7178903.html"
+    },
+    {
+     "title": "China-Russia trade surges 50.9% in H1 – Global Times",
+     "url": "https://globaltimes.cn/page/202307/1294367.shtml"
+    }
+   ],
+   "prior": 0.08,
+   "priorConfidence": "srednia",
+   "priorContext": "W kwietniu 2023 r. eksport Chin do Rosji rósł bardzo szybko i marcowa nadwyżka Rosji zmalała do około 1 mld dol. Rosja jako duży dostawca surowców zwykle miała jednak w tym handlu nadwyżkę.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Czerwiec 2023: import Chin z Rosji 11,28 mld dol., eksport Chin do Rosji 9,55 mld dol.",
+      "data": "2023-07-13",
+      "url": "https://www.voanews.com/a/china-russia-trade-at-its-highest-since-start-of-ukraine-war-/7178903.html",
+      "title": "China-Russia Trade at Highest Since Start of Ukraine War – VOA"
+     },
+     {
+      "fakt": "I półrocze 2023: eksport Chin do Rosji 361,75 mld juanów, import z Rosji 429,68 mld juanów.",
+      "data": "2023-07",
+      "url": "https://globaltimes.cn/page/202307/1294367.shtml",
+      "title": "China-Russia trade surges 50.9% in H1 – Global Times"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor przedłużył trend kurczącej się nadwyżki na kolejne miesiące, tymczasem do końca czerwca nie doprowadził on do deficytu."
+    }
+   }
+  },
+  "pawel-jezowski-r1-nadwyzka-handlowa-ponizej-poziomu-2022": {
+   "person": "pawel-jezowski",
+   "thesis": "Nadwyżka handlowa Rosji w 2023 r. nie powtórzy poziomu z 2022 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Według Banku Rosji nadwyżka w handlu towarami spadła z rekordowych 315,6 mld USD w 2022 r. do 118,3 mld USD w 2023 r., czyli o 63%. Eksport skurczył się o około 29%, a import wzrósł o około 10%.",
+   "outcomeDate": "2024",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russian current account surplus shrank 78.7% to $50.2 bln in 2023 - Central Bank estimate",
+     "url": "https://interfax.com/newsroom/top-stories/98609/"
+    },
+    {
+     "title": "China-Russia Trade at Highest Since Start of Ukraine War",
+     "url": "https://www.voanews.com/a/china-russia-trade-at-its-highest-since-start-of-ukraine-war-/7178903.html"
+    }
+   ],
+   "prior": 0.98,
+   "priorConfidence": "wysoka",
+   "priorContext": "W kwietniu 2023 r. nadwyżka za pierwsze miesiące roku była już wielokrotnie niższa niż rok wcześniej, obowiązywały embargo UE i pułap cenowy na ropę, a rok 2022 był rekordowy. Niemal wszystkie prognozy, także rosyjskie, zakładały duży spadek.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Nadwyżka handlowa Rosji wyniosła w 2023 r. 118,3 mld USD wobec 315,6 mld USD w 2022 r. (-63%).",
+      "data": "2024",
+      "url": "https://interfax.com/newsroom/top-stories/98609/",
+      "title": "Russian current account surplus shrank 78.7% to $50.2 bln in 2023 - Central Bank estimate"
+     },
+     {
+      "fakt": "W czerwcu 2023 r. Chiny importowały z Rosji towary za 11,28 mld USD, a eksportowały do niej za 9,55 mld USD, więc Rosja nadal miała nadwyżkę w tym handlu.",
+      "data": "2023",
+      "url": "https://www.voanews.com/a/china-russia-trade-at-its-highest-since-start-of-ukraine-war-/7178903.html",
+      "title": "China-Russia Trade at Highest Since Start of Ukraine War"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor słusznie wskazał kurczenie się nadwyżki widoczne od początku roku, ale zapowiadany deficyt w handlu z Chinami pod koniec II kwartału nie pojawił się w czerwcowych danych; główną przyczyną były niższe ceny eksportu i wzrost importu."
+    }
+   }
+  },
+  "pawel-jezowski-r1-koniec-pomocy-usa-dla-baltow": {
+   "person": "pawel-jezowski",
+   "thesis": "USA zakończą (wygaszą) programy pomocy obronnej dla państw bałtyckich.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Pentagon zapowiedział wyzerowanie pomocy z programu Section 333 dla Europy, ale Kongres w lutym 2026 r. przyznał 200 mln dolarów na Baltic Security Initiative, a w grudniowym projekcie ustawy obronnej na 2027 r. (jeszcze nieuchwalonym) zapisano 175 mln dolarów. Do końca 2026 r. pomocy nie zakończono, choć administracja zwlekała z uruchomieniem pieniędzy.",
+   "outcomeDate": null,
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "US to Cut Security Programs for Countries Bordering Russia",
+     "url": "https://www.kyivpost.com/post/59552"
+    },
+    {
+     "title": "US Congress approves USD 200 million for Baltic military assistance",
+     "url": "https://www.mfa.gov.lv/en/article/us-congress-approves-usd-200-million-baltic-military-assistance"
+    },
+    {
+     "title": "US senators press Trump administration to release Baltic aid",
+     "url": "https://www.thehansindia.com/news/international/us-senators-press-trump-administration-to-release-baltic-aid-1134893"
+    },
+    {
+     "title": "Senate Blocks FY2027 Defense Bill (NDAA) in 56-42 Vote",
+     "url": "https://poland.us/en/senate-blocks-2027-defense-bill-ndaa/"
+    }
+   ],
+   "prior": 0.3,
+   "priorConfidence": "srednia",
+   "priorContext": "4–5 września 2025 r. media podały, że Pentagon chce wygasić pomoc dla państw graniczących z Rosją; jednocześnie Baltic Security Initiative miała poparcie obu partii w Kongresie, który musiał zatwierdzić budżet.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według doniesień z września 2025 r. finansowanie z programu Section 333 dla państw europejskich miało zostać wyzerowane z końcem września 2026 r., z zastrzeżeniem zgody Kongresu.",
+      "data": "2025-09",
+      "url": "https://www.kyivpost.com/post/59552",
+      "title": "US to Cut Security Programs for Countries Bordering Russia"
+     },
+     {
+      "fakt": "3 lutego 2026 r. Kongres USA zatwierdził 200 mln dolarów na kontynuację Baltic Security Initiative w 2026 r.",
+      "data": "2026-02-03",
+      "url": "https://www.mfa.gov.lv/en/article/us-congress-approves-usd-200-million-baltic-military-assistance",
+      "title": "US Congress approves USD 200 million for Baltic military assistance"
+     },
+     {
+      "fakt": "W październiku 2026 r. senatorowie obu partii ponaglali Pentagon o wypłatę przyznanych środków; resort informował, że są w końcowej fazie uzgodnień.",
+      "data": "2026-10-23",
+      "url": "https://www.thehansindia.com/news/international/us-senators-press-trump-administration-to-release-baltic-aid-1134893",
+      "title": "US senators press Trump administration to release Baltic aid"
+     },
+     {
+      "fakt": "Uzgodniony projekt NDAA na 2027 r. przewiduje 175 mln dolarów na Baltic Security Initiative; 20 grudnia 2026 r. Senat nie dopuścił go do debaty.",
+      "data": "2026-12-20",
+      "url": "https://poland.us/en/senate-blocks-2027-defense-bill-ndaa/",
+      "title": "Senate Blocks FY2027 Defense Bill (NDAA) in 56-42 Vote"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "pawel-jezowski-r1-deficyt-budzetu-do-300-mld": {
+   "person": "pawel-jezowski",
+   "thesis": "Deficyt budżetu Rosji w 2023 r. prawdopodobnie sięgnie około 300 mld USD.",
+   "outcome": "chybiona",
+   "outcomeNote": "Deficyt federalny Rosji w 2023 r. wyniósł 3,24 bln rubli, czyli 1,9% PKB i około 36–37 mld USD. To mniej więcej ósma część zapowiadanych 300 mld USD.",
+   "outcomeDate": "2024-01-11",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russian budget deficit in 2023 is 3.24 trln rubles, or 1.9% of GDP - Finance Ministry",
+     "url": "https://interfax.com/newsroom/top-stories/98312/"
+    }
+   ],
+   "prior": 0.01,
+   "priorConfidence": "wysoka",
+   "priorContext": "Plan budżetu zakładał deficyt około 2,9 bln rubli (około 40 mld USD), a pesymistyczne prognozy niezależnych ekonomistów po danych za styczeń mówiły o kilku procentach PKB. Kwota 300 mld USD oznaczałaby kilkanaście procent PKB.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Deficyt budżetu federalnego w 2023 r. wyniósł 3,241 bln rubli (1,9% PKB) wobec planowanych około 2,9 bln.",
+      "data": "2024-01-11",
+      "url": "https://interfax.com/newsroom/top-stories/98312/",
+      "title": "Russian budget deficit in 2023 is 3.24 trln rubles, or 1.9% of GDP - Finance Ministry"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor pomnożył styczniową dziurę (około 25 mld USD) przez 12, tymczasem styczeń był nietypowy i w kolejnych miesiącach dochody odbiły, a rok zamknął się deficytem 3,24 bln rubli."
+    }
+   }
+  },
+  "pawel-jezowski-r1-spadek-dochodow-z-ropy-i-gazu": {
+   "person": "pawel-jezowski",
+   "thesis": "Dochody rosyjskiego budżetu z ropy i gazu będą w kolejnych miesiącach 2023 r. spadać.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W kolejnych miesiącach dochody były mocno niższe niż rok wcześniej: w lutym o 46%, w kwietniu o 64%, a w całym 2023 r. o około 24% (8,8 bln rubli). Trzeba jednak dodać, że styczeń (ok. 426 mld rubli) okazał się dołkiem, a już w lutym (521 mld) i marcu (688 mld) kwoty rosły z miesiąca na miesiąc.",
+   "outcomeDate": "2023",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russian energy income rebounds in February, still down 46% in 12 months",
+     "url": "https://www.kitco.com/news/off-the-wire/2023-03-03/russian-energy-income-rebounds-february-still-down-46-12-months"
+    },
+    {
+     "title": "Russia's oil and gas budget revenue drops sharply in April",
+     "url": "https://www.kitco.com/news/off-the-wire/2023-05-04/russiaaposs-oil-and-gas-budget-revenue-drops-sharply-april"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2023 r. wchodziło embargo na rosyjskie paliwa, a baza z 2022 r. była rekordowo wysoka. Sam rosyjski budżet zakładał w 2023 r. spadek dochodów z ropy i gazu o ponad 20%.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Luty 2023: 521,2 mld rubli, o 46,4% mniej niż rok wcześniej, ale o 22,5% więcej niż w styczniu (425,5 mld).",
+      "data": "2023-03-03",
+      "url": "https://www.kitco.com/news/off-the-wire/2023-03-03/russian-energy-income-rebounds-february-still-down-46-12-months",
+      "title": "Russian energy income rebounds in February, still down 46% in 12 months"
+     },
+     {
+      "fakt": "Kwiecień 2023: 647,5 mld rubli, o 64% mniej niż rok wcześniej i o 5,9% mniej niż w marcu (688,2 mld).",
+      "data": "2023-05-04",
+      "url": "https://www.kitco.com/news/off-the-wire/2023-05-04/russiaaposs-oil-and-gas-budget-revenue-drops-sharply-april",
+      "title": "Russia's oil and gas budget revenue drops sharply in April"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał embargo, pułap cenowy i sankcje, które wraz z tańszą ropą i mniejszym eksportem gazu obniżyły dochody, ale w drugim półroczu wpływy mocno odbiły."
+    }
+   }
+  },
+  "pawel-jezowski-r1-wyzsze-podatki-dla-firm-naftowych": {
+   "person": "pawel-jezowski",
+   "thesis": "Rosyjski rząd będzie zwiększał obciążenia podatkowe firm naftowych, żeby ratować spadające dochody budżetu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Już w lutym 2023 r. władze zmieniły sposób liczenia podatków naftowych, ograniczając uwzględniany dyskont ropy Urals (od kwietnia 34 USD, od lipca 25 USD za baryłkę), co podnosiło daninę firm. Ustawa z 31 lipca 2023 r. dodatkowo obcięła o połowę dopłaty paliwowe dla nafciarzy od września; później w 2023 r. pełne dopłaty przywrócono, podnosząc w zamian podatek od wydobycia.",
+   "outcomeDate": "2023",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Oil and gas tax innovations will not affect output, cumulative fiscal effect over 600 bln rubles in 2023 (Interfax)",
+     "url": "https://interfax.com/newsroom/top-stories/87954/"
+    },
+    {
+     "title": "Law amending fuel damper, boosting excise taxes in Russia adopted (Interfax)",
+     "url": "https://interfax.com/newsroom/top-stories/93152/"
+    },
+    {
+     "title": "Kremlin looks to squeeze oil companies for cash (The Bell)",
+     "url": "https://en.thebell.io/kremlin-looks-to-squeeze-oil-companies-for-cash/"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku lutego 2023 r. dochody z ropy i gazu gwałtownie spadły, a rząd otwarcie pracował już nad zmianą formuły podatkowej opartej na cenie Urals, więc dodatkowe obciążenie nafciarzy było niemal przesądzone.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rządowy projekt ograniczał dyskont Urals do Brent dla celów podatkowych do 34 USD w kwietniu i 25 USD w lipcu 2023 r.; łączny efekt propozycji w 2023 r. szacowano na ponad 600 mld rubli.",
+      "data": "2023-02-14",
+      "url": "https://interfax.com/newsroom/top-stories/87954/",
+      "title": "Oil and gas tax innovations will not affect output, cumulative fiscal effect over 600 bln rubles in 2023 (Interfax)"
+     },
+     {
+      "fakt": "31 lipca 2023 r. przyjęto ustawę nr 389-FZ, która o połowę zmniejszała dopłaty paliwowe (damper) dla firm naftowych od września 2023 r.; resort finansów szacował oszczędność na 30 mld rubli miesięcznie.",
+      "data": "2023-07-31",
+      "url": "https://interfax.com/newsroom/top-stories/93152/",
+      "title": "Law amending fuel damper, boosting excise taxes in Russia adopted (Interfax)"
+     },
+     {
+      "fakt": "Nowa formuła podatkowa miała od kwietnia 2023 r. zwiększyć obciążenie firm naftowych i przynieść do 700 mld rubli dodatkowych dochodów.",
+      "data": "2023-02-18",
+      "url": "https://en.thebell.io/kremlin-looks-to-squeeze-oil-companies-for-cash/",
+      "title": "Kremlin looks to squeeze oil companies for cash (The Bell)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał spadek dochodów z ropy i gazu po embargu i pułapie cenowym; dochody te spadły w 2023 r. o około 24%, a zmiany podatkowe miały je częściowo odbudować."
+    }
+   }
+  },
+  "pawel-jezowski-r1-glebszy-spadek-dochodow-pozasurowcowych": {
+   "person": "pawel-jezowski",
+   "thesis": "Spadek pozasurowcowych dochodów budżetu Rosji w 2023 r. jeszcze się pogłębi.",
+   "outcome": "chybiona",
+   "outcomeNote": "Po słabym styczniu dochody budżetu spoza ropy i gazu odbiły: w całym 2023 r. wyniosły 20,3 bln rubli, o 25% więcej niż rok wcześniej i o 3,1 bln powyżej planu. Spadły natomiast dochody z ropy i gazu (o 24%).",
+   "outcomeDate": "2024-01-11",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "Russian budget deficit in 2023 is 3.24 trln rubles, or 1.9% of GDP - Finance Ministry",
+     "url": "https://interfax.com/newsroom/top-stories/98312/"
+    },
+    {
+     "title": "Бюджет России за 2023 год",
+     "url": "https://t-j.ru/news/budget-2023-full/"
+    }
+   ],
+   "prior": 0.12,
+   "priorConfidence": "srednia",
+   "priorContext": "W lutym 2023 r. opublikowane dane za styczeń pokazały spadek dochodów pozasurowcowych o 28%, częściowo wskutek zmian w terminach i sposobie płacenia podatków. Plan budżetu i większość ekonomistów zakładały w skali roku nominalny wzrost, wspierany inflacją i wydatkami wojennymi.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Dochody federalne spoza ropy i gazu wyniosły w 2023 r. 20,301 bln rubli, o 25% więcej rok do roku i o 3,1 bln powyżej planu.",
+      "data": "2024-01-11",
+      "url": "https://interfax.com/newsroom/top-stories/98312/",
+      "title": "Russian budget deficit in 2023 is 3.24 trln rubles, or 1.9% of GDP - Finance Ministry"
+     },
+     {
+      "fakt": "Wpływy z VAT wzrosły w 2023 r. o 22%, do 11,6 bln rubli.",
+      "data": "2024",
+      "url": "https://t-j.ru/news/budget-2023-full/",
+      "title": "Бюджет России за 2023 год"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor spodziewał się, że sankcje, odpływ kapitału i emigracja obniżą konsumpcję oraz wpływy z VAT i podatków dochodowych, tymczasem same wpływy z VAT wzrosły o 22%."
+    }
+   }
+  },
+  "pawel-jezowski-r1-rosnace-koszty-prowincji-dla-budzetu": {
+   "person": "pawel-jezowski",
+   "thesis": "Zależna od transferów rządowych rosyjska prowincja będzie stawać się dla budżetu coraz większym ciężarem, generując coraz wyższe koszty.",
+   "outcome": "kierunek-niezgodny",
+   "outcomeNote": "Transfery z budżetu federalnego do regionów wynosiły 3,92 bln rubli w 2022 r., 3,75–3,8 bln w 2024 r. i około 3,95 bln w 2025 r., a plan na 2026 r. to około 3,5–3,7 bln, więc po uwzględnieniu inflacji spadały. Kłopoty regionów narosły (rekordowy deficyt w 2025 r., większe umorzenia długów), ale Moskwa w dużej mierze nie przejęła tego ciężaru.",
+   "outcomeDate": "2026",
+   "domain": "gospodarka",
+   "evidence": [
+    {
+     "title": "No place to hide a deficit",
+     "url": "https://ridl.io/no-place-to-hide-a-deficit/"
+    },
+    {
+     "title": "Testing the limits: Russia’s regional budgets in wartime",
+     "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-08-05/testing-limits-russias-regional-budgets-wartime"
+    },
+    {
+     "title": "Межбюджетные трансферты выросли в 50 регионах",
+     "url": "https://bujet.ru/article/521521.php"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "niska",
+   "priorContext": "W lutym 2023 r. dochody federalne z ropy i poza surowcami gwałtownie spadały, a wydatki wojenne rosły; można było oczekiwać zarówno rosnących potrzeb biedniejszych regionów, jak i tego, że Moskwa ograniczy transfery.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Transfery federalne dla regionów: 3,92 bln rubli w 2022 r. i 3,66 bln w planie na 2026 r.",
+      "data": "2025",
+      "url": "https://ridl.io/no-place-to-hide-a-deficit/",
+      "title": "No place to hide a deficit"
+     },
+     {
+      "fakt": "Transfery wyniosły 3,75 bln rubli w 2024 r. i 3,95 bln w 2025 r.; regiony miały w 2025 r. rekordowy deficyt 1,5 bln rubli, a umorzenia długów wzrosły.",
+      "data": "2026-08-05",
+      "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-08-05/testing-limits-russias-regional-budgets-wartime",
+      "title": "Testing the limits: Russia’s regional budgets in wartime"
+     },
+     {
+      "fakt": "Według Expert RA transfery w 2025 r. wyniosły około 4 bln rubli wobec 3,8 bln w 2024 r.",
+      "data": "2026",
+      "url": "https://bujet.ru/article/521521.php",
+      "title": "Межбюджетные трансферты выросли в 50 регионах"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor trafnie wskazał presję na dochody i pogorszenie finansów, ale koszty obciążyły głównie budżety regionów, a nie rosnące transfery federalne."
+    }
+   }
+  }
+ }
+}

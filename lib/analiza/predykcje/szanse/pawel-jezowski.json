@@ -1,4 +1,409 @@
 {
+ "pawel-jezowski-r1-brak-zakazu-eksportu-ropy-rurociagami": {
+  "thesis": "Rosja nie zakaże eksportu ropy rurociągami do Europy Zachodniej.",
+  "rundy": [
+   {
+    "prior": 0.96,
+    "priorConfidence": "wysoka",
+    "priorContext": "Pod koniec 2022 r. ropociąg Przyjaźń był wyłączony z embarga UE i nadal zaopatrywał kilka państw. Rosja traciła właśnie rynek morski w Europie."
+   },
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Unijne embargo z grudnia 2022 r. wyłączało dostawy rurociągowe, z których korzystały m.in. Węgry, Słowacja i Czechy. Pojawiały się głosy o możliwym odwecie Rosji."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-braki-w-zbrojeniowce-2023-2024": {
+  "thesis": "Braki kapitału, wykwalifikowanego personelu i dostępnej technologii w rosyjskim przemyśle zbrojeniowym nie znikną ani w 2023, ani w 2024 r.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W lipcu 2023 r. rosyjska zbrojeniówka działała pod sankcjami technologicznymi i przy bardzo niskim bezrobociu. Braki kadr i komponentów były szeroko opisywane."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2023 r. rosyjska zbrojeniówka zwiększała produkcję przy niskim bezrobociu, ograniczonym dostępie do zachodnich technologii i drożejącym kapitale."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-deficyt-budzetu-do-300-mld": {
+  "thesis": "Deficyt budżetu Rosji w 2023 r. prawdopodobnie sięgnie około 300 mld USD.",
+  "rundy": [
+   {
+    "prior": 0.01,
+    "priorConfidence": "wysoka",
+    "priorContext": "Rosja planowała na 2023 r. deficyt około 3 bln rubli, a styczeń zamknął się dużą luką. Niezależni ekonomiści spodziewali się przekroczenia planu, lecz liczyli w kilku bilionach rubli."
+   },
+   {
+    "prior": 0.01,
+    "priorConfidence": "wysoka",
+    "priorContext": "Budżet na 2023 r. zakładał deficyt ok. 2,9 bln rubli. Dane za styczeń pokazały ok. 1,8 bln rubli deficytu, co resort finansów tłumaczył przyspieszonymi wydatkami."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-deficyt-w-handlu-z-chinami": {
+  "thesis": "Pod koniec II kwartału 2023 r. Rosja będzie miała deficyt w handlu z Chinami.",
+  "rundy": [
+   {
+    "prior": 0.15,
+    "priorConfidence": "srednia",
+    "priorContext": "W kwietniu 2023 r. chińskie dane pokazały skok eksportu do Rosji w marcu. Rosja nadal sprzedawała Chinom dużo ropy, gazu i węgla."
+   },
+   {
+    "prior": 0.13,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2023 r. chiński eksport do Rosji rósł bardzo szybko. Rosja nadal sprzedawała Chinom dużo surowców, choć po niższych cenach niż w 2022 r."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-dekret-o-limicie-cenowym-bez-skutkow": {
+  "thesis": "Dekret Putina w odpowiedzi na limit cenowy na ropę nie przyniesie żadnych praktycznych skutków poza medialnymi.",
+  "rundy": [
+   {
+    "prior": 0.91,
+    "priorConfidence": "srednia",
+    "priorContext": "Po wprowadzeniu limitu cenowego Kreml przez kilka tygodni zapowiadał odpowiedź w formie dekretu. Rynek nie oczekiwał radykalnych kroków."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "Od 5 grudnia 2022 r. obowiązywały unijne embargo i limit 60 USD za baryłkę. Kreml zapowiadał dekret zakazujący dostaw na warunkach uwzględniających limit, a rosyjska ropa już sprzedawała się z dużym dyskontem."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-glebszy-spadek-dochodow-pozasurowcowych": {
+  "thesis": "Spadek pozasurowcowych dochodów budżetu Rosji w 2023 r. jeszcze się pogłębi.",
+  "rundy": [
+   {
+    "prior": 0.05,
+    "priorConfidence": "srednia",
+    "priorContext": "Dane za styczeń 2023 r. pokazały silny roczny spadek dochodów pozasurowcowych. Ministerstwo finansów tłumaczyło to częściowo nowym systemem rozliczania podatków."
+   },
+   {
+    "prior": 0.07,
+    "priorConfidence": "srednia",
+    "priorContext": "Dane za styczeń 2023 r. pokazały głęboki spadek dochodów pozasurowcowych rok do roku. Ministerstwo Finansów tłumaczyło go częściowo nowym systemem rozliczania podatków."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-import-rownolegly-nizszy-w-2023": {
+  "thesis": "Import równoległy do Rosji będzie w 2023 r. jeszcze niższy niż w 2022 r.",
+  "rundy": [
+   {
+    "prior": 0.38,
+    "priorConfidence": "niska",
+    "priorContext": "Rosja zalegalizowała import równoległy wiosną 2022 r. Na początku 2023 r. urzędnicy mówili o dużej skali tego kanału, a Zachód zapowiadał walkę z obchodzeniem sankcji."
+   },
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "Rosja zalegalizowała import równoległy w 2022 r. i szybko budowała szlaki przez Turcję, Azję Centralną i Kaukaz. Na początku 2023 r. Zachód zapowiadał uszczelnianie sankcji i naciski na kraje pośredniczące."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-import-z-azji-ponad-polowa": {
+  "thesis": "W 2023 r. import Rosji z krajów azjatyckich, głównie z Chin, wzrośnie i przekroczy 50% całego importu.",
+  "rundy": [
+   {
+    "prior": 0.89,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2023 r. handel Rosji szybko przesuwał się ku Azji, a eksport Chin do Rosji mocno rósł. Unia Europejska zaostrzała kolejnymi pakietami zakazy eksportowe."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "Po sankcjach z 2022 r. Rosja przestawiała import na Azję, przede wszystkim na Chiny. Na początku 2023 r. chiński eksport do Rosji nadal mocno rósł."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-koniec-pomocy-usa-dla-baltow": {
+  "thesis": "USA zakończą (wygaszą) programy pomocy obronnej dla państw bałtyckich.",
+  "rundy": [
+   {
+    "prior": 0.38,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku września 2025 r. media informowały, że administracja USA zamierza wygaszać część programów pomocy wojskowej dla państw przy granicy z Rosją. W Kongresie, także wśród Republikanów, pojawiły się sprzeciwy."
+   },
+   {
+    "prior": 0.18,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku września 2025 r. media donosiły, że Pentagon zamierza wygaszać część programów wsparcia dla europejskich sojuszników przy wschodniej flance. W Kongresie trwały prace nad ustawami obronnymi na 2026 r., a poparcie dla Baltic Security Initiative było tam silne."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-kosztowny-powrot-do-produkcji-cywilnej": {
+  "thesis": "Gdy nastaną czasy pokoju, ponowne przestawienie rosyjskich firm na produkcję cywilną będzie niezwykle kosztowne i często skończy się ich bankructwem.",
+  "rundy": [
+   {
+    "prior": 0.3,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2023 r. wojna trwała bez widoków na szybki pokój, a Rosja zwiększała wydatki wojskowe i produkcję zbrojeniową, do której włączano też część zakładów cywilnych. Dyskutowano o przegrzewaniu gospodarki wojennej i niedoborze pracowników; w pamięci pozostawała trudna konwersja przemysłu zbrojeniowego z lat 90."
+   },
+   {
+    "prior": 0.2,
+    "priorConfidence": "niska",
+    "priorContext": "W lipcu 2023 r. Rosja szybko zwiększała wydatki wojskowe i produkcję zbrojeniową, a część zakładów cywilnych przyjmowała zamówienia na potrzeby frontu. Końca wojny nie było widać; ekonomiści dyskutowali o przegrzewaniu gospodarki i kosztach jej militaryzacji."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-nadwyzka-handlowa-ponizej-poziomu-2022": {
+  "thesis": "Nadwyżka handlowa Rosji w 2023 r. nie powtórzy poziomu z 2022 r.",
+  "rundy": [
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2022 r. Rosja miała rekordową nadwyżkę handlową. W kwietniu 2023 r. ceny gazu i ropy były znacznie niższe, obowiązywały embarga, a import się odbudowywał."
+   },
+   {
+    "prior": 0.98,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2022 r. Rosja miała rekordową nadwyżkę handlową. Wiosną 2023 r. ceny ropy i gazu były znacznie niższe, obowiązywały embarga, a import się odbudowywał."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-nagly-spadek-wplywow-z-ropy": {
+  "thesis": "Wpływy rosyjskiego budżetu z ropy spadną nagle i drastycznie wskutek jednoczesnego spadku wolumenu i ceny.",
+  "rundy": [
+   {
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "Pod koniec 2022 r. weszły embargo UE na ropę morską i limit cenowy. Eksperci różnili się w ocenie, jak bardzo Rosji uda się przekierować eksport do Azji."
+   },
+   {
+    "prior": 0.48,
+    "priorConfidence": "niska",
+    "priorContext": "Pod koniec 2022 r. Urals wyraźnie potaniał po wejściu embarga i limitu cenowego, a od lutego miało ruszyć embargo na produkty naftowe. Prognozy spadku rosyjskiego wydobycia w 2023 r. były częste, choć różniły się skalą."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-niezrealizowane-plany-rozbudowy-wojska-2023": {
+  "thesis": "W 2023 r. Rosja zasadniczo nie zrealizuje swoich planów rozbudowy wojska i zwiększenia produkcji wojennej.",
+  "rundy": [
+   {
+    "prior": 0.5,
+    "priorConfidence": "niska",
+    "priorContext": "W połowie 2023 r. Rosja zapowiadała powiększenie armii i duży wzrost produkcji wojennej. Analitycy widzieli przyspieszenie w zakładach, ale też wąskie gardła sankcyjne i kadrowe."
+   },
+   {
+    "prior": 0.45,
+    "priorConfidence": "niska",
+    "priorContext": "Rosja zapowiedziała powiększenie armii i silny wzrost produkcji uzbrojenia, a w 2023 r. prowadziła intensywny werbunek. Informacje o realizacji planów były w dużej mierze niejawne."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-ofensywa-oslabionymi-silami-styczen-luty": {
+  "thesis": "Rosja rozpocznie ofensywę osłabionymi siłami z końcem stycznia lub na początku lutego 2023 r.",
+  "rundy": [
+   {
+    "prior": 0.64,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2022 r. Ukraina ostrzegała, że Rosja po mobilizacji szykuje nową ofensywę między styczniem a wiosną. Toczyły się ciężkie walki pod Bachmutem."
+   },
+   {
+    "prior": 0.75,
+    "priorConfidence": "srednia",
+    "priorContext": "Po mobilizacji z jesieni 2022 r. Ukraina ostrzegała przed nową rosyjską ofensywą między styczniem a marcem. Front był w dużej mierze ustabilizowany, z ciężkimi walkami pod Bachmutem."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-proba-zdobycia-kijowa-i-odciecia-dostaw": {
+  "thesis": "Rosja podejmie próbę zdobycia Kijowa i odcięcia Ukrainy od dostaw z Polski.",
+  "rundy": [
+   {
+    "prior": 0.04,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2022 r. pojawiały się ostrzeżenia o możliwym ponownym ataku na Kijów z Białorusi. Większość zachodnich analityków nie widziała tam zgrupowania zdolnego do takiej operacji."
+   },
+   {
+    "prior": 0.03,
+    "priorConfidence": "wysoka",
+    "priorContext": "W grudniu 2022 r. ukraińskie władze ostrzegały, że Rosja może znów ruszyć na Kijów, także z Białorusi. Wielu zachodnich analityków uważało to za mało prawdopodobne z braku odpowiednich sił."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-rosja-bron-strzelecka-najwyzej-dwukrotnie": {
+  "thesis": "Produkcję broni strzeleckiej w Rosji uda się w obecnych warunkach (ok. 2023 r.) zwiększyć najwyżej około dwukrotnie, znacznie poniżej potrzeb wynikających z ogromnych zamówień.",
+  "rundy": [
+   {
+    "prior": 0.63,
+    "priorConfidence": "niska",
+    "priorContext": "W 2023 r. rosyjscy producenci broni informowali o zwiększaniu produkcji i nowych zamówieniach. Wiarygodnych danych o wielkości produkcji było mało."
+   },
+   {
+    "prior": 0.6,
+    "priorConfidence": "niska",
+    "priorContext": "W połowie 2023 r. Rosja deklarowała duży wzrost produkcji zbrojeniowej, ale szczegółowe dane były niejawne. Analitycy wskazywali na braki kadr i obrabiarek."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-rosnace-koszty-prowincji-dla-budzetu": {
+  "thesis": "Zależna od transferów rządowych rosyjska prowincja będzie stawać się dla budżetu coraz większym ciężarem, generując coraz wyższe koszty.",
+  "rundy": [
+   {
+    "prior": 0.48,
+    "priorConfidence": "niska",
+    "priorContext": "Na początku 2023 r. wiele rosyjskich regionów zależało od dotacji federalnych, a budżet centralny miał rosnący deficyt. Jednocześnie do uboższych regionów płynęły pieniądze związane z wojną."
+   },
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "Wiele rosyjskich regionów od lat zależało od transferów z centrum. Na początku 2023 r. budżet federalny był pod presją wydatków wojennych."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-spadek-dochodow-z-ropy-i-gazu": {
+  "thesis": "Dochody rosyjskiego budżetu z ropy i gazu będą w kolejnych miesiącach 2023 r. spadać.",
+  "rundy": [
+   {
+    "prior": 0.53,
+    "priorConfidence": "niska",
+    "priorContext": "W styczniu 2023 r. dochody Rosji z ropy i gazu były dużo niższe niż rok wcześniej. Wchodziło embargo UE na paliwa, a rząd rozważał zmianę sposobu naliczania podatków."
+   },
+   {
+    "prior": 0.4,
+    "priorConfidence": "niska",
+    "priorContext": "W styczniu 2023 r. dochody budżetu z ropy i gazu były niemal o połowę niższe niż rok wcześniej. Od 5 lutego zaczęło obowiązywać embargo na rosyjskie produkty naftowe."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-urals-bez-wzrostu-przed-marcem": {
+  "thesis": "Cena rosyjskiej ropy Urals nie wzrośnie przed kontraktami marcowymi 2023 r.",
+  "rundy": [
+   {
+    "prior": 0.67,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec grudnia 2022 r. Urals był notowany z bardzo dużym dyskontem do Brent, po wejściu embarga morskiego UE i limitu cenowego. Rynek czekał też na skutki otwierania Chin po lockdownach."
+   },
+   {
+    "prior": 0.62,
+    "priorConfidence": "niska",
+    "priorContext": "W grudniu 2022 r. Urals sprzedawał się wyraźnie poniżej limitu 60 USD i z dużym dyskontem do Brent. Rynek czekał na skutki otwarcia Chin i kolejnych sankcji."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-wieloletni-niedobor-pracownikow-w-rosji": {
+  "thesis": "W Rosji będzie brakować pracowników jeszcze przez wiele lat.",
+  "rundy": [
+   {
+    "prior": 0.95,
+    "priorConfidence": "wysoka",
+    "priorContext": "Jesienią 2023 r. bezrobocie w Rosji było rekordowo niskie, a firmy i bank centralny mówiły o dotkliwym braku pracowników. Prognozy demograficzne wskazywały na dalszy ubytek ludności w wieku produkcyjnym."
+   },
+   {
+    "prior": 0.92,
+    "priorConfidence": "wysoka",
+    "priorContext": "Jesienią 2023 r. bezrobocie w Rosji było rekordowo niskie, a firmy i bank centralny mówiły o ostrym niedoborze pracowników. Prognozy demograficzne wskazywały na dalsze kurczenie się ludności w wieku produkcyjnym."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-wydatki-obronne-kosztem-uslug-publicznych-2024": {
+  "thesis": "W 2024 r. rosyjski rząd ponownie zwiększy wydatki obronne kosztem cięć w służbie zdrowia, kulturze i edukacji.",
+  "rundy": [
+   {
+    "prior": 0.4,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2023 r. rosyjskie wydatki wojskowe znacznie przekraczały plany, a rząd przygotowywał budżet na rok wyborów prezydenckich."
+   },
+   {
+    "prior": 0.28,
+    "priorConfidence": "srednia",
+    "priorContext": "W połowie 2023 r. wydatki wojskowe Rosji mocno rosły, a budżet notował deficyt. Na marzec 2024 r. przypadały wybory prezydenckie."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-wydobycie-gazu-spadek-30-procent": {
+  "thesis": "Wydobycie gazu w Rosji spadnie w 2023 r. o ponad 30%.",
+  "rundy": [
+   {
+    "prior": 0.01,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2022 r. wydobycie gazu w Rosji spadło o kilkanaście procent lub mniej po ograniczeniu dostaw do Europy. Prognozy na 2023 r. mówiły o dalszym, ale umiarkowanym spadku."
+   },
+   {
+    "prior": 0.01,
+    "priorConfidence": "wysoka",
+    "priorContext": "W 2022 r. wydobycie gazu w Rosji spadło o kilkanaście procent po ograniczeniu dostaw do Europy. Prognozy na 2023 r. przewidywały dalszy, umiarkowany spadek."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-wyjscie-zachodnich-firm-serwisowych-z-pol": {
+  "thesis": "Pozostałe zachodnie koncerny serwisowe na pewno zakończą działalność na rosyjskich polach naftowych.",
+  "rundy": [
+   {
+    "prior": 0.07,
+    "priorConfidence": "srednia",
+    "priorContext": "Na początku 2023 r. część zachodnich firm serwisowych sprzedała już rosyjskie spółki, inne ograniczyły tylko nowe inwestycje i nadal działały. Dyskutowano o zaostrzeniu sankcji."
+   },
+   {
+    "prior": 0.07,
+    "priorConfidence": "srednia",
+    "priorContext": "W 2022 r. Halliburton i Baker Hughes sprzedały rosyjskie biznesy, natomiast SLB i Weatherford ograniczyły działalność, ale pozostały na rynku."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-wyzsze-podatki-dla-firm-naftowych": {
+  "thesis": "Rosyjski rząd będzie zwiększał obciążenia podatkowe firm naftowych, żeby ratować spadające dochody budżetu.",
+  "rundy": [
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "W styczniu 2023 r. dochody z ropy i gazu mocno spadły, a deficyt był wysoki. W Rosji otwarcie dyskutowano o zmianie formuły opodatkowania ropy."
+   },
+   {
+    "prior": 0.97,
+    "priorConfidence": "wysoka",
+    "priorContext": "Na początku 2023 r. dochody z ropy i gazu mocno spadły. W Rosji dyskutowano o zmianie sposobu liczenia podatków tak, by ograniczyć wpływ dyskonta Urals."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-wzrost-zbrojeniowki-kilkanascie-procent": {
+  "thesis": "Rosyjski przemysł zbrojeniowy zacznie rosnąć średnio o kilkanaście procent, a liczba zaangażowanych i współpracujących firm będzie się zwiększać.",
+  "rundy": [
+   {
+    "prior": 0.9,
+    "priorConfidence": "srednia",
+    "priorContext": "W połowie 2023 r. rosyjskie statystyki pokazywały silny wzrost w gałęziach związanych z wojskiem, a budżet obronny był znacznie większy niż przed wojną."
+   },
+   {
+    "prior": 0.87,
+    "priorConfidence": "srednia",
+    "priorContext": "W połowie 2023 r. rosyjskie statystyki pokazywały silny wzrost w branżach powiązanych ze zbrojeniami. Państwo zwiększało zamówienia i włączało do nich kolejne firmy."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-zapasc-i-uzaleznienie-od-chin": {
+  "thesis": "Zapaść gospodarcza Rosji i jej uzależnienie od Chin będą się w latach 2023–2024 pogłębiać, co utrudni produkcję.",
+  "rundy": [
+   {
+    "prior": 0.13,
+    "priorConfidence": "srednia",
+    "priorContext": "W połowie 2023 r. rubel wyraźnie słabł, a handel Rosji z Chinami szybko rósł. Jednocześnie prognozy międzynarodowych instytucji wskazywały na umiarkowany wzrost rosyjskiego PKB po niewielkim spadku w 2022 r."
+   },
+   {
+    "prior": 0.14,
+    "priorConfidence": "srednia",
+    "priorContext": "W lipcu 2023 r. Rosja miała za sobą spadek PKB w 2022 r. mniejszy, niż wcześniej przewidywano, a MFW i inne instytucje oczekiwały na 2023 r. umiarkowanego wzrostu. Jednocześnie rubel wyraźnie słabł, sankcje ograniczały dostęp do technologii, a handel z Chinami szybko rósł."
+   }
+  ]
+ },
+ "pawel-jezowski-r1-zimowa-ofensywa-opozniona-i-skompromitowana": {
+  "thesis": "Rosyjska zimowa ofensywa zostanie przesunięta, ruszy na przełomie stycznia i lutego 2023 r. osłabionymi siłami i skończy się kolejną kompromitacją.",
+  "rundy": [
+   {
+    "prior": 0.57,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec 2022 r., po odwrotach spod Charkowa i z Chersonia, Rosja szkoliła zmobilizowanych, a trwały ciężkie walki o Bachmut. Władze i dowództwo Ukrainy ostrzegały przed nową dużą rosyjską ofensywą w pierwszych miesiącach 2023 r."
+   },
+   {
+    "prior": 0.55,
+    "priorConfidence": "srednia",
+    "priorContext": "Pod koniec grudnia 2022 r. przedstawiciele władz i armii Ukrainy ostrzegali przed nową dużą ofensywą rosyjską na początku 2023 r. Rosja szkoliła część zmobilizowanych, toczyły się ciężkie walki pod Bachmutem, a jesienią Ukraina odzyskała znaczne tereny pod Charkowem i Chersoniem."
+   }
+  ]
+ },
  "pj-akceptacja-wyzszych-przedplat-przez-importerow": {
   "thesis": "Rosyjscy importerzy nie mają wyboru, więc prawdopodobnie zgodzą się na wyższe przedpłaty dla chińskich dostawców.",
   "rundy": [
