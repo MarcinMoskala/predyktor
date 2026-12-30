@@ -1,0 +1,856 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-30",
+ "kontrola": [
+  {
+   "id": "jb-czy-po-zimie-2022-23-wojna-na-ukrainie-stanie-sie-wojna",
+   "wzorzec": "sprawdzona",
+   "ocena": "sprawdzona",
+   "oceniajacy": "claude"
+  }
+ ],
+ "oceny": {
+  "bogdan-goralczyk-r1-talibowie-ustanowia-rodzaj-kalifatu": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Talibowie ustanowią w Afganistanie rodzaj kalifatu, czyli połączą władzę polityczną z islamem.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Talibowie przywrócili Islamski Emirat, w którym najwyższą władzę sprawuje przywódca religijny Hibatullah Achundzada. Rządzi on dekretami opartymi na własnej wykładni szariatu, a w 2026 r. kolejne z nich uczyniły posłuszeństwo talibom obowiązkiem religijnym i prawnym.",
+   "outcomeDate": "2021",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Taliban emir consolidates power as Afghanistan's economic challenges mount - FDD's Long War Journal",
+     "url": "https://www.longwarjournal.org/archives/2026/12/taliban-emir-consolidates-power-as-afghanistans-economic-challenges-mount.php"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "W sierpniu 2021 r. talibowie przejęli Kabul i już wcześniej deklarowali przywrócenie Islamskiego Emiratu opartego na szariacie, jaki istniał w latach 1996–2001.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Raport zespołu monitorującego ONZ wskazuje, że Achundzada pozostaje u władzy w Kandaharze; dekret z kwietnia 2026 r. uznał posłuszeństwo talibom za obowiązek religijny i prawny i zakazał działań sprzecznych z szariatem.",
+      "data": "2026-12-07",
+      "url": "https://www.longwarjournal.org/archives/2026/12/taliban-emir-consolidates-power-as-afghanistans-economic-challenges-mount.php",
+      "title": "Taliban emir consolidates power as Afghanistan's economic challenges mount - FDD's Long War Journal"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bogdan-goralczyk-r1-pogorszenie-sytuacji-afganskich-kobiet": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Pod rządami talibów los afgańskich kobiet się pogorszy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Od przejęcia władzy w sierpniu 2021 r. talibowie wydali ponad 100 dekretów ograniczających prawa kobiet i dziewcząt, w tym dostęp do nauki, pracy i swobodę poruszania się. Według UN Women (sierpień 2026) Afganistan to jedyny kraj, który systemowo zakazuje dziewczętom szkół średnich, a kobietom studiów, a pracę ma tylko 7% kobiet.",
+   "outcomeDate": "2022",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Five years after the Taliban takeover: the normalization of the exclusion of women and girls in Afghanistan – UN Women",
+     "url": "https://www.unwomen.org/en/news-stories/press-release/2026/08/five-years-after-the-taliban-takeover-the-normalization-of-the-exclusion-of-women-and-girls-in-afghanistan"
+    },
+    {
+     "title": "UN News: Afghanistan – five years after the Taliban takeover",
+     "url": "https://news.un.org/en/story/2026/08/1168123"
+    }
+   ],
+   "prior": 0.95,
+   "priorConfidence": "wysoka",
+   "priorContext": "17 sierpnia 2021 r., dwa dni po zajęciu Kabulu, talibowie deklarowali, że uszanują prawa kobiet „w ramach szariatu”, ale pamięć o rządach z lat 1996–2001 sprawiała, że powszechnie spodziewano się poważnego regresu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Od sierpnia 2021 r. władze talibów wydały ponad 100 dekretów wymierzonych w kobiety i dziewczęta; Afganistan jest jedynym krajem z systemowym zakazem szkół średnich dla dziewcząt i studiów dla kobiet; zatrudnionych jest 7% kobiet wobec 84% mężczyzn.",
+      "data": "2026-08-12",
+      "url": "https://www.unwomen.org/en/news-stories/press-release/2026/08/five-years-after-the-taliban-takeover-the-normalization-of-the-exclusion-of-women-and-girls-in-afghanistan",
+      "title": "Five years after the Taliban takeover: the normalization of the exclusion of women and girls in Afghanistan – UN Women"
+     },
+     {
+      "fakt": "Około 2,4 mln dziewcząt jest pozbawionych dostępu do szkoły średniej, a połowa ankietowanych kobiet wychodzi z domu najwyżej raz lub dwa razy w miesiącu.",
+      "data": "2026-08-12",
+      "url": "https://news.un.org/en/story/2026/08/1168123",
+      "title": "UN News: Afghanistan – five years after the Taliban takeover"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na ustrój łączący władzę polityczną z islamem w formie zbliżonej do kalifatu, a ograniczenia dla kobiet rzeczywiście wprowadzono dekretami religijnego reżimu talibów."
+    }
+   }
+  },
+  "bogdan-goralczyk-r1-chiny-rosja-bez-pelnej-odpowiedzialnosci-afganistan": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Ani Chiny, ani Rosja nie wejdą do Afganistanu, by wziąć za niego pełną odpowiedzialność, choć będą tam odgrywać rolę gospodarczo-polityczną.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Ani Chiny, ani Rosja nie przejęły odpowiedzialności za Afganistan. Rosja w lipcu 2025 r. jako pierwsza uznała rząd talibów, a Chiny utrzymują kontakty i ostrożnie inwestują. Duże chińskie projekty utknęły, a granica w korytarzu wachańskim pozostaje zamknięta.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Russia becomes 1st country to formally recognize Taliban's latest rule in Afghanistan - PBS",
+     "url": "https://www.pbs.org/newshour/world/russia-becomes-1st-country-to-formally-recognize-talibans-latest-rule-in-afghanistan"
+    },
+    {
+     "title": "Afghanistan's new road to China ends at a closed border - Al Jazeera",
+     "url": "https://www.aljazeera.com/features/2026/11/14/wakhan-corridor-afghanistan-china-taliban"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "Tuż po zdobyciu Kabulu przez talibów w sierpniu 2021 r. spekulowano o wypełnieniu próżni przez Chiny i Rosję, ale mało kto spodziewał się ich interwencji, mając w pamięci doświadczenia ZSRR i USA.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Rosja 3 lipca 2025 r. jako pierwsze państwo formalnie uznała rząd talibów; był to krok dyplomatyczny, a Chiny utrzymywały z talibami relacje bez formalnego uznania.",
+      "data": "2025-07-03",
+      "url": "https://www.pbs.org/newshour/world/russia-becomes-1st-country-to-formally-recognize-talibans-latest-rule-in-afghanistan",
+      "title": "Russia becomes 1st country to formally recognize Taliban's latest rule in Afghanistan - PBS"
+     },
+     {
+      "fakt": "Do listopada 2026 r. duże chińskie inwestycje utknęły (m.in. kopalnia Mes Aynak nie ruszyła), a Chiny nie otworzyły granicy w Wachanie.",
+      "data": "2026-11-14",
+      "url": "https://www.aljazeera.com/features/2026/11/14/wakhan-corridor-afghanistan-china-taliban",
+      "title": "Afghanistan's new road to China ends at a closed border - Al Jazeera"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bogdan-goralczyk-r1-wazna-rola-chin-w-afganistanie": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Chiny będą odgrywać ważną rolę gospodarczą i polityczną w Afganistanie rządzonym przez talibów (bez wkraczania tam militarnie).",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W styczniu 2024 r. Xi Jinping jako pierwsza głowa państwa przyjął listy uwierzytelniające ambasadora talibów, a w 2025 r. chiński eksport do Afganistanu wyniósł ok. 1,8 mld dolarów. Chińskie firmy są aktywne w górnictwie, zwłaszcza złota, choć projekty idą nierówno: w czerwcu 2025 r. talibowie zerwali kontrakt naftowy nad Amu-darią z chińską spółką.",
+   "outcomeDate": "2024-01-30",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "The Azadi Briefing: China Upgrades Diplomatic Ties With The Taliban",
+     "url": "https://www.rferl.org/a/afghanistan-china-diplomatic-ties-credentials-corruption/32802674.html"
+    },
+    {
+     "title": "China Exports to Afghanistan",
+     "url": "https://tradingeconomics.com/china/exports/afghanistan"
+    },
+    {
+     "title": "China's Gold Mining in Afghanistan Is Endangered by Militants, Local Disputes",
+     "url": "https://foreignpolicy.com/2026/02/20/taliban-china-afghanistan-gold-mining-attacks/"
+    },
+    {
+     "title": "Taliban Terminate Amu Darya Oil Contract with Chinese Firm",
+     "url": "https://8am.media/eng/taliban-terminate-amu-darya-oil-contract-with-chinese-firm/"
+    }
+   ],
+   "prior": 0.82,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2021 r., tuż po przejęciu Kabulu, Chiny utrzymały ambasadę i wcześniej (w lipcu) przyjęły delegację talibów; powszechnie oczekiwano wzrostu ich wpływów, choć z ostrożnością co do inwestycji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 stycznia 2024 r. Xi Jinping przyjął listy uwierzytelniające ambasadora mianowanego przez talibów, jako pierwsza głowa państwa.",
+      "data": "2024-01-30",
+      "url": "https://www.rferl.org/a/afghanistan-china-diplomatic-ties-credentials-corruption/32802674.html",
+      "title": "The Azadi Briefing: China Upgrades Diplomatic Ties With The Taliban"
+     },
+     {
+      "fakt": "Chiński eksport do Afganistanu wyniósł w 2025 r. ok. 1,8 mld USD (dane UN Comtrade).",
+      "data": "2025",
+      "url": "https://tradingeconomics.com/china/exports/afghanistan",
+      "title": "China Exports to Afghanistan"
+     },
+     {
+      "fakt": "Po 2021 r. Chiny zdominowały afgański sektor wydobywczy; największa chińska inwestycja, w prowincji Tachar, jest warta 310–350 mln USD, a chińscy pracownicy są celem ataków.",
+      "data": "2026-02-20",
+      "url": "https://foreignpolicy.com/2026/02/20/taliban-china-afghanistan-gold-mining-attacks/",
+      "title": "China's Gold Mining in Afghanistan Is Endangered by Militants, Local Disputes"
+     },
+     {
+      "fakt": "17 czerwca 2025 r. władze talibów ogłosiły zerwanie 25-letniego kontraktu naftowego z chińską firmą Afchin.",
+      "data": "2025-06-17",
+      "url": "https://8am.media/eng/taliban-terminate-amu-darya-oil-contract-with-chinese-firm/",
+      "title": "Taliban Terminate Amu Darya Oil Contract with Chinese Firm"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazywał na chińskie interesy, sąsiedztwo, zasadę nieingerencji i obawy o Ujgurów; Chiny faktycznie rozmawiają z talibami pragmatycznie, stawiając na gospodarkę i bezpieczeństwo, bez interwencji wojskowej."
+    }
+   }
+  },
+  "bogdan-goralczyk-r1-polskie-media-bez-wegierskiego-wzoru": {
+   "person": "bogdan-goralczyk",
+   "thesis": "W Polsce sytuacja mediów nie eskaluje do podporządkowania ich władzy na wzór węgierski.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "27 grudnia 2021 r. prezydent Duda zawetował „lex TVN”, a po wyborach w 2023 r. władzę przejęła dotychczasowa opozycja. Media publiczne były za rządów PiS narzędziem propagandy, ale sektor prywatny pozostał zróżnicowany; w rankingu RSF z 2026 r. Polska zajmuje 27. miejsce.",
+   "outcomeDate": "2023",
+   "domain": "polska-polityka",
+   "evidence": [
+    {
+     "title": "President vetoes media law that threatened Poland's biggest private broadcaster",
+     "url": "https://notesfrompoland.com/2021/12/27/president-vetoes-media-law-that-threatened-polands-biggest-private-broadcaster/"
+    },
+    {
+     "title": "Poland | RSF",
+     "url": "https://rsf.org/en/country/poland"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2021 r. Sejm przyjął „lex TVN”, a Orlen przejął wcześniej Polska Press, co budziło porównania z Węgrami. Mimo to pełne powtórzenie modelu węgierskiego uchodziło za mało prawdopodobne ze względu na silne media prywatne i presję zagraniczną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Prezydent Andrzej Duda zawetował ustawę ograniczającą zagraniczną własność mediów, wymierzoną w TVN.",
+      "data": "2021-12-27",
+      "url": "https://notesfrompoland.com/2021/12/27/president-vetoes-media-law-that-threatened-polands-biggest-private-broadcaster/",
+      "title": "President vetoes media law that threatened Poland's biggest private broadcaster"
+     },
+     {
+      "fakt": "Polska zajmuje 27. miejsce na 180 w indeksie wolności prasy 2026 (31. w 2025); RSF opisuje sektor prywatny jako względnie zróżnicowany, a media publiczne z lat 2015–2023 jako narzędzia propagandy.",
+      "data": "2026",
+      "url": "https://rsf.org/en/country/poland",
+      "title": "Poland | RSF"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na nieposłuszeństwo Polaków wobec władzy w odróżnieniu od Węgrów; zmiana władzy w 2023 r. jest z tym zgodna, ale o losie „lex TVN” przesądziło weto prezydenta z obozu rządzącego."
+    }
+   }
+  },
+  "bogdan-goralczyk-r1-opozycja-nie-pokona-systemu-orbana": {
+   "person": "bogdan-goralczyk",
+   "thesis": "System Viktora Orbána zaszedł tak daleko, że nie da się go pokonać kartką wyborczą.",
+   "outcome": "chybiona",
+   "outcomeNote": "W 2022 r. opozycja przegrała, ale 12 kwietnia 2026 r. partia Tisza Pétera Magyara wygrała wybory, zdobywając według niemal pełnych wyników 138 ze 199 mandatów, czyli większość konstytucyjną, a Orbán uznał porażkę. System został więc pokonany w głosowaniu.",
+   "outcomeDate": "2026-04-12",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Peter Magyar wins Hungary election, unseating Viktor Orban after 16 years",
+     "url": "https://www.aljazeera.com/news/2026/4/12/hungary-election-early-results-show-magyars-tisza-ahead-of-orbans-fidesz"
+    }
+   ],
+   "prior": 0.4,
+   "priorConfidence": "niska",
+   "priorContext": "W sierpniu 2021 r. zjednoczona opozycja szła w sondażach łeb w łeb z Fideszem, ale system wyborczy i media sprzyjały władzy; to, czy Orbána da się w ogóle pokonać w wyborach (bez określonego terminu), było przedmiotem sporu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "12 kwietnia 2026 r. Tisza zdobyła 138 ze 199 mandatów (53,6% głosów, przy 97% policzonych komisji), a Orbán przyznał się do porażki.",
+      "data": "2026-04-12",
+      "url": "https://www.aljazeera.com/news/2026/4/12/hungary-election-early-results-show-magyars-tisza-ahead-of-orbans-fidesz",
+      "title": "Peter Magyar wins Hungary election, unseating Viktor Orban after 16 years"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "bledne",
+     "opis": "Autor uważał, że ustawy wymagające większości 2/3 zabezpieczą system nawet po przegranej Fideszu; tymczasem opozycja zdobyła właśnie większość 2/3."
+    }
+   }
+  },
+  "bogdan-goralczyk-r1-portret-mao-zostanie-na-tiananmen": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Dopóki Komunistyczna Partia Chin będzie u władzy, portret Mao będzie wisiał na bramie Tiananmen.",
+   "outcome": "otwarta",
+   "outcomeNote": "Portret Mao nadal wisi na bramie Tiananmen: agencja Reuters potwierdzała to 9 września 2026 r., w 50. rocznicę jego śmierci. Zapowiedź obejmuje jednak cały okres rządów KPCh, który trwa, więc nie da się jej jeszcze ostatecznie rozliczyć.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Mao, Cultural Revolution cast long shadow over China 50 years on (Reuters / Internazionale)",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/09/mao-cultural-revolution-cast-long-shadow-over-china-50-years-on"
+    },
+    {
+     "title": "Portraits overlooking Tiananmen – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Portraits_overlooking_Tiananmen"
+    }
+   ],
+   "prior": 0.97,
+   "priorConfidence": "wysoka",
+   "priorContext": "We wrześniu 2019 r., tuż przed 70-leciem ChRL, KPCh pod wodzą Xi Jinpinga podkreślała ciągłość z epoką Mao i nic nie wskazywało na zamiar usunięcia portretu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W 50. rocznicę śmierci Mao (9 września 2026 r.) jego 6-metrowy portret wisiał nad placem Tiananmen.",
+      "data": "2026-09-09",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/09/09/mao-cultural-revolution-cast-long-shadow-over-china-50-years-on",
+      "title": "Mao, Cultural Revolution cast long shadow over China 50 years on (Reuters / Internazionale)"
+     },
+     {
+      "fakt": "Portret na bramie jest co roku wymieniany na nowy przed świętem narodowym 1 października.",
+      "data": "2026",
+      "url": "https://en.wikipedia.org/wiki/Portraits_overlooking_Tiananmen",
+      "title": "Portraits overlooking Tiananmen – Wikipedia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bogdan-goralczyk-r1-twardy-kurs-usa-wobec-chin": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Twardy, ponadpartyjny kurs USA wobec Chin utrzyma się po odejściu Donalda Trumpa, a rywalizacja pozostanie długoterminowa.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Administracja Bidena zachowała cła nałożone przez Trumpa, a w maju 2024 r. je podniosła, m.in. na samochody elektryczne do 100% i na półprzewodniki do 50%. Twardy kurs trwał więc przez całą kadencję następcy Trumpa.",
+   "outcomeDate": "2024-05-14",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "FACT SHEET: President Biden Takes Action to Protect American Workers and Businesses from China's Unfair Trade Practices",
+     "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/05/14/fact-sheet-president-biden-takes-action-to-protect-american-workers-and-businesses-from-chinas-unfair-trade-practices"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "Jesienią 2019 r., w trakcie wojny handlowej, powszechnie mówiono o ponadpartyjnym konsensusie w Waszyngtonie wobec Chin, a czołowi Demokraci również krytykowali Pekin.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "14 maja 2024 r. Biden ogłosił podwyżki ceł na chińskie towary warte ok. 18 mld USD, m.in. na pojazdy elektryczne z 25% do 100% i półprzewodniki z 25% do 50%.",
+      "data": "2024-05-14",
+      "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/05/14/fact-sheet-president-biden-takes-action-to-protect-american-workers-and-businesses-from-chinas-unfair-trade-practices",
+      "title": "FACT SHEET: President Biden Takes Action to Protect American Workers and Businesses from China's Unfair Trade Practices"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na strukturalną rywalizację i ponadpartyjny konsensus w USA, i rzeczywiście zmiana partii u władzy nie odwróciła kursu."
+    }
+   }
+  },
+  "bogdan-goralczyk-r1-odsloniecie-memorialu-trianon-w-budapeszcie": {
+   "person": "bogdan-goralczyk",
+   "thesis": "4 czerwca 2020 r. Viktor Orbán odsłoni przed parlamentem w Budapeszcie Memoriał Jedności Narodowej upamiętniający traktat z Trianon.",
+   "outcome": "chybiona",
+   "outcomeNote": "Uroczystość zaplanowaną na 4 czerwca przełożono z powodu pandemii. Memoriał odsłonięto w Budapeszcie dopiero 20 sierpnia 2020 r., z przemówieniem Orbána.",
+   "outcomeDate": "2020-08-20",
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Why Is Viktor Orban Keeping The 100-Year-Old Treaty Of Trianon Alive?",
+     "url": "https://www.rferl.org/amp/hungary-treaty-of-trianon-orban-fidesz-ethnic-hungarians/32919124.html"
+    },
+    {
+     "title": "Hungarians standing on stage of European history as champions of survival",
+     "url": "https://2015-2022.miniszterelnok.hu/hungarians-standing-on-stage-of-european-history-as-champions-of-survival/"
+    }
+   ],
+   "prior": 0.55,
+   "priorConfidence": "niska",
+   "priorContext": "Na początku kwietnia 2020 r. rząd planował obchody stulecia Trianon z kulminacją 4 czerwca. Trwała jednak pierwsza fala pandemii z zakazami zgromadzeń, więc termin dużej uroczystości był niepewny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Ceremonia odsłonięcia Memoriału Jedności Narodowej odbyła się w Budapeszcie 20 sierpnia 2020 r.",
+      "data": "2020-08-20",
+      "url": "https://www.rferl.org/amp/hungary-treaty-of-trianon-orban-fidesz-ethnic-hungarians/32919124.html",
+      "title": "Why Is Viktor Orban Keeping The 100-Year-Old Treaty Of Trianon Alive?"
+     },
+     {
+      "fakt": "Odsłonięcie planowane na 4 czerwca przełożono z powodu epidemii koronawirusa.",
+      "data": "2020",
+      "url": "https://2015-2022.miniszterelnok.hu/hungarians-standing-on-stage-of-european-history-as-champions-of-survival/",
+      "title": "Hungarians standing on stage of European history as champions of survival"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bogdan-goralczyk-r1-sasiedzi-wegier-niechetni-memorialowi-trianon": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Memoriał Trianon w Budapeszcie nie spodoba się sąsiadom Węgier i będzie się im źle kojarzył.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Memoriał odsłonięto 20 sierpnia 2020 r. Lista nazw miejscowości wywołała krytykę, m.in. za zmadziaryzowane nazwy słowackich wsi, ale nie znaleźliśmy oficjalnych protestów państw sąsiednich przeciw temu pomnikowi. Nie ma też sondaży ani innej miary, która pokazałaby, jak odebrali go sąsiedzi.",
+   "outcomeDate": null,
+   "domain": "europa",
+   "evidence": [
+    {
+     "title": "Maďarsko odhalilo Pomník spolupatričnosti súvisiaci so storočnicou Trianonu - Pravda",
+     "url": "https://www.pravda.sk/spravy/svet/clanok/560629-madarsko-odhalilo-pomnik-spolupatricnosti-suvisiaci-so-storocnicou-trianonu"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": "niska",
+   "priorContext": "W kwietniu 2020 r. pomnik był w budowie, a jego odsłonięcie planowano na 4 czerwca, w setną rocznicę traktatu z Trianon.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "20 sierpnia 2020 r. odsłonięto w Budapeszcie pomnik z 12 537 węgierskimi nazwami miejscowości dawnego Królestwa Węgier; krytycy wskazywali, że co najmniej 2500 nazw zmadziaryzowano mimo braku węgierskiej ludności. Depesza nie odnotowuje oficjalnej reakcji Słowacji ani innych sąsiadów.",
+      "data": "2020-08-20",
+      "url": "https://www.pravda.sk/spravy/svet/clanok/560629-madarsko-odhalilo-pomnik-spolupatricnosti-suvisiaci-so-storocnicou-trianonu",
+      "title": "Maďarsko odhalilo Pomník spolupatričnosti súvisiaci so storočnicou Trianonu - Pravda"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bogdan-goralczyk-r1-brak-interwencji-wojska-w-hongkongu": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Chińskie wojsko raczej nie będzie interweniować w Hongkongu, by stłumić protesty z 2019 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Chińska armia nie użyła siły wobec demonstrantów. 16 listopada 2019 r. żołnierze w cywilnych strojach jedynie pomogli uprzątnąć zablokowaną ulicę. Protesty wygasły w 2020 r. w czasie pandemii i po narzuceniu 30 czerwca ustawy o bezpieczeństwie narodowym.",
+   "outcomeDate": "2020-06-30",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Chinese soldiers help clean up Hong Kong streets as protesters leave campuses - CNBC",
+     "url": "https://www.cnbc.com/2019/11/16/chinese-soldiers-help-clean-up-hong-kong-streets-as-protesters-leave-campuses.html"
+    },
+    {
+     "title": "2019–2020 Hong Kong protests - Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2019%E2%80%932020_Hong_Kong_protests"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "We wrześniu 2019 r. trwały gwałtowne protesty, a Pekin rotował garnizon i pokazywał siły policji zbrojnej przy granicy. Większość ekspertów uważała jednak bezpośrednią interwencję wojska za mało prawdopodobną ze względu na koszty polityczne i gospodarcze.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Żołnierze garnizonu ChALW w cywilnych ubraniach pomagali uprzątnąć gruz z drogi w Hongkongu; nie była to akcja przeciw demonstrantom.",
+      "data": "2019-11-16",
+      "url": "https://www.cnbc.com/2019/11/16/chinese-soldiers-help-clean-up-hong-kong-streets-as-protesters-leave-campuses.html",
+      "title": "Chinese soldiers help clean up Hong Kong streets as protesters leave campuses - CNBC"
+     },
+     {
+      "fakt": "Protesty słabły od początku 2020 r., a 30 czerwca 2020 r. Pekin narzucił Hongkongowi ustawę o bezpieczeństwie narodowym.",
+      "data": "2020-06-30",
+      "url": "https://en.wikipedia.org/wiki/2019%E2%80%932020_Hong_Kong_protests",
+      "title": "2019–2020 Hong Kong protests - Wikipedia"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bogdan-goralczyk-r1-pekin-bez-ustepstw-wobec-hongkongu": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Pekin nie ustąpi przed żądaniami protestujących w Hongkongu i raczej nie dojdzie tam do rozmów okrągłego stołu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "4 września 2019 r. władze Hongkongu wycofały projekt ustawy ekstradycyjnej, ale odrzuciły m.in. niezależne śledztwo w sprawie policji i amnestię dla zatrzymanych. Do okrągłego stołu nie doszło, a 30 czerwca 2020 r. Pekin narzucił Hongkongowi ustawę o bezpieczeństwie narodowym.",
+   "outcomeDate": "2020-06-30",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Hong Kong leader withdraws extradition bill that sparked protests",
+     "url": "https://www.pbs.org/newshour/world/hong-kong-leader-withdraws-extradition-bill-that-sparked-protests"
+    },
+    {
+     "title": "China's tough Hong Kong law turns 1 year old and it's already grown teeth",
+     "url": "https://www.nhpr.org/2021-06-30/chinas-tough-hong-kong-law-turns-1-year-old-and-its-already-grown-teeth"
+    }
+   ],
+   "prior": 0.92,
+   "priorConfidence": "wysoka",
+   "priorContext": "Na początku września 2019 r. protesty trwały od czerwca, a Pekin zaostrzał retorykę i odrzucał postulaty demokratyczne. Większość obserwatorów nie spodziewała się istotnych ustępstw ani negocjacji, choć projekt ekstradycyjny był już zawieszony.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Carrie Lam ogłosiła wycofanie projektu ekstradycyjnego, odrzucając niezależne śledztwo i bezwarunkowe zwolnienie zatrzymanych.",
+      "data": "2019-09-04",
+      "url": "https://www.pbs.org/newshour/world/hong-kong-leader-withdraws-extradition-bill-that-sparked-protests",
+      "title": "Hong Kong leader withdraws extradition bill that sparked protests"
+     },
+     {
+      "fakt": "30 czerwca 2020 r. weszła w życie ustawa o bezpieczeństwie narodowym; w pierwszym roku zatrzymano na jej podstawie co najmniej 130 osób.",
+      "data": "2020-06-30",
+      "url": "https://www.nhpr.org/2021-06-30/chinas-tough-hong-kong-law-turns-1-year-old-and-its-already-grown-teeth",
+      "title": "China's tough Hong Kong law turns 1 year old and it's already grown teeth"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że Pekin postawi na nękanie i wyczerpywanie społeczeństwa zamiast użycia wojska, i protesty rzeczywiście stłumiono bez interwencji armii, policją i prawem."
+    }
+   }
+  },
+  "bogdan-goralczyk-r1-swiat-po-pandemii-pod-znakiem-sporu": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Świat po pandemii będzie definiowany przez narastający spór amerykańsko-chiński.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Spór się zaostrzał: w październiku 2022 r. USA ograniczyły Chinom dostęp do zaawansowanych chipów, a w kwietniu 2025 r. cła sięgnęły 145% i 125%. W 2026 r. nastąpiło częściowe odprężenie i rozejm handlowy, a świat kształtowały też wojny w Ukrainie i z Iranem.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Commerce Implements New Export Controls on Advanced Computing and Semiconductor Manufacturing Items to the PRC",
+     "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples"
+    },
+    {
+     "title": "China responds to new Trump tariffs, will raise rate on American goods to 125 percent",
+     "url": "https://www.pbs.org/newshour/politics/china-responds-to-new-trump-tariffs-will-raise-rate-on-american-goods-to-125-percent"
+    },
+    {
+     "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What's behind it?",
+     "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2021 r. po wojnie handlowej i sporach o pochodzenie wirusa administracja Bidena utrzymywała twardy kurs wobec Chin. Określenie „nowa zimna wojna” było powszechne, a narastanie rywalizacji uchodziło za bazowy scenariusz.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA ogłosiły szerokie ograniczenia eksportu zaawansowanych chipów i technologii ich produkcji do Chin.",
+      "data": "2022-10-07",
+      "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples",
+      "title": "Commerce Implements New Export Controls on Advanced Computing and Semiconductor Manufacturing Items to the PRC"
+     },
+     {
+      "fakt": "Cła USA na towary z Chin sięgnęły 145%, a Chiny podniosły cła na towary z USA do 125%.",
+      "data": "2025-04-11",
+      "url": "https://www.pbs.org/newshour/politics/china-responds-to-new-trump-tariffs-will-raise-rate-on-american-goods-to-125-percent",
+      "title": "China responds to new Trump tariffs, will raise rate on American goods to 125 percent"
+     },
+     {
+      "fakt": "Pod koniec 2026 r. obowiązuje przedłużony do lipca rozejm handlowy, ale trwają spory o chipy i Tajwan.",
+      "data": "2026-12-29",
+      "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it",
+      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What's behind it?"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bogdan-goralczyk-r1-symetryczne-odpowiedzi-chin-na-dzialania-usa": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Chiny będą odpowiadać na twardy kurs USA na zasadzie „oko za oko” i nie ustąpią.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po wizycie Nancy Pelosi na Tajwanie w sierpniu 2022 r. Chiny zawiesiły część dialogu z USA i objęły ją sankcjami. W kwietniu 2025 r. odpowiedziały na cła Trumpa cłami 34%, które w eskalacji doszły do 125%, oraz ograniczeniami eksportu metali ziem rzadkich. Później obie strony łagodziły spór wzajemnymi ustępstwami, ale Pekin nie skapitulował.",
+   "outcomeDate": "2025-04-04",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "China Fires Back at U.S. in Escalating Trade War - Foreign Policy",
+     "url": "https://foreignpolicy.com/2025/04/04/china-fires-back-at-u-s-in-escalating-trade-war/"
+    },
+    {
+     "title": "Beijing blames US for raising trade tensions, defends rare earth curbs - Dawn",
+     "url": "https://www.dawn.com/news/1948382"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2021 r. Chiny już odpowiadały na amerykańskie cła i sankcje własnymi środkami, a w Anchorage w marcu 2021 r. otwarcie skonfrontowały się z dyplomacją USA. Powszechnie oczekiwano dalszej twardej rywalizacji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "4 kwietnia 2025 r. Chiny ogłosiły 34% cła na cały import z USA, ograniczenia eksportu siedmiu pierwiastków ziem rzadkich i wpisały firmy z USA na listy kontrolne.",
+      "data": "2025-04-04",
+      "url": "https://foreignpolicy.com/2025/04/04/china-fires-back-at-u-s-in-escalating-trade-war/",
+      "title": "China Fires Back at U.S. in Escalating Trade War - Foreign Policy"
+     },
+     {
+      "fakt": "W październiku 2025 r. Chiny broniły rozszerzonych kontroli eksportu metali ziem rzadkich mimo zapowiedzi 100% ceł przez Trumpa i oświadczyły, że nie boją się wojny handlowej.",
+      "data": "2025-10-12",
+      "url": "https://www.dawn.com/news/1948382",
+      "title": "Beijing blames US for raising trade tensions, defends rare earth curbs - Dawn"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał na poczucie siły i pewności siebie Pekinu; w 2025 r. Chiny wykorzystały realną dźwignię, m.in. metale ziem rzadkich."
+    }
+   }
+  },
+  "bogdan-goralczyk-r1-proba-rozszerzenia-pasa-i-szlaku-afganistan": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Chiny będą próbowały rozszerzyć swoją Inicjatywę Pasa i Szlaku na Afganistan.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "21 maja 2025 r. w Pekinie ministrowie spraw zagranicznych Chin, Pakistanu i Afganistanu uzgodnili pogłębienie współpracy w ramach Pasa i Szlaku oraz przedłużenie korytarza gospodarczego Chiny–Pakistan do Afganistanu. Chiny podjęły więc zapowiadaną próbę, niezależnie od tempa realizacji.",
+   "outcomeDate": "2025-05-21",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Ministry of Foreign Affairs of the PRC: informal meeting of Foreign Ministers of China, Afghanistan and Pakistan",
+     "url": "https://www.mfa.gov.cn/eng/wjbzhd/202505/t20250521_11629994.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2021 r. rozszerzenie korytarza Chiny–Pakistan na Afganistan było już wcześniej dyskutowane, a talibowie sygnalizowali otwartość na chińskie inwestycje.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "21 maja 2025 r. trójstronne spotkanie w Pekinie uzgodniło promowanie rozszerzenia korytarza CPEC do Afganistanu w ramach Pasa i Szlaku.",
+      "data": "2025-05-21",
+      "url": "https://www.mfa.gov.cn/eng/wjbzhd/202505/t20250521_11629994.html",
+      "title": "Ministry of Foreign Affairs of the PRC: informal meeting of Foreign Ministers of China, Afghanistan and Pakistan"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na chęć budowania roli regionalnego mocarstwa we współpracy z Pakistanem, co pasuje do trójstronnego formatu; motywu rywalizacji z USA nie da się z tych faktów w pełni zweryfikować."
+    }
+   }
+  },
+  "bogdan-goralczyk-r1-chiny-nieustepliwe-w-sporze-handlowym": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Chiny na pewno nie ustąpią wobec próby narzucenia im przez USA własnych warunków w sporze handlowym.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W umowie „pierwszej fazy” z 15 stycznia 2020 r. Chiny obiecały dodatkowe zakupy za 200 mld dolarów i ochronę własności intelektualnej, a większość ceł USA pozostała, więc częściowe ustępstwa były. Zakupy zrealizowały jednak tylko w 58%, a w 2025 r. odpowiedziały na nowe cła odwetem i w maju obie strony obniżyły stawki o 115 punktów procentowych. Do kapitulacji wobec warunków USA nie doszło.",
+   "outcomeDate": null,
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "Read the full U.S.-China Phase 1 trade agreement (PBS NewsHour)",
+     "url": "https://www.pbs.org/newshour/economy/read-the-full-u-s-china-phase-1-trade-agreement"
+    },
+    {
+     "title": "China bought none of the extra $200 billion of US exports in Trump's trade deal (PIIE)",
+     "url": "https://piie.com/blogs/realtime-economic-issues-watch/china-bought-none-extra-200-billion-us-exports-trumps-trade"
+    },
+    {
+     "title": "Why did the US and China slash tariffs – and what's next? (Al Jazeera)",
+     "url": "https://www.aljazeera.com/economy/2025/5/13/why-did-the-us-and-china-slash-tariffs-and-whats-next"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2019 r. rozmowy się załamały, USA podniosły cła i uderzyły w Huawei, a Pekin zaostrzył retorykę. Powszechnie spodziewano się, że Chiny nie zgodzą się na głębokie zmiany systemowe, choć częściowy kompromis z zakupami uważano za możliwy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "15 stycznia 2020 r. podpisano umowę pierwszej fazy: Chiny zobowiązały się zwiększyć zakupy o 200 mld USD i ograniczyć wymuszanie transferu technologii; cła USA na towary warte ok. 360 mld USD pozostały.",
+      "data": "2020-01-15",
+      "url": "https://www.pbs.org/newshour/economy/read-the-full-u-s-china-phase-1-trade-agreement",
+      "title": "Read the full U.S.-China Phase 1 trade agreement (PBS NewsHour)"
+     },
+     {
+      "fakt": "W latach 2020–2021 Chiny kupiły tylko 58% obiecanego eksportu z USA (290,8 z 502,4 mld USD).",
+      "data": "2022-02-08",
+      "url": "https://piie.com/blogs/realtime-economic-issues-watch/china-bought-none-extra-200-billion-us-exports-trumps-trade",
+      "title": "China bought none of the extra $200 billion of US exports in Trump's trade deal (PIIE)"
+     },
+     {
+      "fakt": "W maju 2025 r., po wzajemnej eskalacji, USA obniżyły cła na towary z Chin ze 145% do 30%, a Chiny swoje ze 125% do 10%, na 90 dni.",
+      "data": "2025-05-13",
+      "url": "https://www.aljazeera.com/economy/2025/5/13/why-did-the-us-and-china-slash-tariffs-and-whats-next",
+      "title": "Why did the US and China slash tariffs – and what's next? (Al Jazeera)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na pamięć o nierównoprawnych traktatach i żądanie równego traktowania; twardy opór Pekinu w 2025 r. jest z tym zgodny, lecz umowa z 2020 r. pokazała, że pod presją Chiny były gotowe na niesymetryczny kompromis."
+    }
+   }
+  },
+  "bogdan-goralczyk-r1-biden-przywroci-wartosci-w-dyplomacji": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Prezydent Biden przywróci znaczenie wartości w polityce zagranicznej USA, w tym kwestii Tybetu i Hongkongu, a sprawa Tajwanu zyska kluczową rangę.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Administracja Bidena w lipcu 2021 r. nałożyła sankcje na siedmiu chińskich urzędników w związku z Hongkongiem, w grudniu 2021 r. ogłosiła dyplomatyczny bojkot igrzysk w Pekinie, a 12 lipca 2024 r. Biden podpisał ustawę Resolve Tibet Act. Tybet, Hongkong i prawa człowieka wróciły więc do oficjalnej polityki wobec Chin.",
+   "outcomeDate": "2024-07-12",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "US sanctions Chinese officials over Hong Kong democracy",
+     "url": "https://www.aljazeera.com/news/2021/7/17/us-sanctions-chinese-officials-over-hong-kong-democracy"
+    },
+    {
+     "title": "China says U.S. diplomatic boycott violates Olympic spirit",
+     "url": "https://www.pbs.org/newshour/world/china-says-u-s-diplomatic-boycott-violates-olympic-spirit"
+    },
+    {
+     "title": "Statement from President Joe Biden on S. 138",
+     "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/07/12/statement-from-president-joe-biden-on-s-138-the-promoting-a-resolution-to-the-tibet-china-dispute-act"
+    }
+   ],
+   "prior": 0.87,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2020 r. Biden w kampanii zapowiadał powrót do sojuszy, demokracji i praw człowieka, krytykował Pekin za Hongkong i Sinciang oraz obiecywał spotkanie z Dalajlamą. Powszechnie oczekiwano retorycznego i częściowo praktycznego zwrotu ku wartościom.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "USA objęły sankcjami siedmiu zastępców dyrektora biura łącznikowego Chin w Hongkongu.",
+      "data": "2021-07-16",
+      "url": "https://www.aljazeera.com/news/2021/7/17/us-sanctions-chinese-officials-over-hong-kong-democracy",
+      "title": "US sanctions Chinese officials over Hong Kong democracy"
+     },
+     {
+      "fakt": "Biały Dom ogłosił dyplomatyczny bojkot igrzysk w Pekinie, powołując się na prawa człowieka.",
+      "data": "2021-12-06",
+      "url": "https://www.pbs.org/newshour/world/china-says-u-s-diplomatic-boycott-violates-olympic-spirit",
+      "title": "China says U.S. diplomatic boycott violates Olympic spirit"
+     },
+     {
+      "fakt": "Biden podpisał Resolve Tibet Act i zapowiedział dalsze naciski na Chiny, by wróciły do rozmów z Dalajlamą.",
+      "data": "2024-07-12",
+      "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/07/12/statement-from-president-joe-biden-on-s-138-the-promoting-a-resolution-to-the-tibet-china-dispute-act",
+      "title": "Statement from President Joe Biden on S. 138"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "bogdan-goralczyk-r1-tajwan-kluczowa-sprawa-po-zaprzysiezeniu": {
+   "person": "bogdan-goralczyk",
+   "thesis": "W miesiącach po zaprzysiężeniu Bidena sprawa Tajwanu urośnie do kluczowej rangi.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "W marcu 2021 r. dowódca sił USA w regionie ostrzegał w Senacie przed chińskim zagrożeniem dla Tajwanu w ciągu sześciu lat, a 16 kwietnia Biden i premier Japonii pierwszy raz od 1969 r. wpisali Cieśninę Tajwańską do wspólnego oświadczenia przywódców. W ciągu kilku miesięcy Tajwan stał się jednym z głównych tematów relacji USA–Chiny.",
+   "outcomeDate": "2021-04-16",
+   "domain": "chiny-azja",
+   "evidence": [
+    {
+     "title": "U.S.-Japan Joint Leaders' Statement: U.S.-Japan Global Partnership for a New Era",
+     "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/16/u-s-japan-joint-leaders-statement-u-s-japan-global-partnership-for-a-new-era/"
+    }
+   ],
+   "prior": 0.7,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2020 r. napięcie wokół Tajwanu już rosło (częste loty chińskiego lotnictwa, wizyty urzędników USA i sprzedaż broni), a po Bidenie oczekiwano kontynuacji twardego kursu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "16 kwietnia 2021 r. wspólne oświadczenie Bidena i Sugi podkreśliło znaczenie pokoju i stabilności w Cieśninie Tajwańskiej.",
+      "data": "2021-04-16",
+      "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/04/16/u-s-japan-joint-leaders-statement-u-s-japan-global-partnership-for-a-new-era/",
+      "title": "U.S.-Japan Joint Leaders' Statement: U.S.-Japan Global Partnership for a New Era"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wiązał to z powrotem Bidena do polityki wartości; wzrost rangi Tajwanu wynikał jednak w dużej mierze także z rywalizacji wojskowej i strategicznej z Chinami."
+    }
+   }
+  },
+  "bogdan-goralczyk-r1-nowy-pivot-usa-ku-azji": {
+   "person": "bogdan-goralczyk",
+   "thesis": "Administracja Bidena dokona kolejnego zwrotu USA ku Azji.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Administracja Bidena zawarła we wrześniu 2021 r. pakt AUKUS z Wielką Brytanią i Australią, w lutym 2022 r. ogłosiła strategię dla Indo-Pacyfiku, a w sierpniu 2023 r. zorganizowała w Camp David pierwszy samodzielny szczyt z Japonią i Koreą Południową. Region stał się jednym z głównych priorytetów, mimo zaangażowania USA w sprawy Ukrainy i Bliskiego Wschodu.",
+   "outcomeDate": "2022-02-11",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "UK, US and Australia launch new security partnership (GOV.UK)",
+     "url": "https://www.gov.uk/government/news/uk-us-and-australia-launch-new-security-partnership"
+    },
+    {
+     "title": "Fact Sheet: Indo-Pacific Strategy of the United States",
+     "url": "https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2022/02/11/fact-sheet-indo-pacific-strategy-of-the-united-states"
+    },
+    {
+     "title": "Fact Sheet: The Trilateral Leaders' Summit at Camp David",
+     "url": "https://www.presidency.ucsb.edu/documents/fact-sheet-the-trilateral-leaders-summit-camp-david"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2020 r., tuż po wyborach, panował ponadpartyjny konsensus, że Chiny są głównym rywalem USA, a Biden zapowiadał odbudowę sojuszy. Większość obserwatorów spodziewała się utrzymania priorytetu Azji.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "15 września 2021 r. USA, Wielka Brytania i Australia ogłosiły partnerstwo obronne AUKUS, którego pierwszym projektem są okręty podwodne o napędzie jądrowym dla Australii.",
+      "data": "2021-09-15",
+      "url": "https://www.gov.uk/government/news/uk-us-and-australia-launch-new-security-partnership",
+      "title": "UK, US and Australia launch new security partnership (GOV.UK)"
+     },
+     {
+      "fakt": "11 lutego 2022 r. Biały Dom opublikował Strategię USA dla Indo-Pacyfiku, zapowiadającą wzmocnienie sojuszy i obecności w regionie.",
+      "data": "2022-02-11",
+      "url": "https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2022/02/11/fact-sheet-indo-pacific-strategy-of-the-united-states",
+      "title": "Fact Sheet: Indo-Pacific Strategy of the United States"
+     },
+     {
+      "fakt": "18 sierpnia 2023 r. w Camp David przywódcy USA, Japonii i Korei Południowej uzgodnili coroczne spotkania i wspólne ćwiczenia wojskowe.",
+      "data": "2023-08-18",
+      "url": "https://www.presidency.ucsb.edu/documents/fact-sheet-the-trilateral-leaders-summit-camp-david",
+      "title": "Fact Sheet: The Trilateral Leaders' Summit at Camp David"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor uznał, że rywalizacja przypominająca nową zimną wojnę nie zostawia USA innego wyjścia, a strategia i sojusze Bidena w regionie były wyraźnie odpowiedzią na wzrost Chin."
+    }
+   }
+  }
+ }
+}
