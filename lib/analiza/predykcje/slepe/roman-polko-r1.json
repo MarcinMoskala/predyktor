@@ -1,0 +1,757 @@
+{
+ "oceniajacy": "claude",
+ "data": "2026-12-30",
+ "kontrola": [],
+ "oceny": {
+  "roman-polko-r1-zapora-pozwoli-wycofac-wojsko-z-granicy": {
+   "person": "roman-polko",
+   "thesis": "Po zbudowaniu zapory z czujnikami na granicy z Białorusią będzie można luzować zwarte oddziały wojska i zostawić ochronę tego obszaru Straży Granicznej, a wcześniej nie.",
+   "outcome": "chybiona",
+   "outcomeNote": "Fizyczną zaporę ukończono 30 czerwca 2022 r. Liczba żołnierzy na granicy spadła potem wyraźnie (w sierpniu 2023 r. wspierało Straż Graniczną ok. 2 tys.), ale wojsko nie odeszło. W sierpniu 2023 r. zapowiedziano ok. 10 tys. żołnierzy, w 2024 r. ruszyła operacja „Bezpieczne Podlasie” (do 17 tys.), a w 2026 r. bezpośrednio w rejonie działało wciąż ok. 4 tys.",
+   "outcomeDate": "2023-08-10",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "MSWiA – zakończenie budowy fizycznej części zapory",
+     "url": "https://www.gov.pl/web/mswia/zakonczenie-budowy-fizycznej-czesci-zapory-na-granicy-polsko-bialoruskiej--wydarzenie-z-udzialem-kierownictwa-mswia"
+    },
+    {
+     "title": "TVN24 – dodatkowe dwa tysiące żołnierzy wesprze Straż Graniczną",
+     "url": "https://tvn24.pl/polska/granica-polski-z-bialorusia-wiceszef-mswia-dodatkowe-dwa-tysiace-zolnierzy-wesprze-straz-graniczna-st7284893"
+    },
+    {
+     "title": "TVN24 – Poland plans to send up to 10,000 soldiers to border with Belarus",
+     "url": "https://tvn24.pl/tvn24-news-in-english/poland-plans-to-send-up-to-10000-soldiers-to-border-with-belarus-st7286951"
+    },
+    {
+     "title": "Defence24 – Wojsko Polskie czy wartownicza służba graniczna?",
+     "url": "https://defence24.pl/sily-zbrojne/wojsko-polskie-czy-wartownicza-sluzba-graniczna"
+    }
+   ],
+   "prior": 0.45,
+   "priorConfidence": "niska",
+   "priorContext": "W listopadzie 2021 r. kryzys na granicy narastał, pełniło tam służbę kilkanaście tysięcy żołnierzy, a ustawa o budowie zapory została właśnie przyjęta. Można było oczekiwać zmniejszenia sił po jej ukończeniu, ale zachowanie Białorusi i Rosji było bardzo niepewne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "30 czerwca 2022 r. zakończono budowę ok. 187 km fizycznej zapory na granicy z Białorusią.",
+      "data": "2022-06-30",
+      "url": "https://www.gov.pl/web/mswia/zakonczenie-budowy-fizycznej-czesci-zapory-na-granicy-polsko-bialoruskiej--wydarzenie-z-udzialem-kierownictwa-mswia",
+      "title": "MSWiA – zakończenie budowy fizycznej części zapory"
+     },
+     {
+      "fakt": "9 sierpnia 2023 r. Straż Graniczną wspierało ok. 2 tys. żołnierzy i zdecydowano o skierowaniu kolejnych 2 tys.",
+      "data": "2023-08-09",
+      "url": "https://tvn24.pl/polska/granica-polski-z-bialorusia-wiceszef-mswia-dodatkowe-dwa-tysiace-zolnierzy-wesprze-straz-graniczna-st7284893",
+      "title": "TVN24 – dodatkowe dwa tysiące żołnierzy wesprze Straż Graniczną"
+     },
+     {
+      "fakt": "10 sierpnia 2023 r. szef MON zapowiedział ok. 10 tys. żołnierzy na granicy: 4 tys. do bezpośredniego wsparcia SG i 6 tys. w odwodzie.",
+      "data": "2023-08-10",
+      "url": "https://tvn24.pl/tvn24-news-in-english/poland-plans-to-send-up-to-10000-soldiers-to-border-with-belarus-st7286951",
+      "title": "TVN24 – Poland plans to send up to 10,000 soldiers to border with Belarus"
+     },
+     {
+      "fakt": "Według rzecznika Dowództwa Operacyjnego w operacji „Bezpieczne Podlasie” na granicy z Białorusią bezpośrednio zaangażowanych było ok. 4 tys. żołnierzy i ponad 1 tys. w gotowości.",
+      "data": "2026-07-12",
+      "url": "https://defence24.pl/sily-zbrojne/wojsko-polskie-czy-wartownicza-sluzba-graniczna",
+      "title": "Defence24 – Wojsko Polskie czy wartownicza służba graniczna?"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor zakładał, że zapora z czujnikami zatrzyma falę migracyjną i odciąży wojsko; zapora ograniczyła przekroczenia, lecz presja trwała, a od 2023 r. wojsko ponownie wzmacniano."
+    }
+   }
+  },
+  "roman-polko-r1-rosja-storpeduje-konferencje-bliskowschodnia-w-warszawie": {
+   "person": "roman-polko",
+   "thesis": "Rosyjska dyplomacja będzie usilnie starała się storpedować warszawską konferencję bliskowschodnią z lutego 2019 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "22 stycznia 2019 r. Rosja odmówiła udziału, nazywając konferencję platformą antyirańską i narzędziem interesów USA. W dniach konferencji (13–14 lutego) zorganizowała w Soczi szczyt z Turcją i Iranem, a tuż przed nią gościła w Moskwie frakcje palestyńskie, które ją bojkotowały. Nie znaleziono jednak dowodów, by Moskwa naciskała na inne państwa, a konferencja się odbyła.",
+   "outcomeDate": "2019-02-14",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Russia rejects US Middle East summit (China Daily)",
+     "url": "https://www.chinadaily.com.cn/a/201901/24/WS5c491301a3106c65c34e6355.html"
+    },
+    {
+     "title": "Russia, Turkey and Iran hold rival conference to US-backed Warsaw summit (Euronews)",
+     "url": "https://www.euronews.com/2019/02/14/russia-turkey-and-iran-hold-rival-conference-to-us-backed-warsaw-summit"
+    },
+    {
+     "title": "WAFA: Fatah official meets Russian deputy foreign minister",
+     "url": "https://english.wafa.ps/Pages/Details/97337"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "W styczniu 2019 r. USA i Polska zapowiedziały konferencję odbieraną jako wymierzoną w Iran, a Ławrow już publicznie wyrażał wątpliwości. Sprzeciw Moskwy, sojusznika Teheranu, był bardzo prawdopodobny, a skala jej przeciwdziałania mniej pewna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "MSZ Rosji ogłosiło, że nie weźmie udziału w konferencji, określając ją jako „platformę antyirańską” i próbę przedstawienia celów USA jako stanowiska społeczności międzynarodowej.",
+      "data": "2019-01-22",
+      "url": "https://www.chinadaily.com.cn/a/201901/24/WS5c491301a3106c65c34e6355.html",
+      "title": "Russia rejects US Middle East summit (China Daily)"
+     },
+     {
+      "fakt": "W czasie konferencji w Warszawie Rosja, Turcja i Iran prowadziły w Soczi konkurencyjne spotkanie.",
+      "data": "2019-02-14",
+      "url": "https://www.euronews.com/2019/02/14/russia-turkey-and-iran-hold-rival-conference-to-us-backed-warsaw-summit",
+      "title": "Russia, Turkey and Iran hold rival conference to US-backed Warsaw summit (Euronews)"
+     },
+     {
+      "fakt": "Przed spotkaniem frakcji palestyńskich w Moskwie przedstawiciel Fatahu podziękował Rosji za odmowę udziału w konferencji warszawskiej, którą Palestyńczycy bojkotowali.",
+      "data": "2019-02-11",
+      "url": "https://english.wafa.ps/Pages/Details/97337",
+      "title": "WAFA: Fatah official meets Russian deputy foreign minister"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "roman-polko-r1-talibow-nie-zalatwi-jedno-porozumienie": {
+   "person": "roman-polko",
+   "thesis": "Problemu talibów nie da się zamknąć jednym porozumieniem.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "USA podpisały z talibami porozumienie w lutym 2020 r., ale walki trwały, a w sierpniu 2021 r. talibowie zajęli Kabul. Problem terroryzmu pozostał: w 2022 r. w Kabulu zabito przywódcę Al-Kaidy, a ONZ w 2026 r. opisywała wsparcie talibów dla pakistańskich talibów (TTP).",
+   "outcomeDate": "2021-08-15",
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "United States–Taliban deal",
+     "url": "https://en.wikipedia.org/wiki/United_States%E2%80%93Taliban_deal"
+    },
+    {
+     "title": "Killing of Ayman al-Zawahiri",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_Ayman_al-Zawahiri"
+    },
+    {
+     "title": "Taliban support fuels deadlier TTP attacks in Pakistan: UN",
+     "url": "https://www.dawn.com/news/2022505"
+    }
+   ],
+   "prior": 0.88,
+   "priorConfidence": "wysoka",
+   "priorContext": "We wrześniu 2019 r. Trump właśnie zerwał rozmowy z talibami i zdymisjonował Boltona; panował duży sceptycyzm, czy jakakolwiek umowa zakończy konflikt.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Porozumienie USA–talibowie podpisano 29 lutego 2020 r.; talibowie już w marcu 2020 r. wznowili ataki, a 15 sierpnia 2021 r. przejęli Kabul.",
+      "data": "2021-08-15",
+      "url": "https://en.wikipedia.org/wiki/United_States%E2%80%93Taliban_deal",
+      "title": "United States–Taliban deal"
+     },
+     {
+      "fakt": "31 lipca 2022 r. USA zabiły w centrum Kabulu przywódcę Al-Kaidy Ajmana az-Zawahiriego; Waszyngton uznał jego pobyt za rażące naruszenie porozumienia.",
+      "data": "2022-07-31",
+      "url": "https://en.wikipedia.org/wiki/Killing_of_Ayman_al-Zawahiri",
+      "title": "Killing of Ayman al-Zawahiri"
+     },
+     {
+      "fakt": "Raport zespołu monitorującego ONZ za grudzień 2025 – czerwiec 2026 stwierdza, że talibowie nadal wspierali TTP, co nasiliło ataki w Pakistanie i starcia graniczne.",
+      "data": "2026",
+      "url": "https://www.dawn.com/news/2022505",
+      "title": "Taliban support fuels deadlier TTP attacks in Pakistan: UN"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor ostrzegał, że ustępstwa wobec terrorystów rozniecą konflikt; po porozumieniu talibowie nasilili ataki, przejęli władzę i nie zerwali z ugrupowaniami zbrojnymi."
+    }
+   }
+  },
+  "roman-polko-r1-dymisja-boltona-nie-zaszkodzi-wspolpracy-z-polska": {
+   "person": "roman-polko",
+   "thesis": "Dymisja Johna Boltona nie zaszkodzi współpracy USA z Polską w dziedzinie bezpieczeństwa, w tym projektowi Fort Trump.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Niespełna dwa tygodnie po wypowiedzi, 23 września 2019 r., prezydenci podpisali deklarację o pogłębieniu współpracy obronnej, a w sierpniu 2020 r. zawarto umowę EDCA zwiększającą obecność wojsk USA. Stała baza pod nazwą „Fort Trump” nie powstała, ale wzmocnienie obecności postępowało.",
+   "outcomeDate": "2020-08-15",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "US, Polish presidents sign pact to boost American military presence in Poland",
+     "url": "https://www.militarytimes.com/global/europe/2019/09/24/us-polish-presidents-sign-pact-to-boost-american-military-presence-in-poland/"
+    },
+    {
+     "title": "Prezydent ratyfikował polsko-amerykańską umowę wojskową (Defence24)",
+     "url": "https://defence24.pl/sily-zbrojne/prezydent-ratyfikowal-polsko-amerykanska-umowe-wojskowa"
+    }
+   ],
+   "prior": 0.93,
+   "priorConfidence": "srednia",
+   "priorContext": "Bolton odszedł 10 września 2019 r., gdy po czerwcowej deklaracji Trump–Duda trwały już prace nad wskazaniem lokalizacji wojsk USA, a podpisanie kolejnego dokumentu było spodziewane jeszcze we wrześniu.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Trump i Duda podpisali w Nowym Jorku deklarację o pogłębieniu współpracy obronnej, wskazującą sześć lokalizacji i ok. 1000 dodatkowych żołnierzy USA.",
+      "data": "2019-09-23",
+      "url": "https://www.militarytimes.com/global/europe/2019/09/24/us-polish-presidents-sign-pact-to-boost-american-military-presence-in-poland/",
+      "title": "US, Polish presidents sign pact to boost American military presence in Poland"
+     },
+     {
+      "fakt": "9 listopada 2020 r. prezydent ratyfikował umowę o wzmocnionej współpracy obronnej z USA, podpisaną 15 sierpnia 2020 r.",
+      "data": "2020-11-09",
+      "url": "https://defence24.pl/sily-zbrojne/prezydent-ratyfikowal-polsko-amerykanska-umowe-wojskowa",
+      "title": "Prezydent ratyfikował polsko-amerykańską umowę wojskową (Defence24)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że przychylność wobec Polski nie zależała od Boltona, bo sprzyjał jej też Trump i struktury wojskowe, co potwierdziły kolejne porozumienia."
+    }
+   }
+  },
+  "roman-polko-r1-porozumienie-o-trwalym-wzmocnieniu-wojsk-usa": {
+   "person": "roman-polko",
+   "thesis": "Dojdzie do zawarcia i ratyfikacji porozumienia o trwałym wzmocnieniu obecności wojsk USA w Polsce.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po deklaracjach z czerwca i września 2019 r. umowę EDCA podpisano 15 sierpnia 2020 r. w Warszawie. Sejm i Senat wyraziły zgodę, a 9 listopada 2020 r. prezydent Duda ją ratyfikował.",
+   "outcomeDate": "2020-11-09",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Prezydent ratyfikował polsko-amerykańską umowę wojskową (Defence24)",
+     "url": "https://defence24.pl/sily-zbrojne/prezydent-ratyfikowal-polsko-amerykanska-umowe-wojskowa"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2019 r. negocjacje MON z Pentagonem były zaawansowane i spodziewano się ogłoszenia porozumienia przy wizycie Dudy w Waszyngtonie 12 czerwca. Niepewne były skala i forma obecności, mniej samo zawarcie porozumienia.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Umowę o wzmocnionej współpracy obronnej podpisano 15 sierpnia 2020 r., a 9 listopada 2020 r. prezydent ją ratyfikował.",
+      "data": "2020-11-09",
+      "url": "https://defence24.pl/sily-zbrojne/prezydent-ratyfikowal-polsko-amerykanska-umowe-wojskowa",
+      "title": "Prezydent ratyfikował polsko-amerykańską umowę wojskową (Defence24)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor powołał się na zgodność Kongresu i administracji USA co do wiarygodności Polski jako partnera, a porozumienie rzeczywiście doszło do skutku."
+    }
+   }
+  },
+  "roman-polko-r1-wzmocniona-obecnosc-usa-w-polsce-nieodwracalna": {
+   "person": "roman-polko",
+   "thesis": "Wzmocnienie amerykańskiej obecności wojskowej w Polsce, które zaczęło się za Trumpa, jest nieodwracalne i nie zostanie cofnięte mimo nieprzychylności części polityków z Francji i Niemiec.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "W 2019 r. w Polsce stacjonowało rotacyjnie około 4,5 tys. żołnierzy USA, a pod koniec 2026 r. około 10 tys.; w marcu 2023 r. powstał w Poznaniu pierwszy stały garnizon armii USA. W maju 2026 r. Pentagon odwołał jednak rotację brygady (ok. 4 tys. żołnierzy), a decyzja o nowej stałej bazie i zapowiedzianych dodatkowych 5 tys. żołnierzy wciąż nie zapadła. Wzmocnienie dotąd się utrzymało, ale teza nie ma terminu, więc nie da się jej ostatecznie zamknąć.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "A great day for Poland: declaration on defence cooperation signed",
+     "url": "https://www.gov.pl/web/national-defence/a-great-day-for-poland-declaration-on-defence-cooperation-signed"
+    },
+    {
+     "title": "Army establishes permanent garrison in Poland",
+     "url": "https://www.army.mil/article/265027/army_establishes_permanent_garrison_in_poland"
+    },
+    {
+     "title": "Pentagon 'greenlit' permanent presence of US troops in Poland, official says",
+     "url": "https://www.militarytimes.com/news/pentagon-congress/2026/11/12/pentagon-greenlit-permanent-presence-of-us-troops-in-poland-official-says/"
+    },
+    {
+     "title": "Polish foreign minister denies government dispute over costs of planned US military base",
+     "url": "https://notesfrompoland.com/2026/12/28/polish-foreign-minister-denies-government-dispute-over-costs-of-planned-us-military-base"
+    }
+   ],
+   "prior": 0.82,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec maja 2019 r. oczekiwano rychłej wizyty Dudy w Waszyngtonie (12 czerwca) i ogłoszenia zwiększenia kontyngentu, choć raczej nie w formie dużej stałej bazy „Fort Trump”. Po 2014 r. obecność USA i NATO na wschodniej flance stale rosła, a jej szybkie cofnięcie uważano za mało prawdopodobne, mimo nieprzewidywalności Trumpa.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Deklaracja z 23 września 2019 r. wskazywała na około 4500 żołnierzy USA rotacyjnie w Polsce i zapowiadała zwiększenie o około 1000.",
+      "data": "2019-09-23",
+      "url": "https://www.gov.pl/web/national-defence/a-great-day-for-poland-declaration-on-defence-cooperation-signed",
+      "title": "A great day for Poland: declaration on defence cooperation signed"
+     },
+     {
+      "fakt": "21 marca 2023 r. w Poznaniu utworzono stały garnizon armii USA (US Army Garrison Poland).",
+      "data": "2023-03-21",
+      "url": "https://www.army.mil/article/265027/army_establishes_permanent_garrison_in_poland",
+      "title": "Army establishes permanent garrison in Poland"
+     },
+     {
+      "fakt": "W listopadzie 2026 r. w Polsce przebywało około 10 tys. żołnierzy USA, głównie rotacyjnie; w maju 2026 r. odwołano planowane rozmieszczenie ponad 4 tys. żołnierzy.",
+      "data": "2026-11-12",
+      "url": "https://www.militarytimes.com/news/pentagon-congress/2026/11/12/pentagon-greenlit-permanent-presence-of-us-troops-in-poland-official-says/",
+      "title": "Pentagon 'greenlit' permanent presence of US troops in Poland, official says"
+     },
+     {
+      "fakt": "28 grudnia 2026 r. szef MSZ Radosław Sikorski mówił, że decyzja o stałej bazie przesunęła się na 2027 r., a liczba żołnierzy USA jest niższa niż w chwili objęcia urzędu przez prezydenta Nawrockiego.",
+      "data": "2026-12-28",
+      "url": "https://notesfrompoland.com/2026/12/28/polish-foreign-minister-denies-government-dispute-over-costs-of-planned-us-military-base",
+      "title": "Polish foreign minister denies government dispute over costs of planned US military base"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na tworzone przez Trumpa fakty dokonane mimo niechęci części Francuzów i Niemców; infrastruktura i porozumienia rzeczywiście utrwaliły obecność, lecz odwołana rotacja z 2026 r. pokazała, że zależy ona nadal od bieżących decyzji USA."
+    }
+   }
+  },
+  "roman-polko-r1-porzucenie-misji-sprowadzi-terroryzm-lub-imigracje": {
+   "person": "roman-polko",
+   "thesis": "Jeśli Zachód, w tym Polska, przestanie angażować się w misje takie jak w Afganistanie, rozwiną się tam siatki terrorystyczne, co sprowadzi zamachy na terytorium Polski, a w najlepszym razie masową imigrację.",
+   "outcome": "otwarta",
+   "outcomeNote": "Polska wycofała żołnierzy z Afganistanu 30 czerwca 2021 r., a ostatni Amerykanie wyszli 30 sierpnia 2021 r. Według zespołu monitorującego ONZ w kraju działa ponad 20 organizacji terrorystycznych, a Afgańczycy w 2025 r. złożyli w krajach UE+ ok. 117 tys. wniosków azylowych, w dużej części ponownych. Nie znaleźliśmy jednak zamachu w Polsce powiązanego z siatkami z Afganistanu ani masowej imigracji stamtąd do Polski; autor nie podał terminu.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Resolute Support Mission – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Resolute_Support_Mission"
+    },
+    {
+     "title": "Amu TV – raport zespołu monitorującego ONZ",
+     "url": "https://amu.tv/216713/"
+    },
+    {
+     "title": "EUAA – Latest Asylum Trends, applications",
+     "url": "http://euaa.europa.eu/latest-asylum-trends-annual-analysis/applications/"
+    }
+   ],
+   "prior": 0.1,
+   "priorConfidence": "srednia",
+   "priorContext": "W maju 2019 r. USA prowadziły z talibami rozmowy o wycofaniu wojsk, a Polska utrzymywała w Afganistanie kilkusetosobowy kontyngent. Zagrożenie terrorystyczne dla samej Polski uchodziło za niskie, a Afgańczycy rzadko wybierali ją jako kraj docelowy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Polska miała w misji Resolute Support 290 osób (luty 2021) i wycofała je 30 czerwca 2021 r.; ostatni żołnierze USA opuścili Afganistan 30 sierpnia 2021 r.",
+      "data": "2021-08-30",
+      "url": "https://en.wikipedia.org/wiki/Resolute_Support_Mission",
+      "title": "Resolute Support Mission – Wikipedia"
+     },
+     {
+      "fakt": "Zespół monitorujący Rady Bezpieczeństwa ONZ podał, że w Afganistanie działa ponad 20 międzynarodowych i regionalnych organizacji terrorystycznych.",
+      "data": "2025-12-19",
+      "url": "https://amu.tv/216713/",
+      "title": "Amu TV – raport zespołu monitorującego ONZ"
+     },
+     {
+      "fakt": "W 2025 r. Afgańczycy złożyli w krajach UE+ ok. 117 tys. wniosków azylowych (o 33% więcej niż w 2024 r., poniżej poziomu z 2022 r.); 41% to wnioski ponowne.",
+      "data": "2025",
+      "url": "http://euaa.europa.eu/latest-asylum-trends-annual-analysis/applications/",
+      "title": "EUAA – Latest Asylum Trends, applications"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że brak obecności wojskowej pozwoli rozwinąć się siatkom terrorystycznym; grupy te w Afganistanie działają, ale nie przełożyło się to na zamachy w Polsce ani masową imigrację do niej."
+    }
+   }
+  },
+  "roman-polko-r1-zaniedbany-iran-bron-jadrowa-dla-terrorystow": {
+   "person": "roman-polko",
+   "thesis": "Jeśli sprawa irańskiego programu nuklearnego zostanie pozostawiona sama sobie, broń jądrowa trafi w końcu w ręce ludzi nieobliczalnych lub terrorystów, którzy dokonają zamachu bombą atomową.",
+   "outcome": "nierozstrzygalna",
+   "outcomeNote": "Zapowiedź dotyczyła sytuacji, w której świat zostawia irański program nuklearny samemu sobie. Tak się nie stało: USA i Izrael zbrojnie zaatakowały irańskie obiekty jądrowe, a 7 grudnia 2026 r. programem zajmowała się Rada Bezpieczeństwa ONZ.",
+   "outcomeDate": null,
+   "domain": "bliski-wschod",
+   "evidence": [
+    {
+     "title": "Iran says it will continue nuclear activities “more vigorously than before”",
+     "url": "https://www.dukagjini.com/en/2026/12/iran-continue-nuclear-activities-vigorously/"
+    },
+    {
+     "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+     "url": "https://news.un.org/en/story/2026/12/1168949"
+    }
+   ],
+   "prior": null,
+   "priorConfidence": null,
+   "priorContext": "",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według irańskich władz i MAEA ataki USA i Izraela zniszczyły lub poważnie uszkodziły trzy działające wówczas zakłady wzbogacania uranu; Iran zapowiada dalsze prace.",
+      "data": "2026-12-27",
+      "url": "https://www.dukagjini.com/en/2026/12/iran-continue-nuclear-activities-vigorously/",
+      "title": "Iran says it will continue nuclear activities “more vigorously than before”"
+     },
+     {
+      "fakt": "Rada Bezpieczeństwa ONZ wysłuchała informacji o irańskim programie nuklearnym, w tym o działaniach weryfikacyjnych MAEA.",
+      "data": "2026-12-07",
+      "url": "https://news.un.org/en/story/2026/12/1168949",
+      "title": "Security Council LIVE: Updates on Iran’s nuclear programme"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "roman-polko-r1-dowodztwo-v-korpusu-dowodzenie-na-miejscu": {
+   "person": "roman-polko",
+   "thesis": "Dzięki stacjonowaniu dowództwa V Korpusu w Polsce w razie kryzysu siły amerykańskie będą miały dowództwo na miejscu.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Wysunięte dowództwo V Korpusu otwarto w Poznaniu 20 listopada 2020 r. Po inwazji Rosji na Ukrainę w 2022 r. Korpus przerzucił do Europy także dowództwo główne (do Niemiec i Polski) i dostał zadanie nadzorowania dodatkowych wojsk USA, a Poznań służy jako ośrodek dowodzenia. Główna siedziba Korpusu pozostaje jednak w Fort Knox w USA.",
+   "outcomeDate": "2022",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Victory Corps Deploys Main Headquarters to Europe",
+     "url": "https://www.army.mil/article/254429/victory_corps_deploys_main_headquarters_to_europe"
+    },
+    {
+     "title": "Army's base in Poland (Stars and Stripes)",
+     "url": "https://www.stripes.com/theaters/europe/2023-03-28/army-poland-base-9627391.html"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "srednia",
+   "priorContext": "W sierpniu 2020 r. podpisano umowę EDCA, która przewidywała wysunięte dowództwo V Korpusu w Polsce, a US Army już zapowiadała jego utworzenie. Otwarte pozostawało głównie to, jak szeroką rolę dostanie ono w realnym kryzysie.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "3 marca 2022 r. US Army ogłosiła przerzut dowództwa głównego V Korpusu do Europy (ok. 300 żołnierzy do Niemiec i Polski), jako uzupełnienie wysuniętego dowództwa w Poznaniu, do dowodzenia siłami lądowymi USA.",
+      "data": "2022-03-03",
+      "url": "https://www.army.mil/article/254429/victory_corps_deploys_main_headquarters_to_europe",
+      "title": "Victory Corps Deploys Main Headquarters to Europe"
+     },
+     {
+      "fakt": "Po inwazji V Korpus, z wysuniętym dowództwem w Poznaniu, otrzymał zadanie nadzorowania tysięcy dodatkowych żołnierzy USA przysłanych do Europy lub przemieszczonych w jej obrębie.",
+      "data": "2023-03-28",
+      "url": "https://www.stripes.com/theaters/europe/2023-03-28/army-poland-base-9627391.html",
+      "title": "Army's base in Poland (Stars and Stripes)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "trafne",
+     "opis": "Autor wskazał, że obecność dowództwa da na miejscu strukturę zdolną dowodzić wojskami w kryzysie, i tak zadziałało to po lutym 2022 r."
+    }
+   }
+  },
+  "roman-polko-r1-nowe-zachety-zwieksza-zainteresowanie-wojskiem": {
+   "person": "roman-polko",
+   "thesis": "Nowe zachęty, w tym kwalifikacje techniczne przydatne także w cywilu, powinny zwiększyć zainteresowanie młodych ludzi wstępowaniem do wojska.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Zainteresowanie wojskiem wyraźnie wzrosło: do służby zawodowej powołano 9,7 tys. osób w 2021 r., 13,8 tys. w 2022 r., 25,2 tys. w 2023 r. i 19,4 tys. w 2024 r. Liczba wniosków o szkolenie podstawowe w dobrowolnej służbie wzrosła z ponad 25 tys. w 2022 r. do ponad 63 tys. w 2023 i 2024 r. Dane nie pozwalają jednak oddzielić wpływu samych zachęt od skutków wojny w Ukrainie, która wybuchła w lutym 2022 r.",
+   "outcomeDate": "2023",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Liczba rekrutów do armii spadła trzykrotnie? Fałsz (Demagog)",
+     "url": "https://demagog.org.pl/wypowiedzi/liczba-rekrutow-do-armii-spadla-trzykrotnie-falsz-nawrockiego/"
+    },
+    {
+     "title": "Liczba rekrutów do armii spadła trzykrotnie? Fałsz (Demagog)",
+     "url": "https://demagog.org.pl/wypowiedzi/liczba-rekrutow-do-armii-spadla-trzykrotnie-falsz-nawrockiego/"
+    },
+    {
+     "title": "13 742 żołnierzy w 2022 roku wstąpiło do wojska (MON)",
+     "url": "https://www.gov.pl/web/obrona-narodowa/13-742-zolnierzy-w-2022-roku-wstapilo-do-wojska-to-byl-rekord-od-czasu-zlikwidowania-obowiazkowej-sluzby-wojskowej"
+    }
+   ],
+   "prior": 0.75,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec października 2021 r. rząd właśnie przedstawił projekt ustawy o obronie Ojczyzny, zakładający rozbudowę armii i nowe zachęty, a trwał kryzys na granicy z Białorusią. Liczba powołań już wcześniej rosła (7,5 tys. w 2020 r.), więc dalszy wzrost zainteresowania był dość prawdopodobny.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Powołania do zawodowej służby wojskowej: 7,5 tys. w 2020 r., 9,7 tys. w 2021 r., 13,8 tys. w 2022 r., 25,2 tys. w 2023 r., 19,4 tys. w 2024 r.",
+      "data": "2024",
+      "url": "https://demagog.org.pl/wypowiedzi/liczba-rekrutow-do-armii-spadla-trzykrotnie-falsz-nawrockiego/",
+      "title": "Liczba rekrutów do armii spadła trzykrotnie? Fałsz (Demagog)"
+     },
+     {
+      "fakt": "Wnioski o szkolenie podstawowe w dobrowolnej zasadniczej służbie wojskowej: ponad 25 tys. w 2022 r. oraz po ponad 63 tys. w 2023 i 2024 r.",
+      "data": "2024",
+      "url": "https://demagog.org.pl/wypowiedzi/liczba-rekrutow-do-armii-spadla-trzykrotnie-falsz-nawrockiego/",
+      "title": "Liczba rekrutów do armii spadła trzykrotnie? Fałsz (Demagog)"
+     },
+     {
+      "fakt": "W 2022 r. do zawodowej służby wstąpiło 13 742 żołnierzy, najwięcej od zniesienia obowiązkowego poboru.",
+      "data": "2023-01-28",
+      "url": "https://www.gov.pl/web/obrona-narodowa/13-742-zolnierzy-w-2022-roku-wstapilo-do-wojska-to-byl-rekord-od-czasu-zlikwidowania-obowiazkowej-sluzby-wojskowej",
+      "title": "13 742 żołnierzy w 2022 roku wstąpiło do wojska (MON)"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "roman-polko-r1-niezawodowa-sluzba-pozwoli-zbudowac-rezerwy": {
+   "person": "roman-polko",
+   "thesis": "Przewidziane w projekcie ustawy niezawodowe formy służby pozwolą w przyszłości budować rezerwy wojskowe, czego nie da się zrobić, opierając się tylko na armii zawodowej i jej emerytach.",
+   "outcome": "kierunek-zgodny",
+   "outcomeNote": "Ustawa o obronie Ojczyzny z 2022 r. wprowadziła dobrowolną zasadniczą służbę wojskową; do około maja 2025 r. szkolenie podstawowe przeszło w niej około 79 tys. osób, a niemal 32 tys. po szkoleniu specjalistycznym zasiliło armię zawodową. Rezerwy są więc w ten sposób uzupełniane, ale pod koniec 2026 r. ogólna liczba rezerwistów w Polsce nadal malała i MON szykował dodatkowe formy szkoleń.",
+   "outcomeDate": null,
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Na początek: musztra i obsługa broni (Polska Zbrojna)",
+     "url": "https://polska-zbrojna.pl/home/articleshow/43801?t=Na-poczatek-musztra-i-obsluga-broni"
+    },
+    {
+     "title": "Tysiące ochotników rozpoczęło służbę w Wojsku Polskim (Defence24)",
+     "url": "https://defence24.pl/sily-zbrojne/tysiace-ochotnikow-rozpoczelo-sluzbe-w-wojsku-polskim"
+    },
+    {
+     "title": "Rezerwy do wyszkolenia (Polska Zbrojna)",
+     "url": "https://polska-zbrojna.pl/home/articleshow/47630?title=Rezerwy-do-wyszkolenia"
+    }
+   ],
+   "prior": 0.8,
+   "priorConfidence": "srednia",
+   "priorContext": "Pod koniec października 2021 r. rząd właśnie przedstawił projekt ustawy o obronie Ojczyzny z dobrowolną zasadniczą służbą i aktywną rezerwą, przy sejmowej większości dającej duże szanse na uchwalenie. Od zawieszenia poboru w 2009 r. rezerwy się starzały, więc nowe formy szkolenia powszechnie postrzegano jako sposób ich uzupełniania, choć skala zainteresowania była niepewna.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Według stanu z maja 2025 r. około 78 990 osób przeszło szkolenie podstawowe w ramach DZSW, a niemal 32 tys. po szkoleniu specjalistycznym zasiliło armię zawodową; w 2024 r. na szkolenie podstawowe powołano 32 350 ochotników.",
+      "data": "2025-05-12",
+      "url": "https://polska-zbrojna.pl/home/articleshow/43801?t=Na-poczatek-musztra-i-obsluga-broni",
+      "title": "Na początek: musztra i obsługa broni (Polska Zbrojna)"
+     },
+     {
+      "fakt": "W samym 2023 r. szkolenie podstawowe DZSW ukończyło 32 tys. ochotników.",
+      "data": "2024",
+      "url": "https://defence24.pl/sily-zbrojne/tysiace-ochotnikow-rozpoczelo-sluzbe-w-wojsku-polskim",
+      "title": "Tysiące ochotników rozpoczęło służbę w Wojsku Polskim (Defence24)"
+     },
+     {
+      "fakt": "W listopadzie 2026 r. podano, że liczba rezerwistów w Polsce maleje, a projekt nowelizacji przewiduje nowy filar dobrowolnych szkoleń rezerwy.",
+      "data": "2026-11-20",
+      "url": "https://polska-zbrojna.pl/home/articleshow/47630?title=Rezerwy-do-wyszkolenia",
+      "title": "Rezerwy do wyszkolenia (Polska Zbrojna)"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał, że ochotnicy chcący służyć niezawodowo pozwolą tworzyć rezerwy; chętni rzeczywiście się znaleźli, ale część przeszła do armii zawodowej, a skala nie wystarczyła, by zatrzymać spadek liczby rezerwistów."
+    }
+   }
+  },
+  "roman-polko-r1-armia-nie-urosnie-do-250-tysiecy": {
+   "person": "roman-polko",
+   "thesis": "Polska armia nie zostanie w ciągu roku powiększona ze 111 tys. do 250 tys. żołnierzy.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Na koniec 2022 r. Wojsko Polskie liczyło łącznie ok. 163–164 tys. żołnierzy, razem z Wojskami Obrony Terytorialnej, z czego ok. 115,5 tys. zawodowych. To daleko od 250 tys.",
+   "outcomeDate": "2022-10-27",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Demagog: Polskie wojsko rośnie w siłę. Ilu żołnierzy mamy pod bronią?",
+     "url": "https://demagog.org.pl/wypowiedzi/polskie-wojsko-rosnie-w-sile-ilu-zolnierzy-mamy-pod-bronia/"
+    },
+    {
+     "title": "Wojsko Polskie silne jak nigdy (gov.pl)",
+     "url": "https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-silne-jak-nigdy"
+    }
+   ],
+   "prior": 0.99,
+   "priorConfidence": "wysoka",
+   "priorContext": "W październiku 2021 r. rząd ogłosił projekt ustawy o obronie Ojczyzny z celem 250 tys. żołnierzy zawodowych i 50 tys. WOT, ale w perspektywie wielu lat. Podwojenie armii w rok było powszechnie uznawane za niewykonalne.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Na koniec 2022 r. łączny stan wojska wynosił ok. 163,1 tys., w tym ok. 115,5 tys. żołnierzy zawodowych (dane MON).",
+      "data": "2022",
+      "url": "https://demagog.org.pl/wypowiedzi/polskie-wojsko-rosnie-w-sile-ilu-zolnierzy-mamy-pod-bronia/",
+      "title": "Demagog: Polskie wojsko rośnie w siłę. Ilu żołnierzy mamy pod bronią?"
+     },
+     {
+      "fakt": "30 grudnia 2022 r. MON podał, że wojsko liczy przeszło 160 tys. osób, a co najmniej 300 tys. to dopiero plan.",
+      "data": "2022-12-30",
+      "url": "https://www.gov.pl/web/obrona-narodowa/wojsko-polskie-silne-jak-nigdy",
+      "title": "Wojsko Polskie silne jak nigdy (gov.pl)"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "roman-polko-r1-eskalacja-na-granicy-przy-oslabionej-czujnosci": {
+   "person": "roman-polko",
+   "thesis": "Na granicy polsko-białoruskiej dojdzie do dalszej eskalacji, prawdopodobnie w chwili, gdy Łukaszenka uzna, że czujność polskich służb osłabła.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Sześć dni po tej wypowiedzi, 16 listopada 2021 r., doszło do starć na przejściu w Kuźnicy: migranci rzucali kamieniami, a polskie służby użyły armatek wodnych i gazu. Eskalacja więc nastąpiła, choć nie widać, by wybrano moment uśpionej czujności.",
+   "outcomeDate": "2021-11-16",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Clashes erupt at Belarus-Poland border as refugee crisis worsens",
+     "url": "https://www.aljazeera.com/news/2021/11/16/chaos-at-belarus-poland-border-as-migrants-attempt-to-enter-eu"
+    }
+   ],
+   "prior": 0.9,
+   "priorConfidence": "wysoka",
+   "priorContext": "10 listopada 2021 r. kryzys był w ostrej fazie: duża grupa migrantów koczowała pod Kuźnicą przy udziale białoruskich służb i powszechnie spodziewano się dalszych prób siłowego przekraczania granicy.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "16 listopada 2021 r. na przejściu w Kuźnicy doszło do starć; migranci obrzucali funkcjonariuszy kamieniami, a polskie służby użyły armatek wodnych i gazu łzawiącego; ranny został co najmniej jeden policjant.",
+      "data": "2021-11-16",
+      "url": "https://www.aljazeera.com/news/2021/11/16/chaos-at-belarus-poland-border-as-migrants-attempt-to-enter-eu",
+      "title": "Clashes erupt at Belarus-Poland border as refugee crisis worsens"
+     }
+    ],
+    "kontekst": true
+   }
+  },
+  "roman-polko-r1-redukcje-usa-omina-wschodnia-flanke-nato": {
+   "person": "roman-polko",
+   "thesis": "USA utrzymają siły w pobliżu Rosji, a redukcje wojsk nie zagrożą ich obecności na wschodniej flance NATO.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Po 2022 r. liczba żołnierzy USA w Polsce wynosiła zwykle 8–10 tys., wyraźnie więcej niż w 2020 r. W 2025 r. USA zakończyły rotację brygady w Rumunii (zostało ok. 1000 żołnierzy), a w maju 2026 r. odwołały rotację do Polski, po czym Trump zapowiedział dodatkowe 5 tys.; znacząca obecność przy Rosji się utrzymała.",
+   "outcomeDate": "2026",
+   "domain": "polska-bezpieczenstwo",
+   "evidence": [
+    {
+     "title": "Polish officials downplay canceled US Army brigade deployment",
+     "url": "https://www.stripes.com/branches/army/2026-05-14/army-brigade-poland-troop-reduction-21668054.html"
+    },
+    {
+     "title": "U.S. to withdraw some troops from NATO's eastern flank, Romania says",
+     "url": "https://www.nbcnews.com/world/europe/us-troops-nato-eastern-flank-romania-russia-war-ukraine-rcna240436"
+    },
+    {
+     "title": "Poland says Pentagon has approved new US base",
+     "url": "https://www.stripes.com/theaters/europe/2026-11-11/american-poland-military-base-plan-23431315.html"
+    }
+   ],
+   "prior": 0.85,
+   "priorConfidence": "srednia",
+   "priorContext": "W listopadzie 2020 r. Trump ogłosił wycofanie części wojsk z Niemiec, a USA i Polska podpisały umowę o zwiększeniu obecności; po zwycięstwie Bidena oczekiwano utrzymania zaangażowania na flance wschodniej.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "Liczebność wojsk USA w Polsce od 2022 r. wahała się między 8 a 10 tys.; w maju 2026 r. odwołano rotację brygady liczącej ok. 4 tys. żołnierzy.",
+      "data": "2026-05-14",
+      "url": "https://www.stripes.com/branches/army/2026-05-14/army-brigade-poland-troop-reduction-21668054.html",
+      "title": "Polish officials downplay canceled US Army brigade deployment"
+     },
+     {
+      "fakt": "USA zakończyły rotację brygady obejmującą Rumunię; w Rumunii pozostało ok. 1000 amerykańskich żołnierzy.",
+      "data": "2025",
+      "url": "https://www.nbcnews.com/world/europe/us-troops-nato-eastern-flank-romania-russia-war-ukraine-rcna240436",
+      "title": "U.S. to withdraw some troops from NATO's eastern flank, Romania says"
+     },
+     {
+      "fakt": "W listopadzie 2026 r. szef MON informował o zielonym świetle Pentagonu dla nowej bazy USA w Polsce; Trump wcześniej nakazał wysłać dodatkowe 5 tys. żołnierzy (Pentagon nie podał, jak to zrobi).",
+      "data": "2026-11-11",
+      "url": "https://www.stripes.com/theaters/europe/2026-11-11/american-poland-military-base-plan-23431315.html",
+      "title": "Poland says Pentagon has approved new US base"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na żywotny interes USA w obserwowaniu Rosji; obecność utrzymano i po 2022 r. wzmocniono głównie z powodu wojny, a później pojawiły się cięcia wynikające ze zmiany priorytetów Waszyngtonu."
+    }
+   }
+  },
+  "roman-polko-r1-trump-nie-rozpocznie-nowej-wojny": {
+   "person": "roman-polko",
+   "thesis": "Donald Trump nie rozpocznie nowej wojny przed końcem kadencji w styczniu 2021 r.",
+   "outcome": "sprawdzona",
+   "outcomeNote": "Do końca kadencji 20 stycznia 2021 r. Trump nie rozpoczął nowej wojny. W listopadzie 2020 r. pytał o możliwość uderzenia w irański obiekt atomowy, ale się na to nie zdecydował.",
+   "outcomeDate": "2021-01-20",
+   "domain": "usa",
+   "evidence": [
+    {
+     "title": "Trump asked for options for attacking Iran last week but held off, source says",
+     "url": "https://www.cnbc.com/2020/11/17/trump-asked-for-options-for-attacking-iran-last-week-but-held-off-source-says.html"
+    },
+    {
+     "title": "PolitiFact: Donald Trump Jr. distorts Trump's war record",
+     "url": "https://www.politifact.com/factchecks/2021/feb/02/donald-trump-jr/donald-trump-jr-distorts-trumps-war-record/"
+    }
+   ],
+   "prior": 0.96,
+   "priorConfidence": "wysoka",
+   "priorContext": "W listopadzie 2020 r. Trump przegrał wybory i zostały mu dwa miesiące urzędowania; pojawiały się doniesienia o rozważaniu uderzenia na Iran, ale otwartą nową wojnę uważano za bardzo mało prawdopodobną.",
+   "priorReference": [],
+   "searched": true,
+   "audyt": {
+    "data": "2026-12-30",
+    "poprzednio": null,
+    "fakty": [
+     {
+      "fakt": "W połowie listopada 2020 r. Trump poprosił o opcje uderzenia w główny irański obiekt nuklearny i ostatecznie zrezygnował.",
+      "data": "2020-11-17",
+      "url": "https://www.cnbc.com/2020/11/17/trump-asked-for-options-for-attacking-iran-last-week-but-held-off-source-says.html",
+      "title": "Trump asked for options for attacking Iran last week but held off, source says"
+     },
+     {
+      "fakt": "Trump w pierwszej kadencji nie rozpoczął nowego trwałego konfliktu zbrojnego z innym państwem (choć prowadził operacje na podstawie wcześniejszych upoważnień); przed odejściem redukował wojska w Somalii, Iraku i Afganistanie.",
+      "data": "2021-02-02",
+      "url": "https://www.politifact.com/factchecks/2021/feb/02/donald-trump-jr/donald-trump-jr-distorts-trumps-war-record/",
+      "title": "PolitiFact: Donald Trump Jr. distorts Trump's war record"
+     }
+    ],
+    "kontekst": true,
+    "przyczyny": {
+     "ocena": "czesciowo",
+     "opis": "Autor wskazał na doradców odwodzących prezydenta od ryzykownych kroków; w sprawie Iranu doradcy rzeczywiście ostrzegali przed uderzeniem i Trump z niego zrezygnował."
+    }
+   }
+  }
+ }
+}
