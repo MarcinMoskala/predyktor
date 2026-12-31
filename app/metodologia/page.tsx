@@ -28,7 +28,7 @@ export default function Page() {
         <p>Prognoza to własne twierdzenie autora, że coś się wydarzy, nie wydarzy albo jest bardziej prawdopodobne niż inne możliwości. Dotyczy przyszłości, a nie tego, co już trwa, i da się ją sprawdzić na faktach.</p>
         <h3 className="pk-h3">Cztery testy</h3>
         <ol className="pk-crit">
-          <li><b>Własna.</b> Autor podtrzymuje tezę w całym materiale. Cudze słowa, plany innych i teza, którą autor sam potem podważa, odpadają. Odpadają też ironia, żart i przedrzeźnianie cudzych opinii.</li>
+          <li><b>Własna.</b> Autor podtrzymuje tezę w całym materiale. Cudze słowa, plany innych i teza, którą autor sam potem podważa, odpadają. Dlatego tezy z książek porównujemy z wnioskami z dalszych rozdziałów. Odpadają też ironia, żart i przedrzeźnianie cudzych opinii.</li>
           <li><b>Wskazuje wynik.</b> „Będzie”, „raczej”, „prawdopodobnie” wystarczą. „Może”, „grozi” i „niewykluczone” nie wskazują jednego wyniku.</li>
           <li><b>Wykracza poza stan obecny.</b> Sam opis tego, co już trwa, nie jest prognozą. Zapowiedź zmiany, utrzymania mimo próby albo końca jest prognozą.</li>
           <li><b>Sprawdzalna.</b> Da się nazwać fakt, który by ją obalił.</li>
