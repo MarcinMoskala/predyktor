@@ -12,6 +12,7 @@
   python3 scripts/ksiazka.py trzecia-dekada linki        # odrzuca źródła, których nie ma pod podanym adresem
   python3 scripts/ksiazka.py trzecia-dekada scal         # → pliki, z których korzysta zbuduj.py
   python3 scripts/ksiazka.py trzecia-dekada fragmenty    # które zdania strona pokaże pod prognozą zamiast całych akapitów (z kontrolą drugiej osoby)
+  python3 scripts/wnioski.py szukaj --runda 1            # potem --runda 2 i sprawdz: czy autor nie podważa tezy we wnioskach książki
 
 Każdy krok pomija to, co już zrobione, więc po limicie subskrypcji wystarczy uruchomić go ponownie.
 Metadane książki: lib/analiza/ksiazki/<id>.json. Pełny tekst zostaje na dysku, bo to cudzy utwór;

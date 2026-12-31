@@ -4,7 +4,7 @@ Prognoza to własne twierdzenie autora, że coś się wydarzy, nie wydarzy albo 
 
 ## Cztery testy
 
-1. **Własna.** Autor podtrzymuje tezę w całym materiale. Cudze słowa, plany innych i teza, którą autor sam potem podważa, odpadają. Odpadają też ironia, żart i przedrzeźnianie: liczy się to, co autor naprawdę twierdzi, a nie dosłowne brzmienie. Żeby uznać słowa za ironię, trzeba wskazać, co ją zdradza; w razie wątpliwości czytamy je dosłownie.
+1. **Własna.** Autor podtrzymuje tezę w całym materiale. Cudze słowa, plany innych i teza, którą autor sam potem podważa, odpadają (tezy z książek sprawdza pod tym kątem `scripts/wnioski.py`). Odpadają też ironia, żart i przedrzeźnianie: liczy się to, co autor naprawdę twierdzi, a nie dosłowne brzmienie. Żeby uznać słowa za ironię, trzeba wskazać, co ją zdradza; w razie wątpliwości czytamy je dosłownie.
 2. **Wskazuje wynik.** „Będzie”, „raczej”, „prawdopodobnie”, „należy się spodziewać” wystarczą. „Może”, „grozi”, „niewykluczone”, „istnieje ryzyko” nie. „Spore szanse” liczą się tylko wtedy, gdy z kontekstu wynika, że autor uważa ten wariant za najbardziej prawdopodobny. „Małe szanse na X”, „trudno sobie wyobrazić X”, „X nie grozi” i „nie są w stanie zrobić X” to prognoza, że X nie nastąpi.
 3. **Wykracza poza stan obecny.** Gdy zjawisko trwało już w dniu wypowiedzi, a autor tylko je nazywa, to opis. Zapowiedź, że coś się nasili, utrzyma mimo próby (wyborów, nacisku, terminu) albo skończy, jest prognozą.
 4. **Sprawdzalna.** Da się nazwać fakt, który by ją obalił.
